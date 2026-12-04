@@ -1,0 +1,90 @@
+name: extract
+
+# Runs the local AI model (Ollama) on GitHub's free servers instead of your laptop.
+# Each new DRHP gets a quick sector check; fintech / D2C / consumer-brand filings get the
+# full metric extraction. Results are committed back to data/insights.db.
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # daily, 09:00 IST (after the 07:00 collect run)
+  workflow_dispatch:
+    inputs:
+      doc_ids:
+        description: "Optional: document ids to extract regardless of sector, e.g. '25 16'"
+        required: false
+        default: ""
+      max_minutes:
+        description: "Time budget for extraction (minutes)"
+        required: false
+        default: "300"
+
+permissions:
+  contents: write
+
+# collect.yml and extract.yml both write the database: never run them at the same time.
+concurrency:
+  group: database
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      LLM_CPU_THREADS: "0"          # the runner is ours: use every core
+      OLLAMA_MODELS: /home/runner/.ollama/models
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Read model name from config
+        id: cfg
+        run: |
+          echo "model=$(python -c "import tomllib;print(tomllib.load(open('config/settings.toml','rb'))['llm']['model'])")" >> "$GITHUB_OUTPUT"
+
+      - name: Cache model files
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/.ollama/models
+          key: ollama-${{ steps.cfg.outputs.model }}
+
+      - name: Install and start Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          # The installer starts a system service; run our own server instead so the
+          # model cache above is used.
+          sudo systemctl stop ollama || true
+          sudo systemctl disable ollama || true
+          mkdir -p "$OLLAMA_MODELS"
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:11434/api/version && break; sleep 1; done
+          ollama pull "${{ steps.cfg.outputs.model }}"
+          ollama list
+
+      - name: Extract chosen documents
+        if: ${{ github.event.inputs.doc_ids != '' && github.event.inputs.doc_ids != null }}
+        run: |
+          python -m pipeline.run download ${{ github.event.inputs.doc_ids }}
+          python -m pipeline.run extract ${{ github.event.inputs.doc_ids }} --fresh
+
+      - name: Extract new filings
+        if: ${{ github.event.inputs.doc_ids == '' || github.event.inputs.doc_ids == null }}
+        run: python -m pipeline.run extract-pending --max-minutes "${{ github.event.inputs.max_minutes || '300' }}"
+
+      - name: Save database
+        if: always()
+        run: |
+          git config user.name "extract-bot"
+          git config user.email "extract-bot@users.noreply.github.com"
+          git add data/insights.db
+          git diff --cached --quiet || git commit -m "data: extract $(date -u +%F)"
+          git push
+
+      - name: Ollama log (for debugging)
+        if: failure()
+        run: tail -n 100 ollama.log || true

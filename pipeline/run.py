@@ -1,0 +1,210 @@
+"""Command line entry point.
+
+  python -m pipeline.run collect            # run every active collector
+  python -m pipeline.run collect upi        # just one
+  python -m pipeline.run collect sebi --download-pdfs
+  python -m pipeline.run status             # what's in the database
+  python -m pipeline.run download 25        # fetch one filing's PDF
+  python -m pipeline.run extract 25         # pull facts out of it with the local model
+  python -m pipeline.run facts 25           # show what was extracted
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from . import db
+from .collectors import sebi_drhp, upi
+from .http import Blocked, PoliteClient
+
+COLLECTORS = {
+    "upi": ("datagovin_upi_yearly", lambda conn, client, a: upi.run(conn, client)),
+    "sebi": ("sebi_drhp", lambda conn, client, a: sebi_drhp.run(
+        conn, client, download_pdfs=a.download_pdfs)),
+}
+
+
+def cmd_collect(args) -> int:
+    names = args.names or list(COLLECTORS)
+    conn, client, failed = db.connect(), PoliteClient(), 0
+    for name in names:
+        source_id, fn = COLLECTORS[name]
+        run_id = conn.execute("INSERT INTO runs (source_id, started_at) VALUES (?, ?)",
+                              (source_id, db.now())).lastrowid
+        try:
+            result, ok = fn(conn, client, args), True
+        except Blocked as e:
+            result, ok = [{"error": f"BLOCKED: {e}. Not retrying; treat this source as manual."}], False
+        except Exception as e:
+            result, ok = [{"error": f"{type(e).__name__}: {e}"}], False
+        conn.execute("UPDATE runs SET finished_at=?, ok=?, summary=? WHERE id=?",
+                     (db.now(), int(ok), json.dumps(result, ensure_ascii=False), run_id))
+        conn.commit()
+        failed += not ok
+        print(f"\n[{name}] {'ok' if ok else 'FAILED'}")
+        for part in result:
+            print("  " + json.dumps(part, ensure_ascii=False))
+    return 1 if failed else 0
+
+
+def cmd_status(args) -> int:
+    conn = db.connect()
+    print("Sources:")
+    for r in conn.execute("SELECT id, tier, access, status FROM sources ORDER BY status, id"):
+        print(f"  {r['status']:<9} tier {r['tier']}  {r['access']:<7} {r['id']}")
+    print("\nDocuments by source / type:")
+    for r in conn.execute("SELECT source_id, doc_type, COUNT(*) n, SUM(file_url IS NOT NULL) pdfs "
+                          "FROM documents GROUP BY 1, 2 ORDER BY 1, 3 DESC"):
+        print(f"  {r['source_id']:<22} {r['doc_type'] or '-':<12} {r['n']:>4} docs  {r['pdfs'] or 0:>4} with PDF")
+    print("\nFacts by entity / metric:")
+    for r in conn.execute("SELECT entity, metric, unit, COUNT(*) n, MIN(period) a, MAX(period) b "
+                          "FROM facts GROUP BY 1, 2, 3"):
+        print(f"  {r['entity']:<8} {r['metric']:<20} {r['n']:>4} rows  {r['a']} .. {r['b']}  ({r['unit']})")
+    tagged = conn.execute("SELECT company, doc_type, sector_hint, published_date FROM documents "
+                          "WHERE source_id = 'sebi_drhp' AND sector_hint IS NOT NULL "
+                          "ORDER BY published_date DESC LIMIT 15").fetchall()
+    if tagged:
+        print("\nRecent filings tagged fintech / d2c (keyword hint, not final):")
+        for r in tagged:
+            print(f"  {r['published_date']}  {r['sector_hint']:<12} {r['doc_type']:<10} {r['company']}")
+    return 0
+
+
+def cmd_download(args) -> int:
+    from .collectors.sebi_drhp import download_document
+    conn, client = db.connect(), PoliteClient()
+    for doc_id in args.doc_ids:
+        print(download_document(conn, client, doc_id))
+    return 0
+
+
+def cmd_extract(args) -> int:
+    from .extract.drhp_facts import extract_document
+    from .extract.llm import LLMUnavailable, LocalLLM
+    conn = db.connect()
+    ids = args.doc_ids or [r["id"] for r in conn.execute(
+        "SELECT id FROM documents WHERE status='downloaded' AND source_id='sebi_drhp'")]
+    if not ids:
+        print("Nothing to extract. Download a filing first: python -m pipeline.run download <doc_id>")
+        return 0
+    llm = LocalLLM(args.model)
+    try:
+        llm.check()
+    except LLMUnavailable as e:
+        print(e)
+        return 1
+    for doc_id in ids:
+        print(f"\n[extract] document {doc_id} with {llm.model}")
+        stats = extract_document(conn, doc_id, llm, fresh=args.fresh)
+        print("  " + json.dumps(stats, ensure_ascii=False))
+    return 0
+
+
+def cmd_extract_pending(args) -> int:
+    """Work through filings not yet processed, within a time budget (for GitHub Actions).
+
+    For each new DRHP: download -> quick sector check -> full extraction only if the
+    sector is one we cover (config [extract].sectors). Others are marked 'skipped'.
+    """
+    import time
+
+    from .collectors.sebi_drhp import download_document
+    from .config import load_settings
+    from .extract.drhp_facts import classify_document, extract_document
+    from .extract.llm import LLMUnavailable, LocalLLM
+
+    cfg = load_settings()["extract"]
+    conn, client, llm = db.connect(), PoliteClient(), LocalLLM(args.model)
+    try:
+        llm.check()
+    except LLMUnavailable as e:
+        print(e)
+        return 1
+    types = cfg["doc_types"]
+    rows = conn.execute(
+        f"SELECT id, company, doc_type, sector FROM documents WHERE source_id='sebi_drhp' "
+        f"AND file_url IS NOT NULL AND status IN ('discovered', 'downloaded') "
+        f"AND doc_type IN ({','.join('?' * len(types))}) ORDER BY published_date DESC",
+        types).fetchall()
+    print(f"{len(rows)} filings waiting. Budget: {args.max_minutes} min.")
+    deadline = time.monotonic() + args.max_minutes * 60
+    done = {"classified": 0, "extracted": 0, "skipped": 0, "failed": 0}
+    for row in rows:
+        if time.monotonic() > deadline:
+            print("Time budget used up; the rest waits for the next run.")
+            break
+        print(f"\n[{row['id']}] {row['company']} ({row['doc_type']})")
+        try:
+            download_document(conn, client, row["id"])
+            sector = row["sector"] or classify_document(conn, row["id"], llm)
+            done["classified"] += 1
+            print(f"  sector = {sector}")
+            if sector not in cfg["sectors"]:
+                conn.execute("UPDATE documents SET status='skipped' WHERE id=?", (row["id"],))
+                conn.commit()
+                done["skipped"] += 1
+                continue
+            stats = extract_document(conn, row["id"], llm)
+            print("  " + json.dumps(stats, ensure_ascii=False))
+            done["extracted"] += 1
+        except Blocked:
+            raise
+        except Exception as e:
+            print(f"  FAILED: {type(e).__name__}: {e}")
+            conn.execute("UPDATE documents SET status='failed' WHERE id=?", (row["id"],))
+            conn.commit()
+            done["failed"] += 1
+    print("\n" + json.dumps(done))
+    return 0
+
+
+def cmd_facts(args) -> int:
+    conn = db.connect()
+    doc = conn.execute("SELECT company, sector, summary FROM documents WHERE id=?", (args.doc_id,)).fetchone()
+    if doc is None:
+        print("No such document")
+        return 1
+    print(f"{doc['company']}  [{doc['sector'] or 'sector not set'}]\n{doc['summary'] or ''}\n")
+    for r in conn.execute("SELECT entity, metric, value, unit, period, page, raw FROM facts "
+                          "WHERE document_id=? ORDER BY entity <> ?, metric, period",
+                          (args.doc_id, doc["company"])):
+        check = json.loads(r["raw"]).get("check", "") if r["raw"] else ""
+        print(f"  p{r['page']:<4} {r['entity'][:32]:<32} {r['metric'][:34]:<34} "
+              f"{r['value']:>14,.2f} {r['unit']:<10} {r['period']:<16} {check}")
+    return 0
+
+
+def main(argv=None) -> int:
+    p = argparse.ArgumentParser(prog="pipeline")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    c = sub.add_parser("collect", help="run collectors")
+    c.add_argument("names", nargs="*", choices=list(COLLECTORS))
+    c.add_argument("--download-pdfs", action="store_true",
+                   help="also download PDFs of SEBI filings tagged fintech/d2c")
+    c.set_defaults(func=cmd_collect)
+    s = sub.add_parser("status", help="summarise what's stored")
+    s.set_defaults(func=cmd_status)
+    d = sub.add_parser("download", help="download PDFs of given document ids")
+    d.add_argument("doc_ids", nargs="+", type=int)
+    d.set_defaults(func=cmd_download)
+    e = sub.add_parser("extract", help="extract facts from downloaded filings with the local model")
+    e.add_argument("doc_ids", nargs="*", type=int)
+    e.add_argument("--model", help="override the model in config/settings.toml")
+    e.add_argument("--fresh", action="store_true",
+                   help="delete this document's earlier model-extracted facts first")
+    e.set_defaults(func=cmd_extract)
+    ep = sub.add_parser("extract-pending",
+                        help="classify new filings and extract the ones in our sectors (for CI)")
+    ep.add_argument("--max-minutes", type=float, default=300)
+    ep.add_argument("--model", help="override the model in config/settings.toml")
+    ep.set_defaults(func=cmd_extract_pending)
+    f = sub.add_parser("facts", help="show facts extracted from one document")
+    f.add_argument("doc_id", type=int)
+    f.set_defaults(func=cmd_facts)
+    args = p.parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,45 @@
+# General pipeline settings.
+
+[http]
+# Seconds to wait between two requests to the same site. Be polite.
+delay_seconds = 3
+timeout_seconds = 60
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+
+[llm]
+# Local model served by Ollama (https://ollama.com). Free, runs on this machine.
+# qwen3.5:9b  6.6-7.6 GB download, better accuracy (default)
+# qwen3.5:4b  3.3-4.0 GB download, faster, misses more
+host = "http://127.0.0.1:11434"   # not "localhost": on Windows that can try IPv6 first and stall
+model = "qwen3.5:9b"
+context_tokens = 8192
+timeout_seconds = 900
+# CPU threads the model may use. This laptop has 20; 8 leaves room to keep working.
+# 0 = let Ollama use everything (fastest, laptop feels busy).
+cpu_threads = 8
+
+[extract]
+# A DRHP is 300-500 pages; only the highest-scoring pages are sent to the model.
+max_pages = 10
+max_chars_per_page = 7000
+# extract-pending: every new DRHP gets a quick sector check; only these sectors get the
+# full (slow) metric extraction. Pass document ids to `extract` to force any filing.
+sectors = ["fintech", "d2c", "consumer_brand"]
+doc_types = ["DRHP", "UDRHP", "RHP"]
+
+# Keyword hints used to tag SEBI filings by sector from the company name.
+# This is only a first pass: later, the LLM step reads each DRHP's business section
+# and sets the real sector.
+[sector_keywords]
+fintech = [
+  "fin", "pay", "credit", "capital", "lending", "loan", "insur", "broking",
+  "securities", "wealth", "money", "bank", "nbfc", "invest", "razorpay",
+  "groww", "phonepe", "pine labs", "mobikwik", "zerodha", "upstox",
+]
+d2c = [
+  "consumer", "retail", "brands", "foods", "beverage", "cosmetic", "beauty",
+  "apparel", "fashion", "lifestyle", "wellness", "nutrition", "personal care",
+  "home", "jewel", "footwear", "eyewear", "baby", "pet", "commerce",
+  "lenskart", "boat", "imagine marketing", "sugar", "mamaearth", "honasa",
+  "nykaa", "meesho", "zepto", "swiggy", "firstcry",
+]

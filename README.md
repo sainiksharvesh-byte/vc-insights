@@ -1,0 +1,88 @@
+# VC Insights: India D2C & Fintech
+
+A free research engine for working VCs. It collects data, filings and research, pulls out
+individual facts, checks them against each other, and turns them into insights where
+every number links back to its source.
+
+```
+COLLECT  →  EXTRACT  →  VERIFY & COMBINE  →  GENERATE INSIGHTS  →  PRESENT
+ (built)
+```
+
+## What works today
+
+| Collector | Source | How | Output |
+|---|---|---|---|
+| `upi` | data.gov.in (MeitY) | Official API | Yearly UPI volume and value FY17 to FY23, plus Apr–Jun 2023 |
+| `upi` | NPCI monthly stats | **Inbox**: you download, the tool parses | Monthly UPI volume and value |
+| `sebi` | SEBI draft offer documents | Polite read of the public listing, daily | Every DRHP / UDRHP / addendum with company, date, type, PDF link |
+
+## Setup
+
+```powershell
+pip install -r requirements.txt
+python -m unittest discover tests
+python -m pipeline.run collect
+python -m pipeline.run status
+```
+
+- `python -m pipeline.run collect upi`: run a single collector
+- `python -m pipeline.run collect sebi --download-pdfs`: also download PDFs of filings tagged fintech/D2C (they are large)
+
+Everything is stored in `data/insights.db` (SQLite). The tables are `sources`, `documents`,
+`facts`, `entities`, `insights` and `runs`.
+
+### NPCI monthly data (manual inbox)
+NPCI blocks automated requests, and this project doesn't try to get around that. Once a
+month, open NPCI's UPI product statistics page in your browser, download or copy the
+monthly table, and save it as `.csv` or `.xlsx` in `data/inbox/npci_upi_monthly/`. The next
+`collect upi` run reads it. Column units such as "Volume (in Mn)" or "Value (in Cr.)" are
+detected and converted.
+
+### data.gov.in key
+The code falls back to data.gov.in's public sample key, which is limited to 10 records per
+call. Get a free personal key at data.gov.in and set it as `DATA_GOV_IN_KEY`, either as an
+environment variable or as a GitHub secret.
+
+## Running it free, every day (on GitHub, not your laptop)
+| Workflow | When | What it does |
+|---|---|---|
+| `collect.yml` | 07:00 IST daily | Runs the collectors (UPI, SEBI) |
+| `extract.yml` | 09:00 IST daily | Installs Ollama on GitHub's server, gives each new DRHP a quick sector check, and runs full metric extraction for fintech / D2C / consumer brands (time budget 5 h) |
+
+Both commit `data/insights.db` back to the repo and never run at the same time.
+To extract specific filings on demand: **Actions → extract → Run workflow**, then enter
+document ids (e.g. `25`).
+
+Why GitHub and not the laptop: sustained local-model runs made the laptop power off. On
+GitHub the work costs nothing and the laptop does nothing. Public repositories get
+unlimited free Actions minutes; private ones get a monthly quota that daily extraction
+would use up.
+
+Let GitHub own the database: pull before looking at results locally, and don't run
+`collect`/`extract` locally and push, or the two copies will conflict.
+
+## Rules the pipeline follows
+- **No bypassing blocks.** If a site refuses scripts (403 or a firewall page), the run stops
+  and that source becomes a manual inbox source.
+- **Every fact is traceable.** Each fact records its document, page or table, extraction
+  method, and the raw row it came from.
+- **Sources are graded** (tier 1 = regulator/government … tier 5 = media). When facts
+  conflict, tier and agreement between sources decide confidence.
+- **Suspicious datasets are excluded, with the reason recorded.** For example, a data.gov.in
+  dataset titled "Total UPI" reports ~1.5M transactions for FY26, which is clearly a subset
+  (see `config/sources.toml`).
+
+## Extraction (built)
+`pipeline/extract/`: picks the ~10 most metric-dense pages of a DRHP, asks a local model
+(Ollama, `qwen3.5:9b`) for facts, then checks each one without trusting the model:
+- the printed number must be on that page, or the fact is rejected;
+- the label and unit must fit the metric (e.g. "net interest margin" must mention interest
+  and be a %), or the fact is kept under the label the filing prints.
+
+## Next steps
+1. First cloud extraction run, then review accuracy on real filings.
+2. More collectors: AMFI SIP data, Sahamati AA metrics, RBI Payment System Indicators,
+   MOSPI HCES, OpenAlex papers.
+3. Verification layer: cross-source checks and conflict flags.
+4. Weekly insight generation and the website.

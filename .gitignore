@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+# Downloaded PDFs are large; keep them out of git.
+data/raw/
+# Files you drop in the inbox stay local; the facts parsed from them go into the database.
+data/inbox/**/*.csv
+data/inbox/**/*.xlsx
+data/inbox/**/*.xlsm
+
+# local run logs
+data/*.log

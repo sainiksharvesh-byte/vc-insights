@@ -1,0 +1,133 @@
+# Source registry: every place the pipeline gets information from.
+#
+# tier    -> how much we trust it when facts disagree (1 = most trusted)
+#            1 regulator / government statistics
+#            2 company filings (DRHP/RHP, annual reports)
+#            3 peer-reviewed / central-bank working papers
+#            4 consultancy & industry reports
+#            5 news & media
+# access  -> api | scrape | manual (a person downloads it and drops it in data/inbox/<id>/)
+# status  -> active | planned | excluded
+#
+# Collectors exist only for sources marked "active". "planned" ones are the roadmap.
+
+# ---------------------------------------------------------------- FINTECH
+
+[[source]]
+id = "datagovin_upi_yearly"
+name = "data.gov.in - UPI transactional data (MeitY)"
+tier = 1
+sectors = ["fintech"]
+access = "api"
+url = "https://api.data.gov.in/resource/ae568c30-ef27-4954-9da1-e1dc2c78c0d3"
+cadence = "monthly"
+status = "active"
+notes = "Yearly UPI volume (million) and value (INR crore) from FY17, plus a few monthly rows. Official Open Government Data API."
+
+[[source]]
+id = "datagovin_upi_subset_2026"
+name = "data.gov.in - 'Total UPI value and volume 2023-24 to 2025-26'"
+tier = 1
+sectors = ["fintech"]
+access = "api"
+url = "https://api.data.gov.in/resource/e3db4def-535a-4466-8f32-79d7d8abd34e"
+cadence = "none"
+status = "excluded"
+notes = "Title says total UPI, but it reports ~1.5M transactions for FY26 while actual UPI runs to tens of billions a year. It is some subset; excluded until we know what it measures."
+
+[[source]]
+id = "npci_upi_monthly"
+name = "NPCI - UPI product statistics (monthly)"
+tier = 1
+sectors = ["fintech"]
+access = "manual"
+url = "https://www.npci.org.in/what-we-do/upi/product-statistics"
+cadence = "monthly"
+status = "active"
+notes = "NPCI blocks automated requests (HTTP 403), so we do not scrape it. Download the monthly table in a browser and save it to data/inbox/npci_upi_monthly/ as .csv or .xlsx."
+
+[[source]]
+id = "sebi_drhp"
+name = "SEBI - Draft offer documents filed with SEBI"
+tier = 2
+sectors = ["fintech", "d2c"]
+access = "scrape"
+url = "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=15&smid=10"
+cadence = "daily"
+status = "active"
+notes = "Reads only the public first page (latest 25 filings) once a day, so history builds up over time. SEBI's firewall blocks scripted paging, so we don't page."
+
+[[source]]
+id = "rbi_psi"
+name = "RBI - Payment System Indicators"
+tier = 1
+sectors = ["fintech"]
+access = "manual"
+url = "https://website.rbi.org.in/web/rbi/statistics/payment-system-indicators"
+cadence = "monthly"
+status = "planned"
+notes = "Monthly figures for all payment rails. The page is rendered by JavaScript and was unreachable when first checked."
+
+[[source]]
+id = "amfi_sip"
+name = "AMFI - Monthly mutual fund / SIP data"
+tier = 1
+sectors = ["fintech"]
+access = "scrape"
+url = "https://www.amfiindia.com/research-information/amfi-monthly"
+cadence = "monthly"
+status = "planned"
+
+[[source]]
+id = "sahamati_aa"
+name = "Sahamati - Account Aggregator ecosystem metrics"
+tier = 1
+sectors = ["fintech"]
+access = "scrape"
+url = "https://sahamati.org.in/"
+cadence = "monthly"
+status = "planned"
+
+# ---------------------------------------------------------------- D2C / CONSUMER
+
+[[source]]
+id = "mospi_hces"
+name = "MOSPI - Household Consumption Expenditure Survey"
+tier = 1
+sectors = ["d2c"]
+access = "manual"
+url = "https://mospi.gov.in/"
+cadence = "irregular"
+status = "planned"
+
+[[source]]
+id = "rbi_ccs"
+name = "RBI - Consumer Confidence Survey"
+tier = 1
+sectors = ["d2c", "fintech"]
+access = "manual"
+url = "https://website.rbi.org.in/"
+cadence = "bi-monthly"
+status = "planned"
+
+[[source]]
+id = "google_trends_in"
+name = "Google Trends - India"
+tier = 5
+sectors = ["d2c", "fintech"]
+access = "manual"
+url = "https://trends.google.com/trends/explore?geo=IN"
+cadence = "weekly"
+status = "planned"
+
+# ---------------------------------------------------------------- RESEARCH
+
+[[source]]
+id = "openalex"
+name = "OpenAlex - research papers"
+tier = 3
+sectors = ["fintech", "d2c"]
+access = "api"
+url = "https://api.openalex.org/works"
+cadence = "weekly"
+status = "planned"

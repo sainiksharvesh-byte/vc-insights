@@ -1,0 +1,38 @@
+name: collect
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # daily, 07:00 IST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+# collect.yml and extract.yml both write the database: never run them at the same time.
+concurrency:
+  group: database
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover tests
+      - name: Run collectors
+        env:
+          DATA_GOV_IN_KEY: ${{ secrets.DATA_GOV_IN_KEY }}
+        run: python -m pipeline.run collect
+      - run: python -m pipeline.run status
+      - name: Save database
+        if: always()
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          git add data/insights.db
+          git diff --cached --quiet || git commit -m "data: daily collect $(date -u +%F)"
+          git push
