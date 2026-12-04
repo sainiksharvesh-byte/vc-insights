@@ -1,5 +1,9 @@
 # VC Insights: India D2C & Fintech
 
+**Website:** https://sainiksharvesh-byte.github.io/vc-insights/ (rebuilt automatically after every
+collect and extract run; build it locally with `python -m pipeline.site.build`, then
+`python -m http.server 8000 -d site`).
+
 A free research engine for working VCs. It collects data, filings and research, pulls out
 individual facts, checks them against each other, and turns them into insights where
 every number links back to its source.
