@@ -14,6 +14,8 @@ host = "http://127.0.0.1:11434"   # not "localhost": on Windows that can try IPv
 model = "qwen3.5:9b"
 context_tokens = 8192
 timeout_seconds = 900
+# Longest answer the model may give (tokens). Stops a runaway answer on a dense table.
+max_output_tokens = 3072
 # CPU threads the model may use. This laptop has 20; 8 leaves room to keep working.
 # 0 = let Ollama use everything (fastest, laptop feels busy).
 cpu_threads = 8

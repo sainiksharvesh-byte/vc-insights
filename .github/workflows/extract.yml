@@ -1,8 +1,13 @@
 name: extract
 
 # Runs the local AI model (Ollama) on GitHub's free servers instead of your laptop.
-# Each new DRHP gets a quick sector check; fintech / D2C / consumer-brand filings get the
-# full metric extraction. Results are committed back to data/insights.db.
+# Each filing gets its OWN server, all at the same time (public repos get up to 20 at once):
+#   plan     - list the filings waiting
+#   extract  - one job per filing: download, sector check, and for fintech / D2C / consumer
+#              brands the full extraction (company KPIs + industry chapter)
+#   save     - merge every job's results into the database and commit once
+# Every job's database is also kept as a downloadable artifact for 7 days, so a failed
+# save never loses work again.
 
 on:
   schedule:
@@ -13,33 +18,50 @@ on:
         description: "Optional: document ids to extract regardless of sector, e.g. '25 16'"
         required: false
         default: ""
-      max_minutes:
-        description: "Time budget for extraction (minutes)"
-        required: false
-        default: "300"
 
 permissions:
   contents: write
 
-# collect.yml and extract.yml both write the database: never run them at the same time.
+# Two extract runs must not work on the same filings. (Saving is safe at any time: see save.)
 concurrency:
-  group: database
+  group: extract
   cancel-in-progress: false
 
 jobs:
-  extract:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
-    env:
-      LLM_CPU_THREADS: "0"          # the runner is ours: use every core
-      OLLAMA_MODELS: /home/runner/.ollama/models
+    outputs:
+      ids: ${{ steps.list.outputs.ids }}
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - id: list
+        run: |
+          ids=$(python -m pipeline.run pending-ids --limit 15 ${{ github.event.inputs.doc_ids }})
+          echo "Filings to process: $ids"
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
 
+  extract:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        doc_id: ${{ fromJson(needs.plan.outputs.ids) }}
+    env:
+      LLM_CPU_THREADS: "0"          # the server is ours: use every core
+      OLLAMA_MODELS: /home/runner/.ollama/models
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - run: pip install -r requirements.txt
 
       - name: Read model name from config
@@ -56,36 +78,45 @@ jobs:
       - name: Install and start Ollama
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
-          # The installer starts a system service; run our own server instead so the
-          # model cache above is used.
+          # The installer starts a system service; run our own server so the cache above is used.
           sudo systemctl stop ollama || true
           sudo systemctl disable ollama || true
           mkdir -p "$OLLAMA_MODELS"
           nohup ollama serve > ollama.log 2>&1 &
           for i in $(seq 1 60); do curl -sf http://127.0.0.1:11434/api/version && break; sleep 1; done
           ollama pull "${{ steps.cfg.outputs.model }}"
-          ollama list
 
-      - name: Extract chosen documents
-        if: ${{ github.event.inputs.doc_ids != '' && github.event.inputs.doc_ids != null }}
-        run: |
-          python -m pipeline.run download ${{ github.event.inputs.doc_ids }}
-          python -m pipeline.run extract ${{ github.event.inputs.doc_ids }} --fresh
+      - name: Extract filing ${{ matrix.doc_id }}
+        run: python -m pipeline.run extract-one ${{ matrix.doc_id }} ${{ github.event.inputs.doc_ids != '' && github.event.inputs.doc_ids != null && '--force' || '' }}
 
-      - name: Extract new filings
-        if: ${{ github.event.inputs.doc_ids == '' || github.event.inputs.doc_ids == null }}
-        run: python -m pipeline.run extract-pending --max-minutes "${{ github.event.inputs.max_minutes || '300' }}"
-
-      - name: Save database
+      - name: Keep this job's database
         if: always()
-        run: |
-          git config user.name "extract-bot"
-          git config user.email "extract-bot@users.noreply.github.com"
-          git add data/insights.db
-          git diff --cached --quiet || git commit -m "data: extract $(date -u +%F)"
-          git pull --rebase origin main   # pick up code pushed while this ran
-          git push
+        uses: actions/upload-artifact@v4
+        with:
+          name: db-${{ matrix.doc_id }}
+          path: data/insights.db
+          retention-days: 7
 
       - name: Ollama log (for debugging)
         if: failure()
-        run: tail -n 100 ollama.log || true
+        run: tail -n 60 ollama.log || true
+
+  save:
+    needs: [plan, extract]
+    if: always() && needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: db-*
+          path: parts
+      - name: Merge results and save
+        run: |
+          git config user.name "extract-bot"
+          git config user.email "extract-bot@users.noreply.github.com"
+          python -m pipeline.dbmerge save "data: extract $(date -u +%F)" parts/*/insights.db

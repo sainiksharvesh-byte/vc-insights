@@ -179,6 +179,84 @@ def cmd_extract_pending(args) -> int:
     return 0
 
 
+MAX_ATTEMPTS = 3
+
+
+def cmd_pending_ids(args) -> int:
+    """Print a JSON list of document ids for the GitHub matrix (one job per filing)."""
+    from .config import load_settings
+    if args.doc_ids:
+        print(json.dumps(args.doc_ids))
+        return 0
+    cfg = load_settings()["extract"]
+    conn = db.connect()
+    types, sectors = cfg["doc_types"], cfg["sectors"]
+    rows = conn.execute(
+        f"""SELECT id, status, meta FROM documents
+            WHERE source_id='sebi_drhp' AND file_url IS NOT NULL
+              AND doc_type IN ({','.join('?' * len(types))})
+              AND (status IN ('discovered', 'downloaded', 'failed')
+                   OR (status='extracted' AND industry IS NULL
+                       AND sector IN ({','.join('?' * len(sectors))})))
+            ORDER BY published_date DESC""", [*types, *sectors]).fetchall()
+    ids = [r["id"] for r in rows
+           if json.loads(r["meta"] or "{}").get("attempts", 0) < MAX_ATTEMPTS][:args.limit]
+    print(json.dumps(ids))
+    return 0
+
+
+def cmd_extract_one(args) -> int:
+    """Everything for one filing, on its own GitHub server: download, classify, extract.
+
+    --force extracts even outside our sectors (and re-extracts from scratch). A filing
+    already extracted before the industry passes existed only gets those passes."""
+    from .collectors.sebi_drhp import download_document
+    from .config import load_settings
+    from .extract.drhp_facts import classify_document, extract_document
+    from .extract.industry import extract_industry
+    from .extract.llm import LLMUnavailable, LocalLLM
+
+    cfg = load_settings()["extract"]
+    conn, client, llm = db.connect(), PoliteClient(), LocalLLM(args.model)
+    try:
+        llm.check()
+    except LLMUnavailable as e:
+        print(e)
+        return 1
+    row = conn.execute("SELECT * FROM documents WHERE id=?", (args.doc_id,)).fetchone()
+    if row is None:
+        print(f"No document {args.doc_id}")
+        return 1
+    meta = json.loads(row["meta"] or "{}")
+    meta["attempts"] = meta.get("attempts", 0) + 1
+    conn.execute("UPDATE documents SET meta=? WHERE id=?", (json.dumps(meta, ensure_ascii=False), row["id"]))
+    conn.commit()
+    print(f"[{row['id']}] {row['company']} ({row['doc_type']}), attempt {meta['attempts']}")
+    try:
+        download_document(conn, client, row["id"])
+        if row["status"] == "extracted" and row["industry"] is None and not args.force:
+            print("  industry passes only (company metrics already extracted)")
+            print("  " + json.dumps(extract_industry(conn, row["id"], llm), ensure_ascii=False))
+            return 0
+        sector = row["sector"] if (row["sector"] and not args.force) else classify_document(conn, row["id"], llm)
+        print(f"  sector = {sector}")
+        if sector not in cfg["sectors"] and not args.force:
+            conn.execute("UPDATE documents SET status='skipped' WHERE id=?", (row["id"],))
+            conn.commit()
+            print("  skipped: outside our sectors")
+            return 0
+        stats = extract_document(conn, row["id"], llm, fresh=args.force)
+        print("  " + json.dumps(stats, ensure_ascii=False))
+        return 0
+    except Blocked:
+        raise
+    except Exception as e:
+        print(f"  FAILED: {type(e).__name__}: {e}")
+        conn.execute("UPDATE documents SET status='failed' WHERE id=?", (row["id"],))
+        conn.commit()
+        return 1
+
+
 def cmd_extract_industry(args) -> int:
     from .collectors.sebi_drhp import download_document
     from .extract.industry import extract_industry
@@ -255,6 +333,15 @@ def main(argv=None) -> int:
     ep.add_argument("--max-minutes", type=float, default=300)
     ep.add_argument("--model", help="override the model in config/settings.toml")
     ep.set_defaults(func=cmd_extract_pending)
+    pi = sub.add_parser("pending-ids", help="JSON list of filings to process (for the GitHub matrix)")
+    pi.add_argument("doc_ids", nargs="*", type=int)
+    pi.add_argument("--limit", type=int, default=15)
+    pi.set_defaults(func=cmd_pending_ids)
+    eo = sub.add_parser("extract-one", help="download, classify and extract one filing (one GitHub job)")
+    eo.add_argument("doc_id", type=int)
+    eo.add_argument("--force", action="store_true", help="extract even outside our sectors, from scratch")
+    eo.add_argument("--model", help="override the model in config/settings.toml")
+    eo.set_defaults(func=cmd_extract_one)
     ei = sub.add_parser("extract-industry",
                         help="run only the industry passes (profile, market, consumers, peers)")
     ei.add_argument("doc_ids", nargs="+", type=int)

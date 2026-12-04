@@ -20,6 +20,8 @@ class LocalLLM:
         self.model = model or cfg["model"]
         self.num_ctx = int(cfg["context_tokens"])
         self.timeout = float(cfg["timeout_seconds"])
+        # Cap on answer length: a runaway answer on a dense table was hitting the timeout.
+        self.max_output = int(cfg.get("max_output_tokens", 3072))
         # On a GitHub runner the whole machine is ours: the workflow sets LLM_CPU_THREADS=0.
         self.threads = int(os.environ.get("LLM_CPU_THREADS", cfg.get("cpu_threads", 0)))
 
@@ -42,7 +44,7 @@ class LocalLLM:
             "format": schema,
             "stream": False,
             "think": False,
-            "options": {"temperature": 0, "num_ctx": self.num_ctx,
+            "options": {"temperature": 0, "num_ctx": self.num_ctx, "num_predict": self.max_output,
                         **({"num_thread": self.threads} if self.threads > 0 else {})},
         })
         r.raise_for_status()

@@ -104,7 +104,8 @@ COMMON_RULES = """- Only use what is printed on THIS page. Never calculate, esti
 - unit: from the table header or sentence ("INR billion", "USD million", "%" -> "percent").
 - period: as printed, e.g. "FY2025", "FY2030F", "CY2025", "FY2025-FY2030F" for a CAGR.
 - metric_label: the label exactly as printed.
-- quote: the shortest phrase from the page containing the number and its label."""
+- quote: the shortest phrase from the page containing the number and its label.
+- Return at most 25 facts: the latest periods and the most important figures first."""
 
 PROFILE_PROMPT = """You describe an Indian company's business for venture investors, using only \
 the pages given (the opening of the "Our Business" section of its IPO filing).
@@ -272,6 +273,7 @@ def extract_industry(conn, doc_id: int, llm: LocalLLM, log=print, pages: list[st
     if not sec:
         stats["note"] = "no Industry Overview section found"
         stats["seconds"] = round(time.monotonic() - t0)
+        _stamp(conn, doc_id, stats)
         return stats
     stats["section"] = list(sec)
     chosen = select_industry_pages(pages, *sec, {"market": int(cfg["market_pages"]),
@@ -315,4 +317,14 @@ def extract_industry(conn, doc_id: int, llm: LocalLLM, log=print, pages: list[st
             conn.commit()
 
     stats["seconds"] = round(time.monotonic() - t0)
+    _stamp(conn, doc_id, stats)
     return stats
+
+
+def _stamp(conn, doc_id: int, stats: dict) -> None:
+    """Record the run in documents.meta; the database merge uses 'at' to pick the newer copy."""
+    row = conn.execute("SELECT meta FROM documents WHERE id=?", (doc_id,)).fetchone()
+    meta = json.loads(row["meta"] or "{}")
+    meta["industry_extraction"] = {**stats, "at": now()}
+    conn.execute("UPDATE documents SET meta=? WHERE id=?", (json.dumps(meta, ensure_ascii=False), doc_id))
+    conn.commit()

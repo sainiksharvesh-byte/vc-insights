@@ -35,7 +35,8 @@ METRICS = [
 ]
 UNITS = ["INR crore", "INR million", "INR lakh", "INR billion", "INR", "percent", "count",
          "times", "days", "other"]
-SECTORS = ["fintech", "d2c", "consumer_brand", "consumer_services", "other"]
+SECTORS = ["fintech", "d2c", "consumer_brand", "consumer_services",
+           "b2b_manufacturing", "b2b_services", "energy_infrastructure", "other"]
 
 FACTS_SCHEMA = {
     "type": "object",
@@ -81,6 +82,7 @@ companies or markets, use their name (e.g. "Indian casual dining market").
 pe_ratio, not average_order_value. If nothing matches exactly, use "other".
 - quote: the shortest phrase from the page that contains the number and its label.
 - Prefer key performance indicators, unit economics and market data over routine line items.
+- Return at most 25 facts: the latest periods and the most important metrics first.
 - If the page has no useful metrics, return an empty list."""
 
 
@@ -256,10 +258,22 @@ def classify_document(conn, doc_id: int, llm: LocalLLM, pages: list[str] | None 
     ov = _find_overview_page(pages)
     log(f"  sector: reading overview page {ov} ...")
     sec = llm.json_chat(
-        "You classify Indian companies for venture investors. fintech = payments, lending, "
-        "insurance, wealth, broking. d2c = brands selling mainly direct to consumers online or via "
-        "own channels. consumer_brand = other consumer product brands. consumer_services = "
-        "restaurants, travel, hospitality, education, other consumer services.",
+        "You classify Indian companies for venture investors. First ask: who pays this company "
+        "most of its revenue? If it is mainly businesses or governments, it is NOT a consumer "
+        "company, even if its products end up with consumers.\n"
+        "fintech = payments, lending, insurance, wealth, broking.\n"
+        "d2c = brands selling mainly direct to consumers online or via own channels.\n"
+        "consumer_brand = other branded consumer products sold to the public (via retailers, "
+        "distributors, marketplaces).\n"
+        "consumer_services = restaurants, travel, hospitality, education, entertainment, other "
+        "services paid for by individuals.\n"
+        "b2b_manufacturing = contract manufacturers, component makers, textiles/fabric mills, "
+        "chemicals, defence, engineering, any maker selling to other companies.\n"
+        "b2b_services = IT services, logistics, staffing, consulting, services sold to companies "
+        "or governments.\n"
+        "energy_infrastructure = power, renewables, mining, coal, oil and gas, construction, "
+        "roads, utilities.\n"
+        "other = anything else.",
         f"Company: {doc['company']}\n\nPage {ov}:\n{pages[ov - 1][:limit]}", SECTOR_SCHEMA)
     conn.execute("UPDATE documents SET sector=?, summary=? WHERE id=?",
                  (sec["sector"], sec["business_summary"], doc_id))
@@ -335,6 +349,7 @@ def extract_document(conn, doc_id: int, llm: LocalLLM | None = None, log=print,
         stats["industry"] = {"error": f"{type(e).__name__}: {str(e)[:300]}"}
 
     stats["seconds"] = round(time.monotonic() - t0)
+    doc = conn.execute("SELECT meta FROM documents WHERE id=?", (doc_id,)).fetchone()   # industry pass wrote to it
     meta = json.loads(doc["meta"] or "{}")
     meta["extraction"] = {**stats, "at": now()}
     conn.execute("UPDATE documents SET status='extracted', meta=? WHERE id=?",

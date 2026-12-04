@@ -12,6 +12,7 @@ Optional: download the PDFs of filings tagged fintech or d2c (they are large, of
 from __future__ import annotations
 
 import re
+import time
 from pathlib import Path
 from urllib.parse import parse_qs, urljoin, urlparse
 
@@ -144,6 +145,28 @@ def run(conn, client: PoliteClient, *, download_pdfs: bool = False, max_details:
     return [summary]
 
 
+def _download_with_resume(client: PoliteClient, url: str, tmp: Path, attempts: int = 5) -> None:
+    """SEBI's server sometimes drops the connection halfway through a 10 MB PDF. That is a
+    network hiccup, not a refusal, so retry a few times (slowly), continuing from the byte
+    where it stopped. A real refusal (403/429) still raises Blocked and is never retried."""
+    tmp.unlink(missing_ok=True)
+    for attempt in range(1, attempts + 1):
+        have = tmp.stat().st_size if tmp.exists() else 0
+        headers = {"Range": f"bytes={have}-"} if have else {}
+        try:
+            r = client.get(url, stream=True, headers=headers)
+            mode = "ab" if have and r.status_code == 206 else "wb"   # 200 = server restarted the file
+            with open(tmp, mode) as f:
+                for chunk in r.iter_content(1 << 16):
+                    f.write(chunk)
+            return
+        except (requests.exceptions.ChunkedEncodingError, requests.exceptions.ConnectionError,
+                requests.exceptions.Timeout):
+            if attempt == attempts:
+                raise
+            time.sleep(10 * attempt)
+
+
 def download_document(conn, client: PoliteClient, doc_id: int) -> str:
     """Download one document's PDF into data/raw/<source>/ and return the local path."""
     row = conn.execute("SELECT id, source_id, file_url, local_path FROM documents WHERE id=?",
@@ -156,10 +179,7 @@ def download_document(conn, client: PoliteClient, doc_id: int) -> str:
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / f"{row['id']}_{row['file_url'].rsplit('/', 1)[-1].lower()}"
     tmp = path.with_suffix(".part")
-    r = client.get(row["file_url"], stream=True)
-    with open(tmp, "wb") as f:
-        for chunk in r.iter_content(1 << 16):
-            f.write(chunk)
+    _download_with_resume(client, row["file_url"], tmp)
     tmp.replace(path)
     # Re-downloading (e.g. on a fresh GitHub runner) must not undo 'extracted' or 'skipped'.
     conn.execute("UPDATE documents SET local_path=?, status=CASE WHEN status='discovered' "
