@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-04T17:47:06+00:00",
+ "found": 960,
+ "full_at": "",
+ "id": "stock_broking",
+ "papers": [
+  "W7139043397",
+  "W4312906204",
+  "W4293167251",
+  "W2065484351",
+  "W2269588657",
+  "W4391731380",
+  "W2894173457",
+  "W1871853226",
+  "W7138928014",
+  "W4411379658",
+  "W2346816315",
+  "W4226218739",
+  "W7153215316",
+  "W4404888036"
+ ],
+ "query": "(\"stock market participation\" OR \"retail investor\" OR \"online trading\" OR \"stock broking\" OR \"trading app\" OR \"equity investment\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W1871853226": 0.93,
+  "W2065484351": 0.97,
+  "W2269588657": 0.96,
+  "W2346816315": 0.9,
+  "W2894173457": 0.94,
+  "W4226218739": 0.89,
+  "W4293167251": 0.98,
+  "W4312906204": 0.99,
+  "W4391731380": 0.95,
+  "W4404888036": 0.87,
+  "W4411379658": 0.91,
+  "W7138928014": 0.92,
+  "W7139043397": 1.0,
+  "W7153215316": 0.88
+ },
+ "years": {}
+}

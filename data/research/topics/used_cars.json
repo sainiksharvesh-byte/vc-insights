@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:49:49+00:00",
+ "found": 100,
+ "full_at": "",
+ "id": "used_cars",
+ "papers": [
+  "W4310810699",
+  "W3125812960",
+  "W7204248974",
+  "W3197278633",
+  "W4402797857",
+  "W7161787643",
+  "W1963555044",
+  "W2188818673",
+  "W2992719861",
+  "W2292048866",
+  "W7220873931",
+  "W7220005916",
+  "W2492281219",
+  "W7134159385",
+  "W7160318456"
+ ],
+ "query": "(\"used car\" OR \"pre-owned car\" OR \"car purchase\" OR \"automobile purchase\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1963555044": 0.94,
+  "W2188818673": 0.93,
+  "W2292048866": 0.91,
+  "W2492281219": 0.88,
+  "W2992719861": 0.92,
+  "W3125812960": 0.99,
+  "W3197278633": 0.97,
+  "W4310810699": 1.0,
+  "W4402797857": 0.96,
+  "W7134159385": 0.87,
+  "W7160318456": 0.86,
+  "W7161787643": 0.95,
+  "W7204248974": 0.98,
+  "W7220005916": 0.89,
+  "W7220873931": 0.9
+ },
+ "years": {}
+}

@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:43+00:00",
+ "found": 61,
+ "full_at": "",
+ "id": "innerwear",
+ "papers": [
+  "W4313551489",
+  "W827057530",
+  "W3010484058",
+  "W3166471067",
+  "W2953819853",
+  "W7217723589",
+  "W2760770031",
+  "W7134120876",
+  "W4416281586",
+  "W7216051348",
+  "W4402304928",
+  "W2882454910",
+  "W3155037991",
+  "W3122090126",
+  "W7153574575"
+ ],
+ "query": "(innerwear OR lingerie OR athleisure OR sportswear OR activewear) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2760770031": 0.94,
+  "W2882454910": 0.89,
+  "W2953819853": 0.96,
+  "W3010484058": 0.98,
+  "W3122090126": 0.87,
+  "W3155037991": 0.88,
+  "W3166471067": 0.97,
+  "W4313551489": 1.0,
+  "W4402304928": 0.9,
+  "W4416281586": 0.92,
+  "W7134120876": 0.93,
+  "W7153574575": 0.86,
+  "W7216051348": 0.91,
+  "W7217723589": 0.95,
+  "W827057530": 0.99
+ },
+ "years": {}
+}

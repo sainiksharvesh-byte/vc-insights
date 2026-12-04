@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:44+00:00",
+ "found": 3011,
+ "full_at": "",
+ "id": "smartphones",
+ "papers": [
+  "W2944480230",
+  "W4318678643",
+  "W2292137111",
+  "W3000335778",
+  "W3080429671",
+  "W4223428097",
+  "W4317649643",
+  "W2529240958",
+  "W4391351923",
+  "W2172414966",
+  "W2479205014",
+  "W2219785544",
+  "W2992414217",
+  "W2468931604",
+  "W4290785536"
+ ],
+ "query": "(smartphone OR smartphones OR \"mobile phone\" OR \"mobile handset\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2172414966": 0.91,
+  "W2219785544": 0.89,
+  "W2292137111": 0.98,
+  "W2468931604": 0.87,
+  "W2479205014": 0.9,
+  "W2529240958": 0.93,
+  "W2944480230": 1.0,
+  "W2992414217": 0.88,
+  "W3000335778": 0.97,
+  "W3080429671": 0.96,
+  "W4223428097": 0.95,
+  "W4290785536": 0.86,
+  "W4317649643": 0.94,
+  "W4318678643": 0.99,
+  "W4391351923": 0.92
+ },
+ "years": {}
+}

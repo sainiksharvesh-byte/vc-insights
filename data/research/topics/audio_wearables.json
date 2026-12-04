@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-04T17:48:47+00:00",
+ "found": 894,
+ "full_at": "",
+ "id": "audio_wearables",
+ "papers": [
+  "W4200335885",
+  "W4200012865",
+  "W7203660797",
+  "W4310177882",
+  "W4205845984",
+  "W4323356046",
+  "W4311343214",
+  "W4415829942",
+  "W7220209281",
+  "W7204132882",
+  "W3084078206",
+  "W7240551168"
+ ],
+ "query": "(earphones OR headphones OR earbuds OR smartwatch OR \"wearable device\" OR wearables) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3084078206": 0.9,
+  "W4200012865": 0.99,
+  "W4200335885": 1.0,
+  "W4205845984": 0.96,
+  "W4310177882": 0.97,
+  "W4311343214": 0.94,
+  "W4323356046": 0.95,
+  "W4415829942": 0.93,
+  "W7203660797": 0.98,
+  "W7204132882": 0.91,
+  "W7220209281": 0.92,
+  "W7240551168": 0.89
+ },
+ "years": {}
+}

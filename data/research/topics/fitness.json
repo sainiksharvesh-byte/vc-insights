@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:31+00:00",
+ "found": 1697,
+ "full_at": "",
+ "id": "fitness",
+ "papers": [
+  "W2950684106",
+  "W2132307137",
+  "W4295238720",
+  "W4200012865",
+  "W4400660383",
+  "W3168007808",
+  "W4250672902",
+  "W4391676779",
+  "W2253994086",
+  "W7167348225",
+  "W4400849159",
+  "W4396696792",
+  "W4214849708",
+  "W4414114018",
+  "W7170360374"
+ ],
+ "query": "(fitness OR gym OR \"fitness app\" OR \"wearable fitness\" OR yoga) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2132307137": 0.99,
+  "W2253994086": 0.92,
+  "W2950684106": 1.0,
+  "W3168007808": 0.95,
+  "W4200012865": 0.97,
+  "W4214849708": 0.88,
+  "W4250672902": 0.94,
+  "W4295238720": 0.98,
+  "W4391676779": 0.93,
+  "W4396696792": 0.89,
+  "W4400660383": 0.96,
+  "W4400849159": 0.9,
+  "W4414114018": 0.87,
+  "W7167348225": 0.91,
+  "W7170360374": 0.86
+ },
+ "years": {}
+}

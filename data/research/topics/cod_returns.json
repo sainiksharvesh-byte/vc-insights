@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-04T17:49:17+00:00",
+ "found": 196,
+ "full_at": "",
+ "id": "cod_returns",
+ "papers": [
+  "W4413862656",
+  "W4406958374",
+  "W4409145024",
+  "W4408041924",
+  "W7171405397",
+  "W7226028584",
+  "W2536877654",
+  "W2913124262",
+  "W4283445622",
+  "W4404234385",
+  "W4293557103",
+  "W7125119588",
+  "W3014779945",
+  "W7213866576"
+ ],
+ "query": "(\"cash on delivery\" OR \"product returns\" OR \"return policy\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2536877654": 0.94,
+  "W2913124262": 0.93,
+  "W3014779945": 0.88,
+  "W4283445622": 0.92,
+  "W4293557103": 0.9,
+  "W4404234385": 0.91,
+  "W4406958374": 0.99,
+  "W4408041924": 0.97,
+  "W4409145024": 0.98,
+  "W4413862656": 1.0,
+  "W7125119588": 0.89,
+  "W7171405397": 0.96,
+  "W7213866576": 0.87,
+  "W7226028584": 0.95
+ },
+ "years": {}
+}

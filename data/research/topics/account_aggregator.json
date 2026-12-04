@@ -1,0 +1,32 @@
+{
+ "fetched_at": "2026-12-04T17:47:17+00:00",
+ "found": 98,
+ "full_at": "",
+ "id": "account_aggregator",
+ "papers": [
+  "W2947646419",
+  "W7152642741",
+  "W7151009048",
+  "W4283461963",
+  "W4402380240",
+  "W4400995420",
+  "W7223214943",
+  "W4220863750",
+  "W7160700124",
+  "W7208744176"
+ ],
+ "query": "(\"account aggregator\" OR \"open banking\" OR \"open finance\" OR \"data sharing consent\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2947646419": 1.0,
+  "W4220863750": 0.93,
+  "W4283461963": 0.97,
+  "W4400995420": 0.95,
+  "W4402380240": 0.96,
+  "W7151009048": 0.98,
+  "W7152642741": 0.99,
+  "W7160700124": 0.92,
+  "W7208744176": 0.91,
+  "W7223214943": 0.94
+ },
+ "years": {}
+}

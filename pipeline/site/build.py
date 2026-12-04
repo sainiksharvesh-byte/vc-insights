@@ -180,16 +180,12 @@ class Data:
         # research database
         self.products = load_products()
         self.theories = load_theories()
-        self.papers, self.paper_links, self.searches = {}, defaultdict(list), {}
-        if c.execute("SELECT 1 FROM sqlite_master WHERE name='papers'").fetchone():
-            for r in c.execute("SELECT * FROM papers"):
-                p = dict(r)
-                for k in ("authors", "findings", "theories"):
-                    p[k] = json.loads(p[k]) if p[k] else []
-                self.papers[p["id"]] = p
-            for r in c.execute("SELECT product_id, paper_id FROM paper_products ORDER BY product_id, rank"):
-                self.paper_links[r[0]].append(r[1])
-            self.searches = {r["product_id"]: dict(r) for r in c.execute("SELECT * FROM paper_searches")}
+        from .. import filestore
+        self.topic_files = filestore.load_topics()
+        self.papers = filestore.load_papers()
+        self.articles = filestore.load_articles()
+        self.names = filestore.load_names()
+        self.paper_links = {t: f.get("papers", []) for t, f in self.topic_files.items()}
 
     def doc_facts(self, doc_id, stype=None, trusted=True):
         return [f for f in self.facts if f["document_id"] == doc_id and f["method"].startswith("llm:")
@@ -206,9 +202,9 @@ class Data:
 
 # ----------------------------------------------------------------- page shell
 
-NAV = [("index.html", "Overview"), ("explore.html", "Explore"), ("industries.html", "Industries"),
-       ("theories.html", "Theories"), ("companies.html", "Companies"), ("insights.html", "Filing insights"),
-       ("pipeline.html", "IPO pipeline"), ("method.html", "Method")]
+NAV = [("index.html", "Overview"), ("explore.html", "Explore"), ("deals.html", "Deals"),
+       ("industries.html", "Industries"), ("theories.html", "Theories"), ("companies.html", "Companies"),
+       ("insights.html", "Filing insights"), ("pipeline.html", "IPO pipeline"), ("method.html", "Method")]
 
 
 def page(title: str, body: str, root: str = "", active: str = "", updated: str = "") -> str:
@@ -412,22 +408,22 @@ def company_page(data: Data, d, updated) -> str:
 
 def industry_page(data: Data, ind_id, ind, docs, updated) -> str:
     ids = {d["id"] for d in docs}
-    prods = [pid for pid, p in data.products.items() if p["industry"] == ind_id]
-    n_papers = len({x for pid in prods for x in data.paper_links.get(pid, [])})
+    prods = [pid for pid, p in data.products.items() if p["industry"] == ind_id and p["kind"] == "category"]
+    n_papers = len({x for pid, p in data.products.items() if p["industry"] == ind_id
+                    for x in data.paper_links.get(pid, [])})
     parts = [f'<p class="crumb"><a href="../explore.html">Explore</a> / <a href="../industries.html">Industries</a></p>'
              f'<h1>{E(ind["name"])}</h1>',
              f'<p class="lede">{E(SECTOR_NAMES.get(ind["sector"], ind["sector"]))} · {len(prods)} products · '
              f'{n_papers} research papers · {len(docs)} compan{"y" if len(docs) == 1 else "ies"} with filings analysed</p>']
     if prods:
         pc = []
-        for pid in prods:
-            ps = [data.papers[i] for i in data.paper_links.get(pid, []) if i in data.papers]
-            th = Counter(t for p in ps for t in p["theories"]).most_common(3)
-            pc.append(f'<a class="card" href="../product/{pid}.html"><div class="ct">{E(data.products[pid]["name"])}</div>'
-                      f'<div class="cs">{len(ps)} research papers</div>'
-                      f'<p>{E(", ".join(data.theories[t]["name"] for t, _ in th))}</p></a>')
-        parts.append(f'<section><h2>Products</h2><p class="muted">Open a product for its research papers, '
-                     f'the theories behind its consumers, and filing data.</p><div class="cards">{"".join(pc)}</div></section>')
+        for cid in prods:
+            c = data.products[cid]
+            links = ", ".join(f'<a href="../product/{p}.html">{E(data.products[p]["name"])}</a>' for p in c["products"])
+            pc.append(f'<div class="card"><a class="ct" href="../product/{cid}.html">{E(c["name"])}</a>'
+                      f'<p>{links}</p></div>')
+        parts.append(f'<section><h2>Categories and products</h2><p class="muted">Open one for what is happening, players, '
+                     f'new entrants, deals, buying drivers, trends and research.</p><div class="cards wide">{"".join(pc)}</div></section>')
     if docs:
         cards = "".join(company_card(data, d, "../") for d in docs)
         parts.append(f'<section><h2>Companies</h2><div class="cards">{cards}</div></section>')
@@ -481,19 +477,29 @@ def home(data: Data, updated) -> str:
     trusted = [f for f in data.facts if f["method"].startswith("llm:") and f["trusted"]]
     covered = {d["industry"] for d in data.extracted if d["industry"]}
     n_theories = len({t for p in data.papers.values() for t in p["theories"]})
+    from .research import DEAL_EVENTS, YEAR_AGO, news_list
+    from ..collectors.news import event_type
+    n_prod = sum(1 for p in data.products.values() if p["kind"] == "product")
     parts = ['<h1>India consumer &amp; fintech, from the source</h1>',
-             '<p class="lede">A research database for investors. Pick an industry and a product to see the research on '
-             'how Indian consumers buy it, the theories that explain them, and the numbers from IPO filings: market '
-             'size, unit economics and competitors, each checked against the page it came from.</p>',
-             '<p><a class="cta" href="explore.html">Explore the research database →</a></p>',
-             tiles([(f"{len(data.papers):,}", "research papers", ""),
-                    (str(len(data.products)), "products in " + str(len({p['industry'] for p in data.products.values()})) + " industries", ""),
+             '<p class="lede">A research database for investors. Search any product to see what is happening, leading '
+             'players and new entrants, deals, what drives buying, trends, market size, alternatives and every research '
+             'paper on its Indian consumers. Updated daily; every item links to its source.</p>',
+             '<p><a class="cta" href="explore.html">Search the database →</a></p>',
+             tiles([(f"{n_prod}", f"products in {len({p['industry'] for p in data.products.values()})} industries", ""),
+                    (f"{len(data.papers):,}", "research papers and theses", ""),
+                    (f"{len(data.articles):,}", "news headlines", ""),
                     (str(n_theories), "consumer-behaviour theories", ""),
                     (str(len(data.docs)), "IPO filings tracked", ""),
-                    (f"{len(trusted):,}", "verified numbers from filings", ""),
-                    (str(len(data.claims)), "insights from filings", "")])]
+                    (f"{len(trusted):,}", "verified numbers from filings", "")])]
+    recent = sorted((a for a in data.articles.values() if a["published"] >= YEAR_AGO
+                     and event_type(a["title"]) in DEAL_EVENTS), key=lambda a: a["published"], reverse=True)[:12]
+    for a in recent:
+        a["event"] = event_type(a["title"])
+    if recent:
+        parts.append(f'<section><h2>Latest deals</h2>{news_list(recent, data)}'
+                     f'<p><a href="deals.html">All deals and launches →</a></p></section>')
     cards = "".join(company_card(data, d) for d in data.extracted)
-    parts.append(f'<section><h2>Companies analysed</h2><div class="cards">{cards}</div></section>')
+    parts.append(f'<section><h2>Companies analysed from IPO filings</h2><div class="cards">{cards}</div></section>')
 
     cagr = [f for f in data.facts if f["metric"] == "market_cagr" and f["period_type"] == "range" and f["trusted"]
             and f["entity"].lower().startswith(("india", "indian")) and period_key(f["period"]) >= 2027]
@@ -556,7 +562,7 @@ def industries_page(data: Data, by_ind, updated) -> str:
     for iid in industry_ids(data, by_ind):
         ind = data.industries[iid]
         docs = by_ind.get(iid, [])
-        prods = [p for p in data.products.values() if p["industry"] == iid]
+        prods = [p for p in data.products.values() if p["industry"] == iid and p["kind"] == "category"]
         n_papers = len({x for pid, p in data.products.items() if p["industry"] == iid
                         for x in data.paper_links.get(pid, [])})
         n_claims = sum(1 for c in data.claims if c["document_id"] in {d["id"] for d in docs})
@@ -610,6 +616,18 @@ def pipeline_page(data: Data, updated) -> str:
                 "", "pipeline.html", updated)
 
 
+def health_table() -> str:
+    from ..health import report
+    try:
+        r = report()
+    except Exception as e:          # the site must still build
+        return f"<p>Health check failed to run: {E(str(e))}</p>"
+    rows = "".join(f'<tr><td class="{"ok" if c["ok"] else "gap"}">{"OK" if c["ok"] else "Check"}</td>'
+                   f'<td>{E(c["check"])}</td><td>{E(c["detail"])}</td></tr>' for c in r["checks"])
+    return (f'<p>Checked {E(r["at"][:16].replace("T", " "))} UTC, after the daily collection.</p>'
+            f'<table class="plain"><thead><tr><th></th><th>Check</th><th>Result</th></tr></thead><tbody>{rows}</tbody></table>')
+
+
 def method_page(updated) -> str:
     return page("Method", """<h1>How this works</h1>
 <p class="lede">A free research engine. It reads public documents every day and keeps only what it can check.</p>
@@ -624,7 +642,20 @@ OpenAlex (a free, open index of over 250 million scholarly works) for studies of
 A paper is kept only if the product is named in its title (or twice in its abstract), India is named, and it is about
 consumers, customers or adoption. Key findings are sentences copied unchanged from the abstract; nothing is
 rewritten by AI. A paper is tagged with a theory when its abstract names the theory or its core concepts. Searches are
-refreshed monthly, so new papers appear on their own.</p></section>
+refreshed monthly, so new papers appear on their own. Without an OpenAlex API key the free daily budget covers about
+30 products a day, so the first pass over every product takes a couple of weeks.</p></section>
+<section><h2>News, players and new entrants</h2><p>Every day, for every product, it searches Google News (India
+edition) twice: once with business words (funding, launch, acquisition, revenue) and once with consumer words (trend,
+demand, survey). Only the headline, source, date and link are kept, and only when the headline names the product.
+Each headline gets a type (funding, acquisition, IPO, launch, results, regulation, marketing, market, buyer guide)
+from fixed word rules. A free AI model on GitHub reads business headlines and lists the companies and brands in them;
+a name is kept only if it is printed in the headline. <b>Leading players</b> are ranked by how many business headlines
+named them in the last 12 months: this is share of attention in the news, <b>not market share</b>. <b>New
+entrants</b> are brands the headline describes as new (a launch, a debut, a first funding round).
+<b>What drives buying</b> counts how many research papers' findings mention each driver (price, ingredients, trust,
+reviews and so on), with the sentences as evidence. Google returns about 100 headlines per search, so the history
+gets deeper every day the collector runs.</p></section>
+<section><h2>Is it running?</h2>""" + health_table() + """</section>
 <section><h2>3. Check</h2><ul>
 <li><b>Numbers</b> must be printed on the page they came from, or they are thrown out.</li>
 <li><b>Labels and units</b> must fit: a margin must be a percentage, a count is not money. If not, the number is kept under the label the filing prints.</li>

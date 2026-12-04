@@ -1,0 +1,38 @@
+{
+ "fetched_at": "2026-12-04T17:47:35+00:00",
+ "found": 252,
+ "full_at": "",
+ "id": "fragrance",
+ "papers": [
+  "W2220362368",
+  "W2782815041",
+  "W3183651651",
+  "W7217615922",
+  "W4211160513",
+  "W3007186053",
+  "W7217315359",
+  "W7126658672",
+  "W7169580949",
+  "W7208772757",
+  "W4383033743",
+  "W2272881559",
+  "W7230040067"
+ ],
+ "query": "(perfume OR fragrance OR deodorant) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2220362368": 1.0,
+  "W2272881559": 0.89,
+  "W2782815041": 0.99,
+  "W3007186053": 0.95,
+  "W3183651651": 0.98,
+  "W4211160513": 0.96,
+  "W4383033743": 0.9,
+  "W7126658672": 0.93,
+  "W7169580949": 0.92,
+  "W7208772757": 0.91,
+  "W7217315359": 0.94,
+  "W7217615922": 0.97,
+  "W7230040067": 0.88
+ },
+ "years": {}
+}

@@ -1,0 +1,38 @@
+{
+ "fetched_at": "2026-12-04T17:47:56+00:00",
+ "found": 173,
+ "full_at": "",
+ "id": "eyewear",
+ "papers": [
+  "W4406373772",
+  "W2924928721",
+  "W3172350773",
+  "W7118843859",
+  "W4282920019",
+  "W7203701779",
+  "W7154836704",
+  "W2591428531",
+  "W4379034465",
+  "W7135217443",
+  "W2471966221",
+  "W7212387553",
+  "W3183047617"
+ ],
+ "query": "(eyewear OR spectacles OR eyeglasses OR sunglasses OR \"contact lenses\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2471966221": 0.9,
+  "W2591428531": 0.93,
+  "W2924928721": 0.99,
+  "W3172350773": 0.98,
+  "W3183047617": 0.88,
+  "W4282920019": 0.96,
+  "W4379034465": 0.92,
+  "W4406373772": 1.0,
+  "W7118843859": 0.97,
+  "W7135217443": 0.91,
+  "W7154836704": 0.94,
+  "W7203701779": 0.95,
+  "W7212387553": 0.89
+ },
+ "years": {}
+}

@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:14+00:00",
+ "found": 3619,
+ "full_at": "",
+ "id": "financial_inclusion",
+ "papers": [
+  "W2912587694",
+  "W7216921573",
+  "W2528859315",
+  "W2909778652",
+  "W7204999963",
+  "W4412913864",
+  "W4289274819",
+  "W4405788842",
+  "W7124589516",
+  "W2887771266",
+  "W4390825401",
+  "W7220229298",
+  "W4406695348",
+  "W4413806248",
+  "W7216615622"
+ ],
+ "query": "(\"financial inclusion\" OR \"small finance bank\" OR \"Jan Dhan\" OR unbanked OR \"payments bank\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2528859315": 0.98,
+  "W2887771266": 0.91,
+  "W2909778652": 0.97,
+  "W2912587694": 1.0,
+  "W4289274819": 0.94,
+  "W4390825401": 0.9,
+  "W4405788842": 0.93,
+  "W4406695348": 0.88,
+  "W4412913864": 0.95,
+  "W4413806248": 0.87,
+  "W7124589516": 0.92,
+  "W7204999963": 0.96,
+  "W7216615622": 0.86,
+  "W7216921573": 0.99,
+  "W7220229298": 0.89
+ },
+ "years": {}
+}

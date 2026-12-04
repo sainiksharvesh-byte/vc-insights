@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:46:42+00:00",
+ "found": 329,
+ "full_at": "",
+ "id": "personal_loans",
+ "papers": [
+  "W4415091644",
+  "W4224272950",
+  "W4409238112",
+  "W7163924451",
+  "W3012557595",
+  "W4403134219",
+  "W4408382838",
+  "W4375827517",
+  "W4402969776",
+  "W7223448351",
+  "W4362570589",
+  "W7237362172",
+  "W7217423335",
+  "W7214728254",
+  "W4206260069"
+ ],
+ "query": "(\"digital lending\" OR \"personal loan\" OR \"instant loan\" OR \"loan app\" OR \"fintech lending\" OR \"peer-to-peer lending\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W3012557595": 0.96,
+  "W4206260069": 0.86,
+  "W4224272950": 0.99,
+  "W4362570589": 0.9,
+  "W4375827517": 0.93,
+  "W4402969776": 0.92,
+  "W4403134219": 0.95,
+  "W4408382838": 0.94,
+  "W4409238112": 0.98,
+  "W4415091644": 1.0,
+  "W7163924451": 0.97,
+  "W7214728254": 0.87,
+  "W7217423335": 0.88,
+  "W7223448351": 0.91,
+  "W7237362172": 0.89
+ },
+ "years": {}
+}

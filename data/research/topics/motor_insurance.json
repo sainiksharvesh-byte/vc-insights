@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:01+00:00",
+ "found": 176,
+ "full_at": "",
+ "id": "motor_insurance",
+ "papers": [
+  "W4389627010",
+  "W7217895426",
+  "W4221020288",
+  "W7237203048",
+  "W4405561177",
+  "W4414570500",
+  "W4406696371",
+  "W7117703726",
+  "W4410206651",
+  "W2724226583",
+  "W3119654972",
+  "W2259844356",
+  "W4410029526",
+  "W2333866688",
+  "W7217246290"
+ ],
+ "query": "(\"motor insurance\" OR \"general insurance\" OR \"car insurance\" OR insurtech) AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2259844356": 0.89,
+  "W2333866688": 0.87,
+  "W2724226583": 0.91,
+  "W3119654972": 0.9,
+  "W4221020288": 0.98,
+  "W4389627010": 1.0,
+  "W4405561177": 0.96,
+  "W4406696371": 0.94,
+  "W4410029526": 0.88,
+  "W4410206651": 0.92,
+  "W4414570500": 0.95,
+  "W7117703726": 0.93,
+  "W7217246290": 0.86,
+  "W7217895426": 0.99,
+  "W7237203048": 0.97
+ },
+ "years": {}
+}

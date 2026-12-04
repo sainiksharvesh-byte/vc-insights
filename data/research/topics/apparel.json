@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:38+00:00",
+ "found": 3404,
+ "full_at": "",
+ "id": "apparel",
+ "papers": [
+  "W2899076995",
+  "W3165116074",
+  "W2113153989",
+  "W3038985363",
+  "W2149590212",
+  "W3101350535",
+  "W2886058848",
+  "W2955521910",
+  "W4379931631",
+  "W3092847511",
+  "W3216292052",
+  "W3202966086",
+  "W4396227966",
+  "W2913803567",
+  "W4387852206"
+ ],
+ "query": "(apparel OR clothing OR \"fast fashion\" OR garments OR fashion) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2113153989": 0.98,
+  "W2149590212": 0.96,
+  "W2886058848": 0.94,
+  "W2899076995": 1.0,
+  "W2913803567": 0.87,
+  "W2955521910": 0.93,
+  "W3038985363": 0.97,
+  "W3092847511": 0.91,
+  "W3101350535": 0.95,
+  "W3165116074": 0.99,
+  "W3202966086": 0.89,
+  "W3216292052": 0.9,
+  "W4379931631": 0.92,
+  "W4387852206": 0.86,
+  "W4396227966": 0.88
+ },
+ "years": {}
+}

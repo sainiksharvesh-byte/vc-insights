@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:22+00:00",
+ "found": 307,
+ "full_at": "",
+ "id": "skincare",
+ "papers": [
+  "W4408138004",
+  "W2745862067",
+  "W2562438404",
+  "W7154308106",
+  "W4281476052",
+  "W2977610412",
+  "W7163879874",
+  "W3183651651",
+  "W7219591318",
+  "W2112135733",
+  "W7172339508",
+  "W7134938836",
+  "W7233574970",
+  "W4386254969",
+  "W4414584375"
+ ],
+ "query": "(skincare OR \"skin care\" OR sunscreen OR \"face wash\" OR moisturiser OR moisturizer) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2112135733": 0.91,
+  "W2562438404": 0.98,
+  "W2745862067": 0.99,
+  "W2977610412": 0.95,
+  "W3183651651": 0.93,
+  "W4281476052": 0.96,
+  "W4386254969": 0.87,
+  "W4408138004": 1.0,
+  "W4414584375": 0.86,
+  "W7134938836": 0.89,
+  "W7154308106": 0.97,
+  "W7163879874": 0.94,
+  "W7172339508": 0.9,
+  "W7219591318": 0.92,
+  "W7233574970": 0.88
+ },
+ "years": {}
+}

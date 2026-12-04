@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:40+00:00",
+ "found": 422,
+ "full_at": "",
+ "id": "ethnic_wear",
+ "papers": [
+  "W3101350535",
+  "W4411745566",
+  "W3034815232",
+  "W3127187035",
+  "W7234071585",
+  "W7217021166",
+  "W2321133043",
+  "W2193557337",
+  "W3131302280",
+  "W4385785912",
+  "W4213367183",
+  "W2528281773",
+  "W7144116830",
+  "W2189494381",
+  "W7160164515"
+ ],
+ "query": "(\"ethnic wear\" OR saree OR sari OR kurta OR handloom OR \"traditional clothing\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2189494381": 0.87,
+  "W2193557337": 0.93,
+  "W2321133043": 0.94,
+  "W2528281773": 0.89,
+  "W3034815232": 0.98,
+  "W3101350535": 1.0,
+  "W3127187035": 0.97,
+  "W3131302280": 0.92,
+  "W4213367183": 0.9,
+  "W4385785912": 0.91,
+  "W4411745566": 0.99,
+  "W7144116830": 0.88,
+  "W7160164515": 0.86,
+  "W7217021166": 0.95,
+  "W7234071585": 0.96
+ },
+ "years": {}
+}

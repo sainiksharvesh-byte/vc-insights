@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:46:31+00:00",
+ "found": 1135,
+ "full_at": "",
+ "id": "digital_wallets",
+ "papers": [
+  "W2951385604",
+  "W2788752838",
+  "W2915317903",
+  "W4226146056",
+  "W3210042248",
+  "W4405367178",
+  "W3165655024",
+  "W3198888163",
+  "W4293257687",
+  "W2518064995",
+  "W3174262665",
+  "W3157438725",
+  "W4399291352",
+  "W2809983878",
+  "W4224297751"
+ ],
+ "query": "(\"digital wallet\" OR \"e-wallet\" OR \"mobile wallet\" OR Paytm OR PhonePe OR \"Google Pay\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2518064995": 0.91,
+  "W2788752838": 0.99,
+  "W2809983878": 0.87,
+  "W2915317903": 0.98,
+  "W2951385604": 1.0,
+  "W3157438725": 0.89,
+  "W3165655024": 0.94,
+  "W3174262665": 0.9,
+  "W3198888163": 0.93,
+  "W3210042248": 0.96,
+  "W4224297751": 0.86,
+  "W4226146056": 0.97,
+  "W4293257687": 0.92,
+  "W4399291352": 0.88,
+  "W4405367178": 0.95
+ },
+ "years": {}
+}

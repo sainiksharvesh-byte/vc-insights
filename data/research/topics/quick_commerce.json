@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:49:11+00:00",
+ "found": 409,
+ "full_at": "",
+ "id": "quick_commerce",
+ "papers": [
+  "W4407682947",
+  "W4402192958",
+  "W7204990427",
+  "W7161390225",
+  "W7165841186",
+  "W4410939156",
+  "W7223109264",
+  "W7204145432",
+  "W4411114102",
+  "W4399979129",
+  "W7228050420",
+  "W4411127317",
+  "W7217217722",
+  "W4409294704",
+  "W7220714803"
+ ],
+ "query": "(\"quick commerce\" OR \"q-commerce\" OR \"online grocery\" OR \"instant delivery\" OR \"grocery delivery\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4399979129": 0.91,
+  "W4402192958": 0.99,
+  "W4407682947": 1.0,
+  "W4409294704": 0.87,
+  "W4410939156": 0.95,
+  "W4411114102": 0.92,
+  "W4411127317": 0.89,
+  "W7161390225": 0.97,
+  "W7165841186": 0.96,
+  "W7204145432": 0.93,
+  "W7204990427": 0.98,
+  "W7217217722": 0.88,
+  "W7220714803": 0.86,
+  "W7223109264": 0.94,
+  "W7228050420": 0.9
+ },
+ "years": {}
+}

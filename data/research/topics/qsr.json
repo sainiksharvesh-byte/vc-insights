@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:49:03+00:00",
+ "found": 574,
+ "full_at": "",
+ "id": "qsr",
+ "papers": [
+  "W2182099641",
+  "W2771304032",
+  "W4296182618",
+  "W2036126846",
+  "W7241957545",
+  "W2024414001",
+  "W7134886198",
+  "W2772834872",
+  "W2412075083",
+  "W7117141150",
+  "W4400284830",
+  "W3126843330",
+  "W7134185355",
+  "W2143746484",
+  "W7203949183"
+ ],
+ "query": "(\"quick service restaurant\" OR \"fast food\" OR QSR OR pizza OR burger) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2024414001": 0.95,
+  "W2036126846": 0.97,
+  "W2143746484": 0.87,
+  "W2182099641": 1.0,
+  "W2412075083": 0.92,
+  "W2771304032": 0.99,
+  "W2772834872": 0.93,
+  "W3126843330": 0.89,
+  "W4296182618": 0.98,
+  "W4400284830": 0.9,
+  "W7117141150": 0.91,
+  "W7134185355": 0.88,
+  "W7134886198": 0.94,
+  "W7203949183": 0.86,
+  "W7241957545": 0.96
+ },
+ "years": {}
+}

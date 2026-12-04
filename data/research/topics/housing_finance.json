@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:46:53+00:00",
+ "found": 171,
+ "full_at": "",
+ "id": "housing_finance",
+ "papers": [
+  "W7169675564",
+  "W1548981838",
+  "W7220500955",
+  "W3208291163",
+  "W2291826671",
+  "W2968223915",
+  "W2905240579",
+  "W2334078743",
+  "W4388947199",
+  "W3202400003",
+  "W3189863172",
+  "W2919709024",
+  "W4386094980",
+  "W3199846230",
+  "W86369101"
+ ],
+ "query": "(\"housing finance\" OR \"home loan\" OR \"vehicle finance\" OR \"auto loan\" OR \"two-wheeler loan\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W1548981838": 0.99,
+  "W2291826671": 0.96,
+  "W2334078743": 0.93,
+  "W2905240579": 0.94,
+  "W2919709024": 0.89,
+  "W2968223915": 0.95,
+  "W3189863172": 0.9,
+  "W3199846230": 0.87,
+  "W3202400003": 0.91,
+  "W3208291163": 0.97,
+  "W4386094980": 0.88,
+  "W4388947199": 0.92,
+  "W7169675564": 1.0,
+  "W7220500955": 0.98,
+  "W86369101": 0.86
+ },
+ "years": {}
+}

@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:46:47+00:00",
+ "found": 969,
+ "full_at": "",
+ "id": "microfinance",
+ "papers": [
+  "W2147534591",
+  "W2109841412",
+  "W2218430854",
+  "W1547169259",
+  "W2780614075",
+  "W3007821239",
+  "W4403620555",
+  "W2927488387",
+  "W4366778540",
+  "W2590862525",
+  "W2914855832",
+  "W4388431564",
+  "W2248505168",
+  "W7220081878",
+  "W4399918029"
+ ],
+ "query": "(microfinance OR microcredit OR \"self-help group\" OR \"joint liability group\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W1547169259": 0.97,
+  "W2109841412": 0.99,
+  "W2147534591": 1.0,
+  "W2218430854": 0.98,
+  "W2248505168": 0.88,
+  "W2590862525": 0.91,
+  "W2780614075": 0.96,
+  "W2914855832": 0.9,
+  "W2927488387": 0.93,
+  "W3007821239": 0.95,
+  "W4366778540": 0.92,
+  "W4388431564": 0.89,
+  "W4399918029": 0.86,
+  "W4403620555": 0.94,
+  "W7220081878": 0.87
+ },
+ "years": {}
+}

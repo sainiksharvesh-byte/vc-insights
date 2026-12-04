@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -137,23 +138,6 @@ def merge(target_path: str | Path, source_path: str | Path) -> dict:
                       [c[k] for k in ccols])
             stats["claims"] += 1
 
-    # Research papers: per product, the copy with the newer search wins that product's papers.
-    if t.execute("SELECT 1 FROM src.sqlite_master WHERE name='paper_searches'").fetchone():
-        pcols = _cols(t, "papers")
-        for s in t.execute("SELECT * FROM src.paper_searches").fetchall():
-            cur = t.execute("SELECT fetched_at FROM paper_searches WHERE product_id=?", (s["product_id"],)).fetchone()
-            if cur and cur[0] >= s["fetched_at"]:
-                continue
-            t.execute("DELETE FROM paper_products WHERE product_id=?", (s["product_id"],))
-            t.execute(f"INSERT OR REPLACE INTO papers ({', '.join(pcols)}) SELECT {', '.join(pcols)} FROM src.papers "
-                      "WHERE id IN (SELECT paper_id FROM src.paper_products WHERE product_id=?)", (s["product_id"],))
-            t.execute("INSERT INTO paper_products (paper_id, product_id, rank) SELECT paper_id, product_id, rank "
-                      "FROM src.paper_products WHERE product_id=?", (s["product_id"],))
-            t.execute("INSERT OR REPLACE INTO paper_searches (product_id, query, found, kept, fetched_at) "
-                      "VALUES (?, ?, ?, ?, ?)", tuple(s[k] for k in ("product_id", "query", "found", "kept", "fetched_at")))
-            stats["paper_products"] = stats.get("paper_products", 0) + 1
-        t.execute("DELETE FROM papers WHERE id NOT IN (SELECT paper_id FROM paper_products)")
-
     for r in t.execute("SELECT source_id, started_at, finished_at, ok, summary FROM src.runs").fetchall():
         if not t.execute("SELECT 1 FROM runs WHERE source_id=? AND started_at=?",
                          (r["source_id"], r["started_at"])).fetchone():
@@ -171,6 +155,10 @@ def scrub(path: str | Path) -> None:
     c = sqlite3.connect(path)
     c.execute("UPDATE documents SET local_path=NULL, status=CASE WHEN status='downloaded' "
               "THEN 'discovered' ELSE status END WHERE local_path IS NOT NULL")
+    # Error messages in the run log can carry a home-folder path (C:\Users\<name>\..., /home/<name>/...).
+    home = re.compile(r"(?:[A-Za-z]:)?(?:\\+|/)(?:Users|home)(?:\\+|/)[^\\/'\"\s]+")
+    c.create_function("unhome", 1, lambda s: home.sub("~", s) if isinstance(s, str) else s)
+    c.execute("UPDATE runs SET summary=unhome(summary) WHERE summary LIKE '%Users%' OR summary LIKE '%home%'")
     c.commit()
     c.execute("VACUUM")
     c.close()
@@ -180,21 +168,30 @@ def _git(*args: str) -> subprocess.CompletedProcess:
     return subprocess.run(["git", *args], check=False, capture_output=True, text=True)
 
 
-def save(message: str, parts: list[str], attempts: int = 6) -> int:
+def save(message: str, parts: list[str], attempts: int = 6, with_db: bool = True) -> int:
     """Commit the database and push, merging with whatever is on GitHub. CI only."""
     if os.environ.get("CI") != "true":
         print("save resets the working tree; it only runs on GitHub Actions (CI=true)")
         return 2
-    keep = Path(tempfile.mkdtemp()) / "ours.db"
+    from .filestore import merge_tree
+    tmp = Path(tempfile.mkdtemp())
+    keep = tmp / "ours.db"
     shutil.copy(DB_PATH, keep)            # this job's own changes
     rel = DB_PATH.relative_to(Path.cwd()).as_posix()
+    data_dirs = [d for d in (DB_PATH.parent / "research", DB_PATH.parent / "news") if d.exists()]
+    for d in data_dirs:                   # text data files (papers, news) this job wrote
+        shutil.copytree(d, tmp / d.name)
     for attempt in range(1, attempts + 1):
         _git("fetch", "-q", "origin", "main")
         _git("reset", "-q", "--hard", "origin/main")
         for src in [str(keep), *parts]:
-            print(f"merge {src}: {merge(DB_PATH, src)}")
-        scrub(DB_PATH)
-        _git("add", rel)
+            if with_db:
+                print(f"merge {src}: {merge(DB_PATH, src)}")
+        for d in data_dirs:
+            print(f"merge {d.name}: {merge_tree(tmp / d.name, d)} files")
+        if with_db:
+            scrub(DB_PATH)
+        _git("add", *([rel] if with_db else []), *[d.relative_to(Path.cwd()).as_posix() for d in data_dirs])
         if _git("diff", "--cached", "--quiet").returncode == 0:
             print("nothing new to save")
             return 0
@@ -210,6 +207,8 @@ def save(message: str, parts: list[str], attempts: int = 6) -> int:
 
 
 def main(argv: list[str]) -> int:
+    if len(argv) == 2 and argv[0] == "save-text":      # news/papers text files only, not the database
+        return save(argv[1], [], with_db=False)
     if len(argv) >= 2 and argv[0] == "save":
         return save(argv[1], argv[2:])
     if len(argv) == 3 and argv[0] == "merge":

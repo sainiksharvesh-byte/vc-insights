@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:01+00:00",
+ "found": 1008,
+ "full_at": "",
+ "id": "snacks",
+ "papers": [
+  "W2532948694",
+  "W4312416415",
+  "W2477324842",
+  "W1543755841",
+  "W2794055611",
+  "W7160183516",
+  "W3193868862",
+  "W4407293416",
+  "W2262681350",
+  "W4367055731",
+  "W2025411811",
+  "W2774562608",
+  "W4375846876",
+  "W3109097961",
+  "W2158722863"
+ ],
+ "query": "(snacks OR namkeen OR chips OR biscuits OR confectionery OR chocolate) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1543755841": 0.97,
+  "W2025411811": 0.9,
+  "W2158722863": 0.86,
+  "W2262681350": 0.92,
+  "W2477324842": 0.98,
+  "W2532948694": 1.0,
+  "W2774562608": 0.89,
+  "W2794055611": 0.96,
+  "W3109097961": 0.87,
+  "W3193868862": 0.94,
+  "W4312416415": 0.99,
+  "W4367055731": 0.91,
+  "W4375846876": 0.88,
+  "W4407293416": 0.93,
+  "W7160183516": 0.95
+ },
+ "years": {}
+}

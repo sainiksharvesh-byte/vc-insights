@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:52+00:00",
+ "found": 84,
+ "full_at": "",
+ "id": "baby_care",
+ "papers": [
+  "W3165769538",
+  "W4313556667",
+  "W4307528222",
+  "W3093448096",
+  "W7163005472",
+  "W3195105795",
+  "W4233818283",
+  "W2211567971",
+  "W4366323813",
+  "W4408102725",
+  "W4236804143",
+  "W3095509850",
+  "W4390840839",
+  "W7203667903",
+  "W2955770719"
+ ],
+ "query": "(\"baby care\" OR diapers OR \"baby food\" OR \"infant formula\" OR \"baby products\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2211567971": 0.93,
+  "W2955770719": 0.86,
+  "W3093448096": 0.97,
+  "W3095509850": 0.89,
+  "W3165769538": 1.0,
+  "W3195105795": 0.95,
+  "W4233818283": 0.94,
+  "W4236804143": 0.9,
+  "W4307528222": 0.98,
+  "W4313556667": 0.99,
+  "W4366323813": 0.92,
+  "W4390840839": 0.88,
+  "W4408102725": 0.91,
+  "W7163005472": 0.96,
+  "W7203667903": 0.87
+ },
+ "years": {}
+}

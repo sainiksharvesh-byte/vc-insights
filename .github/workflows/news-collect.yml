@@ -1,0 +1,42 @@
+name: news-collect
+
+# Google News refuses (HTTP 429) after roughly 80 quick searches, so instead of one big daily run
+# the products are searched in small rounds through the day: about 40 products every 2 hours,
+# the least recently searched first. A refused round stops politely; the next round carries on.
+# Only the news text files are committed (pipeline/dbmerge.py save-text), never the database.
+
+on:
+  schedule:
+    - cron: "15 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Products to search in this round"
+        default: "40"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-collect
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Search news for the next products
+        continue-on-error: true
+        run: python -m pipeline.run collect news --limit ${{ github.event.inputs.limit || '40' }}
+      - name: Save headlines
+        if: always()
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          python -m pipeline.dbmerge save-text "data: news round $(date -u +%FT%H:%M)"

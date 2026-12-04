@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:49:30+00:00",
+ "found": 845,
+ "full_at": "",
+ "id": "telemedicine",
+ "papers": [
+  "W4405217428",
+  "W3094198708",
+  "W4413196989",
+  "W7144340332",
+  "W4280534953",
+  "W4409144471",
+  "W3198703384",
+  "W4235763477",
+  "W3203376424",
+  "W3189240042",
+  "W7163636078",
+  "W7238823054",
+  "W4402366350",
+  "W4415217599",
+  "W7161774991"
+ ],
+ "query": "(telemedicine OR teleconsultation OR \"e-pharmacy\" OR \"online pharmacy\" OR \"digital health\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3094198708": 0.99,
+  "W3189240042": 0.91,
+  "W3198703384": 0.94,
+  "W3203376424": 0.92,
+  "W4235763477": 0.93,
+  "W4280534953": 0.96,
+  "W4402366350": 0.88,
+  "W4405217428": 1.0,
+  "W4409144471": 0.95,
+  "W4413196989": 0.98,
+  "W4415217599": 0.87,
+  "W7144340332": 0.97,
+  "W7161774991": 0.86,
+  "W7163636078": 0.9,
+  "W7238823054": 0.89
+ },
+ "years": {}
+}

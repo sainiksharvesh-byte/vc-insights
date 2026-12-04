@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:49:06+00:00",
+ "found": 640,
+ "full_at": "",
+ "id": "food_delivery",
+ "papers": [
+  "W2947506051",
+  "W4250937465",
+  "W3065898437",
+  "W3187855885",
+  "W4207002647",
+  "W4380270761",
+  "W4391334931",
+  "W4411476395",
+  "W7162460288",
+  "W7217886856",
+  "W4388906121",
+  "W4319027028",
+  "W7204702350",
+  "W7171541085",
+  "W7126169884"
+ ],
+ "query": "(\"food delivery\" OR \"online food ordering\" OR \"food delivery app\" OR Zomato OR Swiggy OR \"cloud kitchen\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2947506051": 1.0,
+  "W3065898437": 0.98,
+  "W3187855885": 0.97,
+  "W4207002647": 0.96,
+  "W4250937465": 0.99,
+  "W4319027028": 0.89,
+  "W4380270761": 0.95,
+  "W4388906121": 0.9,
+  "W4391334931": 0.94,
+  "W4411476395": 0.93,
+  "W7126169884": 0.86,
+  "W7162460288": 0.92,
+  "W7171541085": 0.87,
+  "W7204702350": 0.88,
+  "W7217886856": 0.91
+ },
+ "years": {}
+}

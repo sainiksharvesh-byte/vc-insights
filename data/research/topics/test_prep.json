@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-04T17:49:28+00:00",
+ "found": 492,
+ "full_at": "",
+ "id": "test_prep",
+ "papers": [
+  "W2899145950",
+  "W4413132467",
+  "W4413899241",
+  "W7165142690",
+  "W4404867000",
+  "W2107776145",
+  "W7204207815",
+  "W7203825962",
+  "W2046210725",
+  "W7233622438",
+  "W7170375042",
+  "W4252952787"
+ ],
+ "query": "(coaching OR \"test preparation\" OR \"competitive examination\" OR \"private tuition\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2046210725": 0.92,
+  "W2107776145": 0.95,
+  "W2899145950": 1.0,
+  "W4252952787": 0.89,
+  "W4404867000": 0.96,
+  "W4413132467": 0.99,
+  "W4413899241": 0.98,
+  "W7165142690": 0.97,
+  "W7170375042": 0.9,
+  "W7203825962": 0.93,
+  "W7204207815": 0.94,
+  "W7233622438": 0.91
+ },
+ "years": {}
+}

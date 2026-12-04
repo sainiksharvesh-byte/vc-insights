@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:04+00:00",
+ "found": 3274,
+ "full_at": "",
+ "id": "dairy",
+ "papers": [
+  "W3088539764",
+  "W3144645256",
+  "W7160397726",
+  "W2139352246",
+  "W4396664400",
+  "W4393949043",
+  "W7124715737",
+  "W2256630143",
+  "W4312880489",
+  "W4408338894",
+  "W2759931275",
+  "W7225702218",
+  "W7128078264",
+  "W7228050420",
+  "W4294719457"
+ ],
+ "query": "(dairy OR milk OR curd OR yogurt OR paneer OR \"plant-based milk\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2139352246": 0.97,
+  "W2256630143": 0.93,
+  "W2759931275": 0.9,
+  "W3088539764": 1.0,
+  "W3144645256": 0.99,
+  "W4294719457": 0.86,
+  "W4312880489": 0.92,
+  "W4393949043": 0.95,
+  "W4396664400": 0.96,
+  "W4408338894": 0.91,
+  "W7124715737": 0.94,
+  "W7128078264": 0.88,
+  "W7160397726": 0.98,
+  "W7225702218": 0.89,
+  "W7228050420": 0.87
+ },
+ "years": {}
+}

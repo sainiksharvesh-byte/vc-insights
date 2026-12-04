@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:49:14+00:00",
+ "found": 865,
+ "full_at": "",
+ "id": "social_commerce",
+ "papers": [
+  "W3116252293",
+  "W4224107307",
+  "W7126465925",
+  "W4399551883",
+  "W4413225787",
+  "W4391646034",
+  "W4411124764",
+  "W7221565927",
+  "W7203971186",
+  "W7135163730",
+  "W7164041503",
+  "W4399093211",
+  "W7161251173",
+  "W7166437368",
+  "W7220931634"
+ ],
+ "query": "(\"social commerce\" OR \"influencer marketing\" OR \"social media influencer\" OR \"live commerce\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3116252293": 1.0,
+  "W4224107307": 0.99,
+  "W4391646034": 0.95,
+  "W4399093211": 0.89,
+  "W4399551883": 0.97,
+  "W4411124764": 0.94,
+  "W4413225787": 0.96,
+  "W7126465925": 0.98,
+  "W7135163730": 0.91,
+  "W7161251173": 0.88,
+  "W7164041503": 0.9,
+  "W7166437368": 0.87,
+  "W7203971186": 0.92,
+  "W7220931634": 0.86,
+  "W7221565927": 0.93
+ },
+ "years": {}
+}

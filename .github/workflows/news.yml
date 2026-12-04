@@ -1,0 +1,111 @@
+name: news-names
+
+# Names the companies and brands in new business headlines (funding, deals, launches, results)
+# with the local AI model, on GitHub's free servers. The website turns these into leading
+# players, new entrants and deal lists per product.
+#   plan  - how many headlines are waiting -> how many parallel jobs
+#   names - one job per share of the headlines
+#   save  - merge every job's results and commit
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # daily, 08:00 IST (after the 07:00 collect run)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-names
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.list.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - id: list
+        run: |
+          shards=$(python -m pipeline.run news-shards)
+          echo "Shards: $shards"
+          echo "shards=$shards" >> "$GITHUB_OUTPUT"
+
+  names:
+    needs: plan
+    if: needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.shards) }}
+    env:
+      LLM_CPU_THREADS: "0"
+      OLLAMA_MODELS: /home/runner/.ollama/models
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Read model name from config
+        id: cfg
+        run: |
+          echo "model=$(python -c "import tomllib;print(tomllib.load(open('config/settings.toml','rb'))['llm']['model'])")" >> "$GITHUB_OUTPUT"
+      - name: Cache model files
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/.ollama/models
+          key: ollama-${{ steps.cfg.outputs.model }}
+      - name: Install and start Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          sudo systemctl disable ollama || true
+          mkdir -p "$OLLAMA_MODELS"
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:11434/api/version && break; sleep 1; done
+          ollama pull "${{ steps.cfg.outputs.model }}"
+      - name: Name companies in headlines (share ${{ matrix.shard[0] }} of ${{ matrix.shard[1] }})
+        run: python -m pipeline.run news-names --shard ${{ matrix.shard[0] }} --of ${{ matrix.shard[1] }} --max-minutes 300
+      - name: Keep this job's results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: names-${{ matrix.shard[0] }}
+          path: data/news/names
+          retention-days: 7
+          if-no-files-found: ignore
+
+  save:
+    needs: [plan, names]
+    if: always() && needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: names-*
+          path: parts
+      - name: Merge results and save
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          python -c "
+          from pathlib import Path
+          from pipeline.filestore import NEWS, merge_tree
+          for part in sorted(Path('parts').glob('names-*')):
+              print(part, merge_tree(part, NEWS / 'names'))
+          "
+          python -m pipeline.dbmerge save "data: news names $(date -u +%F)"

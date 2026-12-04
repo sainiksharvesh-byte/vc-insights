@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:15+00:00",
+ "found": 1578,
+ "full_at": "",
+ "id": "organic_food",
+ "papers": [
+  "W2031842379",
+  "W2262586692",
+  "W3212981820",
+  "W4389741321",
+  "W4390974895",
+  "W2042020432",
+  "W3003087166",
+  "W4367856832",
+  "W3197524171",
+  "W2981353982",
+  "W4311068004",
+  "W2195933160",
+  "W4387586474",
+  "W4400325088",
+  "W2927208336"
+ ],
+ "query": "(\"organic food\" OR \"organic products\" OR millets OR \"health food\" OR \"functional food\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2031842379": 1.0,
+  "W2042020432": 0.95,
+  "W2195933160": 0.89,
+  "W2262586692": 0.99,
+  "W2927208336": 0.86,
+  "W2981353982": 0.91,
+  "W3003087166": 0.94,
+  "W3197524171": 0.92,
+  "W3212981820": 0.98,
+  "W4311068004": 0.9,
+  "W4367856832": 0.93,
+  "W4387586474": 0.88,
+  "W4389741321": 0.97,
+  "W4390974895": 0.96,
+  "W4400325088": 0.87
+ },
+ "years": {}
+}

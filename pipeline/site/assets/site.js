@@ -20,7 +20,35 @@
   });
   document.addEventListener("focusout", function () { tip.classList.remove("on"); });
 
-  // List filters: chips (data-k) + optional search box.
+  // Lists with their own filters: chips (.chips[data-for]) and text boxes (input.lf[data-for]).
+  var lists = {};
+  function applyFor(id) {
+    var st = lists[id], ul = document.getElementById(id);
+    if (!ul) return;
+    ul.querySelectorAll(":scope > li").forEach(function (li) {
+      var ok = (!st.k || li.getAttribute("data-k") === st.k) && (!st.q || li.textContent.toLowerCase().indexOf(st.q) !== -1);
+      li.style.display = ok ? "" : "none";
+    });
+  }
+  document.querySelectorAll(".chips[data-for]").forEach(function (box) {
+    var id = box.getAttribute("data-for");
+    lists[id] = lists[id] || { k: "", q: "" };
+    box.querySelectorAll(".chip").forEach(function (c) {
+      c.addEventListener("click", function () {
+        box.querySelectorAll(".chip").forEach(function (o) { o.classList.remove("on"); });
+        c.classList.add("on");
+        lists[id].k = c.getAttribute("data-k");
+        applyFor(id);
+      });
+    });
+  });
+  document.querySelectorAll("input.lf[data-for]").forEach(function (inp) {
+    var id = inp.getAttribute("data-for");
+    lists[id] = lists[id] || { k: "", q: "" };
+    inp.addEventListener("input", function () { lists[id].q = inp.value.trim().toLowerCase(); applyFor(id); });
+  });
+
+  // Older pages: one list (#list) with chips (data-k) + optional search box.
   var list = document.getElementById("list");
   if (!list) return;
   var kind = "", q = document.getElementById("q"), count = document.getElementById("count");

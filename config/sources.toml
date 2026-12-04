@@ -131,3 +131,14 @@ access = "api"
 url = "https://api.openalex.org/works"
 cadence = "weekly"
 status = "active"
+
+[[source]]
+id = "google_news"
+name = "Google News RSS (India edition) - headlines"
+tier = 5
+sectors = ["fintech", "d2c"]
+access = "api"
+url = "https://news.google.com/rss/search"
+cadence = "daily"
+status = "active"
+notes = "Headlines, source, date and link only; articles are not downloaded. Two searches per topic (business, consumer). A headline must name the topic."

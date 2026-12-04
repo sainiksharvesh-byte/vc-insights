@@ -20,24 +20,37 @@ COLLECT  →  EXTRACT  →  VERIFY & COMBINE  →  GENERATE INSIGHTS  →  PRESE
 | `upi` | data.gov.in (MeitY) | Official API | Yearly UPI volume and value FY17 to FY23, plus Apr–Jun 2023 |
 | `upi` | NPCI monthly stats | **Inbox**: you download, the tool parses | Monthly UPI volume and value |
 | `sebi` | SEBI draft offer documents | Polite read of the public listing, daily | Every DRHP / UDRHP / addendum with company, date, type, PDF link |
-| `papers` | OpenAlex (open scholarly index) | Official API, each product refreshed monthly | Research papers on Indian consumers of each product, key findings quoted from the abstract, theories named |
+| `papers` | OpenAlex (open scholarly index) | Official API; new papers every 30 days, full re-search every 180 | Research papers on Indian consumers of each product, key findings quoted from the abstract, theories named, papers per year |
+| `news` | Google News RSS (India edition) | Two searches per product, daily | Headline, source, date, link and event type (funding, launch, acquisition, IPO, results, regulation …). No article text |
 
-## The research database (website → Explore)
-Pick an **industry**, then a **product**, and see everything linked to it:
+## The product database (website → Explore)
+Search for a product (e.g. "shampoo") or pick **industry → category → product**. Each product page shows:
 
-| What | Where it comes from |
+| Section | Where it comes from |
 |---|---|
-| Research papers on how Indian consumers buy or adopt the product | OpenAlex search per product (`config/products.toml`) |
-| Theories that explain the behaviour (TAM, UTAUT, perceived risk, brand equity …) | Named in the papers' abstracts (`config/theories.toml`, with plain-English summaries) |
-| Consumer insights, market size and CAGR | IPO filings in the product's industry that name the product (or industry-wide) |
-| Companies, business models, unit economics, competitors | IPO filings in the industry |
+| What's happening | Latest business and consumer headlines for the product |
+| Leading players | Companies named most often in business headlines in the last 12 months (share of attention, **not market share**) |
+| New entrants and deals | Brands described as new in launch/funding headlines; funding, acquisitions, IPOs |
+| What drives buying | Drivers (price, ingredients, trust, reviews …) counted across research papers' findings, with the sentences as evidence |
+| Trends | Research papers per year, headlines per month, consumer-trend headlines |
+| Market size, IPO filings | IPO filings in the product's industry |
+| Alternatives | Substitute and competing products (`alt` in `config/taxonomy.toml`) |
+| Research | Every paper found, with key findings and the theories it uses |
+| Investor checklist | What the page covers and what a VC still has to find out privately |
 
-- 77 products in 25 industries (fintech, D2C and consumer brands, consumer services). Add a product by adding
-  a few lines to `config/products.toml`; its papers are fetched on the next run.
+- 310 topics: 50 categories and 260 products across beauty, fashion, food, beverages, health, home,
+  electronics, kids, pets, services and fintech (`config/taxonomy.toml`). Add a product with one line;
+  its papers and news are fetched on the next run.
 - Key findings are sentences copied **unchanged** from each abstract; nothing is paraphrased by AI.
-- `python -m pipeline.run collect papers --products beer,upi` refreshes chosen products.
-- OpenAlex gives each IP address a free $0.10/day budget (~90 searches) without a key. A free personal
-  key (openalex.org/settings/api, $1/day) can be added as the `OPENALEX_API_KEY` GitHub secret.
+- Company names come from a free AI model on GitHub (`news.yml`), kept only if printed in the headline.
+- `python -m pipeline.run collect papers --products shampoo,upi` refreshes chosen products.
+- OpenAlex gives each IP address a free $0.10/day budget (about 30 products a day) without a key. A free
+  personal key (openalex.org/settings/api, $1/day) can be added as the `OPENALEX_API_KEY` GitHub secret; then
+  every product is covered in one run.
+- Papers and news are stored as text files (`data/research/`, `data/news/`), split by month or shard, so
+  daily commits stay small and two runs merge cleanly.
+- Private numbers (exact market share, unit economics of unlisted brands) are not on the free web; the
+  page says so rather than guessing.
 
 ## Setup
 
@@ -69,10 +82,13 @@ environment variable or as a GitHub secret.
 ## Running it free, every day (on GitHub, not your laptop)
 | Workflow | When | What it does |
 |---|---|---|
-| `collect.yml` | 07:00 IST daily | Runs the collectors (UPI, SEBI) |
+| `collect.yml` | 07:00 IST daily | SEBI filings, research papers, news for every product, then a health check (`python -m pipeline.health`) that fails the run if a source stops working |
+| `news-collect.yml` | every 2 hours | News for the next ~40 products (least recently searched first). Google refuses after ~80 quick searches, so the 310 products are spread over the day |
+| `news.yml` | 08:00 IST daily | Free AI model (Ollama on GitHub, split across parallel jobs) names the companies in new business headlines |
 | `extract.yml` | 09:00 IST daily | Installs Ollama on GitHub's server, gives each new DRHP a quick sector check, and runs full metric extraction for fintech / D2C / consumer brands (time budget 5 h) |
+| `site.yml` | after each of the above | Rebuilds the website. The health report is on the Method page |
 
-Both commit `data/insights.db` back to the repo and never run at the same time.
+Each saves by merging with what is already on GitHub, so runs never overwrite each other.
 To extract specific filings on demand: **Actions → extract → Run workflow**, then enter
 document ids (e.g. `25`).
 

@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:46+00:00",
+ "found": 218,
+ "full_at": "",
+ "id": "sustainable_fashion",
+ "papers": [
+  "W4382939567",
+  "W4413228865",
+  "W4404875749",
+  "W4411325570",
+  "W7154990966",
+  "W4366992634",
+  "W7219562099",
+  "W7215099942",
+  "W4413825321",
+  "W7167363530",
+  "W7125792507",
+  "W4415702711",
+  "W4286679777",
+  "W4415000030",
+  "W7225228217"
+ ],
+ "query": "(\"sustainable fashion\" OR \"sustainable apparel\" OR \"second-hand clothing\" OR thrift OR \"eco-friendly clothing\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4286679777": 0.88,
+  "W4366992634": 0.95,
+  "W4382939567": 1.0,
+  "W4404875749": 0.98,
+  "W4411325570": 0.97,
+  "W4413228865": 0.99,
+  "W4413825321": 0.92,
+  "W4415000030": 0.87,
+  "W4415702711": 0.89,
+  "W7125792507": 0.9,
+  "W7154990966": 0.96,
+  "W7167363530": 0.91,
+  "W7215099942": 0.93,
+  "W7219562099": 0.94,
+  "W7225228217": 0.86
+ },
+ "years": {}
+}

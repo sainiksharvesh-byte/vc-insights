@@ -1,0 +1,38 @@
+{
+ "fetched_at": "2026-12-04T17:49:44+00:00",
+ "found": 236,
+ "full_at": "",
+ "id": "ride_hailing",
+ "papers": [
+  "W3080358112",
+  "W4391812552",
+  "W4411934428",
+  "W7128591533",
+  "W4406225635",
+  "W3118102111",
+  "W7212083182",
+  "W4365128815",
+  "W4391813192",
+  "W3215142420",
+  "W4412741288",
+  "W7116444732",
+  "W7168052393"
+ ],
+ "query": "(\"ride-hailing\" OR \"ride hailing\" OR \"ride sharing\" OR Uber OR \"app-based taxi\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3080358112": 1.0,
+  "W3118102111": 0.95,
+  "W3215142420": 0.91,
+  "W4365128815": 0.93,
+  "W4391812552": 0.99,
+  "W4391813192": 0.92,
+  "W4406225635": 0.96,
+  "W4411934428": 0.98,
+  "W4412741288": 0.9,
+  "W7116444732": 0.89,
+  "W7128591533": 0.97,
+  "W7168052393": 0.88,
+  "W7212083182": 0.94
+ },
+ "years": {}
+}

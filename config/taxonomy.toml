@@ -1,0 +1,656 @@
+# The product taxonomy: industry (config/industries.toml) → category → product.
+# Every category and every product is a "topic": it gets its own page, research papers,
+# news, players, new entrants, trends and buying drivers.
+#
+#   terms = words that identify it in papers, news headlines and filings. Short capital
+#           terms (UPI, OTT) must match in capitals.
+#   alt   = alternatives / substitutes a buyer could choose instead (ids of other topics).
+#           Editorial: what competes for the same need, not a market statistic.
+#   search = optional: terms for the paper search when some terms are too ambiguous there.
+#   news   = optional: terms for the news search (default: the first three terms).
+#
+# Add a product: one line in its category. The next daily run collects everything for it.
+
+# ======================================================================= BEAUTY & PERSONAL CARE
+
+[categories.haircare]
+name = "Haircare"
+industry = "beauty_personal_care"
+terms = ["haircare", "hair care", "hair products"]
+products = [
+  { id = "shampoo", name = "Shampoo", terms = ["shampoo", "shampoos", "anti-dandruff shampoo"], alt = ["hair_oil", "conditioner", "bar_soap"] },
+  { id = "conditioner", name = "Conditioner", terms = ["hair conditioner", "conditioner"], alt = ["hair_oil", "hair_serum"] },
+  { id = "hair_oil", name = "Hair oil", terms = ["hair oil", "coconut oil", "amla oil"], alt = ["shampoo", "hair_serum"] },
+  { id = "hair_colour", name = "Hair colour and dye", terms = ["hair colour", "hair color", "hair dye", "henna", "mehndi"], alt = ["salons"] },
+  { id = "hair_serum", name = "Hair serum and styling", terms = ["hair serum", "hair gel", "hair wax", "hair styling", "hair spray"], alt = ["hair_oil", "conditioner"] },
+  { id = "hair_fall", name = "Hair-fall and hair-growth treatments", terms = ["hair fall", "hair loss", "hair growth", "hairfall", "minoxidil", "hair regrowth"], alt = ["hair_oil", "telemedicine"] },
+]
+
+[categories.skincare]
+name = "Skincare"
+industry = "beauty_personal_care"
+terms = ["skincare", "skin care", "skin care products"]
+products = [
+  { id = "face_wash", name = "Face wash and cleansers", terms = ["face wash", "facewash", "cleanser", "facial cleanser"], alt = ["bar_soap"] },
+  { id = "moisturiser", name = "Moisturisers and creams", terms = ["moisturiser", "moisturizer", "face cream", "cold cream"], alt = ["body_lotion"] },
+  { id = "sunscreen", name = "Sunscreen", terms = ["sunscreen", "sunscreens", "sun protection", "SPF"], alt = ["moisturiser"] },
+  { id = "face_serum", name = "Face serums and actives", terms = ["face serum", "vitamin C serum", "niacinamide", "retinol", "hyaluronic acid"], alt = ["moisturiser"] },
+  { id = "acne_care", name = "Acne and pimple care", terms = ["acne", "pimple", "anti-acne"], alt = ["telemedicine", "face_wash"] },
+  { id = "fairness_creams", name = "Fairness and brightening creams", terms = ["fairness cream", "fairness creams", "skin lightening", "skin whitening", "brightening cream"], alt = ["face_serum", "sunscreen"] },
+  { id = "body_lotion", name = "Body lotion", terms = ["body lotion", "body butter", "body cream"], alt = ["moisturiser", "hair_oil"] },
+  { id = "lip_care", name = "Lip care", terms = ["lip balm", "lip care"], alt = ["lipstick"] },
+  { id = "anti_ageing", name = "Anti-ageing skincare", terms = ["anti-ageing", "anti-aging", "anti-wrinkle"], alt = ["face_serum", "aesthetic_clinics"] },
+]
+
+[categories.makeup]
+name = "Makeup and colour cosmetics"
+industry = "beauty_personal_care"
+terms = ["makeup", "make-up", "cosmetics", "colour cosmetics", "color cosmetics"]
+products = [
+  { id = "lipstick", name = "Lipstick and lip colour", terms = ["lipstick", "lip gloss", "lip colour", "lip color"], alt = ["lip_care"] },
+  { id = "foundation", name = "Foundation, compact and base", terms = ["foundation", "compact powder", "BB cream", "concealer", "primer"], alt = ["sunscreen", "moisturiser"] },
+  { id = "eye_makeup", name = "Kajal, eyeliner and eye makeup", terms = ["kajal", "eyeliner", "mascara", "kohl", "eye makeup"], alt = [] },
+  { id = "nail_care", name = "Nail polish and nail care", terms = ["nail polish", "nail paint", "nail art", "nail care"], alt = ["salons"] },
+]
+
+[categories.fragrance]
+name = "Fragrances and deodorants"
+industry = "beauty_personal_care"
+terms = ["fragrance", "fragrances", "perfume"]
+products = [
+  { id = "perfume", name = "Perfume", terms = ["perfume", "perfumes", "eau de parfum", "fine fragrance"], alt = ["deodorant", "attar"] },
+  { id = "deodorant", name = "Deodorant and body spray", terms = ["deodorant", "deodorants", "body spray", "antiperspirant"], alt = ["perfume", "talc"] },
+  { id = "attar", name = "Attar and traditional fragrance", terms = ["attar", "ittar", "agarbatti", "incense"], alt = ["perfume"] },
+]
+
+[categories.mens_grooming]
+name = "Men's grooming"
+industry = "beauty_personal_care"
+terms = ["men's grooming", "male grooming", "men's personal care", "male cosmetics"]
+products = [
+  { id = "beard_care", name = "Beard care", terms = ["beard oil", "beard care", "beard growth"], alt = ["shaving", "trimmers"] },
+  { id = "shaving", name = "Razors and shaving", terms = ["razor", "razors", "shaving cream", "shaving"], alt = ["trimmers", "beard_care"] },
+  { id = "trimmers", name = "Trimmers and grooming devices", terms = ["trimmer", "trimmers", "electric shaver", "grooming device"], alt = ["shaving", "salons"] },
+  { id = "mens_skincare", name = "Men's skincare", terms = ["men's skincare", "men's face wash", "skincare for men"], alt = ["face_wash"] },
+]
+
+[categories.bath_body]
+name = "Bath and body"
+industry = "beauty_personal_care"
+terms = ["bath and body", "personal hygiene products", "toiletries"]
+products = [
+  { id = "bar_soap", name = "Bathing soap", terms = ["bathing soap", "toilet soap", "soap bar", "beauty soap", "soaps"], alt = ["body_wash"] },
+  { id = "body_wash", name = "Body wash and shower gel", terms = ["body wash", "shower gel"], alt = ["bar_soap"] },
+  { id = "hand_wash", name = "Hand wash and sanitiser", terms = ["hand wash", "handwash", "hand sanitiser", "hand sanitizer"], alt = ["bar_soap"] },
+  { id = "talc", name = "Talcum and prickly-heat powder", terms = ["talcum powder", "talc", "prickly heat powder"], alt = ["deodorant"] },
+]
+
+[categories.oral_care]
+name = "Oral care"
+industry = "beauty_personal_care"
+terms = ["oral care", "oral hygiene", "dental care products"]
+products = [
+  { id = "toothpaste", name = "Toothpaste", terms = ["toothpaste", "toothpastes", "dentifrice", "tooth powder"], alt = ["neem_datun", "mouthwash"] },
+  { id = "toothbrush", name = "Toothbrush and electric toothbrush", terms = ["toothbrush", "electric toothbrush"], alt = ["neem_datun"] },
+  { id = "mouthwash", name = "Mouthwash", terms = ["mouthwash", "mouth wash"], alt = ["toothpaste"] },
+  { id = "neem_datun", name = "Traditional oral care (datun, herbal powders)", terms = ["datun", "neem stick", "chewing stick", "herbal tooth powder"], alt = ["toothpaste"] },
+]
+
+[categories.natural_beauty]
+name = "Natural, ayurvedic and clean beauty"
+industry = "beauty_personal_care"
+terms = ["herbal cosmetics", "ayurvedic cosmetics", "natural cosmetics", "organic personal care", "clean beauty", "green cosmetics"]
+search = ["herbal cosmetics", "ayurvedic cosmetics", "natural cosmetics", "organic personal care", "clean beauty", "green cosmetics"]
+products = [
+  { id = "ayurvedic_beauty", name = "Ayurvedic beauty", terms = ["ayurvedic beauty", "ayurvedic skincare", "ayurvedic cosmetics", "herbal beauty"], alt = ["skincare", "haircare"] },
+  { id = "vegan_beauty", name = "Vegan and cruelty-free beauty", terms = ["vegan cosmetics", "cruelty-free", "vegan beauty"], alt = ["ayurvedic_beauty"] },
+]
+
+[categories.beauty_services]
+name = "Beauty services"
+industry = "beauty_personal_care"
+terms = ["beauty services", "beauty parlour", "beauty salon"]
+products = [
+  { id = "salons", name = "Salons and at-home salon services", terms = ["salon", "salons", "beauty parlour", "at-home salon", "Urban Company"], alt = ["hair_colour", "trimmers"] },
+  { id = "aesthetic_clinics", name = "Aesthetic and dermatology clinics", terms = ["aesthetic clinic", "cosmetic dermatology", "laser hair removal", "hair transplant", "cosmetic surgery"], alt = ["anti_ageing", "hair_fall"] },
+]
+
+# ======================================================================= FASHION, FOOTWEAR, JEWELLERY, EYEWEAR
+
+[categories.apparel]
+name = "Apparel"
+industry = "fashion_apparel"
+terms = ["apparel", "clothing", "garments", "fashion"]
+products = [
+  { id = "mens_wear", name = "Men's wear", terms = ["menswear", "men's wear", "men's clothing", "shirts", "trousers"], alt = ["fast_fashion"] },
+  { id = "womens_western", name = "Women's western wear", terms = ["women's western wear", "womenswear", "women's clothing", "dresses"], alt = ["ethnic_wear", "fast_fashion"] },
+  { id = "ethnic_wear", name = "Ethnic wear", terms = ["ethnic wear", "saree", "sari", "kurta", "kurti", "lehenga", "salwar"], alt = ["womens_western", "handloom"] },
+  { id = "handloom", name = "Handloom and handicraft textiles", terms = ["handloom", "khadi", "handwoven", "handicraft textiles"], alt = ["ethnic_wear"] },
+  { id = "innerwear", name = "Innerwear and lingerie", terms = ["innerwear", "lingerie", "underwear", "intimate wear", "bra"], alt = [] },
+  { id = "athleisure", name = "Athleisure and sportswear", terms = ["athleisure", "sportswear", "activewear", "gym wear"], alt = ["mens_wear", "womens_western"] },
+  { id = "denim", name = "Denim and jeans", terms = ["denim", "jeans"], alt = ["athleisure"] },
+  { id = "kids_wear", name = "Kids' wear", terms = ["kidswear", "kids wear", "children's clothing", "children's wear"], alt = [] },
+  { id = "winterwear", name = "Winterwear", terms = ["winterwear", "winter wear", "jackets", "sweaters", "woollens"], alt = [] },
+  { id = "fast_fashion", name = "Fast fashion", terms = ["fast fashion", "Shein", "Zara", "Zudio"], alt = ["resale", "sustainable_fashion"] },
+  { id = "sustainable_fashion", name = "Sustainable fashion", terms = ["sustainable fashion", "sustainable apparel", "eco-friendly clothing", "slow fashion"], alt = ["resale", "fast_fashion"] },
+  { id = "luxury_fashion", name = "Luxury fashion", terms = ["luxury fashion", "luxury brands", "designer wear", "luxury apparel"], alt = ["resale"] },
+]
+
+[categories.footwear]
+name = "Footwear"
+industry = "footwear"
+terms = ["footwear", "shoes"]
+products = [
+  { id = "sneakers", name = "Sneakers", terms = ["sneakers", "sneaker", "sneaker culture"], alt = ["sports_shoes"] },
+  { id = "sports_shoes", name = "Sports and running shoes", terms = ["sports shoes", "running shoes", "athletic shoes", "sports footwear"], alt = ["sneakers"] },
+  { id = "sandals_slippers", name = "Sandals, slippers and chappals", terms = ["sandals", "slippers", "chappals", "flip-flops", "kolhapuri"], alt = [] },
+  { id = "formal_shoes", name = "Formal and leather shoes", terms = ["formal shoes", "leather shoes", "leather footwear"], alt = ["sneakers"] },
+]
+
+[categories.jewellery]
+name = "Jewellery"
+industry = "jewellery_accessories"
+terms = ["jewellery", "jewelry"]
+products = [
+  { id = "gold_jewellery", name = "Gold jewellery", terms = ["gold jewellery", "gold jewelry", "gold ornaments"], alt = ["digital_gold", "lab_grown_diamonds"] },
+  { id = "diamond_jewellery", name = "Diamond jewellery", terms = ["diamond jewellery", "diamond jewelry", "diamonds"], alt = ["lab_grown_diamonds", "gold_jewellery"] },
+  { id = "lab_grown_diamonds", name = "Lab-grown diamonds", terms = ["lab-grown diamond", "lab grown diamond", "lab-grown diamonds", "synthetic diamond"], alt = ["diamond_jewellery"] },
+  { id = "silver_jewellery", name = "Silver jewellery", terms = ["silver jewellery", "silver jewelry"], alt = ["fashion_jewellery", "gold_jewellery"] },
+  { id = "fashion_jewellery", name = "Fashion and demi-fine jewellery", terms = ["fashion jewellery", "imitation jewellery", "artificial jewellery", "demi-fine jewellery"], alt = ["silver_jewellery"] },
+]
+
+[categories.accessories]
+name = "Watches, bags and accessories"
+industry = "jewellery_accessories"
+terms = ["fashion accessories", "accessories"]
+products = [
+  { id = "watches", name = "Watches", terms = ["watches", "wristwatch", "luxury watches"], alt = ["smartwatch"] },
+  { id = "handbags", name = "Handbags and wallets", terms = ["handbags", "handbag", "wallets", "leather goods"], alt = [] },
+  { id = "luggage", name = "Luggage and travel bags", terms = ["luggage", "suitcase", "travel bags", "backpacks"], alt = [] },
+]
+
+[categories.eyewear]
+name = "Eyewear"
+industry = "eyewear"
+terms = ["eyewear", "optical retail"]
+products = [
+  { id = "spectacles", name = "Spectacles and frames", terms = ["spectacles", "eyeglasses", "eyeglass frames", "prescription glasses"], alt = ["contact_lenses", "eye_care_clinics"] },
+  { id = "contact_lenses", name = "Contact lenses", terms = ["contact lens", "contact lenses"], alt = ["spectacles", "eye_care_clinics"] },
+  { id = "sunglasses", name = "Sunglasses", terms = ["sunglasses", "sunglass"], alt = [] },
+]
+
+# ======================================================================= FOOD & NON-ALCOHOLIC BEVERAGES
+
+[categories.snacks]
+name = "Snacks and confectionery"
+industry = "food_beverage"
+terms = ["snacks", "snack food", "confectionery"]
+products = [
+  { id = "namkeen", name = "Namkeen and ethnic snacks", terms = ["namkeen", "bhujia", "ethnic snacks", "traditional snacks"], alt = ["chips", "healthy_snacks"] },
+  { id = "chips", name = "Chips and extruded snacks", terms = ["potato chips", "chips", "wafers", "extruded snacks"], alt = ["namkeen", "healthy_snacks"] },
+  { id = "biscuits", name = "Biscuits and cookies", terms = ["biscuits", "biscuit", "cookies"], alt = ["cakes_bakery", "healthy_snacks"] },
+  { id = "chocolate", name = "Chocolate", terms = ["chocolate", "chocolates", "cocoa"], alt = ["confectionery", "mithai"] },
+  { id = "confectionery", name = "Candy, gum and mints", terms = ["candy", "candies", "chewing gum", "toffee", "mints"], alt = ["chocolate"] },
+  { id = "healthy_snacks", name = "Healthy snacks (makhana, bars, millet snacks)", terms = ["healthy snacks", "makhana", "fox nut", "protein bar", "millet snacks", "granola"], alt = ["namkeen", "chips"] },
+  { id = "dry_fruits", name = "Dry fruits and nuts", terms = ["dry fruits", "nuts", "almonds", "cashew"], alt = ["healthy_snacks"] },
+]
+
+[categories.breakfast_convenience]
+name = "Breakfast and convenience food"
+industry = "food_beverage"
+terms = ["convenience food", "processed food", "packaged food"]
+products = [
+  { id = "breakfast_cereal", name = "Breakfast cereals, oats and muesli", terms = ["breakfast cereal", "cornflakes", "oats", "muesli"], alt = ["ready_to_cook"] },
+  { id = "instant_noodles", name = "Instant noodles and pasta", terms = ["instant noodles", "noodles", "Maggi", "pasta"], alt = ["ready_to_eat"] },
+  { id = "ready_to_eat", name = "Ready-to-eat meals", terms = ["ready-to-eat", "ready to eat", "RTE food", "packaged meals"], alt = ["food_delivery", "cloud_kitchens"] },
+  { id = "ready_to_cook", name = "Ready-to-cook mixes and batters", terms = ["ready-to-cook", "ready to cook", "idli batter", "dosa batter", "instant mixes"], alt = ["ready_to_eat"] },
+  { id = "frozen_food", name = "Frozen food", terms = ["frozen food", "frozen foods", "frozen snacks", "frozen vegetables"], alt = ["ready_to_eat"] },
+]
+
+[categories.dairy]
+name = "Dairy"
+industry = "food_beverage"
+terms = ["dairy", "dairy products"]
+products = [
+  { id = "milk", name = "Packaged milk", terms = ["packaged milk", "milk", "A2 milk", "toned milk"], alt = ["plant_milk"] },
+  { id = "curd_yogurt", name = "Curd, yogurt and buttermilk", terms = ["curd", "yogurt", "yoghurt", "dahi", "buttermilk", "lassi"], alt = ["milk"] },
+  { id = "paneer_cheese", name = "Paneer and cheese", terms = ["paneer", "cheese"], alt = [] },
+  { id = "ghee_butter", name = "Ghee and butter", terms = ["ghee", "butter"], alt = ["edible_oil"] },
+  { id = "ice_cream", name = "Ice cream and frozen desserts", terms = ["ice cream", "ice-cream", "frozen dessert", "kulfi"], alt = ["mithai", "chocolate"] },
+  { id = "plant_milk", name = "Plant-based milk and dairy alternatives", terms = ["plant-based milk", "plant based milk", "almond milk", "oat milk", "soy milk", "vegan dairy"], alt = ["milk"] },
+]
+
+[categories.soft_beverages]
+name = "Non-alcoholic beverages"
+industry = "food_beverage"
+terms = ["non-alcoholic beverages", "beverages", "NARTD", "non-alcoholic ready-to-drink"]
+search = ["non-alcoholic beverages", "beverage", "beverages"]
+products = [
+  { id = "soft_drinks", name = "Carbonated soft drinks", terms = ["soft drink", "soft drinks", "carbonated", "cola", "aerated drink", "sparkling"], search = ["soft drink", "soft drinks", "carbonated", "cola", "aerated drink"], alt = ["fruit_juice", "packaged_water", "tea"] },
+  { id = "fruit_juice", name = "Juices and fruit drinks", terms = ["fruit juice", "juice", "juices", "mango drink", "fruit drink"], search = ["fruit juice", "juices", "fruit drink"], alt = ["soft_drinks"] },
+  { id = "packaged_water", name = "Packaged drinking water", terms = ["packaged drinking water", "bottled water", "mineral water"], alt = ["water_purifier"] },
+  { id = "energy_drinks", name = "Energy and sports drinks", terms = ["energy drink", "energy drinks", "sports drink", "hydration drink", "electrolyte"], search = ["energy drink", "energy drinks", "sports drink", "electrolyte drink"], alt = ["soft_drinks", "coffee"] },
+  { id = "rtd_tea_coffee", name = "Ready-to-drink tea and coffee", terms = ["ready-to-drink tea", "iced tea", "cold coffee", "RTD coffee", "RTD tea"], alt = ["tea", "coffee"] },
+  { id = "functional_beverages", name = "Functional and wellness drinks", terms = ["functional beverage", "functional drinks", "kombucha", "probiotic drink"], alt = ["soft_drinks", "health_drinks"] },
+]
+
+[categories.hot_beverages]
+name = "Tea, coffee and health drinks"
+industry = "food_beverage"
+terms = ["hot beverages", "tea and coffee"]
+products = [
+  { id = "tea", name = "Tea", terms = ["tea", "chai", "packaged tea", "tea brands"], alt = ["coffee", "green_tea"] },
+  { id = "green_tea", name = "Green and herbal tea", terms = ["green tea", "herbal tea", "kadha", "infusion tea"], alt = ["tea"] },
+  { id = "coffee", name = "Coffee", terms = ["coffee", "instant coffee", "filter coffee", "specialty coffee"], alt = ["tea", "cafes"] },
+  { id = "health_drinks", name = "Health and malted drinks", terms = ["health drink", "health drinks", "malted drink", "Horlicks", "Bournvita"], alt = ["protein_powder", "milk"] },
+]
+
+[categories.staples]
+name = "Staples and cooking essentials"
+industry = "food_beverage"
+terms = ["staples", "food staples", "kitchen staples"]
+products = [
+  { id = "edible_oil", name = "Edible oil", terms = ["edible oil", "cooking oil", "mustard oil", "sunflower oil", "groundnut oil"], alt = ["ghee_butter"] },
+  { id = "atta_flour", name = "Atta and flour", terms = ["atta", "wheat flour", "packaged flour"], alt = ["rice"] },
+  { id = "rice", name = "Branded rice", terms = ["branded rice", "basmati", "basmati rice", "packaged rice"], alt = ["atta_flour", "millets"] },
+  { id = "pulses", name = "Pulses and dals", terms = ["pulses", "dal", "lentils"], alt = [] },
+  { id = "spices", name = "Spices and masalas", terms = ["spices", "masala", "spice mix", "turmeric", "chilli powder"], alt = [] },
+  { id = "salt_sugar", name = "Salt, sugar and sweeteners", terms = ["iodised salt", "branded salt", "sugar substitute", "sweetener", "jaggery"], alt = [] },
+  { id = "millets", name = "Millets", terms = ["millets", "millet", "ragi", "jowar", "bajra"], alt = ["rice", "atta_flour"] },
+  { id = "honey", name = "Honey", terms = ["honey"], alt = ["salt_sugar"] },
+]
+
+[categories.condiments]
+name = "Sauces, spreads and condiments"
+industry = "food_beverage"
+terms = ["condiments", "sauces"]
+products = [
+  { id = "sauces", name = "Ketchup and sauces", terms = ["ketchup", "sauce", "sauces", "mayonnaise"], alt = [] },
+  { id = "spreads", name = "Jams, spreads and peanut butter", terms = ["jam", "spreads", "peanut butter", "chocolate spread"], alt = ["ghee_butter"] },
+  { id = "pickles", name = "Pickles and chutneys", terms = ["pickle", "pickles", "achar", "chutney"], alt = [] },
+]
+
+[categories.bakery_fresh]
+name = "Bakery, fresh and protein foods"
+industry = "food_beverage"
+terms = ["bakery", "fresh food"]
+products = [
+  { id = "bread", name = "Bread", terms = ["bread", "breads"], alt = ["breakfast_cereal"] },
+  { id = "cakes_bakery", name = "Cakes and bakery", terms = ["cakes", "bakery products", "bakery chain", "cake"], alt = ["mithai"] },
+  { id = "meat_seafood", name = "Meat, fish and eggs", terms = ["meat", "chicken", "seafood", "fish", "eggs"], alt = ["plant_based_meat"] },
+  { id = "plant_based_meat", name = "Plant-based meat", terms = ["plant-based meat", "plant based meat", "meat alternative", "mock meat", "alternative protein"], alt = ["meat_seafood"] },
+  { id = "fruits_vegetables", name = "Fresh fruits and vegetables", terms = ["fruits and vegetables", "fresh produce", "vegetables"], alt = ["online_grocery"] },
+]
+
+[categories.healthy_food]
+name = "Organic and better-for-you food"
+industry = "food_beverage"
+terms = ["organic food", "health food", "healthy food", "better-for-you"]
+products = [
+  { id = "organic_food", name = "Organic food", terms = ["organic food", "organic products", "organic farming produce"], alt = ["healthy_snacks"] },
+  { id = "sugar_free", name = "Sugar-free and diabetic food", terms = ["sugar-free", "sugar free", "diabetic food", "low sugar"], alt = ["salt_sugar"] },
+  { id = "high_protein", name = "High-protein foods", terms = ["high protein", "high-protein", "protein-rich food"], alt = ["protein_powder"] },
+]
+
+# ======================================================================= ALCOHOLIC BEVERAGES
+
+[categories.alcohol]
+name = "Alcoholic beverages"
+industry = "alcoholic_beverages"
+terms = ["alcoholic beverages", "alcohol", "liquor", "alcobev"]
+products = [
+  { id = "beer", name = "Beer", terms = ["beer", "lager", "beers"], alt = ["craft_beer", "rtd_cocktails", "whisky"] },
+  { id = "craft_beer", name = "Craft beer and microbreweries", terms = ["craft beer", "microbrewery", "microbreweries", "brewpub"], alt = ["beer"] },
+  { id = "whisky", name = "Whisky", terms = ["whisky", "whiskey", "single malt", "Indian single malt"], alt = ["rum", "beer"] },
+  { id = "rum", name = "Rum", terms = ["rum"], alt = ["whisky"] },
+  { id = "vodka_gin", name = "Vodka and gin", terms = ["vodka", "gin", "craft gin"], alt = ["whisky", "rtd_cocktails"] },
+  { id = "wine", name = "Wine", terms = ["wine", "wines", "winery"], alt = ["beer"] },
+  { id = "rtd_cocktails", name = "Ready-to-drink cocktails", terms = ["ready-to-drink cocktail", "RTD cocktail", "alcoholic RTD", "hard seltzer"], alt = ["beer", "vodka_gin"] },
+  { id = "non_alcoholic_beer", name = "Non-alcoholic and low-alcohol drinks", terms = ["non-alcoholic beer", "alcohol-free", "low-alcohol", "zero alcohol"], alt = ["beer", "soft_drinks"] },
+]
+
+# ======================================================================= HEALTH & WELLNESS
+
+[categories.supplements]
+name = "Supplements and nutraceuticals"
+industry = "health_wellness"
+terms = ["dietary supplements", "nutraceuticals", "nutritional supplements"]
+products = [
+  { id = "multivitamins", name = "Vitamins and minerals", terms = ["multivitamin", "multivitamins", "vitamin supplements", "vitamin D", "calcium supplements"], alt = ["health_drinks"] },
+  { id = "protein_powder", name = "Protein powder and sports nutrition", terms = ["protein powder", "whey protein", "sports nutrition", "protein supplements"], alt = ["high_protein", "health_drinks"] },
+  { id = "herbal_supplements", name = "Herbal supplements (ashwagandha, shilajit …)", terms = ["herbal supplements", "ashwagandha", "shilajit", "moringa"], alt = ["multivitamins", "ayurvedic_medicine"] },
+  { id = "gummies", name = "Gummies and new-format supplements", terms = ["gummies", "nutrition gummies", "effervescent tablets"], alt = ["multivitamins"] },
+  { id = "weight_management", name = "Weight management", terms = ["weight loss", "weight management", "obesity", "GLP-1", "semaglutide"], alt = ["fitness_centres", "telemedicine"] },
+]
+
+[categories.ayurveda]
+name = "Ayurveda and traditional wellness"
+industry = "health_wellness"
+terms = ["ayurveda", "ayurvedic", "AYUSH", "traditional medicine"]
+products = [
+  { id = "ayurvedic_medicine", name = "Ayurvedic medicines and chyawanprash", terms = ["ayurvedic medicine", "chyawanprash", "ayurvedic products", "herbal medicine"], alt = ["otc_medicines", "herbal_supplements"] },
+  { id = "otc_medicines", name = "OTC medicines (pain balms, cough and cold)", terms = ["OTC", "over-the-counter", "pain balm", "cough syrup", "antacid"], search = ["over-the-counter medicines", "OTC drugs", "self-medication"], alt = ["ayurvedic_medicine", "e_pharmacy"] },
+]
+
+[categories.intimate_wellness]
+name = "Sexual and intimate wellness"
+industry = "health_wellness"
+terms = ["sexual wellness", "intimate wellness", "intimate hygiene"]
+products = [
+  { id = "sanitary_pads", name = "Sanitary pads and period care", terms = ["sanitary pad", "sanitary pads", "sanitary napkin", "menstrual hygiene", "period care"], alt = ["menstrual_cups"] },
+  { id = "menstrual_cups", name = "Menstrual cups, tampons and period underwear", terms = ["menstrual cup", "menstrual cups", "tampon", "tampons", "period underwear", "period panties"], alt = ["sanitary_pads"] },
+  { id = "condoms", name = "Condoms and contraception", terms = ["condom", "condoms", "contraceptive", "contraception"], alt = [] },
+  { id = "sexual_wellness", name = "Sexual wellness products", terms = ["sexual wellness", "lubricant", "sexual health products"], alt = ["condoms", "telemedicine"] },
+  { id = "adult_diapers", name = "Adult diapers and incontinence care", terms = ["adult diaper", "adult diapers", "incontinence"], alt = [] },
+]
+
+[categories.fitness]
+name = "Fitness and wellness services"
+industry = "health_wellness"
+terms = ["fitness", "wellness"]
+products = [
+  { id = "fitness_centres", name = "Gyms and fitness centres", terms = ["gym", "gyms", "fitness centre", "fitness center", "cult.fit"], alt = ["fitness_apps", "yoga"] },
+  { id = "fitness_apps", name = "Fitness and health apps", terms = ["fitness app", "fitness apps", "health app", "workout app"], alt = ["fitness_centres", "fitness_band"] },
+  { id = "yoga", name = "Yoga and meditation", terms = ["yoga", "meditation", "mindfulness"], alt = ["fitness_centres", "mental_health"] },
+  { id = "mental_health", name = "Mental health and therapy apps", terms = ["mental health app", "online therapy", "mental wellness", "counselling app"], alt = ["yoga", "telemedicine"] },
+  { id = "sleep", name = "Sleep products and sleep tech", terms = ["sleep", "sleep tech", "sleep aid"], search = ["sleep quality", "sleep products", "sleep technology"], alt = ["mattresses"] },
+]
+
+# ======================================================================= HOME & KITCHEN
+
+[categories.furniture_decor]
+name = "Furniture and home decor"
+industry = "home_kitchen"
+terms = ["furniture", "home decor", "home furnishing", "interiors"]
+products = [
+  { id = "furniture", name = "Furniture", terms = ["furniture", "sofa", "modular furniture"], alt = ["resale", "furniture_rental"] },
+  { id = "furniture_rental", name = "Furniture and appliance rental", terms = ["furniture rental", "rent furniture", "appliance rental"], alt = ["furniture"] },
+  { id = "mattresses", name = "Mattresses and sleep", terms = ["mattress", "mattresses"], alt = ["furniture"] },
+  { id = "home_decor", name = "Home decor", terms = ["home decor", "home décor", "wall art", "decor items"], alt = [] },
+  { id = "home_textiles", name = "Bedsheets, curtains and home textiles", terms = ["bedsheets", "bed linen", "curtains", "home textiles", "towels"], alt = [] },
+  { id = "modular_kitchen", name = "Modular kitchens and home interiors", terms = ["modular kitchen", "home interiors", "interior design"], alt = ["furniture"] },
+  { id = "paints", name = "Paints and home improvement", terms = ["paints", "decorative paints", "home improvement", "waterproofing"], search = ["decorative paints", "paint industry", "home improvement"], alt = ["home_decor"] },
+]
+
+[categories.kitchen]
+name = "Kitchen appliances and cookware"
+industry = "home_kitchen"
+terms = ["kitchen appliances", "small appliances", "kitchenware"]
+products = [
+  { id = "mixer_grinder", name = "Mixer grinders and food processors", terms = ["mixer grinder", "mixer grinders", "food processor", "blender"], alt = [] },
+  { id = "air_fryer", name = "Air fryers, ovens and new cooking appliances", terms = ["air fryer", "air fryers", "microwave oven", "OTG oven"], alt = ["induction_cooktop"] },
+  { id = "induction_cooktop", name = "Gas stoves, induction and chimneys", terms = ["induction cooktop", "gas stove", "kitchen chimney", "cooktop"], alt = ["air_fryer"] },
+  { id = "cookware", name = "Cookware", terms = ["cookware", "pressure cooker", "non-stick", "utensils"], alt = [] },
+  { id = "water_purifier", name = "Water purifiers", terms = ["water purifier", "water purifiers", "RO purifier", "water filter"], alt = ["packaged_water"] },
+  { id = "kitchen_storage", name = "Kitchen storage and bottles", terms = ["kitchen storage", "water bottles", "lunch box", "containers"], alt = [] },
+]
+
+[categories.home_care]
+name = "Home care and cleaning"
+industry = "home_kitchen"
+terms = ["home care", "household cleaning products", "cleaning products"]
+products = [
+  { id = "detergent", name = "Laundry detergent", terms = ["detergent", "detergents", "washing powder", "laundry liquid"], alt = ["laundry_services"] },
+  { id = "dishwash", name = "Dishwash", terms = ["dishwash", "dish wash", "dishwashing liquid", "dishwasher"], alt = [] },
+  { id = "surface_cleaners", name = "Floor, toilet and surface cleaners", terms = ["floor cleaner", "toilet cleaner", "surface cleaner", "disinfectant"], alt = [] },
+  { id = "air_freshener", name = "Air fresheners", terms = ["air freshener", "air fresheners", "room freshener"], alt = ["attar"] },
+  { id = "pest_control", name = "Mosquito repellents and pest control", terms = ["mosquito repellent", "mosquito repellents", "insecticide", "pest control"], alt = [] },
+  { id = "laundry_services", name = "Laundry and home services", terms = ["laundry service", "dry cleaning", "home services", "house cleaning service"], alt = ["detergent", "salons"] },
+  { id = "air_purifier", name = "Air purifiers", terms = ["air purifier", "air purifiers", "air quality"], alt = [] },
+]
+
+# ======================================================================= CONSUMER ELECTRONICS
+
+[categories.mobile_computing]
+name = "Phones and computing"
+industry = "consumer_electronics"
+terms = ["consumer electronics", "electronics"]
+products = [
+  { id = "smartphones", name = "Smartphones", terms = ["smartphone", "smartphones", "mobile phone", "mobile phones", "handset"], alt = ["refurbished_phones", "feature_phones"] },
+  { id = "feature_phones", name = "Feature phones", terms = ["feature phone", "feature phones"], alt = ["smartphones"] },
+  { id = "refurbished_phones", name = "Refurbished and used phones", terms = ["refurbished phone", "refurbished smartphones", "used phones", "second-hand phones", "refurbished"], alt = ["smartphones"] },
+  { id = "laptops", name = "Laptops and PCs", terms = ["laptop", "laptops", "personal computer", "PCs", "tablets"], alt = ["smartphones"] },
+  { id = "mobile_accessories", name = "Chargers, power banks and accessories", terms = ["power bank", "chargers", "mobile accessories", "phone case"], alt = [] },
+]
+
+[categories.audio_wearables]
+name = "Audio and wearables"
+industry = "consumer_electronics"
+terms = ["wearables", "audio devices", "hearables"]
+products = [
+  { id = "earbuds", name = "Earbuds (TWS) and headphones", terms = ["earbuds", "TWS", "true wireless", "headphones", "earphones", "neckband"], alt = ["speakers"] },
+  { id = "speakers", name = "Speakers and soundbars", terms = ["bluetooth speaker", "speakers", "soundbar", "smart speaker"], alt = ["earbuds"] },
+  { id = "smartwatch", name = "Smartwatches", terms = ["smartwatch", "smartwatches", "smart watch"], alt = ["fitness_band", "watches"] },
+  { id = "fitness_band", name = "Fitness bands and smart rings", terms = ["fitness band", "fitness tracker", "smart ring", "wearable fitness"], alt = ["smartwatch"] },
+]
+
+[categories.home_appliances]
+name = "TVs and large appliances"
+industry = "consumer_electronics"
+terms = ["consumer durables", "home appliances", "white goods"]
+products = [
+  { id = "televisions", name = "Televisions", terms = ["television", "televisions", "smart TV", "LED TV"], alt = ["ott_video", "laptops"] },
+  { id = "air_conditioners", name = "Air conditioners and coolers", terms = ["air conditioner", "air conditioners", "AC", "air cooler", "air coolers"], alt = ["fans"] },
+  { id = "refrigerators", name = "Refrigerators", terms = ["refrigerator", "refrigerators", "fridge"], alt = [] },
+  { id = "washing_machines", name = "Washing machines", terms = ["washing machine", "washing machines"], alt = ["laundry_services"] },
+  { id = "fans", name = "Fans and lighting", terms = ["ceiling fan", "fans", "LED bulbs", "lighting"], search = ["ceiling fans", "LED lighting", "LED bulbs"], alt = ["air_conditioners"] },
+  { id = "smart_home", name = "Smart home devices and security cameras", terms = ["smart home", "smart plug", "security camera", "CCTV", "smart lock"], alt = [] },
+]
+
+# ======================================================================= BABY, KIDS, PET
+
+[categories.baby_care]
+name = "Baby care"
+industry = "baby_kids"
+terms = ["baby care", "baby products", "infant care"]
+products = [
+  { id = "diapers", name = "Baby diapers", terms = ["diaper", "diapers", "nappies", "cloth diaper"], alt = ["baby_wipes"] },
+  { id = "baby_food", name = "Baby food and infant formula", terms = ["baby food", "infant formula", "infant food", "weaning food"], alt = ["milk"] },
+  { id = "baby_personal_care", name = "Baby skin and hair care", terms = ["baby lotion", "baby oil", "baby shampoo", "baby skincare", "baby powder"], alt = ["ayurvedic_beauty"] },
+  { id = "baby_wipes", name = "Baby wipes", terms = ["baby wipes", "wet wipes"], alt = ["diapers"] },
+  { id = "baby_gear", name = "Strollers, car seats and baby gear", terms = ["stroller", "baby gear", "car seat", "baby carrier"], alt = [] },
+]
+
+[categories.kids]
+name = "Kids' products"
+industry = "baby_kids"
+terms = ["kids products", "children's products"]
+products = [
+  { id = "toys", name = "Toys and games", terms = ["toys", "toy", "board games", "educational toys"], alt = ["online_gaming", "k12_edtech"] },
+  { id = "stationery", name = "Stationery and school supplies", terms = ["stationery", "school supplies", "notebooks", "pens"], alt = [] },
+  { id = "kids_nutrition", name = "Kids' nutrition", terms = ["kids nutrition", "children's nutrition", "nutrition for kids"], alt = ["health_drinks", "baby_food"] },
+]
+
+[categories.pets]
+name = "Pet care"
+industry = "pet_care"
+terms = ["pet care", "pet industry", "pet owners", "pet ownership", "pet parents"]
+products = [
+  { id = "pet_food", name = "Pet food (dog and cat)", terms = ["pet food", "dog food", "cat food", "pet treats"], alt = ["home_cooked_pet_food"] },
+  { id = "home_cooked_pet_food", name = "Fresh and home-cooked pet food", terms = ["fresh pet food", "home-cooked pet food", "home cooked food for dogs"], alt = ["pet_food"] },
+  { id = "pet_services", name = "Pet grooming, vets and services", terms = ["pet grooming", "veterinary", "vet clinic", "pet boarding", "pet insurance"], alt = [] },
+  { id = "pet_accessories", name = "Pet accessories", terms = ["pet accessories", "pet toys", "dog collar"], alt = [] },
+]
+
+# ======================================================================= RESTAURANTS & FOOD SERVICE
+
+[categories.food_service]
+name = "Restaurants and food service"
+industry = "restaurants_food_service"
+terms = ["restaurant industry", "food service", "foodservice", "eating out", "dining out"]
+products = [
+  { id = "qsr", name = "Quick-service restaurants (pizza, burger, chicken)", terms = ["quick service restaurant", "QSR", "fast food", "pizza", "burger", "fried chicken"], alt = ["food_delivery", "cloud_kitchens"] },
+  { id = "cafes", name = "Cafes and coffee chains", terms = ["cafe", "café", "coffee chain", "coffee shop", "Starbucks"], alt = ["coffee", "qsr"] },
+  { id = "casual_dining", name = "Casual and fine dining", terms = ["casual dining", "fine dining", "restaurant", "restaurants"], alt = ["qsr", "food_delivery"] },
+  { id = "cloud_kitchens", name = "Cloud kitchens", terms = ["cloud kitchen", "cloud kitchens", "ghost kitchen", "dark kitchen"], alt = ["casual_dining", "qsr"] },
+  { id = "food_delivery", name = "Online food delivery", terms = ["food delivery", "online food ordering", "food delivery app", "Zomato", "Swiggy"], alt = ["ready_to_eat", "cloud_kitchens", "quick_commerce"] },
+  { id = "mithai", name = "Sweets (mithai) and Indian snacks chains", terms = ["mithai", "sweet shop", "Indian sweets", "Haldiram"], alt = ["chocolate", "cakes_bakery"] },
+  { id = "bars_pubs", name = "Bars, pubs and nightlife", terms = ["bars", "pubs", "nightlife", "brewpub"], search = ["bars and pubs", "nightlife", "pub"], alt = ["beer", "craft_beer"] },
+]
+
+# ======================================================================= E-COMMERCE & RETAIL
+
+[categories.ecommerce]
+name = "E-commerce and retail"
+industry = "ecommerce_quick_commerce"
+terms = ["e-commerce", "ecommerce", "online retail", "online shopping"]
+products = [
+  { id = "marketplaces", name = "Online marketplaces", terms = ["online marketplace", "Amazon", "Flipkart", "Meesho", "online shopping"], alt = ["quick_commerce", "modern_retail"] },
+  { id = "quick_commerce", name = "Quick commerce", terms = ["quick commerce", "q-commerce", "10-minute delivery", "Blinkit", "Zepto", "Instamart"], alt = ["online_grocery", "kirana"] },
+  { id = "online_grocery", name = "Online grocery", terms = ["online grocery", "grocery delivery", "BigBasket", "e-grocery"], alt = ["quick_commerce", "kirana"] },
+  { id = "social_commerce", name = "Social commerce and influencer selling", terms = ["social commerce", "influencer marketing", "live commerce", "creator commerce"], alt = ["marketplaces"] },
+  { id = "d2c_brands", name = "D2C brands (direct-to-consumer)", terms = ["D2C", "direct-to-consumer", "DTC brand", "digital-first brand"], alt = ["marketplaces", "modern_retail"] },
+  { id = "resale", name = "Resale and recommerce", terms = ["resale", "recommerce", "second-hand", "pre-owned", "thrift"], alt = ["refurbished_phones", "used_cars"] },
+  { id = "kirana", name = "Kirana stores and general trade", terms = ["kirana", "kirana stores", "general trade", "mom-and-pop stores"], alt = ["quick_commerce", "modern_retail"] },
+  { id = "modern_retail", name = "Supermarkets and modern retail", terms = ["modern retail", "supermarket", "hypermarket", "modern trade", "DMart"], alt = ["kirana", "quick_commerce"] },
+  { id = "cod_returns", name = "Cash on delivery and returns", terms = ["cash on delivery", "product returns", "return policy", "COD"], search = ["cash on delivery", "product returns", "return policy"], alt = ["upi"] },
+]
+
+# ======================================================================= TRAVEL & HOSPITALITY
+
+[categories.travel]
+name = "Travel and hospitality"
+industry = "travel_hospitality"
+terms = ["travel", "tourism", "hospitality"]
+products = [
+  { id = "hotels", name = "Hotels", terms = ["hotel", "hotels", "hotel industry"], alt = ["homestays"] },
+  { id = "homestays", name = "Homestays and short-term rentals", terms = ["homestay", "homestays", "Airbnb", "short-term rental", "vacation rental"], alt = ["hotels"] },
+  { id = "online_travel", name = "Online travel booking", terms = ["online travel", "online travel agency", "travel booking", "MakeMyTrip", "OTA"], alt = ["hotels"] },
+  { id = "air_travel", name = "Airlines and air travel", terms = ["airline", "airlines", "air travel", "low-cost carrier"], alt = ["rail_bus"] },
+  { id = "rail_bus", name = "Bus and rail travel", terms = ["bus travel", "intercity bus", "rail travel", "train travel", "redBus"], alt = ["air_travel"] },
+  { id = "experiences", name = "Holidays, experiences and religious tourism", terms = ["holiday packages", "experiential travel", "religious tourism", "spiritual tourism", "pilgrimage"], alt = ["hotels"] },
+  { id = "coworking", name = "Co-living and co-working", terms = ["co-living", "coliving", "co-working", "coworking"], alt = ["hotels"] },
+]
+
+# ======================================================================= EDUCATION
+
+[categories.education]
+name = "Education"
+industry = "education"
+terms = ["education", "edtech"]
+products = [
+  { id = "k12_edtech", name = "K-12 edtech and tutoring", terms = ["K-12", "online tutoring", "school edtech", "BYJU'S", "online learning"], alt = ["test_prep", "toys"] },
+  { id = "test_prep", name = "Test prep and coaching", terms = ["coaching", "test preparation", "JEE", "NEET", "UPSC", "competitive exams"], search = ["coaching centres", "test preparation", "competitive examination"], alt = ["k12_edtech"] },
+  { id = "upskilling", name = "Upskilling and online higher education", terms = ["upskilling", "online degree", "online MBA", "MOOC", "professional courses"], alt = ["test_prep"] },
+  { id = "language_learning", name = "Language and English learning", terms = ["language learning", "English speaking course", "spoken English", "Duolingo"], alt = ["upskilling"] },
+  { id = "preschool", name = "Preschools and daycare", terms = ["preschool", "playschool", "daycare", "early childhood education"], alt = ["k12_edtech"] },
+]
+
+# ======================================================================= HEALTHCARE SERVICES
+
+[categories.healthcare]
+name = "Healthcare services"
+industry = "healthcare_services"
+terms = ["healthcare services", "healthcare", "health services"]
+products = [
+  { id = "telemedicine", name = "Telemedicine and online consultation", terms = ["telemedicine", "teleconsultation", "online doctor consultation", "telehealth", "digital health"], alt = ["hospitals"] },
+  { id = "e_pharmacy", name = "E-pharmacy", terms = ["e-pharmacy", "online pharmacy", "epharmacy", "medicine delivery"], alt = ["otc_medicines"] },
+  { id = "diagnostics", name = "Diagnostics and lab tests", terms = ["diagnostics", "diagnostic centre", "pathology lab", "lab tests", "home sample collection"], alt = ["hospitals"] },
+  { id = "hospitals", name = "Hospitals", terms = ["hospital", "hospitals", "multispecialty hospital"], alt = ["telemedicine"] },
+  { id = "dental_clinics", name = "Dental clinics and aligners", terms = ["dental clinic", "dental clinics", "clear aligners", "dental care"], alt = [] },
+  { id = "eye_care_clinics", name = "Eye-care clinics", terms = ["eye hospital", "eye care", "cataract surgery", "LASIK"], alt = ["spectacles"] },
+  { id = "fertility", name = "IVF and fertility", terms = ["IVF", "fertility clinic", "fertility treatment", "infertility"], alt = [] },
+  { id = "home_healthcare", name = "Home healthcare and elder care", terms = ["home healthcare", "home health care", "elder care", "elderly care", "senior care"], alt = ["hospitals"] },
+]
+
+# ======================================================================= MEDIA & ENTERTAINMENT
+
+[categories.media]
+name = "Media and entertainment"
+industry = "media_entertainment"
+terms = ["media and entertainment", "entertainment", "digital media"]
+products = [
+  { id = "ott_video", name = "OTT video streaming", terms = ["OTT", "video streaming", "streaming platform", "Netflix", "JioHotstar", "subscription video"], alt = ["televisions", "short_video", "cinema"] },
+  { id = "short_video", name = "Short video and creator platforms", terms = ["short video", "short-form video", "Instagram Reels", "YouTube Shorts", "content creators"], alt = ["ott_video"] },
+  { id = "music_streaming", name = "Music and audio streaming", terms = ["music streaming", "Spotify", "audio streaming", "podcast", "podcasts"], alt = ["short_video"] },
+  { id = "online_gaming", name = "Online and mobile gaming", terms = ["online gaming", "mobile games", "mobile gaming", "video games", "esports"], alt = ["fantasy_sports", "ott_video"] },
+  { id = "fantasy_sports", name = "Fantasy sports and real-money gaming", terms = ["fantasy sports", "real-money gaming", "Dream11", "rummy", "online betting"], alt = ["online_gaming"] },
+  { id = "cinema", name = "Cinema and live events", terms = ["cinema", "multiplex", "box office", "live events", "concerts"], alt = ["ott_video"] },
+  { id = "digital_news", name = "Digital news and subscriptions", terms = ["digital news", "news subscription", "news apps", "paywall"], alt = ["short_video"] },
+]
+
+# ======================================================================= MOBILITY
+
+[categories.mobility]
+name = "Mobility and automotive"
+industry = "mobility"
+terms = ["mobility", "automotive", "transportation"]
+products = [
+  { id = "electric_two_wheelers", name = "Electric two-wheelers", terms = ["electric two-wheeler", "electric two-wheelers", "electric scooter", "e-scooter", "electric motorcycle"], alt = ["two_wheelers", "ride_hailing"] },
+  { id = "two_wheelers", name = "Motorcycles and scooters", terms = ["two-wheeler", "two-wheelers", "motorcycle", "motorcycles", "scooter"], alt = ["electric_two_wheelers", "used_cars"] },
+  { id = "electric_cars", name = "Electric cars", terms = ["electric car", "electric cars", "EV", "electric vehicle", "electric vehicles"], alt = ["cars"] },
+  { id = "cars", name = "Passenger cars", terms = ["passenger car", "passenger cars", "car buyers", "SUV", "car purchase"], alt = ["used_cars", "electric_cars", "ride_hailing"] },
+  { id = "used_cars", name = "Used cars", terms = ["used car", "used cars", "pre-owned car", "second-hand car"], alt = ["cars", "vehicle_rental"] },
+  { id = "ride_hailing", name = "Ride-hailing and bike taxis", terms = ["ride-hailing", "ride hailing", "Ola", "Uber", "Rapido", "bike taxi", "cab aggregator"], search = ["ride-hailing", "ride hailing", "ride sharing", "Uber", "bike taxi"], alt = ["two_wheelers", "cars"] },
+  { id = "vehicle_rental", name = "Self-drive rentals and vehicle subscription", terms = ["self-drive", "car rental", "bike rental", "vehicle subscription"], alt = ["used_cars", "ride_hailing"] },
+  { id = "ev_charging", name = "EV charging", terms = ["EV charging", "charging station", "charging stations", "battery swapping"], alt = [] },
+]
+
+# ======================================================================= FINTECH
+
+[categories.payments]
+name = "Payments"
+industry = "payments"
+terms = ["digital payments", "payments"]
+products = [
+  { id = "upi", name = "UPI and mobile payments", terms = ["UPI", "unified payments interface", "mobile payment", "mobile payments", "QR code payment"], alt = ["cards", "digital_wallets", "cod_returns"] },
+  { id = "digital_wallets", name = "Digital wallets", terms = ["digital wallet", "e-wallet", "mobile wallet", "Paytm", "PhonePe", "Google Pay"], alt = ["upi", "cards"] },
+  { id = "cards", name = "Credit and debit cards", terms = ["credit card", "credit cards", "debit card", "card payment"], alt = ["upi", "bnpl"] },
+  { id = "payment_gateways", name = "Payment gateways and merchant payments", terms = ["payment gateway", "merchant payment", "merchant payments", "online payment", "point of sale", "P2M", "payment aggregator"], search = ["payment gateway", "merchant payment", "online payment", "point of sale"], alt = ["upi"] },
+  { id = "cross_border", name = "Cross-border payments and remittances", terms = ["remittance", "remittances", "cross-border payments", "forex card"], alt = [] },
+]
+
+[categories.lending]
+name = "Lending"
+industry = "digital_lending"
+terms = ["digital lending", "fintech lending", "consumer credit"]
+products = [
+  { id = "bnpl", name = "Buy now, pay later", terms = ["buy now pay later", "buy now, pay later", "BNPL", "pay later"], alt = ["cards", "personal_loans"] },
+  { id = "personal_loans", name = "Digital personal loans", terms = ["personal loan", "instant loan", "loan app", "digital lending", "peer-to-peer lending"], alt = ["bnpl", "gold_loans", "cards"] },
+  { id = "msme_credit", name = "MSME and small-business credit", terms = ["MSME credit", "MSME finance", "small business lending", "SME lending", "working capital"], alt = ["microfinance"] },
+  { id = "microfinance", name = "Microfinance", terms = ["microfinance", "microcredit", "self-help group", "joint liability group"], alt = ["gold_loans", "personal_loans"] },
+  { id = "gold_loans", name = "Gold loans", terms = ["gold loan", "gold loans", "loan against gold"], alt = ["personal_loans", "microfinance"] },
+  { id = "housing_finance", name = "Home and vehicle loans", terms = ["housing finance", "home loan", "vehicle finance", "auto loan", "two-wheeler loan"], alt = [] },
+  { id = "education_loans", name = "Education loans", terms = ["education loan", "education loans", "student loan"], alt = ["personal_loans"] },
+]
+
+[categories.insurance]
+name = "Insurance"
+industry = "insurance"
+terms = ["insurance", "insurtech"]
+products = [
+  { id = "health_insurance", name = "Health insurance", terms = ["health insurance", "medical insurance", "mediclaim"], alt = ["hospitals"] },
+  { id = "life_insurance", name = "Life and term insurance", terms = ["life insurance", "term insurance", "term plan"], alt = ["mutual_funds"] },
+  { id = "motor_insurance", name = "Motor and general insurance", terms = ["motor insurance", "general insurance", "car insurance", "two-wheeler insurance"], alt = [] },
+  { id = "micro_insurance", name = "Micro and embedded insurance", terms = ["micro insurance", "microinsurance", "embedded insurance", "crop insurance"], alt = [] },
+]
+
+[categories.investing]
+name = "Wealth and investing"
+industry = "wealth_broking"
+terms = ["retail investing", "wealth management", "personal finance"]
+products = [
+  { id = "mutual_funds", name = "Mutual funds and SIPs", terms = ["mutual fund", "mutual funds", "SIP", "systematic investment plan"], search = ["mutual fund", "mutual funds", "systematic investment plan"], alt = ["stock_broking", "fixed_deposits"] },
+  { id = "stock_broking", name = "Stock broking and trading apps", terms = ["stock broking", "trading app", "retail investor", "online trading", "demat", "F&O"], search = ["stock market participation", "retail investor", "online trading", "trading app"], alt = ["mutual_funds"] },
+  { id = "digital_gold", name = "Digital gold, crypto and alternative investments", terms = ["digital gold", "gold investment", "cryptocurrency", "crypto", "sovereign gold bond"], alt = ["gold_jewellery", "mutual_funds"] },
+  { id = "fixed_deposits", name = "Fixed deposits and savings", terms = ["fixed deposit", "fixed deposits", "savings account", "recurring deposit"], alt = ["mutual_funds"] },
+  { id = "pensions", name = "Retirement and pensions", terms = ["pension", "NPS", "retirement planning", "national pension system"], search = ["pension", "retirement planning", "national pension system"], alt = ["mutual_funds", "life_insurance"] },
+]
+
+[categories.banking]
+name = "Banking"
+industry = "banking"
+terms = ["banking", "retail banking"]
+products = [
+  { id = "neobanking", name = "Digital and neo-banking", terms = ["neobank", "neo-bank", "digital banking", "mobile banking", "internet banking"], alt = ["upi"] },
+  { id = "financial_inclusion", name = "Financial inclusion and small finance banks", terms = ["financial inclusion", "small finance bank", "Jan Dhan", "unbanked", "payments bank"], alt = ["microfinance"] },
+]
+
+[categories.fintech_infra]
+name = "Fintech infrastructure"
+industry = "fintech_infrastructure"
+terms = ["fintech infrastructure", "financial technology"]
+products = [
+  { id = "account_aggregator", name = "Account aggregators and open finance", terms = ["account aggregator", "open banking", "open finance"], alt = [] },
+  { id = "digital_kyc", name = "Digital KYC, identity and fraud", terms = ["eKYC", "e-KYC", "video KYC", "Aadhaar authentication", "digital identity", "payment fraud", "cyber fraud"], alt = [] },
+]

@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:46:28+00:00",
+ "found": 2411,
+ "full_at": "",
+ "id": "upi",
+ "papers": [
+  "W1531029141",
+  "W2790330631",
+  "W2999713194",
+  "W2964703009",
+  "W2889672044",
+  "W4296819175",
+  "W2528705501",
+  "W2891880380",
+  "W3120836833",
+  "W3203012545",
+  "W4386162878",
+  "W3082928008",
+  "W4230720828",
+  "W3156884261",
+  "W4405973695"
+ ],
+ "query": "(UPI OR \"unified payments interface\" OR \"mobile payment\" OR \"mobile payments\" OR \"m-payment\" OR \"QR code payment\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W1531029141": 1.0,
+  "W2528705501": 0.94,
+  "W2790330631": 0.99,
+  "W2889672044": 0.96,
+  "W2891880380": 0.93,
+  "W2964703009": 0.97,
+  "W2999713194": 0.98,
+  "W3082928008": 0.89,
+  "W3120836833": 0.92,
+  "W3156884261": 0.87,
+  "W3203012545": 0.91,
+  "W4230720828": 0.88,
+  "W4296819175": 0.95,
+  "W4386162878": 0.9,
+  "W4405973695": 0.86
+ },
+ "years": {}
+}

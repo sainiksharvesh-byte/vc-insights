@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:37+00:00",
+ "found": 324,
+ "full_at": "",
+ "id": "furniture",
+ "papers": [
+  "W2955006753",
+  "W3011682225",
+  "W4408090936",
+  "W3047965731",
+  "W4304161497",
+  "W2222125390",
+  "W7133961040",
+  "W7140404439",
+  "W2709487834",
+  "W7204759584",
+  "W4406112948",
+  "W4224041969",
+  "W2327025521",
+  "W4385951468",
+  "W4395022270"
+ ],
+ "query": "(furniture OR \"home decor\" OR \"home furnishing\" OR mattress) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2222125390": 0.95,
+  "W2327025521": 0.88,
+  "W2709487834": 0.92,
+  "W2955006753": 1.0,
+  "W3011682225": 0.99,
+  "W3047965731": 0.97,
+  "W4224041969": 0.89,
+  "W4304161497": 0.96,
+  "W4385951468": 0.87,
+  "W4395022270": 0.86,
+  "W4406112948": 0.9,
+  "W4408090936": 0.98,
+  "W7133961040": 0.94,
+  "W7140404439": 0.93,
+  "W7204759584": 0.91
+ },
+ "years": {}
+}

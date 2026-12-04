@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-04T18:51:20+00:00",
+ "found": 30,
+ "full_at": "2026-12-04T18:51:20+00:00",
+ "id": "face_wash",
+ "papers": [
+  "W2158865771",
+  "W7115901011",
+  "W7124149954",
+  "W4409530225"
+ ],
+ "query": "(\"face wash\" OR facewash OR cleanser OR \"facial cleanser\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2158865771": 0.9544,
+  "W4409530225": 0.1648,
+  "W7115901011": 0.8379,
+  "W7124149954": 0.724
+ },
+ "years": {
+  "2007": 1,
+  "2011": 1,
+  "2014": 1,
+  "2015": 2,
+  "2016": 2,
+  "2020": 2,
+  "2021": 4,
+  "2022": 4,
+  "2023": 3,
+  "2024": 2,
+  "2025": 6,
+  "2026": 2
+ }
+}

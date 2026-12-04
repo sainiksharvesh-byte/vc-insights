@@ -33,9 +33,18 @@ jobs:
       # secret, the free daily budget is shared per IP, so a cut-short run resumes the next day.
       - name: Research papers
         continue-on-error: true
+        timeout-minutes: 120
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python -m pipeline.run collect papers
+      # News headlines: one round of 40 products here; news-collect.yml does the rest through the day.
+      - name: News
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python -m pipeline.run collect news --limit 40
+      - name: Health check
+        if: always()
+        run: python -m pipeline.health
       - run: python -m pipeline.run status
       - name: Save database
         if: always()

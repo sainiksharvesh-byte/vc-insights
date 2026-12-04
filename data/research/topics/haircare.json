@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:25+00:00",
+ "found": 138,
+ "full_at": "",
+ "id": "haircare",
+ "papers": [
+  "W7219402055",
+  "W7166838918",
+  "W4413005224",
+  "W1878350759",
+  "W2910526921",
+  "W2045509298",
+  "W2621059047",
+  "W2773142305",
+  "W4386998668",
+  "W7159858772",
+  "W7172105117",
+  "W3105347549",
+  "W7124149954",
+  "W2782032571",
+  "W2509502781"
+ ],
+ "query": "(haircare OR \"hair care\" OR shampoo OR \"hair oil\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1878350759": 0.97,
+  "W2045509298": 0.95,
+  "W2509502781": 0.86,
+  "W2621059047": 0.94,
+  "W2773142305": 0.93,
+  "W2782032571": 0.87,
+  "W2910526921": 0.96,
+  "W3105347549": 0.89,
+  "W4386998668": 0.92,
+  "W4413005224": 0.98,
+  "W7124149954": 0.88,
+  "W7159858772": 0.91,
+  "W7166838918": 0.99,
+  "W7172105117": 0.9,
+  "W7219402055": 1.0
+ },
+ "years": {}
+}

@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:09+00:00",
+ "found": 301,
+ "full_at": "",
+ "id": "digital_gold",
+ "papers": [
+  "W7125897399",
+  "W4387876768",
+  "W4391731380",
+  "W4410479401",
+  "W1968899861",
+  "W4409626168",
+  "W4416334676",
+  "W2893275330",
+  "W7169493179",
+  "W4376644660",
+  "W4413416774",
+  "W4416358162",
+  "W7156695212",
+  "W4409189709",
+  "W7138897037"
+ ],
+ "query": "(\"digital gold\" OR \"gold investment\" OR \"cryptocurrency investment\" OR crypto) AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W1968899861": 0.96,
+  "W2893275330": 0.93,
+  "W4376644660": 0.91,
+  "W4387876768": 0.99,
+  "W4391731380": 0.98,
+  "W4409189709": 0.87,
+  "W4409626168": 0.95,
+  "W4410479401": 0.97,
+  "W4413416774": 0.9,
+  "W4416334676": 0.94,
+  "W4416358162": 0.89,
+  "W7125897399": 1.0,
+  "W7138897037": 0.86,
+  "W7156695212": 0.88,
+  "W7169493179": 0.92
+ },
+ "years": {}
+}

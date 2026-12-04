@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-04T17:46:45+00:00",
+ "found": 321,
+ "full_at": "",
+ "id": "msme_credit",
+ "papers": [
+  "W3155563957",
+  "W35477126",
+  "W4410699946",
+  "W2331776963",
+  "W7220232135",
+  "W7134911032",
+  "W7217038851",
+  "W7218157631",
+  "W7167499776",
+  "W4413474894",
+  "W4415543686",
+  "W4412175846",
+  "W4414915571",
+  "W7222626125"
+ ],
+ "query": "(\"MSME credit\" OR \"MSME finance\" OR \"small business lending\" OR \"SME lending\" OR \"working capital\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2331776963": 0.97,
+  "W3155563957": 1.0,
+  "W35477126": 0.99,
+  "W4410699946": 0.98,
+  "W4412175846": 0.89,
+  "W4413474894": 0.91,
+  "W4414915571": 0.88,
+  "W4415543686": 0.9,
+  "W7134911032": 0.95,
+  "W7167499776": 0.92,
+  "W7217038851": 0.94,
+  "W7218157631": 0.93,
+  "W7220232135": 0.96,
+  "W7222626125": 0.87
+ },
+ "years": {}
+}

@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:49+00:00",
+ "found": 388,
+ "full_at": "",
+ "id": "footwear",
+ "papers": [
+  "W2940808907",
+  "W2226566767",
+  "W7134120876",
+  "W3204203431",
+  "W3005896899",
+  "W4391934967",
+  "W2055223615",
+  "W2285076550",
+  "W3116908685",
+  "W4412651704",
+  "W7155373635",
+  "W2158709316",
+  "W2896943376",
+  "W3124336351",
+  "W2951704476"
+ ],
+ "query": "(footwear OR shoes OR sneakers OR \"sports shoes\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2055223615": 0.94,
+  "W2158709316": 0.89,
+  "W2226566767": 0.99,
+  "W2285076550": 0.93,
+  "W2896943376": 0.88,
+  "W2940808907": 1.0,
+  "W2951704476": 0.86,
+  "W3005896899": 0.96,
+  "W3116908685": 0.92,
+  "W3124336351": 0.87,
+  "W3204203431": 0.97,
+  "W4391934967": 0.95,
+  "W4412651704": 0.91,
+  "W7134120876": 0.98,
+  "W7155373635": 0.9
+ },
+ "years": {}
+}

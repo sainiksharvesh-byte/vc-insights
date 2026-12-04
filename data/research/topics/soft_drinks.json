@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:07+00:00",
+ "found": 380,
+ "full_at": "",
+ "id": "soft_drinks",
+ "papers": [
+  "W2201180109",
+  "W2265155377",
+  "W2009561990",
+  "W2782309897",
+  "W2098880650",
+  "W4382007498",
+  "W3153786303",
+  "W4226057133",
+  "W4309441568",
+  "W2805028237",
+  "W2518327581",
+  "W4402115174",
+  "W4285676591",
+  "W3004186212",
+  "W4406697321"
+ ],
+ "query": "(\"soft drink\" OR \"soft drinks\" OR carbonated OR cola OR \"sugar-sweetened beverage\" OR \"aerated drink\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2009561990": 0.98,
+  "W2098880650": 0.96,
+  "W2201180109": 1.0,
+  "W2265155377": 0.99,
+  "W2518327581": 0.9,
+  "W2782309897": 0.97,
+  "W2805028237": 0.91,
+  "W3004186212": 0.87,
+  "W3153786303": 0.94,
+  "W4226057133": 0.93,
+  "W4285676591": 0.88,
+  "W4309441568": 0.92,
+  "W4382007498": 0.95,
+  "W4402115174": 0.89,
+  "W4406697321": 0.86
+ },
+ "years": {}
+}

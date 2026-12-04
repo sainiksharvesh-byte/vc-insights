@@ -1,11 +1,13 @@
-"""The research database part of the website: Explore (industry → product picker), one page
-per product, and the theory library.
+"""The research database part of the website.
 
-Everything shown for a product is linked to it by the product's terms (config/products.toml):
-- research papers: found for the product by the OpenAlex collector;
-- consumer insights and market numbers: statements and figures from IPO filings in the
-  product's industry that name the product ("industry-wide" when they name no product);
-- companies: filings in the industry (named first when their business overview names the product).
+- Explore: search any product, or pick industry → category → product.
+- One dossier page per topic (category or product), answering what an investor checks:
+  what is happening, who leads, who is new, deals, what drives buying, trends, market size,
+  alternatives, research, filings, regulation, and a checklist of what is known.
+- Theory library and a deals feed.
+
+Sources, all linked: research papers (OpenAlex), news headlines (Google News), names in
+headlines (local model, verified against the headline), IPO filings (SEBI).
 """
 from __future__ import annotations
 
@@ -13,52 +15,77 @@ import html
 import json
 import re
 from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
 
+from .. import filestore
+from ..collectors.news import BUSINESS_EVENTS, EVENT_NAMES, event_type
+from ..drivers import drivers_for
 from ..products import products_in
 
 E = html.escape
-# Explore groups industries by these sector groups; an industry in any other sector goes under "Other".
 SECTOR_GROUPS = [("Fintech", {"fintech"}), ("D2C and consumer brands", {"d2c", "consumer_brand"}),
                  ("Consumer services", {"consumer_services"})]
+NOW = datetime.now(timezone.utc)
+YEAR_AGO = (NOW - timedelta(days=365)).isoformat()
+QUARTER_AGO = (NOW - timedelta(days=92)).isoformat()
+DEAL_EVENTS = {"funding", "acquisition", "ipo"}
 
 
-def grouped_industries(data, L) -> list[tuple[str, list[str]]]:
-    """[(group name, [industry ids in config order])], only industries that have products."""
-    out, placed = [], set()
-    for name, sectors in SECTOR_GROUPS:
-        ids = [i for i, ind in data.industries.items() if ind["sector"] in sectors and L.by_industry.get(i)]
-        placed.update(ids)
-        if ids:
-            out.append((name, ids))
-    rest = [i for i in data.industries if i not in placed and L.by_industry.get(i)]
-    if rest:
-        out.append(("Other", rest))
-    return out
+def norm_name(s: str) -> str:
+    return re.sub(r"[^a-z0-9&]+", " ", s.lower().replace("’", "'")).strip()
 
 
 # ----------------------------------------------------------------- linking
 
 class Links:
-    """Which papers, statements, numbers and companies belong to each product."""
+    """Everything linked to each topic (category or product)."""
 
     def __init__(self, data):
         self.data = data
-        P = data.products
-        self.by_industry = defaultdict(list)            # industry -> [product ids], config order
-        for pid, p in P.items():
-            self.by_industry[p["industry"]].append(pid)
+        T = data.products
+        self.cats = {t: v for t, v in T.items() if v["kind"] == "category"}
+        self.by_industry = defaultdict(list)            # industry -> [category ids]
+        for cid, c in self.cats.items():
+            self.by_industry[c["industry"]].append(cid)
 
-        self.papers = {pid: [data.papers[i] for i in data.paper_links.get(pid, []) if i in data.papers] for pid in P}
+        # papers: a category also shows its products' papers
+        tf = data.topic_files
+        own = {t: [i for i in (tf.get(t) or {}).get("papers", []) if i in data.papers] for t in T}
+        self.papers = {}
+        for t, v in T.items():
+            ids = list(own[t])
+            if v["kind"] == "category":
+                seen = set(ids)
+                for p in v["products"]:
+                    ids += [i for i in own[p] if i not in seen]
+                    seen.update(own[p])
+            self.papers[t] = [data.papers[i] for i in ids]
+        self.paper_topics = defaultdict(list)
+        for t in T:
+            for i in own[t]:
+                self.paper_topics[i].append(t)
 
+        # news
+        self.articles = defaultdict(list)
+        for a in data.articles.values():
+            a["event"] = event_type(a["title"])              # current rules
+            for t in a["topics"]:
+                if t in T:
+                    self.articles[t].append(a)
+                    cat = T[t]["category"]
+                    if T[t]["kind"] == "product" and a not in self.articles[cat]:
+                        self.articles[cat].append(a)
+        for t in self.articles:
+            self.articles[t].sort(key=lambda a: a["published"], reverse=True)
+
+        # filings: statements and market numbers that name the topic; companies in the industry
         self.claims, self.claims_wide = defaultdict(list), defaultdict(list)
         for c in data.claims:
-            ind = c["industry"]
-            hits = products_in(" ".join([c["subject"], c["statement"], c["quote"]]), ind)
-            for pid in hits:
-                self.claims[pid].append(c)
-            if not hits and ind:
-                self.claims_wide[ind].append(c)
-
+            hits = products_in(" ".join([c["subject"], c["statement"], c["quote"]]), c["industry"])
+            for t in hits:
+                self.claims[t].append(c)
+            if not hits and c["industry"]:
+                self.claims_wide[c["industry"]].append(c)
         self.market, self.market_wide = defaultdict(list), defaultdict(list)
         for f in data.facts:
             if f["subject_type"] != "market" or not f["trusted"] or not f["method"].startswith("llm:"):
@@ -66,45 +93,68 @@ class Links:
             d = data.by_id.get(f["document_id"])
             ind = d["industry"] if d else None
             hits = products_in(f"{f['entity']} {f['label'] or ''}", ind)
-            for pid in hits:
-                self.market[pid].append(f)
+            for t in hits:
+                self.market[t].append(f)
             if not hits and ind:
                 self.market_wide[ind].append(f)
-        for f in data.upi:                               # government UPI statistics
-            self.market["upi"].append(f)
-
-        self.companies = defaultdict(list)               # pid -> [(doc, names_product)]
+        self.market["upi"] += data.upi
+        self.companies = defaultdict(list)
         for d in data.extracted:
-            prof = d["profile"] or {}
-            text = " ".join([d.get("summary") or "", prof.get("sub_segment") or "", prof.get("how_it_makes_money") or "",
-                             " ".join(prof.get("revenue_streams", []))])
-            named = set(products_in(text, d["industry"]))
-            for pid in self.by_industry.get(d["industry"], []):
-                self.companies[pid].append((d, pid in named))
-        for pid in self.companies:
-            self.companies[pid].sort(key=lambda t: not t[1])
+            for t, v in T.items():
+                if v["industry"] == d["industry"]:
+                    self.companies[t].append(d)
 
-        self.theory_papers = defaultdict(list)           # theory -> [(paper, [pids])]
-        self.paper_products = defaultdict(list)
-        for pid, ps in self.papers.items():
-            for p in ps:
-                self.paper_products[p["id"]].append(pid)
+        self.theory_papers = defaultdict(list)
         for p in data.papers.values():
-            for t in p["theories"]:
-                self.theory_papers[t].append(p)
+            if p["id"] in self.paper_topics:
+                for th in p["theories"]:
+                    self.theory_papers[th].append(p)
 
-    def theories_for(self, pids) -> Counter:
-        c = Counter()
-        seen = set()
-        for pid in pids:
-            for p in self.papers[pid]:
-                if p["id"] not in seen:
-                    seen.add(p["id"])
-                    c.update(p["theories"])
-        return c
+    # -------------------------------------------------- players, entrants, deals
+
+    def named(self, t):
+        """[(article, names)] for business headlines of a topic in the last 12 months."""
+        out = []
+        for a in self.articles.get(t, []):
+            if a["published"] < YEAR_AGO or a["event"] not in BUSINESS_EVENTS | {"marketing"}:
+                continue
+            rec = self.data.names.get(a["id"])
+            out.append((a, rec["names"] if rec else None))
+        return out
+
+    def players(self, t, limit=15):
+        """Companies/brands ranked by business headlines naming them (12 months)."""
+        count, display, parent, latest = Counter(), {}, {}, {}
+        for a, names in self.named(t):
+            for n in names or []:
+                k = norm_name(n["name"])
+                count[k] += 1
+                display.setdefault(k, Counter())[n["name"]] += 1
+                if n["parent"]:
+                    parent[k] = n["parent"]
+                latest.setdefault(k, a)
+        return [{"name": display[k].most_common(1)[0][0], "parent": parent.get(k, ""), "n": c, "latest": latest[k]}
+                for k, c in count.most_common(limit)]
+
+    def entrants(self, t):
+        """Brands the news calls new (launched, startup, early round) in the last 12 months."""
+        out, seen = [], set()
+        for a, names in sorted(self.named(t), key=lambda x: x[0]["published"]):
+            for n in names or []:
+                k = norm_name(n["name"])
+                if n["new"] and n["role"] == "subject" and k not in seen:
+                    seen.add(k)
+                    out.append({"name": n["name"], "parent": n["parent"], "article": a})
+        return list(reversed(out))
+
+    def deals(self, t, since=YEAR_AGO):
+        return [a for a in self.articles.get(t, []) if a["event"] in DEAL_EVENTS and a["published"] >= since]
+
+    def theories_for(self, t) -> Counter:
+        return Counter(th for p in self.papers[t] for th in p["theories"])
 
 
-# ----------------------------------------------------------------- pieces
+# ----------------------------------------------------------------- small pieces
 
 def paper_url(p) -> str:
     return p["doi"] or f"https://openalex.org/{p['id']}"
@@ -117,178 +167,341 @@ def authors_short(p) -> str:
     return a[0] + (" et al." if len(a) > 2 else f" and {a[1]}" if len(a) == 2 else "")
 
 
-def paper_item(p, theories, root="../") -> str:
-    tags = "".join(f'<a class="tag" href="{root}theories.html#{t}">{E(theories[t]["name"])}</a>'
-                   for t in p["theories"] if t in theories)
-    meta = " · ".join(x for x in [authors_short(p), str(p["year"] or ""), p["venue"] or "",
-                                  f'cited {p["cited_by"]:,}×' if p["cited_by"] else ""] if x)
-    finds = "".join(f"<blockquote>“{E(s)}”</blockquote>" for s in p["findings"])
-    free = (f' · <a href="{E(p["oa_url"])}" target="_blank" rel="noopener">free full text</a>' if p["oa_url"] else "")
-    return (f'<li class="paper"><a class="pt" href="{E(paper_url(p))}" target="_blank" rel="noopener">{E(p["title"])}</a>'
-            f'<div class="pm">{E(meta)}</div>'
-            + (f'<div class="pf"><span class="muted">Key findings, in the paper\'s words:</span>{finds}</div>' if finds else "")
-            + (f'<div class="ptags">{tags}</div>' if tags else "")
-            + f'<details><summary>Abstract{free}</summary><p>{E(p["abstract"])}</p></details></li>')
-
-
 def cited(p) -> str:
     return f" · cited {p['cited_by']:,}×" if p["cited_by"] else ""
 
 
-def theory_chips(counter: Counter, theories, root="../", limit=12) -> str:
-    if not counter:
-        return ""
-    items = "".join(
-        f'<li><a href="{root}theories.html#{t}"><b>{E(theories[t]["name"])}</b></a> '
-        f'<span class="muted">· {n} paper{"s" if n != 1 else ""}</span><br>{E(theories[t]["idea"])}</li>'
-        for t, n in counter.most_common(limit) if t in theories)
-    return f'<ul class="theories">{items}</ul>'
+TYPE_NAMES = {"article": "Article", "review": "Review", "book-chapter": "Book chapter", "preprint": "Preprint",
+              "dissertation": "Thesis"}
 
 
-# ----------------------------------------------------------------- product page
+def paper_item(p, theories, root="../") -> str:
+    tags = "".join(f'<a class="tag" href="{root}theories.html#{t}">{E(theories[t]["name"])}</a>'
+                   for t in p["theories"] if t in theories)
+    kind = TYPE_NAMES.get(p.get("type") or "", "")
+    meta = " · ".join(x for x in [kind, authors_short(p), str(p["year"] or ""), p["venue"] or ""] if x) + cited(p)
+    finds = "".join(f"<blockquote>“{E(s)}”</blockquote>" for s in p["findings"])
+    free = (f' · <a href="{E(p["oa_url"])}" target="_blank" rel="noopener">free full text</a>' if p["oa_url"] else "")
+    return (f'<li class="paper" data-k="{E(p.get("type") or "article")}">'
+            f'<a class="pt" href="{E(paper_url(p))}" target="_blank" rel="noopener">{E(p["title"])}</a>'
+            f'<div class="pm">{E(meta)}</div>'
+            + (f'<div class="pf"><span class="muted">Key findings, in the paper\'s words:</span>{finds}</div>' if finds else "")
+            + (f'<div class="ptags">{tags}</div>' if tags else "")
+            + f'<details><summary>Abstract{free}</summary><p>{E(p["abstract"] or "")}</p></details></li>')
 
-def product_page(b, data, L: Links, pid, updated) -> str:
-    p = data.products[pid]
-    ind_id = p["industry"]
-    ind = data.industries.get(ind_id, {"name": ind_id})
-    papers = L.papers[pid]
-    claims, wide = L.claims[pid], L.claims_wide[ind_id]
-    market, mwide = L.market[pid], L.market_wide[ind_id]
-    comps = L.companies[pid]
-    siblings = " · ".join(f'<a href="{s}.html">{E(data.products[s]["name"])}</a>' if s != pid else f"<b>{E(data.products[s]['name'])}</b>"
-                          for s in L.by_industry[ind_id])
-    parts = [f'<p class="crumb"><a href="../explore.html">Explore</a> / '
-             f'<a href="../industry/{E(ind_id)}.html">{E(ind["name"])}</a></p>',
-             f'<h1>{E(p["name"])}</h1>',
-             f'<p class="lede">Everything the database holds on {E(p["name"].lower())} in India: research on how '
-             f'consumers choose, the theories behind it, and numbers from IPO filings.</p>',
-             b.tiles([(str(len(papers)), "research papers", ""),
-                      (str(len(L.theories_for([pid]))), "theories used", ""),
-                      (str(len(claims) + len(wide)), "insights from filings", ""),
-                      (str(len(market) + len(mwide)), "market figures", ""),
-                      (str(len(comps)), "companies with filings", "")]),
-             f'<p class="muted">Other products in {E(ind["name"])}: {siblings}</p>']
 
-    th = L.theories_for([pid])
-    if th:
-        parts.append('<section><h2>Theories that explain this consumer</h2>'
-                     '<p class="muted">Consumer-behaviour and adoption theories used by the papers below, most used first.</p>'
-                     + theory_chips(th, data.theories) + '</section>')
+def paren(parent: str) -> str:
+    return f' <span class="muted">({E(parent)})</span>' if parent else ""
 
-    if papers:
-        s = data.searches.get(pid) or {}
-        parts.append(f'<section><h2>Research papers</h2><p class="muted">{len(papers)} most relevant of '
-                     f'{s.get("found", 0):,} papers on {E(p["name"].lower())} and Indian consumers (OpenAlex). '
-                     f'Findings are copied word for word from each abstract, never rewritten.</p>'
-                     f'<ul class="papers">{"".join(paper_item(x, data.theories) for x in papers)}</ul></section>')
+
+def date_short(iso: str) -> str:
+    try:
+        return datetime.fromisoformat(iso).strftime("%d %b %y")
+    except ValueError:
+        return iso[:10]
+
+
+def news_item(a, data=None) -> str:
+    names = ""
+    if data is not None:
+        rec = data.names.get(a["id"])
+        if rec and rec["names"]:
+            names = " · " + ", ".join(E(n["name"]) for n in rec["names"] if n["role"] == "subject")
+    return (f'<li data-k="{E(a["event"])}"><span class="tag ev-{E(a["event"])}">{E(EVENT_NAMES.get(a["event"], a["event"]))}</span>'
+            f'<a href="{E(a["link"])}" target="_blank" rel="noopener">{E(a["title"])}</a>'
+            f'<div class="pm">{E(date_short(a["published"]))} · {E(a["source"])}{names}</div></li>')
+
+
+def news_list(items, data, lid="", chips=False) -> str:
+    if not items:
+        return '<p class="muted">No headlines yet.</p>'
+    chip = ""
+    if chips:
+        kinds = [k for k in EVENT_NAMES if any(a["event"] == k for a in items)]
+        chip = ('<div class="chips" data-for="' + lid + '"><button class="chip on" data-k="">All</button>'
+                + "".join(f'<button class="chip" data-k="{k}">{E(EVENT_NAMES[k])}</button>' for k in kinds) + '</div>')
+    return chip + f'<ul class="news"{f" id={lid}" if lid else ""}>{"".join(news_item(a, data) for a in items)}</ul>'
+
+
+def section(sid, title, body, note="") -> str:
+    return (f'<section id="{sid}"><h2>{E(title)}</h2>' + (f'<p class="muted">{note}</p>' if note else "") + body + '</section>')
+
+
+# ----------------------------------------------------------------- topic dossier
+
+def topic_page(b, data, L: Links, t, updated) -> str:
+    T = data.products
+    v = T[t]
+    ind = data.industries.get(v["industry"], {"name": v["industry"]})
+    cat = T[v["category"]]
+    papers, arts = L.papers[t], L.articles.get(t, [])
+    year_arts = [a for a in arts if a["published"] >= YEAR_AGO]
+    business = [a for a in year_arts if a["event"] in BUSINESS_EVENTS]
+    players, entrants, deals = L.players(t), L.entrants(t), L.deals(t)
+    named_done = sum(1 for _, n in L.named(t) if n is not None)
+    named_all = len(L.named(t))
+    drivers = drivers_for(papers)
+    theories = L.theories_for(t)
+    claims, wide = L.claims[t], L.claims_wide[v["industry"]]
+    market, mwide = L.market[t], L.market_wide[v["industry"]]
+    comps = L.companies[t]
+    regs = [a for a in arts if a["event"] == "regulation"]
+    is_cat = v["kind"] == "category"
+
+    crumb = (f'<p class="crumb"><a href="../explore.html">Explore</a> / <a href="../industry/{E(v["industry"])}.html">{E(ind["name"])}</a>'
+             + ("" if is_cat else f' / <a href="{E(cat_id(v))}.html">{E(cat["name"])}</a>') + '</p>')
+    alts = "".join(f'<a class="tag" href="{a}.html">{E(T[a]["name"])}</a>' for a in v.get("alt", []) if a in T)
+    siblings = [p for p in cat["products"] if p != t] if not is_cat else v["products"]
+    toc = [("now", "What's happening"), ("players", "Leading players"), ("entrants", "New entrants and deals"),
+           ("buying", "What drives buying"), ("trends", "Trends"), ("market", "Market size"),
+           ("alternatives", "Alternatives"), ("research", "Research"), ("filings", "From IPO filings"),
+           ("regulation", "Regulation"), ("checklist", "Investor checklist")]
+    parts = [crumb, f'<h1>{E(v["name"])}</h1>',
+             f'<p class="lede">{"Category" if is_cat else "Product"} in {E(ind["name"])}. Updated daily from '
+             f'research papers, news and IPO filings; every item links to its source.</p>',
+             b.tiles([(f"{len(papers):,}", "research papers and theses", ""),
+                      (f"{len(business):,}", "business headlines, 12 months", ""),
+                      (str(len(deals)), "funding, M&A and IPO news, 12 months", ""),
+                      (str(len(entrants)), "new entrants named, 12 months", ""),
+                      (str(len(theories)), "consumer theories in the research", "")]),
+             '<nav class="toc">' + " · ".join(f'<a href="#{k}">{E(n)}</a>' for k, n in toc) + '</nav>']
+
+    if siblings:
+        label = "Products in this category" if is_cat else f"Other products in {cat['name']}"
+        parts.append(f'<p class="muted">{E(label)}: ' + " · ".join(f'<a href="{s}.html">{E(T[s]["name"])}</a>' for s in siblings) + '</p>')
+
+    # What's happening
+    recent = [a for a in arts if a["published"] >= QUARTER_AGO and a["event"] != "buyer_guide"][:20]
+    parts.append(section("now", "What's happening", news_list(recent, data),
+                         "Business and consumer headlines from the last 3 months. Buyer guides and listicles left out."))
+
+    # Players
+    if players:
+        rows = "".join(f'<tr><td><b>{E(p["name"])}</b>{paren(p["parent"])}</td>'
+                       f'<td class="num">{p["n"]}</td><td><a href="{E(p["latest"]["link"])}" target="_blank" rel="noopener">'
+                       f'{E(p["latest"]["title"])}</a> <span class="muted">{E(date_short(p["latest"]["published"]))}</span></td></tr>'
+                       for p in players)
+        body = (f'<div class="scroll"><table class="data plain"><thead><tr><th>Company or brand</th><th class="num">Headlines</th>'
+                f'<th>Latest</th></tr></thead><tbody>{rows}</tbody></table></div>')
     else:
-        parts.append('<section><h2>Research papers</h2><p class="muted">Not collected yet; the daily run adds them.</p></section>')
-
-    if claims or wide:
-        parts.append('<section><h2>Consumer behaviour and trends from IPO filings</h2>'
-                     '<p class="muted">From the research reports inside IPO filings. Each point keeps the sentence it came from.</p>'
-                     + (f'<h3>About {E(p["name"].lower())}</h3>{b.claims_html(claims, data, "../", show_company=True)}' if claims else "")
-                     + (f'<details class="more"><summary>Industry-wide: {len(wide)} points about {E(ind["name"].lower())}</summary>'
-                        f'{b.claims_html(wide, data, "../", show_company=True)}</details>' if wide else "")
-                     + '</section>')
-
-    if market or mwide:
-        parts.append('<section><h2>Market size and growth</h2>'
-                     + (b.facts_table(market, data, "../", rows_by="entity", who="Market or segment") if market else
-                        f'<p class="muted">No figure names {E(p["name"].lower())} yet.</p>')
-                     + (f'<details class="more"><summary>Industry-wide figures ({len(mwide)})</summary>'
-                        f'{b.facts_table(mwide, data, "../", rows_by="entity", who="Market or segment")}</details>' if mwide else "")
-                     + '</section>')
-
+        body = '<p class="muted">Names appear once the daily model run has read this topic\'s headlines.</p>'
     if comps:
-        cards = "".join(b.company_card(data, d, "../") for d, _ in comps)
-        parts.append(f'<section><h2>Companies and competitors</h2><p class="muted">Companies in {E(ind["name"])} whose '
-                     f'IPO filings have been read. Open one for its business model, unit economics and peers.</p>'
-                     f'<div class="cards">{cards}</div></section>')
-    elif not (claims or wide or market or mwide):
-        parts.append(f'<section><h2>From IPO filings</h2><p class="muted">No company in {E(ind["name"])} has filed for '
-                     f'an IPO since tracking began. Market size, unit economics and competitors appear here as soon as one does.</p></section>')
-    return b.page(p["name"], "".join(parts), "../", "explore.html", updated)
+        body += ('<h3>Companies with IPO filings in this industry</h3><div class="cards">'
+                 + "".join(b.company_card(data, d, "../") for d in comps) + '</div>')
+    parts.append(section("players", "Leading players", body,
+                         f"Ranked by how many business headlines in the last 12 months name them (share of voice, not market share). "
+                         f"Names read from {named_done:,} of {named_all:,} headlines so far; each name is checked against its headline."))
+
+    # Entrants and deals
+    ent = "".join(f'<li><b>{E(e["name"])}</b>{paren(e["parent"])} · '
+                  f'<a href="{E(e["article"]["link"])}" target="_blank" rel="noopener">{E(e["article"]["title"])}</a> '
+                  f'<span class="muted">{E(date_short(e["article"]["published"]))} · {E(e["article"]["source"])}</span></li>'
+                  for e in entrants)
+    parts.append(section("entrants", "New entrants and deals",
+                         (f'<h3>New entrants <small>{len(entrants)}</small></h3><ul class="plain">{ent}</ul>' if ent else
+                          '<p class="muted">No new brand named yet.</p>')
+                         + f'<h3>Funding, M&amp;A and IPOs <small>{len(deals)}</small></h3>' + news_list(deals, data),
+                         "New entrants: brands the headline calls newly launched, a startup, or raising a seed / pre-seed / Series A round."))
+
+    # Buying behaviour
+    if drivers:
+        chart = b.hbar_chart([(d["name"], d["papers"], f'{d["papers"]} papers') for d in drivers[:12]],
+                             lambda x, short=False: f"{x:.0f}", "What the research says drives buying",
+                             "number of papers whose findings name each factor")
+        ev = "".join(f'<details class="more"><summary><b>{E(d["name"])}</b> · {d["papers"]} papers</summary>'
+                     + "".join(f'<blockquote>“{E(s)}” <span class="muted">— <a href="{E(paper_url(p))}" target="_blank" rel="noopener">'
+                               f'{E(authors_short(p))}, {p["year"] or ""}</a></span></blockquote>' for s, p in d["evidence"])
+                     + '</details>' for d in drivers[:12])
+    else:
+        chart, ev = '<p class="muted">Not enough research findings yet.</p>', ""
+    th = "".join(f'<li><a href="../theories.html#{k}"><b>{E(data.theories[k]["name"])}</b></a> '
+                 f'<span class="muted">· {n} paper{"s" if n != 1 else ""}</span><br>{E(data.theories[k]["idea"])}</li>'
+                 for k, n in theories.most_common(10) if k in data.theories)
+    consumer_claims = [c for c in claims if c["kind"] == "consumer_behaviour"]
+    parts.append(section("buying", "What drives buying behaviour",
+                         chart + ev + (f'<h3>Theories that explain it</h3><ul class="theories">{th}</ul>' if th else "")
+                         + (f'<h3>From industry reports in IPO filings</h3>{b.claims_html(consumer_claims, data, "../", show_company=True)}'
+                            if consumer_claims else ""),
+                         "Factors named in the key findings of the research papers below, with the sentences as evidence."))
+
+    # Trends
+    tr = []
+    years = (data.topic_files.get(t) or {}).get("years", {})
+    yrs = sorted((y, c) for y, c in years.items() if 2010 <= int(y) <= NOW.year)
+    if len(yrs) >= 3:
+        tr.append(b.bar_chart(yrs, lambda x, short=False: f"{x:,.0f}", "Research published per year",
+                              "papers matching the search, OpenAlex"))
+    months = Counter(a["published"][:7] for a in arts if a["event"] != "buyer_guide")
+    ms = sorted(months.items())[-12:]
+    if len(ms) >= 3:
+        tr.append(b.bar_chart([(datetime.strptime(m, "%Y-%m").strftime("%b %y"), c) for m, c in ms],
+                              lambda x, short=False: f"{x:,.0f}", "News headlines per month",
+                              "collected so far; history fills in as the daily run continues"))
+    ctrend = [a for a in year_arts if a["query"] == "consumer" and a["event"] in ("other", "market")][:12]
+    parts.append(section("trends", "Trends",
+                         (f'<div class="grid2">{"".join(tr)}</div>' if tr else "")
+                         + f'<h3>Consumer and market trend headlines</h3>{news_list(ctrend, data)}'))
+
+    # Market size
+    reports = [a for a in year_arts if a["event"] == "market"][:10]
+    mk = ""
+    if market:
+        mk += b.facts_table(market, data, "../", rows_by="entity", who="Market or segment")
+    if mwide:
+        mk += (f'<details class="more"><summary>Industry-wide figures from filings ({len(mwide)})</summary>'
+               f'{b.facts_table(mwide, data, "../", rows_by="entity", who="Market or segment")}</details>')
+    if not mk:
+        mk = '<p class="muted">No verified market figure yet: these come from IPO filings in this industry.</p>'
+    parts.append(section("market", "Market size and growth",
+                         mk + (f'<h3>Market news and reports</h3>{news_list(reports, data)}' if reports else ""),
+                         "Figures are from the industry reports inside IPO filings, checked against the page. Market-research "
+                         "press releases in the news are listed as headlines only; their numbers are not verified."))
+
+    # Alternatives
+    altc = "".join(f'<a class="card" href="{a}.html"><div class="ct">{E(T[a]["name"])}</div>'
+                   f'<div class="cs">{E(data.industries.get(T[a]["industry"], {}).get("name", ""))}</div>'
+                   f'<div class="cn"><div><b>{len(L.papers[a])}</b><span>papers</span></div>'
+                   f'<div><b>{sum(1 for x in L.articles.get(a, []) if x["published"] >= YEAR_AGO)}</b><span>headlines, 12m</span></div></div></a>'
+                   for a in v.get("alt", []) if a in T)
+    parts.append(section("alternatives", "Alternatives and competing categories",
+                         f'<div class="cards">{altc}</div>' if altc else '<p class="muted">None listed.</p>',
+                         "What a buyer could choose instead, for the same need (editorial list)."))
+
+    # Research
+    kinds = Counter(p.get("type") or "article" for p in papers)
+    chips = ('<div class="chips" data-for="plist"><button class="chip on" data-k="">All</button>'
+             + "".join(f'<button class="chip" data-k="{k}">{E(TYPE_NAMES.get(k, k))} ({n})</button>' for k, n in kinds.most_common())
+             + '</div>') if len(kinds) > 1 else ""
+    tf = data.topic_files.get(t) or {}
+    parts.append(section("research", f"Research papers and theses ({len(papers)})",
+                         ('<div class="filters"><input class="lf" data-for="plist" type="search" placeholder="Filter papers, e.g. trust, rural, Gen Z"></div>'
+                          + chips + f'<ul class="papers" id="plist">{"".join(paper_item(p, data.theories) for p in papers)}</ul>')
+                         if papers else '<p class="muted">Not collected yet; the daily run adds them.</p>',
+                         f"Every paper on this topic and Indian consumers that passes the relevance checks, from "
+                         f"{tf.get('found', 0):,} search matches (OpenAlex). Findings are copied word for word from each abstract."))
+
+    # Filings
+    fil = ""
+    if claims:
+        fil += f'<h3>About {E(v["name"].lower())}</h3>{b.claims_html(claims, data, "../", show_company=True)}'
+    if wide:
+        fil += (f'<details class="more"><summary>Industry-wide: {len(wide)} points about {E(ind["name"].lower())}</summary>'
+                f'{b.claims_html(wide, data, "../", show_company=True)}</details>')
+    parts.append(section("filings", "Consumer and market insights from IPO filings",
+                         fil or f'<p class="muted">No company in {E(ind["name"])} has filed for an IPO since tracking began.</p>'))
+
+    parts.append(section("regulation", "Regulation and policy", news_list(regs[:15], data),
+                         "Headlines about regulators, rules, taxes, bans and labelling."))
+
+    # Checklist
+    chk = [("Market size and growth", len(market), "verified figures", "market"),
+           ("Leading players", len(players), "companies named", "players"),
+           ("New entrants", len(entrants), "in 12 months", "entrants"),
+           ("Funding, M&A, IPOs", len(deals), "in 12 months", "entrants"),
+           ("What drives buying", len(drivers), "factors found in research", "buying"),
+           ("Consumer theories", len(theories), "theories", "buying"),
+           ("Research depth", len(papers), "papers and theses", "research"),
+           ("Substitutes", len([a for a in v.get("alt", []) if a in T]), "alternatives", "alternatives"),
+           ("Regulation", len(regs), "headlines", "regulation"),
+           ("Unit economics and financials", sum(1 for d in comps), "companies with filings", "players")]
+    rows = "".join(f'<tr><td><a href="#{s}">{E(n)}</a></td><td class="num">{c:,}</td><td>{E(u)}</td>'
+                   f'<td>{"<span class=ok>covered</span>" if c else "<span class=gap>gap</span>"}</td></tr>' for n, c, u, s in chk)
+    parts.append(section("checklist", "Investor checklist",
+                         f'<div class="scroll"><table class="data plain"><thead><tr><th>Question</th><th class="num">Items</th>'
+                         f'<th></th><th>Status</th></tr></thead><tbody>{rows}</tbody></table></div>',
+                         "What the database holds on each question a VC asks before investing. A gap means no source has it yet."))
+    return b.page(v["name"], "".join(parts), "../", "explore.html", updated)
+
+
+def cat_id(v) -> str:
+    return v["category"]
 
 
 # ----------------------------------------------------------------- explore
 
-def explore_json(b, data, L: Links) -> dict:
-    """Compact data for the Explore page (abstracts stay on the product pages)."""
-    T = data.theories
-    inds = []
-    for sname, ids in grouped_industries(data, L):
-        for iid in ids:
-            inds.append({"id": iid, "name": data.industries[iid]["name"], "sector": sname,
-                         "products": [{"id": pid, "name": data.products[pid]["name"]} for pid in L.by_industry[iid]]})
-    prods = {}
-    for pid, p in data.products.items():
-        ind = p["industry"]
+def grouped_industries(data, L) -> list[tuple[str, list[str]]]:
+    out, placed = [], set()
+    for name, sectors in SECTOR_GROUPS:
+        ids = [i for i, ind in data.industries.items() if ind["sector"] in sectors and L.by_industry.get(i)]
+        placed.update(ids)
+        if ids:
+            out.append((name, ids))
+    rest = [i for i in data.industries if i not in placed and L.by_industry.get(i)]
+    if rest:
+        out.append(("Other", rest))
+    return out
 
-        def claim(c, wide):
-            d = data.by_id.get(c["document_id"])
-            return {"s": c["subject"], "t": c["statement"], "q": c["quote"], "k": c["kind"], "w": wide,
-                    "co": d["company"] if d else "", "cu": f"company/{d['slug']}.html" if d else "",
-                    "u": f'{d["file_url"]}#page={c["page"]}' if d and d.get("file_url") else ""}
 
-        def fact(f, wide):
-            d = data.by_id.get(f["document_id"])
-            return {"e": f["entity"], "m": b.metric_name(f["metric"], f["label"]),
-                    "v": b.fmt_value(f["value"], f["unit"]), "p": b.period_label(f["period"]), "w": wide,
-                    "co": (d["company"] if d and d["source_id"] == "sebi_drhp" else "MeitY via data.gov.in"),
-                    "u": f'{d["file_url"]}#page={f["page"]}' if d and d.get("file_url") and f["page"] else ""}
-
-        prods[pid] = {
-            "name": p["name"], "industry": ind,
-            "papers": [{"id": x["id"], "t": x["title"], "y": x["year"], "v": x["venue"] or "", "a": authors_short(x),
-                        "c": x["cited_by"], "f": x["findings"], "th": x["theories"], "u": paper_url(x),
-                        "oa": x["oa_url"] or ""} for x in L.papers[pid]],
-            "insights": [claim(c, False) for c in L.claims[pid]] + [claim(c, True) for c in L.claims_wide[ind]],
-            "market": [fact(f, False) for f in L.market[pid]] + [fact(f, True) for f in L.market_wide[ind]],
-            "companies": [{"n": d["company"], "u": f"company/{d['slug']}.html", "named": named,
-                           "d": (d["profile"] or {}).get("sub_segment") or (d.get("summary") or "")[:160]}
-                          for d, named in L.companies[pid]],
-        }
-    theories = {t: {"n": v["name"], "i": v["idea"]} for t, v in T.items()}
-    kinds = dict(b.KIND_NAMES)
-    return {"industries": inds, "products": prods, "theories": theories, "kinds": kinds}
+def index_json(data, L: Links) -> dict:
+    """Small index for search and the pickers on the Explore page."""
+    T = data.products
+    inds = [{"id": i, "name": data.industries[i]["name"], "group": g, "cats": L.by_industry[i]}
+            for g, ids in grouped_industries(data, L) for i in ids]
+    topics = {t: {"n": v["name"], "k": v["kind"][0], "i": v["industry"], "c": v["category"],
+                  "p": v.get("products", []), "s": " ".join(v["terms"]),
+                  "np": len(L.papers[t]), "nh": sum(1 for a in L.articles.get(t, []) if a["published"] >= YEAR_AGO)}
+              for t, v in T.items()}
+    return {"industries": inds, "topics": topics}
 
 
 def explore_page(b, data, L: Links, updated) -> str:
-    n_p = len(data.papers)
+    n_topics = len(data.products)
     return b.page("Explore", f"""<h1>Explore the research database</h1>
-<p class="lede">Choose an industry, then a product. You get every research paper on how Indian consumers buy it,
-the theories behind their behaviour, and the market numbers, consumer insights and companies from IPO filings.</p>
+<p class="lede">Search any consumer product or fintech service, or pick an industry, category and product.
+Each page shows what is happening, leading players and new entrants, deals, what drives buying, trends,
+market size, alternatives, every research paper, and an investor checklist.</p>
+<div class="search"><input id="ts" type="search" autocomplete="off" placeholder="Search a product, e.g. shampoo, air fryer, UPI, craft beer" aria-label="Search products">
+<ul id="tsr" class="results" hidden></ul></div>
 <div class="picker">
-  <label>Industry<select id="ind"><option value="">Choose an industry…</option></select></label>
-  <label>Product<select id="prod" disabled><option value="">Choose a product…</option></select></label>
-  <label class="grow">Search within results<input id="eq" type="search" placeholder="e.g. trust, Gen Z, price, Tier 2"></label>
+  <label>Industry<select id="ind"><option value="">Choose…</option></select></label>
+  <label>Category<select id="cat" disabled><option value="">Choose…</option></select></label>
+  <label>Product<select id="prod" disabled><option value="">Choose…</option></select></label>
+  <button id="go" class="cta" disabled>Open</button>
 </div>
-<div class="chips" id="types"></div>
-<div id="out"><p class="muted">{n_p:,} research papers across {len(data.products)} products in
-{len(L.by_industry)} industries. Pick an industry to start, or browse below.</p>
-{browse_html(data, L, "")}</div>
-<script>window.EXPLORE_URL = "assets/explore.json";</script>
+<p class="muted">{n_topics} topics: {sum(1 for v in data.products.values() if v["kind"] == "category")} categories and
+{sum(1 for v in data.products.values() if v["kind"] == "product")} products. {len(data.papers):,} research papers ·
+{len(data.articles):,} news headlines, growing daily.</p>
+{browse_html(data, L)}
+<script>window.INDEX_URL = "assets/index.json";</script>
 <script src="assets/explore.js"></script>""", "", "explore.html", updated)
 
 
 def browse_html(data, L: Links, root="") -> str:
-    out = []
-    for sname, ids in grouped_industries(data, L):
+    T, out = data.products, []
+    for gname, ids in grouped_industries(data, L):
         cards = []
         for iid in ids:
-            ind = data.industries[iid]
-            prods = L.by_industry[iid]
-            n = len({x["id"] for pid in prods for x in L.papers[pid]})
-            links = " · ".join(f'<a href="{root}product/{pid}.html">{E(data.products[pid]["name"])}</a>' for pid in prods)
-            cards.append(f'<div class="card"><a class="ct" href="{root}industry/{iid}.html">{E(ind["name"])}</a>'
-                         f'<div class="cs">{len(prods)} products · {n} papers</div><p>{links}</p></div>')
-        if cards:
-            out.append(f'<h2 class="group">{E(sname)}</h2><div class="cards">{"".join(cards)}</div>')
+            rows = "".join(f'<li><a href="{root}product/{c}.html"><b>{E(T[c]["name"])}</b></a>: '
+                           + ", ".join(f'<a href="{root}product/{p}.html">{E(T[p]["name"])}</a>' for p in T[c]["products"])
+                           + '</li>' for c in L.by_industry[iid])
+            cards.append(f'<div class="card"><a class="ct" href="{root}industry/{iid}.html">{E(data.industries[iid]["name"])}</a>'
+                         f'<ul class="plain small">{rows}</ul></div>')
+        out.append(f'<h2 class="group">{E(gname)}</h2><div class="cards wide">{"".join(cards)}</div>')
     return "".join(out)
 
 
-# ----------------------------------------------------------------- theories
+# ----------------------------------------------------------------- deals feed and theories
+
+def deals_page(b, data, L: Links, updated) -> str:
+    T = data.products
+    items = [a for a in data.articles.values() if a["event"] in DEAL_EVENTS | {"launch"} and a["published"] >= YEAR_AGO]
+    items.sort(key=lambda a: a["published"], reverse=True)
+    chips = ('<div class="chips" data-for="dl"><button class="chip on" data-k="">All</button>'
+             + "".join(f'<button class="chip" data-k="{k}">{E(EVENT_NAMES[k])}</button>' for k in ("funding", "acquisition", "ipo", "launch"))
+             + '</div>')
+    lis = []
+    for a in items[:1500]:
+        topics = ", ".join(f'<a href="product/{t}.html">{E(T[t]["name"])}</a>' for t in a["topics"] if t in T)
+        rec = data.names.get(a["id"])
+        who = ", ".join(E(n["name"]) for n in (rec or {}).get("names", []) if n["role"] == "subject")
+        lis.append(f'<li data-k="{E(a["event"])}"><span class="tag ev-{E(a["event"])}">{E(EVENT_NAMES[a["event"]])}</span>'
+                   f'<a href="{E(a["link"])}" target="_blank" rel="noopener">{E(a["title"])}</a>'
+                   f'<div class="pm">{E(date_short(a["published"]))} · {E(a["source"])}{" · " + who if who else ""} · {topics}</div></li>')
+    return b.page("Deals and launches", '<h1>Deals and launches</h1><p class="lede">Funding rounds, acquisitions, IPOs and launches '
+                  'across every product, last 12 months, newest first. Updated daily.</p>'
+                  '<div class="filters"><input class="lf" data-for="dl" type="search" placeholder="Filter, e.g. seed, L\'Oréal, haircare"></div>'
+                  + chips + f'<ul class="news" id="dl">{"".join(lis)}</ul>', "", "deals.html", updated)
+
 
 def theories_page(b, data, L: Links, updated) -> str:
     T = data.theories
@@ -302,12 +515,11 @@ def theories_page(b, data, L: Links, updated) -> str:
         for tid in tids:
             t = T[tid]
             ps = sorted(L.theory_papers[tid], key=lambda p: -p["cited_by"])
-            used = Counter(pid for p in ps for pid in L.paper_products[p["id"]])
+            used = Counter(x for p in ps for x in L.paper_topics[p["id"]])
             prods = ", ".join(f'<a href="product/{pid}.html">{E(data.products[pid]["name"])}</a> ({n})'
-                              for pid, n in used.most_common(12))
+                              for pid, n in used.most_common(15))
             top = "".join(f'<li><a href="{E(paper_url(p))}" target="_blank" rel="noopener">{E(p["title"])}</a> '
-                          f'<span class="muted">{E(authors_short(p))}, {p["year"] or ""}{cited(p)}</span></li>'
-                          for p in ps[:6])
+                          f'<span class="muted">{E(authors_short(p))}, {p["year"] or ""}{cited(p)}</span></li>' for p in ps[:6])
             body.append(f'<section id="{tid}"><p class="crumb">{E(t["group"])}</p><h2>{E(t["name"])}</h2>'
                         f'<p><b>The idea.</b> {E(t["idea"])}</p><p><b>Why it matters to an investor.</b> {E(t["so_what"])}</p>'
                         + (f'<p class="muted">Used in {len(ps)} papers in the database. Products: {prods}</p>' if ps else
@@ -323,10 +535,11 @@ def theories_page(b, data, L: Links, updated) -> str:
 def write_all(b, data, out, updated) -> dict:
     L = Links(data)
     (out / "product").mkdir(exist_ok=True)
-    for pid in data.products:
-        (out / f"product/{pid}.html").write_text(product_page(b, data, L, pid, updated), encoding="utf-8")
+    for t in data.products:
+        (out / f"product/{t}.html").write_text(topic_page(b, data, L, t, updated), encoding="utf-8")
     (out / "explore.html").write_text(explore_page(b, data, L, updated), encoding="utf-8")
     (out / "theories.html").write_text(theories_page(b, data, L, updated), encoding="utf-8")
-    (out / "assets" / "explore.json").write_text(json.dumps(explore_json(b, data, L), ensure_ascii=False,
-                                                            separators=(",", ":")), encoding="utf-8")
+    (out / "deals.html").write_text(deals_page(b, data, L, updated), encoding="utf-8")
+    (out / "assets" / "index.json").write_text(json.dumps(index_json(data, L), ensure_ascii=False, separators=(",", ":")),
+                                               encoding="utf-8")
     return {"products": len(data.products), "papers": len(data.papers), "links": L}

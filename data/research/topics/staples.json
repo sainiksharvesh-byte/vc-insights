@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:18+00:00",
+ "found": 2939,
+ "full_at": "",
+ "id": "staples",
+ "papers": [
+  "W2153926463",
+  "W7217752203",
+  "W2727463090",
+  "W2572465714",
+  "W7204460978",
+  "W4387731843",
+  "W7165873539",
+  "W2069220034",
+  "W7218306481",
+  "W2889018663",
+  "W7169879533",
+  "W7118171442",
+  "W2793699233",
+  "W7218308557",
+  "W7215656756"
+ ],
+ "query": "(\"edible oil\" OR spices OR atta OR staples OR \"branded rice\" OR pulses) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2069220034": 0.93,
+  "W2153926463": 1.0,
+  "W2572465714": 0.97,
+  "W2727463090": 0.98,
+  "W2793699233": 0.88,
+  "W2889018663": 0.91,
+  "W4387731843": 0.95,
+  "W7118171442": 0.89,
+  "W7165873539": 0.94,
+  "W7169879533": 0.9,
+  "W7204460978": 0.96,
+  "W7215656756": 0.86,
+  "W7217752203": 0.99,
+  "W7218306481": 0.92,
+  "W7218308557": 0.87
+ },
+ "years": {}
+}

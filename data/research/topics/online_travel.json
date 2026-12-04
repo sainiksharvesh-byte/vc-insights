@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:49:22+00:00",
+ "found": 3197,
+ "full_at": "",
+ "id": "online_travel",
+ "papers": [
+  "W2047152187",
+  "W2954576390",
+  "W4393958476",
+  "W2767575974",
+  "W2796366291",
+  "W2044531602",
+  "W2947631712",
+  "W4391706771",
+  "W4293370639",
+  "W2916766587",
+  "W3178142355",
+  "W4404627187",
+  "W1965169250",
+  "W7169871100",
+  "W3196831129"
+ ],
+ "query": "(\"online travel\" OR \"travel booking\" OR \"online travel agency\" OR \"air travel\" OR tourism) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1965169250": 0.88,
+  "W2044531602": 0.95,
+  "W2047152187": 1.0,
+  "W2767575974": 0.97,
+  "W2796366291": 0.96,
+  "W2916766587": 0.91,
+  "W2947631712": 0.94,
+  "W2954576390": 0.99,
+  "W3178142355": 0.9,
+  "W3196831129": 0.86,
+  "W4293370639": 0.92,
+  "W4391706771": 0.93,
+  "W4393958476": 0.98,
+  "W4404627187": 0.89,
+  "W7169871100": 0.87
+ },
+ "years": {}
+}

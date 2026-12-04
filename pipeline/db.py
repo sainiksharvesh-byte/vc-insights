@@ -93,40 +93,6 @@ CREATE TABLE IF NOT EXISTS claims (
     UNIQUE (document_id, page, statement)
 );
 
--- Research papers (OpenAlex), linked to products from config/products.toml.
--- findings = sentences copied word for word from the abstract; theories = ids from
--- config/theories.toml whose name appears in the abstract.
-CREATE TABLE IF NOT EXISTS papers (
-    id          TEXT PRIMARY KEY,          -- OpenAlex work id, e.g. W4220000000
-    doi         TEXT,
-    title       TEXT NOT NULL,
-    year        INTEGER,
-    venue       TEXT,
-    authors     TEXT,                      -- JSON list (first few)
-    cited_by    INTEGER,
-    abstract    TEXT,
-    oa_url      TEXT,                      -- free full text, if any
-    findings    TEXT,                      -- JSON list of sentences from the abstract
-    theories    TEXT,                      -- JSON list of theory ids
-    fetched_at  TEXT NOT NULL
-);
-
-CREATE TABLE IF NOT EXISTS paper_products (
-    paper_id    TEXT NOT NULL REFERENCES papers(id),
-    product_id  TEXT NOT NULL,
-    rank        INTEGER,                   -- 1 = most relevant for this product
-    PRIMARY KEY (paper_id, product_id)
-);
-
--- One row per product: when its papers were last searched (the collector refreshes the oldest).
-CREATE TABLE IF NOT EXISTS paper_searches (
-    product_id  TEXT PRIMARY KEY,
-    query       TEXT NOT NULL,
-    found       INTEGER,                   -- matches OpenAlex reported
-    kept        INTEGER,
-    fetched_at  TEXT NOT NULL
-);
-
 CREATE TABLE IF NOT EXISTS runs (
     id          INTEGER PRIMARY KEY AUTOINCREMENT,
     source_id   TEXT NOT NULL,
@@ -163,6 +129,9 @@ def _migrate(conn: sqlite3.Connection) -> None:
     fcols = {r["name"] for r in conn.execute("PRAGMA table_info(facts)")}
     if "subject_type" not in fcols:   # company (the filer) | peer (a competitor) | market
         conn.execute("ALTER TABLE facts ADD COLUMN subject_type TEXT NOT NULL DEFAULT 'company'")
+    # papers moved to text files (pipeline/filestore.py) on 2026-12-05
+    for old in ("paper_products", "paper_searches", "papers"):
+        conn.execute(f"DROP TABLE IF EXISTS {old}")
     conn.commit()
 
 

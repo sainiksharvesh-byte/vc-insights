@@ -146,5 +146,36 @@ details.more summary { cursor: pointer; color: var(--ink-2); font-size: 14px; }
 table.mk th:not(:first-child) { text-align: left; }
 table.mk th:nth-child(3) { text-align: right; }
 
+/* search and dossier */
+.search { position: relative; max-width: 720px; margin: 8px 0 14px; }
+.search input { width: 100%; font: inherit; font-size: 17px; padding: 12px 16px; border: 1px solid var(--axis);
+  border-radius: 10px; background: var(--surface); color: var(--ink); }
+.search input:focus { outline: 2px solid var(--series-1); outline-offset: 1px; }
+ul.results { position: absolute; left: 0; right: 0; top: 100%; margin: 4px 0 0; padding: 4px; list-style: none; z-index: 6;
+  background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+ul.results li a { display: block; padding: 8px 10px; border-radius: 6px; color: var(--ink); }
+ul.results li a:hover, ul.results li a.on { background: var(--accent-wash); text-decoration: none; }
+ul.results li.none { padding: 8px 10px; color: var(--ink-2); }
+.picker .cta { border: 0; font: inherit; cursor: pointer; }
+.picker .cta:disabled { opacity: .45; cursor: default; }
+nav.toc { font-size: 13.5px; color: var(--ink-2); line-height: 2; margin: 4px 0 10px; }
+ul.news { list-style: none; padding: 0; margin: 0; }
+ul.news li { padding: 9px 0; border-bottom: 1px solid var(--grid); }
+ul.news li:last-child { border-bottom: 0; }
+ul.news li > a { color: var(--ink); font-weight: 520; }
+ul.news li > a:hover { color: var(--link); }
+.tag.ev-funding, .tag.ev-acquisition, .tag.ev-ipo { border-color: var(--series-1); color: var(--ink); }
+.tag.ev-launch { border-color: var(--series-3); color: var(--ink); }
+.tag.ev-regulation { border-color: var(--series-4); color: var(--ink); }
+.ok { color: var(--ink); font-weight: 600; }
+.ok::before { content: "✓ "; color: var(--series-3); }
+.gap { color: var(--ink-2); }
+.gap::before { content: "○ "; }
+.cards.wide { grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); }
+ul.small li { font-size: 13.5px; color: var(--ink-2); }
+table.plain th:not(:first-child) { text-align: left; }
+table.plain th.num { text-align: right; }
+section h3 small { color: var(--ink-2); font-weight: 400; }
+
 table.data td:first-child { min-width: 180px; }
 @media (max-width: 700px) { table.data td:first-child { min-width: 140px; } }

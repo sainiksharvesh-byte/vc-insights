@@ -1,0 +1,30 @@
+{
+ "fetched_at": "2026-12-04T17:46:50+00:00",
+ "found": 24,
+ "full_at": "",
+ "id": "gold_loans",
+ "papers": [
+  "W3184266154",
+  "W7217115445",
+  "W7217941801",
+  "W7161998579",
+  "W7197016468",
+  "W3211306691",
+  "W2913702699",
+  "W7215746754",
+  "W7141862061"
+ ],
+ "query": "(\"gold loan\" OR \"gold loans\" OR \"loan against gold\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2913702699": 0.94,
+  "W3184266154": 1.0,
+  "W3211306691": 0.95,
+  "W7141862061": 0.92,
+  "W7161998579": 0.97,
+  "W7197016468": 0.96,
+  "W7215746754": 0.93,
+  "W7217115445": 0.99,
+  "W7217941801": 0.98
+ },
+ "years": {}
+}

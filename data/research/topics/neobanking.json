@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:11+00:00",
+ "found": 2514,
+ "full_at": "",
+ "id": "neobanking",
+ "papers": [
+  "W1977971945",
+  "W2914998843",
+  "W1982048238",
+  "W2787403456",
+  "W2604700243",
+  "W1536579792",
+  "W2293306194",
+  "W4291288915",
+  "W3212193213",
+  "W3027336578",
+  "W2119491542",
+  "W2365845659",
+  "W2807276957",
+  "W4321598515",
+  "W2744060450"
+ ],
+ "query": "(neobank OR \"neo-bank\" OR \"digital banking\" OR \"mobile banking\" OR \"internet banking\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W1536579792": 0.95,
+  "W1977971945": 1.0,
+  "W1982048238": 0.98,
+  "W2119491542": 0.9,
+  "W2293306194": 0.94,
+  "W2365845659": 0.89,
+  "W2604700243": 0.96,
+  "W2744060450": 0.86,
+  "W2787403456": 0.97,
+  "W2807276957": 0.88,
+  "W2914998843": 0.99,
+  "W3027336578": 0.91,
+  "W3212193213": 0.92,
+  "W4291288915": 0.93,
+  "W4321598515": 0.87
+ },
+ "years": {}
+}

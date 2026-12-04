@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:27+00:00",
+ "found": 1847,
+ "full_at": "",
+ "id": "makeup",
+ "papers": [
+  "W4401547287",
+  "W4411307232",
+  "W4407601926",
+  "W4252609836",
+  "W1494298595",
+  "W4324155076",
+  "W4205311838",
+  "W4303628768",
+  "W4399093211",
+  "W2212543181",
+  "W7217826166",
+  "W2799635193",
+  "W4399490251",
+  "W4249065905",
+  "W4387784655"
+ ],
+ "query": "(makeup OR \"make-up\" OR cosmetics OR lipstick OR \"colour cosmetics\" OR \"color cosmetics\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1494298595": 0.96,
+  "W2212543181": 0.91,
+  "W2799635193": 0.89,
+  "W4205311838": 0.94,
+  "W4249065905": 0.87,
+  "W4252609836": 0.97,
+  "W4303628768": 0.93,
+  "W4324155076": 0.95,
+  "W4387784655": 0.86,
+  "W4399093211": 0.92,
+  "W4399490251": 0.88,
+  "W4401547287": 1.0,
+  "W4407601926": 0.98,
+  "W4411307232": 0.99,
+  "W7217826166": 0.9
+ },
+ "years": {}
+}

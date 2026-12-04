@@ -1,8 +1,9 @@
-"""Research papers for every product, from OpenAlex (free, open scholarly index).
+"""Research papers and theses for every topic, from OpenAlex (free index of 250M+ scholarly works).
 
-For each product in config/products.toml it searches titles and abstracts for
-  (product terms) AND (India OR Indian) AND (the consumer angle of the sector)
-keeps the most relevant papers, and stores for each one:
+For each category and product in config/taxonomy.toml it searches titles and abstracts for
+  (topic terms) AND (India OR Indian) AND (the consumer angle of the sector)
+pages through the results, keeps every paper that passes the relevance rules, and stores
+for each one:
 - the abstract (OpenAlex ships it as a word index; it is rebuilt word for word),
 - key findings: sentences copied unchanged from the abstract (its "Findings" part if it has
   one, else sentences that report results). Nothing is paraphrased or generated.
@@ -12,8 +13,12 @@ Budget: without a key OpenAlex gives every IP address $0.10 a day (about 90 sear
 Set OPENALEX_API_KEY for a personal $1 a day. Products are refreshed oldest first, so a run
 cut short by the budget carries on the next day.
 
-  python -m pipeline.run collect papers                 # products not searched for 30 days
-  python -m pipeline.run collect papers --products beer,upi
+It also stores how many matching papers appeared each year (research trend).
+New papers are added monthly (only works added to OpenAlex since the last search); the
+whole search is redone every 6 months. Stored as text files (pipeline/filestore.py).
+
+  python -m pipeline.run collect papers                 # topics that are due
+  python -m pipeline.run collect papers --products shampoo,upi
 """
 from __future__ import annotations
 
@@ -26,15 +31,17 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-from .. import db
+from .. import db, filestore
 from ..config import load_industries, load_products
 from ..products import count_mentions, mentions, search_query, theories_in
 
 API = "https://api.openalex.org/works"
 UA = "vc-insights-research-db/0.1 (open-source research tool; github.com/sainiksharvesh-byte/vc-insights)"
-FETCH = 50         # candidates per product
-KEEP = 15           # papers kept per product
-REFRESH_DAYS = 30
+PER_PAGE = 200          # OpenAlex maximum
+MAX_PAGES = 5           # at most 1,000 candidates per topic per search
+MIN_KEEP_PER_PAGE = 3   # stop paging when a page adds fewer relevant papers than this
+REFRESH_DAYS = 30       # look for newly added papers monthly
+FULL_REFRESH_DAYS = 180 # re-run the whole search (citations, rankings) twice a year
 SELECT = ("id,doi,title,display_name,publication_year,cited_by_count,abstract_inverted_index,"
           "primary_location,open_access,authorships,type,relevance_score")
 
@@ -148,123 +155,154 @@ def relevant(title: str, abstract: str, pid: str) -> bool:
     return bool(ANGLE_WORDS.search(title) or re.search(r"\bIndia", INDIA_PALE_ALE.sub("", title)))
 
 
-def refilter(conn) -> int:
-    """Apply the current relevance rules to stored papers (no network). Returns papers dropped."""
-    gone = 0
-    for pid, paper_id, title, abstract in conn.execute(
-            "SELECT pp.product_id, p.id, p.title, p.abstract FROM paper_products pp "
-            "JOIN papers p ON p.id = pp.paper_id").fetchall():
-        if pid in load_products() and relevant(title, abstract or "", pid):
+def to_paper(w: dict) -> dict:
+    title = (w.get("display_name") or w.get("title") or "").strip()
+    abstract = rebuild_abstract(w.get("abstract_inverted_index"))
+    loc = w.get("primary_location") or {}
+    return {
+        "id": w["id"].rsplit("/", 1)[-1],
+        "doi": w.get("doi"),
+        "title": title,
+        "year": w.get("publication_year"),
+        "type": w.get("type"),
+        "venue": (loc.get("source") or {}).get("display_name"),
+        "authors": [a["author"]["display_name"] for a in (w.get("authorships") or [])[:4] if a.get("author")],
+        "cited_by": w.get("cited_by_count") or 0,
+        "abstract": abstract,
+        "oa_url": (w.get("open_access") or {}).get("oa_url"),
+        "findings": key_findings(abstract),
+        "theories": theories_in(title + " " + abstract),
+        "fetched_at": db.now(),
+    }
+
+
+def score(p: dict, relevance_norm: float, pid: str) -> float:
+    """Mostly search relevance, then citations; a bonus when the title names the product and India."""
+    return round(relevance_norm + 0.15 * math.log10(1 + p["cited_by"]) + 0.3 * mentions(p["title"], pid)
+                 + 0.3 * bool(re.search(r"\bIndia", INDIA_PALE_ALE.sub("", p["title"]))), 4)
+
+
+def _params(q: str, extra: str = "") -> dict:
+    params = {"filter": f"title_and_abstract.search:{q},from_publication_date:2005-01-01,has_abstract:true,"
+                        f"type:article|review|book-chapter|preprint|dissertation{extra}"}
+    if os.environ.get("OPENALEX_API_KEY"):
+        params["api_key"] = os.environ["OPENALEX_API_KEY"]
+    return params
+
+
+def fetch_topic(session, pid: str, topic: dict, sector: str, since: str | None) -> dict:
+    """All relevant papers for a topic (or only those added to OpenAlex since `since`).
+
+    Pages through results by relevance and stops when a page yields almost nothing relevant."""
+    q = search_query(topic, sector)
+    extra = f",from_created_date:{since[:10]}" if since else ""
+    cursor, found, kept, seen = "*", 0, [], set()
+    for page in range(MAX_PAGES):
+        params = {**_params(q, extra), "sort": "relevance_score:desc", "per-page": PER_PAGE,
+                  "select": SELECT, "cursor": cursor}
+        data = _get(session, params)
+        found = data.get("meta", {}).get("count", 0)
+        results = data.get("results", [])
+        top = max((w.get("relevance_score") or 0 for w in results), default=1) or 1
+        if page == 0:
+            first_top = top
+        n_page = 0
+        for w in results:
+            p = to_paper(w)
+            key = _norm_title(p["title"])
+            if not p["title"] or key in seen or len(p["abstract"]) < 200 or not relevant(p["title"], p["abstract"], pid):
+                continue
+            seen.add(key)
+            p["_score"] = score(p, (w.get("relevance_score") or 0) / first_top, pid)
+            kept.append(p)
+            n_page += 1
+        cursor = data.get("meta", {}).get("next_cursor")
+        if not cursor or len(results) < PER_PAGE or n_page < MIN_KEEP_PER_PAGE:
+            break
+    years = {}
+    if not since:                            # research volume per year, for the trend chart
+        g = _get(session, {**_params(q), "group_by": "publication_year"})
+        years = {str(x["key"]): x["count"] for x in g.get("group_by", []) if str(x["key"]).isdigit()}
+    return {"query": q, "found": found, "papers": kept, "years": years}
+
+
+def store_topic(pid: str, result: dict, full: bool) -> int:
+    """Save papers and the topic's ranked list. Incremental results are added to the list."""
+    old = filestore.load_topic(pid) or {}
+    scores = {} if full else dict(old.get("scores", {}))
+    for p in result["papers"]:
+        scores[p["id"]] = p.pop("_score")
+    filestore.save_papers(result["papers"])
+    now = db.now()
+    filestore.write_json(filestore.topic_file(pid), {
+        "id": pid, "query": result["query"], "found": result["found"],
+        "papers": sorted(scores, key=lambda i: -scores[i]), "scores": scores,
+        "years": result["years"] or old.get("years", {}),
+        "fetched_at": now, "full_at": now if full else old.get("full_at", ""),
+    })
+    return len(result["papers"])
+
+
+def due_topics(only: list[str] | None = None) -> list[tuple[str, bool]]:
+    """[(topic, full_refresh)] in order: never searched, then the most out of date."""
+    topics = load_products()
+    if only:
+        return [(t, True) for t in only if t in topics]
+    state = filestore.load_topics()
+    now = datetime.now(timezone.utc)
+    due = []
+    for t in topics:
+        s = state.get(t) or {}
+        full_due = s.get("full_at", "") < (now - timedelta(days=FULL_REFRESH_DAYS)).isoformat()
+        inc_due = s.get("fetched_at", "") < (now - timedelta(days=REFRESH_DAYS)).isoformat()
+        if full_due or inc_due:
+            due.append((t, full_due, s.get("full_at", ""), s.get("fetched_at", "")))
+    due.sort(key=lambda x: (bool(x[2]), x[2] if x[1] else "9", x[3]))
+    return [(t, full) for t, full, _, _ in due]
+
+
+def refilter() -> int:
+    """Apply the current relevance rules to stored papers (no network). Returns links dropped."""
+    papers, gone = filestore.load_papers(), 0
+    for pid, t in filestore.load_topics().items():
+        if pid not in load_products():
             continue
-        conn.execute("DELETE FROM paper_products WHERE product_id=? AND paper_id=?", (pid, paper_id))
-        gone += 1
-    conn.execute("DELETE FROM papers WHERE id NOT IN (SELECT paper_id FROM paper_products)")
-    for pid, abstract, title, paper_id in conn.execute("SELECT 0, abstract, title, id FROM papers").fetchall():
-        conn.execute("UPDATE papers SET findings=?, theories=? WHERE id=?",
-                     (json.dumps(key_findings(abstract or ""), ensure_ascii=False),
-                      json.dumps(theories_in(title + " " + (abstract or ""))), paper_id))
-    conn.commit()
+        keep = [i for i in t["papers"] if i in papers and relevant(papers[i]["title"], papers[i]["abstract"] or "", pid)]
+        gone += len(t["papers"]) - len(keep)
+        t["papers"], t["scores"] = keep, {i: t["scores"][i] for i in keep if i in t.get("scores", {})}
+        filestore.write_json(filestore.topic_file(pid), t)
     return gone
 
 
-def fetch_product(session, pid: str, product: dict, sector: str) -> tuple[str, int, list[dict]]:
-    q = search_query(product, sector)
-    params = {"filter": f"title_and_abstract.search:{q},from_publication_date:2010-01-01,has_abstract:true,"
-                        f"type:article|review|book-chapter|preprint",
-              "sort": "relevance_score:desc", "per-page": FETCH, "select": SELECT}
-    if os.environ.get("OPENALEX_API_KEY"):
-        params["api_key"] = os.environ["OPENALEX_API_KEY"]
-    data = _get(session, params)
-    papers, seen = [], set()
-    for w in data.get("results", []):
-        title = (w.get("display_name") or w.get("title") or "").strip()
-        abstract = rebuild_abstract(w.get("abstract_inverted_index"))
-        key = _norm_title(title)
-        if not title or key in seen or len(abstract) < 200 or not relevant(title, abstract, pid):
-            continue
-        seen.add(key)
-        loc = w.get("primary_location") or {}
-        papers.append({
-            "id": w["id"].rsplit("/", 1)[-1],
-            "doi": w.get("doi"),
-            "title": title,
-            "year": w.get("publication_year"),
-            "venue": (loc.get("source") or {}).get("display_name"),
-            "authors": [a["author"]["display_name"] for a in (w.get("authorships") or [])[:4] if a.get("author")],
-            "cited_by": w.get("cited_by_count") or 0,
-            "abstract": abstract,
-            "oa_url": (w.get("open_access") or {}).get("oa_url"),
-            "findings": key_findings(abstract),
-            "theories": theories_in(title + " " + abstract),
-            "relevance": w.get("relevance_score") or 0,
-        })
-    # mostly relevance, then citations: a well-cited paper on the topic ranks above a fringe one
-    top = max((p["relevance"] for p in papers), default=1) or 1
-    for p in papers:
-        p["score"] = (p["relevance"] / top + 0.15 * math.log10(1 + p["cited_by"])
-                      + 0.3 * mentions(p["title"], pid)                                   # about the product
-                      + 0.3 * bool(re.search(r"\bIndia", INDIA_PALE_ALE.sub("", p["title"]))))  # about India
-    papers.sort(key=lambda p: -p["score"])
-    return q, data.get("meta", {}).get("count", 0), papers[:KEEP]
-
-
-def store(conn, pid: str, query: str, found: int, papers: list[dict]) -> None:
-    ts = db.now()
-    conn.execute("DELETE FROM paper_products WHERE product_id=?", (pid,))
-    for rank, p in enumerate(papers, 1):
-        conn.execute(
-            """INSERT INTO papers (id, doi, title, year, venue, authors, cited_by, abstract, oa_url, findings,
-                                   theories, fetched_at)
-               VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-               ON CONFLICT(id) DO UPDATE SET cited_by=excluded.cited_by, oa_url=excluded.oa_url,
-                 findings=excluded.findings, theories=excluded.theories, abstract=excluded.abstract,
-                 fetched_at=excluded.fetched_at""",
-            (p["id"], p["doi"], p["title"], p["year"], p["venue"], json.dumps(p["authors"], ensure_ascii=False),
-             p["cited_by"], p["abstract"], p["oa_url"], json.dumps(p["findings"], ensure_ascii=False),
-             json.dumps(p["theories"]), ts))
-        conn.execute("INSERT OR REPLACE INTO paper_products (paper_id, product_id, rank) VALUES (?, ?, ?)",
-                     (p["id"], pid, rank))
-    conn.execute("DELETE FROM papers WHERE id NOT IN (SELECT paper_id FROM paper_products)")
-    conn.execute("INSERT OR REPLACE INTO paper_searches (product_id, query, found, kept, fetched_at) "
-                 "VALUES (?, ?, ?, ?, ?)", (pid, query, found, len(papers), ts))
-    conn.commit()
-
-
-def due_products(conn, only: list[str] | None = None) -> list[str]:
-    prods = load_products()
-    if only:
-        return [p for p in only if p in prods]
-    last = {r[0]: r[1] for r in conn.execute("SELECT product_id, fetched_at FROM paper_searches")}
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=REFRESH_DAYS)).isoformat()
-    due = [p for p in prods if last.get(p, "") < cutoff]
-    return sorted(due, key=lambda p: last.get(p, ""))
-
-
-def run(conn, client=None, args=None) -> list[dict]:
+def run(conn=None, client=None, args=None) -> list[dict]:
     only = None
     if args is not None and getattr(args, "products", None):
         only = [p.strip() for p in args.products.split(",") if p.strip()]
-    prods, inds = load_products(), load_industries()
+    limit = getattr(args, "limit", None) if args is not None else None
+    topics, inds = load_products(), load_industries()
     session = requests.Session()
     session.headers["User-Agent"] = UA
     session.budget_low = False                  # type: ignore[attr-defined]
-    done, papers, stopped = [], 0, None
-    for pid in due_products(conn, only):
-        sector = inds.get(prods[pid]["industry"], {}).get("sector", "default")
+    done, n_papers, stopped = [], 0, None
+    for pid, full in due_topics(only)[: limit or None]:
+        sector = inds.get(topics[pid]["industry"], {}).get("sector", "default")
+        since = None if full else (filestore.load_topic(pid) or {}).get("fetched_at")
         try:
-            q, found, kept = fetch_product(session, pid, prods[pid], sector)
+            result = fetch_topic(session, pid, topics[pid], sector, since)
         except BudgetExhausted as e:
             stopped = str(e)
             break
-        store(conn, pid, q, found, kept)
-        done.append(f"{pid}:{len(kept)}")
-        papers += len(kept)
-        print(f"  {pid:<24} {len(kept):>2} papers kept of {found} matches", flush=True)
+        n = store_topic(pid, result, full)
+        done.append(f"{pid}:{n}")
+        n_papers += n
+        print(f"  {pid:<24} {'full' if full else 'new '} {n:>4} relevant of {result['found']} matches", flush=True)
         if session.budget_low:                  # type: ignore[attr-defined]
             stopped = "OpenAlex daily budget nearly used; the rest continue next run"
             break
-        time.sleep(1.2)
-    out = {"products_searched": len(done), "papers_kept": papers, "detail": done}
+        time.sleep(0.5)
+    out = {"topics_searched": len(done), "papers_kept": n_papers, "detail": done[:400]}
     if stopped:
         out["stopped"] = stopped
     return [out]
+
+

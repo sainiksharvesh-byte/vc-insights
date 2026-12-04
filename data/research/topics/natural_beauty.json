@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:30+00:00",
+ "found": 1148,
+ "full_at": "",
+ "id": "natural_beauty",
+ "papers": [
+  "W4401547287",
+  "W4226439546",
+  "W4407601926",
+  "W4411307232",
+  "W4396829383",
+  "W4252609836",
+  "W4229071030",
+  "W4400737192",
+  "W4324155076",
+  "W7167574098",
+  "W4303628768",
+  "W4390616266",
+  "W2234445481",
+  "W2799635193",
+  "W7225651234"
+ ],
+ "query": "(\"herbal cosmetics\" OR ayurvedic OR \"natural cosmetics\" OR \"organic personal care\" OR \"clean beauty\" OR \"green cosmetics\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2234445481": 0.88,
+  "W2799635193": 0.87,
+  "W4226439546": 0.99,
+  "W4229071030": 0.94,
+  "W4252609836": 0.95,
+  "W4303628768": 0.9,
+  "W4324155076": 0.92,
+  "W4390616266": 0.89,
+  "W4396829383": 0.96,
+  "W4400737192": 0.93,
+  "W4401547287": 1.0,
+  "W4407601926": 0.98,
+  "W4411307232": 0.97,
+  "W7167574098": 0.91,
+  "W7225651234": 0.86
+ },
+ "years": {}
+}

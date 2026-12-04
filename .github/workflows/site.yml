@@ -6,11 +6,11 @@ name: site
 
 on:
   workflow_run:
-    workflows: [collect, extract]
+    workflows: [collect, extract, news]
     types: [completed]
   push:
     branches: [main]
-    paths: ["pipeline/site/**", "data/insights.db", "config/industries.toml", ".github/workflows/site.yml"]
+    paths: ["pipeline/**", "data/**", "config/**", ".github/workflows/site.yml"]
   workflow_dispatch: {}
 
 permissions:

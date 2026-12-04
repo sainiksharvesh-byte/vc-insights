@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-04T17:48:58+00:00",
+ "found": 44,
+ "full_at": "",
+ "id": "pet_food",
+ "papers": [
+  "W4409149621",
+  "W7125685728",
+  "W2905830471",
+  "W4416267867",
+  "W7163163775",
+  "W7237364686",
+  "W4387579047"
+ ],
+ "query": "(\"pet food\" OR \"pet care\" OR \"pet owners\" OR \"pet ownership\" OR \"dog food\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2905830471": 0.98,
+  "W4387579047": 0.94,
+  "W4409149621": 1.0,
+  "W4416267867": 0.97,
+  "W7125685728": 0.99,
+  "W7163163775": 0.96,
+  "W7237364686": 0.95
+ },
+ "years": {}
+}

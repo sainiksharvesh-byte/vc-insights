@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-04T17:46:36+00:00",
+ "found": 516,
+ "full_at": "",
+ "id": "payment_gateways",
+ "papers": [
+  "W4401170444",
+  "W4416094784",
+  "W7131656546",
+  "W2472026746",
+  "W2020888545",
+  "W7217329821",
+  "W4394578434",
+  "W7215057348",
+  "W4399246041",
+  "W4405830389",
+  "W7161695950",
+  "W4400499024",
+  "W7220243663",
+  "W7125377580"
+ ],
+ "query": "(\"payment gateway\" OR \"merchant payment\" OR \"online payment\" OR \"point of sale\" OR \"digital payments by merchants\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2020888545": 0.96,
+  "W2472026746": 0.97,
+  "W4394578434": 0.94,
+  "W4399246041": 0.92,
+  "W4400499024": 0.89,
+  "W4401170444": 1.0,
+  "W4405830389": 0.91,
+  "W4416094784": 0.99,
+  "W7125377580": 0.87,
+  "W7131656546": 0.98,
+  "W7161695950": 0.9,
+  "W7215057348": 0.93,
+  "W7217329821": 0.95,
+  "W7220243663": 0.88
+ },
+ "years": {}
+}

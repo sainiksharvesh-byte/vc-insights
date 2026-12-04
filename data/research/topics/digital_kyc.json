@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:19+00:00",
+ "found": 251,
+ "full_at": "",
+ "id": "digital_kyc",
+ "papers": [
+  "W4399753365",
+  "W7134270208",
+  "W4400386471",
+  "W4417077101",
+  "W7216114497",
+  "W7217459478",
+  "W7152692992",
+  "W7161695950",
+  "W7240055955",
+  "W7239813375",
+  "W4220863750",
+  "W7238776761",
+  "W7169137076",
+  "W7117479286",
+  "W7242433609"
+ ],
+ "query": "(eKYC OR \"e-KYC\" OR \"video KYC\" OR \"Aadhaar authentication\" OR \"digital identity\" OR \"payment fraud\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W4220863750": 0.9,
+  "W4399753365": 1.0,
+  "W4400386471": 0.98,
+  "W4417077101": 0.97,
+  "W7117479286": 0.87,
+  "W7134270208": 0.99,
+  "W7152692992": 0.94,
+  "W7161695950": 0.93,
+  "W7169137076": 0.88,
+  "W7216114497": 0.96,
+  "W7217459478": 0.95,
+  "W7238776761": 0.89,
+  "W7239813375": 0.91,
+  "W7240055955": 0.92,
+  "W7242433609": 0.86
+ },
+ "years": {}
+}

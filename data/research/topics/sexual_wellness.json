@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:48:34+00:00",
+ "found": 752,
+ "full_at": "",
+ "id": "sexual_wellness",
+ "papers": [
+  "W2183627948",
+  "W1926055518",
+  "W3138210540",
+  "W4312835384",
+  "W2901187650",
+  "W4225292509",
+  "W1903878675",
+  "W3118855766",
+  "W4392106617",
+  "W1874661938",
+  "W7160764897",
+  "W2343867977",
+  "W4385602096",
+  "W2604229977",
+  "W4410481432"
+ ],
+ "query": "(\"sexual wellness\" OR condom OR \"menstrual hygiene\" OR \"sanitary napkin\" OR \"period products\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1874661938": 0.91,
+  "W1903878675": 0.94,
+  "W1926055518": 0.99,
+  "W2183627948": 1.0,
+  "W2343867977": 0.89,
+  "W2604229977": 0.87,
+  "W2901187650": 0.96,
+  "W3118855766": 0.93,
+  "W3138210540": 0.98,
+  "W4225292509": 0.95,
+  "W4312835384": 0.97,
+  "W4385602096": 0.88,
+  "W4392106617": 0.92,
+  "W4410481432": 0.86,
+  "W7160764897": 0.9
+ },
+ "years": {}
+}

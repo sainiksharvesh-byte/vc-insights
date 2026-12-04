@@ -1,4 +1,4 @@
-"""Command line entry point.
+﻿"""Command line entry point.
 
   python -m pipeline.run collect            # run every active collector
   python -m pipeline.run collect upi        # just one
@@ -15,7 +15,7 @@ import json
 import sys
 
 from . import db
-from .collectors import papers, sebi_drhp, upi
+from .collectors import news, papers, sebi_drhp, upi
 from .http import Blocked, PoliteClient
 
 COLLECTORS = {
@@ -23,6 +23,7 @@ COLLECTORS = {
     "sebi": ("sebi_drhp", lambda conn, client, a: sebi_drhp.run(
         conn, client, download_pdfs=a.download_pdfs)),
     "papers": ("openalex", lambda conn, client, a: papers.run(conn, client, a)),
+    "news": ("google_news", lambda conn, client, a: news.run(conn, client, a)),
 }
 
 
@@ -340,7 +341,8 @@ def main(argv=None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("collect", help="run collectors")
     c.add_argument("names", nargs="*", choices=list(COLLECTORS))
-    c.add_argument("--products", help="papers only: comma-separated product ids (default: those due)")
+    c.add_argument("--products", help="papers/news only: comma-separated topic ids (default: those due)")
+    c.add_argument("--limit", type=int, default=None, help="papers/news only: at most this many topics")
     c.add_argument("--download-pdfs", action="store_true",
                    help="also download PDFs of SEBI filings tagged fintech/d2c")
     c.set_defaults(func=cmd_collect)
@@ -380,8 +382,39 @@ def main(argv=None) -> int:
     f = sub.add_parser("facts", help="show facts extracted from one document")
     f.add_argument("doc_id", type=int)
     f.set_defaults(func=cmd_facts)
+    ns = sub.add_parser("news-shards", help="JSON list of shard numbers for the news-names matrix (for CI)")
+    ns.add_argument("--per-shard", type=int, default=600)
+    ns.add_argument("--max", type=int, default=15)
+    ns.set_defaults(func=cmd_news_shards)
+    nn = sub.add_parser("news-names", help="name companies/brands in business headlines with the local model")
+    nn.add_argument("--shard", type=int, default=0)
+    nn.add_argument("--of", type=int, default=1)
+    nn.add_argument("--max-minutes", type=float, default=300)
+    nn.add_argument("--model", help="override the model in config/settings.toml")
+    nn.set_defaults(func=cmd_news_names)
     args = p.parse_args(argv)
     return args.func(args)
+
+
+def cmd_news_shards(args) -> int:
+    from .extract.news_names import pending
+    n = len(pending())
+    shards = min(args.max, -(-n // args.per_shard)) if n else 0
+    print(json.dumps([[i, shards] for i in range(shards)]))
+    return 0
+
+
+def cmd_news_names(args) -> int:
+    from .extract.llm import LLMUnavailable, LocalLLM
+    from .extract.news_names import run
+    llm = LocalLLM(args.model)
+    try:
+        llm.check()
+    except LLMUnavailable as e:
+        print(e)
+        return 2
+    print(json.dumps(run(llm, args.shard, args.of, args.max_minutes * 60)))
+    return 0
 
 
 if __name__ == "__main__":

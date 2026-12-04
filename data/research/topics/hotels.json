@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:49:19+00:00",
+ "found": 1927,
+ "full_at": "",
+ "id": "hotels",
+ "papers": [
+  "W2978186014",
+  "W2041092940",
+  "W1977127929",
+  "W1896691712",
+  "W2765189498",
+  "W2512208003",
+  "W3172220437",
+  "W3014779608",
+  "W3130240621",
+  "W2906792441",
+  "W2620571288",
+  "W2619693816",
+  "W4309183854",
+  "W2335400547",
+  "W3179946590"
+ ],
+ "query": "(hotel OR hotels OR homestay OR Airbnb OR accommodation) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1896691712": 0.97,
+  "W1977127929": 0.98,
+  "W2041092940": 0.99,
+  "W2335400547": 0.87,
+  "W2512208003": 0.95,
+  "W2619693816": 0.89,
+  "W2620571288": 0.9,
+  "W2765189498": 0.96,
+  "W2906792441": 0.91,
+  "W2978186014": 1.0,
+  "W3014779608": 0.93,
+  "W3130240621": 0.92,
+  "W3172220437": 0.94,
+  "W3179946590": 0.86,
+  "W4309183854": 0.88
+ },
+ "years": {}
+}

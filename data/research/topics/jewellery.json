@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-04T17:47:51+00:00",
+ "found": 618,
+ "full_at": "",
+ "id": "jewellery",
+ "papers": [
+  "W2404669567",
+  "W7105671692",
+  "W4254468148",
+  "W4403423711",
+  "W3016855290",
+  "W2241388595",
+  "W7156277424",
+  "W2183527233",
+  "W2596808782",
+  "W2752897775",
+  "W1988133870",
+  "W3162113151",
+  "W4394578377",
+  "W2268440986",
+  "W7134200459"
+ ],
+ "query": "(jewellery OR jewelry OR \"gold jewellery\" OR diamond OR \"lab-grown diamond\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1988133870": 0.9,
+  "W2183527233": 0.93,
+  "W2241388595": 0.95,
+  "W2268440986": 0.87,
+  "W2404669567": 1.0,
+  "W2596808782": 0.92,
+  "W2752897775": 0.91,
+  "W3016855290": 0.96,
+  "W3162113151": 0.89,
+  "W4254468148": 0.98,
+  "W4394578377": 0.88,
+  "W4403423711": 0.97,
+  "W7105671692": 0.99,
+  "W7134200459": 0.86,
+  "W7156277424": 0.94
+ },
+ "years": {}
+}
