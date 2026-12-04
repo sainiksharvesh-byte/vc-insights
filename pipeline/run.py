@@ -155,23 +155,79 @@ def cmd_extract_pending(args) -> int:
             conn.execute("UPDATE documents SET status='failed' WHERE id=?", (row["id"],))
             conn.commit()
             done["failed"] += 1
+
+    # Catch up: filings extracted before the industry passes existed.
+    from .extract.industry import extract_industry
+    sectors = cfg["sectors"]
+    backlog = conn.execute(
+        f"SELECT id, company FROM documents WHERE source_id='sebi_drhp' AND status='extracted' "
+        f"AND industry IS NULL AND file_url IS NOT NULL AND sector IN ({','.join('?' * len(sectors))}) "
+        f"ORDER BY published_date DESC", sectors).fetchall()
+    for row in backlog:
+        if time.monotonic() > deadline:
+            break
+        print(f"\n[{row['id']}] {row['company']}: industry passes (catch-up)")
+        try:
+            download_document(conn, client, row["id"])
+            print("  " + json.dumps(extract_industry(conn, row["id"], llm), ensure_ascii=False))
+            done["industry_catch_up"] = done.get("industry_catch_up", 0) + 1
+        except Blocked:
+            raise
+        except Exception as e:
+            print(f"  industry catch-up FAILED: {type(e).__name__}: {e}")
     print("\n" + json.dumps(done))
+    return 0
+
+
+def cmd_extract_industry(args) -> int:
+    from .collectors.sebi_drhp import download_document
+    from .extract.industry import extract_industry
+    from .extract.llm import LLMUnavailable, LocalLLM
+    conn, client, llm = db.connect(), PoliteClient(), LocalLLM(args.model)
+    try:
+        llm.check()
+    except LLMUnavailable as e:
+        print(e)
+        return 1
+    for doc_id in args.doc_ids:
+        download_document(conn, client, doc_id)
+        print(f"\n[industry] document {doc_id}")
+        print("  " + json.dumps(extract_industry(conn, doc_id, llm), ensure_ascii=False))
     return 0
 
 
 def cmd_facts(args) -> int:
     conn = db.connect()
-    doc = conn.execute("SELECT company, sector, summary FROM documents WHERE id=?", (args.doc_id,)).fetchone()
+    doc = conn.execute("SELECT company, sector, summary, industry, profile FROM documents WHERE id=?",
+                       (args.doc_id,)).fetchone()
     if doc is None:
         print("No such document")
         return 1
-    print(f"{doc['company']}  [{doc['sector'] or 'sector not set'}]\n{doc['summary'] or ''}\n")
-    for r in conn.execute("SELECT entity, metric, value, unit, period, page, raw FROM facts "
-                          "WHERE document_id=? ORDER BY entity <> ?, metric, period",
-                          (args.doc_id, doc["company"])):
-        check = json.loads(r["raw"]).get("check", "") if r["raw"] else ""
-        print(f"  p{r['page']:<4} {r['entity'][:32]:<32} {r['metric'][:34]:<34} "
-              f"{r['value']:>14,.2f} {r['unit']:<10} {r['period']:<16} {check}")
+    print(f"{doc['company']}  [{doc['sector'] or 'sector not set'} / {doc['industry'] or 'industry not set'}]")
+    print(f"{doc['summary'] or ''}\n")
+    if doc["profile"]:
+        p = json.loads(doc["profile"])
+        print(f"Business: {p.get('sub_segment')} | models: {', '.join(p.get('business_models', []))}")
+        print(f"  {p.get('how_it_makes_money')}")
+        print(f"  revenue: {'; '.join(p.get('revenue_streams', []))}")
+        print(f"  channels: {'; '.join(p.get('sales_channels', []))}")
+        print(f"  competitors named: {', '.join(p.get('competitors_named', [])) or '-'}\n")
+    for stype in ("company", "peer", "market"):
+        rows = conn.execute("SELECT entity, metric, value, unit, period, page, raw FROM facts "
+                            "WHERE document_id=? AND subject_type=? ORDER BY entity, metric, period",
+                            (args.doc_id, stype)).fetchall()
+        if rows:
+            print({"company": "Company numbers:", "peer": "Competitors:", "market": "Market:"}[stype])
+        for r in rows:
+            check = json.loads(r["raw"]).get("check", "") if r["raw"] else ""
+            print(f"  p{r['page']:<4} {r['entity'][:32]:<32} {r['metric'][:34]:<34} "
+                  f"{r['value']:>14,.2f} {r['unit']:<10} {r['period']:<16} {check}")
+    claims = conn.execute("SELECT kind, subject, statement, page FROM claims WHERE document_id=? "
+                          "ORDER BY kind, page", (args.doc_id,)).fetchall()
+    if claims:
+        print("Consumer behaviour and trends:")
+    for c in claims:
+        print(f"  p{c['page']:<4} [{c['kind']}] {c['subject']}: {c['statement']}")
     return 0
 
 
@@ -199,6 +255,11 @@ def main(argv=None) -> int:
     ep.add_argument("--max-minutes", type=float, default=300)
     ep.add_argument("--model", help="override the model in config/settings.toml")
     ep.set_defaults(func=cmd_extract_pending)
+    ei = sub.add_parser("extract-industry",
+                        help="run only the industry passes (profile, market, consumers, peers)")
+    ei.add_argument("doc_ids", nargs="+", type=int)
+    ei.add_argument("--model", help="override the model in config/settings.toml")
+    ei.set_defaults(func=cmd_extract_industry)
     f = sub.add_parser("facts", help="show facts extracted from one document")
     f.add_argument("doc_id", type=int)
     f.set_defaults(func=cmd_facts)

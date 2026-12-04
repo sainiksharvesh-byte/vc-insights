@@ -23,10 +23,10 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m unittest discover tests
+      # Only sources reachable from GitHub's (US) servers. data.gov.in blocks foreign
+      # connections, so `collect upi` runs on your own machine (see README).
       - name: Run collectors
-        env:
-          DATA_GOV_IN_KEY: ${{ secrets.DATA_GOV_IN_KEY }}
-        run: python -m pipeline.run collect
+        run: python -m pipeline.run collect sebi
       - run: python -m pipeline.run status
       - name: Save database
         if: always()
@@ -35,4 +35,5 @@ jobs:
           git config user.email "collector-bot@users.noreply.github.com"
           git add data/insights.db
           git diff --cached --quiet || git commit -m "data: daily collect $(date -u +%F)"
+          git pull --rebase origin main   # pick up code pushed while this ran
           git push

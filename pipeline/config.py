@@ -22,6 +22,12 @@ def load_sources() -> list[dict]:
         return tomllib.load(f)["source"]
 
 
+def load_industries() -> dict[str, dict]:
+    """{industry_id: {"name": ..., "sector": ...}} from config/industries.toml."""
+    with open(CONFIG_DIR / "industries.toml", "rb") as f:
+        return tomllib.load(f)["industries"]
+
+
 def get_source(source_id: str) -> dict:
     for s in load_sources():
         if s["id"] == source_id:

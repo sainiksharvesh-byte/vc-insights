@@ -63,3 +63,76 @@ def select_pages(pages: list[str], max_pages: int) -> list[int]:
     """Return 1-based page numbers of the most metric-dense pages, in page order."""
     scored = sorted(((score_page(t), i + 1) for i, t in enumerate(pages) if t.strip()), reverse=True)
     return sorted(pg for s, pg in scored[:max_pages] if s > 0)
+
+
+# ----------------------------------------------------------------- sections
+
+def _is_heading_page(text: str, heading: str) -> bool:
+    """True if a section heading opens this page (not a table-of-contents line)."""
+    head = " ".join(text[:400].split())
+    i = head.find(heading)                 # headings are printed in capitals
+    return i != -1 and i < 120 and "...." not in head[i:i + len(heading) + 20]
+
+
+def find_section(pages: list[str], heading: str, next_headings: list[str],
+                 skip: int = 10, max_len: int = 160) -> tuple[int, int] | None:
+    """1-based (first, last) page of a DRHP section such as 'INDUSTRY OVERVIEW'.
+
+    Starts at the first page (after the contents pages) that opens with the heading and
+    ends before the next section's opening page."""
+    start = next((i for i in range(skip, len(pages)) if _is_heading_page(pages[i], heading)), None)
+    if start is None:
+        return None
+    for j in range(start + 1, min(len(pages), start + max_len)):
+        if any(_is_heading_page(pages[j], h) for h in next_headings):
+            return start + 1, j
+    return start + 1, min(len(pages), start + max_len)
+
+
+# Kinds of industry-chapter page. Each page goes to the kind it scores highest on.
+INDUSTRY_TERMS = {
+    "market": {"cagr": 4, "market size": 5, "market": 1, "penetration": 3, "organised": 2,
+               "unorganised": 2, "segment": 1, "billion": 1, "share of": 2, "forecast": 1},
+    "consumer": {"consumer": 2, "prefer": 3, "behaviour": 5, "behavior": 5, "trend": 2, "driver": 2,
+                 "frequency": 3, "occasion": 3, "millennial": 3, "gen z": 3, "tier 2": 2, "tier-2": 2,
+                 "discretionary": 2, "loyal": 3, "convenience": 2, "aspiration": 3, "premium": 1,
+                 "habit": 3, "awareness": 2, "trust": 2, "spend": 1},
+    "peer": {"benchmark": 6, "peer": 4, "ltd.": 2, "limited": 1, "competitive landscape": 6,
+             "key players": 5, "company profile": 3},
+}
+# Macro-economy filler at the start of most industry chapters (GDP, inflation, rates).
+MACRO_TERMS = {"gdp": 3, "inflation": 3, "imf": 3, "repo rate": 4, "fiscal deficit": 4,
+               "current account": 4, "monetary policy": 4, "foreign exchange reserve": 4}
+
+
+def classify_industry_page(text: str) -> tuple[str, float]:
+    """Return (kind, score) for one industry-chapter page. kind 'macro' pages are skipped."""
+    t = text.lower()
+    numbers = len(re.findall(r"\d[\d,]*\.\d+|\(\d[\d,.]*\)|\d+(?:\.\d+)?%", text))
+    scores = {k: sum(w * t.count(term) for term, w in terms.items()) for k, terms in INDUSTRY_TERMS.items()}
+    scores["market"] += min(numbers, 40) * 0.1
+    scores["peer"] += min(numbers, 120) * 0.05 if scores["peer"] > 0 else 0
+    scores["consumer"] += min(len(t) / 1000, 4)          # statements live in prose-heavy pages
+    macro = sum(w * t.count(term) for term, w in MACRO_TERMS.items())
+    kind = max(scores, key=scores.get)
+    if macro > scores[kind]:
+        return "macro", macro
+    return kind, scores[kind]
+
+
+def select_industry_pages(pages: list[str], first: int, last: int,
+                          per_kind: dict[str, int]) -> dict[str, list[int]]:
+    """Best pages of each kind inside the industry chapter, 1-based, each page used once."""
+    by_kind: dict[str, list[tuple[float, int]]] = {}
+    for pg in range(first, last + 1):
+        text = pages[pg - 1]
+        if len(text.strip()) < 200:
+            continue
+        kind, score = classify_industry_page(text)
+        if kind != "macro" and score > 0:
+            by_kind.setdefault(kind, []).append((score, pg))
+    out = {}
+    for kind, n in per_kind.items():
+        best = sorted(by_kind.get(kind, []), reverse=True)[:n]
+        out[kind] = sorted(pg for _, pg in best)
+    return out

@@ -27,6 +27,15 @@ max_chars_per_page = 7000
 sectors = ["fintech", "d2c", "consumer_brand"]
 doc_types = ["DRHP", "UDRHP", "RHP"]
 
+[industry]
+# The DRHP "Industry Overview" chapter (40-100 pages, written by a research firm) is read
+# separately from the company's KPI pages. Pages are sorted into three kinds and the best
+# ones of each kind go to the model. Each page costs one model call.
+market_pages = 6      # market size, CAGR, segment shares, penetration
+consumer_pages = 5    # consumer behaviour, trends, growth drivers (written statements)
+peer_pages = 6        # competitor benchmarking tables
+profile_pages = 2     # first pages of "Our Business": business model, revenue streams
+
 # Keyword hints used to tag SEBI filings by sector from the company name.
 # This is only a first pass: later, the LLM step reads each DRHP's business section
 # and sets the real sector.

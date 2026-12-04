@@ -59,7 +59,17 @@ GitHub the work costs nothing and the laptop does nothing. Public repositories g
 unlimited free Actions minutes; private ones get a monthly quota that daily extraction
 would use up.
 
-Let GitHub own the database: pull before looking at results locally, and don't run
+**UPI runs on your laptop, not GitHub.** data.gov.in refuses connections from GitHub's US
+servers, and the NPCI inbox files live on your machine. It takes seconds and uses no AI:
+```powershell
+git pull
+python -m pipeline.run collect upi
+git add data/insights.db
+git commit -m "data: upi"
+git push
+```
+
+Otherwise let GitHub own the database: pull before looking at results locally, and don't run
 `collect`/`extract` locally and push, or the two copies will conflict.
 
 ## Rules the pipeline follows
@@ -80,9 +90,28 @@ Let GitHub own the database: pull before looking at results locally, and don't r
 - the label and unit must fit the metric (e.g. "net interest margin" must mention interest
   and be a %), or the fact is kept under the label the filing prints.
 
+## What the finished tool shows
+Pick a company or product and see, on one page:
+
+| Section | Where it comes from |
+|---|---|
+| Industry, market size, CAGR, forecasts | DRHP "Industry Overview" chapter (commissioned research reports) |
+| Business model, revenue streams, channels | DRHP "Our Business" overview |
+| Unit economics (AOV, repeat rate, CAC, contribution margin, take rate …) | DRHP KPI tables |
+| Competitors, side by side | DRHP peer benchmarking tables and "Basis for Offer Price" |
+| What competitors are doing | New filings, plus news later |
+| Consumer behaviour in the category | Industry chapter statements, government surveys (MOSPI, RBI), Google Trends |
+| Theories that explain it | Curated theory library, linked to research papers (OpenAlex) |
+
+Plus **industry pages** (e.g. "Indian full-service dining", "digital lending") and a
+**theory library**. Unit economics are only public for companies that file with SEBI or
+are listed; for others the site shows peer-based estimates, labelled as such, never
+invented numbers.
+
 ## Next steps
-1. First cloud extraction run, then review accuracy on real filings.
-2. More collectors: AMFI SIP data, Sahamati AA metrics, RBI Payment System Indicators,
-   MOSPI HCES, OpenAlex papers.
-3. Verification layer: cross-source checks and conflict flags.
-4. Weekly insight generation and the website.
+1. Review the first cloud extraction run for accuracy.
+2. Industry-chapter extraction: market numbers, consumer-behaviour statements, peer tables.
+3. Website: industry → company → competitors pages, auto-built on GitHub Pages.
+4. Theory library with papers; more collectors (AMFI, Sahamati, RBI PSI, MOSPI HCES, OpenAlex,
+   Google Trends).
+5. Verification layer (cross-source checks) and insight cards.

@@ -161,8 +161,9 @@ def download_document(conn, client: PoliteClient, doc_id: int) -> str:
         for chunk in r.iter_content(1 << 16):
             f.write(chunk)
     tmp.replace(path)
-    conn.execute("UPDATE documents SET local_path=?, status='downloaded' WHERE id=?",
-                 (str(path), row["id"]))
+    # Re-downloading (e.g. on a fresh GitHub runner) must not undo 'extracted' or 'skipped'.
+    conn.execute("UPDATE documents SET local_path=?, status=CASE WHEN status='discovered' "
+                 "THEN 'downloaded' ELSE status END WHERE id=?", (str(path), row["id"]))
     conn.commit()
     return str(path)
 

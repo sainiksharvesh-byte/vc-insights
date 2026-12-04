@@ -1,0 +1,107 @@
+# Fixed list of industries. Every filing is placed in exactly one, so the website can
+# group companies, compare competitors and build one page per industry.
+# Add a new industry here; the model can only choose from this list.
+
+[industries.payments]
+name = "Payments"
+sector = "fintech"
+
+[industries.digital_lending]
+name = "Digital lending"
+sector = "fintech"
+
+[industries.nbfc_lending]
+name = "NBFC and microfinance lending"
+sector = "fintech"
+
+[industries.insurance]
+name = "Insurance and insurtech"
+sector = "fintech"
+
+[industries.wealth_broking]
+name = "Wealth, broking and asset management"
+sector = "fintech"
+
+[industries.banking]
+name = "Banks and small finance banks"
+sector = "fintech"
+
+[industries.fintech_infrastructure]
+name = "Fintech infrastructure and software"
+sector = "fintech"
+
+[industries.beauty_personal_care]
+name = "Beauty and personal care"
+sector = "d2c"
+
+[industries.fashion_apparel]
+name = "Fashion and apparel"
+sector = "d2c"
+
+[industries.footwear]
+name = "Footwear"
+sector = "d2c"
+
+[industries.jewellery_accessories]
+name = "Jewellery and accessories"
+sector = "d2c"
+
+[industries.eyewear]
+name = "Eyewear"
+sector = "d2c"
+
+[industries.food_beverage]
+name = "Packaged food and beverages"
+sector = "d2c"
+
+[industries.health_wellness]
+name = "Health, nutrition and wellness"
+sector = "d2c"
+
+[industries.home_kitchen]
+name = "Home, furniture and kitchen"
+sector = "d2c"
+
+[industries.consumer_electronics]
+name = "Consumer electronics and accessories"
+sector = "d2c"
+
+[industries.baby_kids]
+name = "Baby and kids"
+sector = "d2c"
+
+[industries.pet_care]
+name = "Pet care"
+sector = "d2c"
+
+[industries.restaurants_food_service]
+name = "Restaurants and food service"
+sector = "consumer_services"
+
+[industries.ecommerce_quick_commerce]
+name = "E-commerce, marketplaces and quick commerce"
+sector = "consumer_services"
+
+[industries.travel_hospitality]
+name = "Travel and hospitality"
+sector = "consumer_services"
+
+[industries.education]
+name = "Education"
+sector = "consumer_services"
+
+[industries.healthcare_services]
+name = "Healthcare services"
+sector = "consumer_services"
+
+[industries.media_entertainment]
+name = "Media and entertainment"
+sector = "consumer_services"
+
+[industries.mobility]
+name = "Mobility and automotive services"
+sector = "consumer_services"
+
+[industries.other]
+name = "Other"
+sector = "other"

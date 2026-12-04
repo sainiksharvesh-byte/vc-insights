@@ -167,18 +167,21 @@ METRIC_WORDS = {
     "take_rate": ["take rate"],
     "number_of_merchants": ["merchant"],
     "number_of_transactions": ["transaction"],
-    "market_size": ["market"],
-    "market_cagr": ["cagr", "growth"],
+    "market_size": ["market", "industry", "size"],
+    "market_cagr": ["cagr", "growth", "grow"],
     "market_share": ["share"],
+    "penetration": ["penetrat"],
+    "segment_size": ["market", "segment", "size", "industry"],
+    "per_capita_spend": ["per capita", "per person", "per household", "per head", "spend"],
 }
 
 PERCENT_METRICS = {"revenue_growth", "gross_margin", "ebitda_margin", "pat_margin", "roce", "roe",
                    "return_on_net_worth", "repeat_customer_rate", "marketing_spend_pct_revenue",
                    "same_store_sales_growth", "online_revenue_share", "gnpa", "nnpa",
-                   "net_interest_margin", "take_rate", "market_cagr", "market_share"}
+                   "net_interest_margin", "take_rate", "market_cagr", "market_share", "penetration"}
 MONEY_METRICS = {"revenue_from_operations", "total_income", "ebitda", "pat", "eps", "nav_per_share",
                  "gmv", "average_order_value", "customer_acquisition_cost", "aum", "loan_book",
-                 "disbursements", "tpv", "market_size"}
+                 "disbursements", "tpv", "market_size", "segment_size", "per_capita_spend"}
 TIMES_METRICS = {"pe_ratio", "ev_to_ebitda", "price_to_sales"}
 COUNT_METRICS = {"number_of_customers", "number_of_stores", "number_of_merchants",
                  "number_of_transactions"}
@@ -197,8 +200,8 @@ def check_label(fact: dict) -> tuple[dict, str | None]:
         problem = f"label does not match {metric}"
     elif metric in PERCENT_METRICS and unit != "percent":
         problem = f"{metric} must be a percent, got {unit}"
-    elif metric in MONEY_METRICS and not unit.startswith("INR"):
-        problem = f"{metric} must be in INR, got {unit}"
+    elif metric in MONEY_METRICS and not unit.startswith(("INR", "USD")):
+        problem = f"{metric} must be money (INR or USD), got {unit}"
     elif metric in TIMES_METRICS and unit != "times":
         problem = f"{metric} must be a multiple (times), got {unit}"
     elif metric in COUNT_METRICS and unit not in ("count", "other"):
@@ -213,7 +216,8 @@ def check_label(fact: dict) -> tuple[dict, str | None]:
 TO_CRORE = {"INR crore": 1.0, "INR million": 0.1, "INR lakh": 0.01, "INR billion": 100.0, "INR": 1e-7}
 
 
-PER_UNIT_METRICS = {"eps", "nav_per_share", "average_order_value", "customer_acquisition_cost"}
+PER_UNIT_METRICS = {"eps", "nav_per_share", "average_order_value", "customer_acquisition_cost",
+                    "per_capita_spend"}
 
 
 def normalise_unit(value: float, unit: str, metric: str = "") -> tuple[float, str]:
@@ -265,6 +269,7 @@ def classify_document(conn, doc_id: int, llm: LocalLLM, pages: list[str] | None 
 
 def extract_document(conn, doc_id: int, llm: LocalLLM | None = None, log=print,
                      fresh: bool = False) -> dict:
+    from .industry import extract_industry, subject_type_for   # industry.py imports this module
     cfg = load_settings()["extract"]
     doc = conn.execute("SELECT * FROM documents WHERE id=?", (doc_id,)).fetchone()
     if doc is None or not doc["local_path"]:
@@ -274,6 +279,7 @@ def extract_document(conn, doc_id: int, llm: LocalLLM | None = None, log=print,
     if fresh:  # drop earlier model output for this document before re-extracting
         n = conn.execute("DELETE FROM facts WHERE document_id=? AND method LIKE 'llm:%'",
                          (doc_id,)).rowcount
+        conn.execute("DELETE FROM claims WHERE document_id=?", (doc_id,))
         conn.commit()
         log(f"  cleared {n} earlier facts")
     company = doc["company"] or "the company"
@@ -311,13 +317,22 @@ def extract_document(conn, doc_id: int, llm: LocalLLM | None = None, log=print,
             p = parse_filing_period(f["period"])
             period, ptype = p if p else (f["period"].strip()[:60] or "unknown", "as_written")
             value, unit = normalise_unit(float(f["value"]), f["unit"], f["metric"])
-            subject = company if f["subject"].strip().lower() in ("the company", "issuer", "we") \
-                else f["subject"].strip()
+            subject = f["subject"].strip() or company
+            stype = subject_type_for(subject, company)
+            if stype == "company":
+                subject = company
             upsert_fact(conn, document_id=doc_id, entity=subject, metric=metric_key(f), value=value,
                         unit=unit, period=period, period_type=ptype, method=f"llm:{llm.model}",
-                        page=str(pg), raw={**f, "check": reason})
+                        page=str(pg), raw={**f, "check": reason, "pass": "kpi"}, subject_type=stype)
             stats["kept"] += 1
         conn.commit()
+
+    # 3. The industry side: business model, market, consumers, competitors.
+    # A failure here keeps the company metrics above; the error is recorded.
+    try:
+        stats["industry"] = extract_industry(conn, doc_id, llm, log=log, pages=pages)
+    except Exception as e:
+        stats["industry"] = {"error": f"{type(e).__name__}: {str(e)[:300]}"}
 
     stats["seconds"] = round(time.monotonic() - t0)
     meta = json.loads(doc["meta"] or "{}")

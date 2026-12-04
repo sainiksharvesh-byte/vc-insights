@@ -76,6 +76,23 @@ CREATE TABLE IF NOT EXISTS insights (
     created_at      TEXT NOT NULL
 );
 
+-- Written statements (not single numbers): consumer behaviour, trends, growth drivers.
+-- Each keeps the exact sentence it came from, checked against the page.
+CREATE TABLE IF NOT EXISTS claims (
+    id            INTEGER PRIMARY KEY AUTOINCREMENT,
+    document_id   INTEGER NOT NULL REFERENCES documents(id),
+    industry      TEXT,                    -- id from config/industries.toml
+    subject       TEXT NOT NULL,           -- market / segment / consumer group it is about
+    kind          TEXT NOT NULL,           -- consumer_behaviour | trend | growth_driver | ...
+    statement     TEXT NOT NULL,           -- one plain sentence
+    quote         TEXT NOT NULL,           -- exact text from the page
+    page          TEXT,
+    method        TEXT NOT NULL,
+    check_result  TEXT,
+    created_at    TEXT NOT NULL,
+    UNIQUE (document_id, page, statement)
+);
+
 CREATE TABLE IF NOT EXISTS runs (
     id          INTEGER PRIMARY KEY AUTOINCREMENT,
     source_id   TEXT NOT NULL,
@@ -105,9 +122,13 @@ def connect() -> sqlite3.Connection:
 def _migrate(conn: sqlite3.Connection) -> None:
     """Add columns introduced after the first version of the schema."""
     cols = {r["name"] for r in conn.execute("PRAGMA table_info(documents)")}
-    for name in ("sector", "summary"):   # set by the LLM step; sector_hint stays the keyword guess
+    # set by the LLM step; sector_hint stays the keyword guess. profile = business model JSON.
+    for name in ("sector", "summary", "industry", "profile"):
         if name not in cols:
             conn.execute(f"ALTER TABLE documents ADD COLUMN {name} TEXT")
+    fcols = {r["name"] for r in conn.execute("PRAGMA table_info(facts)")}
+    if "subject_type" not in fcols:   # company (the filer) | peer (a competitor) | market
+        conn.execute("ALTER TABLE facts ADD COLUMN subject_type TEXT NOT NULL DEFAULT 'company'")
     conn.commit()
 
 
@@ -146,7 +167,8 @@ def upsert_document(conn: sqlite3.Connection, *, source_id: str, url: str, **fie
 
 def upsert_fact(conn: sqlite3.Connection, *, document_id: int, entity: str, metric: str, value: float,
                 unit: str, period: str, period_type: str, method: str, geography: str = "IN",
-                page: str | None = None, raw: dict | str | None = None) -> bool:
+                page: str | None = None, raw: dict | str | None = None,
+                subject_type: str = "company") -> bool:
     """Insert or update one fact. Returns True if the value is new or changed."""
     raw_s = raw if isinstance(raw, str) or raw is None else json.dumps(raw, ensure_ascii=False)
     old = conn.execute(
@@ -154,10 +176,23 @@ def upsert_fact(conn: sqlite3.Connection, *, document_id: int, entity: str, metr
         (document_id, entity, metric, period)).fetchone()
     conn.execute(
         """INSERT INTO facts (document_id, entity, metric, value, unit, period, period_type,
-                              geography, page, method, raw, created_at)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                              geography, page, method, raw, created_at, subject_type)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
            ON CONFLICT(document_id, entity, metric, period) DO UPDATE SET
-             value=excluded.value, unit=excluded.unit, raw=excluded.raw""",
+             value=excluded.value, unit=excluded.unit, raw=excluded.raw,
+             subject_type=excluded.subject_type""",
         (document_id, entity, metric, value, unit, period, period_type, geography, page, method,
-         raw_s, now()))
+         raw_s, now(), subject_type))
     return old is None or old["value"] != value
+
+
+def upsert_claim(conn: sqlite3.Connection, *, document_id: int, industry: str | None, subject: str,
+                 kind: str, statement: str, quote: str, page: str, method: str,
+                 check_result: str) -> bool:
+    """Insert one written statement. Returns True if it is new."""
+    cur = conn.execute(
+        """INSERT OR IGNORE INTO claims (document_id, industry, subject, kind, statement, quote, page,
+                                         method, check_result, created_at)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+        (document_id, industry, subject, kind, statement, quote, page, method, check_result, now()))
+    return cur.rowcount > 0

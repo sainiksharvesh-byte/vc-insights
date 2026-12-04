@@ -35,7 +35,7 @@ VALUE_UNIT = "INR crore"
 
 def collect_datagovin(conn, client: PoliteClient) -> dict:
     src = get_source("datagovin_upi_yearly")
-    key = os.environ.get("DATA_GOV_IN_KEY", SAMPLE_KEY)
+    key = os.environ.get("DATA_GOV_IN_KEY") or SAMPLE_KEY   # an unset GitHub secret arrives as ""
     rows, offset, title = [], 0, None
     while True:
         r = client.get(src["url"], params={"api-key": key, "format": "json",
@@ -195,4 +195,14 @@ def collect_npci_inbox(conn) -> dict:
 
 
 def run(conn, client: PoliteClient) -> list[dict]:
-    return [collect_datagovin(conn, client), collect_npci_inbox(conn)]
+    """Both feeds run even if one fails. data.gov.in refuses connections from outside India
+    (e.g. GitHub's US servers), so this collector is meant to run on a machine in India."""
+    out = []
+    for feed in (lambda: collect_datagovin(conn, client), lambda: collect_npci_inbox(conn)):
+        try:
+            out.append(feed())
+        except Exception as e:
+            out.append({"error": f"{type(e).__name__}: {e}"})
+    if all("error" in part for part in out):
+        raise RuntimeError("; ".join(part["error"] for part in out))
+    return out

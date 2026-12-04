@@ -54,6 +54,9 @@ def parse_filing_period(label: str) -> tuple[str, str] | None:
     Falls back to parse_period for other forms.
     """
     s = " ".join(str(label).split())
+    r = _parse_range_or_projection(s)
+    if r:
+        return r
     m = re.fullmatch(r"(?:fiscal(?: year)?|financial year|fy)\s*'?(\d{4}|\d{2})", s, re.I)
     if m:
         end = int(m.group(1))
@@ -73,6 +76,48 @@ def parse_filing_period(label: str) -> tuple[str, str] | None:
     if m and m.group(1)[:3].lower() in MONTHS:
         return f"{m.group(3)}-{MONTHS[m.group(1)[:3].lower()]:02d}-{int(m.group(2)):02d}", "point"
     return parse_period(s)
+
+
+_PREFIX = r"(fy|cy|fiscal(?: year)?|financial year|calendar year)?\s*'?"
+
+
+def _year(text: str, like: int | None = None) -> int:
+    y = int(text)
+    if y >= 100:
+        return y
+    return (like // 100) * 100 + y if like else 2000 + y
+
+
+def _parse_range_or_projection(s: str) -> tuple[str, str] | None:
+    """Industry-report periods.
+
+    'FY2025-FY2030F', 'FY25-30', 'Fiscal 2025 to Fiscal 2030'  -> ('FY2025-FY2030', 'range')
+    'CY2020-CY2025'                                           -> ('CY2020-CY2025', 'range')
+    'FY2030P', 'Fiscal 2030F', 'FY30E'                         -> ('FY2029-30', 'fiscal_year_projected')
+    'CY2025'                                                  -> ('CY2025', 'calendar_year')
+    FY years are named by their end year, as Indian filings do. A consecutive pair like
+    '2016-17' is one fiscal year, not a range, and is left to the other rules.
+    """
+    m = re.fullmatch(_PREFIX + r"(\d{2}|\d{4})\s*[epf]?\s*(?:-|–|to)\s*" + _PREFIX +
+                     r"(\d{2}|\d{4})\s*[epf]?", s, re.I)
+    if m:
+        a = _year(m.group(2))
+        b = _year(m.group(4), like=a)
+        if b - a >= 2:
+            cal = "cy" in (m.group(1) or "").lower() or "calendar" in (m.group(1) or "").lower()
+            return (f"CY{a}-CY{b}" if cal else f"FY{a}-FY{b}"), "range"
+        return None
+    m = re.fullmatch(_PREFIX + r"(\d{2}|\d{4})\s*([epf])?", s, re.I)
+    if m and (m.group(1) or m.group(3)):
+        pre = (m.group(1) or "").lower()
+        y = _year(m.group(2))
+        if "cy" in pre or "calendar" in pre:
+            return f"CY{y}", "calendar_year_projected" if m.group(3) else "calendar_year"
+        if m.group(3):   # 'E', 'F' or 'P': estimate, forecast or projection
+            if pre:
+                return f"FY{y - 1}-{y % 100:02d}", "fiscal_year_projected"
+            return str(y), "year_projected"
+    return None
 
 
 def parse_indian_date(s: str) -> str | None:
