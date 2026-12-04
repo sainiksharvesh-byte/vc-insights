@@ -35,8 +35,17 @@ STATUS_RANK = {"discovered": 0, "downloaded": 1, "failed": 2, "skipped": 3, "ext
 DOC_KEEP = {"id", "url", "first_seen", "local_path"}
 
 
+def _meta(meta: str | None) -> dict:
+    """documents.meta as a dict. Some rows hold the JSON text 'null', which loads as None."""
+    try:
+        m = json.loads(meta or "{}")
+    except json.JSONDecodeError:
+        return {}
+    return m if isinstance(m, dict) else {}
+
+
 def _llm_stamp(meta: str | None) -> str:
-    m = json.loads(meta or "{}")
+    m = _meta(meta)
     return max((m.get("extraction") or {}).get("at", ""), (m.get("industry_extraction") or {}).get("at", ""))
 
 
@@ -89,8 +98,8 @@ def merge(target_path: str | Path, source_path: str | Path) -> dict:
                       f"last_seen=MAX(last_seen, ?) WHERE id=?",
                       [s[c] for c in fields] + [s["last_seen"], row["id"]])
         # Retry counter: keep the highest, so a filing that keeps failing stops being retried.
-        tries = json.loads(s.get("meta") or "{}").get("attempts", 0)
-        cur_meta = json.loads(t.execute("SELECT meta FROM documents WHERE id=?", (row["id"],)).fetchone()[0] or "{}")
+        tries = _meta(s.get("meta")).get("attempts", 0)
+        cur_meta = _meta(t.execute("SELECT meta FROM documents WHERE id=?", (row["id"],)).fetchone()[0])
         if tries > cur_meta.get("attempts", 0):
             cur_meta["attempts"] = tries
             t.execute("UPDATE documents SET meta=? WHERE id=?", (json.dumps(cur_meta, ensure_ascii=False), row["id"]))

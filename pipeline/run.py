@@ -200,7 +200,7 @@ def cmd_pending_ids(args) -> int:
                        AND sector IN ({','.join('?' * len(sectors))})))
             ORDER BY published_date DESC""", [*types, *sectors]).fetchall()
     ids = [r["id"] for r in rows
-           if json.loads(r["meta"] or "{}").get("attempts", 0) < MAX_ATTEMPTS][:args.limit]
+           if (json.loads(r["meta"] or "{}") or {}).get("attempts", 0) < MAX_ATTEMPTS][:args.limit]
     print(json.dumps(ids))
     return 0
 
@@ -227,7 +227,7 @@ def cmd_extract_one(args) -> int:
     if row is None:
         print(f"No document {args.doc_id}")
         return 1
-    meta = json.loads(row["meta"] or "{}")
+    meta = (json.loads(row["meta"] or "{}") or {})
     meta["attempts"] = meta.get("attempts", 0) + 1
     conn.execute("UPDATE documents SET meta=? WHERE id=?", (json.dumps(meta, ensure_ascii=False), row["id"]))
     conn.commit()

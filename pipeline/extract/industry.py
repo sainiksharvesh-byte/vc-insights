@@ -325,7 +325,7 @@ def extract_industry(conn, doc_id: int, llm: LocalLLM, log=print, pages: list[st
 def _stamp(conn, doc_id: int, stats: dict) -> None:
     """Record the run in documents.meta; the database merge uses 'at' to pick the newer copy."""
     row = conn.execute("SELECT meta FROM documents WHERE id=?", (doc_id,)).fetchone()
-    meta = json.loads(row["meta"] or "{}")
+    meta = (json.loads(row["meta"] or "{}") or {})
     meta["industry_extraction"] = {**stats, "at": now()}
     conn.execute("UPDATE documents SET meta=? WHERE id=?", (json.dumps(meta, ensure_ascii=False), doc_id))
     conn.commit()

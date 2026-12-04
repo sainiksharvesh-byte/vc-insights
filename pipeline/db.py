@@ -152,6 +152,8 @@ def upsert_document(conn: sqlite3.Connection, *, source_id: str, url: str, **fie
     """Insert a document or refresh last_seen. Returns (id, is_new)."""
     row = conn.execute("SELECT id FROM documents WHERE url = ?", (url,)).fetchone()
     ts = now()
+    if "meta" in fields and fields["meta"] is None:
+        del fields["meta"]                   # never store the JSON text 'null'
     if "meta" in fields and not isinstance(fields["meta"], str):
         fields["meta"] = json.dumps(fields["meta"], ensure_ascii=False)
     if row:

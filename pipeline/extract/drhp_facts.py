@@ -370,7 +370,7 @@ def extract_document(conn, doc_id: int, llm: LocalLLM | None = None, log=print,
 
     stats["seconds"] = round(time.monotonic() - t0)
     doc = conn.execute("SELECT meta FROM documents WHERE id=?", (doc_id,)).fetchone()   # industry pass wrote to it
-    meta = json.loads(doc["meta"] or "{}")
+    meta = (json.loads(doc["meta"] or "{}") or {})
     meta["extraction"] = {**stats, "at": now()}
     conn.execute("UPDATE documents SET status='extracted', meta=? WHERE id=?",
                  (json.dumps(meta, ensure_ascii=False), doc_id))

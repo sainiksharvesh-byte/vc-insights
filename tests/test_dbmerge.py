@@ -59,6 +59,16 @@ class Merge(unittest.TestCase):
         self.assertEqual(c.execute("SELECT COUNT(*) FROM facts").fetchone()[0], 1)
         self.assertEqual(c.execute("SELECT COUNT(*) FROM claims").fetchone()[0], 1)
 
+    def test_null_meta_does_not_crash(self):
+        # the first save failed on rows whose meta is the JSON text 'null'
+        gh = make_db(self.dir / "github.db")
+        gh.execute("UPDATE documents SET meta='null'")
+        gh.commit()
+        gh.close()
+        merge(self.dir / "github.db", self.dir / "extract.db")
+        c = make_db(self.dir / "github.db")
+        self.assertEqual(c.execute("SELECT status FROM documents WHERE url='u/coke'").fetchone()[0], "extracted")
+
     def test_merge_twice_changes_nothing(self):
         merge(self.dir / "github.db", self.dir / "extract.db")
         merge(self.dir / "github.db", self.dir / "extract.db")
