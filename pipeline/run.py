@@ -15,13 +15,14 @@ import json
 import sys
 
 from . import db
-from .collectors import sebi_drhp, upi
+from .collectors import papers, sebi_drhp, upi
 from .http import Blocked, PoliteClient
 
 COLLECTORS = {
     "upi": ("datagovin_upi_yearly", lambda conn, client, a: upi.run(conn, client)),
     "sebi": ("sebi_drhp", lambda conn, client, a: sebi_drhp.run(
         conn, client, download_pdfs=a.download_pdfs)),
+    "papers": ("openalex", lambda conn, client, a: papers.run(conn, client, a)),
 }
 
 
@@ -339,6 +340,7 @@ def main(argv=None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("collect", help="run collectors")
     c.add_argument("names", nargs="*", choices=list(COLLECTORS))
+    c.add_argument("--products", help="papers only: comma-separated product ids (default: those due)")
     c.add_argument("--download-pdfs", action="store_true",
                    help="also download PDFs of SEBI filings tagged fintech/d2c")
     c.set_defaults(func=cmd_collect)

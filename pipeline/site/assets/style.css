@@ -111,5 +111,40 @@ details.review summary { cursor: pointer; font-weight: 600; }
 .chip { font: inherit; font-size: 13px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--ring); background: var(--surface); color: var(--ink); cursor: pointer; }
 .chip.on { background: var(--ink); color: var(--surface); border-color: var(--ink); }
 
+/* research database */
+section[id] { scroll-margin-top: 110px; }
+.cta { display: inline-block; background: var(--series-1); color: #fff; padding: 10px 18px; border-radius: 8px; font-weight: 600; }
+.cta:hover { text-decoration: none; opacity: .92; }
+.picker { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; margin: 8px 0 12px; }
+.picker label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--ink-2); min-width: 240px; }
+.picker label.grow { flex: 1; }
+.picker select, .picker input { font: inherit; font-size: 15px; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--axis); border-radius: 8px; padding: 9px 12px; }
+.picker select:disabled { opacity: .55; }
+#types { margin-bottom: 6px; }
+.xhead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.xhead h2 { font-size: 24px; margin: 0; }
+h2.group { margin: 26px 0 12px; }
+ul.papers, ul.theories, ul.plain { list-style: none; padding: 0; margin: 0; }
+li.paper { padding: 14px 0; border-bottom: 1px solid var(--grid); }
+li.paper:last-child { border-bottom: 0; }
+.pt { font-weight: 620; color: var(--ink); }
+.pt:hover { color: var(--link); }
+.pm { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+.pf { margin-top: 8px; font-size: 13px; }
+.pf blockquote { color: var(--ink); font-size: 14px; }
+.ptags { margin-top: 8px; }
+a.tag { color: var(--ink-2); }
+a.tag:hover { border-color: var(--series-1); color: var(--ink); text-decoration: none; }
+li.paper details summary { color: var(--ink-2); font-size: 12.5px; cursor: pointer; margin-top: 6px; }
+li.paper details p { font-size: 14px; color: var(--ink-2); }
+ul.theories li { padding: 8px 0; border-bottom: 1px solid var(--grid); font-size: 14px; }
+ul.theories li:last-child { border-bottom: 0; }
+ul.plain li { padding: 4px 0; font-size: 14px; }
+details.more { margin-top: 12px; }
+details.more summary { cursor: pointer; color: var(--ink-2); font-size: 14px; }
+table.mk th:not(:first-child) { text-align: left; }
+table.mk th:nth-child(3) { text-align: right; }
+
 table.data td:first-child { min-width: 180px; }
 @media (max-width: 700px) { table.data td:first-child { min-width: 140px; } }

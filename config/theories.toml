@@ -1,0 +1,242 @@
+# Consumer-behaviour and adoption theories. A paper is tagged with a theory when its
+# abstract names it (any of `patterns`, case-insensitive regular expressions). The website
+# shows each theory's plain-English idea, what it predicts for a business, and every paper
+# and product where it is used.
+
+[theories.tam]
+name = "Technology Acceptance Model (TAM)"
+group = "Adoption of new technology"
+idea = "People adopt a technology when they think it is useful and easy to use."
+so_what = "Onboarding friction and a clear, visible benefit drive adoption more than features do."
+patterns = ['technology acceptance model', '\bTAM\b', 'perceived ease of use', 'perceived usefulness']
+
+[theories.utaut]
+name = "UTAUT / UTAUT2"
+group = "Adoption of new technology"
+idea = "Adoption depends on expected benefit, effort, social influence and enabling conditions; UTAUT2 adds habit, price value and enjoyment."
+so_what = "Peer pressure, habit and price value matter as much as the product itself."
+patterns = ['\bUTAUT2?\b', 'unified theory of acceptance', 'performance expectancy', 'effort expectancy', 'facilitating conditions']
+
+[theories.tpb]
+name = "Theory of Planned Behaviour"
+group = "Attitudes and intentions"
+idea = "Behaviour follows intention, which is shaped by attitude, what others expect (subjective norms) and how much control people feel they have."
+so_what = "Change what people believe others do and remove barriers, not just attitudes."
+patterns = ['theory of planned behaviou?r', '\bTPB\b', 'subjective norms?', 'perceived behaviou?ral control']
+
+[theories.tra]
+name = "Theory of Reasoned Action"
+group = "Attitudes and intentions"
+idea = "Intention to act comes from one's attitude to the act and from social norms."
+so_what = "Social approval of a purchase is a lever alongside product attitude."
+patterns = ['theory of reasoned action', '\bTRA\b']
+
+[theories.doi]
+name = "Diffusion of Innovations"
+group = "Adoption of new technology"
+idea = "New products spread from innovators to early adopters to the majority, faster when they offer clear advantage, fit people's lives, are simple, can be tried and are visible."
+so_what = "Target early adopters first and make trial easy and visible."
+patterns = ['diffusion of innovations?', 'innovation diffusion', '\bIDT\b', 'relative advantage', 'trialability', 'early adopters']
+
+[theories.perceived_risk]
+name = "Perceived risk"
+group = "Trust and risk"
+idea = "Consumers hold back when they fear financial, performance, privacy or social loss from a purchase."
+so_what = "Guarantees, easy returns, reviews and security cues lower the barrier to buying."
+patterns = ['perceived risks?', 'risk perception']
+
+[theories.trust]
+name = "Trust and commitment"
+group = "Trust and risk"
+idea = "Trust in a provider (its competence, honesty, security) lowers perceived risk and drives use and loyalty."
+so_what = "In payments, lending and online shopping, trust is the first conversion metric."
+patterns = ['\btrust\b', 'commitment-trust', 'perceived security']
+
+[theories.ect]
+name = "Expectation-Confirmation Theory"
+group = "Satisfaction and loyalty"
+idea = "Customers keep using a product when their experience meets or beats what they expected; that confirmation drives satisfaction and continued use."
+so_what = "Retention depends on not over-promising in acquisition."
+patterns = ['expectation[- ]confirmation', 'continuance intention', '\bECT\b', '\bECM\b']
+
+[theories.sor]
+name = "Stimulus-Organism-Response (S-O-R)"
+group = "Environment and cues"
+idea = "Cues in the environment (store, app, ad) change people's inner state (emotions, perceptions), which drives their response (buy, leave)."
+so_what = "Design of the shopping environment, online or offline, moves conversion."
+patterns = ['stimulus[- ]organism[- ]response', '\bS-O-R\b', '\bSOR\b']
+
+[theories.uses_gratifications]
+name = "Uses and gratifications"
+group = "Media and platforms"
+idea = "People choose media and apps to satisfy specific needs: information, entertainment, social connection, self-expression."
+so_what = "Know which need the product satisfies; it predicts engagement."
+patterns = ['uses and gratifications?', 'gratifications']
+
+[theories.consumption_values]
+name = "Theory of consumption values"
+group = "Value and price"
+idea = "Choices are driven by functional, social, emotional, epistemic (novelty) and conditional value."
+so_what = "Price is one value among five; social and emotional value justify premiums."
+patterns = ['consumption values?', 'functional value', 'emotional value', 'social value', 'epistemic value']
+
+[theories.perceived_value]
+name = "Perceived value"
+group = "Value and price"
+idea = "Customers weigh what they get against what they give up (money, time, effort)."
+so_what = "Lowering effort or time cost can work as well as cutting price."
+patterns = ['perceived value', 'price value', 'value for money']
+
+[theories.brand_equity]
+name = "Brand equity"
+group = "Brands and identity"
+idea = "Awareness, associations, perceived quality and loyalty make a brand worth more than the product alone (Aaker, Keller)."
+so_what = "Strong brand equity supports price premiums and lowers acquisition cost."
+patterns = ['brand equity', 'brand awareness', 'brand image', 'brand associations?']
+
+[theories.brand_loyalty]
+name = "Brand loyalty"
+group = "Satisfaction and loyalty"
+idea = "Repeat buying comes from attitude (liking) and habit; satisfaction alone does not guarantee it."
+so_what = "Watch repeat rate, not just satisfaction scores."
+patterns = ['brand loyalty', 'customer loyalty', 'repurchase intention', 'repeat purchase']
+
+[theories.self_congruity]
+name = "Self-congruity and social identity"
+group = "Brands and identity"
+idea = "People buy brands that match how they see themselves or want to be seen, and that signal the groups they belong to."
+so_what = "Positioning that mirrors the buyer's identity beats feature messaging."
+patterns = ['self[- ]congruity', 'self[- ]image', 'social identity', 'self[- ]concept', 'conspicuous consumption', 'status consumption']
+
+[theories.elm]
+name = "Elaboration Likelihood Model"
+group = "Persuasion and influence"
+idea = "Persuasion works through careful thought (strong arguments) or through quick cues (attractive source, number of reviews), depending on involvement."
+so_what = "Low-involvement categories respond to cues; high-involvement ones need arguments."
+patterns = ['elaboration likelihood', '\bELM\b', 'argument quality', 'peripheral cues?']
+
+[theories.source_credibility]
+name = "Source credibility and influencers"
+group = "Persuasion and influence"
+idea = "Messages persuade more when the source seems expert, trustworthy and attractive; followers form one-sided bonds with influencers (parasocial interaction)."
+so_what = "Influencer fit and credibility matter more than reach."
+patterns = ['source credibility', 'parasocial', 'influencer credibility', 'source attractiveness']
+
+[theories.ewom]
+name = "Word of mouth and eWOM"
+group = "Persuasion and influence"
+idea = "Recommendations from other consumers, online reviews and ratings shape choices strongly, because they seem independent."
+so_what = "Reviews and referrals are a cheap acquisition channel in India's trust-driven markets."
+patterns = ['word[- ]of[- ]mouth', '\beWOM\b', 'online reviews?', 'ratings and reviews']
+
+[theories.prospect_theory]
+name = "Prospect theory and loss aversion"
+group = "Behavioural economics"
+idea = "People feel losses more than equal gains and judge outcomes against a reference point."
+so_what = "Frame offers as avoiding a loss; free trials that create ownership reduce churn."
+patterns = ['prospect theory', 'loss aversion', 'reference point']
+
+[theories.mental_accounting]
+name = "Mental accounting"
+group = "Behavioural economics"
+idea = "People put money in mental buckets and spend differently depending on the bucket and how payment feels (the 'pain of paying')."
+so_what = "Digital payments and EMIs reduce the pain of paying and raise spending."
+patterns = ['mental accounting', 'pain of paying', 'payment coupling']
+
+[theories.present_bias]
+name = "Present bias and self-control"
+group = "Behavioural economics"
+idea = "People overvalue now versus later, so they under-save, over-borrow and delay healthy choices."
+so_what = "Defaults, auto-debit SIPs and commitment devices beat information alone."
+patterns = ['present bias', 'hyperbolic discounting', 'self-control', 'impulsive buying', 'impulse buying']
+
+[theories.nudge]
+name = "Nudges and choice architecture"
+group = "Behavioural economics"
+idea = "Small changes in how choices are presented (defaults, order, reminders) change behaviour without restricting options."
+so_what = "Defaults and reminders are cheap levers for activation and retention."
+patterns = ['\bnudges?\b', 'choice architecture', 'default option']
+
+[theories.herding]
+name = "Herding and social proof"
+group = "Behavioural economics"
+idea = "People copy what others do, especially under uncertainty."
+so_what = "Show popularity ('10 lakh users'), especially to first-time buyers and investors."
+patterns = ['herding', 'herd behaviou?r', 'social proof', 'bandwagon']
+
+[theories.overconfidence]
+name = "Investor biases (overconfidence, disposition effect)"
+group = "Behavioural economics"
+idea = "Retail investors trade too much when overconfident and sell winners too early while holding losers."
+so_what = "Explains churn and trading volumes on broking apps."
+patterns = ['overconfidence', 'disposition effect', 'investor sentiment', 'behaviou?ral biases']
+
+[theories.financial_literacy]
+name = "Financial literacy"
+group = "Financial behaviour"
+idea = "People who understand interest, inflation and risk make better financial choices and adopt formal products more."
+so_what = "Education content is part of the funnel for lending, insurance and investing."
+patterns = ['financial literacy', 'financial knowledge', 'financial awareness']
+
+[theories.habit]
+name = "Habit"
+group = "Satisfaction and loyalty"
+idea = "Repeated behaviour in a stable context becomes automatic and runs with little thought."
+so_what = "Frequency (daily use) builds defensibility: UPI, quick commerce, tea."
+patterns = ['\bhabits?\b', 'habitual']
+
+[theories.innovation_resistance]
+name = "Innovation resistance"
+group = "Adoption of new technology"
+idea = "People resist new products because of usage, value, risk, tradition and image barriers, not just lack of awareness."
+so_what = "Find which barrier blocks non-users before spending on awareness."
+patterns = ['innovation resistance', 'resistance to innovation', 'usage barrier', 'tradition barrier']
+
+[theories.health_belief]
+name = "Health Belief Model"
+group = "Health behaviour"
+idea = "People act on health when they feel at risk, see the threat as serious, believe the action works and face few barriers."
+so_what = "Health and insurance products sell on perceived threat plus easy action."
+patterns = ['health belief model', 'perceived susceptibility', 'perceived severity']
+
+[theories.green_consumption]
+name = "Green and ethical consumption (attitude-behaviour gap)"
+group = "Values"
+idea = "Many consumers say they prefer sustainable products, but price, convenience and habit stop them buying."
+so_what = "Do not size a green market from stated intentions."
+patterns = ['green purchase', 'green consumption', 'environmental concern', 'attitude[- ]behaviou?r gap', 'sustainable consumption', 'eco[- ]friendly']
+
+[theories.ethnocentrism]
+name = "Consumer ethnocentrism and country of origin"
+group = "Values"
+idea = "Some consumers prefer domestic products and judge quality by where a product comes from."
+so_what = "'Made in India' and 'Vocal for local' can be a positioning asset."
+patterns = ['ethnocentrism', 'country[- ]of[- ]origin', 'swadeshi', 'local brands?']
+
+[theories.service_quality]
+name = "Service quality (SERVQUAL)"
+group = "Satisfaction and loyalty"
+idea = "Satisfaction depends on the gap between expected and delivered reliability, responsiveness, assurance, empathy and tangibles."
+so_what = "Delivery reliability and support are product features in services."
+patterns = ['servqual', 'service quality', 'e-service quality', 'e-s-qual']
+
+[theories.network_effects]
+name = "Network effects and switching costs"
+group = "Platforms"
+idea = "A product becomes more valuable as more people use it; switching costs keep users once they are in."
+so_what = "Explains winner-take-most outcomes in payments and marketplaces."
+patterns = ['network effects?', 'switching costs?', 'two-sided', 'platform economics']
+
+[theories.privacy_calculus]
+name = "Privacy calculus"
+group = "Trust and risk"
+idea = "People share personal data when the benefits they expect outweigh the privacy risks they perceive."
+so_what = "Consent flows in lending and account aggregation must show the benefit first."
+patterns = ['privacy calculus', 'privacy concerns?', 'information privacy']
+
+[theories.flow]
+name = "Flow and hedonic motivation"
+group = "Environment and cues"
+idea = "Enjoyable, absorbing experiences (hedonic value, flow) raise time spent and purchases beyond functional need."
+so_what = "Gamified, entertaining apps lift engagement and impulse purchases."
+patterns = ['\bflow\b experience', 'flow theory', 'hedonic motivation', 'hedonic value', 'hedonic shopping']

@@ -130,4 +130,4 @@ sectors = ["fintech", "d2c"]
 access = "api"
 url = "https://api.openalex.org/works"
 cadence = "weekly"
-status = "planned"
+status = "active"

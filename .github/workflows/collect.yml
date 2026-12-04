@@ -28,6 +28,14 @@ jobs:
       # connections, so `collect upi` runs on your own machine (see README).
       - name: Run collectors
         run: python -m pipeline.run collect sebi
+      # Research papers (OpenAlex). Each product is re-searched every 30 days; new products in
+      # config/products.toml are searched on the next run. Without the optional OPENALEX_API_KEY
+      # secret, the free daily budget is shared per IP, so a cut-short run resumes the next day.
+      - name: Research papers
+        continue-on-error: true
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python -m pipeline.run collect papers
       - run: python -m pipeline.run status
       - name: Save database
         if: always()

@@ -137,6 +137,23 @@ def merge(target_path: str | Path, source_path: str | Path) -> dict:
                       [c[k] for k in ccols])
             stats["claims"] += 1
 
+    # Research papers: per product, the copy with the newer search wins that product's papers.
+    if t.execute("SELECT 1 FROM src.sqlite_master WHERE name='paper_searches'").fetchone():
+        pcols = _cols(t, "papers")
+        for s in t.execute("SELECT * FROM src.paper_searches").fetchall():
+            cur = t.execute("SELECT fetched_at FROM paper_searches WHERE product_id=?", (s["product_id"],)).fetchone()
+            if cur and cur[0] >= s["fetched_at"]:
+                continue
+            t.execute("DELETE FROM paper_products WHERE product_id=?", (s["product_id"],))
+            t.execute(f"INSERT OR REPLACE INTO papers ({', '.join(pcols)}) SELECT {', '.join(pcols)} FROM src.papers "
+                      "WHERE id IN (SELECT paper_id FROM src.paper_products WHERE product_id=?)", (s["product_id"],))
+            t.execute("INSERT INTO paper_products (paper_id, product_id, rank) SELECT paper_id, product_id, rank "
+                      "FROM src.paper_products WHERE product_id=?", (s["product_id"],))
+            t.execute("INSERT OR REPLACE INTO paper_searches (product_id, query, found, kept, fetched_at) "
+                      "VALUES (?, ?, ?, ?, ?)", tuple(s[k] for k in ("product_id", "query", "found", "kept", "fetched_at")))
+            stats["paper_products"] = stats.get("paper_products", 0) + 1
+        t.execute("DELETE FROM papers WHERE id NOT IN (SELECT paper_id FROM paper_products)")
+
     for r in t.execute("SELECT source_id, started_at, finished_at, ok, summary FROM src.runs").fetchall():
         if not t.execute("SELECT 1 FROM runs WHERE source_id=? AND started_at=?",
                          (r["source_id"], r["started_at"])).fetchone():

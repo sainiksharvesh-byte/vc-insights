@@ -28,6 +28,18 @@ def load_industries() -> dict[str, dict]:
         return tomllib.load(f)["industries"]
 
 
+def load_products() -> dict[str, dict]:
+    """{product_id: {"name", "industry", "terms", "search"?}} from config/products.toml."""
+    with open(CONFIG_DIR / "products.toml", "rb") as f:
+        return tomllib.load(f)["products"]
+
+
+def load_theories() -> dict[str, dict]:
+    """{theory_id: {"name", "group", "idea", "so_what", "patterns"}} from config/theories.toml."""
+    with open(CONFIG_DIR / "theories.toml", "rb") as f:
+        return tomllib.load(f)["theories"]
+
+
 def get_source(source_id: str) -> dict:
     for s in load_sources():
         if s["id"] == source_id:

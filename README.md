@@ -20,6 +20,24 @@ COLLECT  →  EXTRACT  →  VERIFY & COMBINE  →  GENERATE INSIGHTS  →  PRESE
 | `upi` | data.gov.in (MeitY) | Official API | Yearly UPI volume and value FY17 to FY23, plus Apr–Jun 2023 |
 | `upi` | NPCI monthly stats | **Inbox**: you download, the tool parses | Monthly UPI volume and value |
 | `sebi` | SEBI draft offer documents | Polite read of the public listing, daily | Every DRHP / UDRHP / addendum with company, date, type, PDF link |
+| `papers` | OpenAlex (open scholarly index) | Official API, each product refreshed monthly | Research papers on Indian consumers of each product, key findings quoted from the abstract, theories named |
+
+## The research database (website → Explore)
+Pick an **industry**, then a **product**, and see everything linked to it:
+
+| What | Where it comes from |
+|---|---|
+| Research papers on how Indian consumers buy or adopt the product | OpenAlex search per product (`config/products.toml`) |
+| Theories that explain the behaviour (TAM, UTAUT, perceived risk, brand equity …) | Named in the papers' abstracts (`config/theories.toml`, with plain-English summaries) |
+| Consumer insights, market size and CAGR | IPO filings in the product's industry that name the product (or industry-wide) |
+| Companies, business models, unit economics, competitors | IPO filings in the industry |
+
+- 77 products in 25 industries (fintech, D2C and consumer brands, consumer services). Add a product by adding
+  a few lines to `config/products.toml`; its papers are fetched on the next run.
+- Key findings are sentences copied **unchanged** from each abstract; nothing is paraphrased by AI.
+- `python -m pipeline.run collect papers --products beer,upi` refreshes chosen products.
+- OpenAlex gives each IP address a free $0.10/day budget (~90 searches) without a key. A free personal
+  key (openalex.org/settings/api, $1/day) can be added as the `OPENALEX_API_KEY` GitHub secret.
 
 ## Setup
 

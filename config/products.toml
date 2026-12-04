@@ -1,0 +1,410 @@
+# Products (categories) inside each industry. The website's Explore page is built on this:
+# pick an industry, then a product, and see every research paper, consumer insight, market
+# number and company linked to it.
+#
+#   industry = id from config/industries.toml
+#   terms    = words that identify the product. Used for the research-paper search (any of
+#              them, plus India, plus the consumer angle of the sector) and to link
+#              statements and numbers from IPO filings to the product.
+#
+#   search   = optional: terms for the paper search when some "terms" are too ambiguous
+#              there (e.g. SIP, COD).
+#
+# Add a product here and the next `collect papers` run fetches its research.
+
+# ------------------------------------------------------------------ fintech
+
+[products.upi]
+name = "UPI and mobile payments"
+industry = "payments"
+terms = ["UPI", "unified payments interface", "mobile payment", "mobile payments", "m-payment", "QR code payment"]
+
+[products.digital_wallets]
+name = "Digital wallets"
+industry = "payments"
+terms = ["digital wallet", "e-wallet", "mobile wallet", "Paytm", "PhonePe", "Google Pay"]
+
+[products.cards]
+name = "Credit and debit cards"
+industry = "payments"
+terms = ["credit card", "credit cards", "debit card", "card payment"]
+
+[products.payment_gateways]
+name = "Payment gateways and merchant payments"
+industry = "payments"
+terms = ["payment gateway", "merchant payment", "merchant payments", "online payment", "point of sale", "P2M", "payment aggregator"]
+search = ["payment gateway", "merchant payment", "online payment", "point of sale"]
+
+[products.bnpl]
+name = "Buy now, pay later"
+industry = "digital_lending"
+terms = ["buy now pay later", "buy now, pay later", "BNPL", "pay later"]
+
+[products.personal_loans]
+name = "Digital personal loans"
+industry = "digital_lending"
+terms = ["digital lending", "personal loan", "instant loan", "loan app", "fintech lending", "peer-to-peer lending"]
+
+[products.msme_credit]
+name = "MSME and small-business credit"
+industry = "digital_lending"
+terms = ["MSME credit", "MSME finance", "small business lending", "SME lending", "working capital"]
+
+[products.microfinance]
+name = "Microfinance"
+industry = "nbfc_lending"
+terms = ["microfinance", "microcredit", "self-help group", "joint liability group"]
+
+[products.gold_loans]
+name = "Gold loans"
+industry = "nbfc_lending"
+terms = ["gold loan", "gold loans", "loan against gold"]
+
+[products.housing_finance]
+name = "Housing and vehicle finance"
+industry = "nbfc_lending"
+terms = ["housing finance", "home loan", "vehicle finance", "auto loan", "two-wheeler loan"]
+
+[products.health_insurance]
+name = "Health insurance"
+industry = "insurance"
+terms = ["health insurance", "medical insurance", "mediclaim"]
+
+[products.life_insurance]
+name = "Life insurance"
+industry = "insurance"
+terms = ["life insurance", "term insurance", "term plan"]
+
+[products.motor_insurance]
+name = "Motor and general insurance"
+industry = "insurance"
+terms = ["motor insurance", "general insurance", "car insurance", "insurtech"]
+
+[products.mutual_funds]
+name = "Mutual funds and SIPs"
+industry = "wealth_broking"
+terms = ["mutual fund", "mutual funds", "SIP", "systematic investment plan"]
+search = ["mutual fund", "mutual funds", "systematic investment plan"]
+
+[products.stock_broking]
+name = "Stock broking and trading apps"
+industry = "wealth_broking"
+terms = ["stock market participation", "retail investor", "online trading", "stock broking", "trading app", "equity investment"]
+
+[products.digital_gold]
+name = "Digital gold and alternative investments"
+industry = "wealth_broking"
+terms = ["digital gold", "gold investment", "cryptocurrency investment", "crypto"]
+
+[products.neobanking]
+name = "Digital and neo-banking"
+industry = "banking"
+terms = ["neobank", "neo-bank", "digital banking", "mobile banking", "internet banking"]
+
+[products.financial_inclusion]
+name = "Financial inclusion and small finance banks"
+industry = "banking"
+terms = ["financial inclusion", "small finance bank", "Jan Dhan", "unbanked", "payments bank"]
+
+[products.account_aggregator]
+name = "Account aggregators and open finance"
+industry = "fintech_infrastructure"
+terms = ["account aggregator", "open banking", "open finance", "data sharing consent"]
+
+[products.digital_kyc]
+name = "Digital KYC, identity and fraud"
+industry = "fintech_infrastructure"
+terms = ["eKYC", "e-KYC", "video KYC", "Aadhaar authentication", "digital identity", "payment fraud"]
+
+# ------------------------------------------------------------------ D2C and consumer brands
+
+[products.skincare]
+name = "Skincare"
+industry = "beauty_personal_care"
+terms = ["skincare", "skin care", "sunscreen", "face wash", "moisturiser", "moisturizer"]
+
+[products.haircare]
+name = "Haircare"
+industry = "beauty_personal_care"
+terms = ["haircare", "hair care", "shampoo", "hair oil"]
+
+[products.makeup]
+name = "Makeup and colour cosmetics"
+industry = "beauty_personal_care"
+terms = ["makeup", "make-up", "cosmetics", "lipstick", "colour cosmetics", "color cosmetics"]
+
+[products.natural_beauty]
+name = "Natural, ayurvedic and clean beauty"
+industry = "beauty_personal_care"
+terms = ["herbal cosmetics", "ayurvedic", "natural cosmetics", "organic personal care", "clean beauty", "green cosmetics"]
+
+[products.mens_grooming]
+name = "Men's grooming"
+industry = "beauty_personal_care"
+terms = ["men's grooming", "male grooming", "male cosmetics", "beard", "shaving"]
+
+[products.fragrance]
+name = "Fragrances and deodorants"
+industry = "beauty_personal_care"
+terms = ["perfume", "fragrance", "deodorant"]
+
+[products.apparel]
+name = "Apparel and fast fashion"
+industry = "fashion_apparel"
+terms = ["apparel", "clothing", "fast fashion", "garments", "fashion"]
+
+[products.ethnic_wear]
+name = "Ethnic wear"
+industry = "fashion_apparel"
+terms = ["ethnic wear", "saree", "sari", "kurta", "handloom", "traditional clothing"]
+
+[products.innerwear]
+name = "Innerwear and athleisure"
+industry = "fashion_apparel"
+terms = ["innerwear", "lingerie", "athleisure", "sportswear", "activewear"]
+
+[products.sustainable_fashion]
+name = "Sustainable and second-hand fashion"
+industry = "fashion_apparel"
+terms = ["sustainable fashion", "sustainable apparel", "second-hand clothing", "thrift", "eco-friendly clothing"]
+
+[products.footwear]
+name = "Footwear and sneakers"
+industry = "footwear"
+terms = ["footwear", "shoes", "sneakers", "sports shoes"]
+
+[products.jewellery]
+name = "Gold and diamond jewellery"
+industry = "jewellery_accessories"
+terms = ["jewellery", "jewelry", "gold jewellery", "diamond", "lab-grown diamond"]
+
+[products.watches_accessories]
+name = "Watches, bags and accessories"
+industry = "jewellery_accessories"
+terms = ["watches", "handbags", "luxury accessories", "fashion accessories"]
+
+[products.eyewear]
+name = "Eyewear and contact lenses"
+industry = "eyewear"
+terms = ["eyewear", "spectacles", "eyeglasses", "sunglasses", "contact lenses"]
+
+[products.packaged_food]
+name = "Packaged and processed food"
+industry = "food_beverage"
+terms = ["packaged food", "processed food", "convenience food", "ready-to-eat", "ready to eat"]
+
+[products.snacks]
+name = "Snacks and namkeen"
+industry = "food_beverage"
+terms = ["snacks", "namkeen", "chips", "biscuits", "confectionery", "chocolate"]
+
+[products.dairy]
+name = "Dairy and plant-based milk"
+industry = "food_beverage"
+terms = ["dairy", "milk", "curd", "yogurt", "paneer", "plant-based milk"]
+
+[products.soft_drinks]
+name = "Soft drinks and carbonated beverages"
+industry = "food_beverage"
+terms = ["soft drink", "soft drinks", "carbonated", "cola", "sugar-sweetened beverage", "aerated drink", "sparkling", "NARTD", "non-alcoholic ready-to-drink"]
+search = ["soft drink", "soft drinks", "carbonated", "cola", "sugar-sweetened beverage", "aerated drink"]
+
+[products.juices_water]
+name = "Juices, packaged water and functional drinks"
+industry = "food_beverage"
+terms = ["fruit juice", "juice", "juices", "packaged drinking water", "bottled water", "energy drink", "energy drinks", "hydration", "mango drink", "functional beverage", "sports drink"]
+search = ["fruit juice", "packaged drinking water", "bottled water", "energy drink", "functional beverage", "sports drink"]
+
+[products.tea_coffee]
+name = "Tea and coffee"
+industry = "food_beverage"
+terms = ["tea", "coffee", "café", "cafe"]
+
+[products.organic_food]
+name = "Organic and healthy food"
+industry = "food_beverage"
+terms = ["organic food", "organic products", "millets", "health food", "functional food"]
+
+[products.staples]
+name = "Staples, spices and edible oil"
+industry = "food_beverage"
+terms = ["edible oil", "spices", "atta", "staples", "branded rice", "pulses"]
+
+[products.beer]
+name = "Beer"
+industry = "alcoholic_beverages"
+terms = ["beer", "craft beer", "lager", "microbrewery"]
+
+[products.spirits]
+name = "Whisky and spirits"
+industry = "alcoholic_beverages"
+terms = ["whisky", "whiskey", "spirits", "liquor", "rum", "vodka", "gin"]
+
+[products.wine]
+name = "Wine"
+industry = "alcoholic_beverages"
+terms = ["wine"]
+
+[products.nutraceuticals]
+name = "Supplements and nutraceuticals"
+industry = "health_wellness"
+terms = ["dietary supplements", "nutraceuticals", "vitamins", "protein supplements", "whey protein"]
+
+[products.ayurveda_wellness]
+name = "Ayurveda and herbal wellness"
+industry = "health_wellness"
+terms = ["ayurveda", "ayurvedic medicine", "herbal products", "AYUSH"]
+
+[products.fitness]
+name = "Fitness and wellness services"
+industry = "health_wellness"
+terms = ["fitness", "gym", "fitness app", "wearable fitness", "yoga"]
+
+[products.sexual_wellness]
+name = "Sexual and intimate wellness"
+industry = "health_wellness"
+terms = ["sexual wellness", "condom", "menstrual hygiene", "sanitary napkin", "period products"]
+
+[products.furniture]
+name = "Furniture and home decor"
+industry = "home_kitchen"
+terms = ["furniture", "home decor", "home furnishing", "mattress"]
+
+[products.kitchen_appliances]
+name = "Kitchen and home appliances"
+industry = "home_kitchen"
+terms = ["kitchen appliances", "home appliances", "cookware", "water purifier", "air purifier"]
+
+[products.home_cleaning]
+name = "Home care and cleaning"
+industry = "home_kitchen"
+terms = ["detergent", "home care products", "cleaning products", "dishwash"]
+
+[products.smartphones]
+name = "Smartphones"
+industry = "consumer_electronics"
+terms = ["smartphone", "smartphones", "mobile phone", "mobile handset"]
+
+[products.audio_wearables]
+name = "Audio and wearables"
+industry = "consumer_electronics"
+terms = ["earphones", "headphones", "earbuds", "smartwatch", "wearable device", "wearables"]
+
+[products.large_appliances]
+name = "TVs, ACs and large appliances"
+industry = "consumer_electronics"
+terms = ["television", "smart TV", "air conditioner", "refrigerator", "washing machine", "consumer durables"]
+
+[products.baby_care]
+name = "Baby care and diapers"
+industry = "baby_kids"
+terms = ["baby care", "diapers", "baby food", "infant formula", "baby products"]
+
+[products.kids_products]
+name = "Toys and kids' products"
+industry = "baby_kids"
+terms = ["toys", "children's clothing", "kids wear", "pester power"]
+
+[products.pet_food]
+name = "Pet food and pet care"
+industry = "pet_care"
+terms = ["pet food", "pet care", "pet owners", "pet ownership", "dog food"]
+
+# ------------------------------------------------------------------ consumer services
+
+[products.restaurants]
+name = "Restaurants and casual dining"
+industry = "restaurants_food_service"
+terms = ["restaurant", "restaurants", "casual dining", "fine dining", "eating out"]
+
+[products.qsr]
+name = "Quick-service restaurants and fast food"
+industry = "restaurants_food_service"
+terms = ["quick service restaurant", "fast food", "QSR", "pizza", "burger"]
+
+[products.food_delivery]
+name = "Online food delivery"
+industry = "restaurants_food_service"
+terms = ["food delivery", "online food ordering", "food delivery app", "Zomato", "Swiggy", "cloud kitchen"]
+
+[products.online_shopping]
+name = "Online shopping and marketplaces"
+industry = "ecommerce_quick_commerce"
+terms = ["online shopping", "e-commerce", "ecommerce", "online retail", "marketplace"]
+
+[products.quick_commerce]
+name = "Quick commerce and online grocery"
+industry = "ecommerce_quick_commerce"
+terms = ["quick commerce", "q-commerce", "online grocery", "instant delivery", "grocery delivery"]
+
+[products.social_commerce]
+name = "Social commerce and influencer marketing"
+industry = "ecommerce_quick_commerce"
+terms = ["social commerce", "influencer marketing", "social media influencer", "live commerce"]
+
+[products.cod_returns]
+name = "Cash on delivery and returns"
+industry = "ecommerce_quick_commerce"
+terms = ["cash on delivery", "product returns", "return policy", "COD"]
+search = ["cash on delivery", "product returns", "return policy"]
+
+[products.hotels]
+name = "Hotels and stays"
+industry = "travel_hospitality"
+terms = ["hotel", "hotels", "homestay", "Airbnb", "accommodation"]
+
+[products.online_travel]
+name = "Online travel booking"
+industry = "travel_hospitality"
+terms = ["online travel", "travel booking", "online travel agency", "air travel", "tourism"]
+
+[products.edtech]
+name = "Edtech and online learning"
+industry = "education"
+terms = ["edtech", "online learning", "e-learning", "online education", "MOOC"]
+
+[products.test_prep]
+name = "Test prep and coaching"
+industry = "education"
+terms = ["coaching", "test preparation", "competitive examination", "private tuition"]
+
+[products.telemedicine]
+name = "Telemedicine and e-pharmacy"
+industry = "healthcare_services"
+terms = ["telemedicine", "teleconsultation", "e-pharmacy", "online pharmacy", "digital health"]
+
+[products.hospitals_diagnostics]
+name = "Hospitals and diagnostics"
+industry = "healthcare_services"
+terms = ["hospital", "diagnostics", "diagnostic centre", "healthcare services"]
+
+[products.ott_streaming]
+name = "OTT and video streaming"
+industry = "media_entertainment"
+terms = ["OTT", "video streaming", "streaming platform", "Netflix", "subscription video"]
+
+[products.gaming]
+name = "Online gaming"
+industry = "media_entertainment"
+terms = ["online gaming", "mobile games", "video games", "fantasy sports", "esports"]
+
+[products.music_audio]
+name = "Music and audio streaming"
+industry = "media_entertainment"
+terms = ["music streaming", "podcast", "audio streaming", "Spotify"]
+
+[products.ride_hailing]
+name = "Ride-hailing"
+industry = "mobility"
+terms = ["ride-hailing", "ride hailing", "ride sharing", "Ola", "Uber", "app-based taxi"]
+search = ["ride-hailing", "ride hailing", "ride sharing", "Uber", "app-based taxi"]
+
+[products.electric_vehicles]
+name = "Electric two-wheelers and EVs"
+industry = "mobility"
+terms = ["electric vehicle", "electric vehicles", "electric two-wheeler", "EV adoption", "electric scooter"]
+
+[products.used_cars]
+name = "Cars and used cars"
+industry = "mobility"
+terms = ["used car", "pre-owned car", "car purchase", "automobile purchase"]
