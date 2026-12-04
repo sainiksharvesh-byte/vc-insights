@@ -12,4 +12,4 @@ data/inbox/**/*.xlsm
 data/*.log
 
 # built website (GitHub Actions builds and publishes it)
-site/
+/site/
