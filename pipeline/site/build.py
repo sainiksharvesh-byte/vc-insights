@@ -27,6 +27,20 @@ OUT = ROOT / "site"
 ASSETS = Path(__file__).parent / "assets"
 E = html.escape
 
+
+def _asset_version() -> str:
+    """Short hash of the CSS/JS files. Added to their links (style.css?v=...) so browsers fetch the new
+    files after every design change instead of mixing a cached old stylesheet with new pages."""
+    import hashlib
+    h = hashlib.sha1()
+    for f in sorted(ASSETS.glob("*")):
+        if f.is_file():
+            h.update(f.read_bytes())
+    return h.hexdigest()[:10]
+
+
+V = _asset_version()
+
 SECTOR_NAMES = {"fintech": "Fintech", "d2c": "D2C brands", "consumer_brand": "Consumer brands",
                 "consumer_services": "Consumer services", "b2b_manufacturing": "B2B manufacturing",
                 "b2b_services": "B2B services", "energy_infrastructure": "Energy & infrastructure",
@@ -215,15 +229,15 @@ def page(title: str, body: str, root: str = "", active: str = "", updated: str =
 <title>{E(title)} · India Consumer & Fintech Insights</title>
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="{root}assets/style.css"></head>
-<body><header class="top"><div class="wrap"><a class="brand" href="{root}index.html"><span class="mark"><svg viewBox="0 0 24 24">
+<link rel="stylesheet" href="{root}assets/style.css?v={V}"></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="{root}index.html"><span class="mark"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.2">
 <path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>India Consumer &amp; Fintech Insights</a>
 <nav>{nav}</nav></div></header>
 <main class="wrap">{body}</main>
 <footer class="wrap"><p>Every item links to its source: research papers (OpenAlex), news headlines (Google News), IPO filings
 (SEBI) and government data. Numbers from filings are checked against the page they came from. Updated {E(updated)} ·
 <a href="{root}method.html">How this works</a></p></footer>
-<div id="tip" role="tooltip"></div><script src="{root}assets/site.js"></script></body></html>"""
+<div id="tip" role="tooltip"></div><script src="{root}assets/site.js?v={V}"></script></body></html>"""
 
 
 def src_link(doc, pg, root="", text=None) -> str:

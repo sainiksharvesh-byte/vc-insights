@@ -82,7 +82,8 @@ SECTION = {
 
 def icon(name: str, color: str = "blue", size: str = "") -> str:
     return (f'<span class="ic{" " + size if size else ""}" style="--c:var(--c-{color})" aria-hidden="true">'
-            f'<svg viewBox="0 0 24 24">{P.get(name, P["grid"])}</svg></span>')
+            f'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2">'
+            f'{P.get(name, P["grid"])}</svg></span>')
 
 
 def industry_icon(iid: str, size: str = "") -> str:

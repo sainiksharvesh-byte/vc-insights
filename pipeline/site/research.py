@@ -465,7 +465,7 @@ deals, what drives buying, trends, market size, alternatives and every research 
 </div></section>
 {browse_html(data, L)}
 <script>window.INDEX_URL = "assets/index.json";</script>
-<script src="assets/explore.js"></script>""", "", "explore.html", updated)
+<script src="assets/explore.js?v={b.V}"></script>""", "", "explore.html", updated)
 
 
 def browse_html(data, L: Links, root="") -> str:
