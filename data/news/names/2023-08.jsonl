@@ -1,0 +1,4 @@
+{"at": "2026-12-04T21:05:11+00:00", "id": "0a588bad2e68bf02", "model": "qwen3.5:9b", "names": [{"name": "SuperBottoms", "new": true, "parent": "", "role": "subject"}], "published": "2023-08-24T07:00:00+00:00"}
+{"at": "2026-12-04T21:09:46+00:00", "id": "78cce5df8113ebfb", "model": "qwen3.5:9b", "names": [{"name": "Bata India", "new": false, "parent": "", "role": "subject"}, {"name": "Adidas", "new": false, "parent": "", "role": "other"}], "published": "2023-08-17T07:00:00+00:00"}
+{"at": "2026-12-04T20:28:41+00:00", "id": "81cd9121c517a125", "model": "qwen3.5:9b", "names": [{"name": "House of X", "new": false, "parent": "", "role": "subject"}, {"name": "YFL Home", "new": false, "parent": "", "role": "other"}], "published": "2023-08-08T07:00:00+00:00"}
+{"at": "2026-12-04T20:28:41+00:00", "id": "ccc054ac84168edd", "model": "qwen3.5:9b", "names": [{"name": "Aretto", "new": true, "parent": "", "role": "subject"}], "published": "2023-08-21T07:00:00+00:00"}

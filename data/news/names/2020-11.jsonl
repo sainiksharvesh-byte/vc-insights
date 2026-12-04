@@ -1,0 +1,3 @@
+{"at": "2026-12-04T20:34:17+00:00", "id": "1e09b5528b2ec741", "model": "qwen3.5:9b", "names": [{"name": "GSK", "new": false, "parent": "", "role": "subject"}, {"name": "Sensodyne", "new": false, "parent": "", "role": "other"}, {"name": "Polident", "new": false, "parent": "", "role": "other"}], "published": "2020-11-27T08:00:00+00:00"}
+{"at": "2026-12-04T20:34:17+00:00", "id": "735c48e8c37a523c", "model": "qwen3.5:9b", "names": [{"name": "Cargill India", "new": false, "parent": "", "role": "subject"}], "published": "2020-11-18T08:00:00+00:00"}
+{"at": "2026-12-04T21:22:51+00:00", "id": "ea598a9908369f1b", "model": "qwen3.5:9b", "names": [{"name": "Himalaya", "new": false, "parent": "", "role": "subject"}], "published": "2020-11-25T08:00:00+00:00"}

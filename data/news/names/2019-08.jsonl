@@ -1,0 +1,3 @@
+{"at": "2026-12-04T20:34:17+00:00", "id": "499bf2de34297581", "model": "qwen3.5:9b", "names": [{"name": "Chicco", "new": false, "parent": "", "role": "subject"}], "published": "2019-08-24T07:00:00+00:00"}
+{"at": "2026-12-04T21:22:51+00:00", "id": "f9b7ca3d882400d2", "model": "qwen3.5:9b", "names": [{"name": "Bath and Body Works", "new": false, "parent": "", "role": "subject"}], "published": "2019-08-31T07:00:00+00:00"}
+{"at": "2026-12-04T21:22:51+00:00", "id": "fc28d1d2abddfb0e", "model": "qwen3.5:9b", "names": [{"name": "UrbanClap", "new": true, "parent": "", "role": "subject"}], "published": "2019-08-04T07:00:00+00:00"}

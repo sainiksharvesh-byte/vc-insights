@@ -1,0 +1,2 @@
+{"at": "2026-12-04T20:36:52+00:00", "id": "69e613462a0ab6d8", "model": "qwen3.5:9b", "names": [{"name": "Prestige", "new": false, "parent": "", "role": "subject"}, {"name": "Judge", "new": false, "parent": "", "role": "other"}], "published": "2017-08-21T07:00:00+00:00"}
+{"at": "2026-12-04T21:29:17+00:00", "id": "bd6cf0f575cbdf4f", "model": "qwen3.5:9b", "names": [{"name": "Prestige", "new": false, "parent": "", "role": "subject"}, {"name": "Judge", "new": true, "parent": "", "role": "other"}], "published": "2017-08-21T07:00:00+00:00"}

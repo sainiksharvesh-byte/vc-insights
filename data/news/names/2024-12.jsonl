@@ -1,0 +1,7 @@
+{"at": "2026-12-04T20:22:20+00:00", "id": "116a68a190aaec0a", "model": "qwen3.5:9b", "names": [], "published": "2024-12-19T08:00:00+00:00"}
+{"at": "2026-12-04T20:22:20+00:00", "id": "2913a698281de52c", "model": "qwen3.5:9b", "names": [{"name": "Peppy", "new": true, "parent": "", "role": "subject"}], "published": "2024-12-12T08:00:00+00:00"}
+{"at": "2026-12-04T20:22:20+00:00", "id": "572c5eefe7dfe4eb", "model": "qwen3.5:9b", "names": [{"name": "LG Electronics", "new": false, "parent": "", "role": "subject"}], "published": "2024-12-09T08:00:00+00:00"}
+{"at": "2026-12-04T20:19:43+00:00", "id": "678e4cf01a5a76c8", "model": "qwen3.5:9b", "names": [{"name": "Popees Baby Care", "new": false, "parent": "", "role": "subject"}], "published": "2024-12-31T08:00:00+00:00"}
+{"at": "2026-12-04T20:57:49+00:00", "id": "8175f13acdb31fb6", "model": "qwen3.5:9b", "names": [{"name": "Peppy", "new": true, "parent": "", "role": "subject"}, {"name": "Bhuvan Bam", "new": false, "parent": "", "role": "other"}], "published": "2024-12-16T08:00:00+00:00"}
+{"at": "2026-12-04T20:53:10+00:00", "id": "8f66b14f906b8476", "model": "qwen3.5:9b", "names": [{"name": "Colgate", "new": false, "parent": "", "role": "subject"}], "published": "2024-12-24T08:00:00+00:00"}
+{"at": "2026-12-04T20:57:49+00:00", "id": "eb62685163ba5c9a", "model": "qwen3.5:9b", "names": [{"name": "Hindustan Coca-Cola Beverages", "new": false, "parent": "Coca-Cola", "role": "subject"}, {"name": "Jubilant Bhartia Gr", "new": false, "parent": "", "role": "other"}], "published": "2024-12-11T08:00:00+00:00"}
