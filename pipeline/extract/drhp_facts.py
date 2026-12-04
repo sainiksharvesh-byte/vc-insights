@@ -105,9 +105,28 @@ def numbers_on_page(text: str) -> set[str]:
     return {n for n in (_norm_number(m) for m in _NUM_RE.findall(text)) if n}
 
 
+def note_reject(stats: dict, page: int, reason: str, item: dict, keep: int = 8) -> None:
+    """Keep a few rejected answers in the run's stats, so a check that is too strict (or a
+    model habit) shows up in the log instead of only as a count."""
+    ex = stats.setdefault("reject_examples", [])
+    if len(ex) < keep:
+        ex.append({"page": page, "reason": reason,
+                   **{k: str(item.get(k, ""))[:80] for k in ("metric", "value_as_written", "value", "quote")}})
+
+
+def written_number(s: str) -> str | None:
+    """The single number in what the model copied, e.g. "₹2.3 trillion" -> "2.3", "~45%" -> "45".
+    Two numbers (a range like "12-15%") is not one value, so None."""
+    n = _norm_number(s or "")
+    if n is not None:
+        return n
+    found = [x for x in (_norm_number(m) for m in _NUM_RE.findall(s or "")) if x]
+    return found[0] if len(found) == 1 else None
+
+
 def verify_fact(fact: dict, page_text: str, page_numbers: set[str]) -> tuple[bool, str]:
     """Return (keep, reason). A fact is kept only if its printed number is on the page."""
-    written = _norm_number(fact.get("value_as_written", ""))
+    written = written_number(fact.get("value_as_written", ""))
     if written is None:
         return False, "value_as_written is not a number"
     if written not in page_numbers:
@@ -323,6 +342,7 @@ def extract_document(conn, doc_id: int, llm: LocalLLM | None = None, log=print,
             if not keep:
                 stats["rejected"] += 1
                 stats["reject_reasons"][reason] = stats["reject_reasons"].get(reason, 0) + 1
+                note_reject(stats, pg, reason, f)
                 continue
             f, note = check_label(f)
             if note:

@@ -22,8 +22,8 @@ import time
 from ..config import load_industries, load_settings
 from ..db import now, upsert_claim, upsert_fact
 from ..periods import parse_filing_period
-from .drhp_facts import METRICS, UNITS, check_label, metric_key, normalise_unit, numbers_on_page, \
-    verify_fact, _norm_number
+from .drhp_facts import METRICS, UNITS, check_label, metric_key, normalise_unit, note_reject, \
+    numbers_on_page, verify_fact, _norm_number
 from .llm import LocalLLM
 from .pdftext import find_section, load_pages, select_industry_pages
 
@@ -105,7 +105,7 @@ COMMON_RULES = """- Only use what is printed on THIS page. Never calculate, esti
 - period: as printed, e.g. "FY2025", "FY2030F", "CY2025", "FY2025-FY2030F" for a CAGR.
 - metric_label: the label exactly as printed.
 - quote: the shortest phrase from the page containing the number and its label.
-- Return at most 25 facts: the latest periods and the most important figures first."""
+- Return at most 15 facts: the latest periods and the most important figures first."""
 
 PROFILE_PROMPT = """You describe an Indian company's business for venture investors, using only \
 the pages given (the opening of the "Our Business" section of its IPO filing).
@@ -215,6 +215,7 @@ def _store_facts(conn, doc_id, page_no, facts, page_text, company, llm, stats, k
         if not keep:
             stats["rejected"] += 1
             stats["reject_reasons"][reason] = stats["reject_reasons"].get(reason, 0) + 1
+            note_reject(stats, page_no, reason, f)
             continue
         f, note = check_label(f)
         if note:

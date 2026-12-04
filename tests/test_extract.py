@@ -40,6 +40,13 @@ class Verify(unittest.TestCase):
                                    unit="percent", quote="EBITDA Margin (2.10)"), PAGE, self.nums)
         self.assertTrue(keep)
 
+    def test_number_with_words_around_it(self):
+        # industry reports: "₹1,569.43 million", "~47.29%"; a range is not one value
+        for written in ("₹1,569.43 million", "~1,569.43", "INR 1,569.43 Mn"):
+            self.assertTrue(verify_fact(fact(value_as_written=written), PAGE, self.nums)[0], written)
+        keep, reason = verify_fact(fact(value_as_written="18.25-47.29%", value=18.25), PAGE, self.nums)
+        self.assertEqual((keep, reason), (False, "value_as_written is not a number"))
+
     def test_percent_in_sentence(self):
         keep, _ = verify_fact(fact(metric="revenue_growth", value_as_written="47.29%", value=47.29,
                                    unit="percent", quote="total income increased by 47.29%"),
