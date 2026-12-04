@@ -1,0 +1,49 @@
+name: site
+
+# Rebuilds the website from data/insights.db and publishes it on GitHub Pages.
+# Runs after every collect or extract run, when the site code changes, and on demand.
+# (Database commits made by the bots don't trigger push events, hence workflow_run.)
+
+on:
+  workflow_run:
+    workflows: [collect, extract]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["pipeline/site/**", "data/insights.db", "config/industries.toml", ".github/workflows/site.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # the latest database, not the commit that started a workflow_run
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pipeline.site.build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

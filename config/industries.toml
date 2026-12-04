@@ -51,8 +51,12 @@ name = "Eyewear"
 sector = "d2c"
 
 [industries.food_beverage]
-name = "Packaged food and beverages"
+name = "Packaged food and non-alcoholic beverages"
 sector = "d2c"
+
+[industries.alcoholic_beverages]
+name = "Beer, wine and spirits"
+sector = "consumer_brand"
 
 [industries.health_wellness]
 name = "Health, nutrition and wellness"

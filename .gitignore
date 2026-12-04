@@ -10,3 +10,6 @@ data/inbox/**/*.xlsm
 
 # local run logs
 data/*.log
+
+# built website (GitHub Actions builds and publishes it)
+site/
