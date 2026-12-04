@@ -21,6 +21,7 @@ from .. import filestore
 from ..collectors.news import BUSINESS_EVENTS, EVENT_NAMES, event_type
 from ..drivers import drivers_for
 from ..products import products_in
+from .icons import SECTION, icon, industry_icon
 
 E = html.escape
 SECTOR_GROUPS = [("Fintech", {"fintech"}), ("D2C and consumer brands", {"d2c", "consumer_brand"}),
@@ -224,7 +225,8 @@ def news_list(items, data, lid="", chips=False) -> str:
 
 
 def section(sid, title, body, note="") -> str:
-    return (f'<section id="{sid}"><h2>{E(title)}</h2>' + (f'<p class="muted">{note}</p>' if note else "") + body + '</section>')
+    ic = icon(*SECTION[sid]) if sid in SECTION else ""
+    return (f'<section id="{sid}"><h2>{ic}{E(title)}</h2>' + (f'<p class="muted">{note}</p>' if note else "") + body + '</section>')
 
 
 # ----------------------------------------------------------------- topic dossier
@@ -256,7 +258,7 @@ def topic_page(b, data, L: Links, t, updated) -> str:
            ("buying", "What drives buying"), ("trends", "Trends"), ("market", "Market size"),
            ("alternatives", "Alternatives"), ("research", "Research"), ("filings", "From IPO filings"),
            ("regulation", "Regulation"), ("checklist", "Investor checklist")]
-    parts = [crumb, f'<h1>{E(v["name"])}</h1>',
+    parts = [crumb, f'<div class="page-head">{industry_icon(v["industry"], "xl")}<h1>{E(v["name"])}</h1></div>',
              f'<p class="lede">{"Category" if is_cat else "Product"} in {E(ind["name"])}. Updated daily from '
              f'research papers, news and IPO filings; every item links to its source.</p>',
              b.tiles([(f"{len(papers):,}", "research papers and theses", ""),
@@ -264,11 +266,11 @@ def topic_page(b, data, L: Links, t, updated) -> str:
                       (str(len(deals)), "funding, M&A and IPO news, 12 months", ""),
                       (str(len(entrants)), "new entrants named, 12 months", ""),
                       (str(len(theories)), "consumer theories in the research", "")]),
-             '<nav class="toc">' + " · ".join(f'<a href="#{k}">{E(n)}</a>' for k, n in toc) + '</nav>']
+             '<nav class="toc" aria-label="Sections">' + "".join(f'<a href="#{k}">{icon(*SECTION[k])}{E(n)}</a>' for k, n in toc) + '</nav>']
 
     if siblings:
-        label = "Products in this category" if is_cat else f"Other products in {cat['name']}"
-        parts.append(f'<p class="muted">{E(label)}: ' + " · ".join(f'<a href="{s}.html">{E(T[s]["name"])}</a>' for s in siblings) + '</p>')
+        label = "In this category" if is_cat else f"Also in {cat['name']}"
+        parts.append(f'<div class="siblings"><span>{E(label)}</span>' + "".join(f'<a href="{s}.html">{E(T[s]["name"])}</a>' for s in siblings) + '</div>')
 
     # What's happening
     recent = [a for a in arts if a["published"] >= QUARTER_AGO and a["event"] != "buyer_guide"][:20]
@@ -358,7 +360,7 @@ def topic_page(b, data, L: Links, t, updated) -> str:
                          "press releases in the news are listed as headlines only; their numbers are not verified."))
 
     # Alternatives
-    altc = "".join(f'<a class="card" href="{a}.html"><div class="ct">{E(T[a]["name"])}</div>'
+    altc = "".join(f'<a class="card" href="{a}.html">{industry_icon(T[a]["industry"])}<div class="ct">{E(T[a]["name"])}</div>'
                    f'<div class="cs">{E(data.industries.get(T[a]["industry"], {}).get("name", ""))}</div>'
                    f'<div class="cn"><div><b>{len(L.papers[a])}</b><span>papers</span></div>'
                    f'<div><b>{sum(1 for x in L.articles.get(a, []) if x["published"] >= YEAR_AGO)}</b><span>headlines, 12m</span></div></div></a>'
@@ -446,21 +448,21 @@ def index_json(data, L: Links) -> dict:
 
 def explore_page(b, data, L: Links, updated) -> str:
     n_topics = len(data.products)
-    return b.page("Explore", f"""<h1>Explore the research database</h1>
-<p class="lede">Search any consumer product or fintech service, or pick an industry, category and product.
-Each page shows what is happening, leading players and new entrants, deals, what drives buying, trends,
-market size, alternatives, every research paper, and an investor checklist.</p>
-<div class="search"><input id="ts" type="search" autocomplete="off" placeholder="Search a product, e.g. shampoo, air fryer, UPI, craft beer" aria-label="Search products">
+    return b.page("Explore", f"""<div class="hero"><div class="eyebrow">Explore</div>
+<h1>Every product. <span class="grad">Everything an investor checks.</span></h1>
+<p class="lede">Search a consumer product or fintech service to see what is happening, leading players and new entrants,
+deals, what drives buying, trends, market size, alternatives and every research paper.</p>
+<div class="search"><input id="ts" type="search" autocomplete="off" placeholder="Search shampoo, air fryer, UPI, craft beer…" aria-label="Search products">
 <ul id="tsr" class="results" hidden></ul></div>
-<div class="picker">
+<p class="stats-line">{n_topics} topics · {sum(1 for v in data.products.values() if v["kind"] == "category")} categories ·
+{sum(1 for v in data.products.values() if v["kind"] == "product")} products · {len(data.papers):,} research papers ·
+{len(data.articles):,} headlines, growing daily</p></div>
+<section><h2>{icon("search", "blue")}Or browse step by step</h2><div class="picker">
   <label>Industry<select id="ind"><option value="">Choose…</option></select></label>
   <label>Category<select id="cat" disabled><option value="">Choose…</option></select></label>
   <label>Product<select id="prod" disabled><option value="">Choose…</option></select></label>
   <button id="go" class="cta" disabled>Open</button>
-</div>
-<p class="muted">{n_topics} topics: {sum(1 for v in data.products.values() if v["kind"] == "category")} categories and
-{sum(1 for v in data.products.values() if v["kind"] == "product")} products. {len(data.papers):,} research papers ·
-{len(data.articles):,} news headlines, growing daily.</p>
+</div></section>
 {browse_html(data, L)}
 <script>window.INDEX_URL = "assets/index.json";</script>
 <script src="assets/explore.js"></script>""", "", "explore.html", updated)
@@ -474,7 +476,7 @@ def browse_html(data, L: Links, root="") -> str:
             rows = "".join(f'<li><a href="{root}product/{c}.html"><b>{E(T[c]["name"])}</b></a>: '
                            + ", ".join(f'<a href="{root}product/{p}.html">{E(T[p]["name"])}</a>' for p in T[c]["products"])
                            + '</li>' for c in L.by_industry[iid])
-            cards.append(f'<div class="card"><a class="ct" href="{root}industry/{iid}.html">{E(data.industries[iid]["name"])}</a>'
+            cards.append(f'<div class="card">{industry_icon(iid)}<a class="ct" href="{root}industry/{iid}.html">{E(data.industries[iid]["name"])}</a>'
                          f'<ul class="plain small">{rows}</ul></div>')
         out.append(f'<h2 class="group">{E(gname)}</h2><div class="cards wide">{"".join(cards)}</div>')
     return "".join(out)
@@ -497,10 +499,11 @@ def deals_page(b, data, L: Links, updated) -> str:
         lis.append(f'<li data-k="{E(a["event"])}"><span class="tag ev-{E(a["event"])}">{E(EVENT_NAMES[a["event"]])}</span>'
                    f'<a href="{E(a["link"])}" target="_blank" rel="noopener">{E(a["title"])}</a>'
                    f'<div class="pm">{E(date_short(a["published"]))} · {E(a["source"])}{" · " + who if who else ""} · {topics}</div></li>')
-    return b.page("Deals and launches", '<h1>Deals and launches</h1><p class="lede">Funding rounds, acquisitions, IPOs and launches '
-                  'across every product, last 12 months, newest first. Updated daily.</p>'
+    return b.page("Deals and launches", f'<div class="page-head">{icon("bolt", "green", "xl")}<h1>Deals and launches</h1></div>'
+                  '<p class="lede">Funding rounds, acquisitions, IPOs and launches '
+                  'across every product, last 12 months, newest first. Updated daily.</p><section>'
                   '<div class="filters"><input class="lf" data-for="dl" type="search" placeholder="Filter, e.g. seed, L\'Oréal, haircare"></div>'
-                  + chips + f'<ul class="news" id="dl">{"".join(lis)}</ul>', "", "deals.html", updated)
+                  + chips + f'<ul class="news" id="dl">{"".join(lis)}</ul></section>', "", "deals.html", updated)
 
 
 def theories_page(b, data, L: Links, updated) -> str:
@@ -526,7 +529,8 @@ def theories_page(b, data, L: Links, updated) -> str:
                            '<p class="muted">No paper in the database names it yet.</p>')
                         + (f'<h3>Most-cited papers using it</h3><ul class="plain">{top}</ul>' if top else "")
                         + '</section>')
-    return b.page("Theories", '<h1>Theory library</h1><p class="lede">The consumer-behaviour and adoption theories '
+    return b.page("Theories", f'<div class="page-head">{icon("bulb", "yellow", "xl")}<h1>Theory library</h1></div>'
+                  '<p class="lede">The consumer-behaviour and adoption theories '
                   'that research on Indian consumers uses, in plain words, with the papers and products where each '
                   f'appears.</p><section><ul class="plain">{"".join(toc)}</ul></section>{"".join(body)}',
                   "", "theories.html", updated)

@@ -21,6 +21,7 @@ from pathlib import Path
 
 from ..config import DB_PATH, ROOT, load_industries, load_products, load_theories
 from .charts import bar_chart, hbar_chart, line_chart
+from .icons import icon, industry_icon
 
 OUT = ROOT / "site"
 ASSETS = Path(__file__).parent / "assets"
@@ -212,13 +213,16 @@ def page(title: str, body: str, root: str = "", active: str = "", updated: str =
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)} · India Consumer & Fintech Insights</title>
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="{root}assets/style.css"></head>
-<body><header class="top"><div class="wrap"><a class="brand" href="{root}index.html">India Consumer &amp; Fintech Insights</a>
+<body><header class="top"><div class="wrap"><a class="brand" href="{root}index.html"><span class="mark"><svg viewBox="0 0 24 24">
+<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>India Consumer &amp; Fintech Insights</a>
 <nav>{nav}</nav></div></header>
 <main class="wrap">{body}</main>
-<footer class="wrap"><p>Every number links to the page of the filing it was read from, and is checked against that page.
-Built automatically from SEBI filings, government data and OpenAlex research papers · updated {E(updated)} ·
-<a href="{root}method.html">how this works</a></p></footer>
+<footer class="wrap"><p>Every item links to its source: research papers (OpenAlex), news headlines (Google News), IPO filings
+(SEBI) and government data. Numbers from filings are checked against the page they came from. Updated {E(updated)} ·
+<a href="{root}method.html">How this works</a></p></footer>
 <div id="tip" role="tooltip"></div><script src="{root}assets/site.js"></script></body></html>"""
 
 
@@ -412,7 +416,7 @@ def industry_page(data: Data, ind_id, ind, docs, updated) -> str:
     n_papers = len({x for pid, p in data.products.items() if p["industry"] == ind_id
                     for x in data.paper_links.get(pid, [])})
     parts = [f'<p class="crumb"><a href="../explore.html">Explore</a> / <a href="../industries.html">Industries</a></p>'
-             f'<h1>{E(ind["name"])}</h1>',
+             f'<div class="page-head">{industry_icon(ind_id, "xl")}<h1>{E(ind["name"])}</h1></div>',
              f'<p class="lede">{E(SECTOR_NAMES.get(ind["sector"], ind["sector"]))} · {len(prods)} products · '
              f'{n_papers} research papers · {len(docs)} compan{"y" if len(docs) == 1 else "ies"} with filings analysed</p>']
     if prods:
@@ -420,9 +424,9 @@ def industry_page(data: Data, ind_id, ind, docs, updated) -> str:
         for cid in prods:
             c = data.products[cid]
             links = ", ".join(f'<a href="../product/{p}.html">{E(data.products[p]["name"])}</a>' for p in c["products"])
-            pc.append(f'<div class="card"><a class="ct" href="../product/{cid}.html">{E(c["name"])}</a>'
+            pc.append(f'<div class="card">{industry_icon(ind_id, "sm")}<a class="ct" href="../product/{cid}.html">{E(c["name"])}</a>'
                       f'<p>{links}</p></div>')
-        parts.append(f'<section><h2>Categories and products</h2><p class="muted">Open one for what is happening, players, '
+        parts.append(f'<section><h2>{icon("grid", "blue")}Categories and products</h2><p class="muted">Open one for what is happening, players, '
                      f'new entrants, deals, buying drivers, trends and research.</p><div class="cards wide">{"".join(pc)}</div></section>')
     if docs:
         cards = "".join(company_card(data, d, "../") for d in docs)
@@ -480,11 +484,17 @@ def home(data: Data, updated) -> str:
     from .research import DEAL_EVENTS, YEAR_AGO, news_list
     from ..collectors.news import event_type
     n_prod = sum(1 for p in data.products.values() if p["kind"] == "product")
-    parts = ['<h1>India consumer &amp; fintech, from the source</h1>',
-             '<p class="lede">A research database for investors. Search any product to see what is happening, leading '
-             'players and new entrants, deals, what drives buying, trends, market size, alternatives and every research '
-             'paper on its Indian consumers. Updated daily; every item links to its source.</p>',
-             '<p><a class="cta" href="explore.html">Search the database →</a></p>',
+    n_by_ind = Counter(p["industry"] for p in data.products.values() if p["kind"] == "product")
+    itiles = "".join(f'<a class="itile" href="industry/{iid}.html">{industry_icon(iid, "lg")}<span>{E(ind["name"])}'
+                     f'<small>{n_by_ind[iid]} products</small></span></a>'
+                     for iid, ind in data.industries.items() if n_by_ind.get(iid))
+    parts = ['<div class="hero"><div class="eyebrow">Research for investors · updated daily</div>',
+             '<h1>India’s consumer &amp; fintech markets. <span class="grad">From the source.</span></h1>',
+             '<p class="lede">Search any product to see what is happening, who leads, who is new, deals, what drives '
+             'buying, trends, market size, alternatives and every research paper on its Indian consumers.</p>',
+             '<form class="search" action="explore.html" method="get" role="search">'
+             '<input name="q" type="search" placeholder="Search shampoo, protein bars, UPI, sneakers…" aria-label="Search products"></form>',
+             '<p><a class="cta" href="explore.html">Explore the database</a> <a class="cta ghost more-link" href="deals.html">Latest deals</a></p></div>',
              tiles([(f"{n_prod}", f"products in {len({p['industry'] for p in data.products.values()})} industries", ""),
                     (f"{len(data.papers):,}", "research papers and theses", ""),
                     (f"{len(data.articles):,}", "news headlines", ""),
@@ -495,11 +505,12 @@ def home(data: Data, updated) -> str:
                      and event_type(a["title"]) in DEAL_EVENTS), key=lambda a: a["published"], reverse=True)[:12]
     for a in recent:
         a["event"] = event_type(a["title"])
+    parts.append(f'<h2 class="group">Browse by industry</h2><div class="itiles">{itiles}</div>')
     if recent:
-        parts.append(f'<section><h2>Latest deals</h2>{news_list(recent, data)}'
-                     f'<p><a href="deals.html">All deals and launches →</a></p></section>')
+        parts.append(f'<section><h2>{icon("bolt", "green")}Latest deals</h2>{news_list(recent, data)}'
+                     f'<p><a class="more-link" href="deals.html">All deals and launches</a></p></section>')
     cards = "".join(company_card(data, d) for d in data.extracted)
-    parts.append(f'<section><h2>Companies analysed from IPO filings</h2><div class="cards">{cards}</div></section>')
+    parts.append(f'<section><h2>{icon("building", "blue")}Companies analysed from IPO filings</h2><div class="cards">{cards}</div></section>')
 
     cagr = [f for f in data.facts if f["metric"] == "market_cagr" and f["period_type"] == "range" and f["trusted"]
             and f["entity"].lower().startswith(("india", "indian")) and period_key(f["period"]) >= 2027]
@@ -511,14 +522,14 @@ def home(data: Data, updated) -> str:
             pts.append((f"{f['entity']} ({period_label(f['period'])})", f["value"],
                         f"{data.by_id[f['document_id']]['company']} filing, page {f['page']}"))
     if pts:
-        parts.append('<section><h2>Fastest-growing Indian markets (forecasts)</h2>'
+        parts.append(f'<section><h2>{icon("trend", "orange")}Fastest-growing Indian markets (forecasts)</h2>'
                      + hbar_chart(pts[:10], fmt_for("percent"), "Forecast CAGR",
                                   "from the industry reports inside IPO filings") + '</section>')
 
     upi_v = sorted([(f["period"], f["value"]) for f in data.upi if f["metric"] == "transaction_value"], key=lambda t: period_key(t[0]))
     upi_n = sorted([(f["period"], f["value"]) for f in data.upi if f["metric"] == "transaction_volume"], key=lambda t: period_key(t[0]))
     if upi_v:
-        parts.append('<section><h2>UPI</h2><div class="grid2">'
+        parts.append(f'<section><h2>{icon("card", "indigo")}UPI</h2><div class="grid2">'
                      + bar_chart([(period_label(p), v) for p, v in upi_n], fmt_for("million transactions"),
                                  "UPI transactions per year", "count, source: MeitY via data.gov.in")
                      + bar_chart([(period_label(p), v) for p, v in upi_v], fmt_for("INR crore"),
@@ -528,9 +539,9 @@ def home(data: Data, updated) -> str:
     rows = "".join(f'<tr><td>{E(d["published_date"] or "")}</td><td>{company_link(d)}</td><td>{E(d["doc_type"] or "")}</td>'
                    f'<td>{E(SECTOR_NAMES.get(d["sector"], d["sector_hint"] or "not yet read"))}</td></tr>'
                    for d in data.docs[:10])
-    parts.append(f'<section><h2>Latest IPO filings</h2><table class="data"><thead><tr><th>Filed</th><th>Company</th>'
-                 f'<th>Type</th><th>Sector</th></tr></thead><tbody>{rows}</tbody></table>'
-                 f'<p><a href="pipeline.html">All filings →</a></p></section>')
+    parts.append(f'<section><h2>{icon("doc", "purple")}Latest IPO filings</h2><div class="scroll"><table class="data plain"><thead><tr><th>Filed</th><th>Company</th>'
+                 f'<th>Type</th><th>Sector</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                 f'<p><a class="more-link" href="pipeline.html">All filings</a></p></section>')
     return page("Overview", "".join(parts), "", "index.html", updated)
 
 
@@ -567,12 +578,12 @@ def industries_page(data: Data, by_ind, updated) -> str:
                         for x in data.paper_links.get(pid, [])})
         n_claims = sum(1 for c in data.claims if c["document_id"] in {d["id"] for d in docs})
         groups[SECTOR_NAMES.get(ind["sector"], "Other")].append(
-            f'<a class="card" href="industry/{iid}.html"><div class="ct">{E(ind["name"])}</div>'
+            f'<a class="card" href="industry/{iid}.html">{industry_icon(iid)}<div class="ct">{E(ind["name"])}</div>'
             f'<p>{E(", ".join(p["name"] for p in prods))}</p>'
             f'<div class="cn"><div><b>{n_papers}</b><span>papers</span></div>'
             f'<div><b>{len(docs)}</b><span>companies</span></div><div><b>{n_claims}</b><span>filing insights</span></div></div></a>')
     body = "".join(f'<h2 class="group">{E(g)}</h2><div class="cards">{"".join(c)}</div>' for g, c in groups.items())
-    return page("Industries", '<h1>Industries</h1><p class="lede">One page per industry: its products, the research '
+    return page("Industries", f'<div class="page-head">{icon("grid", "indigo", "xl")}<h1>Industries</h1></div><p class="lede">One page per industry: its products, the research '
                 'on its consumers, and (where companies have filed for an IPO) market size, competitors and unit economics.</p>'
                 + body, "", "industries.html", updated)
 
