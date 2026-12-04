@@ -78,6 +78,11 @@ class IndustryPeriods(unittest.TestCase):
         self.assertEqual(parse_filing_period("FY2030P"), ("FY2029-30", "fiscal_year_projected"))
         self.assertEqual(parse_filing_period("CY2025"), ("CY2025", "calendar_year"))
 
+    def test_quarters(self):
+        self.assertEqual(parse_filing_period("Q1-FY2026"), ("FY2026-Q1", "quarter"))
+        self.assertEqual(parse_filing_period("Q2 FY2027"), ("FY2027-Q2", "quarter"))
+        self.assertEqual(parse_filing_period("CY2025-Q2"), ("CY2025-Q2", "quarter"))
+
     def test_old_forms_unchanged(self):
         self.assertEqual(parse_filing_period("FY 2016-17"), ("FY2016-17", "fiscal_year"))
         self.assertEqual(parse_filing_period("Fiscal 2026"), ("FY2025-26", "fiscal_year"))

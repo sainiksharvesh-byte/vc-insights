@@ -257,6 +257,31 @@ def cmd_extract_one(args) -> int:
         return 1
 
 
+def cmd_renormalise(args) -> int:
+    """Re-clean stored model facts from their raw answers (no model needed): names, units, periods."""
+    from .extract.drhp_facts import store_fact
+    conn = db.connect()
+    rows = conn.execute("SELECT f.*, d.company FROM facts f JOIN documents d ON d.id=f.document_id "
+                        "WHERE f.method LIKE 'llm:%'" + (" AND f.document_id IN (%s)" % ",".join(
+                            "?" * len(args.doc_ids)) if args.doc_ids else ""), args.doc_ids).fetchall()
+    before = len(rows)
+    docs = {r["document_id"] for r in rows}
+    conn.executemany("DELETE FROM facts WHERE document_id=? AND method LIKE 'llm:%'", [(d,) for d in docs])
+    for r in rows:
+        raw = json.loads(r["raw"])
+        f = {k: v for k, v in raw.items() if k not in ("check", "pass", "model_metric")}
+        f["metric"] = raw.get("model_metric", raw["metric"])        # the model's own choice
+        verified = (raw.get("check") or "verified").split(";")[0].strip()
+        store_fact(conn, r["document_id"], r["page"], f, verified, r["company"] or "the company",
+                   r["method"].split(":", 1)[1], raw.get("pass", "kpi"), subject_type=r["subject_type"])
+    conn.commit()
+    after = conn.execute("SELECT COUNT(*) FROM facts WHERE method LIKE 'llm:%'" + (
+        " AND document_id IN (%s)" % ",".join("?" * len(args.doc_ids)) if args.doc_ids else ""),
+        args.doc_ids).fetchone()[0]
+    print(f"re-cleaned {before} facts in {len(docs)} documents -> {after} (duplicates merged)")
+    return 0
+
+
 def cmd_extract_industry(args) -> int:
     from .collectors.sebi_drhp import download_document
     from .extract.industry import extract_industry
@@ -342,6 +367,9 @@ def main(argv=None) -> int:
     eo.add_argument("--force", action="store_true", help="extract even outside our sectors, from scratch")
     eo.add_argument("--model", help="override the model in config/settings.toml")
     eo.set_defaults(func=cmd_extract_one)
+    rn = sub.add_parser("renormalise", help="re-clean stored model facts (names, units, periods)")
+    rn.add_argument("doc_ids", nargs="*", type=int)
+    rn.set_defaults(func=cmd_renormalise)
     ei = sub.add_parser("extract-industry",
                         help="run only the industry passes (profile, market, consumers, peers)")
     ei.add_argument("doc_ids", nargs="+", type=int)

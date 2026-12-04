@@ -54,6 +54,13 @@ def parse_filing_period(label: str) -> tuple[str, str] | None:
     Falls back to parse_period for other forms.
     """
     s = " ".join(str(label).split())
+    # Quarters: 'Q1-FY2026', 'Q2 FY2027', 'FY2026 Q1', 'CY2025-Q2'
+    m = (re.fullmatch(r"q([1-4])\s*[-\s]?\s*(fy|cy)\s*'?(\d{2}|\d{4})", s, re.I) or
+         re.fullmatch(r"(fy|cy)\s*'?(\d{2}|\d{4})\s*[-\s]?\s*q([1-4])", s, re.I))
+    if m:
+        g = m.groups()
+        q, pre, y = (g[0], g[1], g[2]) if g[0].isdigit() else (g[2], g[0], g[1])
+        return f"{pre.upper()}{_year(y)}-Q{q}", "quarter"
     r = _parse_range_or_projection(s)
     if r:
         return r

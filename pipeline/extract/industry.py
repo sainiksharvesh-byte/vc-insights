@@ -20,10 +20,9 @@ import re
 import time
 
 from ..config import load_industries, load_settings
-from ..db import now, upsert_claim, upsert_fact
-from ..periods import parse_filing_period
-from .drhp_facts import METRICS, UNITS, check_label, metric_key, normalise_unit, note_reject, \
-    numbers_on_page, verify_fact, _norm_number
+from ..db import now, upsert_claim
+from .drhp_facts import METRICS, UNITS, note_reject, numbers_on_page, store_fact, verify_fact, \
+    _norm_number
 from .llm import LocalLLM
 from .pdftext import find_section, load_pages, select_industry_pages
 
@@ -103,7 +102,8 @@ COMMON_RULES = """- Only use what is printed on THIS page. Never calculate, esti
 - value: the same number as a plain number. Numbers in brackets, e.g. (54), are negative.
 - unit: from the table header or sentence ("INR billion", "USD million", "%" -> "percent").
 - period: as printed, e.g. "FY2025", "FY2030F", "CY2025", "FY2025-FY2030F" for a CAGR.
-- metric_label: the label exactly as printed.
+- metric_label: the label exactly as printed. For a share, say what it is a share of.
+- Counts printed "in millions" (users, transactions, cases) use unit "other", never INR.
 - quote: the shortest phrase from the page containing the number and its label.
 - Return at most 15 facts: the latest periods and the most important figures first."""
 
@@ -201,11 +201,6 @@ def subject_type_for(subject: str, company: str) -> str:
 
 # ----------------------------------------------------------------- passes
 
-def _period(text: str) -> tuple[str, str]:
-    p = parse_filing_period(text)
-    return p if p else ((text or "").strip()[:60] or "unknown", "as_written")
-
-
 def _store_facts(conn, doc_id, page_no, facts, page_text, company, llm, stats, kind, with_context=""):
     nums = numbers_on_page(page_text)
     for f in facts:
@@ -217,20 +212,8 @@ def _store_facts(conn, doc_id, page_no, facts, page_text, company, llm, stats, k
             stats["reject_reasons"][reason] = stats["reject_reasons"].get(reason, 0) + 1
             note_reject(stats, page_no, reason, f)
             continue
-        f, note = check_label(f)
-        if note:
-            stats["relabelled"] += 1
-            reason = f"{reason}; {note}"
-        period, ptype = _period(f["period"])
-        value, unit = normalise_unit(float(f["value"]), f["unit"], f["metric"])
-        subject = f["subject"].strip() or company
-        stype = "market" if kind == "market" else subject_type_for(subject, company)
-        if stype == "company":
-            subject = company
-        upsert_fact(conn, document_id=doc_id, entity=subject, metric=metric_key(f), value=value,
-                    unit=unit, period=period, period_type=ptype, method=f"llm:{llm.model}",
-                    page=str(page_no), raw={**f, "check": reason, "pass": kind}, subject_type=stype)
-        stats["kept"] += 1
+        store_fact(conn, doc_id, page_no, f, reason, company, llm.model, kind, stats,
+                   subject_type="market" if kind == "market" else None)
 
 
 def build_profile(conn, doc_id, pages, llm, company, cfg, log=print) -> dict | None:

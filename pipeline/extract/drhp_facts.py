@@ -75,8 +75,11 @@ filing (DRHP). Rules:
 - unit: take it from the table header or sentence (e.g. "₹ million" -> "INR million", "%" -> "percent").
 - period: as printed, e.g. "Fiscal 2026", "three months ended June 30, 2026", "as of March 31, 2026".
 - subject: the company the number belongs to. Use "{company}" for the issuer. For peer \
-companies or markets, use their name (e.g. "Indian casual dining market").
-- metric_label: the label exactly as printed in the filing, e.g. "Return on Net Worth (RoNW)".
+companies or markets, use their name exactly as printed on this page.
+- metric_label: the label exactly as printed in the filing, e.g. "Return on Net Worth (RoNW)". \
+For a share, say what it is a share of, e.g. "Share of India beer market by volume".
+- unit: counts printed "in millions" are "other", never INR. Per-unit amounts (per case, \
+per order, per share) are "INR".
 - metric: pick a list item ONLY if it means exactly the same thing as the printed label. \
 "Return on Net Worth" is return_on_net_worth, not net_interest_margin. "P/E ratio" is \
 pe_ratio, not average_order_value. If nothing matches exactly, use "other".
@@ -258,6 +261,28 @@ def metric_key(fact: dict) -> str:
     return f"other:{slug[:60] or 'unlabelled'}"
 
 
+def store_fact(conn, doc_id: int, page: int, f: dict, verified: str, company: str, model: str,
+               kind: str, stats: dict | None = None, subject_type: str | None = None) -> None:
+    """Clean one verified model answer (pipeline/extract/normalise.py) and store it.
+    raw keeps the model's original answer, so the cleaning can be re-run later."""
+    from .industry import subject_type_for
+    from .normalise import finalise_fact
+    out = finalise_fact(f)
+    subject = (f.get("subject") or "").strip() or company
+    stype = subject_type or subject_type_for(subject, company)
+    if stype == "company":
+        subject = company
+    check = "; ".join([verified, *out["notes"]])
+    upsert_fact(conn, document_id=doc_id, entity=subject, metric=out["metric"], value=out["value"],
+                unit=out["unit"], period=out["period"], period_type=out["period_type"],
+                method=f"llm:{model}", page=str(page), raw={**f, "check": check, "pass": kind},
+                subject_type=stype)
+    if stats is not None:
+        stats["kept"] += 1
+        if any(n.startswith("relabelled") for n in out["notes"]):
+            stats["relabelled"] = stats.get("relabelled", 0) + 1
+
+
 # ----------------------------------------------------------------- main
 
 def _find_overview_page(pages: list[str]) -> int:
@@ -344,21 +369,7 @@ def extract_document(conn, doc_id: int, llm: LocalLLM | None = None, log=print,
                 stats["reject_reasons"][reason] = stats["reject_reasons"].get(reason, 0) + 1
                 note_reject(stats, pg, reason, f)
                 continue
-            f, note = check_label(f)
-            if note:
-                stats["relabelled"] = stats.get("relabelled", 0) + 1
-                reason = f"{reason}; {note}"
-            p = parse_filing_period(f["period"])
-            period, ptype = p if p else (f["period"].strip()[:60] or "unknown", "as_written")
-            value, unit = normalise_unit(float(f["value"]), f["unit"], f["metric"])
-            subject = f["subject"].strip() or company
-            stype = subject_type_for(subject, company)
-            if stype == "company":
-                subject = company
-            upsert_fact(conn, document_id=doc_id, entity=subject, metric=metric_key(f), value=value,
-                        unit=unit, period=period, period_type=ptype, method=f"llm:{llm.model}",
-                        page=str(pg), raw={**f, "check": reason, "pass": "kpi"}, subject_type=stype)
-            stats["kept"] += 1
+            store_fact(conn, doc_id, pg, f, reason, company, llm.model, "kpi", stats)
         conn.commit()
 
     # 3. The industry side: business model, market, consumers, competitors.
