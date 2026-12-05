@@ -67,7 +67,10 @@ def split_brands(s: str) -> list[str]:
 
 
 def _get(s, db, tag, page):
-    params = {"countries_tags_en": "india", "categories_tags_en": tag, "fields": FIELDS, "page_size": PAGE, "page": page}
+    field = "categories_tags_en"
+    if tag.startswith("label="):          # e.g. "food:label=organic" searches by label, not category
+        field, tag = "labels_tags_en", tag[len("label="):]
+    params = {"countries_tags_en": "india", field: tag, "fields": FIELDS, "page_size": PAGE, "page": page}
     for attempt in range(2):
         r = s.get(f"https://{HOST[db]}/api/v2/search", params=params, timeout=TIMEOUT)
         time.sleep(DELAY)

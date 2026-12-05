@@ -1,0 +1,40 @@
+name: news-backfill
+
+# A deeper year of brand and company headlines per product (Google News RSS, headlines only).
+# Google refuses after roughly 80 quick searches, so 60 searches run every 2 hours, an hour apart
+# from the other Google News rounds. Four quarters of business headlines plus a year of brand
+# headlines per product; about three days to cover all products.
+on:
+  schedule:
+    - cron: "15 1-23/2 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Searches in this round"
+        default: "60"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Brand headlines
+        continue-on-error: true
+        run: python -m pipeline.run collect news-backfill --limit ${{ github.event.inputs.limit || '60' }}
+      - name: Save
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          python -m pipeline.dbmerge save-text "data: news backfill $(date -u +%F)"

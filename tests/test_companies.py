@@ -80,5 +80,19 @@ class Financials(unittest.TestCase):
         self.assertEqual(parse("Reliance revenue at Rs 10 lakh crore")["inr_cr"], 1e6)
 
 
+
+class SharkTank(unittest.TestCase):
+    def test_terms(self):
+        from pipeline.collectors.sharktank import money_terms
+        self.assertEqual(money_terms("₹50 lakhs for 5% equity"), (0.5, 5.0, 10.0))
+        self.assertEqual(money_terms("₹ 1 Crore for 1.5% equity"), (1.0, 1.5, 66.67))
+        self.assertEqual(money_terms("No deal"), (None, None, None))
+
+    def test_grid_spans(self):
+        from pipeline.collectors.sharktank import grid
+        g = grid('<tr><th rowspan="2">Ep</th><th>Brand</th></tr><tr><td>A</td></tr>')
+        self.assertEqual([[t for _, t in r] for r in g], [["Ep", "Brand"], ["Ep", "A"]])
+
+
 if __name__ == "__main__":
     unittest.main()

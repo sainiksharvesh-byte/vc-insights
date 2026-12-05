@@ -175,3 +175,14 @@ url = "https://world.openfoodfacts.org/api/v2/search"
 cadence = "monthly"
 status = "active"
 notes = "Free and open (ODbL), crowd-sourced barcode catalogues. Search API limit about 10 requests a minute; requests 7 s apart. Counts packs scanned by volunteers, not sales."
+
+[[source]]
+id = "wikipedia_sharktank"
+name = "Wikipedia (official API) - Shark Tank India season pages: every pitch, ask, deal and investing sharks"
+tier = 3
+sectors = ["d2c", "fintech"]
+access = "api"
+url = "https://en.wikipedia.org/w/api.php"
+cadence = "monthly"
+status = "active"
+notes = "Free (CC BY-SA). Implied valuation = amount / equity offered. On-air deals are not always completed."

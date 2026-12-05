@@ -98,6 +98,11 @@ def load_shelf() -> dict:
     return load_all()
 
 
+def load_sharktank() -> dict:
+    from ..collectors.sharktank import load
+    return load()
+
+
 def load_fin() -> list:
     from ..collectors.financials import load_all
     return load_all()
@@ -122,7 +127,8 @@ class Registry:
             if c is None:
                 c = self.cos[key] = {"key": key, "names": Counter(), "wd": wd.get(key), "segments": Counter(), "articles": [],
                                      "deals": [], "invested": [], "papers": [], "filing": None, "fin": [],
-                                     "shelf": defaultdict(list), "owners": Counter()}
+                                     "shelf": defaultdict(list), "owners": Counter(),
+                                     "sharktank": [], "st_updates": []}
             c["names"][name] += 1
             return c
 
@@ -196,7 +202,21 @@ class Registry:
                     c["segments"][pid] += 1
                     if pack.get("owner"):
                         c["owners"][pack["owner"]] += 1
-        # 5. results headlines: revenue, profit, loss by fiscal year
+        # 5. Shark Tank India pitches (Wikipedia season pages): ask, implied valuation, deal, sharks
+        st = load_sharktank()
+        for pitch in st.get("pitches", []):
+            k = brand_norm(pitch["brand"])
+            if not k or len(compact(k)) < 3:
+                continue
+            c = get(shelf_key(k), pitch["brand"])
+            c["sharktank"].append(pitch)
+            text = f'{pitch["brand"]} {pitch["idea"]}'
+            c["segments"].update(t for t in products_in(text) if not wrong_topic(text, T[t]))
+        for u in st.get("updates", []):
+            k = brand_norm(u["brand"])
+            if k and len(compact(k)) >= 3:
+                get(shelf_key(k), u["brand"])["st_updates"].append(u)
+        # 6. results headlines: revenue, profit, loss by fiscal year
         seen_fin = set()
         # results outlets may introduce a new company; a general news headline only adds figures to a known one
         fin_items = [(it, it.get("topics", []), True) for it in load_fin()]
@@ -283,7 +303,19 @@ class Registry:
             c["papers"] = sorted((papers[i] for i in hits), key=lambda p: -p["cited_by"])
 
     # ---------------------------------------------------------------- numbers for tables
+    def cached(self, key, fn):
+        if not hasattr(self, "_cache"):
+            self._cache = {}
+        if key not in self._cache:
+            self._cache[key] = fn()
+        return self._cache[key]
+
     def stats(self, c, year_ago):
+        if "_stats" not in c:
+            c["_stats"] = self._stats(c, year_ago)
+        return c["_stats"]
+
+    def _stats(self, c, year_ago):
         arts12 = [a for a in c["articles"] if a["published"] >= year_ago]
         deals12 = [d for d in c["deals"] if d["a"]["published"] >= year_ago]
         w = c["wd"] or {}
@@ -320,10 +352,31 @@ def _seg_links(c, T, root, n=3):
     return ", ".join(f'<a href="{root}product/{t}.html">{E(T[t]["name"])}</a>' for t, _ in c["segments"].most_common(n))
 
 
+def blurb(c) -> str:
+    """One line on what the company is: Wikidata's description, else its Shark Tank idea, else a pack on the shelf."""
+    if (c["wd"] or {}).get("description"):
+        return c["wd"]["description"]
+    if c["sharktank"]:
+        return c["sharktank"][-1]["idea"] + " · Shark Tank India"
+    for packs in c["shelf"].values():
+        if packs and packs[0]["name"]:
+            return "e.g. " + packs[0]["name"]
+    return ""
+
+
+def n12(c, year_ago) -> int:
+    if "_n12" not in c:
+        c["_n12"] = sum(1 for a in c["articles"] if a["published"] >= year_ago)
+    return c["_n12"]
+
+
 def prominence(c, year_ago) -> float:
     """Order for company tables: news attention, then reported financials, shelf presence and a Wikidata record."""
-    return (5 * sum(1 for a in c["articles"] if a["published"] >= year_ago) + 20 * bool(c.get("years"))
-            + min(sum(len(v) for v in c["shelf"].values()), 40) + 3 * bool(c["wd"]))
+    if "_prom" in c:
+        return c["_prom"]
+    c["_prom"] = (5 * sum(1 for a in c["articles"] if a["published"] >= year_ago) + 20 * bool(c.get("years"))
+            + min(sum(len(v) for v in c["shelf"].values()), 40) + 3 * bool(c["wd"]) + 8 * bool(c["sharktank"]))
+    return c["_prom"]
 
 
 def cr(v) -> str:
@@ -354,9 +407,11 @@ def table(b, R: Registry, cos, root="../", year_ago="", limit=None, tid="ct", in
     T = R.data.products
     rows = []
     cos = sorted(cos, key=lambda c: (-prominence(c, year_ago), c["name"]))
+    if limit:
+        cos = cos[:limit]
     for c in cos[:limit] if limit else cos:
         s = R.stats(c, year_ago)
-        desc = (c["wd"] or {}).get("description", "")
+        desc = blurb(c)
         ind = R.data.industries.get(c["industry"] or "", {}).get("name", "")
         rows.append(
             f'<tr data-ind="{E(c["industry"] or "")}"><td><a href="{root}co/{c["slug"]}.html"><b>{E(c["name"])}</b></a>'
@@ -481,6 +536,21 @@ def shelf_html(c, T) -> str:
     return lead + "".join(parts)
 
 
+def sharktank_html(c) -> str:
+    rows = "".join(
+        f'<tr><td>Season {E(p["season"])}</td><td>{E(p["idea"])}</td><td>{E(p["ask"])}'
+        f'{f"<div class=pm>implies ₹{p["ask_val_cr"]:,.1f} cr valuation</div>" if p["ask_val_cr"] else ""}</td>'
+        f'<td>{E(p["deal"] or "No deal")}{f"<div class=pm>implies ₹{p["deal_val_cr"]:,.1f} cr valuation</div>" if p["deal_val_cr"] else ""}</td>'
+        f'<td>{E(", ".join(p["sharks"]))}</td></tr>' for p in c["sharktank"])
+    out = ('<div class="scroll"><table class="data left"><thead><tr><th>Season</th><th>Pitch</th><th>Ask</th><th>Deal</th>'
+           f'<th>Sharks</th></tr></thead><tbody>{rows}</tbody></table></div>') if rows else ""
+    if c["st_updates"]:
+        out += "<h3>When it came back</h3><ul class=news>" + "".join(
+            f'<li>Season {E(u["season"])}: before, {E(u["before"])}; after, {E(u["after"])}'
+            f'<div class="pm">first pitch {E(u["previous"])}</div></li>' for u in c["st_updates"]) + "</ul>"
+    return out
+
+
 def insights(R, c, s, year_ago) -> list[str]:
     """Plain sentences from the company's figures, newest first; HTML with source links."""
     T = R.data.products
@@ -502,8 +572,8 @@ def insights(R, c, s, year_ago) -> list[str]:
         out.append(("Profit" if v >= 0 else "Loss") + f' of {_src(f["a"], cr(abs(v)))} in {E(fy)}' + (f" ({E(d)})" if d else "") + ".")
     p = c["primary"]
     if p and s["fin_rev"] is not None:
-        peers = [(o, R.latest(o)["fin_rev"]) for o in R.by_segment.get(p, [])]
-        peers = sorted([(o, v) for o, v in peers if v is not None], key=lambda x: -x[1])
+        peers = R.cached(("rev", p), lambda: sorted([(o, v) for o, v in ((o, R.latest(o)["fin_rev"]) for o in R.by_segment.get(p, []))
+                                                     if v is not None], key=lambda x: -x[1]))
         if len(peers) >= 3:
             rank = next(i for i, (o, _) in enumerate(peers, 1) if o is c)
             top = ", ".join(f'<a href="{E(o["slug"])}.html">{E(o["name"])}</a> ({cr(v)})' for o, v in peers[:3] if o is not c)
@@ -520,6 +590,15 @@ def insights(R, c, s, year_ago) -> list[str]:
     elif c["deals"]:
         d = c["deals"][0]
         out.append(f'Last deal in the news: {_src(d["a"], E(EVENT_NAMES.get(d["a"]["event"], d["a"]["event"])))} on {E(d["a"]["published"][:10])}.')
+    for pch in c["sharktank"][-1:]:
+        t = (f'Pitched on Shark Tank India season {E(pch["season"])}: asked {E(pch["ask"])}'
+             + (f' (₹{pch["ask_val_cr"]:,.1f} cr implied valuation)' if pch["ask_val_cr"] else ""))
+        if pch["deal_cr"]:
+            t += (f'; closed {E(pch["deal"])}' + (f' (₹{pch["deal_val_cr"]:,.1f} cr)' if pch["deal_val_cr"] else "")
+                  + (f' with {E(", ".join(pch["sharks"]))}' if pch["sharks"] else ""))
+        else:
+            t += "; no deal on air"
+        out.append(t + ".")
     if s["packs"]:
         segs = sorted(c["shelf"].items(), key=lambda x: -len(x[1]))
         out.append(f'{s["packs"]:,} packs listed on Indian shelves, in ' + ", ".join(
@@ -531,10 +610,10 @@ def insights(R, c, s, year_ago) -> list[str]:
         trend = ("rising" if now6 > prev6 * 1.3 else "falling" if now6 < prev6 * 0.7 else "steady")
         out.append(f"News attention is {trend}: {now6} Indian business stories in the last 6 months against {prev6} in the 6 before.")
     if p:
-        ranked = sorted(R.by_segment.get(p, []), key=lambda o: -sum(1 for a in o["articles"] if a["published"] >= year_ago))
-        n12 = sum(1 for a in c["articles"] if a["published"] >= year_ago)
-        if n12 and len(ranked) >= 3:
-            out.append(f'#{ranked.index(c) + 1} of {len(ranked)} companies in {E(T[p]["name"])} by news attention over 12 months.')
+        ranked = R.cached(("news", p), lambda: {id(o): i for i, o in enumerate(
+            sorted(R.by_segment.get(p, []), key=lambda o: -n12(o, year_ago)), 1)})
+        if n12(c, year_ago) and len(ranked) >= 3:
+            out.append(f'#{ranked[id(c)]} of {len(ranked)} companies in {E(T[p]["name"])} by news attention over 12 months.')
     bits = [x for x in (f'founded {E(s["founded"])}' if s["founded"] else "", f'based in {E(s["hq"])}' if s["hq"] else "",
                         E(s["status"].lower()) if s["status"] else "") if x]
     if bits:
@@ -615,7 +694,7 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
     peers = Counter()
     if c["primary"]:
         for o in R.by_segment.get(c["primary"], []):
-            n = sum(1 for a in o["articles"] if a["published"] >= year_ago)
+            n = n12(o, year_ago)
             if n:
                 peers[o["name"]] = n
     if len(peers) >= 2:
@@ -623,6 +702,10 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
                                    f"Attention in {T[c['primary']]['name']}", "Indian business stories naming each company, 12 months"))
     if charts:
         parts.append(section("data", "In numbers", f'<div class="charts">{"".join(charts)}</div>'))
+    if c["sharktank"] or c["st_updates"]:
+        parts.append(section("sharktank", "On Shark Tank India", sharktank_html(c),
+                             "From the Wikipedia season pages. Implied valuation = amount asked or agreed ÷ equity offered; "
+                             "deals agreed on air are not always completed afterwards."))
     if c["shelf"]:
         parts.append(section("shelf", f"On the shelf ({s['packs']:,} packs)", shelf_html(c, T),
                              "Packs sold in India as listed in Open Food Facts, Open Beauty Facts, Open Products Facts and "
@@ -648,7 +731,7 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
         parts.append(section("research", f"Research that names it ({len(c['papers'])})",
                              f'<ul class="papers">{"".join(paper_item(p, data.theories) for p in c["papers"][:25])}</ul>'))
     toc = [("summary", "Key insights"), ("financials", "Financials"), ("profile", "Profile"), ("data", "In numbers"),
-           ("shelf", "On the shelf"), ("deals", "Deals"), ("investments", "Investments"),
+           ("shelf", "On the shelf"), ("sharktank", "Shark Tank"), ("deals", "Deals"), ("investments", "Investments"),
            ("competitors", "Competitors"), ("now", "News"), ("research", "Research")]
     have = {p[len('<section id="'):].split('"')[0] for p in parts}
     nav = ('<aside><p class="eyebrow">On this page</p><nav class="toc">'
