@@ -1,0 +1,1670 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:13:07+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Bru"
+   ],
+   "code": "8901030535895",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bru Instant Coffee",
+   "owner": "",
+   "quantity": "1.2 g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89009758",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "NESCAFE classic",
+   "owner": "",
+   "quantity": "24gm"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89009949",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe Classic Instant coffee",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89080146",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe classic",
+   "owner": "",
+   "quantity": "90 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151306",
+   "db": "food",
+   "labels": [],
+   "name": "Kool cafe Classic",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Unilever"
+   ],
+   "code": "8901030904561",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bru Instant",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Continental"
+   ],
+   "code": "8901036162514",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Strong Blend Coffee",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123005724",
+   "db": "food",
+   "labels": [],
+   "name": "Coffee Bite",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058898330",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe choco mocha",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Sleepy Owl"
+   ],
+   "code": "8906144491426",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Intense Java Xpresso",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Davidoff"
+   ],
+   "code": "4061445096726",
+   "db": "food",
+   "labels": [],
+   "name": "Davidoff Rich aroma",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89008669",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe Gold",
+   "owner": "",
+   "quantity": "95g"
+  },
+  {
+   "brands": [
+    "BRU"
+   ],
+   "code": "8901030935213",
+   "db": "food",
+   "labels": [],
+   "name": "coffee",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Bevzilla"
+   ],
+   "code": "8906161170311",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bevzilla Assorted Coffee Sachets",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058867015",
+   "db": "food",
+   "labels": [],
+   "name": "Gold Blend Instant Coffee",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058898354",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescaffe Chilled latte Shake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058865660",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold Cappuccino",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Tata Coffee Grand"
+   ],
+   "code": "8903754000840",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Coffee Grand Cold Coffee Belgian Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "House"
+   ],
+   "code": "8903363001948",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coffee",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89080306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe Sunrise",
+   "owner": "",
+   "quantity": "1.9g"
+  },
+  {
+   "brands": [
+    "KafeHills"
+   ],
+   "code": "8904132946972",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Coffee",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "BRU"
+   ],
+   "code": "8901030974625",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8901090328802",
+   "db": "food",
+   "labels": [],
+   "name": "Grand Classic Coffee",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89006740",
+   "db": "food",
+   "labels": [],
+   "name": "NESCAFE",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "sleepy owl"
+   ],
+   "code": "8906144490498",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "instant coffee",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Continental"
+   ],
+   "code": "8901036163351",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Continental Xtra Coffee Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058011401",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe Ice Roast",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Bru",
+    "Hindustan Unilever Limited"
+   ],
+   "code": "8909106013919",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bru Instant Coffee",
+   "owner": "",
+   "quantity": "6g"
+  },
+  {
+   "brands": [
+    "COLOMBIAN BREW COFFEE"
+   ],
+   "code": "8906088701667",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Fine Texture",
+    "No Chicory"
+   ],
+   "name": "NUTTY HAZLENUT INSTANT COFFEE",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "TATA Coffee"
+   ],
+   "code": "8901090328550",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Grand Instant Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Grand",
+    "Tata Coffee"
+   ],
+   "code": "8901090322077",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8904025407504",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chitale Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Blue Tokai"
+   ],
+   "code": "8904384814005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Coffee",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89080047",
+   "db": "food",
+   "labels": [],
+   "name": "Sunrise",
+   "owner": "",
+   "quantity": "2.1 g"
+  },
+  {
+   "brands": [
+    "TATA"
+   ],
+   "code": "8901090326051",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Coffee Grand Premium",
+   "owner": "",
+   "quantity": "3g"
+  },
+  {
+   "brands": [
+    "Nescafé",
+    "Nestlé"
+   ],
+   "code": "89006733",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Classic Pure Coffee",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Bru"
+   ],
+   "code": "8909106009622",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bru Instant",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058004748",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic",
+   "owner": "",
+   "quantity": "45 g"
+  },
+  {
+   "brands": [
+    "TATA"
+   ],
+   "code": "8901090328109",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Coffee Grand Classic",
+   "owner": "",
+   "quantity": "2g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262090421",
+   "db": "food",
+   "labels": [],
+   "name": "Amulya Dairy Whitener",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Levista"
+   ],
+   "code": "8906031933602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Coffee Strong",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8901090328574",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Coffee Grand Classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036173435",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Xtra instant coffee",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058012149",
+   "db": "food",
+   "labels": [],
+   "name": "sunrise coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dongsuh Foods Corp"
+   ],
+   "code": "8801037006391",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Maxim Mocha gold",
+   "owner": "MAXIM",
+   "quantity": "240 g"
+  },
+  {
+   "brands": [
+    "Rage"
+   ],
+   "code": "5050001665833",
+   "db": "food",
+   "labels": [
+    "no-colorings",
+    "no-preservatives",
+    "no-added-sugar",
+    "no-additives"
+   ],
+   "name": "Instant Coffee",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "PERCOL"
+   ],
+   "code": "8901036391730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PERCOL EXPRESSO NOIR COFFEE POWDER",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "The Smooth Swing"
+   ],
+   "code": "8906177610016",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Caramel Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Coffee"
+   ],
+   "code": "8901090223749",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Coffee Gold",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Bru",
+    "Hindustan Unilever Ltd. (HUL)"
+   ],
+   "code": "8909106066410",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bru Instant Coffee",
+   "owner": "",
+   "quantity": "7.3 g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89080030",
+   "db": "food",
+   "labels": [],
+   "name": "Sunrise",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058004700",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe classic Coffee",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Hindustan",
+    "Unilever"
+   ],
+   "code": "8901030733994",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bru Instant",
+   "owner": "",
+   "quantity": "2 g"
+  },
+  {
+   "brands": [
+    "levista"
+   ],
+   "code": "8906031934968",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "instant coffee",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Bevzilla"
+   ],
+   "code": "8906161170397",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bevzilla 100% Arabica Classic Strong Coffee",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "BRU"
+   ],
+   "code": "8901030625381",
+   "db": "food",
+   "labels": [],
+   "name": "bru coffee",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Sleepy Owl"
+   ],
+   "code": "8906144491082",
+   "db": "food",
+   "labels": [],
+   "name": "French Vanilla Instant Coffee",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Rejuve"
+   ],
+   "code": "8904293723153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Coffee Chicory Mixture",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Hindustan Unilever Limited"
+   ],
+   "code": "8901030974618",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BRU Gold",
+   "owner": "",
+   "quantity": "55g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058007435",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe Classic Black Roast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Minerva Coffee"
+   ],
+   "code": "8908002359107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Minerva Coffee Kaapi Premiere",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Bru"
+   ],
+   "code": "8901030646201",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bru Green Label",
+   "owner": "",
+   "quantity": "16g"
+  },
+  {
+   "brands": [
+    "Continental Coffee Limited"
+   ],
+   "code": "96831434",
+   "db": "food",
+   "labels": [],
+   "name": "Continental This is Caramel coffee",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Cothas"
+   ],
+   "code": "8906002770175",
+   "db": "food",
+   "labels": [],
+   "name": "Classic Cold Coffee",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "iD Fresh Food"
+   ],
+   "code": "8906020580916",
+   "db": "food",
+   "labels": [],
+   "name": "ID Instant Filter Coffee Liquid (Bold)",
+   "owner": "",
+   "quantity": "150 ml"
+  },
+  {
+   "brands": [
+    "Sunbean"
+   ],
+   "code": "8901725006402",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Beaten Caffee Powder",
+   "owner": "",
+   "quantity": "12 g"
+  },
+  {
+   "brands": [
+    "Jawai"
+   ],
+   "code": "8908011648414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "instant premix coffee",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Sleepy Owl"
+   ],
+   "code": "8906144490474",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Coffee",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "sleepy owl"
+   ],
+   "code": "4988563400498",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "instant coffee",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Bru"
+   ],
+   "code": "8901030986888",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058904192",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunrise",
+   "owner": "",
+   "quantity": "95g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058904321",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Black Roast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bru"
+   ],
+   "code": "8901030774980",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bru Green Label",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Rage"
+   ],
+   "code": "5059603179281",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Rage Coffee Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kopiko"
+   ],
+   "code": "8998666003027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cafe Blend",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Girnar"
+   ],
+   "code": "8901037033448",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Girnar Instant Coffee Premix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020580374",
+   "db": "food",
+   "labels": [],
+   "name": "iD Instant Filter Coffee Liquid",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "hongxin"
+   ],
+   "code": "6973010390185",
+   "db": "food",
+   "labels": [],
+   "name": "coffee beater",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daily Pour"
+   ],
+   "code": "8904293731158",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Pour Instant Coffee",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058016055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe Classic Instant Coffee",
+   "owner": "",
+   "quantity": "3.5g"
+  },
+  {
+   "brands": [
+    "Bevzilla"
+   ],
+   "code": "8906150346598",
+   "db": "food",
+   "labels": [],
+   "name": "Bevzilla Green Coffee",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Roger Vidal"
+   ],
+   "code": "3265490008012",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "BRU"
+   ],
+   "code": "8901030717253",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "L'Or"
+   ],
+   "code": "3228470052177",
+   "db": "food",
+   "labels": [
+    "triman"
+   ],
+   "name": "Intense Arabica",
+   "owner": "",
+   "quantity": "750g (3 x 250 g)"
+  },
+  {
+   "brands": [
+    "K-fee System"
+   ],
+   "code": "4260302890082",
+   "db": "food",
+   "labels": [
+    "sustainable-farming",
+    "utz-certified",
+    "utz-certified-coffee"
+   ],
+   "name": "Fellows Blend Espresso",
+   "owner": "",
+   "quantity": "78 g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058895322",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Sunrise",
+   "owner": "",
+   "quantity": "5.5g"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "2000000133525",
+   "db": "food",
+   "labels": [],
+   "name": "Continental Strong",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Trelish"
+   ],
+   "code": "8908014388034",
+   "db": "food",
+   "labels": [],
+   "name": "Filter Coffee Liquid Brew",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058850482",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunrise",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PT Santos Jaya Abadi"
+   ],
+   "code": "8991002105423",
+   "db": "food",
+   "labels": [],
+   "name": "Kopi Kapal Api Special",
+   "owner": "",
+   "quantity": "160g"
+  },
+  {
+   "brands": [
+    "Continental"
+   ],
+   "code": "8901036393185",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Malgudi fresh filter coffee",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058902938",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Sunrise",
+   "owner": "",
+   "quantity": "5 g"
+  },
+  {
+   "brands": [
+    "Levista"
+   ],
+   "code": "8906031932674",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Extra Strong Instant Coffee",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058904338",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe Classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kopi Kenangan"
+   ],
+   "code": "8991749000005",
+   "db": "food",
+   "labels": [],
+   "name": "Indonesiano",
+   "owner": "",
+   "quantity": "220 ml"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "6294003572181",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe 3 in 1 Classic",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Classic"
+   ],
+   "code": "8901058838008",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nescafe",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036173428",
+   "db": "food",
+   "labels": [],
+   "name": "Continental Xtra Coffee 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "bru"
+   ],
+   "code": "8901030935237",
+   "db": "food",
+   "labels": [],
+   "name": "Bru Instant Coffee 200g Pouch - Rich, Smooth Coffee Anytime",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "PR Golden Tea"
+   ],
+   "code": "8908022803024",
+   "db": "food",
+   "labels": [],
+   "name": "PR Golden Tea",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Winner"
+   ],
+   "code": "6009783690952",
+   "db": "food",
+   "labels": [],
+   "name": "Winner Granulated Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cothas Coffee"
+   ],
+   "code": "8906002771028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "South Indian Filter Coffee",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Colombian Brew"
+   ],
+   "code": "8906088704989",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sleepy Owl"
+   ],
+   "code": "8906144490467",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "French Vanilla Arabica Coffee",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "KafeHills"
+   ],
+   "code": "8904132947009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KafeHills classic instant coffee",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Paper Boat",
+    "zero"
+   ],
+   "code": "8906080603952",
+   "db": "food",
+   "labels": [],
+   "name": "sparkling coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "G7"
+   ],
+   "code": "8935024140666",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Coffee Mix",
+   "owner": "",
+   "quantity": "16g"
+  },
+  {
+   "brands": [
+    "Tata Coffee"
+   ],
+   "code": "8901052007172",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "tata coffee Coorg Kaapi Decotion Liquid",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aroma Fresh"
+   ],
+   "code": "6290360094038",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Indian Loose Tea",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Aroma Fresh"
+   ],
+   "code": "6290360094045",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Indian Loose Tea",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Aroma Fresh"
+   ],
+   "code": "6290360094052",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Indian Loose Tea",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Aroma Fresh"
+   ],
+   "code": "6290360096841",
+   "db": "food",
+   "labels": [],
+   "name": "Black Tea Loose (Bag)",
+   "owner": "",
+   "quantity": "2Kg"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058001983",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe All in 1 Frappe Coffee - Instant Refreshment",
+   "owner": "",
+   "quantity": "28 gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036865811",
+   "db": "food",
+   "labels": [],
+   "name": "Continental Creamy Coffee 160g - Instant Yellow Coffee Delight",
+   "owner": "",
+   "quantity": "160 gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036521465",
+   "db": "food",
+   "labels": [],
+   "name": "Continental This Is Caramel 3-in-1 Coffee",
+   "owner": "",
+   "quantity": "6 sachets*22 gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036292167",
+   "db": "food",
+   "labels": [],
+   "name": "Continental This Creamy Coffee mix 180 gm",
+   "owner": "",
+   "quantity": "180 gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036124277",
+   "db": "food",
+   "labels": [],
+   "name": "continental this is mocha 3-in-1 delicious premix coffee 6 sachets*22 gm - Sweet, Rich Mocha Coffee Fix",
+   "owner": "",
+   "quantity": "6 sachets*22 gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036521458",
+   "db": "food",
+   "labels": [],
+   "name": "Continental Hazelnut 3-in-1 Coffee",
+   "owner": "",
+   "quantity": "6 sachets*22 gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036153635",
+   "db": "food",
+   "labels": [],
+   "name": "Continental Freeze Dried Coffee",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058021356",
+   "db": "food",
+   "labels": [],
+   "name": "nescafe classic coffee 180 gm (jar)",
+   "owner": "",
+   "quantity": "180 gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036122532",
+   "db": "food",
+   "labels": [],
+   "name": "Continental Speciale 100% Pure Instant Coffee",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "8901036122518",
+   "db": "food",
+   "labels": [],
+   "name": "Continental Special 100% Pure Instant Coffee 50g",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058016895",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Classic Coffee",
+   "owner": "",
+   "quantity": "144 units*0.9 gm"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89005750",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe All in 1 Coffee 16 gm Pouch",
+   "owner": "",
+   "quantity": "16 gm"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747005360",
+   "db": "food",
+   "labels": [],
+   "name": "Wagh Bakri Instant Coffee Premix Cappuccino -Low Rate Online",
+   "owner": "",
+   "quantity": "125 gm"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89080597",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Classic Coffee 90 gm",
+   "owner": "",
+   "quantity": "90 gm"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058891805",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Gold Caramel Latte Coffee",
+   "owner": "",
+   "quantity": "125 gm"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89080580",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Black Roast Coffee 90 gm Jar",
+   "owner": "",
+   "quantity": "90 gm"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002000272",
+   "db": "food",
+   "labels": [],
+   "name": "Funfoods Cold Coffee Mix - Chilled Delight in 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "sunbean"
+   ],
+   "code": "8901725106928",
+   "db": "food",
+   "labels": [],
+   "name": "Sunbean Beaten Caffe 125 gm - Instant Coffee Bliss",
+   "owner": "",
+   "quantity": "125 gm"
+  },
+  {
+   "brands": [
+    "Sunbean"
+   ],
+   "code": "8901725018559",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hazelnut Caffe Mix",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

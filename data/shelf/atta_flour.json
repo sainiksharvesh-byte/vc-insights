@@ -1,0 +1,2082 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:16:32+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Nutrela"
+   ],
+   "code": "8906032018919",
+   "db": "food",
+   "labels": [
+    "FSSAI Lic. No. - 10012026000040"
+   ],
+   "name": "Nutrela Soya mini chunks",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004401066",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Khatta Meetha",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "ITC"
+   ],
+   "code": "8901725016838",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Superior MP Atta",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019171",
+   "db": "food",
+   "labels": [],
+   "name": "Little Hearts",
+   "owner": "",
+   "quantity": "13g"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007285018",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Boost"
+   ],
+   "code": "8901030543944",
+   "db": "food",
+   "labels": [],
+   "name": "BOOST",
+   "owner": "",
+   "quantity": "150mg"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "ITC"
+   ],
+   "code": "8901725121747",
+   "db": "food",
+   "labels": [
+    "0%ᴍᴀɪᴅᴀ"
+   ],
+   "name": "Superior MP Atta",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926728",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Sampann Besan 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Gopal"
+   ],
+   "code": "8906078720913",
+   "db": "food",
+   "labels": [],
+   "name": "Gopal Flour",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007289085",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune ata 5kg",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Samrat"
+   ],
+   "code": "8906016350141",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Samrat MP Chakki Atta 5 KG",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "fortune"
+   ],
+   "code": "8906008811117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "maida refined wheat flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8909081002779",
+   "db": "food",
+   "labels": [],
+   "name": "Superior MP Atta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Weikfield"
+   ],
+   "code": "8901808000051",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Cornstarch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8909081001567",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Superior MP Atta",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8901030976179",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Malt Based Food"
+   ],
+   "name": "Horlicks Classic Malt",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "ashirwad"
+   ],
+   "code": "8901725121648",
+   "db": "food",
+   "labels": [],
+   "name": "Atta with Multigrains",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Samrat"
+   ],
+   "code": "8906016350042",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Samrat MP Chakki Atta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Samrat"
+   ],
+   "code": "8906016355719",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Samrat MP Maida",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Srilalitha"
+   ],
+   "code": "8908002979336",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Rawa / Vari Nooka",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naga"
+   ],
+   "code": "8906011831713",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Maida",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Boost"
+   ],
+   "code": "8901571000043",
+   "db": "food",
+   "labels": [
+    "Boost"
+   ],
+   "name": "Boost Plain",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725121143",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad whole wheat atta",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725121228",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad  select aata",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007289139",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Fortune Atta",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Pilsbury"
+   ],
+   "code": "8906000210314",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pilsbury fresh Atta 5kg",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901001730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maida",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725121136",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Chakki Atta",
+   "owner": "",
+   "quantity": "2kg"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725019730",
+   "db": "food",
+   "labels": [
+    "organic",
+    "certified-by-veritas",
+    "india-organic",
+    "no-pesticides"
+   ],
+   "name": "Aashirvaad Organic Whole Wheat Atta",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440377",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023006757",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "3948786280254",
+   "db": "food",
+   "labels": [],
+   "name": "kasuri methi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unilever"
+   ],
+   "code": "8901030824227",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Boost",
+   "owner": "",
+   "quantity": "17g"
+  },
+  {
+   "brands": [
+    "Brown & polson"
+   ],
+   "code": "8901030518591",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BROWN POLSON CORN STARCH",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8901725121723",
+   "db": "food",
+   "labels": [],
+   "name": "Aashirvaad Superior MP Atta",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042964478",
+   "db": "food",
+   "labels": [],
+   "name": "Multigrain Dosa",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901001594",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Besan",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901029871",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Whole Wheat Atta with Multigrains",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Complan"
+   ],
+   "code": "8901542000102",
+   "db": "food",
+   "labels": [],
+   "name": "Complan Pista Badam Flv 500g cbd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132949003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Independence Atta 10kg",
+   "owner": "",
+   "quantity": "10kg"
+  },
+  {
+   "brands": [
+    "SRILALITHA"
+   ],
+   "code": "8908002979671",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Wheat Flour Maida SRILALITHA",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901029888",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life multi grain atta 6kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vidyashree"
+   ],
+   "code": "8908011916018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vidyashree Chakki Atta",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "FarMart Pantry"
+   ],
+   "code": "8908021945183",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "FarMart Pantry Maida",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khandeshi"
+   ],
+   "code": "8906071370245",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Khandeshi rajgira peeth",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "SVS"
+   ],
+   "code": "8908000581043",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177014990",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Good",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MADURAI FAMOUS"
+   ],
+   "code": "65242025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fried Fenugreek Flour",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "SVS Foods"
+   ],
+   "code": "8908000581470",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "gost",
+    "iso-9001",
+    "green-dot-india",
+    "iso-9001-2015"
+   ],
+   "name": "SVS Double Roasted Rava",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Madurai Famous"
+   ],
+   "code": "8890084192508",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Idiyappam & Puttu Flour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "KAYAL AGRO FOODS"
+   ],
+   "code": "8904356000757",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Flour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725005580",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Ready to cook Chapati",
+   "owner": "",
+   "quantity": "10"
+  },
+  {
+   "brands": [
+    "Thirupthi"
+   ],
+   "code": "8906191600000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Chakki Atta",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8901725121754",
+   "db": "food",
+   "labels": [],
+   "name": "Aashirvaad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "sobisco"
+   ],
+   "code": "8902351999014",
+   "db": "food",
+   "labels": [],
+   "name": "sobisco desire butter",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906010070267",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins",
+    "no-additives"
+   ],
+   "name": "Maida",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901225914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901029857",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life MP Sharbati Atta",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "ITC"
+   ],
+   "code": "8901725121129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "green-dot-india"
+   ],
+   "name": "Shudh Chakki Atta",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "Natureland Organics"
+   ],
+   "code": "8146066850127",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic",
+    "no-cholesterol"
+   ],
+   "name": "Organic Whole Wheat Chakki Atta",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "lite-n-fit"
+   ],
+   "code": "8906081810083",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "manchurian rings",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "35"
+   ],
+   "code": "59464723",
+   "db": "food",
+   "labels": [
+    "76"
+   ],
+   "name": "Babies",
+   "owner": "",
+   "quantity": "India"
+  },
+  {
+   "brands": [
+    "Shri Neelkamal"
+   ],
+   "code": "8908008806094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india"
+   ],
+   "name": "Refined Wheat Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901001600",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "besan",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901225907",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life ragi flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pillsbury"
+   ],
+   "code": "8906000210291",
+   "db": "food",
+   "labels": [],
+   "name": "Chakki Fresh Atta",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Goodlife"
+   ],
+   "code": "8904132926813",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Besan",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725000899",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Multi -Millet Mix",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Vijay Gold"
+   ],
+   "code": "8906012230102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Flour",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "8903023003497",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350388",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Malt",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Namdharis"
+   ],
+   "code": "8906049492634",
+   "db": "food",
+   "labels": [],
+   "name": "Thoughtful Organic Whole Wheat",
+   "owner": "",
+   "quantity": "1KG"
+  },
+  {
+   "brands": [
+    "Bharat"
+   ],
+   "code": "8908015422553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Bharat Atta",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "good life"
+   ],
+   "code": "8902901001709",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Chakki Atta 5 Kg Bag",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "Talod"
+   ],
+   "code": "8906127700002",
+   "db": "food",
+   "labels": [],
+   "name": "Talod Nylon Khaman Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901225891",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Rice Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pattabhi"
+   ],
+   "code": "8906030960043",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pattabhi Ragi Flour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Ganesh Mummy's Own"
+   ],
+   "code": "8906010070144",
+   "db": "food",
+   "labels": [],
+   "name": "01 Apr 2025 to 30 Apr 2026",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "Paimark"
+   ],
+   "code": "8906137070188",
+   "db": "food",
+   "labels": [],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "P"
+   ],
+   "code": "8908002288339",
+   "db": "food",
+   "labels": [],
+   "name": "P Sooji",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "eroski"
+   ],
+   "code": "8480010092622",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "eroski pipas/piptak pipes gigantes",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "More Choice"
+   ],
+   "code": "8903059406293",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Choice Ragi Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Gits"
+   ],
+   "code": "8901155102217",
+   "db": "food",
+   "labels": [],
+   "name": "Rice Idli",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Butterfly"
+   ],
+   "code": "8906028801020",
+   "db": "food",
+   "labels": [],
+   "name": "Corn flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lal Gulab"
+   ],
+   "code": "8903000364073",
+   "db": "food",
+   "labels": [],
+   "name": "Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506232",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "in-bio-149"
+   ],
+   "name": "Organic Sattu-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506393",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "organic",
+    "india-organic",
+    "usda-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Organic Rice Flour-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906002342563",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajdhani Maida",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pillsbury"
+   ],
+   "code": "8906000212240",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multigrain Atta",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Premia"
+   ],
+   "code": "8903363003980",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Idli Rava",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Premia"
+   ],
+   "code": "8903363004222",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Idli Rava",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "K-Pra Foods"
+   ],
+   "code": "8904041500500",
+   "db": "food",
+   "labels": [],
+   "name": "Thalipeeth Mix Flour",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8904209305015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gram flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901027990",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Mp Wheat Chakki atta 5kg",
+   "owner": "",
+   "quantity": "01"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725006679",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Atta with Multigrains kg",
+   "owner": "",
+   "quantity": "5.5 kg"
+  },
+  {
+   "brands": [
+    "First crop"
+   ],
+   "code": "8905507035567",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maida",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700710",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali Atta 10kg",
+   "owner": "",
+   "quantity": "10 kg"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725121112",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Atta",
+   "owner": "",
+   "quantity": "10kg"
+  },
+  {
+   "brands": [
+    "good life"
+   ],
+   "code": "8902901027921",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life atta",
+   "owner": "",
+   "quantity": "10kg"
+  },
+  {
+   "brands": [
+    "Double Horse"
+   ],
+   "code": "8904011505726",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Puttupodi",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Jiwa"
+   ],
+   "code": "8906062262146",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Cold Milled Low Carb Flour(Keto)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "AgroPure"
+   ],
+   "code": "8906139071756",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "AgroPure Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906010070113",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ganesh Atta",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "9651601027012",
+   "db": "food",
+   "labels": [
+    "source-of-fibre",
+    "high-fibres"
+   ],
+   "name": "Good life atta",
+   "owner": "",
+   "quantity": "10kg"
+  },
+  {
+   "brands": [
+    "Gaay"
+   ],
+   "code": "8904082760086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gaay Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906010079215",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajgira Atta",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Ganesh",
+    "Mummy's Own"
+   ],
+   "code": "8906010079062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Buckwheat Kuttu Atta",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906010075590",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Finger Millet (Ragi Atta)",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Double Horse"
+   ],
+   "code": "8904011504828",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Easy Pathiri Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901027938",
+   "db": "food",
+   "labels": [],
+   "name": "Good life chakki atta 5kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725007911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Select Sharbati Atta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "manchar Gold"
+   ],
+   "code": "0796520377288",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "manchar Gold Atta",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Daily good"
+   ],
+   "code": "8909177014815",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Flour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Vijay Gold"
+   ],
+   "code": "8906012231918",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Corn Flour",
+   "owner": "",
+   "quantity": "110 g"
+  },
+  {
+   "brands": [
+    "Blue Bird"
+   ],
+   "code": "8904042304022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MAIDA ALL PURPOSE FLOUR",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Blue Bird"
+   ],
+   "code": "8904042305012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Blue Bird Self Raising Superfine flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Samrat"
+   ],
+   "code": "8906016355955",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wheat Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kalash"
+   ],
+   "code": "8908016420091",
+   "db": "food",
+   "labels": [],
+   "name": "Maida",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Uttam"
+   ],
+   "code": "8904082760406",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Uttam MAIDA",
+   "owner": "",
+   "quantity": "500G"
+  },
+  {
+   "brands": [
+    "TALOD"
+   ],
+   "code": "8906127700828",
+   "db": "food",
+   "labels": [],
+   "name": "TALOD Kantikaka Gota Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "JusAmazin"
+   ],
+   "code": "8908009533944",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Glueten Free Atta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506485",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Atta",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "more selecta"
+   ],
+   "code": "8903023264587",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "more selecta maida",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DeHaat",
+    "Honest Farms"
+   ],
+   "code": "8906159661050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "tikku"
+   ],
+   "code": "9019720556361",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "corn flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Protein Chef"
+   ],
+   "code": "8906112995956",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sharbati Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725121211",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Select MP Sharbati atta",
+   "owner": "",
+   "quantity": "10 kg"
+  },
+  {
+   "brands": [
+    "WHEAT FLOUR"
+   ],
+   "code": "8929752286352",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SUPERKAKI",
+   "owner": "",
+   "quantity": "5 KG"
+  },
+  {
+   "brands": [
+    "WHEAT FLOUR"
+   ],
+   "code": "8929752286369",
+   "db": "food",
+   "labels": [],
+   "name": "SUPERKAKI",
+   "owner": "",
+   "quantity": "10 KG"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132926820",
+   "db": "food",
+   "labels": [],
+   "name": "Besan (Coarse)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pushp"
+   ],
+   "code": "8906040412976",
+   "db": "food",
+   "labels": [],
+   "name": "Soya Chunks",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "more"
+   ],
+   "code": "8903059591739",
+   "db": "food",
+   "labels": [],
+   "name": "jowar flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Supreme Harvest"
+   ],
+   "code": "00015578",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "0946455040003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Whole Wheat Flour",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "Bhagyalakshmi"
+   ],
+   "code": "7908014841035",
+   "db": "food",
+   "labels": [],
+   "name": "Refined Wheat Flour (maida)",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440223",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Tattva Whole Wheat Flour 5 Kg Bag",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083519140",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Whole Wheat Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MillD"
+   ],
+   "code": "8908027388038",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Wheat Atta",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "SVS"
+   ],
+   "code": "8908000581050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Samba Wheat Rava",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042151583",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Finger Millet Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293728554",
+   "db": "food",
+   "labels": [],
+   "name": "Ragi flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Shiva's"
+   ],
+   "code": "8906093490525",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Barley Sattu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gotawala & co"
+   ],
+   "code": "0982454238506",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gota flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "MP Manpasand"
+   ],
+   "code": "8908005080268",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mp manpasand atta 1kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440391",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Bajra Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GOLDPURE",
+    "VIHAN"
+   ],
+   "code": "8908025049009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GOLDPURE CHAKKI AATA",
+   "owner": "",
+   "quantity": "5 KG"
+  },
+  {
+   "brands": [
+    "Vijay Gold"
+   ],
+   "code": "8906012231901",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Barley flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906010075576",
+   "db": "food",
+   "labels": [],
+   "name": "Diabetes control atta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Town Grocer"
+   ],
+   "code": "0013980070417",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008351057",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sprouted Ragi Flour",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Jeevan"
+   ],
+   "code": "7452216656428",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeevan Corn Flour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350098",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi flour",
+   "owner": "",
+   "quantity": "500g"
+  }
+ ]
+}

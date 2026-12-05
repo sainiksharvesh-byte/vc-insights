@@ -1,0 +1,998 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:16:40+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Vijay"
+   ],
+   "code": "8906080349652",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Murmura, Kurmura",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537074354",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "brown basmati rice",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043902326",
+   "db": "food",
+   "labels": [],
+   "name": "Poha Flaked Rice",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "KRBL limited"
+   ],
+   "code": "0690225101103",
+   "db": "food",
+   "labels": [
+    "no-gmos"
+   ],
+   "name": "India gate super Basmati rice 1.5 kg",
+   "owner": "",
+   "quantity": "1.5 kg"
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906002348169",
+   "db": "food",
+   "labels": [],
+   "name": "Poha Mota",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537007123",
+   "db": "food",
+   "labels": [],
+   "name": "Dwt rozana supr basmati rice 1 kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225106542",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Rice India gate 1 kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537074231",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daawat pulav basmati rice 1kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225101134",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "green-dot-india"
+   ],
+   "name": "India Gate Basmati Rice Dubar",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "fortune"
+   ],
+   "code": "8906008812817",
+   "db": "food",
+   "labels": [],
+   "name": "poha (thick)",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083504870",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "24 Mantra Puffed Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537007116",
+   "db": "food",
+   "labels": [],
+   "name": "Daawat Rozana Basmati Rice",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023009864",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Sona Masoori Rice Steamed",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537074415",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sona Masoori Rice",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225106801",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unity biryani rice",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042967349",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MTR khatta meetha poha 60g",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083524601",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "24 Mantra Low GI Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Devaaya"
+   ],
+   "code": "8901537080607",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Devayya Sona Masoori Brown Rice",
+   "owner": "",
+   "quantity": "5kgs"
+  },
+  {
+   "brands": [
+    "GL",
+    "Good Life"
+   ],
+   "code": "8902901223361",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "poha mota",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293727236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Flipkart Grocery Sona Masoori Rice (Steam)",
+   "owner": "",
+   "quantity": "10kgs"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225309134",
+   "db": "food",
+   "labels": [],
+   "name": "Pulav Basmati Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bharat"
+   ],
+   "code": "8905532000400",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bharat Rice",
+   "owner": "",
+   "quantity": "10kg"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008811766",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "hecho-en-india",
+    "Millets",
+    "Plant based products"
+   ],
+   "name": "Punjabi Khichdi",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "A.P.D"
+   ],
+   "code": "8939997880796",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sona Raw Rice",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008810844",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gujarati Khichdi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293725041",
+   "db": "food",
+   "labels": [],
+   "name": "Queen's Choice MOGRA BASMATI RICE",
+   "owner": "",
+   "quantity": "10kg"
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537078314",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Biryani Kit Lucknowi",
+   "owner": "",
+   "quantity": "334 g"
+  },
+  {
+   "brands": [
+    "Vijay Gold"
+   ],
+   "code": "8906012230119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "iso-22000",
+    "100-natural",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Vijay Gold Poha Medium",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043902319",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Rice Aval / Poha",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225303903",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "India Gate Basmati Rice Classic",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Srilalitha"
+   ],
+   "code": "8908002979442",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown rice",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "Ashoka"
+   ],
+   "code": "8901552023450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "halal",
+    "no-preservatives",
+    "vegan",
+    "with-sunflower-oil",
+    "curry",
+    "vegetalien"
+   ],
+   "name": "Chana Pulao",
+   "owner": "",
+   "quantity": "280g (10oz)"
+  },
+  {
+   "brands": [
+    "alimento agro"
+   ],
+   "code": "8906084410617",
+   "db": "food",
+   "labels": [],
+   "name": "mom chinese fried rice",
+   "owner": "",
+   "quantity": "87 g"
+  },
+  {
+   "brands": [
+    "Alishaan Superba"
+   ],
+   "code": "8904049650580",
+   "db": "food",
+   "labels": [],
+   "name": "Riz basmati",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537076679",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Basmati Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amara"
+   ],
+   "code": "2000000146048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "vegan",
+    "non-gmo-project"
+   ],
+   "name": "AMARA",
+   "owner": "",
+   "quantity": "5kg, 10 kg, 20 kg, 25 kg"
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "4901135025127",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dawat super basmati rice 1 kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901226959",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sona masoori rice PRM",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901231014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GL surti kolam rice 1 kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Unity"
+   ],
+   "code": "0690225106948",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "green-dot-india"
+   ],
+   "name": "Mini Mogra Rice",
+   "owner": "",
+   "quantity": "10 kg"
+  },
+  {
+   "brands": [
+    "Kalyani"
+   ],
+   "code": "8904064622517",
+   "db": "food",
+   "labels": [],
+   "name": "Sona Masuri Rice",
+   "owner": "",
+   "quantity": "5 Kg"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507001210",
+   "db": "food",
+   "labels": [],
+   "name": "Poha",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363000279",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha Jada",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Desi Kitchen"
+   ],
+   "code": "8904132924390",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha Khatta Meetha Mix",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901031249",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tibar Basmati Rice",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225101127",
+   "db": "food",
+   "labels": [],
+   "name": "Basmati rice (raw)",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Zeeba"
+   ],
+   "code": "8906117001775",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-gmos",
+    "vegan"
+   ],
+   "name": "classic basmati rice",
+   "owner": "",
+   "quantity": "Pack 1 kg"
+  },
+  {
+   "brands": [
+    "Aliza"
+   ],
+   "code": "8908022656071",
+   "db": "food",
+   "labels": [],
+   "name": "Biryani basmati rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "India gate"
+   ],
+   "code": "0690225305129",
+   "db": "food",
+   "labels": [],
+   "name": "daily premium basmati rice",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225305747",
+   "db": "food",
+   "labels": [],
+   "name": "Everyday Basmati Rice (Medium Grain)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537021631",
+   "db": "food",
+   "labels": [],
+   "name": "DAWAT ROZANA BASMATI RICE MINI MOGRA 5 KG",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8901537004788",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heritage Basmati Rice Premium",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Urban Platter"
+   ],
+   "code": "5430446642178",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dried Shirataki Long Grain Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "daawat"
+   ],
+   "code": "8901537032019",
+   "db": "food",
+   "labels": [],
+   "name": "dubar basmati rice",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Malabari"
+   ],
+   "code": "8908011819005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Malabari Special Biryani Rice",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690425303284",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Basmati Rice",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Grace"
+   ],
+   "code": "8906090831734",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Seeraga samba rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007289238",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sona Masuri Supreme  Rice",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132969995",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life HMT Kolam Rice 26 Kg Bag",
+   "owner": "",
+   "quantity": "26kg"
+  },
+  {
+   "brands": [
+    "Koppal Green Power Limited"
+   ],
+   "code": "8908005088660",
+   "db": "food",
+   "labels": [],
+   "name": "Shree Akshara Premium Ponni Rice",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132942660",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life rice Sona Masuri",
+   "owner": "",
+   "quantity": "10 kg"
+  },
+  {
+   "brands": [
+    "Lalbaba rice"
+   ],
+   "code": "8908015382277",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lalbaba rice",
+   "owner": "",
+   "quantity": "10kg"
+  },
+  {
+   "brands": [
+    "Koshava"
+   ],
+   "code": "2064659000048",
+   "db": "food",
+   "labels": [],
+   "name": "Zero Koshava Rice",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Koshava Foods"
+   ],
+   "code": "2064659000055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Diabetic friendly"
+   ],
+   "name": "Zero Koshava Rice",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Whole Farm"
+   ],
+   "code": "8906167244542",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raw Sonamasuri Rice",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225106467",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sona Masoori Rice",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "Bhavana"
+   ],
+   "code": "7611131150002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "921"
+   ],
+   "code": "0616312999460",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mini Mogra Basmati rice",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Kohinoor"
+   ],
+   "code": "8906008814460",
+   "db": "food",
+   "labels": [],
+   "name": "Mini mogra Basmati rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537000117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Basmati Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901134391",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice",
+   "owner": "",
+   "quantity": "10kg"
+  },
+  {
+   "brands": [
+    "Devaaya"
+   ],
+   "code": "8901537076976",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everyday Basmati Rice",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132944947",
+   "db": "food",
+   "labels": [],
+   "name": "good life mogra basmati rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jeevan"
+   ],
+   "code": "7452210042005",
+   "db": "food",
+   "labels": [],
+   "name": "Red Rice",
+   "owner": "",
+   "quantity": "500 g"
+  }
+ ]
+}

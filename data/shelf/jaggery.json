@@ -1,0 +1,414 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:23:50+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Paawak"
+   ],
+   "code": "8906053810264",
+   "db": "food",
+   "labels": [],
+   "name": "Paawak Jaggery Cubes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pitambari",
+    "Ruchiyana"
+   ],
+   "code": "8901468119780",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pitambari Ruchiyana Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Keshar"
+   ],
+   "code": "8908006734054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Keshar Premium Desi Gud",
+   "owner": "",
+   "quantity": "900 g"
+  },
+  {
+   "brands": [
+    "AGVS Bandhu"
+   ],
+   "code": "8908013889143",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "AGVS Bandhu Jaggery Bytes",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "8906009010106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "JAGGERY POWDER",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Aadisha"
+   ],
+   "code": "9780201379020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aadisha Jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Parth",
+    "ligade's parth jaggery"
+   ],
+   "code": "8908010881003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "fssai"
+   ],
+   "name": "Jaggery",
+   "owner": "",
+   "quantity": "950 g"
+  },
+  {
+   "brands": [
+    "Kunjall"
+   ],
+   "code": "8908006734153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Kunjall Jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Miltop"
+   ],
+   "code": "8902929003716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Kolhapuri Jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Paawak"
+   ],
+   "code": "3990020265039",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery Cubes",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "DK's",
+    "Kesar"
+   ],
+   "code": "8908006734214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Desi Gud Jaggery",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Rasmalai Gold"
+   ],
+   "code": "8908008252242",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Premium Jaggery pieces",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Rampura"
+   ],
+   "code": "8906099250000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bucket Jaggery",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Papas"
+   ],
+   "code": "8903023269602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Paawak"
+   ],
+   "code": "8906053813166",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "VVD"
+   ],
+   "code": "8906009510798",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ayush Cane Jaggery Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Miltop"
+   ],
+   "code": "8902929009688",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Miltop Jaggery Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lotus Foods"
+   ],
+   "code": "5521765330553",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Parth"
+   ],
+   "code": "0940010861003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parth jaggery",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Jabsons"
+   ],
+   "code": "8904067709369",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Gud",
+   "owner": "",
+   "quantity": "210g"
+  },
+  {
+   "brands": [
+    "just gud"
+   ],
+   "code": "8908022173202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Dehaat"
+   ],
+   "code": "8906159661876",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "dehaat jaggery lumps gur",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr Brand"
+   ],
+   "code": "8908012731054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Paawak"
+   ],
+   "code": "8908020265039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PAAWAK JAGGERY CUBES",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunpure"
+   ],
+   "code": "8906157630171",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 mantra organic"
+   ],
+   "code": "8904083506911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Bb Royal",
+    "BigBasket"
+   ],
+   "code": "8904256702492",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kolhapuri Jaggery",
+   "owner": "",
+   "quantity": "450 grams"
+  },
+  {
+   "brands": [
+    "True Story"
+   ],
+   "code": "8906014888868",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Organic Jaggery Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Supreme Harvest"
+   ],
+   "code": "00091201",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery",
+   "owner": "",
+   "quantity": "900g"
+  }
+ ]
+}

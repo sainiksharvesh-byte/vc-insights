@@ -1,0 +1,1502 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:09:30+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764042911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thums up",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290040",
+   "db": "food",
+   "labels": [],
+   "name": "Bisleri 1ltr MADE IN INDIA",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Kinley"
+   ],
+   "code": "8901764082405",
+   "db": "food",
+   "labels": [],
+   "name": "Kinley Mineral Water 1ltr",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8903754000062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata water 1ltr",
+   "owner": "",
+   "quantity": "1000ml"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080504060",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Packaged Drinking Water",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Bailey",
+    "Parle Agro"
+   ],
+   "code": "8902579203016",
+   "db": "food",
+   "labels": [],
+   "name": "Packaged Drinking Water",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "BISLERI"
+   ],
+   "code": "8906017290033",
+   "db": "food",
+   "labels": [],
+   "name": "Bisleri",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290064",
+   "db": "food",
+   "labels": [],
+   "name": "Bisleri Water Bottle",
+   "owner": "",
+   "quantity": "2L"
+  },
+  {
+   "brands": [
+    "PepsiCo Inc"
+   ],
+   "code": "8902080002283",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "7up",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080364022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mountain Dew",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290774",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soda",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "RAW Pressery"
+   ],
+   "code": "8904258701707",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "89000724",
+   "db": "food",
+   "labels": [],
+   "name": "Kinley",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290026",
+   "db": "food",
+   "labels": [],
+   "name": "Bisleri Water 250ml",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764011252",
+   "db": "food",
+   "labels": [],
+   "name": "Coca cola Original Taste 300ml can",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Mirinda",
+    "PepsiCo Inc"
+   ],
+   "code": "8902080204021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mirinda",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Storia"
+   ],
+   "code": "8904272600154",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Storia Tender Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080364060",
+   "db": "food",
+   "labels": [],
+   "name": "Mountain dew",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290125",
+   "db": "food",
+   "labels": [],
+   "name": "Vedica",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8903754000086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Copper+",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Duke's",
+    "PepsiCo"
+   ],
+   "code": "8902080614059",
+   "db": "food",
+   "labels": [],
+   "name": "Duke's Club Soda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "bislery"
+   ],
+   "code": "8906017291337",
+   "db": "food",
+   "labels": [],
+   "name": "8906017291337",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Coca-Cola Company",
+    "कोका कोला क"
+   ],
+   "code": "8901764032400",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite Lemon Lime flv Coke Brand 2ltr",
+   "owner": "",
+   "quantity": "9"
+  },
+  {
+   "brands": [
+    "cipla"
+   ],
+   "code": "8901117250352",
+   "db": "food",
+   "labels": [],
+   "name": "oral rehydration salts",
+   "owner": "",
+   "quantity": "21g"
+  },
+  {
+   "brands": [
+    "Sunrich Aqua"
+   ],
+   "code": "8908004099025",
+   "db": "food",
+   "labels": [],
+   "name": "Sunrich Aqua Packaged Drinking water",
+   "owner": "",
+   "quantity": "1 Litre"
+  },
+  {
+   "brands": [
+    "no"
+   ],
+   "code": "8901248701105",
+   "db": "food",
+   "labels": [],
+   "name": "AQua Gulf",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8902579107048",
+   "db": "food",
+   "labels": [],
+   "name": "Bottled water",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901207053634",
+   "db": "food",
+   "labels": [],
+   "name": "Real Coconut water pet 1ltr",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080704057",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Lehar Soda 750ml pet",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901207037795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "activ 100% Coconut water",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604751",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swing Coconut Water Drink",
+   "owner": "",
+   "quantity": "1.2 l"
+  },
+  {
+   "brands": [
+    "Bindu"
+   ],
+   "code": "8908000589292",
+   "db": "food",
+   "labels": [],
+   "name": "Fizz Jeera Masala",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132917347",
+   "db": "food",
+   "labels": [],
+   "name": "Water with minerals",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8902579304041",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Bailey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Artos"
+   ],
+   "code": "8908018251211",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Artos Carbonated Water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603280",
+   "db": "food",
+   "labels": [],
+   "name": "Green Apple Sparkling Water",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290088",
+   "db": "food",
+   "labels": [],
+   "name": "Bisleri Water",
+   "owner": "",
+   "quantity": "10l"
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132949034",
+   "db": "food",
+   "labels": [],
+   "name": "Independence Water with Minerals",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132949027",
+   "db": "food",
+   "labels": [],
+   "name": "Independence Water with Minerals",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Smartwater"
+   ],
+   "code": "8901764082412",
+   "db": "food",
+   "labels": [],
+   "name": "Smartwater",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "OxyGrannd"
+   ],
+   "code": "8908005175124",
+   "db": "food",
+   "labels": [],
+   "name": "OxyGrannd Drinking Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Meriba"
+   ],
+   "code": "8908000738287",
+   "db": "food",
+   "labels": [],
+   "name": "Packaged Drinking Water",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Yu"
+   ],
+   "code": "8906143040496",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yu 100% coconut water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Aqua Peya"
+   ],
+   "code": "8908011475003",
+   "db": "food",
+   "labels": [],
+   "name": "Aqua Peya",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "gravity"
+   ],
+   "code": "8939111115278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "gravity drops",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Aquafina",
+    "Pepsico"
+   ],
+   "code": "8902080504046",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aquafina",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "clear"
+   ],
+   "code": "8906013420786",
+   "db": "food",
+   "labels": [],
+   "name": "Clear drinking water",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Melborn"
+   ],
+   "code": "8908004730959",
+   "db": "food",
+   "labels": [],
+   "name": "Melborn Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsi",
+    "PepsiCo Inc"
+   ],
+   "code": "8902080105045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "Fssai"
+   ],
+   "name": "Pepsi",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "CLEAR"
+   ],
+   "code": "8906013423336",
+   "db": "food",
+   "labels": [],
+   "name": "Packaged Drinking Water",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Clear"
+   ],
+   "code": "8906013421110",
+   "db": "food",
+   "labels": [],
+   "name": "Water",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Rajhans"
+   ],
+   "code": "8908000716889",
+   "db": "food",
+   "labels": [],
+   "name": "Rajhans Aqua",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603990",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparkling Water Lemon Lime",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "hamdard"
+   ],
+   "code": "8901453000024",
+   "db": "food",
+   "labels": [],
+   "name": "Rooh Afza",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080002290",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "Carbonated Water"
+   ],
+   "name": "7up",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080105021",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi Cola 250ml Can",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Fast&Up"
+   ],
+   "code": "8906097598241",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fast&Up Reload",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Neycer"
+   ],
+   "code": "8908006727421",
+   "db": "food",
+   "labels": [],
+   "name": "Neycer",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Reliance"
+   ],
+   "code": "8904132949799",
+   "db": "food",
+   "labels": [],
+   "name": "Campa Orange Flv 1ltr pet",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Zurica"
+   ],
+   "code": "8103164893265",
+   "db": "food",
+   "labels": [],
+   "name": "Packaged Drinking Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8908019286373",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spring Cola Carbonated water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aqa Mine"
+   ],
+   "code": "8908025026000",
+   "db": "food",
+   "labels": [],
+   "name": "Aqa Mine Drinking Water",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290095",
+   "db": "food",
+   "labels": [],
+   "name": "Bisleri Water",
+   "owner": "",
+   "quantity": "20L"
+  },
+  {
+   "brands": [
+    "Aqua sip"
+   ],
+   "code": "8908007153007",
+   "db": "food",
+   "labels": [],
+   "name": "Packged drinking water",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Bindu"
+   ],
+   "code": "8908000589421",
+   "db": "food",
+   "labels": [],
+   "name": "Bindu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hydros"
+   ],
+   "code": "8908021946029",
+   "db": "food",
+   "labels": [],
+   "name": "Hydros",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080602948",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparkling water Peach",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Evocus"
+   ],
+   "code": "8908022521010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Evocus",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109402012",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Divya Jal",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Qua"
+   ],
+   "code": "8908001658515",
+   "db": "food",
+   "labels": [],
+   "name": "Qua Alkaline",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Meriba"
+   ],
+   "code": "8908000738270",
+   "db": "food",
+   "labels": [],
+   "name": "Meriba",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Aava"
+   ],
+   "code": "8906010720018",
+   "db": "food",
+   "labels": [],
+   "name": "Aava Mineral Water",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Masti"
+   ],
+   "code": "8906172180002",
+   "db": "food",
+   "labels": [],
+   "name": "Masti Packaged Drinking Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Natural Aqua"
+   ],
+   "code": "8908012697015",
+   "db": "food",
+   "labels": [],
+   "name": "Natural Aqua Plus",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "evocus"
+   ],
+   "code": "8908022521058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "evocus water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MASQATI WATER BOTTLE"
+   ],
+   "code": "8904002504608",
+   "db": "food",
+   "labels": [],
+   "name": "MINERAL WATER",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Jimmy's"
+   ],
+   "code": "8908013140459",
+   "db": "food",
+   "labels": [],
+   "name": "Sparkling Water",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Aquavelly"
+   ],
+   "code": "8906119861926",
+   "db": "food",
+   "labels": [],
+   "name": "Drinking Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080204564",
+   "db": "food",
+   "labels": [],
+   "name": "Mirinda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Schweppes"
+   ],
+   "code": "3948764082764",
+   "db": "food",
+   "labels": [],
+   "name": "Packaged Drinking Water",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603518",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paper boat Zero Sparkling Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080365029",
+   "db": "food",
+   "labels": [],
+   "name": "Mountain dew 250ml",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Hyoxy"
+   ],
+   "code": "8090011773521",
+   "db": "food",
+   "labels": [],
+   "name": "HYOXY MINERAL WATER 500 ML 10 RS.",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071731072",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "smart water"
+   ],
+   "code": "8901764082054",
+   "db": "food",
+   "labels": [],
+   "name": "smart water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hyoxy"
+   ],
+   "code": "8090011773538",
+   "db": "food",
+   "labels": [],
+   "name": "HYOXY MINERAL WATER 1 LTR 20 RS.",
+   "owner": "",
+   "quantity": "1000 ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290583",
+   "db": "food",
+   "labels": [],
+   "name": "Bisleri Rockstar",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Parle",
+    "Bailey"
+   ],
+   "code": "8902579000264",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Bailey One",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kinley"
+   ],
+   "code": "8901764082252",
+   "db": "food",
+   "labels": [],
+   "name": "Kinley water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290941",
+   "db": "food",
+   "labels": [],
+   "name": "Vedica Zen",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Sure"
+   ],
+   "code": "8904132943704",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Water with Minerals",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "IYRA"
+   ],
+   "code": "0745178166966",
+   "db": "food",
+   "labels": [],
+   "name": "IYRA LIFE",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Spari"
+   ],
+   "code": "8904405884000",
+   "db": "food",
+   "labels": [],
+   "name": "Spari",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Artos"
+   ],
+   "code": "8908018251389",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Artos Drinking Water",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Kohinoor"
+   ],
+   "code": "8906009320281",
+   "db": "food",
+   "labels": [],
+   "name": "Kohinoor Packaged Drinking Water",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Nero"
+   ],
+   "code": "8906002528561",
+   "db": "food",
+   "labels": [],
+   "name": "Nero",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290996",
+   "db": "food",
+   "labels": [],
+   "name": "Bisleri",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Nestlé",
+    "Perrier",
+    "Nestlé Waters"
+   ],
+   "code": "7613035833272",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot",
+    "triman"
+   ],
+   "name": "Perrier",
+   "owner": "",
+   "quantity": "1000 ml"
+  },
+  {
+   "brands": [
+    "Glaceau"
+   ],
+   "code": "0786162002969",
+   "db": "food",
+   "labels": [],
+   "name": "acai blueberry pomegranate nutrient enhanced water beverage",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109401961",
+   "db": "food",
+   "labels": [],
+   "name": "Divya jal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Copper+"
+   ],
+   "code": "3924754000093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Drinking Water",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Ice"
+   ],
+   "code": "8908003799285",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mineral Water",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Thirsty Tales"
+   ],
+   "code": "8902901044447",
+   "db": "food",
+   "labels": [],
+   "name": "Sure water",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Hydros"
+   ],
+   "code": "8908021946005",
+   "db": "food",
+   "labels": [],
+   "name": "Hydros",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "evocus"
+   ],
+   "code": "8904406118883",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "evocus water",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Aquafina"
+   ],
+   "code": "8902080001477",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aquafina water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604300",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "zero sparkling cranberry lime",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola",
+    "Sprite"
+   ],
+   "code": "3948764032967",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon-Lime Favoured",
+   "owner": "",
+   "quantity": "740 ml"
+  },
+  {
+   "brands": [
+    "Winway"
+   ],
+   "code": "8909349147853",
+   "db": "food",
+   "labels": [],
+   "name": "Packaged Drinking Water",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Jameson"
+   ],
+   "code": "8901522005158",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ginger Ale (Zero Sugar)",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Siruvani"
+   ],
+   "code": "8908001025010",
+   "db": "food",
+   "labels": [],
+   "name": "Packaging Drinking Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parlé Agro"
+   ],
+   "code": "8902579205010",
+   "db": "food",
+   "labels": [],
+   "name": "Bailey packaged drinking water",
+   "owner": "",
+   "quantity": "2 Litres"
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132953727",
+   "db": "food",
+   "labels": [],
+   "name": "Water with minerals",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764012990",
+   "db": "food",
+   "labels": [],
+   "name": "Coco cola",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Kinley"
+   ],
+   "code": "8901764082955",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8903754000635",
+   "db": "food",
+   "labels": [],
+   "name": "Spring Alive",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Aquamia"
+   ],
+   "code": "0608603895025",
+   "db": "food",
+   "labels": [],
+   "name": "Packaged Drinking Water",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Jimmy's"
+   ],
+   "code": "8906190870206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparkling water Jamun Mint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132959309",
+   "db": "food",
+   "labels": [],
+   "name": "Campa cola",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132959347",
+   "db": "food",
+   "labels": [],
+   "name": "Campa Power Up",
+   "owner": "",
+   "quantity": "550 g"
+  },
+  {
+   "brands": [
+    "Le MELO"
+   ],
+   "code": "8950600002985",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Skter"
+   ],
+   "code": "8904304421917",
+   "db": "food",
+   "labels": [],
+   "name": "Skter",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Jimmy's"
+   ],
+   "code": "8906190870138",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparkling Water",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Thumps up xforce"
+   ],
+   "code": "3948764972034",
+   "db": "food",
+   "labels": [
+    "Na"
+   ],
+   "name": "Thumps up xforce",
+   "owner": "",
+   "quantity": "750ml"
+  }
+ ]
+}

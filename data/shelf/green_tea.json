@@ -1,0 +1,445 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:12:51+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030779282",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea honey lemon 25 Tea Bags",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030779640",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton GREEN TEA LEMON ZEST",
+   "owner": "",
+   "quantity": "25 × 1.3g"
+  },
+  {
+   "brands": [
+    "Lipton",
+    "Unilever"
+   ],
+   "code": "8901030783241",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lipton Green Tea honey lemon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Unilever",
+    "Lipton"
+   ],
+   "code": "8901030779312",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton Green Tea",
+   "owner": "",
+   "quantity": "25N"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030962226",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton",
+   "owner": "",
+   "quantity": "25 N"
+  },
+  {
+   "brands": [
+    "Girnar"
+   ],
+   "code": "8901037010920",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Kahwa Green Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030987397",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton green tea  clear and  light",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030781063",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea Honey Lemon",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Teacountry"
+   ],
+   "code": "8903363006608",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey lemon green tea",
+   "owner": "",
+   "quantity": "37.5g"
+  },
+  {
+   "brands": [
+    "Teacountry"
+   ],
+   "code": "8903363007278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tulsi green tea",
+   "owner": "",
+   "quantity": "37.5g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030962219",
+   "db": "food",
+   "labels": [],
+   "name": "LIPTON GREEN TEA 10 PIC",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030987403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lipton GREEN TEA CLEAR & LIGHT 250 g",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747002529",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Loose green tea",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Organic India"
+   ],
+   "code": "0801541070435",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "organic",
+    "halal",
+    "usda-organic",
+    "non-gmo-project"
+   ],
+   "name": "TULSI GREEN TEA CLASSIC",
+   "owner": "",
+   "quantity": "43.75 g"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747003854",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shudh kahwa green tea",
+   "owner": "",
+   "quantity": "25u"
+  },
+  {
+   "brands": [
+    "Ripple Tea"
+   ],
+   "code": "8906033261444",
+   "db": "food",
+   "labels": [],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "4901034779312",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea Tulsi natura",
+   "owner": "",
+   "quantity": "25N"
+  },
+  {
+   "brands": [
+    "Ripple"
+   ],
+   "code": "8906033261215",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ripple Tea",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030684777",
+   "db": "food",
+   "labels": [],
+   "name": "Green Tea (honey lemon flavour)",
+   "owner": "",
+   "quantity": "25 tea bags"
+  },
+  {
+   "brands": [
+    "Honest Tea"
+   ],
+   "code": "8901764952029",
+   "db": "food",
+   "labels": [],
+   "name": "Honest Tea with organic green tea Mango flavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052087808",
+   "db": "food",
+   "labels": [],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "G Happy Day"
+   ],
+   "code": "8904308401977",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052087594",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GREEN TEA Classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030937576",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lipton Green Tea Honey Lemon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030515293",
+   "db": "food",
+   "labels": [],
+   "name": "Green Tea- Honey Lemon",
+   "owner": "",
+   "quantity": "10 tea bags x 1.6g each"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030553134",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton Green tea",
+   "owner": "",
+   "quantity": "13g"
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052087426",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea",
+   "owner": "",
+   "quantity": "30 unit"
+  },
+  {
+   "brands": [
+    "Golden Victoria"
+   ],
+   "code": "8901035056876",
+   "db": "food",
+   "labels": [],
+   "name": "Thé",
+   "owner": "",
+   "quantity": "37g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030577697",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton green tea honey lemon",
+   "owner": "",
+   "quantity": "25 N * 1.6 g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030781087",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton GREEN TEA PURE & LIGHT 250 g",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Tea Honey and Lemon",
+   "owner": "",
+   "quantity": "25N"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917675",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": "25 N"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "1947445003809",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green tea honey lemon",
+   "owner": "",
+   "quantity": "25u"
+  },
+  {
+   "brands": [
+    "teabox"
+   ],
+   "code": "0723172770655",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "green tea",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "19091068",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton green tea lemon Ginger",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

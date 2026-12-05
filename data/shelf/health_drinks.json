@@ -1,0 +1,360 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:14:36+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071211161",
+   "db": "food",
+   "labels": [
+    "High in dietary fibres"
+   ],
+   "name": "COCOA POWDER MEDIUM FAT COCOA POWDER",
+   "owner": "",
+   "quantity": "225 g"
+  },
+  {
+   "brands": [
+    "WeikField"
+   ],
+   "code": "8901808000785",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india"
+   ],
+   "name": "WeikField Cocoa powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071702102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hershey's Cocoa",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Bourn vita"
+   ],
+   "code": "7622202026683",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Bournvita Shakti 75g pp",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Cadbury Dairy Milk"
+   ],
+   "code": "7622202326202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Silk Fruit and Nut Chocolate Bar",
+   "owner": "",
+   "quantity": "129 g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071702744",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's Hot Chocolate",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202320330",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury 5 Star Oreo",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "WeiKFiELD"
+   ],
+   "code": "8901808005032",
+   "db": "food",
+   "labels": [],
+   "name": "Cocoa Powder (Unsweetened)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Weikfield"
+   ],
+   "code": "8901808000426",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Weikfield Drinking Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "tiggle"
+   ],
+   "code": "7422590996878",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "tiggle Hot Chocolate",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201679996",
+   "db": "food",
+   "labels": [],
+   "name": "hot chocolate",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Cadbury",
+    "Mondelez"
+   ],
+   "code": "7622201762513",
+   "db": "food",
+   "labels": [],
+   "name": "Cocoa",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "campco"
+   ],
+   "code": "8906010851521",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "winner sweetened cocoa mix",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Fruitoman's"
+   ],
+   "code": "4170090594706",
+   "db": "food",
+   "labels": [],
+   "name": "coca powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Cadbury",
+    "Mondelez",
+    "Mondelez International"
+   ],
+   "code": "7622201762537",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Hot Chocolate",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233028507",
+   "db": "food",
+   "labels": [],
+   "name": "Hot Chocolate",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "BAKERS"
+   ],
+   "code": "8906012890221",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BAKERS Cocoa Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "09141209",
+   "db": "food",
+   "labels": [],
+   "name": "Bourn Vita 500Gram Pauch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262130363",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Pro Plus",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762353",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cocoa",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762582",
+   "db": "food",
+   "labels": [],
+   "name": "Cocoa",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "City's Master Chef"
+   ],
+   "code": "8868504111118",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Cocoa Powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Crust & Crumb"
+   ],
+   "code": "8906034903213",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crust & Crumb cocoa powder",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Christopher Cocoa"
+   ],
+   "code": "8906088703128",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Natural Cocoa Powder, Unsweetened",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tiggle"
+   ],
+   "code": "0742259099687",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Iced Mocha",
+   "owner": "",
+   "quantity": "25 gm"
+  },
+  {
+   "brands": [
+    "Pure Nutrition"
+   ],
+   "code": "8906183556841",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cocoa powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Maayka"
+   ],
+   "code": "8908015770159",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cocoa",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

@@ -1,0 +1,2172 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:29:57+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600924",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Myfitness Peanut Butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600405",
+   "db": "food",
+   "labels": [],
+   "name": "Myfitness Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600948",
+   "db": "food",
+   "labels": [],
+   "name": "MYFITNESS Chocolate Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030980053",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900070",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "vegan",
+    "100-natural",
+    "green-dot",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320015404",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter - Crunchy",
+   "owner": "",
+   "quantity": "924g"
+  },
+  {
+   "brands": [
+    "ALPINO"
+   ],
+   "code": "8906127550010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Natural Peanut Butter Crunch",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512144805",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "924"
+  },
+  {
+   "brands": [
+    "Dr. Oetker FUNFOODS"
+   ],
+   "code": "8906002006243",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "veeba"
+   ],
+   "code": "8906069401210",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "925g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900063",
+   "db": "food",
+   "labels": [
+    "100-natural"
+   ],
+   "name": "Peanut Butter All Natural Creamy Unsweetened",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900162",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Peanut Butter",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900056",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchy Peanut Butter (Unsweetened)",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320015398",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter Creamy",
+   "owner": "",
+   "quantity": "924g"
+  },
+  {
+   "brands": [
+    "MyFitness"
+   ],
+   "code": "8904327600887",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "1.25kg"
+  },
+  {
+   "brands": [
+    "veeba"
+   ],
+   "code": "8906069401388",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "peanut butter",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "pintola"
+   ],
+   "code": "8908010900247",
+   "db": "food",
+   "labels": [],
+   "name": "peanut butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900216",
+   "db": "food",
+   "labels": [],
+   "name": "PEANUT BUTTER",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900971",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "High Protein Peanut Butter Dark Chocolate",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600351",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Peanut butter smooth",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MyFitness"
+   ],
+   "code": "8904327600436",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter - Chocolate",
+   "owner": "",
+   "quantity": "227 g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600955",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MYFITNESS Peanut Butter - Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327601969",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Peanut Butter with added Whey",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512881205",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sundrop Peanut Butter Regular",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890053",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unsweetened Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "vegan",
+    "100-natural",
+    "green-dot-india",
+    "iso-22000-2018",
+    "No-hydrogenated-oil"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600399",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "gost",
+    "iso-9001",
+    "green-dot-india",
+    "iso-9001-2015"
+   ],
+   "name": "Myfitness Peanut butter",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900209",
+   "db": "food",
+   "labels": [],
+   "name": "Dark chocolate peanut butter creamy",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Pintos"
+   ],
+   "code": "8908010900223",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Dark Chocolate Creamy",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320075446",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512144706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Regular Creamy",
+   "owner": "",
+   "quantity": "924g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "dark chocolate peanut butter",
+   "owner": "",
+   "quantity": "325 g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081313",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081344",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Peanut Butter",
+   "owner": "",
+   "quantity": "350 gm"
+  },
+  {
+   "brands": [
+    "HINDUSTAN UNILEVER LTD",
+    "Kissan"
+   ],
+   "code": "8901030959776",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kissan Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "sundrop"
+   ],
+   "code": "8901512141804",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "peanut butter",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900995",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "iso-22000-2018"
+   ],
+   "name": "Pintola High Protien Peanut Butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600382",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Myfitness Original Peanut Butter (Smooth)",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alpino Peanut Butter Unsweetened",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "My fitness"
+   ],
+   "code": "8904327601983",
+   "db": "food",
+   "labels": [],
+   "name": "My fitness peanut butter",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002008537",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "My Fitness"
+   ],
+   "code": "8904327600450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1.25 Kg"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327601921",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy Dark Chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600337",
+   "db": "food",
+   "labels": [],
+   "name": "CHOCOLATE PEANUT BUTTER",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890152",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Peanut Spread - Crunchy",
+   "owner": "",
+   "quantity": "325g"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8906047529547",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Disano  peanut butter",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327601914",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "MYFITNESS Peanut Butter Smooth - Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320059668",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Raw Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512881106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Regular",
+   "owner": "",
+   "quantity": "462g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512141705",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-trans-fat",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "Regular Peanui Butter",
+   "owner": "",
+   "quantity": "924 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335600695",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069401111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Veeba  peanut butter",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507002729",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8906047529523",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "YogaBar"
+   ],
+   "code": "8904335600671",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "pintola"
+   ],
+   "code": "8908010900384",
+   "db": "food",
+   "labels": [
+    "low-or-no-salt",
+    "vegetarian",
+    "100-natural",
+    "green-dot-india",
+    "no-added-salt",
+    "no-added-sugar",
+    "No Hydrogenated Oil",
+    "No Stabilizers"
+   ],
+   "name": "Pintola Peanut Butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550836",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Peanut Butter Crunch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900964",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "8906002008544",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Funfoods Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900230",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Pintola peanut butter Dark Chocolate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069401104",
+   "db": "food",
+   "labels": [],
+   "name": "VEEBA CREAMY PEANUT BUTTER",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009536477",
+   "db": "food",
+   "labels": [],
+   "name": "Max Protein Dark Choco Crunchy Spread Peanut Butter",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320059651",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "DiSano Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030857973",
+   "db": "food",
+   "labels": [],
+   "name": "Kissan peanut butter",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600320",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010511",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Spread Creamy",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900179",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010504",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Peanut Spread",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "funfoods"
+   ],
+   "code": "8906002004454",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "925g"
+  },
+  {
+   "brands": [
+    "Muscle Blaze"
+   ],
+   "code": "8906116954973",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512144201",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Peanut Butter 100% Natural Creamy",
+   "owner": "",
+   "quantity": "924 g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512935304",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900988",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "High Protein Peanut Butter (Organic Jaggery)",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola peanut butter crunchy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327602003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MYFITNESS Junior Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Sun drop"
+   ],
+   "code": "8901512140708",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "462g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081320",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "850 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900148",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075453",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550089",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Natural peanut butter protein",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Dr.Oetker FunFood"
+   ],
+   "code": "8906002001156",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter creamy",
+   "owner": "",
+   "quantity": "925 g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004447",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "FUNFOODS PEANUT BUTTER",
+   "owner": "",
+   "quantity": "925 g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890145",
+   "db": "food",
+   "labels": [],
+   "name": "date sweetened peanut butter",
+   "owner": "",
+   "quantity": "325g"
+  },
+  {
+   "brands": [
+    "MB",
+    "Muscleblaze"
+   ],
+   "code": "8906067026996",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Peanut Butter",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069403306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "VEEBA PEANUT BUTTER UNSWEETENED",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512140609",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006083",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Funfoods Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8904296902104",
+   "db": "food",
+   "labels": [],
+   "name": "Fabsta Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "420g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335601005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Crunchy Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Muscle Blaze"
+   ],
+   "code": "8906116955949",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Creamy Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Grandma's"
+   ],
+   "code": "8902082806865",
+   "db": "food",
+   "labels": [],
+   "name": "Grandma's Peanut Butter",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "8906002006076",
+   "db": "food",
+   "labels": [],
+   "name": "Dr Oetker Funfoods Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320003128",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "peanut butter creamy",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900568",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Peanut Butter Organic Jaggery Creamy",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Insight Food Private Limited"
+   ],
+   "code": "8904320036683",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "DiSana",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600863",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "2.5kg"
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221697693",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Beast life"
+   ],
+   "code": "8906183982091",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter chocolate crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320018351",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DiSano Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Max Protein",
+    "RiteBite"
+   ],
+   "code": "8906009536460",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "RiteBite Max Protein  Jaggery Crunchy Spread Peanut Butter",
+   "owner": "",
+   "quantity": "340 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136650251",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Unsweetened Creamy Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550126",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Cropel"
+   ],
+   "code": "8908018178013",
+   "db": "food",
+   "labels": [],
+   "name": "Regular peanut butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075460",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DiSano Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fabsta",
+    "Tata"
+   ],
+   "code": "8904296902135",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002001163",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter (beurre de cacahouète)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "4906600007455",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MuscleBlaze"
+   ],
+   "code": "8906116950814",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MuscleBlaze Protein Peanut Butter Creamy Dark Chocolate",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "FitFeast"
+   ],
+   "code": "0731788468095",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter Cookie Fudge",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006410",
+   "db": "food",
+   "labels": [],
+   "name": "fun food peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550065",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030926549",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hazelnut Choco Peanut Spread",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "4906600400836",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Funfoods Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GOODY"
+   ],
+   "code": "6281014110013",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136650275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Pintola peanut butter unsweetened",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "the whole truth"
+   ],
+   "code": "8047143890152",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "dark chocolate peanut butter",
+   "owner": "",
+   "quantity": "325g"
+  },
+  {
+   "brands": [
+    "Roleks"
+   ],
+   "code": "6909047537316",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter Chikki",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "United Foods"
+   ],
+   "code": "8908004415054",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchy Nutty Peanut Butter",
+   "owner": "",
+   "quantity": "12 oz"
+  },
+  {
+   "brands": [
+    "Marco"
+   ],
+   "code": "8908004415177",
+   "db": "food",
+   "labels": [
+    "no-trans-fat",
+    "no-cholesterol"
+   ],
+   "name": "MARCO CRUNCHY PEANUT BUTTER",
+   "owner": "",
+   "quantity": "410 g"
+  },
+  {
+   "brands": [
+    "Muscleblaze",
+    "bgreen"
+   ],
+   "code": "8906116953297",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Muscleblaze bgreen Peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Real Health"
+   ],
+   "code": "8901207045318",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512144904",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter 100% Natural Crunchy",
+   "owner": "",
+   "quantity": "924 g"
+  },
+  {
+   "brands": [
+    "Organic peanut butter Creamy"
+   ],
+   "code": "8904083525585",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "24 Mantra Organic",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Nutty"
+   ],
+   "code": "8906113441964",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutty Beurre De Cacahuete",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "0903009006236",
+   "db": "food",
+   "labels": [],
+   "name": "Funfoods Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "375gm"
+  },
+  {
+   "brands": [
+    "GXN"
+   ],
+   "code": "8906091148480",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GXN Peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Upsnac"
+   ],
+   "code": "8904355911917",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Upsnac Sweet Cinnoman Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335600732",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550140",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900087",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola organic peanut butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "MaraNatha"
+   ],
+   "code": "8904394734836",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Creamy Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Healthkart",
+    "Nouriza"
+   ],
+   "code": "8906067028846",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Healthkart Nouriza Dark chocolate peanut butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "The Butternut Co"
+   ],
+   "code": "8906117403623",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Creamy Unsweetened",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fric Bergen"
+   ],
+   "code": "8906050581143",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happy"
+   ],
+   "code": "8908003392219",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890121",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Date Sweetened Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Butters & More"
+   ],
+   "code": "0724500997539",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Pecan Nut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600917",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Unsweetened Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "1.25kg"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075484",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Creamy Peanut Butter Chocolate",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "My Fitness"
+   ],
+   "code": "8904327600443",
+   "db": "food",
+   "labels": [],
+   "name": "Original Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512949707",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Jaggery - Creamy",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512949905",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter High Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brawny Bear"
+   ],
+   "code": "8908020047017",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Myfitness Zero"
+   ],
+   "code": "8904327602348",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy Unsweetened",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Open Secret"
+   ],
+   "code": "8906166360892",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Unsweetened",
+   "owner": "",
+   "quantity": "950 g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551567",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happy"
+   ],
+   "code": "8906136840171",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "My Fitness"
+   ],
+   "code": "8904327600818",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutralite Active"
+   ],
+   "code": "8901548101148",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Creamy Natural Peanut Butter",
+   "owner": "",
+   "quantity": "340 Gram"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081290",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906193830634",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Double Choco",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512145000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Peanut Butter Zero",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320092214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136650527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Classic Crunchy",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

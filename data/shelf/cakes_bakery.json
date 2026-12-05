@@ -1,0 +1,1511 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:32:05+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Chheda's"
+   ],
+   "code": "8904071700031",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Banana Chips",
+   "owner": "",
+   "quantity": "170gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365964",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Chocolate Cake 100gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063362710",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "CAKE GOBBLES",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ziggy"
+   ],
+   "code": "8908020415014",
+   "db": "food",
+   "labels": [],
+   "name": "Ziggy DONUT CAKE",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ITC Limited",
+    "Sunfeast"
+   ],
+   "code": "8901725014988",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Fantasy Yumfills Pie",
+   "owner": "",
+   "quantity": "22 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365933",
+   "db": "food",
+   "labels": [],
+   "name": "Gobbles fruit cake",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363359",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "Contains Egg"
+   ],
+   "name": "Cake Fudge It - Choco Brownie",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Winkies"
+   ],
+   "code": "8906005610942",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063368026",
+   "db": "food",
+   "labels": [],
+   "name": "Gobbles fruit cake 55gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury CHOCOBAKES"
+   ],
+   "code": "7622202218620",
+   "db": "food",
+   "labels": [],
+   "name": "CHOC- LAYERED CAKES",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chitale Foods"
+   ],
+   "code": "8906002730018",
+   "db": "food",
+   "labels": [],
+   "name": "Instant Gulab Jamun mix",
+   "owner": "",
+   "quantity": "7 oz (200 g)"
+  },
+  {
+   "brands": [
+    "Orion"
+   ],
+   "code": "8906130900079",
+   "db": "food",
+   "labels": [],
+   "name": "Orion Choco Pie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "winkies"
+   ],
+   "code": "8906005611147",
+   "db": "food",
+   "labels": [],
+   "name": "winkies fruit cake",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365100",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Gobble marble cake 110g",
+   "owner": "",
+   "quantity": "110g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725112776",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Sunfeast Caker 23gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365285",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia roll yo cake 24g",
+   "owner": "",
+   "quantity": "24 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363212",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sobisco"
+   ],
+   "code": "8902351333092",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Sobisco Desire Chocolate Cake Filled with Chocolate Cream",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123001306",
+   "db": "food",
+   "labels": [],
+   "name": "Lotte Fruto Pie Fluffy Cacks Filled With Strawberry Cream",
+   "owner": "",
+   "quantity": "276g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063362758",
+   "db": "food",
+   "labels": [],
+   "name": "cake Gobbles orange",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063362741",
+   "db": "food",
+   "labels": [],
+   "name": "Cake Gobbles fruity",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Winkies"
+   ],
+   "code": "8906005618368",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india",
+    "Contains egg",
+    "Red triangle India"
+   ],
+   "name": "Choco Cake Sliced",
+   "owner": "",
+   "quantity": "110 g"
+  },
+  {
+   "brands": [
+    "Cooba"
+   ],
+   "code": "8908024353084",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Strawberry Donut Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365087",
+   "db": "food",
+   "labels": [],
+   "name": "Brit 100% veg cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Winkies"
+   ],
+   "code": "8906005618634",
+   "db": "food",
+   "labels": [
+    "Contains Egg Only"
+   ],
+   "name": "Mini Swiss Roll",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Nanda's"
+   ],
+   "code": "8908007129477",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nanda's Cream Bun Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kreoo"
+   ],
+   "code": "8906165631696",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kreoo Sandwich Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "winkies"
+   ],
+   "code": "8906005610591",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Fruit Cake with Raisin & Tutti Frutti",
+   "owner": "",
+   "quantity": "130 g"
+  },
+  {
+   "brands": [
+    "Baker's Dozen"
+   ],
+   "code": "8906076131612",
+   "db": "food",
+   "labels": [],
+   "name": "Baker's Dozen Fresh Orange Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461116",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolez Danish Bun",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Royal"
+   ],
+   "code": "8906070390343",
+   "db": "food",
+   "labels": [],
+   "name": "Slice came",
+   "owner": "",
+   "quantity": "40gms"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365131",
+   "db": "food",
+   "labels": [],
+   "name": "BRITANNIA marble cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Winkies"
+   ],
+   "code": "8906005618146",
+   "db": "food",
+   "labels": [],
+   "name": "Winkies centre filled cake 30gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "winkies"
+   ],
+   "code": "8906005618030",
+   "db": "food",
+   "labels": [],
+   "name": "Winkies chocolate swiss roll",
+   "owner": "",
+   "quantity": "165g"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123005380",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Lotte Choco Pie",
+   "owner": "",
+   "quantity": "56g"
+  },
+  {
+   "brands": [
+    "winkles"
+   ],
+   "code": "8906005618726",
+   "db": "food",
+   "labels": [],
+   "name": "Pineapple Cake",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Wholy"
+   ],
+   "code": "8908020710089",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Wholy Wholegrain Hazelnut Fudge Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Loyka"
+   ],
+   "code": "8908014250539",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Almond Brittle Brownie",
+   "owner": "",
+   "quantity": "17 g"
+  },
+  {
+   "brands": [
+    "Awsum",
+    "Better Bakes"
+   ],
+   "code": "8939111646222",
+   "db": "food",
+   "labels": [],
+   "name": "Awsum Better Bakes Banana Walnut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "winkies"
+   ],
+   "code": "8906005610683",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Marble Cake Sliced",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Monginis"
+   ],
+   "code": "8901905020754",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "4901265365933",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Rustic Bell"
+   ],
+   "code": "8906164501686",
+   "db": "food",
+   "labels": [],
+   "name": "Rustic Bell Fruit Slice Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unifit"
+   ],
+   "code": "8906166220028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unifit Whey Protein Brownie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Monginis"
+   ],
+   "code": "8901905022901",
+   "db": "food",
+   "labels": [],
+   "name": "Tiffin Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bokai"
+   ],
+   "code": "7958236912341",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Bokai Banana Pudding Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "centoz"
+   ],
+   "code": "8906009994260",
+   "db": "food",
+   "labels": [],
+   "name": "centoz cupcake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bake-lite",
+    "Malpani's"
+   ],
+   "code": "8908003254579",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Malpani's Bake-lite Fruit Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priyagold"
+   ],
+   "code": "8901652141047",
+   "db": "food",
+   "labels": [],
+   "name": "Veg magic fruit cake",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Rebisco"
+   ],
+   "code": "8935235302785",
+   "db": "food",
+   "labels": [],
+   "name": "Dowee Donut Strawberry",
+   "owner": "",
+   "quantity": "28g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363977",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "BRITANNIA Cake Gobbles Fruity Fun",
+   "owner": "",
+   "quantity": "110g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363779",
+   "db": "food",
+   "labels": [
+    "Contains Egg"
+   ],
+   "name": "Britannia cake fruity fun",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Brittania"
+   ],
+   "code": "8901063363960",
+   "db": "food",
+   "labels": [],
+   "name": "Brittania Gobbles Chocolate Cake",
+   "owner": "",
+   "quantity": "110g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363809",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Gobbless Choco Chill Cake",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201442071",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocobakes Choc layered Cakes",
+   "owner": "",
+   "quantity": "21 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201442828",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocobakes",
+   "owner": "",
+   "quantity": "126 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363786",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Gobbles Orange Bites cake",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006922",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kuppies Dark Choco Chip Brownie",
+   "owner": "",
+   "quantity": "37 g"
+  },
+  {
+   "brands": [
+    "Himalaya's"
+   ],
+   "code": "8908800061046",
+   "db": "food",
+   "labels": [],
+   "name": "Plum Cake",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063362871",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "cake nut & raisin",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906009993041",
+   "db": "food",
+   "labels": [],
+   "name": "Elite pineapple cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363595",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Muffills Choco Vanilla Flavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Modern Products"
+   ],
+   "code": "8904043550305",
+   "db": "food",
+   "labels": [],
+   "name": "Royal plum cake",
+   "owner": "",
+   "quantity": "650 g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461307",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crem Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365384",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Britannia Cake Gobbles 35g",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "winkies"
+   ],
+   "code": "8906005618887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Layer Cake with Mixed Berry Cream Filling",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "Marino"
+   ],
+   "code": "8906115883120",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Marino Magic Byte Orange",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sobisco"
+   ],
+   "code": "8902351333146",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Sobisco Desire Vanilla Cream",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Sobisco"
+   ],
+   "code": "8902351000123",
+   "db": "food",
+   "labels": [
+    "brown"
+   ],
+   "name": "Sobisco Desire Strawberry Cream",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725113735",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Caker Layered with Butterscotch Crème",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lávian"
+   ],
+   "code": "9551285288269",
+   "db": "food",
+   "labels": [],
+   "name": "Double choco Brownie caké",
+   "owner": "",
+   "quantity": "1 Quantity, 21g weight"
+  },
+  {
+   "brands": [
+    "aswins"
+   ],
+   "code": "8906074086808",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "aswins Donuts",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906009994055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Elite Dreams Choco Brownie Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "monginis"
+   ],
+   "code": "8901905017471",
+   "db": "food",
+   "labels": [],
+   "name": "stripe tease chocolate cake",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Milka Wonder Cake"
+   ],
+   "code": "8904065212540",
+   "db": "food",
+   "labels": [],
+   "name": "Orange Cake",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Bliss Chocolates India Pvt. Ltd"
+   ],
+   "code": "8906043901620",
+   "db": "food",
+   "labels": [
+    "FSSAI",
+    "FSSC 22000"
+   ],
+   "name": "Vanilla Muffin Small",
+   "owner": "",
+   "quantity": "2 pcs"
+  },
+  {
+   "brands": [
+    "Pran"
+   ],
+   "code": "0831730007065",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Dry Cake",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363748",
+   "db": "food",
+   "labels": [],
+   "name": "CAKE 100% VEG Gobbles fruity fun",
+   "owner": "",
+   "quantity": "64g"
+  },
+  {
+   "brands": [
+    "Lávian Exotique"
+   ],
+   "code": "8906071887781",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "CrèmeCups",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ribbons & Balloons"
+   ],
+   "code": "8907790000338",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit mufflins",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Ribbons & Balloons"
+   ],
+   "code": "8907790000048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mr. Bear",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Lavian Exotique"
+   ],
+   "code": "8906071887743",
+   "db": "food",
+   "labels": [],
+   "name": "Creme Bakes",
+   "owner": "",
+   "quantity": "21g"
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906009993072",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "La' Elite Premium Plum Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ribbons & Balloons"
+   ],
+   "code": "8907790000031",
+   "db": "food",
+   "labels": [],
+   "name": "winny Vanilla",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137051637",
+   "db": "food",
+   "labels": [],
+   "name": "Instant palada mix",
+   "owner": "",
+   "quantity": "425gm"
+  },
+  {
+   "brands": [
+    "Taste Box"
+   ],
+   "code": "8908021531201",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taste Box Banana Almond Slice Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8902268011304",
+   "db": "food",
+   "labels": [],
+   "name": "amul mixed fruit cake veg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906009990699",
+   "db": "food",
+   "labels": [],
+   "name": "Dreams choco orange cake",
+   "owner": "",
+   "quantity": "130g"
+  },
+  {
+   "brands": [
+    "Jalsa Freshen"
+   ],
+   "code": "8939107470558",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Banana Cake",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363526",
+   "db": "food",
+   "labels": [],
+   "name": "Gobbles fruity fun cake",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Baker's Dozen"
+   ],
+   "code": "8906076133067",
+   "db": "food",
+   "labels": [],
+   "name": "Zero Maida Donut Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cake Mania"
+   ],
+   "code": "0982763029491",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "DATE & WALNUT CAKE",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury",
+    "Mondelēz International"
+   ],
+   "code": "7622202329630",
+   "db": "food",
+   "labels": [],
+   "name": "Brownie",
+   "owner": "",
+   "quantity": "3 x 38g"
+  },
+  {
+   "brands": [
+    "Winkies"
+   ],
+   "code": "8906005618566",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Cake Sliced",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "winkies"
+   ],
+   "code": "8906005610386",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "winkies love bite choco heart cake filled with french vanilla cream",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Artinci"
+   ],
+   "code": "8906141781087",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sugar Free Eggless Chocolate Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Awsum"
+   ],
+   "code": "8939120144764",
+   "db": "food",
+   "labels": [],
+   "name": "Mawa Cake",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Wholy"
+   ],
+   "code": "8908020710072",
+   "db": "food",
+   "labels": [],
+   "name": "Wholy Fudgy Cakes Belgian Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Baker's Dozen"
+   ],
+   "code": "8906076133050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Chip Muffin",
+   "owner": "",
+   "quantity": "1pc"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002009053",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Supreme brownie",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363588",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Chill cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "3948063032453",
+   "db": "food",
+   "labels": [],
+   "name": "Treat Croissant Vanilla",
+   "owner": "",
+   "quantity": "48.5g"
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137053440",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee Cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648002338",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Brownie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The baker's dozen"
+   ],
+   "code": "8906076131421",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco chip cake",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Bimbo"
+   ],
+   "code": "8904043500713",
+   "db": "food",
+   "labels": [],
+   "name": "Modern Crem Bite",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Cakezone"
+   ],
+   "code": "8908021055356",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Brownie",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Lavian Exotique"
+   ],
+   "code": "8901207012969",
+   "db": "food",
+   "labels": [],
+   "name": "Marvella Layered Strawberry Flavoured Cake",
+   "owner": "",
+   "quantity": "19g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043500966",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brownie with Real Walnuts",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020462144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla Cupcake Eggless",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063368750",
+   "db": "food",
+   "labels": [],
+   "name": "Fudge It! Choco Brownie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461482",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crem Treat Strawberry Crem Bun",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Let's Try"
+   ],
+   "code": "8906161391846",
+   "db": "food",
+   "labels": [],
+   "name": "Banana Walnut Cake",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063368651",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "CAKE GOBBLES",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Lavian"
+   ],
+   "code": "8906071886371",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla flavoured cupcake",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Lavian"
+   ],
+   "code": "8906071887286",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla flavoured choco cupcake",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Winkies"
+   ],
+   "code": "8906005610553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Brownie",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Nutrifud"
+   ],
+   "code": "8906009220772",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Plum Cake",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906009993171",
+   "db": "food",
+   "labels": [
+    "no-trans-fat"
+   ],
+   "name": "Dreams Vanilla Cake",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Britannia Industries LTD",
+    "Huhtamaki India Ltd"
+   ],
+   "code": "8901063368484",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Gobbles",
+   "owner": "",
+   "quantity": "28 g + 5 g EXTRA* = 33 g"
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:22:56+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113490801",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Oats and Millets",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "DMart",
+    "Premia"
+   ],
+   "code": "8903363010193",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bhagar",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440377",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136652521",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "whole-grain"
+   ],
+   "name": "High Protein muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Desi Kitchen"
+   ],
+   "code": "8902901027853",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "SVS"
+   ],
+   "code": "8908000581043",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901225914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Vijay Gold"
+   ],
+   "code": "8906012230409",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725000899",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Multi -Millet Mix",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008810844",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gujarati Khichdi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "5900114490627",
+   "db": "food",
+   "labels": [],
+   "name": "Ragi Bites",
+   "owner": "",
+   "quantity": "375g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "3904425422553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Ragi Flour",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Dhatu"
+   ],
+   "code": "8906079572962",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dhatu Brown Top Millet",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "More Choice"
+   ],
+   "code": "8903059406293",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Choice Ragi Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Desi Kitchen"
+   ],
+   "code": "8902901027839",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi kitchen Kodo millet",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Premia"
+   ],
+   "code": "8903363004079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bhagar",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083525646",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Ragi Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "8903023289266",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Life Kodo Millet",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906010079215",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajgira Atta",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Ganesh",
+    "Mummy's Own"
+   ],
+   "code": "8906010079062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Buckwheat Kuttu Atta",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Ganesh",
+    "Mummy's Own"
+   ],
+   "code": "8906010077914",
+   "db": "food",
+   "labels": [],
+   "name": "Little Millet Shyama Rice",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906010075590",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Finger Millet (Ragi Atta)",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901223606",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "bajra",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DeHaat",
+    "Honest Farms"
+   ],
+   "code": "8906159661050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906007250580",
+   "db": "food",
+   "labels": [],
+   "name": "Elite Roasted Ragi powder",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055441503",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Foxtail Millet",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Desi Kitchen"
+   ],
+   "code": "8902901027815",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Foxtail Millet",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Desi Kitchen"
+   ],
+   "code": "8902901027822",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Little Millet",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363007032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Foxtail millet",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "The Millet Company"
+   ],
+   "code": "8908014421519",
+   "db": "food",
+   "labels": [],
+   "name": "Millet",
+   "owner": "",
+   "quantity": "1.25kg"
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042151583",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Finger Millet Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293728554",
+   "db": "food",
+   "labels": [],
+   "name": "Ragi flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Homefills"
+   ],
+   "code": "8906050183552",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Homefills ragi chana sattu",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Desi Kitchen"
+   ],
+   "code": "8902901027846",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Proso millet",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350098",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi flour",
+   "owner": "",
+   "quantity": "500g"
+  }
+ ]
+}

@@ -1,0 +1,2778 @@
+{
+ "failed": [
+  "food:legumes"
+ ],
+ "fetched_at": "2026-12-05T21:20:12+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004403718",
+   "db": "food",
+   "labels": [],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": "18"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004403732",
+   "db": "food",
+   "labels": [
+    "no-trans-fat"
+   ],
+   "name": "Haldiram moong dal",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004403725",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004404630",
+   "db": "food",
+   "labels": [],
+   "name": "salted peanuts",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Haldiram's",
+    "Haldiram's"
+   ],
+   "code": "8904004403800",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Moong dal",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500702",
+   "db": "food",
+   "labels": [],
+   "name": "Chana dal",
+   "owner": "",
+   "quantity": "24g"
+  },
+  {
+   "brands": [
+    "Nutrela"
+   ],
+   "code": "8906032018919",
+   "db": "food",
+   "labels": [
+    "FSSAI Lic. No. - 10012026000040"
+   ],
+   "name": "Nutrela Soya mini chunks",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Yellow Diamond"
+   ],
+   "code": "8906004561054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130243",
+   "db": "food",
+   "labels": [],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": "16g"
+  },
+  {
+   "brands": [
+    "Dmart Premia"
+   ],
+   "code": "8903363008275",
+   "db": "food",
+   "labels": [],
+   "name": "Roasted Yellow Chana",
+   "owner": "",
+   "quantity": "200 grams"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926728",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Sampann Besan 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Lets try"
+   ],
+   "code": "8906161390719",
+   "db": "food",
+   "labels": [],
+   "name": "Roasted chana",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004403572",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Haldiram's Roasted Chana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gopal"
+   ],
+   "code": "8908000861206",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004403824",
+   "db": "food",
+   "labels": [],
+   "name": "Moong Dal Chatpata Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063240149",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Haldiram's Salted Peanuts",
+   "owner": "",
+   "quantity": "38g"
+  },
+  {
+   "brands": [
+    "Charliee"
+   ],
+   "code": "8906005670441",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yellow Chana",
+   "owner": "",
+   "quantity": "185g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926315",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unpolished Moong Dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363010988",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Udid Dal",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Organic tattva"
+   ],
+   "code": "8906055440094",
+   "db": "food",
+   "labels": [],
+   "name": "Kabuli chana",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008815184",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fortune Kabuli Chana Whole",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "8906009010601",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parry's Split Moong Dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063200136",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "fssai"
+   ],
+   "name": "Moong Dal",
+   "owner": "HALDIRAM'S",
+   "quantity": "1 cup"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063240170",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Salted Peanuts",
+   "owner": "",
+   "quantity": "34"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926216",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unpolished Toor Dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063251480",
+   "db": "food",
+   "labels": [],
+   "name": "Gup Shup Peanuts",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063210678",
+   "db": "food",
+   "labels": [],
+   "name": "Roasted Crushed Peanuts",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901027280",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Urad Dal",
+   "owner": "",
+   "quantity": "2kgs"
+  },
+  {
+   "brands": [
+    "BigBasket",
+    "Tata"
+   ],
+   "code": "30010383",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BB Popular Raw Peanuts",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363010704",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DMart Premia Rajma Kashmiri",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "More Select"
+   ],
+   "code": "8903023012147",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Select Masoor Dal Red",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023010815",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Roasted Chana Whole",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Euro"
+   ],
+   "code": "8904198802045",
+   "db": "food",
+   "labels": [],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": "37 grams"
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363010544",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DMart Premia Matki",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "CHAK NOW"
+   ],
+   "code": "8906069725705",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Chheda's"
+   ],
+   "code": "8904071703155",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong dal",
+   "owner": "",
+   "quantity": "32gm"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023006023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yellow Moong Dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Dmart"
+   ],
+   "code": "8903363010650",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Whole",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440568",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Peanuts",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nutrela"
+   ],
+   "code": "8906032010982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutrela Soya Chunks",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901225761",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "white peas dry",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Safe Harvest"
+   ],
+   "code": "8903794504490",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Groundnut",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Reliance"
+   ],
+   "code": "8902901027310",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pulses moong dal 2kg",
+   "owner": "",
+   "quantity": "2kg"
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020581029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "iD Peanut Chuntney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007286039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fortune Chana Dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Happy's"
+   ],
+   "code": "8908010571188",
+   "db": "food",
+   "labels": [],
+   "name": "Roasted Chana Lemon Pudina",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901224825",
+   "db": "food",
+   "labels": [],
+   "name": "Good life urad dal chillka",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440704",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "vegan"
+   ],
+   "name": "Organic tattva organic Arhar (Tur) dal 1kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224665",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GL moong dal 1kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132932876",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "unpolished moong dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "rajma red",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224696",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life rajma chitra 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Organic"
+   ],
+   "code": "8906055440001",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "vegan"
+   ],
+   "name": "Organic Tur dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001054306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother's Recipe Chana Masala papad",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901011685",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life toor dal",
+   "owner": "",
+   "quantity": "2kg"
+  },
+  {
+   "brands": [
+    "good life"
+   ],
+   "code": "8902901230963",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "raw peanut",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "0000101481707",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Peas",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023006009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Roasted Chana",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023005736",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Toor dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177016109",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Good Red Masoor Whole",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023005743",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Toor / Arhar dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bharat Masala"
+   ],
+   "code": "8904075602256",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bharat Masala Soyabadi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906002348473",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lobia Safed",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Popular"
+   ],
+   "code": "8906108304748",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Brown Chana",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nature Land Organics"
+   ],
+   "code": "8906066852206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Rajma Jammu",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Daily Good",
+    "kiranakart"
+   ],
+   "code": "8909177015508",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masoor Dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DMart",
+    "Premia"
+   ],
+   "code": "8903363010506",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masoor Whole",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023015186",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unpolished White Urad Whole",
+   "owner": "",
+   "quantity": "2 kg"
+  },
+  {
+   "brands": [
+    "Tenali Vijayalakshmi Deer"
+   ],
+   "code": "8908004431016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Urad Gota",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Farmland"
+   ],
+   "code": "8906065166007",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "No added colour"
+   ],
+   "name": "Farmland frozen green peas",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926643",
+   "db": "food",
+   "labels": [],
+   "name": "Unpolished Chana Dal",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926629",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Sampann Unpolished chana dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Flipkart"
+   ],
+   "code": "8904293723504",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Peas/Matar",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Haldiram's",
+    "haldiran"
+   ],
+   "code": "8904063214454",
+   "db": "food",
+   "labels": [
+    "Haldiram snacks"
+   ],
+   "name": "classic nut cracker",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Bam Bam",
+    "anil-tola's"
+   ],
+   "code": "8906066993879",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Roasted Chana",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Bharat Dal"
+   ],
+   "code": "8905532000332",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chana Dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Jabsons"
+   ],
+   "code": "8904067700137",
+   "db": "food",
+   "labels": [],
+   "name": "Chana Jor",
+   "owner": "",
+   "quantity": "160g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083517221",
+   "db": "food",
+   "labels": [],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": "4lb"
+  },
+  {
+   "brands": [
+    "Namdharis"
+   ],
+   "code": "8904192211553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Thoughtful Kabuki Channa",
+   "owner": "",
+   "quantity": "500gms"
+  },
+  {
+   "brands": [
+    "Diamond"
+   ],
+   "code": "17139168",
+   "db": "food",
+   "labels": [],
+   "name": "Roasted Peanut",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Farmland ITC"
+   ],
+   "code": "8906065166045",
+   "db": "food",
+   "labels": [],
+   "name": "Frozen Green Peas",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926704",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata sampann unpolished kabuli chana",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224962",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masoor dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008810844",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gujarati Khichdi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "24Mantra"
+   ],
+   "code": "8904083505396",
+   "db": "food",
+   "labels": [],
+   "name": "Kabuli Chana",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363008435",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yellow Chana",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "3 S"
+   ],
+   "code": "8903059606563",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "3 S Moong Dal Dhuli",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224658",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life masoor dal 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "My Kitchen"
+   ],
+   "code": "8908012586074",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "My Kitchen Urad Dal Whole",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Dmart Premia"
+   ],
+   "code": "8903363010995",
+   "db": "food",
+   "labels": [],
+   "name": "Udid",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224634",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Kabuli Chana",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293723443",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Flipkart Grocery White Peas",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023005996",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Red Masoor dal Split",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "24 mantra"
+   ],
+   "code": "8904083505334",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown chana",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Elworld"
+   ],
+   "code": "8907592000598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Arhar Dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083505914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Urad Dal White Split-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083503941",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "usda-organic"
+   ],
+   "name": "Organic Urad Black Split",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083514091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "india-organic",
+    "usda-organic",
+    "green-dot-india",
+    "in-bio-149"
+   ],
+   "name": "Organic Masoor Malka-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901224856",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "rajma sharmili",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Conscious Food"
+   ],
+   "code": "8904039701193",
+   "db": "food",
+   "labels": [],
+   "name": "Conscious food urad dal",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132932999",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "unpolished masoor whole",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440148",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "no-additives"
+   ],
+   "name": "Organic Urad dal whole",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132932944",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "unpolished chana dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132932920",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life unpolished moong dal 1 kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224610",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "chana dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901225174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life urad dal",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132932982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life unpolished urad gota",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901225754",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "green peas 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901011715",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pulses chana dal 2kg",
+   "owner": "",
+   "quantity": "2kg"
+  },
+  {
+   "brands": [
+    "GoodLife"
+   ],
+   "code": "8904132933033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "moong whole unpolished",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "First crop"
+   ],
+   "code": "8905507025087",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajma red",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901127140",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lobia Red",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224900",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GL Chana Green",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224788",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life urad washed gota",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926124",
+   "db": "food",
+   "labels": [],
+   "name": "Unpolished Urad dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8904132966963",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good  life Whole moong",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Premia"
+   ],
+   "code": "8903363010230",
+   "db": "food",
+   "labels": [],
+   "name": "Chana dal 1 kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083505570",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Organic Moong Dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "AA Unbranded"
+   ],
+   "code": "0000120000564",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "AA Unbranded Rajma Chitra-200g",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Daylis Fresh"
+   ],
+   "code": "0000140000116",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aa Unbranded Urad Dal Split-1Kg",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "Daylis Fresh"
+   ],
+   "code": "0000140000204",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aa Unbranded Urad Dal Gota",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Firstcrop"
+   ],
+   "code": "0000151009686",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masoor dal dhuli 1kg(3)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901224719",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life b gram rosted chana",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Align Retail"
+   ],
+   "code": "8903363004260",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masoor Whole",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083505549",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Moong dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Organic tattva"
+   ],
+   "code": "8906055440858",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "organic",
+    "india-organic",
+    "usda-organic",
+    "green-dot-india",
+    "jaivik bharat"
+   ],
+   "name": "Masoor dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083505808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Tur dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "8906009011547",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parry's Urad Dal Whole",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901027334",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Masoor Dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965676",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "masoor black whole",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Mark premium"
+   ],
+   "code": "8906167310865",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kali gota",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965836",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "rajma sharmili",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965805",
+   "db": "food",
+   "labels": [],
+   "name": "moong chhilka",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901225044",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "B.Gram Roasted split",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mark"
+   ],
+   "code": "8906167310698",
+   "db": "food",
+   "labels": [],
+   "name": "Mark Masoor dal small",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965621",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Simply Smart moong dal dhuli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965652",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "moong whole",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965683",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chana dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926650",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Sampann masoor whole",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965959",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong chhilka",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chana dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Simply Smart"
+   ],
+   "code": "8904132965751",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kabuli Chana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bharat Dal"
+   ],
+   "code": "8905532000493",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masoor Dal 1kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224832",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Urad whole",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926575",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "UNPOLISHED masoor dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132933019",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unpolished Urad gota white",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224931",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "B gram roasted whole",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Best Farms"
+   ],
+   "code": "8904132981546",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "urad chilka",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222005",
+   "db": "food",
+   "labels": [],
+   "name": "Rajma",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "FreshCon"
+   ],
+   "code": "8906195000011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cooked Kabuli Chana",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Best Farms"
+   ],
+   "code": "8904132981409",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajma Chitra",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906055100455",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Chana",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8901901224712",
+   "db": "food",
+   "labels": [],
+   "name": "Chana dal roasted",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901026849",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted dhana dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906002345885",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chana Kabuli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Himalayan Natives"
+   ],
+   "code": "8906115983097",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177015478",
+   "db": "food",
+   "labels": [],
+   "name": "Red labiya",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023010792",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "vedaka red masoor dal split",
+   "owner": "",
+   "quantity": "2kg"
+  },
+  {
+   "brands": [
+    "organic tattva"
+   ],
+   "code": "8906055440032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "organic moong whole",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904162930866",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toor / Arhar Dal unpolished",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pink Delight"
+   ],
+   "code": "8784350029790",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajma",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023006078",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kabuli Chana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023006481",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Peas",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "9201601200801",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Dal Mix 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "0912341924696",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Rajma Chitra 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132932869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Arhar/Toor Dal 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901171303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Unpolished Urad Whole 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "0001611444795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Rajma Red 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926582",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masoor Dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008815153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Arhar Dal (Toor Dal)",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "8906009010434",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toor Dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Grace"
+   ],
+   "code": "8906090831604",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Grace urad dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happy's"
+   ],
+   "code": "8908010571171",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Chana Hing Jeera",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224863",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GL Moong chilka",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Supreme Harvest"
+   ],
+   "code": "00015588",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Mark"
+   ],
+   "code": "8906167310889",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "masoor whole",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DMart",
+    "Premia"
+   ],
+   "code": "8903363010605",
+   "db": "food",
+   "labels": [],
+   "name": "Mix Pulse",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906002348954",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "CHANA KABULI",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Popular Essentials"
+   ],
+   "code": "8906108300207",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Urad gola white",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906002348541",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Matar safed",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901225020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Bengal Gram Split",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Pusht Organic"
+   ],
+   "code": "8906023491165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Arhar Daal",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Sattam"
+   ],
+   "code": "8906022660333",
+   "db": "food",
+   "labels": [],
+   "name": "Sattu",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363013491",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363013521",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masonr Dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "GELLHI GOLD"
+   ],
+   "code": "8905555000012",
+   "db": "food",
+   "labels": [
+    "organic",
+    "farm-verified-organic"
+   ],
+   "name": "Tadka Dal Mix",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "vedaka"
+   ],
+   "code": "8903023006542",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "vedaka unpolished green peas",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "4040933466463",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "unpolished moong whole",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "TAJ BRAND"
+   ],
+   "code": "0000490198032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taj Brand mix dall 1 kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Taj Brand"
+   ],
+   "code": "0000490198038",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taj Brand Gram dall 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Taj Brand"
+   ],
+   "code": "0000490198039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taj Brand Moong Dal 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Taj Brand"
+   ],
+   "code": "0000490198013",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taj Brand Gram dall 1 kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tenali Vijayalakshmi Deer"
+   ],
+   "code": "8908004431481",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong dal",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "vedaka"
+   ],
+   "code": "8903023015599",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kabuli chana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177016086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kabuli Chana Medium",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "FarMart Pantry"
+   ],
+   "code": "8908021945268",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Whole Farm"
+   ],
+   "code": "8906167241633",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Kabuli Chana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Whole Farm"
+   ],
+   "code": "8906167241978",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Kala Chana (Brown Chana)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Whole Farm"
+   ],
+   "code": "8906167242043",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Moong Sabut (Green)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Whole Farm"
+   ],
+   "code": "8906167242340",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Kashmiri Red Rajma",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bigbasket"
+   ],
+   "code": "60000007",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Taj Brand"
+   ],
+   "code": "0000490198041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "masoor dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Taj Brand"
+   ],
+   "code": "7131408718303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taj brand masoor dal",
+   "owner": "",
+   "quantity": "1kg"
+  }
+ ]
+}

@@ -1,0 +1,3109 @@
+{
+ "failed": [
+  "food:chips-and-fries",
+  "food:crisps"
+ ],
+ "fetched_at": "2026-12-05T21:01:33+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500764",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "balaji wafers chataka pataka",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500245",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Wafers Masala Sev Murmura",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010502232",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Balaji wafers panjabi tadka",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500627",
+   "db": "food",
+   "labels": [],
+   "name": "Chataka Pataka Tangy Tomato",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491100519",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Kurkure",
+   "owner": "",
+   "quantity": "78 g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010502119",
+   "db": "food",
+   "labels": [],
+   "name": "Chataka pataka",
+   "owner": "",
+   "quantity": "25"
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491366052",
+   "db": "food",
+   "labels": [],
+   "name": "Puffcorn",
+   "owner": "",
+   "quantity": "58 g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010501570",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Wafers Crunchex",
+   "owner": "",
+   "quantity": "32g"
+  },
+  {
+   "brands": [
+    "Kurkure",
+    "PepsiCo"
+   ],
+   "code": "8901491361026",
+   "db": "food",
+   "labels": [],
+   "name": "Kurkure Masala Munch",
+   "owner": "",
+   "quantity": "41.5g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500481",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725118938",
+   "db": "food",
+   "labels": [],
+   "name": "Bingo Tedhe Medhe",
+   "owner": "",
+   "quantity": "19.2g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Simply Salted",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500818",
+   "db": "food",
+   "labels": [],
+   "name": "Potato chips",
+   "owner": "",
+   "quantity": "100 gram"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491101844",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Proprietary Food\n\n"
+   ],
+   "name": "Lay's Potato Chips",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010501228",
+   "db": "food",
+   "labels": [],
+   "name": "Scoopitos Masala Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491503051",
+   "db": "food",
+   "labels": [],
+   "name": "West Indies' Hot 'n' Sweet Chilli flavor",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "balaji"
+   ],
+   "code": "8906010500870",
+   "db": "food",
+   "labels": [],
+   "name": "BALAJI CREAM ONION",
+   "owner": "",
+   "quantity": "32 gm"
+  },
+  {
+   "brands": [
+    "bingo"
+   ],
+   "code": "8901725118921",
+   "db": "food",
+   "labels": [],
+   "name": "tedha medha",
+   "owner": "",
+   "quantity": "75"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500047",
+   "db": "food",
+   "labels": [],
+   "name": "masala masti",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Lay's",
+    "PepsiCo"
+   ],
+   "code": "8901491101813",
+   "db": "food",
+   "labels": [],
+   "name": "Lays american cream onion",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491503020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lays India's Magic Masala",
+   "owner": "",
+   "quantity": "26.5g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491101837",
+   "db": "food",
+   "labels": [],
+   "name": "Lays Classics Salted 20rs",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Lay's",
+    "PepsiCo"
+   ],
+   "code": "8901491503037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "American Style Cream & Onion 10rs",
+   "owner": "",
+   "quantity": "24g"
+  },
+  {
+   "brands": [
+    "Gippi"
+   ],
+   "code": "8906010504625",
+   "db": "food",
+   "labels": [],
+   "name": "8906010504625",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Itc"
+   ],
+   "code": "8901725007102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "Bingo"
+   ],
+   "name": "Bingo",
+   "owner": "",
+   "quantity": "21g g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010502041",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Bhel Mix",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491100533",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Chatka",
+   "owner": "",
+   "quantity": "78.9"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500030",
+   "db": "food",
+   "labels": [],
+   "name": "Malasa Masti",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491503013",
+   "db": "food",
+   "labels": [],
+   "name": "Yellow Salted Lays",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo!"
+   ],
+   "code": "8901725013691",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bingo mad snack",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8901725007508",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bingo! Potato Chips Chilli Sprinkled",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491365703",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Puffcorn",
+   "owner": "",
+   "quantity": "31.2 g"
+  },
+  {
+   "brands": [
+    "Haldiram Snacks Pvt. Ltd"
+   ],
+   "code": "8904004409253",
+   "db": "food",
+   "labels": [],
+   "name": "Potato Lite",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010503529",
+   "db": "food",
+   "labels": [],
+   "name": "CHRUNCHEM Masala Masti",
+   "owner": "",
+   "quantity": "150"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491000789",
+   "db": "food",
+   "labels": [],
+   "name": "Lays India's magic masala",
+   "owner": "",
+   "quantity": "90 g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010503512",
+   "db": "food",
+   "labels": [],
+   "name": "Balaji wafers",
+   "owner": "",
+   "quantity": "135g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Wafers Crunchex",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010501242",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "wheelos masala flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010502492",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchem Peri Peri Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491502030",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Bin"
+   ],
+   "name": "Lay's American Style Cream & Onion Flavour",
+   "owner": "",
+   "quantity": "12.3g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491000772",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lays american onion 80gm",
+   "owner": "",
+   "quantity": "82 g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004402247",
+   "db": "food",
+   "labels": [],
+   "name": "Farali Chiwda",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Pringles"
+   ],
+   "code": "8886467122408",
+   "db": "food",
+   "labels": [
+    "Sour cream and onion flavour"
+   ],
+   "name": "Pringles Sour Cream & Onion Flavour Potato Crisps",
+   "owner": "",
+   "quantity": "107g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004400601",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Haldiram Lite Chiwda",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers",
+    "Balaji",
+    "Rumbles"
+   ],
+   "code": "8906010501952",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Balaji Wafers Rumbles Potato Chips Pudina Twist flavour",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491981552",
+   "db": "food",
+   "labels": [],
+   "name": "Lay’s Chile Limon 20rs",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "Lay's",
+    "Pepsico"
+   ],
+   "code": "8901491981538",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "rainforest-alliance",
+    "green-dot-india"
+   ],
+   "name": "Lay’s Chile Limon",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491365666",
+   "db": "food",
+   "labels": [],
+   "name": "Kurkure Puffcorn",
+   "owner": "",
+   "quantity": "16g"
+  },
+  {
+   "brands": [
+    "Yellow Diamond"
+   ],
+   "code": "8906004560262",
+   "db": "food",
+   "labels": [],
+   "name": "Chulbule Teekha Tadka Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001809",
+   "db": "food",
+   "labels": [],
+   "name": "Lay's Sizzlin Hot",
+   "owner": "",
+   "quantity": "52.9g"
+  },
+  {
+   "brands": [
+    "Pringles"
+   ],
+   "code": "8886467122439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pringles Desi Masala Tadka Flavour",
+   "owner": "",
+   "quantity": "107 g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500511",
+   "db": "food",
+   "labels": [],
+   "name": "Chataka Pataka",
+   "owner": "",
+   "quantity": "48g"
+  },
+  {
+   "brands": [
+    "Chheda's"
+   ],
+   "code": "8904071700031",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Banana Chips",
+   "owner": "",
+   "quantity": "170gm"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001854",
+   "db": "food",
+   "labels": [
+    "D"
+   ],
+   "name": "PEPSICO.",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500535",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Wafers Chaat Chaska",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090573047",
+   "db": "food",
+   "labels": [],
+   "name": "Chips American Style Cream & Onion",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004407617",
+   "db": "food",
+   "labels": [],
+   "name": "Taka-tak",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010501198",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchem Pizzy Masala",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Budhani Bros"
+   ],
+   "code": "8906010450021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Budhani Bros Potato Wafers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Uncle Chipps"
+   ],
+   "code": "8901491435109",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Potato chips (Spicy Treat flavour)20rs",
+   "owner": "",
+   "quantity": "52 g"
+  },
+  {
+   "brands": [
+    "Pringles"
+   ],
+   "code": "8886467122446",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors"
+   ],
+   "name": "Pringles - South African Style Periperi Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo",
+    "ITC Limited"
+   ],
+   "code": "8901725013684",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bingo! Mad Angles Achaari Masti",
+   "owner": "",
+   "quantity": "58 gm"
+  },
+  {
+   "brands": [
+    "Chheda's"
+   ],
+   "code": "8904071700024",
+   "db": "food",
+   "labels": [],
+   "name": "Salt-n-Pepper Banana Chips",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004402834",
+   "db": "food",
+   "labels": [],
+   "name": "Panchathanthra mix",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491503044",
+   "db": "food",
+   "labels": [],
+   "name": "Lays Spanish Tomato Tango",
+   "owner": "",
+   "quantity": "26.5g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004402421",
+   "db": "food",
+   "labels": [],
+   "name": "Halke Fulke Salted Potato Chips",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "Pringles",
+    "Kellanova"
+   ],
+   "code": "8886467122392",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PRINGLES ( ORIGINAL )",
+   "owner": "",
+   "quantity": "107g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491101820",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "lays",
+   "owner": "",
+   "quantity": "50gm 20rs"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010503543",
+   "db": "food",
+   "labels": [],
+   "name": "Balaji Crunchem Chaat Chaska",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pringles"
+   ],
+   "code": "8886467122415",
+   "db": "food",
+   "labels": [
+    "E 635/ins 635 /E 471/ ins 471"
+   ],
+   "name": "Pringles Pizza Flavour Potato Crisps",
+   "owner": "",
+   "quantity": "102g"
+  },
+  {
+   "brands": [
+    "20rs"
+   ],
+   "code": "8901491000192",
+   "db": "food",
+   "labels": [],
+   "name": "Doritod cheese flavor",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "chips"
+   ],
+   "code": "8901491003162",
+   "db": "food",
+   "labels": [],
+   "name": "Uncle Chipps Spicy Treat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491990219",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos",
+   "owner": "",
+   "quantity": "10rs"
+  },
+  {
+   "brands": [
+    "Cheetos"
+   ],
+   "code": "8901491003537",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheetos Masala Balls",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "American Style Cream and onion chips",
+   "owner": "",
+   "quantity": "73g"
+  },
+  {
+   "brands": [
+    "PepisCo India"
+   ],
+   "code": "8901491103282",
+   "db": "food",
+   "labels": [],
+   "name": "Cheetos",
+   "owner": "",
+   "quantity": "32 grams"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000159",
+   "db": "food",
+   "labels": [],
+   "name": "nissin",
+   "owner": "",
+   "quantity": "80"
+  },
+  {
+   "brands": [
+    "Piknik"
+   ],
+   "code": "8901565001728",
+   "db": "food",
+   "labels": [],
+   "name": "Piknik Classic Tomato Chilli (fried Indian snack)",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001069",
+   "db": "food",
+   "labels": [],
+   "name": "India’s Magic Masala 30",
+   "owner": "",
+   "quantity": "67g"
+  },
+  {
+   "brands": [
+    "Yellow Diamond"
+   ],
+   "code": "8906004561900",
+   "db": "food",
+   "labels": [],
+   "name": "Wheels Chatpata Masala Flavour",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Bingo",
+    "ITC"
+   ],
+   "code": "8901725007096",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Potato Chips Salted",
+   "owner": "",
+   "quantity": "21.4g"
+  },
+  {
+   "brands": [
+    "10"
+   ],
+   "code": "8901491363020",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Chatka",
+   "owner": "",
+   "quantity": "10rs"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001038",
+   "db": "food",
+   "labels": [],
+   "name": "Lays Spanish Tomato Tango",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Bikaji"
+   ],
+   "code": "8906005505040",
+   "db": "food",
+   "labels": [],
+   "name": "Soya sticks",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "Byond Snack"
+   ],
+   "code": "0793591862453",
+   "db": "food",
+   "labels": [],
+   "name": "Kerala Banana Chips",
+   "owner": "",
+   "quantity": "75gram"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491003124",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "West Indies' Hot 'n' Sweet Chilli",
+   "owner": "",
+   "quantity": "90 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001816",
+   "db": "food",
+   "labels": [],
+   "name": "West indies hot n sweet chilli lays",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725007447",
+   "db": "food",
+   "labels": [],
+   "name": "Original Style Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Euro"
+   ],
+   "code": "8904198800256",
+   "db": "food",
+   "labels": [],
+   "name": "Chips Classic Salted",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Beyond snack"
+   ],
+   "code": "0794712831693",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Banana chips",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8901491002912",
+   "db": "food",
+   "labels": [],
+   "name": "20 RICE, CORN & DAL WITH Kurkure Schezwan Ching's",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725118914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tedhe Medhe",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8901491103442",
+   "db": "food",
+   "labels": [],
+   "name": "Kurkure Naughty Tomato",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yum!"
+   ],
+   "code": "8906090572842",
+   "db": "food",
+   "labels": [],
+   "name": "Potato Stix",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001786",
+   "db": "food",
+   "labels": [],
+   "name": "Wafers Style Salt with Pepper",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090572118",
+   "db": "food",
+   "labels": [],
+   "name": "Karare",
+   "owner": "",
+   "quantity": "70 gm"
+  },
+  {
+   "brands": [
+    "RP - Sanjiv Goenka Group"
+   ],
+   "code": "8906090572200",
+   "db": "food",
+   "labels": [],
+   "name": "Too Yummy!",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090572187",
+   "db": "food",
+   "labels": [],
+   "name": "Multigrain chips dahi papdi chaat",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001120",
+   "db": "food",
+   "labels": [],
+   "name": "Lays american style cream and onion",
+   "owner": "",
+   "quantity": "190g"
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725013769",
+   "db": "food",
+   "labels": [],
+   "name": "Mad Angles Tomato Madness",
+   "owner": "",
+   "quantity": "66gm"
+  },
+  {
+   "brands": [
+    "ITC Limited"
+   ],
+   "code": "8901725013660",
+   "db": "food",
+   "labels": [],
+   "name": "bingo mad angles",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010503505",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aloo Sev",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004408911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yellow Banana Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "8908019319095",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yummy Tomato Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Garden"
+   ],
+   "code": "8902979009898",
+   "db": "food",
+   "labels": [],
+   "name": "Yellow Banana Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500610",
+   "db": "food",
+   "labels": [],
+   "name": "Chata Pataka Tomato",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491502047",
+   "db": "food",
+   "labels": [],
+   "name": "Spanish tomato tango",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Salted",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725013738",
+   "db": "food",
+   "labels": [],
+   "name": "Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121401",
+   "db": "food",
+   "labels": [],
+   "name": "Monaco",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491001113",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos Nacho Cheese 142g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491502054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lay's West Indies' Hot 'n' Sweet Chilli",
+   "owner": "",
+   "quantity": "11g(8.6g + 2.4g extra)"
+  },
+  {
+   "brands": [
+    "Too Yum"
+   ],
+   "code": "8906090572149",
+   "db": "food",
+   "labels": [],
+   "name": "Karare Noodle Masala",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491002486",
+   "db": "food",
+   "labels": [],
+   "name": "8901491002486",
+   "owner": "",
+   "quantity": "84g"
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090572972",
+   "db": "food",
+   "labels": [],
+   "name": "To yumm",
+   "owner": "",
+   "quantity": "44 g"
+  },
+  {
+   "brands": [
+    "Pringles"
+   ],
+   "code": "8886467124716",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors"
+   ],
+   "name": "Pringles original",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yellow Diamond"
+   ],
+   "code": "8906004563539",
+   "db": "food",
+   "labels": [],
+   "name": "Pipes - Salted Crunch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sweet Karam Coffee"
+   ],
+   "code": "8906169990157",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nendran Banana Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063220431",
+   "db": "food",
+   "labels": [],
+   "name": "Taka tak",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491000208",
+   "db": "food",
+   "labels": [],
+   "name": "Sweet chilli Doritos",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Pringles"
+   ],
+   "code": "8886467122866",
+   "db": "food",
+   "labels": [],
+   "name": "pringles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500573",
+   "db": "food",
+   "labels": [],
+   "name": "Farali Chevdo",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010503611",
+   "db": "food",
+   "labels": [],
+   "name": "CHRUNCHEX",
+   "owner": "",
+   "quantity": "135g"
+  },
+  {
+   "brands": [
+    "Bingo",
+    "Itc Limited"
+   ],
+   "code": "8901725013677",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bingo! Mad Angles Achaari Masti",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Spencer"
+   ],
+   "code": "8906090574396",
+   "db": "food",
+   "labels": [],
+   "name": "Bhoot Chips",
+   "owner": "",
+   "quantity": "90 gm"
+  },
+  {
+   "brands": [
+    "Bingo!"
+   ],
+   "code": "8901725013851",
+   "db": "food",
+   "labels": [],
+   "name": "Mad Angles Pizza...aaaah",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010504304",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchex",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chipsona"
+   ],
+   "code": "8904071707009",
+   "db": "food",
+   "labels": [],
+   "name": "Peri Peri Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "let's try"
+   ],
+   "code": "8906161390580",
+   "db": "food",
+   "labels": [],
+   "name": "Potato waffers",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Diamond"
+   ],
+   "code": "8906004565342",
+   "db": "food",
+   "labels": [],
+   "name": "Spicy Korean Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090571258",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multigrain Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Inc",
+    "PepsiCo"
+   ],
+   "code": "8901491502023",
+   "db": "food",
+   "labels": [],
+   "name": "Lay's - India's Magic Masala",
+   "owner": "",
+   "quantity": "11g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001052",
+   "db": "food",
+   "labels": [],
+   "name": "Lays salted Chips 30",
+   "owner": "",
+   "quantity": "73g"
+  },
+  {
+   "brands": [
+    "10 rs"
+   ],
+   "code": "8901491410106",
+   "db": "food",
+   "labels": [],
+   "name": "Uncle Chiprs",
+   "owner": "",
+   "quantity": "24gm"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063220424",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Takatak Chatpata Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532813",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Max Protein Snack",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doritos",
+    "PepsiCo"
+   ],
+   "code": "8901491990080",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos Nacho Cheese Flavours",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491502016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Salted Potato Chips",
+   "owner": "",
+   "quantity": "11g"
+  },
+  {
+   "brands": [
+    "parles's"
+   ],
+   "code": "8901719122316",
+   "db": "food",
+   "labels": [],
+   "name": "parles's potato piri piri chips",
+   "owner": "",
+   "quantity": "12 g"
+  },
+  {
+   "brands": [
+    "McCain"
+   ],
+   "code": "8906000610770",
+   "db": "food",
+   "labels": [],
+   "name": "French Fries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yellow diamond"
+   ],
+   "code": "8906004560682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Plain salted potato chips",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Crax"
+   ],
+   "code": "8908020463176",
+   "db": "food",
+   "labels": [],
+   "name": "Crax crunchy pipes",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Pringles"
+   ],
+   "code": "8886467122873",
+   "db": "food",
+   "labels": [],
+   "name": "pringls",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gopal"
+   ],
+   "code": "8906078722160",
+   "db": "food",
+   "labels": [],
+   "name": "Gopal Chips Tomato Munchies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chheda's"
+   ],
+   "code": "8904071704565",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato banana chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gopal"
+   ],
+   "code": "8906078722702",
+   "db": "food",
+   "labels": [],
+   "name": "Farali chivda",
+   "owner": "",
+   "quantity": "50"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491003872",
+   "db": "food",
+   "labels": [],
+   "name": "Lay's Korean Chilli Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725018665",
+   "db": "food",
+   "labels": [],
+   "name": "Bingo Hot & Spicy Korean Style",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090574389",
+   "db": "food",
+   "labels": [],
+   "name": "Bhoot Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491981521",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491982351",
+   "db": "food",
+   "labels": [],
+   "name": "Lays ONION 20rs",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491990097",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos Sweet Chilli",
+   "owner": "",
+   "quantity": "110g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001045",
+   "db": "food",
+   "labels": [],
+   "name": "Spanish Tomato Tango Flavour",
+   "owner": "",
+   "quantity": "73.7g"
+  },
+  {
+   "brands": [
+    "Beyond Snacks"
+   ],
+   "code": "0793591862460",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kerala Banana Chips",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Uncle Chipps"
+   ],
+   "code": "8901491003155",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Uncle Chipps Plain Salty",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mota's"
+   ],
+   "code": "8904072000048",
+   "db": "food",
+   "labels": [],
+   "name": "Mota's Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725000226",
+   "db": "food",
+   "labels": [],
+   "name": "Punjabi tadka",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chheda’s"
+   ],
+   "code": "8904071702196",
+   "db": "food",
+   "labels": [],
+   "name": "Banana chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725018764",
+   "db": "food",
+   "labels": [],
+   "name": "Hot & Spicy Korean Style",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Crax"
+   ],
+   "code": "8908020463008",
+   "db": "food",
+   "labels": [],
+   "name": "Cruls By Crax",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500313",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Wafers Ratlami Sev",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Bikaji"
+   ],
+   "code": "8906005506948",
+   "db": "food",
+   "labels": [],
+   "name": "bikaji Chips cream and onion",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532837",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Max protein (7 grain protein snack)",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Good to great"
+   ],
+   "code": "8906137330008",
+   "db": "food",
+   "labels": [],
+   "name": "Potato chips",
+   "owner": "",
+   "quantity": "11.5g"
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090573177",
+   "db": "food",
+   "labels": [],
+   "name": "Chips Kashmiri Chilli",
+   "owner": "",
+   "quantity": "79g"
+  },
+  {
+   "brands": [
+    "SUPERYOU"
+   ],
+   "code": "8908024977235",
+   "db": "food",
+   "labels": [],
+   "name": "Sour Cream & Onion Multigrain Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090576208",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sweet Karam Coffee"
+   ],
+   "code": "8906169990980",
+   "db": "food",
+   "labels": [],
+   "name": "Nendran Banana Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Conscious Food"
+   ],
+   "code": "8904039704767",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bajra Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8909081008030",
+   "db": "food",
+   "labels": [],
+   "name": "Butter & Garlic Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "6009510804782",
+   "db": "food",
+   "labels": [
+    "kosher",
+    "kosher-parve",
+    "union-of-orthodox-synagogues-of-south-africa",
+    "KEBS"
+   ],
+   "name": "Potato Chips Salted",
+   "owner": "",
+   "quantity": "36 g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063220226",
+   "db": "food",
+   "labels": [],
+   "name": "chips",
+   "owner": "",
+   "quantity": "14.95g"
+  },
+  {
+   "brands": [
+    "Uncle Chipps"
+   ],
+   "code": "8901491405003",
+   "db": "food",
+   "labels": [],
+   "name": "Plain Salted Potato Chipps",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491981682",
+   "db": "food",
+   "labels": [],
+   "name": "Lays Cream and Onion Patato Chips",
+   "owner": "",
+   "quantity": "45 gms"
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "8908001017237",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Nacho Crisps Sizzling Jalapeno",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491982870",
+   "db": "food",
+   "labels": [],
+   "name": "SHAREZ CrisP HERB & ONION FLAVOUR",
+   "owner": "",
+   "quantity": "22gm 10rs"
+  },
+  {
+   "brands": [
+    "Mille"
+   ],
+   "code": "8906131682219",
+   "db": "food",
+   "labels": [],
+   "name": "Jowar Puff chatpata treart",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004400212",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins",
+    "rich-in-vegetable-protein"
+   ],
+   "name": "Soya Chips",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491983259",
+   "db": "food",
+   "labels": [],
+   "name": "Wafer Style Sundried Chilli Flavour",
+   "owner": "",
+   "quantity": "26.5 g"
+  },
+  {
+   "brands": [
+    "Chedda's"
+   ],
+   "code": "8904071702189",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "potato chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8901491981699",
+   "db": "food",
+   "labels": [],
+   "name": "Lay's magic masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bikaji"
+   ],
+   "code": "8906005506979",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "potato chips",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Bikaji"
+   ],
+   "code": "8906005505224",
+   "db": "food",
+   "labels": [],
+   "name": "Chips Cream & onion",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725018689",
+   "db": "food",
+   "labels": [],
+   "name": "Bingo Hot and spicy",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Kettle Studio"
+   ],
+   "code": "8906066701030",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sharp Jalapeno and Cream Cheese",
+   "owner": "",
+   "quantity": "113 g"
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090572965",
+   "db": "food",
+   "labels": [],
+   "name": "Chips Kashmiri Mirchi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063220233",
+   "db": "food",
+   "labels": [],
+   "name": "Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "6009510806151",
+   "db": "food",
+   "labels": [],
+   "name": "classic salted chips",
+   "owner": "",
+   "quantity": "48 g"
+  },
+  {
+   "brands": [
+    "Uncle Chipps"
+   ],
+   "code": "8901491435000",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Potato Chips (Plain Salted flavour) 20rs",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Uncle Chipps",
+    "frito-lay"
+   ],
+   "code": "8901491400008",
+   "db": "food",
+   "labels": [],
+   "name": "Uncle Chipps",
+   "owner": "",
+   "quantity": "11 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491983198",
+   "db": "food",
+   "labels": [],
+   "name": "MAXX MACHO CHILLI FLAVOUR",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Modern Kitchens"
+   ],
+   "code": "8901576010122",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "no-artificial-flavors",
+    "iso-22000-2018"
+   ],
+   "name": "Potato Wafers Salted",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "the theather project"
+   ],
+   "code": "8908014658489",
+   "db": "food",
+   "labels": [],
+   "name": "kettle style cream and onion",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ATHAWALE"
+   ],
+   "code": "8906082650206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ATHAWALE CHEESE PEPPER BITES",
+   "owner": "",
+   "quantity": "200G"
+  },
+  {
+   "brands": [
+    "Brb"
+   ],
+   "code": "8906117090052",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Potato Popped Chips - Bhel",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zing"
+   ],
+   "code": "8906003926649",
+   "db": "food",
+   "labels": [],
+   "name": "Zing Munchy Masala POTATO CHIPS",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491003933",
+   "db": "food",
+   "labels": [],
+   "name": "Chips - Mediterranean Pizza Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GOPAL"
+   ],
+   "code": "8906078722122",
+   "db": "food",
+   "labels": [],
+   "name": "Chips",
+   "owner": "",
+   "quantity": "13 or 20g"
+  },
+  {
+   "brands": [
+    "Wicked Gud"
+   ],
+   "code": "8908017962118",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wicked Gud Tomato Thumka Popped Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Euro"
+   ],
+   "code": "8904198802342",
+   "db": "food",
+   "labels": [],
+   "name": "chips",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Swagath"
+   ],
+   "code": "24998796",
+   "db": "food",
+   "labels": [],
+   "name": "Classic salted chips",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Gopal Namkeen",
+    "Gopal Snacks",
+    "Gopal Wafers"
+   ],
+   "code": "8906078721026",
+   "db": "food",
+   "labels": [],
+   "name": "Chips Creamy Onion",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Kettle Studio"
+   ],
+   "code": "8906066700385",
+   "db": "food",
+   "labels": [],
+   "name": "Black Truffle With Salt",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Noice"
+   ],
+   "code": "00291238",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Salted Potato Wafers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "6001069206581",
+   "db": "food",
+   "labels": [],
+   "name": "Potato Chips Salt & Vinegar Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8901725001308",
+   "db": "food",
+   "labels": [],
+   "name": "Bingo Potato Chips Cream & Onion",
+   "owner": "",
+   "quantity": "52.0 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491002141",
+   "db": "food",
+   "labels": [],
+   "name": "Gourmet limed and cracked pepper chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "fssai"
+   ],
+   "code": "8904246910371",
+   "db": "food",
+   "labels": [],
+   "name": "Lays Spanish Tomato",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "3168930007432",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors",
+    "no-palm-oil",
+    "no-preservatives",
+    "green-dot"
+   ],
+   "name": "Chips barbecue",
+   "owner": "",
+   "quantity": "130 g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063220134",
+   "db": "food",
+   "labels": [],
+   "name": "pudina chips",
+   "owner": "",
+   "quantity": "33 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "0921381982870",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "3420301704808",
+   "db": "food",
+   "labels": [],
+   "name": "India's Magic Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "McCain"
+   ],
+   "code": "8906000610909",
+   "db": "food",
+   "labels": [],
+   "name": "Potato Cheese Shotz",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491102902",
+   "db": "food",
+   "labels": [],
+   "name": "Flirty Tomato Tango",
+   "owner": "",
+   "quantity": "29.5g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491983211",
+   "db": "food",
+   "labels": [],
+   "name": "lays",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491983143",
+   "db": "food",
+   "labels": [
+    "Potato chips"
+   ],
+   "name": "lays potato chips",
+   "owner": "",
+   "quantity": "28g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "06231512",
+   "db": "food",
+   "labels": [],
+   "name": "India's magic masala",
+   "owner": "",
+   "quantity": "20 g."
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491001755",
+   "db": "food",
+   "labels": [],
+   "name": "Wafer Style Tangy Treat Flavour",
+   "owner": "",
+   "quantity": "26.5 g"
+  },
+  {
+   "brands": [
+    "Lay's Gourmet"
+   ],
+   "code": "8901491002165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Potato Chips",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725194536",
+   "db": "food",
+   "labels": [],
+   "name": "Cream & Onion Potato Chips",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "first crop"
+   ],
+   "code": "8905507002606",
+   "db": "food",
+   "labels": [],
+   "name": "Salted potato chips 50g(37)",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Bikaji"
+   ],
+   "code": "8906005506962",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Potato Chips",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Gopal wafers"
+   ],
+   "code": "8906078721040",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon chilli",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010502591",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchem",
+   "owner": "",
+   "quantity": "72g"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8906019562510",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real Bites",
+   "owner": "",
+   "quantity": "16 g"
+  },
+  {
+   "brands": [
+    "bingo"
+   ],
+   "code": "4901521111458",
+   "db": "food",
+   "labels": [],
+   "name": "chips",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8909081002083",
+   "db": "food",
+   "labels": [],
+   "name": "Bingo Potato Chips Himalayan Pink Salt",
+   "owner": "",
+   "quantity": "42g"
+  },
+  {
+   "brands": [
+    "fritolay"
+   ],
+   "code": "8901491504324",
+   "db": "food",
+   "labels": [],
+   "name": "Lay's American Cream",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Pepsi co"
+   ],
+   "code": "8901491001731",
+   "db": "food",
+   "labels": [],
+   "name": "Lay's wafer style",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alan's"
+   ],
+   "code": "8904132948273",
+   "db": "food",
+   "labels": [],
+   "name": "POTATO CHIPS",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maxvita"
+   ],
+   "code": "8908003763057",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "potato chips",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Fun Flips"
+   ],
+   "code": "8906111540492",
+   "db": "food",
+   "labels": [],
+   "name": "Chips Mix Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507002590",
+   "db": "food",
+   "labels": [
+    "fssai Lic No.10019064001921"
+   ],
+   "name": "First crop    Cream onion potato chips 50g",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Lay's",
+    "Pepsico"
+   ],
+   "code": "8901491003322",
+   "db": "food",
+   "labels": [],
+   "name": "Wavy Cream and Onion",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Mota’s"
+   ],
+   "code": "8904072001823",
+   "db": "food",
+   "labels": [],
+   "name": "Peri Peri Style Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "0000437503044",
+   "db": "food",
+   "labels": [],
+   "name": "Lay's Spanish tomato tango",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji Foods"
+   ],
+   "code": "8906016462783",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sweet Karam Coffee"
+   ],
+   "code": "8906169992946",
+   "db": "food",
+   "labels": [],
+   "name": "Madras Curry Leaves Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo",
+    "ITC"
+   ],
+   "code": "8901725013714",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "bingo mad angles very peri peri",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491100267",
+   "db": "food",
+   "labels": [],
+   "name": "Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491100250",
+   "db": "food",
+   "labels": [],
+   "name": "American Style Cream & Onion",
+   "owner": "",
+   "quantity": "52.9g"
+  },
+  {
+   "brands": [
+    "Anand"
+   ],
+   "code": "8906069612272",
+   "db": "food",
+   "labels": [],
+   "name": "Jolliz Namkeen Harissa Chilli Potato Chips",
+   "owner": "",
+   "quantity": "135g"
+  },
+  {
+   "brands": [
+    "Anand"
+   ],
+   "code": "8906069612371",
+   "db": "food",
+   "labels": [],
+   "name": "Jolliz Namkeen Cream Onion Chips",
+   "owner": "",
+   "quantity": "135g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491100274",
+   "db": "food",
+   "labels": [],
+   "name": "Indian Magic Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Firstcrop"
+   ],
+   "code": "8905507002668",
+   "db": "food",
+   "labels": [],
+   "name": "Cream n onion potato chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "4904659748749",
+   "db": "food",
+   "labels": [],
+   "name": "Lay's Crispz Herb & Onion Potato Chips",
+   "owner": "",
+   "quantity": "28 g"
+  },
+  {
+   "brands": [
+    "Kettle Studio"
+   ],
+   "code": "8906066702037",
+   "db": "food",
+   "labels": [],
+   "name": "Potato chips - Tandoori chicken tikka flavoured",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491100342",
+   "db": "food",
+   "labels": [],
+   "name": "Potato Chips",
+   "owner": "",
+   "quantity": "52.9g"
+  },
+  {
+   "brands": [
+    "Kettle Studio"
+   ],
+   "code": "8906066702006",
+   "db": "food",
+   "labels": [],
+   "name": "Air Fried Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8162090574396",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bhoot Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo!"
+   ],
+   "code": "8909081007866",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Massacre",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Bingo",
+    "ITC"
+   ],
+   "code": "8901725117795",
+   "db": "food",
+   "labels": [],
+   "name": "Bingo! Cream & Onion Potato Chips",
+   "owner": "",
+   "quantity": "52 gm"
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8909081009921",
+   "db": "food",
+   "labels": [],
+   "name": "Onion rings",
+   "owner": "",
+   "quantity": "26g"
+  },
+  {
+   "brands": [
+    "Sweet Karam Coffee"
+   ],
+   "code": "8906169992953",
+   "db": "food",
+   "labels": [],
+   "name": "Mysore Masala Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sweet Karam Coffee"
+   ],
+   "code": "8906169992977",
+   "db": "food",
+   "labels": [],
+   "name": "Indian Masala Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sweet Karam Coffee"
+   ],
+   "code": "8906169995541",
+   "db": "food",
+   "labels": [],
+   "name": "Rock Salt Potato Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "VS MANI & CO"
+   ],
+   "code": "8908019517385",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Hot Chips Potato & Chilli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yellow Diamond"
+   ],
+   "code": "8906004563652",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chips",
+   "owner": "",
+   "quantity": "55g"
+  }
+ ]
+}

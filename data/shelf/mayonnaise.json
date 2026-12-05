@@ -1,0 +1,408 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:29:42+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8901030877131",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real Mayonnaise",
+   "owner": "",
+   "quantity": "85 g"
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8901030872693",
+   "db": "food",
+   "labels": [],
+   "name": "Real mayonnaise",
+   "owner": "",
+   "quantity": "800 g"
+  },
+  {
+   "brands": [
+    "Hellman's"
+   ],
+   "code": "8901030898105",
+   "db": "food",
+   "labels": [],
+   "name": "Hellman's Real Mayonnaise",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "8906002000494",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr Oetker Funfoods Veg Mayonnaise",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004430",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "no-trans-fat"
+   ],
+   "name": "Veg mayonnaise",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Veeba Favourites"
+   ],
+   "code": "8906069401746",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Eggless Mayonnaise Chef's Special",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Mrs. Food rite"
+   ],
+   "code": "8906029450081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Eggless Mayonnaise",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002007332",
+   "db": "food",
+   "labels": [],
+   "name": "Funfoods Veg Mayonnaise",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Wingreens Farms"
+   ],
+   "code": "8906064656783",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tandoori Mayo",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Funfoods"
+   ],
+   "code": "8906002008827",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Mayonnaise Tandoori Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069402767",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Veeba Veg Mayonnaise Tandori",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8909106000124",
+   "db": "food",
+   "labels": [],
+   "name": "Real Mayonnaise",
+   "owner": "",
+   "quantity": "8g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "19060028",
+   "db": "food",
+   "labels": [],
+   "name": "Egg Mayonnaise Classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004379",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Funfoods Veg Mayonnaise",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069402644",
+   "db": "food",
+   "labels": [],
+   "name": "Veeba eggless mayonnaise 250 g",
+   "owner": "",
+   "quantity": "3"
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8901030698316",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "375 g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002000883",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "myo",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069402705",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "VEEBA CLASSIC MAYONNAISE WITH EGG",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069401739",
+   "db": "food",
+   "labels": [],
+   "name": "Chef’s Special Veg Mayonnaise Eggless",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002000876",
+   "db": "food",
+   "labels": [],
+   "name": "Veg mayonnaise for burger",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069400015",
+   "db": "food",
+   "labels": [],
+   "name": "Veeba mayo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069400008",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Veeba Olive Oil Mayonnaise",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8901030833892",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mayonnaise",
+   "owner": "",
+   "quantity": "275g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081184",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mayonnaise Eggless",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Hidden Valley"
+   ],
+   "code": "6858824033612",
+   "db": "food",
+   "labels": [],
+   "name": "Ranch",
+   "owner": "",
+   "quantity": "1,1.18L"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "0890600200494",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Veg Mayonnaise",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "0890600200876",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Veg Mayonnaise For Burger",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Wingreens"
+   ],
+   "code": "8906064603312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wingreens Veg Mayo",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069407595",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tandoori Mayonnaise",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069407601",
+   "db": "food",
+   "labels": [],
+   "name": "Burger Mayonnaise",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "7906047000887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr oetker funfoods veg mayonnaise garlic",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

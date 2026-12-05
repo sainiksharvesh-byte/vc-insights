@@ -1,0 +1,658 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:10:15+00:00",
+ "packs": [
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080000227",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Sting Energy",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Hell"
+   ],
+   "code": "5999884034469",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "with-caffeine"
+   ],
+   "name": "Hell energy drink Cl 25 cl",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Red Bull"
+   ],
+   "code": "90162602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Bull Energy Drink",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Monster",
+    "Monster"
+   ],
+   "code": "4897036691427",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Monster Energy Drink 350ml",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080364022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mountain Dew",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Monster",
+    "Monster"
+   ],
+   "code": "4897036692455",
+   "db": "food",
+   "labels": [],
+   "name": "Monster Energy Ultra",
+   "owner": "",
+   "quantity": "350ml"
+  },
+  {
+   "brands": [
+    "Enerzal",
+    "FDC"
+   ],
+   "code": "8902346050560",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Enerzal Orange Flavour",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764048319",
+   "db": "food",
+   "labels": [
+    "not-advised-for-specific-people",
+    "not-advised-for-children-and-pregnant-women"
+   ],
+   "name": "Charged berry bolt",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Glucon-D"
+   ],
+   "code": "8901542016226",
+   "db": "food",
+   "labels": [],
+   "name": "Glucon-D Regular",
+   "owner": "",
+   "quantity": "125 g"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132976368",
+   "db": "food",
+   "labels": [],
+   "name": "campa energy drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "FDC"
+   ],
+   "code": "8902346050133",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Enerzal Orange Flavour",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Gatorade"
+   ],
+   "code": "8902080002375",
+   "db": "food",
+   "labels": [],
+   "name": "Gatorade Zero Sugar Blue Bolt Flavour",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "HELL"
+   ],
+   "code": "0992880034469",
+   "db": "food",
+   "labels": [],
+   "name": "HELL Energy Drink Classic",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080002337",
+   "db": "food",
+   "labels": [],
+   "name": "Gatorade orange flv",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cloud9"
+   ],
+   "code": "8906098120601",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cloud9 Classic Energy Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901542001703",
+   "db": "food",
+   "labels": [],
+   "name": "Glucon D 500g cbd",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "00001291",
+   "db": "food",
+   "labels": [],
+   "name": "Afresh",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Red Bull"
+   ],
+   "code": "90415470",
+   "db": "food",
+   "labels": [],
+   "name": "Red bull energy drink 350ml",
+   "owner": "",
+   "quantity": "3"
+  },
+  {
+   "brands": [
+    "Red Bull"
+   ],
+   "code": "90448249",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The Red Edition Energy Drink",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Enerzal"
+   ],
+   "code": "8902346050454",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Enerzal Zero Orange Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8903754313056",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Gluco+ Orange",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "O'cean"
+   ],
+   "code": "8908001658041",
+   "db": "food",
+   "labels": [],
+   "name": "Ocean Fruit drink Peach passion fruit flavour 500ml",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "Rio"
+   ],
+   "code": "8906026600458",
+   "db": "food",
+   "labels": [],
+   "name": "Boom Energy Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Enerzal"
+   ],
+   "code": "8902346050553",
+   "db": "food",
+   "labels": [],
+   "name": "Enerzal Zero Orange Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hurricane"
+   ],
+   "code": "8902246015942",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Energy Drink 250ml",
+   "owner": "",
+   "quantity": "3"
+  },
+  {
+   "brands": [
+    "RO RE"
+   ],
+   "code": "8939115680314",
+   "db": "food",
+   "labels": [],
+   "name": "RO RE Energy Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "300"
+   ],
+   "code": "8901542008931",
+   "db": "food",
+   "labels": [
+    "wine-women-awards-a-l-hotel-bristol-a-paris"
+   ],
+   "name": "Glucon-D",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Monster"
+   ],
+   "code": "5056784900093",
+   "db": "food",
+   "labels": [],
+   "name": "Orange Dreamsicle",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Himalaya Wellness Company"
+   ],
+   "code": "8901138008116",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors",
+    "no-artificial-preservatives",
+    "no-artificial-colours-and-preservatives",
+    "no-flavors"
+   ],
+   "name": "Himalaya Re-Hydrate Electrolyte Drink, Orange Flavor",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Johnson & Johnson"
+   ],
+   "code": "8901012350041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ORSL Plus Electrolyte Drink Orange",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207017056",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Glucose-D",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132981690",
+   "db": "food",
+   "labels": [],
+   "name": "Power Up",
+   "owner": "",
+   "quantity": "185 ml"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8909106024564",
+   "db": "food",
+   "labels": [],
+   "name": "HORLICKS",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Monster",
+    "Monster"
+   ],
+   "code": "5061013949910",
+   "db": "food",
+   "labels": [],
+   "name": "Energy Ultra Rosà",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "HUSTLE ENERGY"
+   ],
+   "code": "8908013140619",
+   "db": "food",
+   "labels": [],
+   "name": "Hustle Energy Drink",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Bindu"
+   ],
+   "code": "8908000589063",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sipon Mango Drink",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Gatorade"
+   ],
+   "code": "8902080534043",
+   "db": "food",
+   "labels": [],
+   "name": "Gatorade blue bolt flavour 500ml pet",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "AB InBev"
+   ],
+   "code": "8902246014273",
+   "db": "food",
+   "labels": [
+    "B-Vitamins",
+    "Natural Caffeine"
+   ],
+   "name": "Budweiser Beats",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017291542",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rev",
+   "owner": "",
+   "quantity": "160 ml"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258703466",
+   "db": "food",
+   "labels": [],
+   "name": "Raw Pressery Raw Power",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Enerzal"
+   ],
+   "code": "8902346050379",
+   "db": "food",
+   "labels": [
+    "organic",
+    "india-organic"
+   ],
+   "name": "Enerzal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pepsi",
+    "PepsiCo",
+    "Sting",
+    "Sting Energy",
+    "Suntory"
+   ],
+   "code": "8934588232114",
+   "db": "food",
+   "labels": [],
+   "name": "Sting Energy",
+   "owner": "",
+   "quantity": "320ml"
+  },
+  {
+   "brands": [
+    "Sting Energy"
+   ],
+   "code": "8902080495023",
+   "db": "food",
+   "labels": [],
+   "name": "Sting Energy Drink",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Monster"
+   ],
+   "code": "4897036695678",
+   "db": "food",
+   "labels": [],
+   "name": "Monster Energy Pipeline Punch",
+   "owner": "",
+   "quantity": "350ml"
+  },
+  {
+   "brands": [
+    "Fast&Up"
+   ],
+   "code": "8906097590788",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Energy Gel",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080100361",
+   "db": "food",
+   "labels": [],
+   "name": "Adrenaline rush",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "PepsiCo Inc"
+   ],
+   "code": "8902080100491",
+   "db": "food",
+   "labels": [],
+   "name": "Sting energy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080100415",
+   "db": "food",
+   "labels": [],
+   "name": "Adrenaline Rush Ultimate Performance Energy Drink",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Gatorade"
+   ],
+   "code": "0713789000757",
+   "db": "food",
+   "labels": [],
+   "name": "Blue",
+   "owner": "",
+   "quantity": "780 mL"
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Sting"
+   ],
+   "code": "8902080100637",
+   "db": "food",
+   "labels": [],
+   "name": "Sting Energy Classic Kick",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "0946590641530",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ENERDOZE power up",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Naturedge Beverages"
+   ],
+   "code": "8904132975187",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Ayurvedic Proprietary Medicine"
+   ],
+   "name": "Armour Energy (Ayurveda Powered)",
+   "owner": "",
+   "quantity": "185ml"
+  }
+ ]
+}

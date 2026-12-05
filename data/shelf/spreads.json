@@ -1,0 +1,6429 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:28:19+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Pasteurized Butter",
+   "owner": "",
+   "quantity": "100.0 g"
+  },
+  {
+   "brands": [
+    "kissan"
+   ],
+   "code": "8901030831690",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kissan mixed fruit jam",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010320",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Butter",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600924",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Myfitness Peanut Butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030922787",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207025365",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595863280",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Schezwan Chutney",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "Hindustan Unilever Limited",
+    "Kissan"
+   ],
+   "code": "8901030831706",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207005527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "Dabur"
+   ],
+   "name": "Honey Squeezy",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "ching's"
+   ],
+   "code": "8901595863013",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Schezwan Chutney",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600405",
+   "db": "food",
+   "labels": [],
+   "name": "Myfitness Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001023050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gowardhan pure cow ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600948",
+   "db": "food",
+   "labels": [],
+   "name": "MYFITNESS Chocolate Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207025372",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "ab-agriculture-biologique",
+    "No Sugar ADULTERATION"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030980053",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001023036",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pure Cow Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900070",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "vegan",
+    "100-natural",
+    "green-dot",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320015404",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter - Crunchy",
+   "owner": "",
+   "quantity": "924g"
+  },
+  {
+   "brands": [
+    "ALPINO"
+   ],
+   "code": "8906127550010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Natural Peanut Butter Crunch",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512144805",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "924"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010023",
+   "db": "food",
+   "labels": [],
+   "name": "Amul pasteurised butter",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Dr. Oetker FUNFOODS"
+   ],
+   "code": "8906002006243",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207005374",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030922770",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "11 g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071701372",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's spreads",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "veeba"
+   ],
+   "code": "8906069401210",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "925g"
+  },
+  {
+   "brands": [
+    "Meal Time"
+   ],
+   "code": "8906029450548",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Govind"
+   ],
+   "code": "8906027712235",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900063",
+   "db": "food",
+   "labels": [
+    "100-natural"
+   ],
+   "name": "Peanut Butter All Natural Creamy Unsweetened",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207026553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900162",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Peanut Butter",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmir Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088882583",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900056",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchy Peanut Butter (Unsweetened)",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262060011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese Spread",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069120",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey Active",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320015398",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter Creamy",
+   "owner": "",
+   "quantity": "924g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030944376",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hazelnut Choco Peanut spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030243",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul gee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "MyFitness"
+   ],
+   "code": "8904327600887",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "1.25kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey Sundarbans",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720343",
+   "db": "food",
+   "labels": [],
+   "name": "Lion honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "veeba"
+   ],
+   "code": "8906069401388",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "peanut butter",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "pintola"
+   ],
+   "code": "8908010900247",
+   "db": "food",
+   "labels": [],
+   "name": "peanut butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900216",
+   "db": "food",
+   "labels": [],
+   "name": "PEANUT BUTTER",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900971",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "High Protein Peanut Butter Dark Chocolate",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600351",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Peanut butter smooth",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010344",
+   "db": "food",
+   "labels": [],
+   "name": "Garlic & Herbs Buttery Spread",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "MyFitness"
+   ],
+   "code": "8904327600436",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter - Chocolate",
+   "owner": "",
+   "quantity": "227 g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600955",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MYFITNESS Peanut Butter - Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327601969",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Peanut Butter with added Whey",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512881205",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sundrop Peanut Butter Regular",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890053",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unsweetened Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700826",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "vegan",
+    "100-natural",
+    "green-dot-india",
+    "iso-22000-2018",
+    "No-hydrogenated-oil"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600399",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "gost",
+    "iso-9001",
+    "green-dot-india",
+    "iso-9001-2015"
+   ],
+   "name": "Myfitness Peanut butter",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069083",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Honey 1 Kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8903241230361",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SCHEZWAN CHUTNEY",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010207",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter School Pack",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900209",
+   "db": "food",
+   "labels": [],
+   "name": "Dark chocolate peanut butter creamy",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Pintos"
+   ],
+   "code": "8908010900223",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Dark Chocolate Creamy",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320075446",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512144706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Regular Creamy",
+   "owner": "",
+   "quantity": "924g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "dark chocolate peanut butter",
+   "owner": "",
+   "quantity": "325 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030700",
+   "db": "food",
+   "labels": [],
+   "name": "Amul pure ghee 1 ltr",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081313",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081344",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Peanut Butter",
+   "owner": "",
+   "quantity": "350 gm"
+  },
+  {
+   "brands": [
+    "HINDUSTAN UNILEVER LTD",
+    "Kissan"
+   ],
+   "code": "8901030959776",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kissan Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010360085",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "182 g (200 ml)"
+  },
+  {
+   "brands": [
+    "sundrop"
+   ],
+   "code": "8901512141804",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "peanut butter",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207045370",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900995",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "iso-22000-2018"
+   ],
+   "name": "Pintola High Protien Peanut Butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600382",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Myfitness Original Peanut Butter (Smooth)",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "mapro"
+   ],
+   "code": "8901044200284",
+   "db": "food",
+   "labels": [],
+   "name": "mapro mixed fruit jam",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700819",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248749527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zandu Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262140034",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Delicious Fat Spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alpino Peanut Butter Unsweetened",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8901220600686",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Sonai"
+   ],
+   "code": "8906056450320",
+   "db": "food",
+   "labels": [],
+   "name": "Danedar Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044600930",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rose Sharbat",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "My fitness"
+   ],
+   "code": "8904327601983",
+   "db": "food",
+   "labels": [],
+   "name": "My fitness peanut butter",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Nutella",
+    "FERRERO FRANCE COMMERCIALE"
+   ],
+   "code": "3017620425035",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-colorings",
+    "no-preservatives",
+    "no-hydrogenated-fats",
+    "triman"
+   ],
+   "name": "Nutella",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "kissan"
+   ],
+   "code": "8901030686726",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed fruit jam",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002008537",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109449239",
+   "db": "food",
+   "labels": [
+    "organic",
+    "india-organic"
+   ],
+   "name": "Patanjali Honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "My Fitness"
+   ],
+   "code": "8904327600450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1.25 Kg"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327601921",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy Dark Chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030151",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Ghee 1ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301813",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutralite"
+   ],
+   "code": "8901542002090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DoodhShakti Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600337",
+   "db": "food",
+   "labels": [],
+   "name": "CHOCOLATE PEANUT BUTTER",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890152",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Peanut Spread - Crunchy",
+   "owner": "",
+   "quantity": "325g"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8906047529547",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Disano  peanut butter",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030366",
+   "db": "food",
+   "labels": [],
+   "name": "AMUL PURE GHEE",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327601914",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "MYFITNESS Peanut Butter Smooth - Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8906009504131",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010436",
+   "db": "food",
+   "labels": [],
+   "name": "Amul White Unsalted Butter",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044210856",
+   "db": "food",
+   "labels": [],
+   "name": "Mix Fruit Jam",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Ruchira"
+   ],
+   "code": "8908025350006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Imli (Tamarind) Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320059668",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Raw Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512881106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Regular",
+   "owner": "",
+   "quantity": "462g"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "green-dot-india",
+    "no-artificial-flavourings-or-sweeteners"
+   ],
+   "name": "Himalaya honey",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512141705",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-trans-fat",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "Regular Peanui Butter",
+   "owner": "",
+   "quantity": "924 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030670",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "500 mL (452 g)"
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010360115",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "grb pure ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335600695",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069401111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Veeba  peanut butter",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002005284",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "iso-22000",
+    "no-trans-fat",
+    "fssc-iso-22000"
+   ],
+   "name": "Pizza topping sauce",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507002729",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8906047529523",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030564",
+   "db": "food",
+   "labels": [],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007034",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "YogaBar"
+   ],
+   "code": "8904335600671",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "pintola"
+   ],
+   "code": "8908010900384",
+   "db": "food",
+   "labels": [
+    "low-or-no-salt",
+    "vegetarian",
+    "100-natural",
+    "green-dot-india",
+    "no-added-salt",
+    "no-added-sugar",
+    "No Hydrogenated Oil",
+    "No Stabilizers"
+   ],
+   "name": "Pintola Peanut Butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030458",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550836",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Peanut Butter Crunch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mrs Foodrite"
+   ],
+   "code": "8906029452177",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mrs Foodrite Szechuan Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900964",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "8906002008544",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Funfoods Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030851070",
+   "db": "food",
+   "labels": [],
+   "name": "Kissan Jam",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900230",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Pintola peanut butter Dark Chocolate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Organic India"
+   ],
+   "code": "0801541512775",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069401104",
+   "db": "food",
+   "labels": [],
+   "name": "VEEBA CREAMY PEANUT BUTTER",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246910173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Priya ginger pickle",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009536477",
+   "db": "food",
+   "labels": [],
+   "name": "Max Protein Dark Choco Crunchy Spread Peanut Butter",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320059651",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "DiSano Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030663",
+   "db": "food",
+   "labels": [
+    "Butter"
+   ],
+   "name": "amul cow ghee",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8904011311044",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024482032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dodla Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044136262",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mapro Choco Spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nature's Nectar"
+   ],
+   "code": "8906022070347",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic honey",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030857973",
+   "db": "food",
+   "labels": [],
+   "name": "Kissan peanut butter",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600320",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "d lecta"
+   ],
+   "code": "8906010090906",
+   "db": "food",
+   "labels": [],
+   "name": "Dlacta cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8907316005281",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother's Recipe Tamarind date chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8909081001499",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jelimals",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044476160",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mapro Pink Guava Fruit Crush",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689100376",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mala's Mixberry Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DiSano Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207051166",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Kisaan"
+   ],
+   "code": "8901030535048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kissan Mix Fruit Jam",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010511",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Spread Creamy",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648094746",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother Dairy pure ghee 1 ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900179",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010504",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Peanut Spread",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "funfoods"
+   ],
+   "code": "8906002004454",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "925g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071701396",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Hershey's Spreads Cocoa with Almond",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Muscle Blaze"
+   ],
+   "code": "8906116954973",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069400527",
+   "db": "food",
+   "labels": [],
+   "name": "Veeba sandwich spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512144201",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Peanut Butter 100% Natural Creamy",
+   "owner": "",
+   "quantity": "924 g"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066207648",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Schezwan chilli garlic Chutney",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512935304",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900988",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "High Protein Peanut Butter (Organic Jaggery)",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922494",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906078260563",
+   "db": "food",
+   "labels": [],
+   "name": "butter bke",
+   "owner": "",
+   "quantity": "37g"
+  },
+  {
+   "brands": [
+    "aavin"
+   ],
+   "code": "8904011311051",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Agmark Ghee Special Grade",
+   "owner": "",
+   "quantity": "910 g"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069402699",
+   "db": "food",
+   "labels": [],
+   "name": "VEEBA SANDWICH SPREAD",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola peanut butter crunchy",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047879",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "agmark"
+   ],
+   "name": "Dabur Honey Squeezy",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327602003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MYFITNESS Junior Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300595",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Cup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725100339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Svasti pure cow ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Sun drop"
+   ],
+   "code": "8901512140708",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "462g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8907316007285",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dhaniya pudina",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "kissan"
+   ],
+   "code": "8901030930355",
+   "db": "food",
+   "labels": [],
+   "name": "kissan mango jam",
+   "owner": "",
+   "quantity": "188"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081320",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "850 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044951094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GULKAND",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Shivam"
+   ],
+   "code": "8908010405025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shivam Jelly Sweets",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Nilon's"
+   ],
+   "code": "8901560233117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nilon's Szechuan Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900148",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075453",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8904025401113",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mix Fruit Jam",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550089",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Natural peanut butter protein",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmir Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "White Vale"
+   ],
+   "code": "8106329418938",
+   "db": "food",
+   "labels": [],
+   "name": "Acacia Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Adsans"
+   ],
+   "code": "8908025349048",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207051173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr.Oetker FunFood"
+   ],
+   "code": "8906002001156",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter creamy",
+   "owner": "",
+   "quantity": "925 g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004447",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "FUNFOODS PEANUT BUTTER",
+   "owner": "",
+   "quantity": "925 g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890145",
+   "db": "food",
+   "labels": [],
+   "name": "date sweetened peanut butter",
+   "owner": "",
+   "quantity": "325g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207872624",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "650 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300656",
+   "db": "food",
+   "labels": [],
+   "name": "Cooking Butter Unsalted Pasteurised",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207035364",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Sifti"
+   ],
+   "code": "8906016781129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Ghee",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262060028",
+   "db": "food",
+   "labels": [],
+   "name": "Spicy Garlic Cheese Spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004133",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-trans-fat"
+   ],
+   "name": "Fun Foods Chocolate Spread Fudge",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "MB",
+    "Muscleblaze"
+   ],
+   "code": "8906067026996",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Peanut Butter",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021123266",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069403306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "VEEBA PEANUT BUTTER UNSWEETENED",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512140609",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006083",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Funfoods Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689702099",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mala's Strawberry Jam",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135091079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8904296902104",
+   "db": "food",
+   "labels": [],
+   "name": "Fabsta Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "420g"
+  },
+  {
+   "brands": [
+    "Soul Flavor (Modicare)"
+   ],
+   "code": "8904037212721",
+   "db": "food",
+   "labels": [],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020581029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "iD Peanut Chuntney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335601005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Crunchy Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047169",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Muscle Blaze"
+   ],
+   "code": "8906116955949",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Creamy Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Jindal Cocoa"
+   ],
+   "code": "8907771000029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hazelnut Chocolate Spread",
+   "owner": "",
+   "quantity": "320g"
+  },
+  {
+   "brands": [
+    "Grandma's"
+   ],
+   "code": "8902082806865",
+   "db": "food",
+   "labels": [],
+   "name": "Grandma's Peanut Butter",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300625",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milky Mist Cooking Butter - Unsalted",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024482056",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dodla Ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207039348",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur Cow Ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "4901960000016",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Pasteurised Butter",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Saaral"
+   ],
+   "code": "8908013108428",
+   "db": "food",
+   "labels": [],
+   "name": "Saaral Gulkand with Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "8906002006076",
+   "db": "food",
+   "labels": [],
+   "name": "Dr Oetker Funfoods Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Katdare"
+   ],
+   "code": "8906011851025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sesame Chutney",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320003128",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "peanut butter creamy",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Dabur",
+    "Hommade"
+   ],
+   "code": "06172282",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Schezwan classic chutney",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Lotus"
+   ],
+   "code": "9456045638400",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "vegan"
+   ],
+   "name": "Biscoff",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900568",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Peanut Butter Organic Jaggery Creamy",
+   "owner": "",
+   "quantity": "510 g"
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8904471310939",
+   "db": "food",
+   "labels": [],
+   "name": "Organic Wild Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutralite"
+   ],
+   "code": "8901548310403",
+   "db": "food",
+   "labels": [],
+   "name": "DoodhShakti",
+   "owner": "",
+   "quantity": "500gms"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207045660",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Agmark"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "650g"
+  },
+  {
+   "brands": [
+    "Insight Food Private Limited"
+   ],
+   "code": "8904320036683",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "DiSana",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296909240",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Blue Bird"
+   ],
+   "code": "8904042315011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Blue Bird Veg Jelly Crystals Strawberry",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296900414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Phondaghat Pharmacy"
+   ],
+   "code": "8906018100157",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8901220600372",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baidyanath Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nilon's"
+   ],
+   "code": "8901534955816",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nilon's Imlee Tamarind Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327600863",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": "2.5kg"
+  },
+  {
+   "brands": [
+    "Nitsun"
+   ],
+   "code": "8939122041122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Nitsun Vegan Paneer Tofu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baba Jadhav"
+   ],
+   "code": "8906148690788",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baba Jadhav Red Chilli Garlic Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221697693",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jambo"
+   ],
+   "code": "8001389702341",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jambo Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Belgian Waffle Co"
+   ],
+   "code": "8908019552034",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Belgian Waffle Co Dark Choco Spread",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "4901049749928",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Zandu pure honey",
+   "owner": "",
+   "quantity": "650g"
+  },
+  {
+   "brands": [
+    "Beast life"
+   ],
+   "code": "8906183982091",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter chocolate crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "3004136380620",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "haccp",
+    "GMP"
+   ],
+   "name": "Wild forest honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320018351",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DiSano Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Max Protein",
+    "RiteBite"
+   ],
+   "code": "8906009536460",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "RiteBite Max Protein  Jaggery Crunchy Spread Peanut Butter",
+   "owner": "",
+   "quantity": "340 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136650251",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Unsweetened Creamy Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550126",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900346",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "100-natural",
+    "green-dot"
+   ],
+   "name": "Almond Butter",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Cropel"
+   ],
+   "code": "8908018178013",
+   "db": "food",
+   "labels": [],
+   "name": "Regular peanut butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075460",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DiSano Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006721708",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "4901488010320",
+   "db": "food",
+   "labels": [],
+   "name": "Butter",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "VIStevia"
+   ],
+   "code": "8906672744810",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Kala Jamun Jam",
+   "owner": "",
+   "quantity": "220g"
+  },
+  {
+   "brands": [
+    "Barosi"
+   ],
+   "code": "8908017853003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Barosi A2 Desi Cow Ghee",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262152938",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Spread Hazelnut",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Fabsta",
+    "Tata"
+   ],
+   "code": "8904296902135",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ferrero",
+    "Nutella"
+   ],
+   "code": "8000500225615",
+   "db": "food",
+   "labels": [
+    "no-colorings",
+    "no-preservatives",
+    "do-not-freeze"
+   ],
+   "name": "Nutella Ferrero",
+   "owner": "",
+   "quantity": "290 g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422702233",
+   "db": "food",
+   "labels": [
+    "new"
+   ],
+   "name": "cow ghee",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Nutella"
+   ],
+   "code": "5020411121182",
+   "db": "food",
+   "labels": [],
+   "name": "Nutella & Go!",
+   "owner": "",
+   "quantity": "48 g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002001163",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter (beurre de cacahouète)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "4901034831706",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262140065",
+   "db": "food",
+   "labels": [
+    "low-or-no-fat",
+    "low-fat",
+    "Low cholesterol"
+   ],
+   "name": "Lite Bread Spread",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "DRUM Foods"
+   ],
+   "code": "8906059639494",
+   "db": "food",
+   "labels": [],
+   "name": "epigamia spreads",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922050",
+   "db": "food",
+   "labels": [],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058895766",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "maggi Pichkoo tomato ketchup",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135090713",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Paras"
+   ],
+   "code": "8906001727026",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "4906600007455",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124100115",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ananda Pure Ghee",
+   "owner": "",
+   "quantity": "900 ml"
+  },
+  {
+   "brands": [
+    "MuscleBlaze"
+   ],
+   "code": "8906116950814",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MuscleBlaze Protein Peanut Butter Creamy Dark Chocolate",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Wingreens Farms"
+   ],
+   "code": "8906064651474",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheesy Sauce",
+   "owner": "",
+   "quantity": "180 g"
+  },
+  {
+   "brands": [
+    "Snac tac"
+   ],
+   "code": "8904132913264",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "Snac tac Mango Jam",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "FitFeast"
+   ],
+   "code": "0731788468095",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter Cookie Fudge",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006410",
+   "db": "food",
+   "labels": [],
+   "name": "fun food peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036672292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pasteurised Table Butter Unsalted",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016414058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550065",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288626070",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720336",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648091325",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother Dairy Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023641010",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109490545",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali COW'S GHEE",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422701434",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zydus Wellness"
+   ],
+   "code": "8901548100370",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021920933",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "apis Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Philadelphia Original"
+   ],
+   "code": "7622210624918",
+   "db": "food",
+   "labels": [
+    "made-in-germany"
+   ],
+   "name": "Cheese Spread",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "16121816",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262060080",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030601",
+   "db": "food",
+   "labels": [],
+   "name": "Amul cow ghee",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "nandini"
+   ],
+   "code": "8906036670830",
+   "db": "food",
+   "labels": [],
+   "name": "butter",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Aabad"
+   ],
+   "code": "8904342400134",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "food circle"
+   ],
+   "code": "8908884700202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey gulkand",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Udhaya Krishna"
+   ],
+   "code": "8908000655140",
+   "db": "food",
+   "labels": [],
+   "name": "Agmark Ghee",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Godrej"
+   ],
+   "code": "5909449414056",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "1 lit"
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469261",
+   "db": "food",
+   "labels": [],
+   "name": "Lemon Infused Honey",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030926549",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hazelnut Choco Peanut Spread",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "ulker"
+   ],
+   "code": "8690504005179",
+   "db": "food",
+   "labels": [
+    "ulker"
+   ],
+   "name": "Coco cream chocolate spread",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Rainbow Hearts"
+   ],
+   "code": "8904329100835",
+   "db": "food",
+   "labels": [],
+   "name": "Rainbow Hearts",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Paras"
+   ],
+   "code": "8906001727149",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi ghee",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Sudarshan"
+   ],
+   "code": "8908010012452",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sudarshan Agmark Cow Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpenliebe"
+   ],
+   "code": "8901393019889",
+   "db": "food",
+   "labels": [],
+   "name": "Alpenliebe Juzt Jelly Cars & Planes",
+   "owner": "",
+   "quantity": "71.5g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "4906600400836",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Funfoods Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030926457",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Orange marmalade",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725111625",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad svasti",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Vediko Origins"
+   ],
+   "code": "8908011996379",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vediko Origins Gulkand",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fresho"
+   ],
+   "code": "8904256728256",
+   "db": "food",
+   "labels": [],
+   "name": "Pure Cow Ghee",
+   "owner": "",
+   "quantity": "200 ml (182 g)"
+  },
+  {
+   "brands": [
+    "GOODY"
+   ],
+   "code": "6281014110013",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063410312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The Laughing Cow",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136650275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Pintola peanut butter unsweetened",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "the whole truth"
+   ],
+   "code": "8047143890152",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "dark chocolate peanut butter",
+   "owner": "",
+   "quantity": "325g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109445309",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali Pineapple Jam",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Udhaya Krishna"
+   ],
+   "code": "8908000655201",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Udhaya Krishna Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DevBhumi"
+   ],
+   "code": "8908001137102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DevBhumi Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "DiSano Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670885",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "AGMARK"
+   ],
+   "name": "Pure Ghee",
+   "owner": "",
+   "quantity": "1 l (905 g)"
+  },
+  {
+   "brands": [
+    "Bonphool"
+   ],
+   "code": "8908018095006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bonphool Natural Mangrove Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Madhusudan"
+   ],
+   "code": "8906017815076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Madhusudan Desi Ghee jar",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "milma"
+   ],
+   "code": "8906029780218",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "milma ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Vastu"
+   ],
+   "code": "8908010819044",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vastu Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TS Girijan"
+   ],
+   "code": "8908011844014",
+   "db": "food",
+   "labels": [],
+   "name": "TS Girijan Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922760",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Roleks"
+   ],
+   "code": "6909047537316",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter Chikki",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021128414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aachi Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Honey and Spice"
+   ],
+   "code": "8906112121034",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey and Spice Himalayan Wild Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coorg"
+   ],
+   "code": "2000000064216",
+   "db": "food",
+   "labels": [],
+   "name": "Coorg Bee Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Roger Vidal"
+   ],
+   "code": "3265490008012",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Le Père Eugène"
+   ],
+   "code": "3394610000404",
+   "db": "food",
+   "labels": [],
+   "name": "Rillettes de saumon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ferrero"
+   ],
+   "code": "80177173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Nutella",
+   "owner": "",
+   "quantity": "15.0 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719106538",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hide & Seek Cashew Butter",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Minute Maid",
+    "The Coca-Cola Company"
+   ],
+   "code": "8901764239809",
+   "db": "food",
+   "labels": [],
+   "name": "PROTEIN TOTAL FAT pany",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "RELIANCE"
+   ],
+   "code": "8904132907829",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "HEALTHY LIFE PURE GRADE HONEY",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Bb royal"
+   ],
+   "code": "8904256700320",
+   "db": "food",
+   "labels": [],
+   "name": "Bb royal Honey",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "United Foods"
+   ],
+   "code": "8908004415054",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchy Nutty Peanut Butter",
+   "owner": "",
+   "quantity": "12 oz"
+  },
+  {
+   "brands": [
+    "Marco"
+   ],
+   "code": "8908004415177",
+   "db": "food",
+   "labels": [
+    "no-trans-fat",
+    "no-cholesterol"
+   ],
+   "name": "MARCO CRUNCHY PEANUT BUTTER",
+   "owner": "",
+   "quantity": "410 g"
+  },
+  {
+   "brands": [
+    "Natco"
+   ],
+   "code": "5013531997416",
+   "db": "food",
+   "labels": [],
+   "name": "Tamarind & Date Sauce",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "Buongiorno Natura",
+    "Menz & Gasser"
+   ],
+   "code": "8008660163648",
+   "db": "food",
+   "labels": [],
+   "name": "Frutti di Bosco Confettura extra 50%",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233030395",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spready",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lune decMiel"
+   ],
+   "code": "3088545004445",
+   "db": "food",
+   "labels": [
+    "made-in-france"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Picon"
+   ],
+   "code": "3073781051872",
+   "db": "food",
+   "labels": [],
+   "name": "Queso",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021924344",
+   "db": "food",
+   "labels": [],
+   "name": "Fruitilicious Fruit Blast Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "N2H"
+   ],
+   "code": "8904226700077",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "N2H GULKAND",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Bonne Mamas"
+   ],
+   "code": "3045320524147",
+   "db": "food",
+   "labels": [],
+   "name": "Raspberry Preserve",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Trader Joe's"
+   ],
+   "code": "00630399",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Organic Spicy Avocado Hummus",
+   "owner": "",
+   "quantity": "8 oz"
+  },
+  {
+   "brands": [
+    "Muscleblaze",
+    "bgreen"
+   ],
+   "code": "8906116953297",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Muscleblaze bgreen Peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutella"
+   ],
+   "code": "0077855496555",
+   "db": "food",
+   "labels": [],
+   "name": "nutella",
+   "owner": "",
+   "quantity": "825 g"
+  },
+  {
+   "brands": [
+    "Real Health"
+   ],
+   "code": "8901207045318",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Nilgiris"
+   ],
+   "code": "8901018028531",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "tidy-man"
+   ],
+   "name": "Pasteurised Unsalted Cooking Butter",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Honeyman"
+   ],
+   "code": "8906070210030",
+   "db": "food",
+   "labels": [],
+   "name": "Ginger with honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512144904",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter 100% Natural Crunchy",
+   "owner": "",
+   "quantity": "924 g"
+  },
+  {
+   "brands": [
+    "Organic peanut butter Creamy"
+   ],
+   "code": "8904083525585",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "24 Mantra Organic",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648031147",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother Dairy cow ghee 1 ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023649566",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thirumala cow ghee",
+   "owner": "",
+   "quantity": "1000ml, 910g"
+  },
+  {
+   "brands": [
+    "Ashtavinayak"
+   ],
+   "code": "8908022080098",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Milky mist"
+   ],
+   "code": "8904083310037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garlic Cheese Spread",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8908018014007",
+   "db": "food",
+   "labels": [],
+   "name": "Certified Organic Wild Honey",
+   "owner": "",
+   "quantity": "530g"
+  },
+  {
+   "brands": [
+    "Nutty"
+   ],
+   "code": "8906113441964",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutty Beurre De Cacahuete",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Modern Dairy"
+   ],
+   "code": "8904106400455",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906081500465",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khrishika"
+   ],
+   "code": "8908012531609",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Coconut Chutney Instant Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047473",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512916600",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sundrop Cocoa Nut Almond Chocolatey Spread",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Hommade"
+   ],
+   "code": "8901207035500",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DaburHommade green chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "0903009006236",
+   "db": "food",
+   "labels": [],
+   "name": "Funfoods Peanut Butter Creamy",
+   "owner": "",
+   "quantity": "375gm"
+  },
+  {
+   "brands": [
+    "GXN"
+   ],
+   "code": "8906091148480",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GXN Peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Upsnac"
+   ],
+   "code": "8904355911917",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Upsnac Sweet Cinnoman Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335600732",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550140",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900087",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola organic peanut butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "MaraNatha"
+   ],
+   "code": "8904394734836",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Creamy Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Healthkart",
+    "Nouriza"
+   ],
+   "code": "8906067028846",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Healthkart Nouriza Dark chocolate peanut butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "The Butternut Co"
+   ],
+   "code": "8906117403623",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Creamy Unsweetened",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fric Bergen"
+   ],
+   "code": "8906050581143",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DAIRY KRISHNA"
+   ],
+   "code": "8900220231000575",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DAIRY KRISHNA PURE DESI GHEE",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Happy"
+   ],
+   "code": "8908003392219",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826301512",
+   "db": "food",
+   "labels": [],
+   "name": "Verka Cow Milk Fat Ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Godrej Jersey"
+   ],
+   "code": "8906016410753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Godrej Jersey Ghee",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Kitchens Of India"
+   ],
+   "code": "8901725118341",
+   "db": "food",
+   "labels": [],
+   "name": "Kitchens Of India Strawberry & Mint Fruit & Spice Conserve",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262031059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul ghee",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "BeeYogi"
+   ],
+   "code": "8906091723199",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BeeYogi Honey",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "JEEVAN"
+   ],
+   "code": "8452213222083",
+   "db": "food",
+   "labels": [
+    "100-natural"
+   ],
+   "name": "ALMOND OIL",
+   "owner": "",
+   "quantity": "50ml"
+  },
+  {
+   "brands": [
+    "Hatsun"
+   ],
+   "code": "8904057395534",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hatsun butter",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Akshayakalpa"
+   ],
+   "code": "8908003249049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "195ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023337",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Cow ghee",
+   "owner": "",
+   "quantity": "5ltr"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023320",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Pure ghee",
+   "owner": "",
+   "quantity": "5ltr"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023139",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Cow ghee",
+   "owner": "",
+   "quantity": "1ltr"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023146",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Cow ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023115",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Pure ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023108",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Pure ghee",
+   "owner": "",
+   "quantity": "1ltr"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "0400008023153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Cow ghee",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Pure ghee",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Indi"
+   ],
+   "code": "8906108530789",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indi green chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chutnefy"
+   ],
+   "code": "8906162360629",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Home Style Coconut Chutney",
+   "owner": "",
+   "quantity": "75G"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512916501",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sundrop cocoa nut almond",
+   "owner": "",
+   "quantity": "160g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890121",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "SimplifyFoods"
+   ],
+   "code": "8906162361220",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-colors",
+    "no-artificial-preservatives",
+    "vegan",
+    "no-additives",
+    "no-artificial-colours-and-preservatives"
+   ],
+   "name": "Chickpea & Pumpkin Hummus",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030539916",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "apricot in wonderland",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422707252",
+   "db": "food",
+   "labels": [],
+   "name": "honey",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Date Sweetened Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Butters & More"
+   ],
+   "code": "0724500997539",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Pecan Nut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Id"
+   ],
+   "code": "8906020580169",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Coriander Chutney",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Fidelo"
+   ],
+   "code": "8908020493395",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Low Fat Cheezy Spread Peri Peri",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469155",
+   "db": "food",
+   "labels": [],
+   "name": "Cinnamon Infused Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469162",
+   "db": "food",
+   "labels": [],
+   "name": "Honey Twigs Vanilla Infused Honey",
+   "owner": "",
+   "quantity": "240 g"
+  },
+  {
+   "brands": [
+    "Two Brothers Organic Farms"
+   ],
+   "code": "8906153880310",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Gulkand",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010360054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GHEE",
+   "owner": "",
+   "quantity": "45.5g"
+  },
+  {
+   "brands": [
+    "Myfitness"
+   ],
+   "code": "8904327600917",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Unsweetened Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "1.25kg"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044250197",
+   "db": "food",
+   "labels": [],
+   "name": "Mapro Mix Fruit Jam",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075484",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Creamy Peanut Butter Chocolate",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Mazaana"
+   ],
+   "code": "8901044136286",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "choco spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "My Fitness"
+   ],
+   "code": "8904327600443",
+   "db": "food",
+   "labels": [],
+   "name": "Original Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Two Brothers"
+   ],
+   "code": "8906153882734",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multifloral Forest Honey",
+   "owner": "",
+   "quantity": "360g"
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689010033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pineapple Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pravin",
+    "Suhana"
+   ],
+   "code": "8903241230286",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GREEN CHUTNEY",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8903245430224",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DATE TAMARIND CHUTNEY",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Satyavijay"
+   ],
+   "code": "8908003823041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toofani Garlic Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Satyavijay"
+   ],
+   "code": "8908003823089",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tamarind-Dates Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "4901030464335",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512949707",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Jaggery - Creamy",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512949905",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter High Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020580190",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Tomato Chutney",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Brawny Bear"
+   ],
+   "code": "8908020047017",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Myfitness Zero"
+   ],
+   "code": "8904327602348",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy Unsweetened",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "RKG"
+   ],
+   "code": "8901745100012",
+   "db": "food",
+   "labels": [
+    "Classic Ghee"
+   ],
+   "name": "RKG Pure Cow Ghee",
+   "owner": "",
+   "quantity": "1 Litre"
+  },
+  {
+   "brands": [
+    "qpis"
+   ],
+   "code": "8906135093141",
+   "db": "food",
+   "labels": [],
+   "name": "Honey From The Honey Specialist Squeezy",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Satyavijay"
+   ],
+   "code": "8908003823058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Satyavijay Coconut Chutney",
+   "owner": "",
+   "quantity": "90 g"
+  },
+  {
+   "brands": [
+    "Satyavijay"
+   ],
+   "code": "8908003823065",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Satyavijay Green Sandwich Chutney",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "8906136782396",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wild Forest Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135091109",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648092636",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother dairy cheese spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "beecraft"
+   ],
+   "code": "8906107380163",
+   "db": "food",
+   "labels": [],
+   "name": "stingless honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088894128",
+   "db": "food",
+   "labels": [],
+   "name": "Forest Honey",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "0360869060011",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Cheese Spread Yummy Plain",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Nectaflor"
+   ],
+   "code": "7610184004928",
+   "db": "food",
+   "labels": [],
+   "name": "Acacia Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006721555",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "haccp",
+    "iso-22000-2018"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262275804",
+   "db": "food",
+   "labels": [],
+   "name": "Honey Suva Dill Flower",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248749664",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Open Secret"
+   ],
+   "code": "8906166360892",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Unsweetened",
+   "owner": "",
+   "quantity": "950 g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8909106069091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kissan Chatpati Hari Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8909106068940",
+   "db": "food",
+   "labels": [],
+   "name": "Teekhi Lehsun Mirch Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137051910",
+   "db": "food",
+   "labels": [],
+   "name": "Milma pasteurized unsalted butter",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551567",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288626322",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Strawberry Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Marks"
+   ],
+   "code": "8906031490860",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Furit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8909106068926",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli Peanut Thecha Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8908018014885",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "530g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wayanad Premium"
+   ],
+   "code": "0006925644011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "4901034851070",
+   "db": "food",
+   "labels": [],
+   "name": "fruit jam",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207042935",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "1.3 kg"
+  },
+  {
+   "brands": [
+    "Happy"
+   ],
+   "code": "8906136840171",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "My Fitness"
+   ],
+   "code": "8904327600818",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "K-Pra Foods"
+   ],
+   "code": "0944401130303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "garlic chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bedekar"
+   ],
+   "code": "0694642604247",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bedekar Singh Groundnut chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "bigbasket"
+   ],
+   "code": "8904256714174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Kashmir Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Jindal"
+   ],
+   "code": "9777106000029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jindal Cocoa Hazelnut Chocolate Spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khrishika Masala"
+   ],
+   "code": "8908012531623",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Krishika Groundnut Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khrishika Masala"
+   ],
+   "code": "8908012531654",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Khrishika Coconut Tomato Chutney Instant Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khrishika Masala"
+   ],
+   "code": "8908018972024",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Khrishika Imli Chutney Instant Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906125310210",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648093329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Himgiri"
+   ],
+   "code": "8908000476028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Urban Platter"
+   ],
+   "code": "0701098209275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hazlenut Butter Unblanched",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670809",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nandini Pasteurised Table Butter Salted 100g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "6909046672292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nandini Pasteurised Table Butter Unsalted",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030980107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hazelnut Choco Peanut Spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutralite Active"
+   ],
+   "code": "8901548101148",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Creamy Natural Peanut Butter",
+   "owner": "",
+   "quantity": "340 Gram"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088081290",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8909106069114",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli Peanut Thecha Chutney",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "SURABHI",
+    "Surabhi"
+   ],
+   "code": "8906006784079",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Éléphant"
+   ],
+   "code": "8908019118889",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Forest Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eatopia"
+   ],
+   "code": "8906134790126",
+   "db": "food",
+   "labels": [],
+   "name": "Honey jam Mulberry",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069113",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906193830634",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Double Choco",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512145000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Peanut Butter Zero",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "100-natural",
+    "green-dot"
+   ],
+   "name": "Almond Butter",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "AkshayaKalpa"
+   ],
+   "code": "8908003249131",
+   "db": "food",
+   "labels": [],
+   "name": "Organic Butter Unsalted",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Swad"
+   ],
+   "code": "8904304500308",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eatopia"
+   ],
+   "code": "8906134790102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "farmer's harvest honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Top's"
+   ],
+   "code": "8904288626339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Strawberry Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249681",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Cooking Butter Unsalted",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689702082",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jamun Jam",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "ITC"
+   ],
+   "code": "8909081011269",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato Chutney",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207056673",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PÛRE BERRY'S"
+   ],
+   "code": "8906016390086",
+   "db": "food",
+   "labels": [],
+   "name": "Three Berries Jam",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320092214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136650527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Butter Classic Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GladFul"
+   ],
+   "code": "0765464021953",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hazelnut Almond Spread with Cocoa",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "WeMe",
+    "emami"
+   ],
+   "code": "8909428301008",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Hazelnut Spread",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

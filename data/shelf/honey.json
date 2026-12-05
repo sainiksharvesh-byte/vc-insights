@@ -1,0 +1,1111 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:23:05+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207025365",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207005527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "Dabur"
+   ],
+   "name": "Honey Squeezy",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207025372",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "ab-agriculture-biologique",
+    "No Sugar ADULTERATION"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207005374",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207026553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmir Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088882583",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069120",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey Active",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey Sundarbans",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720343",
+   "db": "food",
+   "labels": [],
+   "name": "Lion honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700826",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069083",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Honey 1 Kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207045370",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700819",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248749527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zandu Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8901220600686",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109449239",
+   "db": "food",
+   "labels": [
+    "organic",
+    "india-organic"
+   ],
+   "name": "Patanjali Honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "green-dot-india",
+    "no-artificial-flavourings-or-sweeteners"
+   ],
+   "name": "Himalaya honey",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007034",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Organic India"
+   ],
+   "code": "0801541512775",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Nature's Nectar"
+   ],
+   "code": "8906022070347",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic honey",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DiSano Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207051166",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922494",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047879",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "agmark"
+   ],
+   "name": "Dabur Honey Squeezy",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmir Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "White Vale"
+   ],
+   "code": "8106329418938",
+   "db": "food",
+   "labels": [],
+   "name": "Acacia Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Adsans"
+   ],
+   "code": "8908025349048",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207051173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207872624",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "650 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207035364",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135091079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047169",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8904471310939",
+   "db": "food",
+   "labels": [],
+   "name": "Organic Wild Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207045660",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Agmark"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "650g"
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296909240",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296900414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Phondaghat Pharmacy"
+   ],
+   "code": "8906018100157",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8901220600372",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baidyanath Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "4901049749928",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Zandu pure honey",
+   "owner": "",
+   "quantity": "650g"
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "3004136380620",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "haccp",
+    "GMP"
+   ],
+   "name": "Wild forest honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922050",
+   "db": "food",
+   "labels": [],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135090713",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720336",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021920933",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "apis Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "16121816",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "food circle"
+   ],
+   "code": "8908884700202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey gulkand",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469261",
+   "db": "food",
+   "labels": [],
+   "name": "Lemon Infused Honey",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "DevBhumi"
+   ],
+   "code": "8908001137102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DevBhumi Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "DiSano Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Bonphool"
+   ],
+   "code": "8908018095006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bonphool Natural Mangrove Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TS Girijan"
+   ],
+   "code": "8908011844014",
+   "db": "food",
+   "labels": [],
+   "name": "TS Girijan Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922760",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Honey and Spice"
+   ],
+   "code": "8906112121034",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey and Spice Himalayan Wild Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coorg"
+   ],
+   "code": "2000000064216",
+   "db": "food",
+   "labels": [],
+   "name": "Coorg Bee Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "RELIANCE"
+   ],
+   "code": "8904132907829",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "HEALTHY LIFE PURE GRADE HONEY",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Bb royal"
+   ],
+   "code": "8904256700320",
+   "db": "food",
+   "labels": [],
+   "name": "Bb royal Honey",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Lune decMiel"
+   ],
+   "code": "3088545004445",
+   "db": "food",
+   "labels": [
+    "made-in-france"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Honeyman"
+   ],
+   "code": "8906070210030",
+   "db": "food",
+   "labels": [],
+   "name": "Ginger with honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8908018014007",
+   "db": "food",
+   "labels": [],
+   "name": "Certified Organic Wild Honey",
+   "owner": "",
+   "quantity": "530g"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906081500465",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047473",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "BeeYogi"
+   ],
+   "code": "8906091723199",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BeeYogi Honey",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422707252",
+   "db": "food",
+   "labels": [],
+   "name": "honey",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469155",
+   "db": "food",
+   "labels": [],
+   "name": "Cinnamon Infused Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469162",
+   "db": "food",
+   "labels": [],
+   "name": "Honey Twigs Vanilla Infused Honey",
+   "owner": "",
+   "quantity": "240 g"
+  },
+  {
+   "brands": [
+    "Two Brothers"
+   ],
+   "code": "8906153882734",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multifloral Forest Honey",
+   "owner": "",
+   "quantity": "360g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "4901030464335",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "qpis"
+   ],
+   "code": "8906135093141",
+   "db": "food",
+   "labels": [],
+   "name": "Honey From The Honey Specialist Squeezy",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "8906136782396",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wild Forest Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "beecraft"
+   ],
+   "code": "8906107380163",
+   "db": "food",
+   "labels": [],
+   "name": "stingless honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088894128",
+   "db": "food",
+   "labels": [],
+   "name": "Forest Honey",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Nectaflor"
+   ],
+   "code": "7610184004928",
+   "db": "food",
+   "labels": [],
+   "name": "Acacia Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262275804",
+   "db": "food",
+   "labels": [],
+   "name": "Honey Suva Dill Flower",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248749664",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8908018014885",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "530g"
+  },
+  {
+   "brands": [
+    "Wayanad Premium"
+   ],
+   "code": "0006925644011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207042935",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "1.3 kg"
+  },
+  {
+   "brands": [
+    "bigbasket"
+   ],
+   "code": "8904256714174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Kashmir Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906125310210",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Himgiri"
+   ],
+   "code": "8908000476028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Éléphant"
+   ],
+   "code": "8908019118889",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Forest Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069113",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eatopia"
+   ],
+   "code": "8906134790102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "farmer's harvest honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207056673",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

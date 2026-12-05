@@ -1,0 +1,2778 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T21:15:38+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "89002940",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut oil",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "fortune"
+   ],
+   "code": "8906007280242",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "refined sunflower oil",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Gemini"
+   ],
+   "code": "8906006330276",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "8901088050586",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parachute Coconut Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "parachute"
+   ],
+   "code": "8901088047142",
+   "db": "food",
+   "labels": [],
+   "name": "Parachute Coconut oil 100% Pure",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "8901088000345",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut oil",
+   "owner": "",
+   "quantity": "200ml(182g)"
+  },
+  {
+   "brands": [
+    "Freedom"
+   ],
+   "code": "8906035030055",
+   "db": "food",
+   "labels": [],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1 l (982 g)"
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "8901088000451",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Pure Coconut Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "8901088136945",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Pure Coconut Oil",
+   "owner": "",
+   "quantity": "300mo"
+  },
+  {
+   "brands": [
+    "Gold winner kaleesuwari"
+   ],
+   "code": "8906010261078",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1l (910g)"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088034593",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SAFOLA ACTIVE - MULTI-SOURCE EDIBLE OIL",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "AWL Agri Business Limited",
+    "Adani Wilmar Limited",
+    "Fortune"
+   ],
+   "code": "8906007280969",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune Premium Kachi Ghani Pure Mustard Oil",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Cargill"
+   ],
+   "code": "8906006330269",
+   "db": "food",
+   "labels": [],
+   "name": "Gemini",
+   "owner": "",
+   "quantity": "870"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280693",
+   "db": "food",
+   "labels": [],
+   "name": "Rice Bran Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "8901088102872",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parachute Coconut Oil",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "89007426",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Pure coconut oil",
+   "owner": "",
+   "quantity": "25 ml (22.8 g)"
+  },
+  {
+   "brands": [
+    "Sunrich"
+   ],
+   "code": "8904422710894",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Sunny"
+   ],
+   "code": "8901709007753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sun Lite Refined Sunflower Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dmart",
+    "Swaad"
+   ],
+   "code": "8903363001726",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutrela"
+   ],
+   "code": "8906032016571",
+   "db": "food",
+   "labels": [],
+   "name": "Nutrela Soya Chunks",
+   "owner": "",
+   "quantity": "220g"
+  },
+  {
+   "brands": [
+    "Bajaj"
+   ],
+   "code": "8906014762465",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Oil",
+   "owner": "",
+   "quantity": "600 ml"
+  },
+  {
+   "brands": [
+    "fortune"
+   ],
+   "code": "8906007280310",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "fortune sun lite sunflower oil 15 litre",
+   "owner": "",
+   "quantity": "15 L"
+  },
+  {
+   "brands": [
+    "Supreme"
+   ],
+   "code": "8906022212037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Supreme Refined Oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Gold Drop"
+   ],
+   "code": "8906023797014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunflower Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280037",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune Soya Health Refined Oil",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Bajaj"
+   ],
+   "code": "8906014765961",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Almond Drops",
+   "owner": "",
+   "quantity": "95 ml"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700963",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Kacchi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": "1 litre"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280280",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "5L (4.550 Kg)"
+  },
+  {
+   "brands": [
+    "Aadhar"
+   ],
+   "code": "8906007286978",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Kirti Gold"
+   ],
+   "code": "8908000848030",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kirti Gold Refined Sunflower Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8901709011552",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Priya Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Figaro"
+   ],
+   "code": "8410125211700",
+   "db": "food",
+   "labels": [],
+   "name": "Fígaro Extra Virgin Olive Oil (Imported)",
+   "owner": "",
+   "quantity": "250ml (228g)"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008811902",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pro Immunity Multi-source Edible Oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "adani Wilmar"
+   ],
+   "code": "8906007280952",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Fortune premium kachi ghani pure mustard oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Freedom"
+   ],
+   "code": "8906035030567",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Freedom Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088002530",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "With 50% more oryzanol",
+    "With Losorb for less oil absorption"
+   ],
+   "name": "Tasty+",
+   "owner": "",
+   "quantity": "820 g"
+  },
+  {
+   "brands": [
+    "MARICO LTD",
+    "Parachute"
+   ],
+   "code": "8901088055802",
+   "db": "food",
+   "labels": [],
+   "name": "100% pure coconut oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280945",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mustard Oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "freedom"
+   ],
+   "code": "8906035030239",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower oil",
+   "owner": "",
+   "quantity": "5000 ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207038334",
+   "db": "food",
+   "labels": [],
+   "name": "Anmol Gold Coconut Oil",
+   "owner": "",
+   "quantity": "550ml (503.25g)"
+  },
+  {
+   "brands": [
+    "First Klass"
+   ],
+   "code": "8906035030017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Palmolein Oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Tulsi"
+   ],
+   "code": "8908004057018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ricebran Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088155458",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Gold",
+   "owner": "",
+   "quantity": "3l"
+  },
+  {
+   "brands": [
+    "GANGA JAGGERY"
+   ],
+   "code": "0799872395306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "haccp"
+   ],
+   "name": "Chekku Gingelly Oil (with Jaggery)",
+   "owner": "",
+   "quantity": "4550g"
+  },
+  {
+   "brands": [
+    "Vitthal"
+   ],
+   "code": "8908007009410",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vitthal Filtered Groundnut Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vitthal"
+   ],
+   "code": "8908007009021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vitthal Refined Soyabean Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunpure"
+   ],
+   "code": "8908000502017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunpure Sunflower oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "8901088712668",
+   "db": "food",
+   "labels": [],
+   "name": "100% Pure Coconut Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Murali"
+   ],
+   "code": "8908003059044",
+   "db": "food",
+   "labels": [],
+   "name": "Refined Soyabean Oil",
+   "owner": "",
+   "quantity": "4.550kg"
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "8901088080293",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut oil",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901218947",
+   "db": "food",
+   "labels": [],
+   "name": "Good life sunflower oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Sarvottam"
+   ],
+   "code": "8908001679121",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sarvottam Rice Bran Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "SRS"
+   ],
+   "code": "0799872395238",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chekku Gingelly Oil",
+   "owner": "",
+   "quantity": "910 g"
+  },
+  {
+   "brands": [
+    "Dhara"
+   ],
+   "code": "8906004620560",
+   "db": "food",
+   "labels": [],
+   "name": "Lite n Fine Refined Soyabean Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008818611",
+   "db": "food",
+   "labels": [],
+   "name": "Soya health refined soyabean oil",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "DEOLEO",
+    "Figaro"
+   ],
+   "code": "8410125245170",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Figaro Olive Oil",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "Lite House"
+   ],
+   "code": "8906031311424",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice bran oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "BORGES"
+   ],
+   "code": "8410179101118",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Extra virgin olive oil",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Dhara"
+   ],
+   "code": "8906004620263",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kachi Ghani oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Mr. GOLD"
+   ],
+   "code": "8908002396010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "omega-3",
+    "green-dot-india",
+    "source-of-omega-3"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1l (910g)"
+  },
+  {
+   "brands": [
+    "KLF (https://coconutboard.nic.in/)"
+   ],
+   "code": "8906002660704",
+   "db": "food",
+   "labels": [
+    "pdo"
+   ],
+   "name": "Coconad Edible Coconut Oil",
+   "owner": "",
+   "quantity": "1 litre (912g)"
+  },
+  {
+   "brands": [
+    "Jivo"
+   ],
+   "code": "8908000258211",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jivo Olive Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Emami"
+   ],
+   "code": "8901248270212",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Emami Healthy & Tasty Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Freedom"
+   ],
+   "code": "8906035030918",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Free From Argemone Oil"
+   ],
+   "name": "Groundnut Oil",
+   "owner": "",
+   "quantity": "1 l (910 g)"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280259",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fortune Physically Refined Rice Bran Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Idhayam"
+   ],
+   "code": "8904001800268",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "iso-45001"
+   ],
+   "name": "Idhayam Sesame Oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246003607",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Extra Virgin Olive Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "0785018139125",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Hello Life"
+   ],
+   "code": "8906126830007",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Dalda"
+   ],
+   "code": "8906014640053",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dalda",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Dhara"
+   ],
+   "code": "8906004620287",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mustard oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ENGINE BRAND"
+   ],
+   "code": "8906020930124",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "agmark",
+    "fortified"
+   ],
+   "name": "ENGINE BRAND KACHI GHANI MUSTARD OIL GRADE 1",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Idhayam"
+   ],
+   "code": "8904001800237",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "iso-45001"
+   ],
+   "name": "Idhayam Sesame Oil",
+   "owner": "",
+   "quantity": "914 g (1 litre)"
+  },
+  {
+   "brands": [
+    "Cardia Advanced"
+   ],
+   "code": "8906010265403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Filtered Groundnut Oil",
+   "owner": "",
+   "quantity": "1 l (910 g)"
+  },
+  {
+   "brands": [
+    "Siega"
+   ],
+   "code": "8902901219579",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Olive Pomace Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132948631",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Independence Sunflower oil 5l",
+   "owner": "",
+   "quantity": "5 l"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007288095",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kachi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "King's",
+    "adani wilmar"
+   ],
+   "code": "8906007284097",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "King's soyabean oil",
+   "owner": "",
+   "quantity": "15 kg"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246003386",
+   "db": "food",
+   "labels": [],
+   "name": "Classic Olive Oil",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "Sunpure"
+   ],
+   "code": "8908000502864",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "omega-3",
+    "green-dot-india"
+   ],
+   "name": "Sunpure Kachi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Trisha Gold"
+   ],
+   "code": "89567123990016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Trisha Gold Refined Soyabean Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Shreeji"
+   ],
+   "code": "8906089300616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shreeji Refined Soyabean Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jivo"
+   ],
+   "code": "8908000258365",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cold pressed sunflower oil",
+   "owner": "",
+   "quantity": "4.550kg"
+  },
+  {
+   "brands": [
+    "Silver drop"
+   ],
+   "code": "11211082",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "15 lit"
+  },
+  {
+   "brands": [
+    "Bail Kolhu"
+   ],
+   "code": "8906015010046",
+   "db": "food",
+   "labels": [],
+   "name": "Bail Kolhu Kachi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gokul"
+   ],
+   "code": "8906099200890",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gokul Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207034459",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Anmol Gold",
+   "owner": "",
+   "quantity": "900ml"
+  },
+  {
+   "brands": [
+    "Idhayam"
+   ],
+   "code": "8901030819414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "idhayam Sesame Oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081920454",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Flaxseed Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Freedom"
+   ],
+   "code": "8906035030741",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Freedom Kacchi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Hareena"
+   ],
+   "code": "8906040980604",
+   "db": "food",
+   "labels": [],
+   "name": "Cold pressed coconut oil",
+   "owner": "",
+   "quantity": "500 Ml"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8906047522364",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-trans-fat",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "DiSano Olive Pomace Oil",
+   "owner": "",
+   "quantity": "500 ml (458g)"
+  },
+  {
+   "brands": [
+    "Gold Drop"
+   ],
+   "code": "8906023797120",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunflower oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280235",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune sun lite refined sunflower oil",
+   "owner": "",
+   "quantity": "435g"
+  },
+  {
+   "brands": [
+    "Ruchi Gold"
+   ],
+   "code": "8906032010012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ruchi gold Oil",
+   "owner": "",
+   "quantity": "893g"
+  },
+  {
+   "brands": [
+    "Mahakosh"
+   ],
+   "code": "8906032010296",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mahakosh Refined Soyabean Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Get Real"
+   ],
+   "code": "8904132918351",
+   "db": "food",
+   "labels": [],
+   "name": "Get real Coconut Oil",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207001772",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur roghan badam shireen 100ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Soul flavours"
+   ],
+   "code": "8904037219904",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kachi ghani Cold pressed mustard oil",
+   "owner": "",
+   "quantity": "1 Litre"
+  },
+  {
+   "brands": [
+    "Parachute"
+   ],
+   "code": "8901088000468",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut oil",
+   "owner": "",
+   "quantity": "500 ml (455.0 g)"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280105",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fortune Refined Soyabean Oil",
+   "owner": "",
+   "quantity": "15kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207001123",
+   "db": "food",
+   "labels": [],
+   "name": "coconut oil",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Fruit of the Earth"
+   ],
+   "code": "8904037212356",
+   "db": "food",
+   "labels": [
+    "no-additives"
+   ],
+   "name": "Coconut Oil",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Dhara Life"
+   ],
+   "code": "8906004620751",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Ricebran Oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Swarnam"
+   ],
+   "code": "8908010770024",
+   "db": "food",
+   "labels": [],
+   "name": "Gingelly Oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "healthy heart"
+   ],
+   "code": "8906022620115",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "fsc",
+    "fsc-mix",
+    "green-dot-india"
+   ],
+   "name": "rice bran oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Emami"
+   ],
+   "code": "8901248270847",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "enriched-with-vitamins",
+    "green-dot-india"
+   ],
+   "name": "Refined Soyabean Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Train Marka"
+   ],
+   "code": "8908007766030",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Train Marka Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293707948",
+   "db": "food",
+   "labels": [],
+   "name": "Classic Kachi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Saloni"
+   ],
+   "code": "8906018982104",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saloni Kacchi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Sunpure"
+   ],
+   "code": "8908000502147",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunpure Physically Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "15l"
+  },
+  {
+   "brands": [
+    "JIVO"
+   ],
+   "code": "8908000258723",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Free from Argemone Oil"
+   ],
+   "name": "Extra Virgin Olive Oil",
+   "owner": "",
+   "quantity": "1L, 912g"
+  },
+  {
+   "brands": [
+    "Saloni"
+   ],
+   "code": "8908008717031",
+   "db": "food",
+   "labels": [],
+   "name": "Saloni Kacchi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "get real"
+   ],
+   "code": "8904132918368",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "get real coconut oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8906047521558",
+   "db": "food",
+   "labels": [],
+   "name": "Disano Olive Oil",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "fortune"
+   ],
+   "code": "02867633",
+   "db": "food",
+   "labels": [],
+   "name": "refined soya bean oil",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280013",
+   "db": "food",
+   "labels": [],
+   "name": "Soya Health Refined Soyabean Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nature fresh"
+   ],
+   "code": "8906006331112",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Free-from-argemone-oil"
+   ],
+   "name": "kachi ghani mustard oil",
+   "owner": "",
+   "quantity": "455g"
+  },
+  {
+   "brands": [
+    "apollo"
+   ],
+   "code": "8904355400305",
+   "db": "food",
+   "labels": [],
+   "name": "imported olive oil",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Ras"
+   ],
+   "code": "8908003473031",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chekku Groundnut Oil",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Queen"
+   ],
+   "code": "8430689601083",
+   "db": "food",
+   "labels": [],
+   "name": "Olive Oil",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207020070",
+   "db": "food",
+   "labels": [],
+   "name": "Anmol Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "EnergyMax"
+   ],
+   "code": "8908001749190",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Bran Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Shahi Pariwar"
+   ],
+   "code": "8906120070225",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kachhi Ghani Mustard Oil Agmark Grade-I",
+   "owner": "",
+   "quantity": "1 Litre (910g)"
+  },
+  {
+   "brands": [
+    "Sunrich"
+   ],
+   "code": "8906032010616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "5 l"
+  },
+  {
+   "brands": [
+    "Frantoi Cutrera"
+   ],
+   "code": "8030853001833",
+   "db": "food",
+   "labels": [
+    "pgi"
+   ],
+   "name": "olive oil",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Freedom"
+   ],
+   "code": "8906035030222",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Freedom Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Priya Gold"
+   ],
+   "code": "8908006849086",
+   "db": "food",
+   "labels": [],
+   "name": "Priya Gold Refined Palmolein Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Sunpure"
+   ],
+   "code": "8908000502024",
+   "db": "food",
+   "labels": [],
+   "name": "Sunpure Physically Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058611286",
+   "db": "food",
+   "labels": [],
+   "name": "Gaia Olive Oil Extra Virgin",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Emami Healthy & Tasty"
+   ],
+   "code": "8901248270298",
+   "db": "food",
+   "labels": [],
+   "name": "Emami Healthy & Tasty Mustard Oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Shivabala"
+   ],
+   "code": "8906177460079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shivabala coconut oil",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "big basket royal organic"
+   ],
+   "code": "8904256726139",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "sesame edible cooking oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cauvin"
+   ],
+   "code": "3336590080045",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "entrepreneurs-engages",
+    "pme-plus"
+   ],
+   "name": "Huile D'olive  Vierge extra",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "SVS"
+   ],
+   "code": "8908000440098",
+   "db": "food",
+   "labels": [],
+   "name": "Sunflower oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Simply Nature"
+   ],
+   "code": "4099100033595",
+   "db": "food",
+   "labels": [
+    "organic",
+    "kosher",
+    "usda-organic",
+    "orthodox-union-kosher"
+   ],
+   "name": "Coconut oil",
+   "owner": "",
+   "quantity": "414 ml"
+  },
+  {
+   "brands": [
+    "parachute"
+   ],
+   "code": "8901200100045",
+   "db": "food",
+   "labels": [],
+   "name": "parachute coco oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246003591",
+   "db": "food",
+   "labels": [],
+   "name": "Extra Virgin Olive oil",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Bertolli"
+   ],
+   "code": "0041790600476",
+   "db": "food",
+   "labels": [],
+   "name": "Olive oil extra virgin",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055442524",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "green-dot-india",
+    "in-bio-149"
+   ],
+   "name": "Organic Tattva mustard oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Dhara"
+   ],
+   "code": "8906004620256",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kachi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gold drop"
+   ],
+   "code": "8906023792019",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "REFINED PALMOLEIN OIL",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Dhãra"
+   ],
+   "code": "9909404862027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kachi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Cardia Advanced"
+   ],
+   "code": "8906010268602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cold Pressed Gingelly Oil",
+   "owner": "",
+   "quantity": "1 l (910 g)"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207040450",
+   "db": "food",
+   "labels": [],
+   "name": "Roghan Badam Shireen",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "Phalada",
+    "Pure & Sure"
+   ],
+   "code": "8906047001616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Castor oil",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "TilSona"
+   ],
+   "code": "8902089020059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "TilSona Gold",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Dhara"
+   ],
+   "code": "8906004620485",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dhara Refined Sunflower oil 5l",
+   "owner": "",
+   "quantity": "5l"
+  },
+  {
+   "brands": [
+    "Get real"
+   ],
+   "code": "8904132937482",
+   "db": "food",
+   "labels": [],
+   "name": "get real coconut oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Shalimar's"
+   ],
+   "code": "8906017675212",
+   "db": "food",
+   "labels": [],
+   "name": "Shalimar coconut oil",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Zama"
+   ],
+   "code": "8906104694652",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Cold Pressed Rice Bran Oil",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "heechki"
+   ],
+   "code": "0745314708449",
+   "db": "food",
+   "labels": [
+    "no-palm-oil"
+   ],
+   "name": "heechki refined oil",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Mr. GOLD"
+   ],
+   "code": "8908002396805",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "AGMARK"
+   ],
+   "name": "Gingelly Oil",
+   "owner": "",
+   "quantity": "1 l (914 g)"
+  },
+  {
+   "brands": [
+    "Figaro"
+   ],
+   "code": "8410125181508",
+   "db": "food",
+   "labels": [],
+   "name": "Extra virgin olive oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Borges"
+   ],
+   "code": "8410179300856",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Borges olive oil",
+   "owner": "",
+   "quantity": "5l"
+  },
+  {
+   "brands": [
+    "Jeesha oil"
+   ],
+   "code": "0236489257156",
+   "db": "food",
+   "labels": [
+    "Kacchi Ghani"
+   ],
+   "name": "Jeesha Mustard Oil",
+   "owner": "",
+   "quantity": "1 litre"
+  },
+  {
+   "brands": [
+    "Jeesha Oil"
+   ],
+   "code": "2000000152720",
+   "db": "food",
+   "labels": [],
+   "name": "Jeesha Mustard Oil",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901218954",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life refined soyabean oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gagan"
+   ],
+   "code": "8906014643870",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gagan kachi ghani mustard oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "8906136781856",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Extra Virgin Olive Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512102904",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sundrop Superlite Advanced Refined Sunflower Oil",
+   "owner": "",
+   "quantity": "1L (910 g)"
+  },
+  {
+   "brands": [
+    "Raw"
+   ],
+   "code": "8908006982127",
+   "db": "food",
+   "labels": [],
+   "name": "Raw Cooking Spray",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jivo"
+   ],
+   "code": "8905604002059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jivo Rice Bran Oil",
+   "owner": "",
+   "quantity": "1 L (910 g)"
+  },
+  {
+   "brands": [
+    "Nature Fresh"
+   ],
+   "code": "8906006330139",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nature fresh refined soyabean oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246001504",
+   "db": "food",
+   "labels": [],
+   "name": "Extra Virgin Olive Oil",
+   "owner": "",
+   "quantity": "250ml (229g)"
+  },
+  {
+   "brands": [
+    "Coco Nourish"
+   ],
+   "code": "8903363007155",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Shanti"
+   ],
+   "code": "8908021450182",
+   "db": "food",
+   "labels": [],
+   "name": "Shanti mustatd oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207096402",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indian Kachchi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Freedom"
+   ],
+   "code": "8906035030727",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kachi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Double Hiran"
+   ],
+   "code": "8906060891539",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kachi Ghani Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "King's"
+   ],
+   "code": "8906008811421",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8410086000245",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Disano olive oil",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081921093",
+   "db": "food",
+   "labels": [],
+   "name": "Salmon Fish Oil Capsules 1000mg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunny"
+   ],
+   "code": "8906191580111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunny Sun Lite Oil 4.30 Kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901028331",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Refined Sunflower Oil 4.55 Kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422706361",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali Kachi Ghani Mustard Oil 2 Ltr",
+   "owner": "",
+   "quantity": "2l"
+  },
+  {
+   "brands": [
+    "Indic Wisdom"
+   ],
+   "code": "0045917794789",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indic Wisdom Wood Pressed Mustard Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Indic Wisdom"
+   ],
+   "code": "0045917794659",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indic Wisdom Wood Pressed Coconut Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Simply Better",
+    "TATA"
+   ],
+   "code": "8904043906935",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Simply Cold Press Sesame Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Indic Wisdom"
+   ],
+   "code": "0045917794819",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indic Wisdom Wood Pressed Safflower Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "8901491100274",
+   "db": "food",
+   "labels": [],
+   "name": "Indian Magic Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Do Khajoor"
+   ],
+   "code": "8906032501039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanaspati",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jivo"
+   ],
+   "code": "8908000258549",
+   "db": "food",
+   "labels": [],
+   "name": "Jivo Olive Oil",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132932746",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Kachi Ghani Mustard Oil 500 ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8904043908243",
+   "db": "food",
+   "labels": [],
+   "name": "Sunflower oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hamdard"
+   ],
+   "code": "8904482000362",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "8906136780927",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Black Sesame Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jivo"
+   ],
+   "code": "8908000258235",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunflower oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207039577",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Groundnut Oil (Cold Pressed)",
+   "owner": "",
+   "quantity": "1 L (910 g)"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207038730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "virgin coconut oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Galway",
+    "Nutriflow"
+   ],
+   "code": "8906180180506",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Bran Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422712089",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Bran oil",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055442586",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Coconut oil",
+   "owner": "",
+   "quantity": "1000 ml"
+  },
+  {
+   "brands": [
+    "Nature Way"
+   ],
+   "code": "8931207110853",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "green-dot-india"
+   ],
+   "name": "Agmark Wood Cold Pressed Sesame Oil",
+   "owner": "",
+   "quantity": "500 ml (445 g)"
+  },
+  {
+   "brands": [
+    "Jivo"
+   ],
+   "code": "8908000258198",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gemini"
+   ],
+   "code": "8906006330436",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gemini vanaspati",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207034275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109400421",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Oil",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Karikku"
+   ],
+   "code": "8908025684439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pure Coconut Oil",
+   "owner": "",
+   "quantity": "500 ml (455 g)"
+  },
+  {
+   "brands": [
+    "MSR"
+   ],
+   "code": "8908001014014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DeHaat"
+   ],
+   "code": "8906159662163",
+   "db": "food",
+   "labels": [],
+   "name": "Cold-Pressed Groundnut Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dalda"
+   ],
+   "code": "8906014640084",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanaspati",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007280303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246960055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice Bran Oil",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Mayur"
+   ],
+   "code": "8906022244960",
+   "db": "food",
+   "labels": [],
+   "name": "Happy Refined Soybean Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "NATUR'S ORGANIC"
+   ],
+   "code": "6299200064750",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-agriculture",
+    "eu-organic",
+    "non-eu-agriculture",
+    "eu-non-eu-agriculture",
+    "it-bio-006"
+   ],
+   "name": "Organic Extra Virgin Olive Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gold Drop"
+   ],
+   "code": "8906023797144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Refined Sunflower Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jivo"
+   ],
+   "code": "8905604002677",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "First Pressed Sesame Oil",
+   "owner": "",
+   "quantity": "1l (910g)"
+  }
+ ]
+}

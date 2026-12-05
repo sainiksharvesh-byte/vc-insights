@@ -1,0 +1,438 @@
+{
+ "failed": [
+  "food:sugars"
+ ],
+ "fetched_at": "2026-12-05T21:22:48+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8904043901015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Salt",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "TATA Salt"
+   ],
+   "code": "8904043926612",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalayan Rock Salt",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725123123",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "iodized salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Catch",
+    "Dharampal Satyapal Foods Limited"
+   ],
+   "code": "8901192001207",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Catch Sprinkler Black Salt",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192002105",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Pink Rock Salt(Sendha Namak)",
+   "owner": "",
+   "quantity": "100 Grams"
+  },
+  {
+   "brands": [
+    "Captain Cook"
+   ],
+   "code": "8906170470297",
+   "db": "food",
+   "labels": [],
+   "name": "Iodised Sea Salt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192000101",
+   "db": "food",
+   "labels": [],
+   "name": "catch sprinklers Table Salt",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Pink"
+   ],
+   "code": "8906133880187",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pink Rock Salt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TATA"
+   ],
+   "code": "8904043901077",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Salt LITE",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "MOM"
+   ],
+   "code": "8906084415346",
+   "db": "food",
+   "labels": [],
+   "name": "Himalayan Salt N Pepper Makhana",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "Mount 84"
+   ],
+   "code": "8908012731535",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rock Salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422701151",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali Rock Salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Heem"
+   ],
+   "code": "8908002937237",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Heem Rock Salt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901027945",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Iodised Salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Top Cook"
+   ],
+   "code": "8908016986023",
+   "db": "food",
+   "labels": [],
+   "name": "Iodised salt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Natural Tattva"
+   ],
+   "code": "8906055442166",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Natural Tattva Himalayan Rock Salt",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725110611",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Iodized Crystal Salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422701083",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Iodised Salt",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Aadar"
+   ],
+   "code": "8908013338795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "ISO"
+   ],
+   "name": "SENDHA NAMAK",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "HEAVENLY GROUPS"
+   ],
+   "code": "1111104081983",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "CRYSTAL STAR",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293729384",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Flipkart Grocery Black Salt Powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "TATA"
+   ],
+   "code": "14018808",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Salt",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422701106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali black salt",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "SilverStar"
+   ],
+   "code": "8908018568081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SilverStar Black Salt",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083519997",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "rock salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "ORIXINDIA"
+   ],
+   "code": "8907860005362",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ORIXINDIA HIMALAYAN PINK SALT",
+   "owner": "",
+   "quantity": "1 KG"
+  },
+  {
+   "brands": [
+    "Sprinkle"
+   ],
+   "code": "8906001770039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Iodised Natural Sea Salt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bb",
+    "bb GoodDiet"
+   ],
+   "code": "8904256709811",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalayan Pink Salt",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Popular"
+   ],
+   "code": "8906108303871",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pink salt",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Wafa"
+   ],
+   "code": "9100009679656",
+   "db": "food",
+   "labels": [],
+   "name": "Table Salt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Onkar Manjeet"
+   ],
+   "code": "8908005127420",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalayan Pink Salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Annapurna"
+   ],
+   "code": "8906170470365",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sea Salt",
+   "owner": "",
+   "quantity": "1 kg"
+  }
+ ]
+}

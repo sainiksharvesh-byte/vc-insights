@@ -1,0 +1,1714 @@
+{
+ "failed": [
+  "food:sauces"
+ ],
+ "fetched_at": "2026-12-05T21:26:06+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030921667",
+   "db": "food",
+   "labels": [],
+   "name": "kissan",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030897542",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kissan fresh tomato",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Kissan",
+    "Unilever"
+   ],
+   "code": "8901030921797",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kissan fresh tomato",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030902932",
+   "db": "food",
+   "labels": [],
+   "name": "Fresh Tomato Ketchup",
+   "owner": "",
+   "quantity": "850 g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595862818",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Soy sauce",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "ching's"
+   ],
+   "code": "8901595863013",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Schezwan Chutney",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8901030877131",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real Mayonnaise",
+   "owner": "",
+   "quantity": "85 g"
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8901030872693",
+   "db": "food",
+   "labels": [],
+   "name": "Real mayonnaise",
+   "owner": "",
+   "quantity": "800 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058016222",
+   "db": "food",
+   "labels": [],
+   "name": "Pichkoo RICH TOMATO KETCHUP",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Hellman's"
+   ],
+   "code": "8901030898105",
+   "db": "food",
+   "labels": [],
+   "name": "Hellman's Real Mayonnaise",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058018677",
+   "db": "food",
+   "labels": [],
+   "name": "Rich Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030987007",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Knorr Schezwan Sauce 200 g",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069403412",
+   "db": "food",
+   "labels": [],
+   "name": "Chef's Special Tomato Ketchup",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030953217",
+   "db": "food",
+   "labels": [],
+   "name": "Kissan Sweet & Spicy Sauce",
+   "owner": "",
+   "quantity": "850 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030919305",
+   "db": "food",
+   "labels": [],
+   "name": "pizza & pasta sauce",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "8906002000494",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr Oetker Funfoods Veg Mayonnaise",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246005373",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "TOMATO KETCHUP CLASSIC BLEND",
+   "owner": "",
+   "quantity": "900 g"
+  },
+  {
+   "brands": [
+    "Surabhi"
+   ],
+   "code": "8906006783058",
+   "db": "food",
+   "labels": [],
+   "name": "D-lite Tomato Ketchup",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Ching's"
+   ],
+   "code": "8901595862825",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red chilli sauce",
+   "owner": "",
+   "quantity": "90"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004430",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "no-trans-fat"
+   ],
+   "name": "Veg mayonnaise",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030532719",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kissan fresh Tamato",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "AWL Agri Business Limited",
+    "Adani Wilmar Limited",
+    "Fortune"
+   ],
+   "code": "8906007280969",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune Premium Kachi Ghani Pure Mustard Oil",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069402668",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Veeba",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Veeba Favourites"
+   ],
+   "code": "8906069401746",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Eggless Mayonnaise Chef's Special",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030953200",
+   "db": "food",
+   "labels": [],
+   "name": "Kissan No onion no garlic Tomato Ketchup",
+   "owner": "",
+   "quantity": "850 g"
+  },
+  {
+   "brands": [
+    "Ching's"
+   ],
+   "code": "8901595862740",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Chilli Sauce",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Heinz"
+   ],
+   "code": "8908012605010",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058895780",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Hot & sweet tomato chili sauce",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Weikfield"
+   ],
+   "code": "8901808000068",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "WeiKFiELD",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Mrs Foodrite"
+   ],
+   "code": "8906029451965",
+   "db": "food",
+   "labels": [],
+   "name": "Mrs Foodrite Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595862726",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Soy Sauce",
+   "owner": "",
+   "quantity": "210 g"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069400060",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Southwest Chipotle Dressing",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestle India Ltd"
+   ],
+   "code": "8901058013658",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hot and Sweet Tomato Chilli Sauce",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Heinz"
+   ],
+   "code": "8908012605003",
+   "db": "food",
+   "labels": [],
+   "name": "tomato ketchup",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030743047",
+   "db": "food",
+   "labels": [],
+   "name": "Fresh Tomato Ketchup",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732857",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Home chef"
+   ],
+   "code": "8903363008763",
+   "db": "food",
+   "labels": [],
+   "name": "Homechef tomato ketchup",
+   "owner": "",
+   "quantity": "1.2 kg"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246005793",
+   "db": "food",
+   "labels": [],
+   "name": "Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mrs. Food rite"
+   ],
+   "code": "8906029450081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Eggless Mayonnaise",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030532832",
+   "db": "food",
+   "labels": [],
+   "name": "Fresh Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002007332",
+   "db": "food",
+   "labels": [],
+   "name": "Funfoods Veg Mayonnaise",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595972142",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Manchurian masala",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Wingreens Farms"
+   ],
+   "code": "8906064656783",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tandoori Mayo",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246000538",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup (Classic Blend)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030699085",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup Kissan",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Bird's"
+   ],
+   "code": "5000354908248",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot"
+   ],
+   "name": "Original Custard powder",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Pillsbury"
+   ],
+   "code": "8906000212202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Custard Powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595862733",
+   "db": "food",
+   "labels": [],
+   "name": "Green chilli sauce",
+   "owner": "",
+   "quantity": "190"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069401869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Chef's Special Pasta & Pizza Sauce Herby Tomato",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Dr Oetker Funfoods"
+   ],
+   "code": "8906002004461",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr Oetker Funfoods Veg Mayonnaise",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "3948246005373",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "950 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "89009710",
+   "db": "food",
+   "labels": [],
+   "name": "Hot And Sweet Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brown & Polson"
+   ],
+   "code": "8901030518607",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-vegetable",
+    "green-dot-india"
+   ],
+   "name": "BROWN & POLSON",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Funfoods"
+   ],
+   "code": "8906002008827",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Mayonnaise Tandoori Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069402767",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Veeba Veg Mayonnaise Tandori",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8909106000124",
+   "db": "food",
+   "labels": [],
+   "name": "Real Mayonnaise",
+   "owner": "",
+   "quantity": "8g"
+  },
+  {
+   "brands": [
+    "Temptin"
+   ],
+   "code": "8903553002809",
+   "db": "food",
+   "labels": [],
+   "name": "Tempting Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8903241230347",
+   "db": "food",
+   "labels": [],
+   "name": "Suhana Soya Sauce",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "19060028",
+   "db": "food",
+   "labels": [],
+   "name": "Egg Mayonnaise Classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Full Bloom"
+   ],
+   "code": "8905507044620",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Full Bloom Tomato Ketchup",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192205261",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Ginger Garlic - Culinary Paste",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004379",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Funfoods Veg Mayonnaise",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069402910",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "no-added-sugar"
+   ],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246007018",
+   "db": "food",
+   "labels": [],
+   "name": "demonte ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nieu"
+   ],
+   "code": "8906032372936",
+   "db": "food",
+   "labels": [],
+   "name": "Tamato ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8903241230330",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GREEN CHILLI SAUCE",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030713286",
+   "db": "food",
+   "labels": [],
+   "name": "Nark Crowne Swas",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suruchi"
+   ],
+   "code": "8906033592203",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058001198",
+   "db": "food",
+   "labels": [],
+   "name": "Rich tomato ketchup",
+   "owner": "",
+   "quantity": "485g"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069402644",
+   "db": "food",
+   "labels": [],
+   "name": "Veeba eggless mayonnaise 250 g",
+   "owner": "",
+   "quantity": "3"
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288601275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vinegar white",
+   "owner": "",
+   "quantity": "610ml"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030842115",
+   "db": "food",
+   "labels": [],
+   "name": "Sauce Dip",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8901030698316",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "375 g"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069400077",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "veeba barbeque sauce",
+   "owner": "",
+   "quantity": "330g"
+  },
+  {
+   "brands": [
+    "TATA Simply Better"
+   ],
+   "code": "8904043906942",
+   "db": "food",
+   "labels": [],
+   "name": "Cold Pressed Mustard Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058004922",
+   "db": "food",
+   "labels": [],
+   "name": "(MAGGI) Rich Tomato Sauce 485Gram",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "AM Masale"
+   ],
+   "code": "8906090510349",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tari Gravy Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Surabhi"
+   ],
+   "code": "8906006783515",
+   "db": "food",
+   "labels": [],
+   "name": "Classic tomato ketchup",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058014044",
+   "db": "food",
+   "labels": [],
+   "name": "MAGGI RICH TOMATO KETCHUP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058001181",
+   "db": "food",
+   "labels": [],
+   "name": "maggi",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058001433",
+   "db": "food",
+   "labels": [],
+   "name": "Rich Tomato Ketchup",
+   "owner": "",
+   "quantity": "280 g"
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288603613",
+   "db": "food",
+   "labels": [],
+   "name": "Tops Tomato Ketchup",
+   "owner": "",
+   "quantity": "850g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002000883",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "myo",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069403054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Veeba pazta sauce",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002000012",
+   "db": "food",
+   "labels": [],
+   "name": "Funfoods Classic Egg Mayonnaise",
+   "owner": "",
+   "quantity": "245"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002003242",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Mayonnaise",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Veeba",
+    "Veeva"
+   ],
+   "code": "8906069404617",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Tomato Ketchup Sugar Free",
+   "owner": "",
+   "quantity": "460 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058013979",
+   "db": "food",
+   "labels": [],
+   "name": "Rich tomato ketchup",
+   "owner": "",
+   "quantity": "960"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044001126",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Troovy"
+   ],
+   "code": "8908018651486",
+   "db": "food",
+   "labels": [],
+   "name": "Troovy Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288604023",
+   "db": "food",
+   "labels": [],
+   "name": "Tops junior tomato ketchup",
+   "owner": "",
+   "quantity": "85g"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246006448",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup (Classic Blend)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Delish",
+    "Flipkart"
+   ],
+   "code": "8904293725881",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "drowtkat"
+   ],
+   "code": "8906002005536",
+   "db": "food",
+   "labels": [],
+   "name": "tomato ketchup",
+   "owner": "",
+   "quantity": "1.2kg"
+  },
+  {
+   "brands": [
+    "The True Tomato"
+   ],
+   "code": "8939127290730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Testo"
+   ],
+   "code": "4906404371745",
+   "db": "food",
+   "labels": [],
+   "name": "Testo Tomato ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030667756",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fresh Tomato Ketchup",
+   "owner": "",
+   "quantity": "950 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058844894",
+   "db": "food",
+   "labels": [],
+   "name": "maggi rich tomato ketchup pichkoo",
+   "owner": "",
+   "quantity": "90 g"
+  },
+  {
+   "brands": [
+    "kissan"
+   ],
+   "code": "8901030865237",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "weight: 1.2 kg"
+  },
+  {
+   "brands": [
+    "Heinz"
+   ],
+   "code": "8901542013157",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heinz Tomato Ketchup 900GM",
+   "owner": "",
+   "quantity": "900 gms"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058895766",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "maggi Pichkoo tomato ketchup",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Foodcoast"
+   ],
+   "code": "8906032370796",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup (Lite)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "troovy"
+   ],
+   "code": "8908018651189",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "tomato sauce",
+   "owner": "",
+   "quantity": "220g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030653407",
+   "db": "food",
+   "labels": [],
+   "name": "Kissan Fresh Tomato Ketchup",
+   "owner": "",
+   "quantity": "950gm"
+  },
+  {
+   "brands": [
+    "Swad"
+   ],
+   "code": "8904304500759",
+   "db": "food",
+   "labels": [],
+   "name": "Swad Tomato Ketchup",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058903812",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggi Rich Tomato Ketchup Pichkoo",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "my fresh"
+   ],
+   "code": "8942152112540",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "tomato sauce",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058000597",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-garlic",
+    "vegan",
+    "green-dot-india",
+    "no-garlic-or-onion"
+   ],
+   "name": "Rich Tomato Sauce No Onion No Garlic",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058101577",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "22"
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "8906069402989",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "veeba ketchup",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058904987",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Pichku",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288601183",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "950 g"
+  },
+  {
+   "brands": [
+    "Funtrip"
+   ],
+   "code": "8906133800147",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snacks Dressing",
+   "owner": "",
+   "quantity": "8g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "89020708",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi rich tomato sauce",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Temptin"
+   ],
+   "code": "8903553851612",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gold Coin"
+   ],
+   "code": "8908018964159",
+   "db": "food",
+   "labels": [],
+   "name": "Culinary Sauce",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8001048004953",
+   "db": "food",
+   "labels": [],
+   "name": "Pichkoo",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Orchard Lane"
+   ],
+   "code": "0608410874244",
+   "db": "food",
+   "labels": [],
+   "name": "ketchup",
+   "owner": "",
+   "quantity": "230 g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595864096",
+   "db": "food",
+   "labels": [],
+   "name": "8901595864096",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heinz",
+    "P'tits Heinz"
+   ],
+   "code": "8715700033235",
+   "db": "food",
+   "labels": [
+    "no-colorings",
+    "no-preservatives",
+    "green-dot",
+    "no-thickening-agent"
+   ],
+   "name": "Ketchup P'tits Heinz",
+   "owner": "",
+   "quantity": "280 ml - 310 g"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246002075",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Tomato Ketchup",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "96188460",
+   "db": "food",
+   "labels": [],
+   "name": "Rich tomato ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058893083",
+   "db": "food",
+   "labels": [],
+   "name": "Rich Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wingreens"
+   ],
+   "code": "8906064655649",
+   "db": "food",
+   "labels": [],
+   "name": "Wingreens ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058868418",
+   "db": "food",
+   "labels": [],
+   "name": "Rich Tomato Ketchup",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030534898",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kissan Fresh Tomato Ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002005222",
+   "db": "food",
+   "labels": [],
+   "name": "tomato ketchup",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Heinz"
+   ],
+   "code": "6514747034036",
+   "db": "food",
+   "labels": [],
+   "name": "Ketchup",
+   "owner": "",
+   "quantity": "460 g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8909106021792",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato ketchup",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058016178",
+   "db": "food",
+   "labels": [],
+   "name": "Reach tomato ketchup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Veeba"
+   ],
+   "code": "0086502404300",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Veeba Tomato Ketchup",
+   "owner": "",
+   "quantity": "460g"
+  },
+  {
+   "brands": [
+    "Tikks"
+   ],
+   "code": "8906057206254",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "8 g"
+  },
+  {
+   "brands": [
+    "Foodcoast"
+   ],
+   "code": "8906032375258",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato Ketchup",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Mickeys"
+   ],
+   "code": "8908009559005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato Sauce",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058029024",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "American Garden"
+   ],
+   "code": "6514747053501",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Tomato Ketchup U.S. Classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109420696",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Tomato Ketchup with Onion & Garlic",
+   "owner": "",
+   "quantity": "1 unit"
+  }
+ ]
+}
