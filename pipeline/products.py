@@ -37,18 +37,50 @@ def count_mentions(text: str, product_id: str) -> int:
     return sum(len(p.findall(text or "")) for p in product_patterns()[product_id])
 
 
+def _keys(s: str) -> set[str]:
+    """Cheap word keys: words, hyphen-joined words glued together, each with and without a final s."""
+    s = s.lower()
+    words = re.findall(r"[a-z0-9]+", s) + [w.replace("-", "") for w in re.findall(r"[a-z0-9-]+", s)]
+    return {w for x in words if x for w in (x, x[:-1] if x.endswith("s") else x)}
+
+
+@lru_cache(maxsize=None)
+def _index() -> tuple[dict[str, str], dict[str, set[str]]]:
+    """industry per product, and the keys one of which any matching text must contain."""
+    prods = load_products()
+    need = {}
+    for pid, p in prods.items():
+        k = set()
+        for t in p["terms"]:
+            t = t.lower()
+            first = re.findall(r"[a-z0-9]+", t)[:1]
+            glued = re.findall(r"[a-z0-9-]+", t)[:1]
+            k |= {w for w in first + [g.replace("-", "") for g in glued] if w}
+        need[pid] = k
+    return {pid: p["industry"] for pid, p in prods.items()}, need
+
+
 def products_in(text: str, industry: str | None = None) -> list[str]:
     """Products named in `text`; limited to one industry if given."""
-    prods = load_products()
+    if not text:
+        return []
+    ind, need = _index()
+    keys = _keys(text)
     return [pid for pid in product_patterns()
-            if (industry is None or prods[pid]["industry"] == industry) and mentions(text, pid)]
+            if (industry is None or ind[pid] == industry) and (need[pid] & keys or not need[pid]) and mentions(text, pid)]
 
 
 def theories_in(text: str) -> list[str]:
     """Theory ids whose name or key construct appears in `text`."""
     if not text:
         return []
-    return [tid for tid, pats in theory_patterns().items() if any(p.search(text) for p in pats)]
+    return [tid for tid, pat in _theory_any().items() if pat.search(text)]
+
+
+@lru_cache(maxsize=None)
+def _theory_any() -> dict[str, re.Pattern]:
+    """One pattern per theory (its patterns joined), so tagging a paper is one search per theory."""
+    return {tid: re.compile("|".join(f"(?:{p})" for p in t["patterns"]), re.IGNORECASE) for tid, t in load_theories().items()}
 
 
 ANGLE = {

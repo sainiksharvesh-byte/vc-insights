@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 
 from .. import filestore
 from ..collectors.news import BUSINESS_EVENTS, EVENT_NAMES, event_type
+from ..collectors.papers import relevant as paper_relevant
 from ..drivers import drivers_for
 from ..extract.news_names import GENERIC, KEEP_KINDS, _norm
 from ..newsclean import is_india, is_report, stories, wrong_topic
@@ -54,6 +55,16 @@ class Links:
         # papers: a category also shows its products' papers
         tf = data.topic_files
         own = {t: [i for i in (tf.get(t) or {}).get("papers", []) if i in data.papers] for t in T}
+        # papers found through a theory join a product when they pass that product's relevance rule
+        linked = {i for ids in own.values() for i in ids}
+        self.theory_found = {th: [i for i in f.get("papers", []) if i in data.papers]
+                             for th, f in getattr(data, "theory_files", {}).items()}
+        for i in {i for ids in self.theory_found.values() for i in ids} - linked:
+            p = data.papers[i]
+            text = p["title"] + " " + (p.get("abstract") or "")
+            for t in products_in(text):
+                if T[t]["kind"] == "product" and paper_relevant(p["title"], p.get("abstract") or "", t):
+                    own[t].append(i)
         self.papers = {}
         for t, v in T.items():
             ids = list(own[t])
@@ -123,11 +134,10 @@ class Links:
                 if v["industry"] == d["industry"]:
                     self.companies[t].append(d)
 
-        self.theory_papers = defaultdict(list)
+        self.theory_papers = defaultdict(list)          # every stored paper that names the theory
         for p in data.papers.values():
-            if p["id"] in self.paper_topics:
-                for th in p["theories"]:
-                    self.theory_papers[th].append(p)
+            for th in p["theories"]:
+                self.theory_papers[th].append(p)
 
     # -------------------------------------------------- players, entrants, deals
 

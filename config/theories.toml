@@ -1,242 +1,1234 @@
-# Consumer-behaviour and adoption theories. A paper is tagged with a theory when its
-# abstract names it (any of `patterns`, case-insensitive regular expressions). The website
-# shows each theory's plain-English idea, what it predicts for a business, and every paper
-# and product where it is used.
+# Consumer-behaviour, decision and adoption theories. A paper is tagged with a theory when its
+# abstract names it (any of `patterns`, case-insensitive regular expressions). The website shows
+# each theory's plain-English idea, what it predicts for a business, who proposed it (`origin`, as
+# commonly cited), its founding paper (`seminal`, looked up in OpenAlex and linked only when found),
+# and every paper and product where it is used. `search` phrases are used to find Indian consumer
+# studies that apply the theory (pipeline/collectors/theory_papers.py).
 
 [theories.tam]
 name = "Technology Acceptance Model (TAM)"
 group = "Adoption of new technology"
+origin = "Davis, 1989"
 idea = "People adopt a technology when they think it is useful and easy to use."
 so_what = "Onboarding friction and a clear, visible benefit drive adoption more than features do."
 patterns = ['technology acceptance model', '\bTAM\b', 'perceived ease of use', 'perceived usefulness']
+search = ["technology acceptance model", "perceived ease of use"]
+seminal = { title = "Perceived usefulness, perceived ease of use, and user acceptance of information technology", year = 1989 }
 
 [theories.utaut]
 name = "UTAUT / UTAUT2"
 group = "Adoption of new technology"
+origin = "Venkatesh, Morris, Davis & Davis, 2003; UTAUT2: Venkatesh, Thong & Xu, 2012"
 idea = "Adoption depends on expected benefit, effort, social influence and enabling conditions; UTAUT2 adds habit, price value and enjoyment."
 so_what = "Peer pressure, habit and price value matter as much as the product itself."
 patterns = ['\bUTAUT2?\b', 'unified theory of acceptance', 'performance expectancy', 'effort expectancy', 'facilitating conditions']
+search = ["UTAUT", "unified theory of acceptance"]
+seminal = { title = "User acceptance of information technology: Toward a unified view", year = 2003 }
 
 [theories.tpb]
 name = "Theory of Planned Behaviour"
 group = "Attitudes and intentions"
+origin = "Ajzen, 1991"
 idea = "Behaviour follows intention, which is shaped by attitude, what others expect (subjective norms) and how much control people feel they have."
 so_what = "Change what people believe others do and remove barriers, not just attitudes."
 patterns = ['theory of planned behaviou?r', '\bTPB\b', 'subjective norms?', 'perceived behaviou?ral control']
+search = ["theory of planned behaviour", "theory of planned behavior"]
+seminal = { title = "The theory of planned behavior", year = 1991 }
 
 [theories.tra]
 name = "Theory of Reasoned Action"
 group = "Attitudes and intentions"
+origin = "Fishbein & Ajzen, 1975"
 idea = "Intention to act comes from one's attitude to the act and from social norms."
 so_what = "Social approval of a purchase is a lever alongside product attitude."
 patterns = ['theory of reasoned action', '\bTRA\b']
+search = ["theory of reasoned action"]
 
 [theories.doi]
 name = "Diffusion of Innovations"
 group = "Adoption of new technology"
+origin = "Rogers, 1962"
 idea = "New products spread from innovators to early adopters to the majority, faster when they offer clear advantage, fit people's lives, are simple, can be tried and are visible."
 so_what = "Target early adopters first and make trial easy and visible."
 patterns = ['diffusion of innovations?', 'innovation diffusion', '\bIDT\b', 'relative advantage', 'trialability', 'early adopters']
+search = ["diffusion of innovation", "innovation diffusion"]
 
 [theories.perceived_risk]
 name = "Perceived risk"
 group = "Trust and risk"
+origin = "Bauer, 1960"
 idea = "Consumers hold back when they fear financial, performance, privacy or social loss from a purchase."
 so_what = "Guarantees, easy returns, reviews and security cues lower the barrier to buying."
 patterns = ['perceived risks?', 'risk perception']
+search = ["perceived risk"]
 
 [theories.trust]
 name = "Trust and commitment"
 group = "Trust and risk"
+origin = "Morgan & Hunt, 1994"
 idea = "Trust in a provider (its competence, honesty, security) lowers perceived risk and drives use and loyalty."
 so_what = "In payments, lending and online shopping, trust is the first conversion metric."
 patterns = ['\btrust\b', 'commitment-trust', 'perceived security']
+search = ["consumer trust", "commitment-trust"]
+seminal = { title = "The commitment-trust theory of relationship marketing", year = 1994 }
 
 [theories.ect]
 name = "Expectation-Confirmation Theory"
 group = "Satisfaction and loyalty"
+origin = "Oliver, 1980; Bhattacherjee, 2001"
 idea = "Customers keep using a product when their experience meets or beats what they expected; that confirmation drives satisfaction and continued use."
 so_what = "Retention depends on not over-promising in acquisition."
 patterns = ['expectation[- ]confirmation', 'continuance intention', '\bECT\b', '\bECM\b']
+search = ["expectation confirmation", "continuance intention"]
+seminal = { title = "Understanding information systems continuance: An expectation-confirmation model", year = 2001 }
 
 [theories.sor]
 name = "Stimulus-Organism-Response (S-O-R)"
-group = "Environment and cues"
+group = "Shopping and retail"
+origin = "Mehrabian & Russell, 1974"
 idea = "Cues in the environment (store, app, ad) change people's inner state (emotions, perceptions), which drives their response (buy, leave)."
 so_what = "Design of the shopping environment, online or offline, moves conversion."
 patterns = ['stimulus[- ]organism[- ]response', '\bS-O-R\b', '\bSOR\b']
+search = ["stimulus organism response", "S-O-R"]
 
 [theories.uses_gratifications]
 name = "Uses and gratifications"
-group = "Media and platforms"
+group = "Digital platforms and engagement"
+origin = "Katz, Blumler & Gurevitch, 1973"
 idea = "People choose media and apps to satisfy specific needs: information, entertainment, social connection, self-expression."
 so_what = "Know which need the product satisfies; it predicts engagement."
 patterns = ['uses and gratifications?', 'gratifications']
+search = ["uses and gratifications"]
+seminal = { title = "Uses and gratifications research", year = 1973 }
 
 [theories.consumption_values]
 name = "Theory of consumption values"
-group = "Value and price"
+group = "Value, price and promotions"
+origin = "Sheth, Newman & Gross, 1991"
 idea = "Choices are driven by functional, social, emotional, epistemic (novelty) and conditional value."
 so_what = "Price is one value among five; social and emotional value justify premiums."
 patterns = ['consumption values?', 'functional value', 'emotional value', 'social value', 'epistemic value']
+search = ["consumption values"]
+seminal = { title = "Why we buy what we buy: A theory of consumption values", year = 1991 }
 
 [theories.perceived_value]
 name = "Perceived value"
-group = "Value and price"
+group = "Value, price and promotions"
+origin = "Zeithaml, 1988"
 idea = "Customers weigh what they get against what they give up (money, time, effort)."
 so_what = "Lowering effort or time cost can work as well as cutting price."
 patterns = ['perceived value', 'price value', 'value for money']
+search = ["perceived value"]
+seminal = { title = "Consumer perceptions of price, quality, and value: A means-end model and synthesis of evidence", year = 1988 }
 
 [theories.brand_equity]
 name = "Brand equity"
 group = "Brands and identity"
+origin = "Aaker, 1991; Keller, 1993"
 idea = "Awareness, associations, perceived quality and loyalty make a brand worth more than the product alone (Aaker, Keller)."
 so_what = "Strong brand equity supports price premiums and lowers acquisition cost."
 patterns = ['brand equity', 'brand awareness', 'brand image', 'brand associations?']
+search = ["brand equity"]
+seminal = { title = "Conceptualizing, measuring, and managing customer-based brand equity", year = 1993 }
 
 [theories.brand_loyalty]
 name = "Brand loyalty"
 group = "Satisfaction and loyalty"
+origin = "Oliver, 1999"
 idea = "Repeat buying comes from attitude (liking) and habit; satisfaction alone does not guarantee it."
 so_what = "Watch repeat rate, not just satisfaction scores."
 patterns = ['brand loyalty', 'customer loyalty', 'repurchase intention', 'repeat purchase']
+search = ["brand loyalty", "customer loyalty"]
+seminal = { title = "Whence consumer loyalty?", year = 1999 }
 
 [theories.self_congruity]
 name = "Self-congruity and social identity"
 group = "Brands and identity"
+origin = "Sirgy, 1982; social identity: Tajfel & Turner, 1979"
 idea = "People buy brands that match how they see themselves or want to be seen, and that signal the groups they belong to."
 so_what = "Positioning that mirrors the buyer's identity beats feature messaging."
-patterns = ['self[- ]congruity', 'self[- ]image', 'social identity', 'self[- ]concept', 'conspicuous consumption', 'status consumption']
+patterns = ['self[- ]congruity', 'self[- ]image', 'social identity', 'self[- ]concept']
+search = ["self-congruity", "self-image congruence", "social identity"]
+seminal = { title = "Self-concept in consumer behavior: A critical review", year = 1982 }
 
 [theories.elm]
 name = "Elaboration Likelihood Model"
 group = "Persuasion and influence"
+origin = "Petty & Cacioppo, 1986"
 idea = "Persuasion works through careful thought (strong arguments) or through quick cues (attractive source, number of reviews), depending on involvement."
 so_what = "Low-involvement categories respond to cues; high-involvement ones need arguments."
 patterns = ['elaboration likelihood', '\bELM\b', 'argument quality', 'peripheral cues?']
+search = ["elaboration likelihood"]
 
 [theories.source_credibility]
 name = "Source credibility and influencers"
 group = "Persuasion and influence"
+origin = "Hovland & Weiss, 1951; parasocial interaction: Horton & Wohl, 1956"
 idea = "Messages persuade more when the source seems expert, trustworthy and attractive; followers form one-sided bonds with influencers (parasocial interaction)."
 so_what = "Influencer fit and credibility matter more than reach."
 patterns = ['source credibility', 'parasocial', 'influencer credibility', 'source attractiveness']
+search = ["source credibility", "parasocial", "influencer credibility"]
+seminal = { title = "The influence of source credibility on communication effectiveness", year = 1951 }
 
 [theories.ewom]
 name = "Word of mouth and eWOM"
 group = "Persuasion and influence"
+origin = "Hennig-Thurau, Gwinner, Walsh & Gremler, 2004"
 idea = "Recommendations from other consumers, online reviews and ratings shape choices strongly, because they seem independent."
 so_what = "Reviews and referrals are a cheap acquisition channel in India's trust-driven markets."
 patterns = ['word[- ]of[- ]mouth', '\beWOM\b', 'online reviews?', 'ratings and reviews']
+search = ["electronic word of mouth", "eWOM", "online reviews"]
+seminal = { title = "Electronic word-of-mouth via consumer-opinion platforms: What motivates consumers to articulate themselves on the Internet?", year = 2004 }
 
 [theories.prospect_theory]
 name = "Prospect theory and loss aversion"
-group = "Behavioural economics"
+group = "Behavioural economics and decisions"
+origin = "Kahneman & Tversky, 1979"
 idea = "People feel losses more than equal gains and judge outcomes against a reference point."
 so_what = "Frame offers as avoiding a loss; free trials that create ownership reduce churn."
 patterns = ['prospect theory', 'loss aversion', 'reference point']
+search = ["prospect theory", "loss aversion"]
+seminal = { title = "Prospect theory: An analysis of decision under risk", year = 1979 }
 
 [theories.mental_accounting]
 name = "Mental accounting"
-group = "Behavioural economics"
+group = "Behavioural economics and decisions"
+origin = "Thaler, 1985"
 idea = "People put money in mental buckets and spend differently depending on the bucket and how payment feels (the 'pain of paying')."
 so_what = "Digital payments and EMIs reduce the pain of paying and raise spending."
 patterns = ['mental accounting', 'pain of paying', 'payment coupling']
+search = ["mental accounting"]
+seminal = { title = "Mental accounting and consumer choice", year = 1985 }
 
 [theories.present_bias]
 name = "Present bias and self-control"
-group = "Behavioural economics"
+group = "Behavioural economics and decisions"
+origin = "Laibson, 1997"
 idea = "People overvalue now versus later, so they under-save, over-borrow and delay healthy choices."
 so_what = "Defaults, auto-debit SIPs and commitment devices beat information alone."
-patterns = ['present bias', 'hyperbolic discounting', 'self-control', 'impulsive buying', 'impulse buying']
+patterns = ['present bias', 'hyperbolic discounting', 'self-control', 'time inconsistency']
+search = ["present bias", "hyperbolic discounting"]
+seminal = { title = "Golden eggs and hyperbolic discounting", year = 1997 }
 
 [theories.nudge]
 name = "Nudges and choice architecture"
-group = "Behavioural economics"
+group = "Behavioural economics and decisions"
+origin = "Thaler & Sunstein, 2008"
 idea = "Small changes in how choices are presented (defaults, order, reminders) change behaviour without restricting options."
 so_what = "Defaults and reminders are cheap levers for activation and retention."
 patterns = ['\bnudges?\b', 'choice architecture', 'default option']
+search = ["nudge", "choice architecture"]
 
 [theories.herding]
 name = "Herding and social proof"
-group = "Behavioural economics"
+group = "Behavioural economics and decisions"
+origin = "Banerjee, 1992; Bikhchandani, Hirshleifer & Welch, 1992"
 idea = "People copy what others do, especially under uncertainty."
 so_what = "Show popularity ('10 lakh users'), especially to first-time buyers and investors."
 patterns = ['herding', 'herd behaviou?r', 'social proof', 'bandwagon']
+search = ["herding", "herd behaviour", "herd behavior"]
+seminal = { title = "A simple model of herd behavior", year = 1992 }
 
 [theories.overconfidence]
 name = "Investor biases (overconfidence, disposition effect)"
-group = "Behavioural economics"
+group = "Behavioural economics and decisions"
+origin = "Shefrin & Statman, 1985; Odean, 1998"
 idea = "Retail investors trade too much when overconfident and sell winners too early while holding losers."
 so_what = "Explains churn and trading volumes on broking apps."
 patterns = ['overconfidence', 'disposition effect', 'investor sentiment', 'behaviou?ral biases']
+search = ["overconfidence", "disposition effect", "behavioural biases", "behavioral biases"]
+seminal = { title = "The disposition to sell winners too early and ride losers too long: Theory and evidence", year = 1985 }
 
 [theories.financial_literacy]
 name = "Financial literacy"
 group = "Financial behaviour"
+origin = "Lusardi & Mitchell, 2014"
 idea = "People who understand interest, inflation and risk make better financial choices and adopt formal products more."
 so_what = "Education content is part of the funnel for lending, insurance and investing."
 patterns = ['financial literacy', 'financial knowledge', 'financial awareness']
+search = ["financial literacy"]
+seminal = { title = "The economic importance of financial literacy: Theory and evidence", year = 2014 }
 
 [theories.habit]
 name = "Habit"
 group = "Satisfaction and loyalty"
+origin = "Limayem, Hirt & Cheung, 2007"
 idea = "Repeated behaviour in a stable context becomes automatic and runs with little thought."
 so_what = "Frequency (daily use) builds defensibility: UPI, quick commerce, tea."
 patterns = ['\bhabits?\b', 'habitual']
+search = ["habit formation", "habitual buying", "habit"]
+seminal = { title = "How habit limits the predictive power of intention: The case of information systems continuance", year = 2007 }
 
 [theories.innovation_resistance]
 name = "Innovation resistance"
 group = "Adoption of new technology"
+origin = "Ram & Sheth, 1989"
 idea = "People resist new products because of usage, value, risk, tradition and image barriers, not just lack of awareness."
 so_what = "Find which barrier blocks non-users before spending on awareness."
 patterns = ['innovation resistance', 'resistance to innovation', 'usage barrier', 'tradition barrier']
+search = ["innovation resistance"]
+seminal = { title = "Consumer resistance to innovations: The marketing problem and its solutions", year = 1989 }
 
 [theories.health_belief]
 name = "Health Belief Model"
 group = "Health behaviour"
+origin = "Rosenstock, 1966; 1974"
 idea = "People act on health when they feel at risk, see the threat as serious, believe the action works and face few barriers."
 so_what = "Health and insurance products sell on perceived threat plus easy action."
 patterns = ['health belief model', 'perceived susceptibility', 'perceived severity']
+search = ["health belief model"]
+seminal = { title = "The health belief model and preventive health behavior", year = 1974 }
 
 [theories.green_consumption]
 name = "Green and ethical consumption (attitude-behaviour gap)"
 group = "Values"
+origin = "Kollmuss & Agyeman, 2002"
 idea = "Many consumers say they prefer sustainable products, but price, convenience and habit stop them buying."
 so_what = "Do not size a green market from stated intentions."
 patterns = ['green purchase', 'green consumption', 'environmental concern', 'attitude[- ]behaviou?r gap', 'sustainable consumption', 'eco[- ]friendly']
+search = ["green purchase", "green consumption", "sustainable consumption"]
+seminal = { title = "Mind the gap: Why do people act environmentally and what are the barriers to pro-environmental behavior?", year = 2002 }
 
 [theories.ethnocentrism]
 name = "Consumer ethnocentrism and country of origin"
 group = "Values"
+origin = "Shimp & Sharma, 1987; country of origin: Schooler, 1965"
 idea = "Some consumers prefer domestic products and judge quality by where a product comes from."
 so_what = "'Made in India' and 'Vocal for local' can be a positioning asset."
 patterns = ['ethnocentrism', 'country[- ]of[- ]origin', 'swadeshi', 'local brands?']
+search = ["consumer ethnocentrism", "country of origin"]
+seminal = { title = "Consumer ethnocentrism: Construction and validation of the CETSCALE", year = 1987 }
 
 [theories.service_quality]
 name = "Service quality (SERVQUAL)"
 group = "Satisfaction and loyalty"
+origin = "Parasuraman, Zeithaml & Berry, 1988"
 idea = "Satisfaction depends on the gap between expected and delivered reliability, responsiveness, assurance, empathy and tangibles."
 so_what = "Delivery reliability and support are product features in services."
 patterns = ['servqual', 'service quality', 'e-service quality', 'e-s-qual']
+search = ["service quality", "SERVQUAL"]
+seminal = { title = "SERVQUAL: A multiple-item scale for measuring consumer perceptions of service quality", year = 1988 }
 
 [theories.network_effects]
 name = "Network effects and switching costs"
-group = "Platforms"
+group = "Digital platforms and engagement"
+origin = "Katz & Shapiro, 1985; two-sided markets: Rochet & Tirole, 2003"
 idea = "A product becomes more valuable as more people use it; switching costs keep users once they are in."
 so_what = "Explains winner-take-most outcomes in payments and marketplaces."
 patterns = ['network effects?', 'switching costs?', 'two-sided', 'platform economics']
+search = ["network effects", "switching costs"]
+seminal = { title = "Network externalities, competition, and compatibility", year = 1985 }
 
 [theories.privacy_calculus]
 name = "Privacy calculus"
 group = "Trust and risk"
+origin = "Culnan & Armstrong, 1999; Dinev & Hart, 2006"
 idea = "People share personal data when the benefits they expect outweigh the privacy risks they perceive."
 so_what = "Consent flows in lending and account aggregation must show the benefit first."
 patterns = ['privacy calculus', 'privacy concerns?', 'information privacy']
+search = ["privacy calculus", "privacy concerns"]
+seminal = { title = "An extended privacy calculus model for e-commerce transactions", year = 2006 }
 
 [theories.flow]
 name = "Flow and hedonic motivation"
-group = "Environment and cues"
+group = "Shopping and retail"
+origin = "Csikszentmihalyi, 1975; online: Hoffman & Novak, 1996"
 idea = "Enjoyable, absorbing experiences (hedonic value, flow) raise time spent and purchases beyond functional need."
 so_what = "Gamified, entertaining apps lift engagement and impulse purchases."
-patterns = ['\bflow\b experience', 'flow theory', 'hedonic motivation', 'hedonic value', 'hedonic shopping']
+patterns = ['\bflow\b experience', 'flow theory', 'flow state']
+search = ["flow experience", "flow theory"]
+seminal = { title = "Marketing in hypermedia computer-mediated environments: Conceptual foundations", year = 1996 }
+
+[theories.cognitive_dissonance]
+name = "Cognitive dissonance"
+group = "Attitudes and intentions"
+origin = "Festinger, 1957"
+idea = "Holding two clashing beliefs, or doubting a choice just made, is uncomfortable, so people change a belief or seek reassurance."
+so_what = "After a big purchase buyers look for reasons they chose well; easy returns, reassurance and reviews cut regret and refunds."
+patterns = ['cognitive dissonance', 'post[- ]purchase dissonance', "buyer'?s remorse"]
+search = ["cognitive dissonance", "post-purchase dissonance"]
+
+[theories.involvement]
+name = "Involvement"
+group = "Attitudes and intentions"
+origin = "Zaichkowsky, 1985"
+idea = "How much a purchase matters to a person sets how hard they think about it: high-involvement buys are researched, low ones are habit."
+so_what = "Low-involvement categories are won at the shelf and by habit; high-involvement ones by information, trials and trust."
+patterns = ['product involvement', 'consumer involvement', 'purchase involvement', 'involvement theory', 'high[- ]involvement', 'low[- ]involvement']
+search = ["product involvement", "consumer involvement", "purchase involvement"]
+seminal = { title = "Measuring the involvement construct", year = 1985 }
+
+[theories.means_end]
+name = "Means-end chain"
+group = "Motivation and needs"
+origin = "Gutman, 1982"
+idea = "Buyers link product attributes to benefits and benefits to personal values (protein -> energy -> feeling in control)."
+so_what = "Positioning works when it climbs from the feature to the value the buyer actually cares about."
+patterns = ['means[- ]end chain', 'laddering interview', 'laddering technique']
+search = ["means-end chain", "laddering"]
+seminal = { title = "A means-end chain model based on consumer categorization processes", year = 1982 }
+
+[theories.hierarchy_effects]
+name = "Hierarchy of effects (AIDA)"
+group = "Persuasion and influence"
+origin = "Lavidge & Steiner, 1961"
+idea = "Buyers move in steps: awareness, knowledge, liking, preference, conviction, purchase."
+so_what = "Measure the funnel stage a brand is stuck at; spending on awareness does not fix a conviction problem."
+patterns = ['hierarchy of effects?', '\bAIDA\b']
+search = ["hierarchy of effects", "AIDA model"]
+seminal = { title = "A model for predictive measurements of advertising effectiveness", year = 1961 }
+
+[theories.regulatory_focus]
+name = "Regulatory focus"
+group = "Motivation and needs"
+origin = "Higgins, 1997"
+idea = "Some goals are about gaining (promotion focus), others about avoiding loss (prevention focus); messages land better when they match."
+so_what = "Frame insurance and safety products as protection, aspirational products as gains."
+patterns = ['regulatory focus', 'promotion focus', 'prevention focus']
+search = ["regulatory focus"]
+seminal = { title = "Beyond pleasure and pain", year = 1997 }
+
+[theories.construal_level]
+name = "Construal level"
+group = "Behavioural economics and decisions"
+origin = "Trope & Liberman, 2003"
+idea = "Distant events are thought of abstractly (why), near ones concretely (how)."
+so_what = "Sell the why for far-off purchases (a wedding, a pension), the practical details close to the purchase."
+patterns = ['construal level', 'psychological distance']
+search = ["construal level"]
+seminal = { title = "Construal-level theory of psychological distance", year = 2010 }
+
+[theories.choice_overload]
+name = "Choice overload"
+group = "Behavioural economics and decisions"
+origin = "Iyengar & Lepper, 2000"
+idea = "Too many options can make people choose nothing or regret their choice."
+so_what = "Curated ranges, defaults and recommendations can sell more than endless shelves."
+patterns = ['choice overload', 'too much choice', 'choice paralysis', 'information overload']
+search = ["choice overload", "information overload"]
+seminal = { title = "When choice is demotivating: Can one desire too much of a good thing?", year = 2000 }
+
+[theories.heuristics]
+name = "Heuristics: anchoring, availability, representativeness"
+group = "Behavioural economics and decisions"
+origin = "Tversky & Kahneman, 1974"
+idea = "People judge with mental shortcuts: the first number seen, what comes to mind easily, what looks typical."
+so_what = "The first price shown, recent news and stereotypes shape what buyers and investors think something is worth."
+patterns = ['anchoring (effect|bias|heuristic)', 'availability (heuristic|bias)', 'representativeness (heuristic|bias)', 'heuristics and biases', 'cognitive biases?']
+search = ["anchoring bias", "availability heuristic", "representativeness heuristic", "cognitive biases"]
+seminal = { title = "Judgment under uncertainty: Heuristics and biases", year = 1974 }
+
+[theories.framing]
+name = "Framing"
+group = "Behavioural economics and decisions"
+origin = "Tversky & Kahneman, 1981"
+idea = "The same facts described as a gain or as a loss lead to different choices."
+so_what = "'Save 200' and 'don't lose 200' are different offers; test the frame, not just the price."
+patterns = ['framing effects?', 'message framing', 'gain[- ]framed', 'loss[- ]framed', 'attribute framing']
+search = ["framing effect", "message framing"]
+seminal = { title = "The framing of decisions and the psychology of choice", year = 1981 }
+
+[theories.status_quo]
+name = "Endowment effect and status quo bias"
+group = "Behavioural economics and decisions"
+origin = "Thaler, 1980; Samuelson & Zeckhauser, 1988"
+idea = "People value what they already have more, and stick with the current option even when a better one exists."
+so_what = "Incumbents keep customers by default; challengers must make switching nearly free."
+patterns = ['endowment effect', 'status quo bias', 'inertia']
+search = ["endowment effect", "status quo bias"]
+seminal = { title = "Status quo bias in decision making", year = 1988 }
+
+[theories.decoy]
+name = "Decoy and compromise effects"
+group = "Value, price and promotions"
+origin = "Huber, Payne & Puto, 1982"
+idea = "Adding a clearly worse option makes a nearby option look better; buyers drift to the middle choice."
+so_what = "Price tiers are designed: a 'decoy' plan can lift the plan you want to sell."
+patterns = ['decoy effect', 'attraction effect', 'compromise effect', 'asymmetrically dominated']
+search = ["decoy effect", "compromise effect"]
+seminal = { title = "Adding asymmetrically dominated alternatives: Violations of regularity and the similarity hypothesis", year = 1982 }
+
+[theories.scarcity]
+name = "Scarcity and urgency"
+group = "Value, price and promotions"
+origin = "Brock, 1968 (commodity theory); Cialdini, 1984"
+idea = "Things that seem rare or about to run out seem more valuable."
+so_what = "Limited drops and countdowns lift sales but wear out trust when they are fake."
+patterns = ['scarcity (appeal|effect|message|cues?|marketing)', 'limited[- ]time offers?', 'limited edition', 'flash sales?']
+search = ["scarcity appeal", "limited edition", "flash sale"]
+
+[theories.fomo]
+name = "Fear of missing out (FOMO)"
+group = "Digital platforms and engagement"
+origin = "Przybylski, Murayama, DeHaan & Gladwell, 2013"
+idea = "Worry that others are having rewarding experiences without you drives checking, joining and buying."
+so_what = "Drives social media use, trend buying, crypto and IPO rushes; strong but short-lived demand."
+patterns = ['fear of missing out', '\bFOMO\b']
+search = ["fear of missing out", "FOMO"]
+seminal = { title = "Motivational, emotional, and behavioral correlates of fear of missing out", year = 2013 }
+
+[theories.reference_price]
+name = "Reference prices and price fairness"
+group = "Value, price and promotions"
+origin = "Winer, 1986; Xia, Monroe & Cox, 2004"
+idea = "Buyers judge a price against what they expect or paid before, and against what feels fair."
+so_what = "Raising prices from a low anchor feels unfair; MRP, past prices and rivals' prices are the real competition."
+patterns = ['reference prices?', 'price fairness', 'price unfairness', 'perceived fairness']
+search = ["reference price", "price fairness"]
+seminal = { title = "The price is unfair! A conceptual framework of price fairness perceptions", year = 2004 }
+
+[theories.price_quality]
+name = "Price-quality inference"
+group = "Value, price and promotions"
+origin = "Rao & Monroe, 1989"
+idea = "When quality is hard to judge, people use price (and brand or store name) as a signal of quality."
+so_what = "Pricing too low can hurt a premium brand; in skincare and wellness a higher price can raise trust."
+patterns = ['price[- ]quality (inference|relationship|heuristic|cue)', 'quality inference']
+search = ["price-quality inference", "price quality relationship"]
+seminal = { title = "The effect of price, brand name, and store name on buyers' perceptions of product quality: An integrative review", year = 1989 }
+
+[theories.sales_promotion]
+name = "Sales promotions"
+group = "Value, price and promotions"
+origin = "Chandon, Wansink & Laurent, 2000"
+idea = "Discounts, coupons, cashback and freebies give money and non-money benefits (fun, feeling smart)."
+so_what = "Promotions buy trial but can train buyers to wait for deals; check repeat rates after the discount."
+patterns = ['sales promotions?', 'price promotions?', '\bcoupons?\b', 'cashbacks?', 'deal[- ]proneness', 'buy one get one']
+search = ["sales promotion", "cashback", "coupons"]
+seminal = { title = "A benefit congruency framework of sales promotion effectiveness", year = 2000 }
+
+[theories.impulse_buying]
+name = "Impulse buying"
+group = "Shopping and retail"
+origin = "Rook, 1987"
+idea = "A sudden, strong urge to buy now, with little thought, set off by the product, the store or the screen."
+so_what = "Checkout placement, quick commerce and one-tap payments convert impulse into sales."
+patterns = ['impulse buying', 'impulsive buying', 'impulse purchas', 'unplanned purchas']
+search = ["impulse buying", "impulsive buying"]
+seminal = { title = "The buying impulse", year = 1987 }
+
+[theories.hedonic_utilitarian]
+name = "Hedonic and utilitarian value"
+group = "Shopping and retail"
+origin = "Hirschman & Holbrook, 1982; Babin, Darden & Griffin, 1994"
+idea = "People shop for fun and feelings (hedonic) as well as to get a task done (utilitarian)."
+so_what = "Know which job the category does: groceries need speed, fashion and beauty need delight."
+patterns = ['hedonic motivations?', 'hedonic value', 'hedonic shopping', 'utilitarian value', 'utilitarian motivations?', 'hedonic consumption']
+search = ["hedonic value", "utilitarian value", "hedonic motivation"]
+seminal = { title = "Work and/or fun: Measuring hedonic and utilitarian shopping value", year = 1994 }
+
+[theories.variety_seeking]
+name = "Variety seeking and brand switching"
+group = "Satisfaction and loyalty"
+origin = "McAlister & Pessemier, 1982"
+idea = "People switch brands for novelty even when satisfied."
+so_what = "Some categories (snacks, beverages, fashion) have weak loyalty by nature: plan for rotation and new variants."
+patterns = ['variety[- ]seeking', 'brand switching', 'switching behaviou?r']
+search = ["variety seeking", "brand switching"]
+seminal = { title = "Variety seeking behavior: An interdisciplinary review", year = 1982 }
+
+[theories.brand_love]
+name = "Brand love and attachment"
+group = "Brands and identity"
+origin = "Thomson, MacInnis & Park, 2005; Carroll & Ahuvia, 2006"
+idea = "Some buyers form an emotional bond with a brand, beyond satisfaction."
+so_what = "Attached customers pay more, forgive mistakes and recommend; worth measuring, not just NPS."
+patterns = ['brand love', 'brand attachment', 'emotional attachment']
+search = ["brand love", "brand attachment"]
+seminal = { title = "Some antecedents and outcomes of brand love", year = 2006 }
+
+[theories.brand_personality]
+name = "Brand personality"
+group = "Brands and identity"
+origin = "Aaker, 1997"
+idea = "People describe brands with human traits: sincere, exciting, competent, sophisticated, rugged."
+so_what = "A clear personality helps a brand stand apart in crowded D2C categories."
+patterns = ['brand personality']
+search = ["brand personality"]
+seminal = { title = "Dimensions of brand personality", year = 1997 }
+
+[theories.brand_experience]
+name = "Brand experience"
+group = "Brands and identity"
+origin = "Brakus, Schmitt & Zarantonello, 2009"
+idea = "Sensations, feelings, thoughts and actions a brand evokes shape satisfaction and loyalty."
+so_what = "Stores, packaging and unboxing are part of the product."
+patterns = ['brand experiences?', 'experiential marketing']
+search = ["brand experience", "experiential marketing"]
+seminal = { title = "Brand experience: What is it? How is it measured? Does it affect loyalty?", year = 2009 }
+
+[theories.brand_authenticity]
+name = "Brand authenticity"
+group = "Brands and identity"
+origin = "Morhart, Malär, Guèvremont, Girardin & Grohmann, 2015"
+idea = "Buyers value brands they see as genuine, consistent and true to their roots."
+so_what = "Heritage and honest claims (Ayurveda, 'made in India') work only when believable."
+patterns = ['brand authenticity', 'perceived authenticity']
+search = ["brand authenticity"]
+seminal = { title = "Brand authenticity: An integrative framework and measurement scale", year = 2015 }
+
+[theories.brand_extension]
+name = "Brand extension"
+group = "Brands and identity"
+origin = "Aaker & Keller, 1990"
+idea = "A brand stretched to a new category is judged by how well it fits and how strong the parent is."
+so_what = "Explains when a D2C brand can add categories and when the stretch fails."
+patterns = ['brand extensions?', 'line extensions?']
+search = ["brand extension"]
+seminal = { title = "Consumer evaluations of brand extensions", year = 1990 }
+
+[theories.customer_engagement]
+name = "Customer engagement"
+group = "Digital platforms and engagement"
+origin = "Brodie, Hollebeek, Juric & Ilic, 2011"
+idea = "Engagement is a customer's active involvement with a brand beyond buying: content, community, referrals."
+so_what = "Engaged users cost less to retain and bring others; track it beyond likes."
+patterns = ['customer engagement', 'consumer engagement', 'brand engagement']
+search = ["customer engagement", "consumer engagement"]
+seminal = { title = "Customer engagement: Conceptual domain, fundamental propositions, and implications for research", year = 2011 }
+
+[theories.brand_community]
+name = "Brand communities"
+group = "Digital platforms and engagement"
+origin = "Muniz & O'Guinn, 2001"
+idea = "Fans of a brand form communities with shared rituals and a sense of belonging."
+so_what = "Communities lower acquisition cost and give product feedback; strong for niche D2C."
+patterns = ['brand communit(y|ies)', 'online brand communit', 'virtual communit(y|ies)']
+search = ["brand community", "online brand community"]
+seminal = { title = "Brand community", year = 2001 }
+
+[theories.social_commerce]
+name = "Social commerce"
+group = "Digital platforms and engagement"
+origin = "Liang & Turban, 2011"
+idea = "Buying inside social platforms, helped by friends, creators and live streams."
+so_what = "Meesho-style reseller and creator-led selling reach buyers ads do not."
+patterns = ['social commerce', 'live[- ]stream(ing)? (commerce|shopping)', 'social shopping', 's-commerce']
+search = ["social commerce", "live streaming commerce"]
+seminal = { title = "Introduction to the special issue social commerce: A research framework for social commerce", year = 2011 }
+
+[theories.signalling]
+name = "Signalling theory"
+group = "Trust and risk"
+origin = "Spence, 1973"
+idea = "When buyers cannot see quality, sellers send costly signals: warranties, certifications, big ad spends, famous investors."
+so_what = "Certifications, return policies and marquee investors work as trust signals for new brands."
+patterns = ['signal(l)?ing theory', 'quality signals?', 'market signal(l)?ing']
+search = ["signalling theory", "signaling theory"]
+seminal = { title = "Job market signaling", year = 1973 }
+
+[theories.information_asymmetry]
+name = "Information asymmetry"
+group = "Trust and risk"
+origin = "Akerlof, 1970"
+idea = "When sellers know more than buyers, buyers distrust everyone and good sellers can leave the market."
+so_what = "Explains why used goods, insurance and lending need ratings, inspection and data to work."
+patterns = ['information asymmetr', 'asymmetric information', 'market for lemons', 'adverse selection']
+search = ["information asymmetry", "adverse selection"]
+seminal = { title = "The market for 'lemons': Quality uncertainty and the market mechanism", year = 1970 }
+
+[theories.attribution]
+name = "Attribution theory"
+group = "Satisfaction and loyalty"
+origin = "Heider, 1958; Folkes, 1984"
+idea = "People look for who caused an outcome; blaming the firm for a failure makes them angrier and less likely to return."
+so_what = "How a failure is explained matters as much as the fix."
+patterns = ['attribution theory', 'causal attributions?']
+search = ["attribution theory"]
+seminal = { title = "Consumer reactions to product failure: An attributional approach", year = 1984 }
+
+[theories.service_recovery]
+name = "Service recovery and justice"
+group = "Satisfaction and loyalty"
+origin = "Smith, Bolton & Wagner, 1999"
+idea = "After a failure customers judge the outcome, the process and how they were treated."
+so_what = "Fast, fair complaint handling can leave customers more loyal than before the failure."
+patterns = ['service recovery', 'perceived justice', 'distributive justice', 'procedural justice', 'complaint handling']
+search = ["service recovery", "perceived justice"]
+seminal = { title = "A model of customer satisfaction with service encounters involving failure and recovery", year = 1999 }
+
+[theories.push_pull_mooring]
+name = "Push-pull-mooring (switching)"
+group = "Satisfaction and loyalty"
+origin = "Bansal, Taylor & James, 2005"
+idea = "Customers switch when pushed by dissatisfaction, pulled by a better option and not held back by switching costs or habit."
+so_what = "Challengers need all three: a pain with the incumbent, a clear pull, and a cheap move."
+patterns = ['push[- ]pull[- ]mooring']
+search = ["push-pull-mooring"]
+seminal = { title = "\"Migrating\" to new service providers: Toward a unifying framework of consumers' switching behaviors", year = 2005 }
+
+[theories.conspicuous]
+name = "Conspicuous and status consumption"
+group = "Culture and society"
+origin = "Veblen, 1899; Leibenstein, 1950"
+idea = "People buy visible goods to show status; some want what others have (bandwagon), some what few have (snob)."
+so_what = "Drives luxury, jewellery, phones and wedding spending; demand can rise with price."
+patterns = ['conspicuous consumption', 'status consumption', 'luxury consumption', 'snob effect', 'veblen']
+search = ["conspicuous consumption", "status consumption", "luxury consumption"]
+
+[theories.materialism]
+name = "Materialism"
+group = "Culture and society"
+origin = "Richins & Dawson, 1992"
+idea = "How much people see possessions as central to happiness and success."
+so_what = "Rising materialism among young urban Indians supports premium and aspirational categories."
+patterns = ['materialism', 'materialistic']
+search = ["materialism"]
+seminal = { title = "A consumer values orientation for materialism and its measurement: Scale development and validation", year = 1992 }
+
+[theories.uniqueness]
+name = "Need for uniqueness"
+group = "Culture and society"
+origin = "Tian, Bearden & Hunter, 2001"
+idea = "Some buyers seek products that set them apart from others."
+so_what = "Supports niche D2C, limited editions and customisation."
+patterns = ['need for uniqueness', 'consumer uniqueness']
+search = ["need for uniqueness"]
+seminal = { title = "Consumers' need for uniqueness: Scale development and validation", year = 2001 }
+
+[theories.consumer_socialization]
+name = "Consumer socialization and family decisions"
+group = "Culture and society"
+origin = "Ward, 1974"
+idea = "Children learn to be consumers from family, peers and media, and influence what the family buys."
+so_what = "In Indian households kids and elders shape purchases; 'pester power' matters for kids' categories."
+patterns = ['consumer sociali[sz]ation', 'pester power', 'family decision[- ]making', "children'?s influence", 'family purchase decisions?']
+search = ["consumer socialization", "pester power", "family decision making"]
+seminal = { title = "Consumer socialization", year = 1974 }
+
+[theories.culture_dimensions]
+name = "Cultural dimensions (collectivism)"
+group = "Culture and society"
+origin = "Hofstede, 1980"
+idea = "Cultures differ on collectivism, power distance, uncertainty avoidance and more, which shapes buying."
+so_what = "In a collectivist market family and community opinions weigh heavily; word of mouth beats ads."
+patterns = ['hofstede', 'cultural dimensions?', 'collectivism', 'individualism', 'uncertainty avoidance', 'power distance']
+search = ["Hofstede", "collectivism", "cultural dimensions"]
+
+[theories.religiosity]
+name = "Religiosity and consumption"
+group = "Culture and society"
+origin = "Delener, 1994"
+idea = "Religious beliefs and practice shape what people buy, when and how."
+so_what = "Festivals, fasting, vegetarian and halal norms drive demand peaks and product rules in India."
+patterns = ['religiosity', 'religious beliefs?', '\bhalal\b', 'religious commitment']
+search = ["religiosity", "halal"]
+seminal = { title = "Religious contrasts in consumer decision behaviour patterns: Their dimensions and marketing implications", year = 1994 }
+
+[theories.global_culture]
+name = "Global consumer culture and acculturation"
+group = "Culture and society"
+origin = "Alden, Steenkamp & Batra, 1999"
+idea = "Buyers absorb global brands and lifestyles while keeping local ones; some prefer global, others local."
+so_what = "Explains when 'international' or 'desi' positioning wins."
+patterns = ['global consumer culture', 'acculturation', 'cosmopolitanism', 'global brands?']
+search = ["global consumer culture", "acculturation"]
+seminal = { title = "Brand positioning through advertising in Asia, North America, and Europe: The role of global consumer culture", year = 1999 }
+
+[theories.self_determination]
+name = "Self-determination theory"
+group = "Motivation and needs"
+origin = "Deci & Ryan, 1985"
+idea = "People are driven by autonomy, competence and relatedness; inner motivation lasts longer than rewards."
+so_what = "Rewards and streaks start a habit; lasting use needs real progress and control."
+patterns = ['self[- ]determination theory', 'intrinsic motivation', 'extrinsic motivation']
+search = ["self-determination theory", "intrinsic motivation"]
+seminal = { title = "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being", year = 2000 }
+
+[theories.maslow]
+name = "Hierarchy of needs"
+group = "Motivation and needs"
+origin = "Maslow, 1943"
+idea = "Needs run from basic (food, safety) to social, esteem and self-fulfilment; higher needs matter once lower ones are met."
+so_what = "As incomes rise categories move from need to aspiration: from soap to skincare, from cover to wealth."
+patterns = ['hierarchy of needs', 'maslow']
+search = ["hierarchy of needs", "Maslow"]
+seminal = { title = "A theory of human motivation", year = 1943 }
+
+[theories.social_comparison]
+name = "Social comparison"
+group = "Motivation and needs"
+origin = "Festinger, 1954"
+idea = "People judge themselves by comparing with others."
+so_what = "Fuels aspiration (influencers, neighbours) and fintech features like peer benchmarks."
+patterns = ['social comparison', 'upward comparison']
+search = ["social comparison"]
+seminal = { title = "A theory of social comparison processes", year = 1954 }
+
+[theories.social_cognitive]
+name = "Social cognitive theory and self-efficacy"
+group = "Attitudes and intentions"
+origin = "Bandura, 1977; 1986"
+idea = "People act when they believe they can do it (self-efficacy) and learn by watching others."
+so_what = "Demos, tutorials and first-use help build the confidence that drives adoption, from apps to investing."
+patterns = ['social cognitive theory', 'self[- ]efficacy', 'social learning theory', 'observational learning']
+search = ["social cognitive theory", "self-efficacy"]
+seminal = { title = "Self-efficacy: Toward a unifying theory of behavioral change", year = 1977 }
+
+[theories.protection_motivation]
+name = "Protection motivation theory"
+group = "Health behaviour"
+origin = "Rogers, 1975"
+idea = "People protect themselves when a threat feels serious and likely, and the fix works and is easy."
+so_what = "Insurance, health and security products sell when the risk and the remedy are both clear."
+patterns = ['protection motivation']
+search = ["protection motivation theory"]
+seminal = { title = "A protection motivation theory of fear appeals and attitude change", year = 1975 }
+
+[theories.health_consciousness]
+name = "Health consciousness"
+group = "Health behaviour"
+origin = "Gould, 1988"
+idea = "How much people pay attention to their health shapes food, fitness and personal-care choices."
+so_what = "Behind the rise of protein, millets, sugar-free and clean-label products."
+patterns = ['health consciousness', 'health[- ]conscious']
+search = ["health consciousness"]
+seminal = { title = "Consumer attitudes toward health and health care: A differential perspective", year = 1988 }
+
+[theories.food_neophobia]
+name = "Food neophobia"
+group = "Health behaviour"
+origin = "Pliner & Hobden, 1992"
+idea = "Reluctance to try new foods."
+so_what = "New food formats need familiar flavours and sampling; neophobia slows adoption of plant protein and new snacks."
+patterns = ['food neophobia', 'neophobia']
+search = ["food neophobia"]
+seminal = { title = "Development of a scale to measure the trait of food neophobia in humans", year = 1992 }
+
+[theories.norm_activation]
+name = "Norm activation and value-belief-norm"
+group = "Values"
+origin = "Schwartz, 1977; Stern et al., 1999"
+idea = "People act on a moral duty when they see the consequences and feel responsible."
+so_what = "Green products sell when buyers feel personally responsible, not only aware."
+patterns = ['norm activation', 'value[- ]belief[- ]norm', 'personal norms?', 'moral norms?']
+search = ["norm activation", "value-belief-norm"]
+seminal = { title = "A value-belief-norm theory of support for social movements: The case of environmentalism", year = 1999 }
+
+[theories.greenwashing]
+name = "Greenwashing"
+group = "Values"
+origin = "Delmas & Burbano, 2011"
+idea = "Claims that overstate environmental benefits; buyers who spot them punish the brand."
+so_what = "Unproven green claims are a regulatory and trust risk."
+patterns = ['greenwashing', 'green[- ]?wash']
+search = ["greenwashing"]
+seminal = { title = "The drivers of greenwashing", year = 2011 }
+
+[theories.csr]
+name = "Corporate social responsibility and cause marketing"
+group = "Values"
+origin = "Sen & Bhattacharya, 2001; Varadarajan & Menon, 1988"
+idea = "Buyers reward firms they see doing good, if it fits the brand and feels sincere."
+so_what = "India's mandatory CSR spend gives brands stories; fit and sincerity decide whether buyers care."
+patterns = ['corporate social responsibility', '\bCSR\b', 'cause[- ]related marketing']
+search = ["corporate social responsibility", "cause-related marketing"]
+seminal = { title = "Does doing good always lead to doing better? Consumer reactions to corporate social responsibility", year = 2001 }
+
+[theories.task_tech_fit]
+name = "Task-technology fit"
+group = "Adoption of new technology"
+origin = "Goodhue & Thompson, 1995"
+idea = "A technology is used when it fits the task people need to do."
+so_what = "A fintech or app feature wins when it fits a real job (paying a kirana, splitting rent), not because it is new."
+patterns = ['task[- ]technology fit']
+search = ["task-technology fit"]
+seminal = { title = "Task-technology fit and individual performance", year = 1995 }
+
+[theories.is_success]
+name = "Information systems success"
+group = "Adoption of new technology"
+origin = "DeLone & McLean, 1992; 2003"
+idea = "System quality, information quality and service quality drive use and satisfaction."
+so_what = "App reliability and accurate information matter as much as features."
+patterns = ['information systems? success', 'delone', 'system quality', 'information quality']
+search = ["information systems success", "DeLone and McLean"]
+seminal = { title = "The DeLone and McLean model of information systems success: A ten-year update", year = 2003 }
+
+[theories.tech_readiness]
+name = "Technology readiness"
+group = "Adoption of new technology"
+origin = "Parasuraman, 2000"
+idea = "People differ in optimism, innovativeness, discomfort and insecurity about new technology."
+so_what = "Segment users by readiness: early markets look nothing like Bharat users."
+patterns = ['technology readiness']
+search = ["technology readiness"]
+seminal = { title = "Technology Readiness Index (TRI): A multiple-item scale to measure readiness to embrace new technologies", year = 2000 }
+
+[theories.value_adoption]
+name = "Value-based adoption model"
+group = "Adoption of new technology"
+origin = "Kim, Chan & Gupta, 2007"
+idea = "People adopt a technology when its benefits outweigh its costs and effort, judged as overall value."
+so_what = "Consumer apps are judged as products, not as work tools: perceived value, not just usefulness."
+patterns = ['value[- ]based adoption']
+search = ["value-based adoption"]
+seminal = { title = "Value-based adoption of mobile internet: An empirical investigation", year = 2007 }
+
+[theories.self_service]
+name = "Self-service technology"
+group = "Adoption of new technology"
+origin = "Meuter, Ostrom, Roundtree & Bitner, 2000"
+idea = "Customers like self-service when it saves time and works; failures cause sharp dissatisfaction."
+so_what = "Kiosks, chatbots and app-only service cut cost only if they work reliably."
+patterns = ['self[- ]service technolog']
+search = ["self-service technology"]
+seminal = { title = "Self-service technologies: Understanding customer satisfaction with technology-based service encounters", year = 2000 }
+
+[theories.trust_transfer]
+name = "Trust transfer"
+group = "Trust and risk"
+origin = "Stewart, 2003"
+idea = "Trust in a known party (a bank, a marketplace, a friend) carries over to something new linked to it."
+so_what = "New fintechs borrow trust from bank partners, RBI licences and big-brand tie-ups."
+patterns = ['trust transfer']
+search = ["trust transfer"]
+seminal = { title = "Trust transfer on the World Wide Web", year = 2003 }
+
+[theories.algorithm_aversion]
+name = "Algorithm aversion and trust in AI"
+group = "Trust and risk"
+origin = "Dietvorst, Simmons & Massey, 2015"
+idea = "People lose faith in algorithms after seeing them err, more than with humans who err."
+so_what = "Robo-advice and AI shopping assistants need a human touch and explanations to be trusted."
+patterns = ['algorithm aversion', 'robo[- ]advi', 'trust in (artificial intelligence|AI)', 'AI[- ]based recommendations?']
+search = ["algorithm aversion", "robo-advisor", "trust in artificial intelligence"]
+seminal = { title = "Algorithm aversion: People erroneously avoid algorithms after seeing them err", year = 2015 }
+
+[theories.anthropomorphism]
+name = "Anthropomorphism"
+group = "Digital platforms and engagement"
+origin = "Epley, Waytz & Cacioppo, 2007"
+idea = "People treat products, mascots and chatbots as human-like, and respond socially to them."
+so_what = "Human-like assistants and mascots raise warmth and trust when they behave consistently."
+patterns = ['anthropomorphi']
+search = ["anthropomorphism"]
+seminal = { title = "On seeing human: A three-factor theory of anthropomorphism", year = 2007 }
+
+[theories.personalization]
+name = "Personalisation and the privacy paradox"
+group = "Trust and risk"
+origin = "Awad & Krishnan, 2006"
+idea = "People want personalised offers but worry about the data it needs; stated privacy worries often do not change behaviour."
+so_what = "Ask for data with a clear benefit in return; DPDP Act compliance is a trust feature."
+patterns = ['personali[sz]ation', 'privacy paradox']
+search = ["personalization", "privacy paradox"]
+seminal = { title = "The personalization privacy paradox: An empirical evaluation of information transparency and the willingness to be profiled online for personalization", year = 2006 }
+
+[theories.gamification]
+name = "Gamification"
+group = "Digital platforms and engagement"
+origin = "Deterding, Dixon, Khaled & Nacke, 2011"
+idea = "Game elements (points, streaks, levels) in non-game products raise engagement."
+so_what = "Common in fintech, edtech and fitness; check whether usage lasts after the rewards stop."
+patterns = ['gamification', 'gamified']
+search = ["gamification"]
+seminal = { title = "From game design elements to gamefulness: Defining \"gamification\"", year = 2011 }
+
+[theories.customer_experience]
+name = "Customer experience and journey"
+group = "Shopping and retail"
+origin = "Lemon & Verhoef, 2016"
+idea = "Experience builds across every touchpoint before, during and after purchase."
+so_what = "Map the journey: drop-offs at delivery or support can undo great marketing."
+patterns = ['customer experience', 'customer journey', 'touch ?points?']
+search = ["customer experience", "customer journey"]
+seminal = { title = "Understanding customer experience throughout the customer journey", year = 2016 }
+
+[theories.omnichannel]
+name = "Omnichannel shopping"
+group = "Shopping and retail"
+origin = "Verhoef, Kannan & Inman, 2015"
+idea = "Buyers move between online and offline channels: research online, buy in store (webrooming), or the reverse (showrooming)."
+so_what = "D2C brands going offline and retailers going online are both chasing the same channel-hopping buyer."
+patterns = ['omni[- ]?channel', 'multi[- ]?channel', 'showrooming', 'webrooming', 'research shopping', 'cross[- ]channel']
+search = ["omnichannel", "showrooming", "webrooming"]
+seminal = { title = "From multi-channel retailing to omni-channel retailing: Introduction to the special issue on multi-channel retailing", year = 2015 }
+
+[theories.servicescape]
+name = "Store atmospherics and servicescape"
+group = "Shopping and retail"
+origin = "Kotler, 1973; Bitner, 1992"
+idea = "Music, light, scent, layout and crowding in a store or restaurant change mood and spending."
+so_what = "Store design is a lever for cafés, QSR and retail, not decoration."
+patterns = ['servicescapes?', 'store atmospherics?', 'atmospherics', 'store environment']
+search = ["servicescape", "store atmospherics"]
+seminal = { title = "Servicescapes: The impact of physical surroundings on customers and employees", year = 1992 }
+
+[theories.store_brands]
+name = "Private labels and store brands"
+group = "Shopping and retail"
+origin = "Richardson, Dick & Jain, 1994"
+idea = "Retailers' own brands win on price; buyers judge them by cues like packaging and the store's image."
+so_what = "Quick commerce and modern retail private labels squeeze small brands in commodity categories."
+patterns = ['private labels?', 'store brands?', 'own[- ]label']
+search = ["private label", "store brands"]
+seminal = { title = "Extrinsic and intrinsic cue effects on perceptions of store brand quality", year = 1994 }
+
+[theories.cue_utilization]
+name = "Cue utilisation (packaging and labels)"
+group = "Shopping and retail"
+origin = "Olson & Jacoby, 1972"
+idea = "Buyers infer quality from cues: intrinsic (ingredients, taste) and extrinsic (price, brand, pack, labels)."
+so_what = "Packaging, front-of-pack labels and claims do the selling where quality cannot be checked."
+patterns = ['cue utili[sz]ation', 'extrinsic cues?', 'intrinsic cues?', 'packaging cues?', 'front[- ]of[- ]pack']
+search = ["cue utilization", "extrinsic cues", "front-of-pack"]
+
+[theories.loyalty_programs]
+name = "Loyalty programmes"
+group = "Satisfaction and loyalty"
+origin = "Dowling & Uncles, 1997"
+idea = "Points and rewards aim to keep customers; they work best when the core product is already strong."
+so_what = "Programmes mostly reward people who would have bought anyway; measure incremental purchases."
+patterns = ['loyalty programm?es?', 'rewards? programm?es?', 'reward points', 'membership programm?es?']
+search = ["loyalty programme", "loyalty program"]
+seminal = { title = "Do customer loyalty programs really work?", year = 1997 }
+
+[theories.convenience]
+name = "Service convenience"
+group = "Shopping and retail"
+origin = "Berry, Seiders & Grewal, 2002"
+idea = "Buyers weigh time and effort spent deciding, getting, paying and getting help."
+so_what = "Quick commerce and UPI won by removing effort, not by price."
+patterns = ['perceived convenience', 'service convenience', 'shopping convenience', 'time[- ]saving']
+search = ["perceived convenience", "service convenience"]
+seminal = { title = "Understanding service convenience", year = 2002 }
+
+[theories.reference_groups]
+name = "Reference groups and social influence"
+group = "Persuasion and influence"
+origin = "Bearden & Etzel, 1982; Burnkrant & Cousineau, 1975"
+idea = "People follow the groups they belong to or admire, both for information and to fit in."
+so_what = "Peer and family influence is strong in India; referral and community selling exploit it."
+patterns = ['reference groups?', 'peer influence', 'normative influence', 'informational influence', 'social influence', 'peer pressure']
+search = ["reference group", "peer influence", "social influence"]
+seminal = { title = "Reference group influence on product and brand purchase decisions", year = 1982 }
+
+[theories.celebrity_endorsement]
+name = "Celebrity endorsement and meaning transfer"
+group = "Persuasion and influence"
+origin = "McCracken, 1989"
+idea = "A celebrity passes their meanings (glamour, trust, toughness) to the brand they endorse."
+so_what = "Cricketers and film stars sell in India, but fit matters; a mismatch wastes the fee."
+patterns = ['celebrity endorse', 'meaning transfer', 'celebrity advertis']
+search = ["celebrity endorsement"]
+seminal = { title = "Who is the celebrity endorser? Cultural foundations of the endorsement process", year = 1989 }
+
+[theories.ad_attitude]
+name = "Attitude toward the ad and ad scepticism"
+group = "Persuasion and influence"
+origin = "MacKenzie, Lutz & Belch, 1986"
+idea = "Liking or distrusting an ad carries over to the brand."
+so_what = "Skippable, distrusted ads waste spend; native and creator content avoids scepticism."
+patterns = ['attitude towards? (the )?ad', 'advertising scepticism', 'advertising skepticism', 'ad scepticism', 'ad skepticism', 'ad avoidance']
+search = ["attitude toward the ad", "advertising skepticism", "ad avoidance"]
+seminal = { title = "The role of attitude toward the ad as a mediator of advertising effectiveness: A test of competing explanations", year = 1986 }
+
+[theories.mere_exposure]
+name = "Mere exposure"
+group = "Persuasion and influence"
+origin = "Zajonc, 1968"
+idea = "Seeing something repeatedly makes people like it more."
+so_what = "Frequency and shelf presence build preference even without persuasion."
+patterns = ['mere exposure', 'repeated exposure']
+search = ["mere exposure effect"]
+seminal = { title = "Attitudinal effects of mere exposure", year = 1968 }
+
+[theories.nostalgia]
+name = "Nostalgia"
+group = "Persuasion and influence"
+origin = "Holbrook & Schindler, 1991"
+idea = "Longing for the past raises liking of products tied to it."
+so_what = "Revived heritage brands (Campa Cola, retro snacks) sell on memory."
+patterns = ['nostalgi']
+search = ["nostalgia marketing", "nostalgia"]
+seminal = { title = "Echoes of the dear departed past: Some work in progress on nostalgia", year = 1991 }
+
+[theories.sensory_marketing]
+name = "Sensory marketing"
+group = "Persuasion and influence"
+origin = "Krishna, 2012"
+idea = "Sight, sound, smell, taste and touch shape perception and choice, often without awareness."
+so_what = "Fragrance, texture and sound are product features in beauty, food and retail."
+patterns = ['sensory marketing', 'multi[- ]?sensory']
+search = ["sensory marketing"]
+seminal = { title = "An integrative review of sensory marketing: Engaging the senses to affect perception, judgment and behavior", year = 2012 }
+
+[theories.decision_styles]
+name = "Consumer decision-making styles"
+group = "Behavioural economics and decisions"
+origin = "Sproles & Kendall, 1986"
+idea = "Buyers have stable styles: perfectionist, brand-conscious, novelty-seeking, price-conscious, impulsive, confused by choice, loyal."
+so_what = "Segmenting by style explains why the same product needs different pitches."
+patterns = ['decision[- ]making styles?', 'consumer styles inventory', 'shopping orientations?']
+search = ["decision-making styles", "shopping orientation"]
+seminal = { title = "A methodology for profiling consumers' decision-making styles", year = 1986 }
+
+[theories.decision_process]
+name = "Consumer decision process"
+group = "Behavioural economics and decisions"
+origin = "Engel, Kollat & Blackwell, 1968; Howard & Sheth, 1969"
+idea = "Buying runs from need recognition through search and evaluation to purchase and post-purchase feelings."
+so_what = "Find the stage where buyers drop off and fix that stage."
+patterns = ['consumer decision[- ]making process', 'buyer decision process', 'howard[- ]sheth', 'purchase decision process']
+search = ["consumer decision making process", "purchase decision process"]
+
+[theories.dual_process]
+name = "Dual-process thinking (System 1 and 2)"
+group = "Behavioural economics and decisions"
+origin = "Kahneman, 2011"
+idea = "Fast intuitive thinking drives most choices; slow deliberate thinking is used sparingly."
+so_what = "Design for the fast system: defaults, familiar cues, low effort."
+patterns = ['dual[- ]process', 'system 1', 'heuristic[- ]systematic']
+search = ["dual process theory", "heuristic-systematic"]
+
+[theories.social_exchange]
+name = "Social exchange theory"
+group = "Trust and risk"
+origin = "Homans, 1958; Blau, 1964"
+idea = "Relationships last when both sides feel they get back as much as they give."
+so_what = "Explains loyalty to platforms, sellers and communities, and why reciprocity offers work."
+patterns = ['social exchange theory']
+search = ["social exchange theory"]
+seminal = { title = "Social behavior as exchange", year = 1958 }
+
+[theories.relationship_marketing]
+name = "Relationship marketing"
+group = "Satisfaction and loyalty"
+origin = "Berry, 1983"
+idea = "Keeping and growing customers beats one-off transactions."
+so_what = "Retention, repeat rate and lifetime value are the metrics that matter for consumer businesses."
+patterns = ['relationship marketing', 'customer relationship management', 'relationship quality']
+search = ["relationship marketing"]
+
+[theories.clv]
+name = "Customer lifetime value"
+group = "Satisfaction and loyalty"
+origin = "Dwyer, 1989; Berger & Nasr, 1998"
+idea = "A customer is worth the profit from all their future purchases, not one order."
+so_what = "Payback on acquisition cost and cohort retention decide whether a consumer business scales."
+patterns = ['customer lifetime value', '\bCLV\b', 'customer equity']
+search = ["customer lifetime value", "customer equity"]
+
+[theories.sharing_economy]
+name = "Sharing and access-based consumption"
+group = "Markets and strategy"
+origin = "Bardhi & Eckhardt, 2012; Belk, 2014"
+idea = "People pay to use rather than own: rentals, subscriptions, shared rides and spaces."
+so_what = "Behind rental furniture, co-living, ride-hailing and subscription models."
+patterns = ['sharing economy', 'collaborative consumption', 'access[- ]based consumption', 'peer[- ]to[- ]peer (platforms?|sharing)']
+search = ["sharing economy", "collaborative consumption", "access-based consumption"]
+seminal = { title = "You are what you can access: Sharing and collaborative consumption online", year = 2014 }
+
+[theories.bop]
+name = "Bottom of the pyramid"
+group = "Markets and strategy"
+origin = "Prahalad & Hart, 2002; Prahalad, 2004"
+idea = "Low-income buyers are a large market when products are affordable, small and accessible."
+so_what = "Sachets, small-ticket loans and low-data apps are how Bharat is served profitably."
+patterns = ['bottom of (the )?pyramid', 'base of (the )?pyramid', 'low[- ]income consumers?', 'rural consumers?', 'subsistence (consumers|markets)']
+search = ["bottom of the pyramid", "rural consumers", "low-income consumers"]
+
+[theories.frugal_innovation]
+name = "Frugal innovation (jugaad)"
+group = "Markets and strategy"
+origin = "Radjou, Prabhu & Ahuja, 2012"
+idea = "Doing more with less: good-enough products at far lower cost."
+so_what = "India-built low-cost models can win at home and travel to other emerging markets."
+patterns = ['frugal innovation', 'jugaad', 'reverse innovation']
+search = ["frugal innovation", "jugaad"]
+
+[theories.disruptive_innovation]
+name = "Disruptive innovation"
+group = "Markets and strategy"
+origin = "Christensen, 1997"
+idea = "Cheaper, simpler products win neglected buyers first, then move up and displace incumbents."
+so_what = "Look for entrants serving customers the leaders ignore: new-to-credit, first-time investors, Tier-3 buyers."
+patterns = ['disruptive innovation', 'disruptive technolog']
+search = ["disruptive innovation"]
+
+[theories.jtbd]
+name = "Jobs to be done"
+group = "Markets and strategy"
+origin = "Christensen, Hall, Dillon & Duncan, 2016"
+idea = "People 'hire' a product to make progress in a situation; rivals are whatever else does that job."
+so_what = "Defines the real competition: a protein bar competes with a banana and a samosa."
+patterns = ['jobs[- ]to[- ]be[- ]done', '\bJTBD\b']
+search = ["jobs to be done"]
+
+[theories.fogg]
+name = "Fogg behaviour model"
+group = "Digital platforms and engagement"
+origin = "Fogg, 2009"
+idea = "A behaviour happens when motivation, ability and a prompt come together."
+so_what = "Make the action easy and prompt it at the right moment; motivation alone is not enough."
+patterns = ['fogg behaviou?r model', 'persuasive (technology|design)']
+search = ["Fogg behavior model", "persuasive technology"]
+seminal = { title = "A behavior model for persuasive design", year = 2009 }
+
+[theories.digital_divide]
+name = "Digital divide and digital literacy"
+group = "Adoption of new technology"
+origin = "van Dijk, 2005"
+idea = "Access to devices is not enough; skills and usage gaps split who benefits from digital services."
+so_what = "Vernacular, voice and assisted models reach users who struggle with apps."
+patterns = ['digital divide', 'digital literacy', 'digital skills']
+search = ["digital divide", "digital literacy"]
+
+[theories.financial_inclusion]
+name = "Financial inclusion"
+group = "Financial behaviour"
+origin = "World Bank Global Findex, 2011 onwards"
+idea = "Access to and use of basic financial services: accounts, payments, credit, insurance."
+so_what = "Jan Dhan, UPI and Aadhaar opened accounts; the business is in turning access into usage."
+patterns = ['financial inclusion', 'unbanked', 'underbanked', 'financial exclusion']
+search = ["financial inclusion", "unbanked"]
+
+[theories.risk_tolerance]
+name = "Risk tolerance"
+group = "Financial behaviour"
+origin = "Grable & Lytton, 1999"
+idea = "How much financial risk a person is willing to take, shaped by age, income, knowledge and gender."
+so_what = "Explains product fit for first-time investors and the pull of guaranteed products."
+patterns = ['risk tolerance', 'risk appetite', 'risk attitudes?', 'risk aversion']
+search = ["risk tolerance", "risk attitude"]
+seminal = { title = "Financial risk tolerance revisited: The development of a risk assessment instrument", year = 1999 }
+
+[theories.regret]
+name = "Regret theory"
+group = "Financial behaviour"
+origin = "Bell, 1982; Loomes & Sugden, 1982"
+idea = "People choose to avoid the regret of a decision going wrong."
+so_what = "Explains holding losing stocks, buying extended warranties and preferring defaults."
+patterns = ['regret theory', 'regret aversion', 'anticipated regret']
+search = ["regret aversion", "anticipated regret"]
+seminal = { title = "Regret theory: An alternative theory of rational choice under uncertainty", year = 1982 }
+
+[theories.debt_behaviour]
+name = "Debt literacy and over-indebtedness"
+group = "Financial behaviour"
+origin = "Lusardi & Tufano, 2015"
+idea = "People who misunderstand interest and debt borrow more expensively and get into trouble."
+so_what = "BNPL and small-ticket credit grow fast; repayment stress is the risk to watch."
+patterns = ['debt literacy', 'over[- ]?indebtedness', 'credit card debt', 'borrowing behaviou?r', 'buy now,? pay later']
+search = ["over-indebtedness", "debt literacy", "buy now pay later"]
+seminal = { title = "Debt literacy, financial experiences, and overindebtedness", year = 2015 }
+
+[theories.life_cycle]
+name = "Life-cycle hypothesis"
+group = "Financial behaviour"
+origin = "Modigliani & Brumberg, 1954"
+idea = "People spread consumption over their life, borrowing young, saving in mid-life and spending in old age."
+so_what = "Product needs shift with life stage: credit for the young, savings and insurance later."
+patterns = ['life[- ]cycle hypothesis', 'consumption smoothing', 'permanent income']
+search = ["life cycle hypothesis", "consumption smoothing"]
+
+[theories.money_attitudes]
+name = "Money attitudes"
+group = "Financial behaviour"
+origin = "Yamauchi & Templer, 1982"
+idea = "People differ in what money means to them: power, security, anxiety, achievement."
+so_what = "Shapes saving, spending and investing styles more than income alone."
+patterns = ['money attitudes?', 'attitudes? towards? money', 'love of money']
+search = ["money attitudes"]
+seminal = { title = "The development of a money attitude scale", year = 1982 }

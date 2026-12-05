@@ -15,7 +15,7 @@ import json
 import sys
 
 from . import db
-from .collectors import interest, news, papers, sebi_drhp, upi
+from .collectors import interest, news, papers, sebi_drhp, theory_papers, upi
 from .http import Blocked, PoliteClient
 
 COLLECTORS = {
@@ -23,6 +23,7 @@ COLLECTORS = {
     "sebi": ("sebi_drhp", lambda conn, client, a: sebi_drhp.run(
         conn, client, download_pdfs=a.download_pdfs)),
     "papers": ("openalex", lambda conn, client, a: papers.run(conn, client, a)),
+    "theory-papers": ("openalex", lambda conn, client, a: theory_papers.run(conn, client, a)),
     "news": ("google_news", lambda conn, client, a: news.run(conn, client, a)),
     "interest": ("wikipedia_pageviews", lambda conn, client, a: interest.run(conn, client, a)),
 }
@@ -342,7 +343,7 @@ def main(argv=None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("collect", help="run collectors")
     c.add_argument("names", nargs="*", choices=list(COLLECTORS))
-    c.add_argument("--products", help="papers/news only: comma-separated topic ids (default: those due)")
+    c.add_argument("--products", help="papers/news/theory-papers only: comma-separated topic or theory ids (default: those due)")
     c.add_argument("--limit", type=int, default=None, help="papers/news only: at most this many topics")
     c.add_argument("--download-pdfs", action="store_true",
                    help="also download PDFs of SEBI filings tagged fintech/d2c")
@@ -403,11 +404,20 @@ def main(argv=None) -> int:
     su.add_argument("--max-minutes", type=float, default=300)
     su.add_argument("--model", help="override the model in config/settings.toml")
     su.set_defaults(func=cmd_summaries)
+    ts = sub.add_parser("theory-shards", help="JSON list of theory-id lists for the theory-papers matrix (for CI)")
+    ts.add_argument("--jobs", type=int, default=12)
+    ts.set_defaults(func=cmd_theory_shards)
     sf = sub.add_parser("fact-sheet", help="print the fact sheet a summary is written from (no model)")
     sf.add_argument("topic")
     sf.set_defaults(func=cmd_fact_sheet)
     args = p.parse_args(argv)
     return args.func(args)
+
+
+def cmd_theory_shards(args) -> int:
+    from .collectors.theory_papers import shards
+    print(json.dumps(shards(args.jobs)))
+    return 0
 
 
 def cmd_summary_shards(args) -> int:

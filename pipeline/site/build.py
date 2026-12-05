@@ -202,6 +202,11 @@ class Data:
         self.names = filestore.load_names()
         from ..collectors.interest import load_all as load_interest
         from ..extract.summaries import load_all as load_summaries
+        from ..collectors.theory_papers import load_all as load_theory_files
+        from ..products import theories_in
+        self.theory_files = load_theory_files()
+        for p in self.papers.values():           # re-tag with the current theory list (it grows)
+            p["theories"] = theories_in(p["title"] + " " + (p.get("abstract") or ""))
         self.interest = load_interest()
         self.summaries = load_summaries()
         self.paper_links = {t: f.get("papers", []) for t, f in self.topic_files.items()}

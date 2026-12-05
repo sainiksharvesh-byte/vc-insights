@@ -196,10 +196,10 @@ def fetch_topic(session, pid: str, topic: dict, sector: str, since: str | None) 
     Pages through results by relevance and stops when a page yields almost nothing relevant."""
     q = search_query(topic, sector)
     extra = f",from_created_date:{since[:10]}" if since else ""
-    cursor, found, kept, seen = "*", 0, [], set()
+    found, kept, seen = 0, [], set()
     for page in range(MAX_PAGES):
         params = {**_params(q, extra), "sort": "relevance_score:desc", "per-page": PER_PAGE,
-                  "select": SELECT, "cursor": cursor}
+                  "select": SELECT, "page": page + 1}
         data = _get(session, params)
         found = data.get("meta", {}).get("count", 0)
         results = data.get("results", [])
@@ -216,8 +216,8 @@ def fetch_topic(session, pid: str, topic: dict, sector: str, since: str | None) 
             p["_score"] = score(p, (w.get("relevance_score") or 0) / first_top, pid)
             kept.append(p)
             n_page += 1
-        cursor = data.get("meta", {}).get("next_cursor")
-        if not cursor or len(results) < PER_PAGE or n_page < MIN_KEEP_PER_PAGE:
+        # numbered pages: OpenAlex refuses cursor paging (HTTP 401) on later pages without a key
+        if len(results) < PER_PAGE or n_page < MIN_KEEP_PER_PAGE:
             break
     years = {}
     if not since:                            # research volume per year, for the trend chart

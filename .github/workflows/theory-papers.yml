@@ -1,0 +1,100 @@
+name: theory-papers
+
+# Indian consumer studies found through the theories they apply (pipeline/collectors/theory_papers.py),
+# from OpenAlex. Without a key OpenAlex gives each IP address a small free daily budget, so the due
+# theories are split over parallel jobs; anything cut short continues the next day.
+#   plan    - which theories are due -> one list per job
+#   search  - one job per list
+#   save    - merge every job's papers and theory files and commit
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # daily, 09:00 IST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: theory-papers
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.list.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - id: list
+        run: |
+          shards=$(python -m pipeline.run theory-shards --jobs 12)
+          echo "Shards: $shards"
+          echo "shards=$shards" >> "$GITHUB_OUTPUT"
+
+  search:
+    needs: plan
+    if: needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        theories: ${{ fromJson(needs.plan.outputs.shards) }}
+    env:
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Search
+        run: python -m pipeline.run collect theory-papers --products "${{ matrix.theories }}"
+      - id: name
+        if: always()
+        run: echo "id=$(echo '${{ matrix.theories }}' | cut -d, -f1)" >> "$GITHUB_OUTPUT"
+      - name: Keep this job's results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: theory-papers-${{ steps.name.outputs.id }}
+          path: |
+            data/research/papers
+            data/research/theories
+          retention-days: 7
+          if-no-files-found: ignore
+
+  save:
+    needs: [plan, search]
+    if: always() && needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: theory-papers-*
+          path: parts
+      - name: Merge results and save
+        run: |
+          git config user.name "research-bot"
+          git config user.email "research-bot@users.noreply.github.com"
+          python - <<'PY'
+          from pathlib import Path
+          from pipeline import filestore
+          for part in sorted(Path("parts").iterdir()):
+              # upload-artifact keeps the common root: parts/<job>/papers, parts/<job>/theories
+              root = part / "data" / "research" if (part / "data").exists() else part
+              n = filestore.merge_tree(root, filestore.RESEARCH)
+              print(part.name, n, "files merged")
+          PY
+          python -m pipeline.dbmerge save-text "data: theory papers $(date -u +%F)"
