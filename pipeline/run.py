@@ -15,7 +15,7 @@ import json
 import sys
 
 from . import db
-from .collectors import companies_wd, interest, news, papers, sebi_drhp, theory_papers, upi
+from .collectors import companies_wd, financials, interest, news, papers, sebi_drhp, shelf, theory_papers, upi
 from .http import Blocked, PoliteClient
 
 COLLECTORS = {
@@ -26,6 +26,8 @@ COLLECTORS = {
     "theory-papers": ("openalex", lambda conn, client, a: theory_papers.run(conn, client, a)),
     "news": ("google_news", lambda conn, client, a: news.run(conn, client, a)),
     "companies": ("wikidata_companies", lambda conn, client, a: companies_wd.run(conn, client, a)),
+    "shelf": ("open_food_facts", lambda conn, client, a: shelf.run(conn, client, a)),
+    "financials": ("google_news", lambda conn, client, a: financials.run(conn, client, a)),
     "interest": ("wikipedia_pageviews", lambda conn, client, a: interest.run(conn, client, a)),
 }
 
@@ -344,8 +346,8 @@ def main(argv=None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("collect", help="run collectors")
     c.add_argument("names", nargs="*", choices=list(COLLECTORS))
-    c.add_argument("--products", help="papers/news/theory-papers only: comma-separated topic or theory ids (default: those due)")
-    c.add_argument("--limit", type=int, default=None, help="papers/news only: at most this many topics")
+    c.add_argument("--products", help="papers/news/theory-papers/shelf only: comma-separated topic or theory ids (default: those due)")
+    c.add_argument("--limit", type=int, default=None, help="papers/news/financials only: at most this many topics or searches")
     c.add_argument("--download-pdfs", action="store_true",
                    help="also download PDFs of SEBI filings tagged fintech/d2c")
     c.set_defaults(func=cmd_collect)

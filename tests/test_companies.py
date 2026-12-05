@@ -2,6 +2,7 @@ import unittest
 
 from pipeline.collectors.companies_wd import is_business, norm
 from pipeline.deals import money, parse
+from pipeline.finparse import parse as fin
 from pipeline.site.companies import not_company
 
 
@@ -44,6 +45,39 @@ class Names(unittest.TestCase):
         self.assertTrue(not_company({"description": "branch of Bank of Maharashtra", "type": []}))
         self.assertTrue(not_company({"description": "Indian NGO", "type": ["Q163740"]}))
         self.assertFalse(not_company({"description": "Indian private sector bank", "type": ["Q22687"]}))
+
+
+
+class Financials(unittest.TestCase):
+    def test_revenue_and_loss(self):
+        p = fin("Zepto doubles revenue in FY26, losses widen to Rs 5,905 Cr")
+        self.assertEqual((p["company"], p["fy"]), ("Zepto", "FY26"))
+        f = {x["metric"]: x for x in p["figures"]}
+        self.assertEqual(f["revenue"]["growth"], 100)
+        self.assertEqual(f["loss"]["inr_cr"], 5905)
+        self.assertEqual(f["loss"]["direction"], "widened")
+
+    def test_two_figures_one_clause_each(self):
+        p = fin("Dhan parent posts Rs 905 Cr revenue and Rs 326 Cr profits in FY26")
+        f = {x["metric"]: x["inr_cr"] for x in p["figures"]}
+        self.assertEqual(f, {"revenue": 905, "profit": 326})
+        self.assertTrue(p["parent"])
+
+    def test_names(self):
+        self.assertEqual(fin("Zetwerk’s revenue rebounds 24% to Rs 15,900 Cr in FY26")["company"], "Zetwerk")
+        self.assertEqual(fin("boAt’s FY25 revenue falls 5% to Rs 3,097 Cr; loss narrows")["company"], "boAt")
+        self.assertEqual(fin("Ice cream brand Hocco's revenue jumps 60% to Rs 225 crore in FY25")["company"], "Hocco")
+        self.assertEqual(fin("Razorpay consolidated revenue grows 17% in FY26 to Rs 4,401 crore")["company"], "Razorpay")
+        self.assertEqual(fin("Mamaearth parent Honasa Consumer Q2 net profit rises 30% to Rs 39 crore")["company"], "Honasa Consumer")
+        self.assertEqual(fin("TBX (formerly TransBnk) revenue jumps over 5X to Rs 80 Cr in FY26")["company"], "TBX")
+
+    def test_quarters_and_plans(self):
+        self.assertEqual(fin("Swiggy reports net loss of Rs 1,092 crore in Q2")["quarter"], "Q2")
+        self.assertIsNone(fin("Iceberg Organic targets Rs 750 crore revenue with 100+ outlets by 2029"))
+        self.assertIsNone(fin("Air India gets a Rs 30,000-crore lifeline, but can its new CEO cut the losses?"))
+
+    def test_lakh_crore(self):
+        self.assertEqual(parse("Reliance revenue at Rs 10 lakh crore")["inr_cr"], 1e6)
 
 
 if __name__ == "__main__":

@@ -13,8 +13,8 @@ import re
 INR_PER_USD = 85.0
 
 _NUM = r"(\d[\d,]*(?:\.\d+)?)"
-INR = re.compile(r"(?:Rs\.?|₹|INR)\s*" + _NUM + r"\s*(crores?|cr|lakhs?|lacs?|lkh|bn|billion|mn|million|k)?\b", re.I)
-USD = re.compile(r"(?:US\$|\$|USD)\s*" + _NUM + r"\s*(million|mn|mln|m|billion|bn|b|k|thousand)?\b", re.I)
+INR = re.compile(r"(?:Rs\.?|₹|INR)\s*" + _NUM + r"[\s-]*(lakh[\s-]*crores?|crores?|cr|lakhs?|lacs?|lkh|bn|billion|mn|million|k)?\b", re.I)
+USD = re.compile(r"(?:US\$|\$|USD)\s*" + _NUM + r"[\s-]*(million|mn|mln|m|billion|bn|b|k|thousand)?\b", re.I)
 VALUATION_AFTER = re.compile(r"^\W{0,3}(\w+\W+){0,2}valuation", re.I)
 VALUATION_BEFORE = re.compile(r"(valuation|valued|valuing)\W+(\w+\W+){0,2}$", re.I)
 ROUND = re.compile(r"\b(pre[- ]seed|seed|angel|pre[- ]series[- ]?[a-f]|series[- ]?[a-h]\d?|bridge|venture debt|debt|"
@@ -29,6 +29,8 @@ NOT_INVESTOR = {"Existing", "Investors", "Others", "Its", "The", "Series", "Rs",
 def _scale_inr(v: float, unit: str) -> float:
     """₹ crore."""
     u = (unit or "").lower()
+    if u.startswith("lakh") and "cr" in u:
+        return v * 1e5
     if u.startswith(("cr", "crore")):
         return v
     if u.startswith(("lakh", "lac", "lkh")):

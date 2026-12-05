@@ -1,0 +1,40 @@
+name: financials
+
+# Results headlines (revenue, profit, loss by fiscal year) from Google News RSS, headlines only.
+# Google refuses after roughly 80 quick searches, so 60 searches run every 2 hours, an hour apart
+# from news-collect. The first rounds backfill two years from outlets that report company filings,
+# then every product is searched each month.
+on:
+  schedule:
+    - cron: "45 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Searches in this round"
+        default: "60"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: financials
+  cancel-in-progress: false
+
+jobs:
+  financials:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Results headlines
+        continue-on-error: true
+        run: python -m pipeline.run collect financials --limit ${{ github.event.inputs.limit || '60' }}
+      - name: Save
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          python -m pipeline.dbmerge save-text "data: results headlines $(date -u +%F)"

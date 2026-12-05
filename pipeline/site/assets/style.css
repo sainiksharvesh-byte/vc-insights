@@ -339,3 +339,6 @@ table.screener td:first-child { min-width: 220px; }
 table.facts th { text-align: left !important; width: 190px; color: var(--ink-3); font-size: 12px; text-transform: uppercase;
   letter-spacing: .05em; border-bottom: 1px solid var(--grid); font-weight: 600; vertical-align: top; }
 table.facts td { min-width: 0 !important; }
+ul.insights { margin: 0; padding-left: 20px; font-family: var(--serif); font-size: 17px; line-height: 1.6; }
+ul.insights li { margin: 4px 0; }
+td .up { color: #15803d; } td .down { color: #b91c1c; }

@@ -6,7 +6,7 @@ name: site
 
 on:
   workflow_run:
-    workflows: [collect, extract, news, summaries, theory-papers, companies]
+    workflows: [collect, extract, news, summaries, theory-papers, companies, shelf, financials]
     types: [completed]
   push:
     branches: [main]

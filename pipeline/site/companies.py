@@ -18,10 +18,12 @@ import html
 import json
 import re
 from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
 
 from ..collectors.companies_wd import load_all as load_wd, norm
 from ..collectors.news import EVENT_NAMES
 from ..deals import INR_PER_USD, money, parse
+from ..finparse import parse as fin_parse
 from ..extract.news_names import GENERIC, KEEP_KINDS, _norm
 from ..filestore import read_json
 from ..newsclean import wrong_topic
@@ -65,6 +67,42 @@ def not_company(r: dict) -> bool:
     return bool(set(r.get("type", [])) & NOT_COMPANY_TYPES) or bool(NOT_COMPANY_DESC.search(r.get("description", "")))
 
 
+SHELF_SUFFIX = re.compile(r"\s+(?:ice ?creams?|foods?|food products|products|beverages|cosmetics|naturals|pvt|private)$")
+
+
+def brand_norm(brand: str) -> str:
+    """Shelf brand -> registry key: "Havmor Ice Cream", "HAVMOR" -> "havmor"; "Papacream x Rhea Kapoor" -> "papacream"."""
+    k = norm(brand)
+    k = re.split(r" x ", k)[0]
+    k = re.sub(r"\b(\w+) s\b", r"\1s", k)              # "kwality wall s" -> "kwality walls"
+    k2 = SHELF_SUFFIX.sub("", k)
+    return k2 if len(k2) >= 3 else k
+
+
+def display_name(names: Counter) -> str:
+    """The most used spelling, preferring one with capitals ("NIC" over "nic"); all-lowercase gets title case."""
+    short_caps = lambda n: len(n) <= 4 and n.isupper()             # acronyms: NIC, BRB
+    best = max(names.items(), key=lambda x: (x[0] != x[0].lower(), short_caps(x[0]) or not x[0].isupper(),
+                                             short_caps(x[0]), x[1]))[0]
+    return best if best != best.lower() else best.title()
+
+
+def compact(k: str) -> str:
+    """Spacing-free key, so "milky mist" and "milkymist", "huber and holly" and "huber holly" meet."""
+    c = re.sub(r"\b(and|the)\b|\s+", "", k)
+    return c[:-1] if c.endswith("s") and len(c) > 5 else c          # "dinshaws" and "dinshaw" meet
+
+
+def load_shelf() -> dict:
+    from ..collectors.shelf import load_all
+    return load_all()
+
+
+def load_fin() -> list:
+    from ..collectors.financials import load_all
+    return load_all()
+
+
 class Registry:
     def __init__(self, data, L):
         from ..config import DATA_DIR
@@ -83,7 +121,8 @@ class Registry:
             c = self.cos.get(key)
             if c is None:
                 c = self.cos[key] = {"key": key, "names": Counter(), "wd": wd.get(key), "segments": Counter(), "articles": [],
-                                     "deals": [], "invested": [], "papers": [], "filing": None}
+                                     "deals": [], "invested": [], "papers": [], "filing": None, "fin": [],
+                                     "shelf": defaultdict(list), "owners": Counter()}
             c["names"][name] += 1
             return c
 
@@ -132,16 +171,72 @@ class Registry:
             c["filing"] = d
             if d.get("industry"):
                 c.setdefault("filing_industry", d["industry"])
+        key_of = lambda k: lookup.get(k) or by_norm.get(k) or "n:" + k
+        by_compact = {}
+        for k, q in list(by_norm.items()) + list(lookup.items()):
+            by_compact.setdefault(compact(k), q)
+        for key in self.cos:
+            if key.startswith("n:"):
+                by_compact.setdefault(compact(key[2:]), key)
+
+        def shelf_key(k):
+            ck = compact(k)
+            return lookup.get(k) or by_norm.get(k) or by_compact.setdefault(ck, "n:" + k)
+        # 4. brands on Indian shelves (Open Food Facts family): every brand in every mapped product
+        for pid, rec in load_shelf().items():
+            if pid not in T:
+                continue
+            for pack in rec.get("packs", []):
+                for brand in pack["brands"][:2]:
+                    k = brand_norm(brand)
+                    if not k or k in GENERIC or len(compact(k)) < 3:
+                        continue
+                    c = get(shelf_key(k), brand)
+                    c["shelf"][pid].append(pack)
+                    c["segments"][pid] += 1
+                    if pack.get("owner"):
+                        c["owners"][pack["owner"]] += 1
+        # 5. results headlines: revenue, profit, loss by fiscal year
+        seen_fin = set()
+        # results outlets may introduce a new company; a general news headline only adds figures to a known one
+        fin_items = [(it, it.get("topics", []), True) for it in load_fin()]
+        fin_items += [(a, [t for t in a["all_topics"] if t in T], False) for a in L.reps if a["event"] == "financials"]
+        for it, topics, may_add in fin_items:
+            if it["id"] in seen_fin:
+                continue
+            seen_fin.add(it["id"])
+            p = fin_parse(it["title"])
+            if not p or not p["company"]:
+                continue
+            k = norm(p["company"])
+            if not k or k in GENERIC:
+                continue
+            key = lookup.get(k) or by_norm.get(k) or by_compact.get(compact(k)) or "n:" + k
+            if not may_add and key not in self.cos:
+                continue
+            c = get(key, p["company"])
+            c["fin"].append({**p, "a": it})
+            c["segments"].update(t for t in topics if not wrong_topic(it["title"], T[t]))
         # names, slugs, primary segment
         used = set()
         for key, c in self.cos.items():
-            c["name"] = c["wd"]["name"] if c["wd"] and c["wd"].get("name") else c["names"].most_common(1)[0][0]
+            c["name"] = c["wd"]["name"] if c["wd"] and c["wd"].get("name") else display_name(c["names"])
             base = re.sub(r"[^a-z0-9]+", "-", c["name"].lower()).strip("-")[:50] or "company"
             slug = base if base not in used else f"{base}-{key.replace('n:', '').replace(' ', '-')}"[:70]
             used.add(slug)
             c["slug"] = slug
             c["articles"].sort(key=lambda a: a["published"], reverse=True)
             c["deals"].sort(key=lambda d: d["a"]["published"], reverse=True)
+            c["fin"].sort(key=lambda f: f["a"]["published"], reverse=True)
+            years = {}
+            for f in c["fin"]:                       # newest headline wins for each year and metric
+                if f["fy"] and not f["quarter"]:
+                    for fig in f["figures"]:
+                        if fig.get("inr_cr") is not None and fig["inr_cr"] < 0.05:
+                            fig = {k: v for k, v in fig.items() if k not in ("inr_cr", "text")}
+                        if len(fig) > 1:
+                            years.setdefault(f["fy"], {}).setdefault(fig["metric"], {**fig, "a": f["a"]})
+            c["years"] = dict(sorted(years.items(), reverse=True))
             prods = [t for t, _ in c["segments"].most_common() if T[t]["kind"] == "product"]
             cats = [t for t, _ in c["segments"].most_common() if T[t]["kind"] == "category"]
             c["primary"] = (prods or cats or [None])[0]
@@ -200,7 +295,23 @@ class Registry:
                 "founded": w.get("founded", ""), "hq": ", ".join(w["labels"].get(q, "") for q in w.get("hq", [])[:1]) if w else "",
                 "status": "Listed" if listed else ("Part of " + parent[0] if parent and parent[0] else ("Private" if w else "")),
                 "employees": (w.get("employees") or [{}])[-1].get("value") if w.get("employees") else None,
-                "revenue_cr": _inr_cr(w["revenue"][-1]) if w.get("revenue") and _inr_cr(w["revenue"][-1]) else None}
+                "revenue_cr": _inr_cr(w["revenue"][-1]) if w.get("revenue") and _inr_cr(w["revenue"][-1]) else None,
+                "revenue_year": w["revenue"][-1].get("year", "") if w.get("revenue") else "",
+                **self.latest(c), "packs": sum(len(v) for v in c["shelf"].values())}
+
+    @staticmethod
+    def latest(c) -> dict:
+        """Latest fiscal year's revenue and profit/loss from results headlines."""
+        out = {"fin_fy": "", "fin_rev": None, "fin_growth": None, "fin_pl": None}
+        for fy, m in c.get("years", {}).items():
+            if out["fin_rev"] is None and m.get("revenue", {}).get("inr_cr") is not None:
+                out.update(fin_fy=fy, fin_rev=m["revenue"]["inr_cr"], fin_growth=m["revenue"].get("growth"))
+            if out["fin_pl"] is None:
+                if m.get("profit", {}).get("inr_cr") is not None:
+                    out["fin_pl"] = (fy, m["profit"]["inr_cr"])
+                elif m.get("loss", {}).get("inr_cr") is not None:
+                    out["fin_pl"] = (fy, -m["loss"]["inr_cr"])
+        return out
 
 
 # -------------------------------------------------------------------- rendering
@@ -209,10 +320,40 @@ def _seg_links(c, T, root, n=3):
     return ", ".join(f'<a href="{root}product/{t}.html">{E(T[t]["name"])}</a>' for t, _ in c["segments"].most_common(n))
 
 
+def prominence(c, year_ago) -> float:
+    """Order for company tables: news attention, then reported financials, shelf presence and a Wikidata record."""
+    return (5 * sum(1 for a in c["articles"] if a["published"] >= year_ago) + 20 * bool(c.get("years"))
+            + min(sum(len(v) for v in c["shelf"].values()), 40) + 3 * bool(c["wd"]))
+
+
+def cr(v) -> str:
+    return f"₹{v:,.0f} cr" if abs(v) >= 10 else f"₹{v:,.1f} cr"
+
+
+def rev_cell(s) -> str:
+    """Revenue: the latest fiscal year from results headlines, else Wikidata's latest figure."""
+    if s["fin_rev"] is not None:
+        g = f' · {s["fin_growth"]:+.0f}%' if s["fin_growth"] is not None else ""
+        return f'<td class="num" data-v="{s["fin_rev"]:.1f}">{cr(s["fin_rev"])}<div class="pm">{E(s["fin_fy"])}{g}</div></td>'
+    if s["revenue_cr"]:
+        return (f'<td class="num" data-v="{s["revenue_cr"]:.1f}">{cr(s["revenue_cr"])}'
+                f'<div class="pm">{E(s["revenue_year"])} · Wikidata</div></td>')
+    return '<td class="num" data-v="0"></td>'
+
+
+def pl_cell(s) -> str:
+    if not s["fin_pl"]:
+        return '<td class="num" data-v="0"></td>'
+    fy, v = s["fin_pl"]
+    word = "profit" if v >= 0 else "loss"
+    return (f'<td class="num" data-v="{v:.1f}"><span class="{"up" if v >= 0 else "down"}">{"" if v >= 0 else "−"}{cr(abs(v))}</span>'
+            f'<div class="pm">{E(fy)} {word}</div></td>')
+
+
 def table(b, R: Registry, cos, root="../", year_ago="", limit=None, tid="ct", industry_col=False) -> str:
     T = R.data.products
     rows = []
-    cos = sorted(cos, key=lambda c: (-len([a for a in c["articles"] if a["published"] >= year_ago]), -bool(c["wd"]), c["name"]))
+    cos = sorted(cos, key=lambda c: (-prominence(c, year_ago), c["name"]))
     for c in cos[:limit] if limit else cos:
         s = R.stats(c, year_ago)
         desc = (c["wd"] or {}).get("description", "")
@@ -224,14 +365,17 @@ def table(b, R: Registry, cos, root="../", year_ago="", limit=None, tid="ct", in
             + f'<td class="left">{_seg_links(c, T, root, 2)}</td>'
             f'<td class="num" data-v="{E(s["founded"] or "0")}">{E(s["founded"])}</td>'
             f'<td class="left">{E(s["hq"])}</td><td class="left">{E(s["status"])}</td>'
-            f'<td class="num" data-v="{s["revenue_cr"] or 0:.0f}">{f"₹{s["revenue_cr"]:,.0f} cr" if s["revenue_cr"] else ""}</td>'
+            + rev_cell(s) + pl_cell(s) +
+            f'<td class="num" data-v="{s["packs"]}">{s["packs"] or ""}</td>'
             f'<td class="num" data-v="{s["employees"] or 0:.0f}">{f"{s["employees"]:,.0f}" if s["employees"] else ""}</td>'
             f'<td class="num" data-v="{s["stories"]}">{s["stories"] or ""}</td>'
             f'<td class="num" data-v="{s["raised"]:.3f}">{money(s["raised"]) if s["raised"] else ""}</td>'
             f'<td class="num" data-v="{E(s["last_deal"])}">{E(s["last_deal"])}</td></tr>')
     head = ('<thead><tr><th data-sort="t">Company</th>' + ('<th data-sort="t">Industry</th>' if industry_col else "")
             + '<th data-sort="t">Segments</th><th class="num" data-sort="n">Founded</th><th data-sort="t">HQ</th>'
-            '<th data-sort="t">Status</th><th class="num" data-sort="n">Revenue</th><th class="num" data-sort="n">Employees</th>'
+            '<th data-sort="t">Status</th><th class="num" data-sort="n">Revenue</th><th class="num" data-sort="n">Profit / loss</th>'
+            '<th class="num" data-sort="n" title="Packs listed in Open Food Facts and sister databases">Packs</th>'
+            '<th class="num" data-sort="n">Employees</th>'
             '<th class="num" data-sort="n">News, 12m</th><th class="num" data-sort="n">Raised, 12m</th>'
             '<th class="num" data-sort="n">Last deal</th></tr></thead>')
     return f'<div class="scroll"><table class="data left sortable screener">{head}<tbody id="{tid}">{"".join(rows)}</tbody></table></div>'
@@ -247,7 +391,9 @@ def segment_section(b, R: Registry, t, year_ago) -> str:
                    f'<div class="filters"><input class="lf" data-for="ct" type="search" placeholder="Filter companies"></div>'
                    + table(b, R, cos, "../", year_ago),
                    f"Every company found in this segment: {n_wd} from Wikidata's records of Indian businesses, the rest named "
-                   "in Indian business news. Revenue and employees are Wikidata's latest figure; raised is the sum of amounts "
+                   "in Indian business news, or found on Indian shelves (packs in Open Food Facts and its sister databases). "
+                   "Revenue and profit or loss are the latest fiscal year reported in results headlines (else Wikidata's "
+                   "latest figure); packs counts products listed, not sales; raised is the sum of amounts "
                    f"stated in funding headlines (approximate, ₹{INR_PER_USD:.0f}/$). Click a column to sort.")
 
 
@@ -270,6 +416,134 @@ def deals_rows(deals, root, T, with_company=False, R=None):
             f'<tbody>{"".join(rows)}</tbody></table></div>')
 
 
+FIN_NOTE = ("Read by fixed rules from results headlines (Entrackr, Inc42, Moneycontrol, ET and others report companies' "
+            "filings with the Ministry of Corporate Affairs and stock exchanges). Each figure links to the headline it comes "
+            "from; ₹ crore, US$ at ₹85/$. Fiscal years end in March (FY26 = Apr 2025 to Mar 2026). Check the filing before "
+            "relying on a number.")
+METRIC_NAMES = {"revenue": "Revenue", "profit": "Profit", "loss": "Loss", "ebitda": "EBITDA", "gmv": "GMV", "arr": "ARR"}
+
+
+def _src(a, text) -> str:
+    return (f'<a href="{E(a["link"])}" target="_blank" rel="noopener" title="{E(a["title"])} · {E(a["source"])}, '
+            f'{E(a["published"][:10])}">{text}</a>')
+
+
+def _fig(f) -> str:
+    v = cr(f["inr_cr"]) if f.get("inr_cr") is not None else ""
+    g = f'{f["growth"]:+.0f}%' if f.get("growth") is not None else ""
+    d = f.get("direction", "")
+    return " · ".join(x for x in (v, g, d) if x)
+
+
+def fin_table(b, c) -> str:
+    years = c.get("years", {})
+    out = ""
+    if years:
+        cols = [m for m in METRIC_NAMES if any(m in y for y in years.values())]
+        rows = "".join(f'<tr><td><b>{E(fy)}</b></td>' + "".join(
+            f'<td class="num">{_src(y[m]["a"], E(_fig(y[m])))}</td>' if m in y else '<td></td>' for m in cols) + '</tr>'
+            for fy, y in years.items())
+        out += ('<div class="scroll"><table class="data left"><thead><tr><th>Year</th>'
+                + "".join(f'<th class="num">{METRIC_NAMES[m]}</th>' for m in cols) + f'</tr></thead><tbody>{rows}</tbody></table></div>')
+        rev = sorted((fy, y["revenue"]["inr_cr"]) for fy, y in years.items() if y.get("revenue", {}).get("inr_cr") is not None)
+        pl = sorted((fy, y["profit"]["inr_cr"] if y.get("profit", {}).get("inr_cr") is not None else -y["loss"]["inr_cr"])
+                    for fy, y in years.items()
+                    if y.get("profit", {}).get("inr_cr") is not None or y.get("loss", {}).get("inr_cr") is not None)
+        charts = []
+        if len(rev) >= 2:
+            charts.append(b.bar_chart(rev, lambda x, short=False: cr(x), "Revenue by fiscal year", "₹ crore, from results headlines"))
+        if len(pl) >= 2:
+            charts.append(b.bar_chart(pl, lambda x, short=False: ("−" if x < 0 else "") + cr(abs(x)),
+                                      "Profit (+) or loss (−) by fiscal year", "₹ crore, from results headlines"))
+        if charts:
+            out += f'<div class="charts">{"".join(charts)}</div>'
+    heads = "".join(f'<li>{_src(f["a"], E(f["a"]["title"]))}<div class="pm">{E(f["a"]["published"][:10])} · {E(f["a"]["source"])}'
+                    f'{" · " + E(f["quarter"]) if f["quarter"] else ""}</div></li>' for f in c["fin"][:20])
+    if heads:
+        out += f'<h3>Results headlines ({len(c["fin"])})</h3><ul class="news">{heads}</ul>'
+    return out
+
+
+def shelf_html(c, T) -> str:
+    from ..collectors.shelf import HOST
+    parts = []
+    for pid, packs in sorted(c["shelf"].items(), key=lambda x: -len(x[1])):
+        rows = "".join(
+            f'<tr><td><a href="https://{HOST.get(p["db"], HOST["food"])}/product/{E(p["code"])}" target="_blank" rel="noopener">'
+            f'{E(p["name"] or "(unnamed pack)")}</a></td><td>{E(", ".join(p["brands"]))}</td><td>{E(p["quantity"])}</td>'
+            f'<td>{E(", ".join(l.replace("-", " ") for l in p["labels"][:3]))}</td></tr>' for p in packs[:40])
+        more = f'<p class="small muted">and {len(packs) - 40} more</p>' if len(packs) > 40 else ""
+        parts.append(f'<h3><a href="../product/{pid}.html">{E(T[pid]["name"])}</a> · {len(packs)} packs</h3>'
+                     f'<div class="scroll"><table class="data left"><thead><tr><th>Pack</th><th>Brand</th><th>Size</th>'
+                     f'<th>Labels</th></tr></thead><tbody>{rows}</tbody></table></div>{more}')
+    owners = c["owners"].most_common(3)
+    lead = (f'<p>Brand owner printed on packs: {E(", ".join(o for o, _ in owners))}.</p>' if owners else "")
+    return lead + "".join(parts)
+
+
+def insights(R, c, s, year_ago) -> list[str]:
+    """Plain sentences from the company's figures, newest first; HTML with source links."""
+    T = R.data.products
+    out = []
+    years = c.get("years", {})
+    if s["fin_rev"] is not None:
+        f = years[s["fin_fy"]]["revenue"]
+        g = f.get("growth")
+        if g is None:
+            prev = [y["revenue"]["inr_cr"] for fy, y in years.items() if fy < s["fin_fy"] and y.get("revenue", {}).get("inr_cr")]
+            if prev:
+                g = (f["inr_cr"] / prev[0] - 1) * 100
+        out.append(f'Revenue of {_src(f["a"], cr(f["inr_cr"]))} in {E(s["fin_fy"])}'
+                   + (f', {"up" if g >= 0 else "down"} {abs(g):.0f}% on the year before' if g is not None else "") + ".")
+    if s["fin_pl"]:
+        fy, v = s["fin_pl"]
+        f = years[fy]["profit" if v >= 0 else "loss"]
+        d = f.get("direction", "")
+        out.append(("Profit" if v >= 0 else "Loss") + f' of {_src(f["a"], cr(abs(v)))} in {E(fy)}' + (f" ({E(d)})" if d else "") + ".")
+    p = c["primary"]
+    if p and s["fin_rev"] is not None:
+        peers = [(o, R.latest(o)["fin_rev"]) for o in R.by_segment.get(p, [])]
+        peers = sorted([(o, v) for o, v in peers if v is not None], key=lambda x: -x[1])
+        if len(peers) >= 3:
+            rank = next(i for i, (o, _) in enumerate(peers, 1) if o is c)
+            top = ", ".join(f'<a href="{E(o["slug"])}.html">{E(o["name"])}</a> ({cr(v)})' for o, v in peers[:3] if o is not c)
+            out.append(f'Ranks #{rank} by reported revenue among {len(peers)} companies in {E(T[p]["name"])} with figures'
+                       + (f"; the largest: {top}." if top else "."))
+    deals12 = [d for d in c["deals"] if d["a"]["published"] >= year_ago and d["a"]["event"] == "funding"]
+    if deals12:
+        d = deals12[0]
+        tot = sum(x["usd_m"] or 0 for x in deals12)
+        out.append(f'Raised {len(deals12)} round{"s" if len(deals12) > 1 else ""} in the last 12 months'
+                   + (f' (about {money(tot)} stated)' if tot else "") + f'; latest {_src(d["a"], E(d["round"] or "round"))}'
+                   + (f' of {E(money(d["usd_m"]))}' if d["usd_m"] else "") + (f' led by or with {E(", ".join(d["investors"][:3]))}' if d["investors"] else "")
+                   + f' on {E(d["a"]["published"][:10])}.')
+    elif c["deals"]:
+        d = c["deals"][0]
+        out.append(f'Last deal in the news: {_src(d["a"], E(EVENT_NAMES.get(d["a"]["event"], d["a"]["event"])))} on {E(d["a"]["published"][:10])}.')
+    if s["packs"]:
+        segs = sorted(c["shelf"].items(), key=lambda x: -len(x[1]))
+        out.append(f'{s["packs"]:,} packs listed on Indian shelves, in ' + ", ".join(
+            f'<a href="../product/{t}.html">{E(T[t]["name"])}</a> ({len(v)})' for t, v in segs[:4]) + ".")
+    six = (datetime.now(timezone.utc) - timedelta(days=182)).isoformat()
+    now6 = sum(1 for a in c["articles"] if a["published"] >= six)
+    prev6 = sum(1 for a in c["articles"] if year_ago <= a["published"] < six)
+    if now6 + prev6 >= 4:
+        trend = ("rising" if now6 > prev6 * 1.3 else "falling" if now6 < prev6 * 0.7 else "steady")
+        out.append(f"News attention is {trend}: {now6} Indian business stories in the last 6 months against {prev6} in the 6 before.")
+    if p:
+        ranked = sorted(R.by_segment.get(p, []), key=lambda o: -sum(1 for a in o["articles"] if a["published"] >= year_ago))
+        n12 = sum(1 for a in c["articles"] if a["published"] >= year_ago)
+        if n12 and len(ranked) >= 3:
+            out.append(f'#{ranked.index(c) + 1} of {len(ranked)} companies in {E(T[p]["name"])} by news attention over 12 months.')
+    bits = [x for x in (f'founded {E(s["founded"])}' if s["founded"] else "", f'based in {E(s["hq"])}' if s["hq"] else "",
+                        E(s["status"].lower()) if s["status"] else "") if x]
+    if bits:
+        out.append(bits[0][0].upper() + "; ".join(bits)[1:] + ".")
+    if c["papers"]:
+        out.append(f'Named in {len(c["papers"])} research paper{"s" if len(c["papers"]) > 1 else ""} in the database.')
+    return out
+
+
 def company_page(b, R: Registry, c, updated, year_ago) -> str:
     from .research import news_list, paper_item, section
     data, T = R.data, R.data.products
@@ -287,8 +561,12 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
             + (f'<p class="lede">{E(w["description"][:1].upper() + w["description"][1:])}.</p>' if w.get("description") else ""))
     figs = b.tiles([(x, l, "") for x, l in [
         (s["founded"] or "–", "founded"), (s["hq"] or "–", "headquarters"),
-        (fig_text(w.get("revenue")) or "–", "revenue (Wikidata)"), (fig_text(w.get("employees"), "count") or "–", "employees"),
-        (str(len(c["articles"])), "Indian news stories"), (str(len(c["deals"])), "deals in the news")]])
+        *([(cr(s["fin_rev"]), f"revenue, {s['fin_fy']}")] if s["fin_rev"] is not None else
+          [(fig_text(w.get("revenue")) or "–", "revenue (Wikidata)")]),
+        *([((("−" if s["fin_pl"][1] < 0 else "") + cr(abs(s["fin_pl"][1]))), f"{'profit' if s['fin_pl'][1] >= 0 else 'loss'}, {s['fin_pl'][0]}")]
+          if s["fin_pl"] else [(fig_text(w.get("employees"), "count") or "–", "employees")]),
+        (str(len(c["articles"])), "Indian news stories"), (str(len(c["deals"])), "deals in the news"),
+        *([(f"{s['packs']:,}", "packs on Indian shelves")] if s["packs"] else [])] if x not in ("–", "0")])
     facts = [("What it is", L("type", 4)), ("Industry", L("industry")), ("Products", L("products", 10)),
              ("Founders", L("founders")), ("Chief executive", L("ceo", 2)), ("Parent / owners", ", ".join(x for x in [L("parent"), L("owners")] if x)),
              ("Subsidiaries", L("subsidiaries", 12)), ("Listed on", L("exchange")), ("Ticker", ", ".join(w.get("tickers", []))),
@@ -306,9 +584,16 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
         links.append(f'<a href="../company/{E(c["filing"]["slug"])}.html">IPO filing analysis</a>')
     rows = "".join(f'<tr><th>{E(k)}</th><td>{E(v)}</td></tr>' for k, v in facts if v)
     segs = "".join(f'<a class="tag" href="../product/{t}.html">{E(T[t]["name"])}</a>' for t, _ in c["segments"].most_common(12))
-    parts = [section("profile", "Profile",
+    parts = []
+    ins = insights(R, c, s, year_ago)
+    if ins:
+        parts.append(section("summary", "Key insights", '<ul class="insights">' + "".join(f"<li>{x}</li>" for x in ins) + "</ul>",
+                             "Written by fixed rules from the figures below; every number links to its source."))
+    if c.get("years") or c["fin"]:
+        parts.append(section("financials", "Financials", fin_table(b, c), FIN_NOTE))
+    parts += [section("profile", "Profile",
                      (f'<div class="scroll"><table class="data facts">{rows}</table></div>' if rows else
-                      '<p class="muted">No structured record in Wikidata yet; this company is known from the news.</p>')
+                      '<p class="muted">No structured record in Wikidata yet; this company is known from the news, results headlines or shelf listings.</p>')
                      + (f'<h3>Segments</h3><p>{segs}</p>' if segs else "")
                      + (f'<p class="small">{" · ".join(links)}</p>' if links else ""),
                      "From Wikidata (open data, figures with the year they refer to) and the database's own news and filings.")]
@@ -321,6 +606,8 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
                                   "Indian news stories per month", "one per story; coverage grows daily"))
     for k, title, unit in (("revenue", "Revenue by year", "money"), ("employees", "Employees by year", "count")):
         pts = [(f["year"], (_inr_cr(f) if unit == "money" else f["value"])) for f in w.get(k, []) if f["year"]]
+        if k == "revenue" and c.get("years"):
+            continue                     # the Financials section charts revenue from results headlines
         pts = [(y, v) for y, v in dict(pts).items() if v is not None]
         if len(pts) >= 2:
             fmt = (lambda x, short=False: f"₹{x:,.0f} cr") if unit == "money" else (lambda x, short=False: f"{x:,.0f}")
@@ -336,6 +623,10 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
                                    f"Attention in {T[c['primary']]['name']}", "Indian business stories naming each company, 12 months"))
     if charts:
         parts.append(section("data", "In numbers", f'<div class="charts">{"".join(charts)}</div>'))
+    if c["shelf"]:
+        parts.append(section("shelf", f"On the shelf ({s['packs']:,} packs)", shelf_html(c, T),
+                             "Packs sold in India as listed in Open Food Facts, Open Beauty Facts, Open Products Facts and "
+                             "Open Pet Food Facts (open, crowd-sourced barcode databases). A count of products listed, not of sales."))
     if c["deals"]:
         parts.append(section("deals", f"Deals ({len(c['deals'])})", deals_rows(c["deals"], "../", T),
                              "Read from the headlines by fixed rules: only what the headline states. Investors are those the "
@@ -356,7 +647,8 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
     if c["papers"]:
         parts.append(section("research", f"Research that names it ({len(c['papers'])})",
                              f'<ul class="papers">{"".join(paper_item(p, data.theories) for p in c["papers"][:25])}</ul>'))
-    toc = [("profile", "Profile"), ("data", "In numbers"), ("deals", "Deals"), ("investments", "Investments"),
+    toc = [("summary", "Key insights"), ("financials", "Financials"), ("profile", "Profile"), ("data", "In numbers"),
+           ("shelf", "On the shelf"), ("deals", "Deals"), ("investments", "Investments"),
            ("competitors", "Competitors"), ("now", "News"), ("research", "Research")]
     have = {p[len('<section id="'):].split('"')[0] for p in parts}
     nav = ('<aside><p class="eyebrow">On this page</p><nav class="toc">'

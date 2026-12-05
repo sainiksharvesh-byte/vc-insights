@@ -164,3 +164,14 @@ url = "https://www.wikidata.org/w/api.php"
 cadence = "monthly"
 status = "active"
 notes = "Free and open (CC0). Indian companies found by statement search; news names linked only on an exact label/alias match to a business item."
+
+[[source]]
+id = "open_food_facts"
+name = "Open Food Facts, Open Beauty Facts, Open Products Facts, Open Pet Food Facts - brands of packaged products sold in India"
+tier = 3
+sectors = ["d2c"]
+access = "api"
+url = "https://world.openfoodfacts.org/api/v2/search"
+cadence = "monthly"
+status = "active"
+notes = "Free and open (ODbL), crowd-sourced barcode catalogues. Search API limit about 10 requests a minute; requests 7 s apart. Counts packs scanned by volunteers, not sales."

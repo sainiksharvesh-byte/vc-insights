@@ -1,0 +1,36 @@
+name: shelf
+
+# Brands on Indian shelves: every pack sold in India in each mapped product (config/shelf.toml), from
+# Open Food Facts, Open Beauty Facts, Open Products Facts and Open Pet Food Facts (open data, ODbL).
+# Their search API allows about 10 requests a minute, so a run stops after 40 minutes and the next
+# carries on; each product refreshes every 30 days.
+on:
+  schedule:
+    - cron: "40 */6 * * *"   # every 6 hours
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shelf
+  cancel-in-progress: false
+
+jobs:
+  shelf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Shelf brands
+        continue-on-error: true
+        run: python -m pipeline.run collect shelf
+      - name: Save
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          python -m pipeline.dbmerge save-text "data: shelf brands $(date -u +%F)"

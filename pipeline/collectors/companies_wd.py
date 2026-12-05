@@ -219,6 +219,18 @@ def labels(s, ids: set[str]) -> dict[str, str]:
     return out
 
 
+def shelf_brands(min_packs: int = 2) -> set[str]:
+    """Brands with at least two packs on Indian shelves (Open Food Facts family), for the name lookup."""
+    from collections import Counter
+    from .shelf import load_all as load_shelf
+    n = Counter()
+    for rec in load_shelf().values():
+        for p in rec.get("packs", []):
+            for b in p["brands"][:2]:
+                n[b] += 1
+    return {b for b, k in n.items() if k >= min_packs}
+
+
 class OutOfTime(Exception):
     pass
 
@@ -290,7 +302,7 @@ def run(conn=None, client=None, args=None) -> list[dict]:
         n += fetch_save(s, due(ids), deadline)
         known = load_all()
         news_names = sorted({n_["name"] for r in filestore.load_names().values() for n_ in r["names"]
-                             if n_.get("kind", "company") in ("company", "brand")})
+                             if n_.get("kind", "company") in ("company", "brand")} | shelf_brands())
         found = lookup_names(s, news_names, known, deadline)
         n += fetch_save(s, due({q for q in found.values() if q}), deadline)
     except requests.HTTPError as e:

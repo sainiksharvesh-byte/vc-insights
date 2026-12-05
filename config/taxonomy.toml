@@ -24,6 +24,8 @@ products = [
   { id = "hair_colour", name = "Hair colour and dye", terms = ["hair colour", "hair color", "hair dye", "henna", "mehndi"], alt = ["salons"] },
   { id = "hair_serum", name = "Hair serum and styling", terms = ["hair serum", "hair gel", "hair wax", "hair styling", "hair spray"], alt = ["hair_oil", "conditioner"] },
   { id = "hair_fall", name = "Hair-fall and hair-growth treatments", terms = ["hair fall", "hair loss", "hair growth", "hairfall", "minoxidil", "hair regrowth"], alt = ["hair_oil", "telemedicine"] },
+  { id = "hair_mask", name = "Hair masks and treatments", terms = ["hair mask", "hair spa", "keratin treatment"], alt = ["conditioner", "hair_oil"] },
+  { id = "hair_tools", name = "Hair dryers, straighteners and stylers", terms = ["hair dryer", "hair straightener", "hair curler", "hair styler"], alt = ["hair_serum", "salons"] },
 ]
 
 [categories.skincare]
@@ -40,6 +42,10 @@ products = [
   { id = "body_lotion", name = "Body lotion", terms = ["body lotion", "body butter", "body cream"], alt = ["moisturiser", "hair_oil"] },
   { id = "lip_care", name = "Lip care", terms = ["lip balm", "lip care"], alt = ["lipstick"] },
   { id = "anti_ageing", name = "Anti-ageing skincare", terms = ["anti-ageing", "anti-aging", "anti-wrinkle"], alt = ["face_serum", "aesthetic_clinics"] },
+  { id = "toner", name = "Toners and mists", terms = ["face toner", "toner", "face mist"], alt = ["face_serum", "face_wash"] },
+  { id = "face_mask", name = "Face masks and packs", terms = ["sheet mask", "face mask", "face pack", "clay mask", "peel-off mask"], alt = ["face_wash", "face_serum"] },
+  { id = "eye_cream", name = "Under-eye care", terms = ["under-eye cream", "under eye cream", "eye cream", "dark circles"], alt = ["anti_ageing"] },
+  { id = "k_beauty", name = "Korean and Japanese beauty", terms = ["K-beauty", "Korean skincare", "Korean beauty", "J-beauty"], alt = ["face_serum", "moisturiser"] },
 ]
 
 [categories.makeup]
@@ -51,6 +57,8 @@ products = [
   { id = "foundation", wiki = "Foundation (cosmetics)", name = "Foundation, compact and base", terms = ["foundation", "compact powder", "BB cream", "concealer", "primer"], alt = ["sunscreen", "moisturiser"] },
   { id = "eye_makeup", name = "Kajal, eyeliner and eye makeup", terms = ["kajal", "eyeliner", "mascara", "kohl", "eye makeup"], alt = [] },
   { id = "nail_care", name = "Nail polish and nail care", terms = ["nail polish", "nail paint", "nail art", "nail care"], alt = ["salons"] },
+  { id = "makeup_tools", name = "Makeup tools and brushes", terms = ["makeup brushes", "makeup brush", "beauty blender", "makeup sponge"], alt = ["foundation"] },
+  { id = "setting_highlight", name = "Blush, highlighter and setting", terms = ["blush", "highlighter", "setting spray", "bronzer"], alt = ["foundation"] },
 ]
 
 [categories.fragrance]
@@ -62,6 +70,7 @@ products = [
   { id = "perfume", name = "Perfume", terms = ["perfume", "perfumes", "eau de parfum", "fine fragrance"], alt = ["deodorant", "attar"] },
   { id = "deodorant", name = "Deodorant and body spray", terms = ["deodorant", "deodorants", "body spray", "antiperspirant"], alt = ["perfume", "talc"] },
   { id = "attar", name = "Attar and traditional fragrance", terms = ["attar", "ittar", "agarbatti", "incense"], alt = ["perfume"] },
+  { id = "body_mist", name = "Body mists", terms = ["body mist", "body mists", "fragrance mist"], alt = ["perfume", "deodorant"] },
 ]
 
 [categories.mens_grooming]
@@ -84,6 +93,8 @@ products = [
   { id = "body_wash", name = "Body wash and shower gel", terms = ["body wash", "shower gel"], alt = ["bar_soap"] },
   { id = "hand_wash", name = "Hand wash and sanitiser", terms = ["hand wash", "handwash", "hand sanitiser", "hand sanitizer"], alt = ["bar_soap"] },
   { id = "talc", name = "Talcum and prickly-heat powder", terms = ["talcum powder", "talc", "prickly heat powder"], alt = ["deodorant"] },
+  { id = "intimate_hygiene", name = "Intimate hygiene", terms = ["intimate wash", "intimate hygiene", "vaginal wash"], alt = ["body_wash", "sanitary_pads"] },
+  { id = "bath_salts_scrubs", name = "Body scrubs and bath products", terms = ["body scrub", "bath salt", "bath bomb", "coffee scrub"], alt = ["body_wash"] },
 ]
 
 [categories.oral_care]
@@ -95,6 +106,7 @@ products = [
   { id = "toothbrush", name = "Toothbrush and electric toothbrush", terms = ["toothbrush", "electric toothbrush"], alt = ["neem_datun"] },
   { id = "mouthwash", name = "Mouthwash", terms = ["mouthwash", "mouth wash"], alt = ["toothpaste"] },
   { id = "neem_datun", name = "Traditional oral care (datun, herbal powders)", terms = ["datun", "neem stick", "chewing stick", "herbal tooth powder"], alt = ["toothpaste"] },
+  { id = "teeth_whitening", name = "Teeth whitening", terms = ["teeth whitening", "whitening strips", "tooth whitening"], alt = ["toothpaste", "dental_clinics"] },
 ]
 
 [categories.natural_beauty]
@@ -135,6 +147,11 @@ products = [
   { id = "fast_fashion", name = "Fast fashion", terms = ["fast fashion", "Shein", "Zara", "Zudio"], alt = ["resale", "sustainable_fashion"] },
   { id = "sustainable_fashion", name = "Sustainable fashion", terms = ["sustainable fashion", "sustainable apparel", "eco-friendly clothing", "slow fashion"], alt = ["resale", "fast_fashion"] },
   { id = "luxury_fashion", name = "Luxury fashion", terms = ["luxury fashion", "luxury brands", "designer wear", "luxury apparel"], alt = ["resale"] },
+  { id = "sleepwear", name = "Sleepwear and loungewear", terms = ["sleepwear", "nightwear", "loungewear", "pyjamas", "nightsuit"], alt = ["innerwear", "athleisure"] },
+  { id = "sarees", name = "Sarees", terms = ["saree", "sarees", "sari"], alt = ["ethnic_wear", "handloom"] },
+  { id = "socks", name = "Socks", terms = ["socks"], alt = ["innerwear"] },
+  { id = "plus_size", name = "Plus-size fashion", terms = ["plus-size", "plus size clothing", "curvy fashion"], alt = ["womens_western"] },
+  { id = "modest_wear", name = "Kurtas, kurtis and co-ord sets", terms = ["kurti", "kurtis", "kurta", "kurtas", "co-ord set", "co-ord sets"], alt = ["ethnic_wear", "womens_western"] },
 ]
 
 [categories.footwear]
@@ -146,6 +163,8 @@ products = [
   { id = "sports_shoes", name = "Sports and running shoes", terms = ["sports shoes", "running shoes", "athletic shoes", "sports footwear"], alt = ["sneakers"] },
   { id = "sandals_slippers", name = "Sandals, slippers and chappals", terms = ["sandals", "slippers", "chappals", "flip-flops", "kolhapuri"], alt = [] },
   { id = "formal_shoes", name = "Formal and leather shoes", terms = ["formal shoes", "leather shoes", "leather footwear"], alt = ["sneakers"] },
+  { id = "comfort_footwear", name = "Comfort and orthopaedic footwear", terms = ["orthopaedic footwear", "orthopedic footwear", "comfort footwear", "clogs", "diabetic footwear"], alt = ["sandals_slippers", "sneakers"] },
+  { id = "kids_footwear", name = "Kids' footwear", terms = ["kids footwear", "kids shoes", "school shoes"], alt = ["sneakers"] },
 ]
 
 [categories.jewellery]
@@ -158,6 +177,8 @@ products = [
   { id = "lab_grown_diamonds", name = "Lab-grown diamonds", terms = ["lab-grown diamond", "lab grown diamond", "lab-grown diamonds", "synthetic diamond"], alt = ["diamond_jewellery"] },
   { id = "silver_jewellery", name = "Silver jewellery", terms = ["silver jewellery", "silver jewelry"], alt = ["fashion_jewellery", "gold_jewellery"] },
   { id = "fashion_jewellery", name = "Fashion and demi-fine jewellery", terms = ["fashion jewellery", "imitation jewellery", "artificial jewellery", "demi-fine jewellery"], alt = ["silver_jewellery"] },
+  { id = "demi_fine", name = "Demi-fine jewellery", terms = ["demi-fine", "demi fine jewellery", "demi-fine jewellery"], alt = ["fashion_jewellery", "silver_jewellery"] },
+  { id = "mens_jewellery", name = "Men's jewellery", terms = ["men's jewellery", "mens jewellery", "men's bracelets"], alt = ["fashion_jewellery"] },
 ]
 
 [categories.accessories]
@@ -168,6 +189,8 @@ products = [
   { id = "watches", name = "Watches", terms = ["watches", "wristwatch", "luxury watches"], alt = ["smartwatch"] },
   { id = "handbags", name = "Handbags and wallets", terms = ["handbags", "handbag", "wallets", "leather goods"], alt = [] },
   { id = "luggage", name = "Luggage and travel bags", terms = ["luggage", "suitcase", "travel bags", "backpacks"], alt = [] },
+  { id = "wallets_belts", name = "Wallets and belts", terms = ["leather wallet", "men's wallet", "leather belt", "belts and wallets"], alt = ["handbags"] },
+  { id = "backpacks", name = "Backpacks and bags", terms = ["backpack", "backpacks", "laptop bag", "school bag", "school bags"], alt = ["luggage", "handbags"] },
 ]
 
 [categories.eyewear]
@@ -194,6 +217,13 @@ products = [
   { id = "confectionery", name = "Candy, gum and mints", terms = ["candy", "candies", "chewing gum", "toffee", "mints"], alt = ["chocolate"] },
   { id = "healthy_snacks", wiki = "", name = "Healthy snacks (makhana, bars, millet snacks)", terms = ["healthy snacks", "makhana", "fox nut", "protein bar", "millet snacks", "granola"], alt = ["namkeen", "chips"] },
   { id = "dry_fruits", name = "Dry fruits and nuts", terms = ["dry fruits", "nuts", "almonds", "cashew"], alt = ["healthy_snacks"] },
+  { id = "makhana", name = "Makhana and fox nuts", terms = ["makhana", "fox nuts", "fox nut"], alt = ["chips", "namkeen", "dry_fruits"] },
+  { id = "protein_bars", name = "Protein and energy bars", terms = ["protein bar", "protein bars", "energy bar", "granola bar", "nutrition bar"], alt = ["healthy_snacks", "chocolate"] },
+  { id = "cookies", name = "Cookies and premium biscuits", terms = ["cookies", "cookie", "premium biscuits"], alt = ["biscuits", "cakes_bakery"] },
+  { id = "popcorn_nachos", name = "Popcorn, nachos and puffs", terms = ["popcorn", "nachos", "puffs", "corn puffs"], alt = ["chips"] },
+  { id = "mouth_freshener", name = "Mouth fresheners and mints", terms = ["mouth freshener", "mukhwas", "mints", "breath mints", "supari"], alt = ["confectionery"] },
+  { id = "chewing_gum", name = "Chewing gum", terms = ["chewing gum", "bubble gum"], alt = ["mouth_freshener", "confectionery"] },
+  { id = "seeds_trail_mix", name = "Seeds and trail mixes", terms = ["trail mix", "chia seeds", "flax seeds", "pumpkin seeds", "seed mix"], alt = ["dry_fruits", "healthy_snacks"] },
 ]
 
 [categories.breakfast_convenience]
@@ -206,6 +236,13 @@ products = [
   { id = "ready_to_eat", name = "Ready-to-eat meals", terms = ["ready-to-eat", "ready to eat", "RTE food", "packaged meals"], alt = ["food_delivery", "cloud_kitchens"] },
   { id = "ready_to_cook", name = "Ready-to-cook mixes and batters", terms = ["ready-to-cook", "ready to cook", "idli batter", "dosa batter", "instant mixes"], alt = ["ready_to_eat"] },
   { id = "frozen_food", name = "Frozen food", terms = ["frozen food", "frozen foods", "frozen snacks", "frozen vegetables"], alt = ["ready_to_eat"] },
+  { id = "oats", name = "Oats", terms = ["oats", "rolled oats", "overnight oats", "masala oats"], alt = ["breakfast_cereal", "muesli_granola"] },
+  { id = "muesli_granola", name = "Muesli and granola", terms = ["muesli", "granola"], alt = ["oats", "breakfast_cereal"] },
+  { id = "pasta", name = "Pasta and macaroni", terms = ["pasta", "macaroni", "spaghetti", "penne"], alt = ["instant_noodles"] },
+  { id = "soups", name = "Instant soups", terms = ["instant soup", "soup mix", "cup soup", "packaged soup"], alt = ["instant_noodles", "ready_to_eat"] },
+  { id = "batters", name = "Idli and dosa batter", terms = ["idli batter", "dosa batter", "idli dosa batter", "ready batter"], alt = ["ready_to_cook"] },
+  { id = "frozen_snacks", name = "Frozen snacks and parathas", terms = ["frozen snacks", "frozen paratha", "frozen parathas", "frozen momos", "frozen samosa", "french fries"], alt = ["frozen_food", "ready_to_cook"] },
+  { id = "pancake_mixes", name = "Breakfast and dessert mixes", terms = ["pancake mix", "upma mix", "poha mix", "cake mix", "dessert mix"], alt = ["ready_to_cook"] },
 ]
 
 [categories.dairy]
@@ -219,6 +256,12 @@ products = [
   { id = "ghee_butter", name = "Ghee and butter", terms = ["ghee", "butter"], alt = ["edible_oil"] },
   { id = "ice_cream", name = "Ice cream and frozen desserts", terms = ["ice cream", "ice-cream", "frozen dessert", "kulfi"], alt = ["mithai", "chocolate"] },
   { id = "plant_milk", name = "Plant-based milk and dairy alternatives", terms = ["plant-based milk", "plant based milk", "almond milk", "oat milk", "soy milk", "vegan dairy"], alt = ["milk"] },
+  { id = "flavoured_milk", name = "Flavoured milk and milkshakes", terms = ["flavoured milk", "flavored milk", "milkshake", "milkshakes", "cold coffee milk"], alt = ["milk", "rtd_tea_coffee"] },
+  { id = "lassi_buttermilk", name = "Lassi and buttermilk", terms = ["lassi", "buttermilk", "chaas", "chhaas"], alt = ["curd_yogurt", "soft_drinks"] },
+  { id = "protein_dairy", name = "High-protein dairy", terms = ["protein milkshake", "protein yogurt", "protein curd", "high-protein curd", "protein lassi", "protein milk"], alt = ["protein_powder", "curd_yogurt"] },
+  { id = "a2_milk", name = "A2 and farm-fresh milk", terms = ["A2 milk", "A2 ghee", "farm fresh milk", "farm-fresh milk", "desi cow milk"], alt = ["milk", "ghee_butter"] },
+  { id = "cheese", name = "Cheese", terms = ["cheese", "cheese slices", "mozzarella", "cheddar", "artisanal cheese"], alt = ["paneer_cheese", "ghee_butter"] },
+  { id = "dairy_whitener", name = "Dairy whitener and condensed milk", terms = ["dairy whitener", "condensed milk", "milk powder"], alt = ["milk"] },
 ]
 
 [categories.soft_beverages]
@@ -233,6 +276,11 @@ products = [
   { id = "energy_drinks", name = "Energy and sports drinks", terms = ["energy drink", "energy drinks", "sports drink", "hydration drink", "electrolyte"], search = ["energy drink", "energy drinks", "sports drink", "electrolyte drink"], alt = ["soft_drinks", "coffee"] },
   { id = "rtd_tea_coffee", name = "Ready-to-drink tea and coffee", terms = ["ready-to-drink tea", "iced tea", "cold coffee", "RTD coffee", "RTD tea"], alt = ["tea", "coffee"] },
   { id = "functional_beverages", name = "Functional and wellness drinks", terms = ["functional beverage", "functional drinks", "kombucha", "probiotic drink"], alt = ["soft_drinks", "health_drinks"] },
+  { id = "coconut_water", name = "Coconut water", terms = ["coconut water", "tender coconut water"], alt = ["fruit_juice", "energy_drinks"] },
+  { id = "kombucha", name = "Kombucha and fermented drinks", terms = ["kombucha", "kefir", "fermented drink", "kanji"], alt = ["functional_beverages"] },
+  { id = "sharbat_syrups", name = "Sharbat, squash and syrups", terms = ["sharbat", "squash", "Rooh Afza", "fruit syrup", "drink concentrate"], alt = ["fruit_juice", "soft_drinks"] },
+  { id = "mixers", name = "Tonic water and mixers", terms = ["tonic water", "ginger ale", "club soda", "cocktail mixer"], alt = ["soft_drinks", "rtd_cocktails"] },
+  { id = "electrolytes", name = "Electrolyte and hydration drinks", terms = ["electrolyte", "electrolytes", "ORS", "hydration drink", "sports drink"], alt = ["energy_drinks", "coconut_water"] },
 ]
 
 [categories.hot_beverages]
@@ -244,6 +292,8 @@ products = [
   { id = "green_tea", name = "Green and herbal tea", terms = ["green tea", "herbal tea", "kadha", "infusion tea"], alt = ["tea"] },
   { id = "coffee", name = "Coffee", terms = ["coffee", "instant coffee", "filter coffee", "specialty coffee"], alt = ["tea", "cafes"] },
   { id = "health_drinks", wiki = "", name = "Health and malted drinks", terms = ["health drink", "health drinks", "malted drink", "Horlicks", "Bournvita"], alt = ["protein_powder", "milk"] },
+  { id = "specialty_coffee", name = "Specialty and filter coffee", terms = ["specialty coffee", "filter coffee", "coffee beans", "single origin coffee", "cold brew"], alt = ["coffee", "cafes"] },
+  { id = "herbal_tea", name = "Herbal tea and infusions", terms = ["herbal tea", "chamomile", "kahwa", "tisane", "herbal infusion"], alt = ["green_tea", "tea"] },
 ]
 
 [categories.staples]
@@ -259,6 +309,10 @@ products = [
   { id = "salt_sugar", name = "Salt, sugar and sweeteners", terms = ["iodised salt", "branded salt", "sugar substitute", "sweetener", "jaggery"], alt = [] },
   { id = "millets", name = "Millets", terms = ["millets", "millet", "ragi", "jowar", "bajra"], alt = ["rice", "atta_flour"] },
   { id = "honey", name = "Honey", terms = ["honey"], alt = ["salt_sugar"] },
+  { id = "jaggery", name = "Jaggery", terms = ["jaggery", "gur", "jaggery powder"], alt = ["salt_sugar", "honey"] },
+  { id = "besan_sooji_poha", name = "Besan, sooji and poha", terms = ["besan", "sooji", "rava", "poha", "gram flour"], alt = ["atta_flour"] },
+  { id = "cold_pressed_oil", name = "Cold-pressed and wood-pressed oils", terms = ["cold-pressed oil", "cold pressed oil", "wood-pressed oil", "kachi ghani", "wood pressed oil"], alt = ["edible_oil", "ghee_butter"] },
+  { id = "dry_masala_pastes", name = "Cooking pastes and gravy mixes", terms = ["ginger garlic paste", "cooking paste", "gravy mix", "gravy base", "curry paste"], alt = ["spices", "ready_to_cook"] },
 ]
 
 [categories.condiments]
@@ -269,6 +323,9 @@ products = [
   { id = "sauces", wiki = "Sauce", name = "Ketchup and sauces", terms = ["ketchup", "sauce", "sauces", "mayonnaise"], alt = [] },
   { id = "spreads", name = "Jams, spreads and peanut butter", terms = ["jam", "spreads", "peanut butter", "chocolate spread"], alt = ["ghee_butter"] },
   { id = "pickles", wiki = "South Asian pickle", name = "Pickles and chutneys", terms = ["pickle", "pickles", "achar", "chutney"], alt = [] },
+  { id = "mayonnaise", name = "Mayonnaise and dips", terms = ["mayonnaise", "mayo", "hummus"], alt = ["sauces", "spreads"] },
+  { id = "peanut_butter", name = "Peanut and nut butters", terms = ["peanut butter", "nut butter", "almond butter"], alt = ["spreads", "protein_bars"] },
+  { id = "jams", name = "Jams and fruit spreads", terms = ["fruit jam", "jam brand", "fruit spread", "marmalade"], alt = ["spreads", "honey"] },
 ]
 
 [categories.bakery_fresh]
@@ -281,6 +338,8 @@ products = [
   { id = "meat_seafood", name = "Meat, fish and eggs", terms = ["meat", "chicken", "seafood", "fish", "eggs"], alt = ["plant_based_meat"] },
   { id = "plant_based_meat", name = "Plant-based meat", terms = ["plant-based meat", "plant based meat", "meat alternative", "mock meat", "alternative protein"], alt = ["meat_seafood"] },
   { id = "fruits_vegetables", name = "Fresh fruits and vegetables", terms = ["fruits and vegetables", "fresh produce", "vegetables"], alt = ["online_grocery"] },
+  { id = "eggs", name = "Branded eggs", terms = ["eggs", "brown eggs", "egg brand", "branded eggs"], alt = ["meat_seafood", "high_protein"] },
+  { id = "cold_cuts", name = "Sausages and cold cuts", terms = ["sausages", "salami", "cold cuts", "chicken nuggets"], alt = ["meat_seafood", "frozen_snacks"] },
 ]
 
 [categories.healthy_food]
@@ -291,6 +350,9 @@ products = [
   { id = "organic_food", name = "Organic food", terms = ["organic food", "organic products", "organic farming produce"], alt = ["healthy_snacks"] },
   { id = "sugar_free", name = "Sugar-free and diabetic food", terms = ["sugar-free", "sugar free", "diabetic food", "low sugar"], alt = ["salt_sugar"] },
   { id = "high_protein", name = "High-protein foods", terms = ["high protein", "high-protein", "protein-rich food"], alt = ["protein_powder"] },
+  { id = "gluten_free", name = "Gluten-free food", terms = ["gluten-free", "gluten free"], alt = ["millets", "organic_food"] },
+  { id = "keto_food", name = "Keto and low-carb food", terms = ["keto", "low-carb", "low carb"], alt = ["sugar_free", "high_protein"] },
+  { id = "superfoods", name = "Superfoods", terms = ["superfood", "superfoods", "quinoa", "moringa", "spirulina"], alt = ["organic_food", "millets"] },
 ]
 
 # ======================================================================= ALCOHOLIC BEVERAGES
@@ -308,6 +370,8 @@ products = [
   { id = "wine", name = "Wine", terms = ["wine", "wines", "winery"], alt = ["beer"] },
   { id = "rtd_cocktails", name = "Ready-to-drink cocktails", terms = ["ready-to-drink cocktail", "RTD cocktail", "alcoholic RTD", "hard seltzer"], alt = ["beer", "vodka_gin"] },
   { id = "non_alcoholic_beer", name = "Non-alcoholic and low-alcohol drinks", terms = ["non-alcoholic beer", "alcohol-free", "low-alcohol", "zero alcohol"], alt = ["beer", "soft_drinks"] },
+  { id = "brandy", name = "Brandy", terms = ["brandy"], alt = ["whisky", "rum"] },
+  { id = "single_malt", name = "Indian single malts", terms = ["single malt", "Indian single malt", "single malts"], alt = ["whisky"] },
 ]
 
 # ======================================================================= HEALTH & WELLNESS
@@ -322,6 +386,10 @@ products = [
   { id = "herbal_supplements", name = "Herbal supplements (ashwagandha, shilajit …)", terms = ["herbal supplements", "ashwagandha", "shilajit", "moringa"], alt = ["multivitamins", "ayurvedic_medicine"] },
   { id = "gummies", name = "Gummies and new-format supplements", terms = ["gummies", "nutrition gummies", "effervescent tablets"], alt = ["multivitamins"] },
   { id = "weight_management", name = "Weight management", terms = ["weight loss", "weight management", "obesity", "GLP-1", "semaglutide"], alt = ["fitness_centres", "telemedicine"] },
+  { id = "collagen", name = "Collagen and beauty supplements", terms = ["collagen", "beauty supplements", "biotin"], alt = ["multivitamins", "gummies"] },
+  { id = "omega3", name = "Omega-3 and fish oil", terms = ["omega-3", "omega 3", "fish oil"], alt = ["multivitamins"] },
+  { id = "probiotics", name = "Probiotics and gut health", terms = ["probiotic", "probiotics", "gut health", "prebiotic"], alt = ["curd_yogurt", "herbal_supplements"] },
+  { id = "creatine", name = "Creatine and sports nutrition", terms = ["creatine", "pre-workout", "BCAA", "sports nutrition"], alt = ["protein_powder"] },
 ]
 
 [categories.ayurveda]
@@ -343,6 +411,9 @@ products = [
   { id = "condoms", name = "Condoms and contraception", terms = ["condom", "condoms", "contraceptive", "contraception"], alt = [] },
   { id = "sexual_wellness", wiki = "", name = "Sexual wellness products", terms = ["sexual wellness", "lubricant", "sexual health products"], alt = ["condoms", "telemedicine"] },
   { id = "adult_diapers", name = "Adult diapers and incontinence care", terms = ["adult diaper", "adult diapers", "incontinence"], alt = [] },
+  { id = "period_panties", name = "Period underwear", terms = ["period panties", "period underwear", "period panty"], alt = ["sanitary_pads", "menstrual_cups"] },
+  { id = "tampons", name = "Tampons", terms = ["tampon", "tampons"], alt = ["sanitary_pads", "menstrual_cups"] },
+  { id = "menopause", name = "Menopause care", terms = ["menopause", "perimenopause"], alt = ["herbal_supplements", "telemedicine"] },
 ]
 
 [categories.fitness]
@@ -385,6 +456,11 @@ products = [
   { id = "cookware", name = "Cookware", terms = ["cookware", "pressure cooker", "non-stick", "utensils"], alt = [] },
   { id = "water_purifier", name = "Water purifiers", terms = ["water purifier", "water purifiers", "RO purifier", "water filter"], alt = ["packaged_water"] },
   { id = "kitchen_storage", wiki = "", name = "Kitchen storage and bottles", terms = ["kitchen storage", "water bottles", "lunch box", "containers"], alt = [] },
+  { id = "electric_kettle", name = "Electric kettles", terms = ["electric kettle", "electric kettles"], alt = ["induction_cooktop"] },
+  { id = "chimney", name = "Kitchen chimneys and hobs", terms = ["kitchen chimney", "chimneys", "gas hob", "gas stove"], alt = ["induction_cooktop", "modular_kitchen"] },
+  { id = "dishwasher", name = "Dishwashers", terms = ["dishwasher", "dishwashers"], alt = ["dishwash"] },
+  { id = "microwave_otg", name = "Microwave ovens and OTGs", terms = ["microwave oven", "microwave", "OTG", "oven toaster grill"], alt = ["air_fryer"] },
+  { id = "water_bottles", name = "Bottles, flasks and tumblers", terms = ["water bottle", "water bottles", "flask", "tumbler", "steel bottle"], alt = ["kitchen_storage"] },
 ]
 
 [categories.home_care]
@@ -399,6 +475,12 @@ products = [
   { id = "pest_control", wiki = "Pest control", name = "Mosquito repellents and pest control", terms = ["mosquito repellent", "mosquito repellents", "insecticide", "pest control"], alt = [] },
   { id = "laundry_services", name = "Laundry and home services", terms = ["laundry service", "dry cleaning", "home services", "house cleaning service"], alt = ["detergent", "salons"] },
   { id = "air_purifier", name = "Air purifiers", terms = ["air purifier", "air purifiers", "air quality"], alt = [] },
+  { id = "toilet_cleaner", name = "Toilet and bathroom cleaners", terms = ["toilet cleaner", "bathroom cleaner"], alt = ["surface_cleaners"] },
+  { id = "tissue_paper", name = "Tissues and paper towels", terms = ["tissue paper", "toilet paper", "toilet roll", "kitchen towel", "facial tissue", "wet wipes"], alt = ["baby_wipes"] },
+  { id = "garbage_bags", name = "Garbage bags and cling wrap", terms = ["garbage bags", "garbage bag", "trash bags", "cling wrap", "aluminium foil"], alt = ["kitchen_storage"] },
+  { id = "fabric_care", name = "Fabric conditioners and stain removers", terms = ["fabric conditioner", "fabric softener", "stain remover", "fabric whitener"], alt = ["detergent"] },
+  { id = "pooja_items", name = "Agarbatti and pooja essentials", terms = ["agarbatti", "incense sticks", "dhoop", "pooja essentials", "puja items", "camphor"], alt = ["air_freshener"] },
+  { id = "mosquito_repellent", name = "Mosquito repellents", terms = ["mosquito repellent", "mosquito repellents", "mosquito coil", "anti-mosquito"], alt = ["pest_control"] },
 ]
 
 # ======================================================================= CONSUMER ELECTRONICS
@@ -413,6 +495,8 @@ products = [
   { id = "refurbished_phones", name = "Refurbished and used phones", terms = ["refurbished phone", "refurbished smartphones", "used phones", "second-hand phones", "refurbished"], alt = ["smartphones"] },
   { id = "laptops", name = "Laptops and PCs", terms = ["laptop", "laptops", "personal computer", "PCs", "tablets"], alt = ["smartphones"] },
   { id = "mobile_accessories", name = "Chargers, power banks and accessories", terms = ["power bank", "chargers", "mobile accessories", "phone case"], alt = [] },
+  { id = "tablets", name = "Tablets", terms = ["iPad", "Android tablet", "tablet PC", "Galaxy Tab", "tablets for students"], alt = ["laptops", "smartphones"] },
+  { id = "power_banks_chargers", name = "Power banks and chargers", terms = ["power bank", "power banks", "fast charger", "charging cable"], alt = ["mobile_accessories"] },
 ]
 
 [categories.audio_wearables]
@@ -425,6 +509,9 @@ products = [
   { id = "speakers", wiki = "Loudspeaker", name = "Speakers and soundbars", terms = ["bluetooth speaker", "speakers", "soundbar", "smart speaker"], alt = ["earbuds"] },
   { id = "smartwatch", name = "Smartwatches", terms = ["smartwatch", "smartwatches", "smart watch"], alt = ["fitness_band", "watches"] },
   { id = "fitness_band", name = "Fitness bands and smart rings", terms = ["fitness band", "fitness tracker", "smart ring", "wearable fitness"], alt = ["smartwatch"] },
+  { id = "headphones", name = "Headphones and neckbands", terms = ["headphones", "headphone", "neckband", "neckbands"], alt = ["earbuds", "speakers"] },
+  { id = "smart_rings", name = "Smart rings", terms = ["smart ring", "smart rings"], alt = ["smartwatch", "fitness_band"] },
+  { id = "smart_glasses", name = "Smart glasses", terms = ["smart glasses", "smart eyewear", "AI glasses"], alt = ["sunglasses", "earbuds"] },
 ]
 
 [categories.home_appliances]
@@ -439,6 +526,12 @@ products = [
   { id = "washing_machines", name = "Washing machines", terms = ["washing machine", "washing machines"], alt = ["laundry_services"] },
   { id = "fans", name = "Fans and lighting", terms = ["ceiling fan", "fans", "LED bulbs", "lighting"], search = ["ceiling fans", "LED lighting", "LED bulbs"], alt = ["air_conditioners"] },
   { id = "smart_home", name = "Smart home devices and security cameras", terms = ["smart home", "smart plug", "security camera", "CCTV", "smart lock"], alt = [] },
+  { id = "geysers", name = "Geysers and water heaters", terms = ["geyser", "geysers", "water heater"], alt = ["air_conditioners"] },
+  { id = "vacuum_cleaners", name = "Vacuum cleaners and robot cleaners", terms = ["vacuum cleaner", "robot vacuum", "robotic vacuum", "robot cleaner"], alt = ["laundry_services"] },
+  { id = "air_coolers", name = "Air coolers", terms = ["air cooler", "air coolers"], alt = ["air_conditioners", "fans"] },
+  { id = "inverters_batteries", name = "Inverters and home batteries", terms = ["home inverter", "inverter battery", "home battery", "home UPS"], alt = ["rooftop_solar"] },
+  { id = "rooftop_solar", name = "Rooftop solar", terms = ["rooftop solar", "solar panels", "solar rooftop", "PM Surya Ghar"], alt = ["inverters_batteries"] },
+  { id = "security_cameras", name = "Home security cameras", terms = ["security camera", "CCTV", "video doorbell", "smart lock", "smart locks"], alt = ["smart_home"] },
 ]
 
 # ======================================================================= BABY, KIDS, PET
@@ -453,6 +546,8 @@ products = [
   { id = "baby_personal_care", name = "Baby skin and hair care", terms = ["baby lotion", "baby oil", "baby shampoo", "baby skincare", "baby powder"], alt = ["ayurvedic_beauty"] },
   { id = "baby_wipes", name = "Baby wipes", terms = ["baby wipes", "wet wipes"], alt = ["diapers"] },
   { id = "baby_gear", name = "Strollers, car seats and baby gear", terms = ["stroller", "baby gear", "car seat", "baby carrier"], alt = [] },
+  { id = "baby_formula", name = "Infant formula", terms = ["infant formula", "baby formula", "formula milk"], alt = ["baby_food"] },
+  { id = "baby_clothing", name = "Baby clothing", terms = ["baby clothing", "baby clothes", "infant wear", "babywear"], alt = ["kids_wear"] },
 ]
 
 [categories.kids]
@@ -463,6 +558,8 @@ products = [
   { id = "toys", name = "Toys and games", terms = ["toys", "toy", "board games", "educational toys"], alt = ["online_gaming", "k12_edtech"] },
   { id = "stationery", name = "Stationery and school supplies", terms = ["stationery", "school supplies", "notebooks", "pens"], alt = [] },
   { id = "kids_nutrition", name = "Kids' nutrition", terms = ["kids nutrition", "children's nutrition", "nutrition for kids"], alt = ["health_drinks", "baby_food"] },
+  { id = "kids_books", name = "Children's books and learning kits", terms = ["children's books", "kids books", "activity kits", "STEM kits", "learning kits"], alt = ["toys", "k12_edtech"] },
+  { id = "board_games", name = "Board games and puzzles", terms = ["board games", "board game", "puzzles", "card games"], alt = ["toys"] },
 ]
 
 [categories.pets]
@@ -475,6 +572,8 @@ products = [
   { id = "home_cooked_pet_food", name = "Fresh and home-cooked pet food", terms = ["fresh pet food", "home-cooked pet food", "home cooked food for dogs"], alt = ["pet_food"] },
   { id = "pet_services", name = "Pet grooming, vets and services", terms = ["pet grooming", "veterinary", "vet clinic", "pet boarding", "pet insurance"], alt = [] },
   { id = "pet_accessories", name = "Pet accessories", terms = ["pet accessories", "pet toys", "dog collar"], alt = [] },
+  { id = "pet_health", name = "Pet health and vet care", terms = ["vet clinic", "veterinary clinic", "pet pharmacy", "pet supplements", "pet health"], alt = ["pet_services", "pet_insurance"] },
+  { id = "pet_treats", name = "Pet treats and chews", terms = ["dog treats", "cat treats", "pet treats", "dog chews"], alt = ["pet_food"] },
 ]
 
 # ======================================================================= RESTAURANTS & FOOD SERVICE
@@ -491,6 +590,10 @@ products = [
   { id = "food_delivery", name = "Online food delivery", terms = ["food delivery", "online food ordering", "food delivery app", "Zomato", "Swiggy"], alt = ["ready_to_eat", "cloud_kitchens", "quick_commerce"] },
   { id = "mithai", wiki = "", name = "Sweets (mithai) and Indian snacks chains", terms = ["mithai", "sweet shop", "Indian sweets", "Haldiram"], alt = ["chocolate", "cakes_bakery"] },
   { id = "bars_pubs", name = "Bars, pubs and nightlife", terms = ["bars", "pubs", "nightlife", "brewpub"], search = ["bars and pubs", "nightlife", "pub"], alt = ["beer", "craft_beer"] },
+  { id = "tiffin_services", name = "Tiffin and meal subscriptions", terms = ["tiffin service", "tiffin services", "meal subscription", "home-cooked meals"], alt = ["cloud_kitchens", "food_delivery"] },
+  { id = "gelato_parlours", name = "Ice-cream parlours and dessert chains", terms = ["ice cream parlour", "gelato", "dessert chain", "dessert parlour"], alt = ["ice_cream", "cafes"] },
+  { id = "bakery_chains", name = "Bakery chains and patisseries", terms = ["bakery chain", "patisserie", "bakery cafe"], alt = ["cakes_bakery", "cafes"] },
+  { id = "fine_dining", name = "Fine dining", terms = ["fine dining", "fine-dine"], alt = ["casual_dining", "bars_pubs"] },
 ]
 
 # ======================================================================= E-COMMERCE & RETAIL
@@ -509,6 +612,10 @@ products = [
   { id = "kirana", name = "Kirana stores and general trade", terms = ["kirana", "kirana stores", "general trade", "mom-and-pop stores"], alt = ["quick_commerce", "modern_retail"] },
   { id = "modern_retail", name = "Supermarkets and modern retail", terms = ["modern retail", "supermarket", "hypermarket", "modern trade", "DMart"], alt = ["kirana", "quick_commerce"] },
   { id = "cod_returns", name = "Cash on delivery and returns", terms = ["cash on delivery", "product returns", "return policy", "COD"], search = ["cash on delivery", "product returns", "return policy"], alt = ["upi"] },
+  { id = "b2b_ecommerce", name = "B2B e-commerce for retailers", terms = ["B2B e-commerce", "B2B ecommerce", "B2B marketplace", "retailer app"], alt = ["kirana", "marketplaces"] },
+  { id = "live_commerce", name = "Live and video commerce", terms = ["live commerce", "live shopping", "video commerce"], alt = ["social_commerce"] },
+  { id = "fashion_ecommerce", name = "Fashion e-commerce", terms = ["fashion e-commerce", "fashion ecommerce", "online fashion"], alt = ["marketplaces", "fast_fashion"] },
+  { id = "beauty_ecommerce", name = "Beauty e-commerce", terms = ["beauty e-commerce", "beauty ecommerce", "online beauty"], alt = ["marketplaces"] },
 ]
 
 # ======================================================================= TRAVEL & HOSPITALITY
@@ -525,6 +632,9 @@ products = [
   { id = "rail_bus", name = "Bus and rail travel", terms = ["bus travel", "intercity bus", "rail travel", "train travel", "redBus"], alt = ["air_travel"] },
   { id = "experiences", name = "Holidays, experiences and religious tourism", terms = ["holiday packages", "experiential travel", "religious tourism", "spiritual tourism", "pilgrimage"], alt = ["hotels"] },
   { id = "coworking", wiki = "Coworking", name = "Co-living and co-working", terms = ["co-living", "coliving", "co-working", "coworking"], alt = ["hotels"] },
+  { id = "pilgrimage", name = "Pilgrimage and spiritual travel", terms = ["pilgrimage", "religious tourism", "spiritual tourism", "char dham"], alt = ["online_travel", "hotels"] },
+  { id = "visa_services", name = "Visa and travel services", terms = ["visa services", "visa application", "travel visa", "e-visa"], alt = ["online_travel"] },
+  { id = "cruises", name = "Cruises", terms = ["cruise", "cruises"], alt = ["hotels", "online_travel"] },
 ]
 
 # ======================================================================= EDUCATION
@@ -539,6 +649,9 @@ products = [
   { id = "upskilling", name = "Upskilling and online higher education", terms = ["upskilling", "online degree", "online MBA", "MOOC", "professional courses"], alt = ["test_prep"] },
   { id = "language_learning", name = "Language and English learning", terms = ["language learning", "English speaking course", "spoken English", "Duolingo"], alt = ["upskilling"] },
   { id = "preschool", name = "Preschools and daycare", terms = ["preschool", "playschool", "daycare", "early childhood education"], alt = ["k12_edtech"] },
+  { id = "study_abroad", name = "Study abroad", terms = ["study abroad", "overseas education", "foreign universities"], alt = ["education_loans", "test_prep"] },
+  { id = "coding_kids", name = "Coding and STEM for kids", terms = ["coding for kids", "kids coding", "robotics for kids", "STEM education"], alt = ["k12_edtech"] },
+  { id = "online_degrees", name = "Online degrees", terms = ["online degree", "online MBA", "online degrees", "online university"], alt = ["upskilling"] },
 ]
 
 # ======================================================================= HEALTHCARE SERVICES
@@ -556,6 +669,10 @@ products = [
   { id = "eye_care_clinics", name = "Eye-care clinics", terms = ["eye hospital", "eye care", "cataract surgery", "LASIK"], alt = ["spectacles"] },
   { id = "fertility", name = "IVF and fertility", terms = ["IVF", "fertility clinic", "fertility treatment", "infertility"], alt = [] },
   { id = "home_healthcare", name = "Home healthcare and elder care", terms = ["home healthcare", "home health care", "elder care", "elderly care", "senior care"], alt = ["hospitals"] },
+  { id = "elder_care", name = "Elder care", terms = ["elder care", "eldercare", "senior care", "assisted living", "senior living"], alt = ["home_healthcare"] },
+  { id = "physiotherapy", name = "Physiotherapy", terms = ["physiotherapy", "physio", "physiotherapist"], alt = ["home_healthcare", "fitness_centres"] },
+  { id = "weight_loss_drugs", name = "GLP-1 and weight-loss drugs", terms = ["GLP-1", "semaglutide", "tirzepatide", "Ozempic", "Mounjaro", "Wegovy", "weight-loss drug"], alt = ["weight_management", "telemedicine"] },
+  { id = "dermatology", name = "Dermatology and hair clinics", terms = ["dermatology clinic", "skin clinic", "hair clinic", "hair transplant", "dermatologist"], alt = ["aesthetic_clinics", "hair_fall"] },
 ]
 
 # ======================================================================= MEDIA & ENTERTAINMENT
@@ -572,6 +689,11 @@ products = [
   { id = "fantasy_sports", name = "Fantasy sports and real-money gaming", terms = ["fantasy sports", "real-money gaming", "Dream11", "rummy", "online betting"], alt = ["online_gaming"] },
   { id = "cinema", name = "Cinema and live events", terms = ["cinema", "multiplex", "box office", "live events", "concerts"], alt = ["ott_video"] },
   { id = "digital_news", name = "Digital news and subscriptions", terms = ["digital news", "news subscription", "news apps", "paywall"], alt = ["short_video"] },
+  { id = "podcasts", name = "Podcasts and audio", terms = ["podcast", "podcasts", "audiobook", "audiobooks", "audio series"], alt = ["music_streaming"] },
+  { id = "esports", name = "Esports", terms = ["esports", "e-sports", "BGMI"], alt = ["online_gaming"] },
+  { id = "creator_economy", name = "Creator economy", terms = ["creator economy", "content creators", "influencer marketing", "creator-led"], alt = ["short_video"] },
+  { id = "micro_dramas", name = "Micro-dramas", terms = ["micro drama", "micro-drama", "microdrama", "micro dramas", "vertical drama"], alt = ["ott_video", "short_video"] },
+  { id = "comics_webtoons", name = "Comics, webtoons and anime", terms = ["webtoon", "webtoons", "anime", "comics", "manga"], alt = ["ott_video"] },
 ]
 
 # ======================================================================= MOBILITY
@@ -589,6 +711,10 @@ products = [
   { id = "ride_hailing", name = "Ride-hailing and bike taxis", terms = ["ride-hailing", "ride hailing", "Ola", "Uber", "Rapido", "bike taxi", "cab aggregator"], search = ["ride-hailing", "ride hailing", "ride sharing", "Uber", "bike taxi"], alt = ["two_wheelers", "cars"] },
   { id = "vehicle_rental", name = "Self-drive rentals and vehicle subscription", terms = ["self-drive", "car rental", "bike rental", "vehicle subscription"], alt = ["used_cars", "ride_hailing"] },
   { id = "ev_charging", name = "EV charging", terms = ["EV charging", "charging station", "charging stations", "battery swapping"], alt = [] },
+  { id = "electric_three_wheelers", name = "Electric three-wheelers", terms = ["electric three-wheeler", "e-rickshaw", "e-rickshaws", "electric auto", "e-3W"], alt = ["electric_two_wheelers"] },
+  { id = "e_cycles", name = "Electric cycles", terms = ["electric cycle", "e-cycle", "e-bike", "electric bicycle", "e-cycles"], alt = ["electric_two_wheelers"] },
+  { id = "bike_taxis", name = "Bike taxis", terms = ["bike taxi", "bike taxis", "bike-taxi"], alt = ["ride_hailing"] },
+  { id = "car_care", name = "Car care and servicing", terms = ["car service", "car servicing", "car wash", "car care", "car repair"], alt = ["used_cars", "cars"] },
 ]
 
 # ======================================================================= FINTECH
@@ -603,6 +729,9 @@ products = [
   { id = "cards", name = "Credit and debit cards", terms = ["credit card", "credit cards", "debit card", "card payment"], alt = ["upi", "bnpl"] },
   { id = "payment_gateways", name = "Payment gateways and merchant payments", terms = ["payment gateway", "merchant payment", "merchant payments", "online payment", "point of sale", "P2M", "payment aggregator"], search = ["payment gateway", "merchant payment", "online payment", "point of sale"], alt = ["upi"] },
   { id = "cross_border", name = "Cross-border payments and remittances", terms = ["remittance", "remittances", "cross-border payments", "forex card"], alt = [] },
+  { id = "upi_credit", name = "Credit on UPI", terms = ["credit on UPI", "UPI credit", "credit line on UPI", "RuPay credit card on UPI"], alt = ["upi", "cards", "bnpl"] },
+  { id = "merchant_payments", name = "Merchant payments and soundboxes", terms = ["soundbox", "payment soundbox", "POS terminal", "merchant payments", "QR payments"], alt = ["payment_gateways", "upi"] },
+  { id = "prepaid_gift_cards", name = "Prepaid and gift cards", terms = ["prepaid card", "gift card", "gift cards", "prepaid cards"], alt = ["digital_wallets", "cards"] },
 ]
 
 [categories.lending]
@@ -617,6 +746,10 @@ products = [
   { id = "gold_loans", name = "Gold loans", terms = ["gold loan", "gold loans", "loan against gold"], alt = ["personal_loans", "microfinance"] },
   { id = "housing_finance", name = "Home and vehicle loans", terms = ["housing finance", "home loan", "vehicle finance", "auto loan", "two-wheeler loan"], alt = [] },
   { id = "education_loans", name = "Education loans", terms = ["education loan", "education loans", "student loan"], alt = ["personal_loans"] },
+  { id = "vehicle_loans", name = "Vehicle loans", terms = ["vehicle loan", "two-wheeler loan", "car loan", "vehicle finance", "auto loan"], alt = ["personal_loans"] },
+  { id = "loan_against_securities", name = "Loans against mutual funds and shares", terms = ["loan against mutual funds", "loan against shares", "loan against securities"], alt = ["personal_loans", "mutual_funds"] },
+  { id = "credit_score", name = "Credit scores and credit health", terms = ["credit score", "CIBIL", "credit report", "credit bureau"], alt = ["personal_loans", "cards"] },
+  { id = "earned_wage_access", name = "Earned wage access and salary advance", terms = ["earned wage access", "salary advance", "EWA"], alt = ["personal_loans"] },
 ]
 
 [categories.insurance]
@@ -628,6 +761,9 @@ products = [
   { id = "life_insurance", name = "Life and term insurance", terms = ["life insurance", "term insurance", "term plan"], alt = ["mutual_funds"] },
   { id = "motor_insurance", name = "Motor and general insurance", terms = ["motor insurance", "general insurance", "car insurance", "two-wheeler insurance"], alt = [] },
   { id = "micro_insurance", name = "Micro and embedded insurance", terms = ["micro insurance", "microinsurance", "embedded insurance", "crop insurance"], alt = [] },
+  { id = "travel_insurance", name = "Travel insurance", terms = ["travel insurance"], alt = ["health_insurance"] },
+  { id = "pet_insurance", name = "Pet insurance", terms = ["pet insurance"], alt = ["pet_health"] },
+  { id = "embedded_insurance", name = "Embedded insurance", terms = ["embedded insurance", "insurtech"], alt = ["micro_insurance"] },
 ]
 
 [categories.investing]
@@ -640,6 +776,11 @@ products = [
   { id = "digital_gold", name = "Digital gold, crypto and alternative investments", terms = ["digital gold", "gold investment", "cryptocurrency", "crypto", "sovereign gold bond"], alt = ["gold_jewellery", "mutual_funds"] },
   { id = "fixed_deposits", name = "Fixed deposits and savings", terms = ["fixed deposit", "fixed deposits", "savings account", "recurring deposit"], alt = ["mutual_funds"] },
   { id = "pensions", name = "Retirement and pensions", terms = ["pension", "NPS", "retirement planning", "national pension system"], search = ["pension", "retirement planning", "national pension system"], alt = ["mutual_funds", "life_insurance"] },
+  { id = "crypto", name = "Crypto", terms = ["crypto", "cryptocurrency", "bitcoin", "crypto exchange"], alt = ["stock_broking", "digital_gold"] },
+  { id = "global_investing", name = "US stocks and global investing", terms = ["US stocks", "global investing", "international investing", "foreign stocks"], alt = ["stock_broking", "mutual_funds"] },
+  { id = "bonds", name = "Bonds and fixed income platforms", terms = ["bond platform", "online bond", "corporate bonds", "bonds platform", "fixed income"], alt = ["fixed_deposits", "mutual_funds"] },
+  { id = "wealth_management", name = "Wealth management and advisory", terms = ["wealth management", "wealthtech", "robo-advisory", "robo advisory", "portfolio management services"], alt = ["mutual_funds"] },
+  { id = "pms_aif", name = "Alternative investment funds", terms = ["alternative investment fund", "alternative investment funds", "AIF", "fractional real estate"], alt = ["wealth_management"] },
 ]
 
 [categories.banking]
@@ -649,6 +790,7 @@ terms = ["banking", "retail banking"]
 products = [
   { id = "neobanking", name = "Digital and neo-banking", terms = ["neobank", "neo-bank", "digital banking", "mobile banking", "internet banking"], alt = ["upi"] },
   { id = "financial_inclusion", name = "Financial inclusion and small finance banks", terms = ["financial inclusion", "small finance bank", "Jan Dhan", "unbanked", "payments bank"], alt = ["microfinance"] },
+  { id = "savings_accounts", name = "Digital savings accounts", terms = ["savings account", "savings accounts", "zero balance account", "digital savings account"], alt = ["neobanking", "fixed_deposits"] },
 ]
 
 [categories.fintech_infra]
@@ -658,4 +800,7 @@ terms = ["fintech infrastructure", "financial technology"]
 products = [
   { id = "account_aggregator", name = "Account aggregators and open finance", terms = ["account aggregator", "open banking", "open finance"], alt = [] },
   { id = "digital_kyc", name = "Digital KYC, identity and fraud", terms = ["eKYC", "e-KYC", "video KYC", "Aadhaar authentication", "digital identity", "payment fraud", "cyber fraud"], alt = [] },
+  { id = "fraud_prevention", name = "Fraud prevention", terms = ["fraud detection", "fraud prevention", "digital fraud", "payment fraud"], alt = ["digital_kyc"] },
+  { id = "banking_as_a_service", name = "Banking-as-a-service", terms = ["banking-as-a-service", "banking as a service", "BaaS", "embedded finance"], alt = ["neobanking"] },
+  { id = "regtech", name = "Regtech and compliance", terms = ["regtech", "compliance tech", "compliance software"], alt = ["digital_kyc"] },
 ]

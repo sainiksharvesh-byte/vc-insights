@@ -55,7 +55,7 @@ REPORT_TITLE = re.compile(r"\bmarket\b.{0,40}\b(size|share|forecast|outlook|repo
                           r"\bCAGR\b.{0,30}\b20\d\d|global industry analysis", re.I)
 
 PET_WORDS = re.compile(r"\b(pet|pets|dog|dogs|cat|cats|puppy|puppies|kitten|kittens|canine|feline)\b", re.I)
-NAMESAKES = re.compile(r"Acne Studios", re.I)          # brands named like a product of another industry
+NAMESAKES = re.compile(r"\bAcne Studios\b", re.I)          # brands named like a product of another industry
 VEHICLE_SCENT = re.compile(r"\bcar\s+(shampoo|perfume|freshener|air freshener|wash|polish|wax|care)", re.I)
 
 STOP = set("a an the of in on to for and or with by at from as is are was be its it this that new india indian india's "
