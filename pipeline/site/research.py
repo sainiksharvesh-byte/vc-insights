@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 from .. import filestore
 from ..collectors.news import BUSINESS_EVENTS, EVENT_NAMES, event_type
 from ..drivers import drivers_for
-from ..products import products_in
+from ..products import mentions, products_in
 from .icons import SECTION, icon, industry_icon
 
 E = html.escape
@@ -120,7 +120,9 @@ class Links:
             if a["published"] < YEAR_AGO or a["event"] not in BUSINESS_EVENTS | {"marketing"}:
                 continue
             rec = self.data.names.get(a["id"])
-            out.append((a, rec["names"] if rec else None))
+            # the product itself ("UPI" on the UPI page) is not a player in its own category
+            names = [n for n in rec["names"] if not mentions(n["name"], t)] if rec else None
+            out.append((a, names))
         return out
 
     def players(self, t, limit=15):
