@@ -20,7 +20,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from ..config import DB_PATH, ROOT, load_industries, load_products, load_theories
-from .charts import bar_chart, hbar_chart, line_chart
+from .charts import bar_chart, hbar_chart, line_chart, sparkline
 from .icons import icon, industry_icon
 
 OUT = ROOT / "site"

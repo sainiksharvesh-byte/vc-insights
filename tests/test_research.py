@@ -140,6 +140,18 @@ class Momentum(unittest.TestCase):
         self.assertAlmostEqual(research_change(years), 100.0)
 
 
+class PageParts(unittest.TestCase):
+    def test_signals_render_with_interest_data(self):      # the site build once failed on this path
+        from pipeline.site import build
+        from pipeline.site.research import signals_html
+        s = {"interest_rel": 5.0, "interest": -4.0, "interest_median": -9.0, "interest_checked": True,
+             "interest_series": [("2026-0%d" % m, 100 * m) for m in range(1, 10)], "research": 33.0,
+             "deals": 2, "entrants": 1, "news_90": 5, "news_prev_90": 3, "news_ok": True}
+        out = signals_html(s, build)
+        self.assertIn('class="spark"', out)
+        self.assertIn("+5 pts", out)
+
+
 class FileMerge(unittest.TestCase):
     def test_union_by_id_and_topics(self):
         d = Path(tempfile.mkdtemp())
