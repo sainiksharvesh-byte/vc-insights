@@ -1,0 +1,52 @@
+{
+ "fetched_at": "2026-12-05T07:14:27+00:00",
+ "found": 12,
+ "full_at": "2026-12-05T07:14:27+00:00",
+ "id": "fogg",
+ "papers": [
+  "W2305907768",
+  "W3162937821",
+  "W7118526594",
+  "W2131615052",
+  "W7142504574",
+  "W2807590228",
+  "W4409112509",
+  "W3208709048",
+  "W7220675996"
+ ],
+ "query": "(\"Fogg behavior model\" OR \"persuasive technology\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W2131615052": 0.7486,
+  "W2305907768": 1.0973,
+  "W2807590228": 0.3499,
+  "W3162937821": 0.8189,
+  "W3208709048": 0.2831,
+  "W4409112509": 0.3234,
+  "W7118526594": 0.8099,
+  "W7142504574": 0.6401,
+  "W7220675996": 0.2149
+ },
+ "seminal": {
+  "authors": [
+   "B. J. Fogg"
+  ],
+  "cited_by": 3432,
+  "doi": "https://doi.org/10.1145/1541948.1541999",
+  "id": "W1987523869",
+  "title": "A behavior model for persuasive design",
+  "venue": "International Conference on Persuasive Technology",
+  "year": 2009
+ },
+ "seminal_checked": true,
+ "years": {
+  "2009": 1,
+  "2016": 1,
+  "2017": 1,
+  "2018": 1,
+  "2020": 1,
+  "2021": 1,
+  "2022": 1,
+  "2025": 2,
+  "2026": 3
+ }
+}

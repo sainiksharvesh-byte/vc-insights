@@ -1,0 +1,38 @@
+{
+ "fetched_at": "2026-12-05T07:13:19+00:00",
+ "found": 4,
+ "full_at": "2026-12-05T07:13:19+00:00",
+ "id": "price_quality",
+ "papers": [
+  "W2339140266",
+  "W7117476626",
+  "W7198861710",
+  "W4250067392"
+ ],
+ "query": "(\"price-quality inference\" OR \"price quality relationship\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W2339140266": 1.4626,
+  "W4250067392": 0.2393,
+  "W7117476626": 1.3,
+  "W7198861710": 0.4393
+ },
+ "seminal": {
+  "authors": [
+   "Akshay R. Rao",
+   "Kent B. Monroe"
+  ],
+  "cited_by": 2206,
+  "doi": "https://doi.org/10.1177/002224378902600309",
+  "id": "W2012238114",
+  "title": "The Effect of Price, Brand Name, and Store Name on Buyers' Perceptions of Product Quality: An Integrative Review",
+  "venue": "Journal of Marketing Research",
+  "year": 1989
+ },
+ "seminal_checked": true,
+ "years": {
+  "2011": 1,
+  "2015": 1,
+  "2023": 1,
+  "2025": 1
+ }
+}

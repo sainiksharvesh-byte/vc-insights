@@ -1,0 +1,30 @@
+{
+ "fetched_at": "2026-12-05T07:13:23+00:00",
+ "found": 1,
+ "full_at": "2026-12-05T07:13:23+00:00",
+ "id": "decoy",
+ "papers": [
+  "W7171744490"
+ ],
+ "query": "(\"decoy effect\" OR \"compromise effect\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W7171744490": 1.0
+ },
+ "seminal": {
+  "authors": [
+   "Joel C. Huber",
+   "John W. Payne",
+   "Christopher P. Puto"
+  ],
+  "cited_by": 2285,
+  "doi": "https://doi.org/10.1086/208899",
+  "id": "W2117503214",
+  "title": "Adding Asymmetrically Dominated Alternatives: Violations of Regularity and the Similarity Hypothesis",
+  "venue": "Journal of Consumer Research",
+  "year": 1982
+ },
+ "seminal_checked": true,
+ "years": {
+  "2026": 1
+ }
+}

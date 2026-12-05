@@ -1,0 +1,56 @@
+{
+ "fetched_at": "2026-12-05T07:13:42+00:00",
+ "found": 13,
+ "full_at": "2026-12-05T07:13:42+00:00",
+ "id": "food_neophobia",
+ "papers": [
+  "W2913025342",
+  "W4200202495",
+  "W4409478224",
+  "W4414753544",
+  "W7117558502",
+  "W2995116132",
+  "W4390646490",
+  "W4367854308",
+  "W7224340694",
+  "W7117682584",
+  "W7164923877",
+  "W4408207156"
+ ],
+ "query": "(\"food neophobia\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W2913025342": 1.5555,
+  "W2995116132": 0.7441,
+  "W4200202495": 1.5465,
+  "W4367854308": 0.6569,
+  "W4390646490": 0.6906,
+  "W4408207156": 0.0634,
+  "W4409478224": 0.9485,
+  "W4414753544": 0.9412,
+  "W7117558502": 0.8707,
+  "W7117682584": 0.1055,
+  "W7164923877": 0.0869,
+  "W7224340694": 0.502
+ },
+ "seminal": {
+  "authors": [
+   "Patricia P. Pliner",
+   "Karen L. Hobden"
+  ],
+  "cited_by": 2677,
+  "doi": "https://doi.org/10.1016/0195-6663(92)90014-w",
+  "id": "W2015850814",
+  "title": "Development of a scale to measure the trait of food neophobia in humans",
+  "venue": "Appetite",
+  "year": 1992
+ },
+ "seminal_checked": true,
+ "years": {
+  "2019": 2,
+  "2021": 1,
+  "2023": 1,
+  "2024": 1,
+  "2025": 5,
+  "2026": 3
+ }
+}

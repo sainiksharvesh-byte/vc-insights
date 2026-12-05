@@ -1,0 +1,43 @@
+{
+ "fetched_at": "2026-12-05T07:13:29+00:00",
+ "found": 11,
+ "full_at": "2026-12-05T07:13:29+00:00",
+ "id": "push_pull_mooring",
+ "papers": [
+  "W4415138328",
+  "W2581997920",
+  "W4414121551",
+  "W4408649343",
+  "W3196789037",
+  "W7154595361"
+ ],
+ "query": "(\"push-pull-mooring\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W2581997920": 1.2105,
+  "W3196789037": 0.9009,
+  "W4408649343": 0.9904,
+  "W4414121551": 1.1268,
+  "W4415138328": 1.3392,
+  "W7154595361": 0.6261
+ },
+ "seminal": {
+  "authors": [
+   "Harvir S. Bansal"
+  ],
+  "cited_by": 1323,
+  "doi": "https://doi.org/10.1177/0092070304267928",
+  "id": "W2150045357",
+  "title": "\"Migrating\" to New Service Providers: Toward a Unifying Framework of Consumers' Switching Behaviors",
+  "venue": "Journal of the Academy of Marketing Science",
+  "year": 2004
+ },
+ "seminal_checked": true,
+ "years": {
+  "2017": 1,
+  "2020": 1,
+  "2021": 2,
+  "2024": 1,
+  "2025": 3,
+  "2026": 3
+ }
+}

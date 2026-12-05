@@ -1,0 +1,60 @@
+{
+ "fetched_at": "2026-12-05T07:14:30+00:00",
+ "found": 17,
+ "full_at": "2026-12-05T07:14:30+00:00",
+ "id": "money_attitudes",
+ "papers": [
+  "W2534372296",
+  "W27592292",
+  "W1994962269",
+  "W2771249236",
+  "W2273912723",
+  "W1961740358",
+  "W1531307559",
+  "W7197013986",
+  "W2044774035",
+  "W4386319119",
+  "W7239870227",
+  "W7225862341"
+ ],
+ "query": "(\"money attitudes\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W1531307559": 0.7676,
+  "W1961740358": 0.7727,
+  "W1994962269": 0.8886,
+  "W2044774035": 0.3164,
+  "W2273912723": 0.8714,
+  "W2534372296": 1.4952,
+  "W27592292": 0.9501,
+  "W2771249236": 0.8824,
+  "W4386319119": 0.0847,
+  "W7197013986": 0.3525,
+  "W7225862341": 0.0637,
+  "W7239870227": 0.0638
+ },
+ "seminal": {
+  "authors": [
+   "Kent T. Yamauchi",
+   "Donald Templer"
+  ],
+  "cited_by": 827,
+  "doi": "https://doi.org/10.1207/s15327752jpa4605_14",
+  "id": "W1999889149",
+  "title": "The Development of a Money Attitude Scale",
+  "venue": "Journal of Personality Assessment",
+  "year": 1982
+ },
+ "seminal_checked": true,
+ "years": {
+  "2010": 1,
+  "2012": 1,
+  "2013": 1,
+  "2014": 3,
+  "2015": 2,
+  "2016": 1,
+  "2017": 1,
+  "2018": 1,
+  "2023": 2,
+  "2026": 4
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "fetched_at": "2026-12-05T07:13:13+00:00",
+ "found": 18,
+ "full_at": "2026-12-05T07:13:13+00:00",
+ "id": "framing",
+ "papers": [
+  "W3034815232",
+  "W7223121797",
+  "W4415685007",
+  "W4406178826",
+  "W7154623408",
+  "W2258689857",
+  "W2896599005",
+  "W7128729957",
+  "W7154457437",
+  "W7220201457",
+  "W7241627279",
+  "W4416716013",
+  "W7168355662",
+  "W2410787611",
+  "W2320437036"
+ ],
+ "query": "(\"framing effect\" OR \"message framing\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W2258689857": 0.8931,
+  "W2320437036": 0.1191,
+  "W2410787611": 0.3197,
+  "W2896599005": 0.8906,
+  "W3034815232": 1.1136,
+  "W4406178826": 1.0115,
+  "W4415685007": 1.0547,
+  "W4416716013": 0.4464,
+  "W7128729957": 0.7176,
+  "W7154457437": 0.5372,
+  "W7154623408": 1.0,
+  "W7168355662": 0.4045,
+  "W7220201457": 0.5303,
+  "W7223121797": 1.0603,
+  "W7241627279": 0.4907
+ },
+ "seminal": {
+  "authors": [
+   "Amos Tversky",
+   "Daniel J. Kahneman"
+  ],
+  "cited_by": 22805,
+  "doi": "https://doi.org/10.1126/science.7455683",
+  "id": "W2096452841",
+  "title": "The Framing of Decisions and the Psychology of Choice",
+  "venue": "Science",
+  "year": 1981
+ },
+ "seminal_checked": true,
+ "years": {
+  "2010": 1,
+  "2011": 1,
+  "2016": 1,
+  "2018": 1,
+  "2020": 1,
+  "2022": 1,
+  "2024": 2,
+  "2025": 2,
+  "2026": 8
+ }
+}

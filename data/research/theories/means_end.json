@@ -1,0 +1,71 @@
+{
+ "fetched_at": "2026-12-05T07:13:13+00:00",
+ "found": 187,
+ "full_at": "2026-12-05T07:13:13+00:00",
+ "id": "means_end",
+ "papers": [
+  "W3040309728",
+  "W4407735175",
+  "W2609832928",
+  "W7221892086",
+  "W3172384463",
+  "W4393316272",
+  "W2792181767",
+  "W2035319242",
+  "W4379515128",
+  "W2598258188",
+  "W2767818580",
+  "W2900426152"
+ ],
+ "query": "(\"means-end chain\" OR laddering) AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W2035319242": 0.4553,
+  "W2598258188": 0.2515,
+  "W2609832928": 0.84,
+  "W2767818580": 0.2088,
+  "W2792181767": 0.5803,
+  "W2900426152": 0.1065,
+  "W3040309728": 1.2634,
+  "W3172384463": 0.7147,
+  "W4379515128": 0.3675,
+  "W4393316272": 0.6796,
+  "W4407735175": 0.9099,
+  "W7221892086": 0.7724
+ },
+ "seminal": {
+  "authors": [
+   "Jonathan Gutman"
+  ],
+  "cited_by": 3584,
+  "doi": "https://doi.org/10.1177/002224298204600207",
+  "id": "W1990789191",
+  "title": "A Means-End Chain Model Based on Consumer Categorization Processes",
+  "venue": "Journal of Marketing",
+  "year": 1982
+ },
+ "seminal_checked": true,
+ "years": {
+  "2005": 2,
+  "2006": 5,
+  "2007": 6,
+  "2008": 2,
+  "2009": 2,
+  "2010": 7,
+  "2011": 6,
+  "2012": 4,
+  "2013": 10,
+  "2014": 8,
+  "2015": 7,
+  "2016": 6,
+  "2017": 7,
+  "2018": 10,
+  "2019": 6,
+  "2020": 17,
+  "2021": 15,
+  "2022": 13,
+  "2023": 5,
+  "2024": 12,
+  "2025": 9,
+  "2026": 28
+ }
+}

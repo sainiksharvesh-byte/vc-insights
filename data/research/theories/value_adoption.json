@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-05T07:14:02+00:00",
+ "found": 11,
+ "full_at": "2026-12-05T07:14:02+00:00",
+ "id": "value_adoption",
+ "papers": [
+  "W7223832431",
+  "W4319790662",
+  "W7159932441",
+  "W7222476288",
+  "W7130342046",
+  "W7128395813",
+  "W7159113711",
+  "W7221015131"
+ ],
+ "query": "(\"value-based adoption\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W4319790662": 0.784,
+  "W7128395813": 0.1433,
+  "W7130342046": 0.2125,
+  "W7159113711": 0.1022,
+  "W7159932441": 0.6651,
+  "W7221015131": 0.0768,
+  "W7222476288": 0.5363,
+  "W7223832431": 1.2765
+ },
+ "seminal": null,
+ "seminal_checked": true,
+ "years": {
+  "2023": 2,
+  "2026": 9
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "fetched_at": "2026-12-05T07:13:59+00:00",
+ "found": 9,
+ "full_at": "2026-12-05T07:13:59+00:00",
+ "id": "ad_attitude",
+ "papers": [
+  "W1993032431",
+  "W139438866",
+  "W2162927253",
+  "W1479954103",
+  "W7223706740",
+  "W7214093684",
+  "W7241653910",
+  "W7207737398"
+ ],
+ "query": "(\"attitude toward the ad\" OR \"advertising skepticism\" OR \"ad avoidance\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W139438866": 1.0138,
+  "W1479954103": 0.6515,
+  "W1993032431": 1.4562,
+  "W2162927253": 0.969,
+  "W7207737398": 0.0945,
+  "W7214093684": 0.2935,
+  "W7223706740": 0.4141,
+  "W7241653910": 0.1364
+ },
+ "seminal": {
+  "authors": [
+   "Scott B. MacKenzie",
+   "Richard J. Lutz",
+   "George E. Belch"
+  ],
+  "cited_by": 3200,
+  "doi": "https://doi.org/10.1177/002224378602300205",
+  "id": "W2057172983",
+  "title": "The Role of Attitude toward the Ad as a Mediator of Advertising Effectiveness: A Test of Competing Explanations",
+  "venue": "Journal of Marketing Research",
+  "year": 1986
+ },
+ "seminal_checked": true,
+ "years": {
+  "2011": 1,
+  "2012": 1,
+  "2015": 3,
+  "2025": 1,
+  "2026": 3
+ }
+}

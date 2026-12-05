@@ -1,0 +1,34 @@
+{
+ "fetched_at": "2026-12-05T07:12:58+00:00",
+ "found": 6,
+ "full_at": "2026-12-05T07:12:58+00:00",
+ "id": "construal_level",
+ "papers": [
+  "W4406824483",
+  "W4206964526"
+ ],
+ "query": "(\"construal level\") AND (India OR Indian) AND (consumer OR consumers OR customer OR customers OR users OR buyers OR shoppers OR investors OR purchase OR households OR respondents)",
+ "scores": {
+  "W4206964526": 0.1291,
+  "W4406824483": 0.9747
+ },
+ "seminal": {
+  "authors": [
+   "Yaacov Trope",
+   "Nira Liberman"
+  ],
+  "cited_by": 8182,
+  "doi": "https://doi.org/10.1037/a0018963",
+  "id": "W2089457241",
+  "title": "Construal-level theory of psychological distance.",
+  "venue": "Psychological Review",
+  "year": 2010
+ },
+ "seminal_checked": true,
+ "years": {
+  "2020": 1,
+  "2022": 1,
+  "2025": 3,
+  "2026": 1
+ }
+}
