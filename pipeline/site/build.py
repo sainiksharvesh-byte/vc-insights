@@ -14,6 +14,7 @@ import html
 import json
 import re
 import shutil
+import sys
 import sqlite3
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -447,6 +448,16 @@ def industry_page(data: Data, ind_id, ind, docs, updated) -> str:
              f'<div class="page-head">{industry_icon(ind_id, "xl")}<h1>{E(ind["name"])}</h1></div>',
              f'<p class="lede">{E(SECTOR_NAMES.get(ind["sector"], ind["sector"]))} · {len(prods)} products · '
              f'{n_papers} research papers · {len(docs)} compan{"y" if len(docs) == 1 else "ies"} with filings analysed</p>']
+    R = getattr(data, "registry", None)
+    if R is not None and R.by_industry.get(ind_id):
+        from .companies import table as co_table
+        from .research import YEAR_AGO
+        cos = R.by_industry[ind_id]
+        parts.append(f'<section id="companies"><h2>{icon("building", "blue")}Companies ({len(cos)})</h2>'
+                     '<p class="muted">Every company placed in this industry, from Wikidata and Indian business news. '
+                     'Click a column to sort; open a company for its profile.</p>'
+                     '<div class="filters"><input class="lf" data-for="ct" type="search" placeholder="Filter companies"></div>'
+                     + co_table(sys.modules[__name__], R, cos, "../", YEAR_AGO) + '</section>')
     if prods:
         pc = []
         for cid in prods:
@@ -798,14 +809,13 @@ def build(db_path: Path = DB_PATH, out: Path = OUT) -> dict:
     for d in data.extracted:
         by_ind[d["industry"] or "other"].append(d)
         write(f"company/{d['slug']}.html", company_page(data, d, updated))
+    import sys
+    from . import research
+    research_stats = research.write_all(sys.modules[__name__], data, out, updated)   # also writes companies.html
     for iid in industry_ids(data, by_ind):
         write(f"industry/{iid}.html", industry_page(data, iid, data.industries.get(iid, {"name": "Other", "sector": "other"}),
                                                     by_ind.get(iid, []), updated))
-    import sys
-    from . import research
-    research_stats = research.write_all(sys.modules[__name__], data, out, updated)
     write("index.html", home(data, updated))
-    write("companies.html", companies_page(data, updated))
     write("industries.html", industries_page(data, by_ind, updated))
     write("insights.html", insights_page(data, updated))
     write("pipeline.html", pipeline_page(data, updated))

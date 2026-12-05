@@ -378,7 +378,7 @@ def topic_page(b, data, L: Links, t, updated) -> str:
              + ("" if is_cat else f' / <a href="{E(cat_id(v))}.html">{E(cat["name"])}</a>') + '</p>')
     alts = "".join(f'<a class="tag" href="{a}.html">{E(T[a]["name"])}</a>' for a in v.get("alt", []) if a in T)
     siblings = [p for p in cat["products"] if p != t] if not is_cat else v["products"]
-    toc = [("now", "What's happening"), ("players", "Leading players"), ("entrants", "New entrants and deals"),
+    toc = [("now", "What's happening"), ("players", "Leading players"), ("companies", "All companies"), ("entrants", "New entrants and deals"),
            ("buying", "What drives buying"), ("trends", "Trends"), ("market", "Market size"),
            ("alternatives", "Alternatives"), ("research", "Research"), ("filings", "From IPO filings"),
            ("regulation", "Regulation"), ("checklist", "Investor checklist")]
@@ -426,6 +426,11 @@ def topic_page(b, data, L: Links, t, updated) -> str:
     parts.append(section("players", "Leading players", body,
                          f"Ranked by how many business headlines in the last 12 months name them (share of voice, not market share). "
                          f"Names read from {named_done:,} of {named_all:,} headlines so far; each name is checked against its headline."))
+    if getattr(data, "registry", None) is not None:
+        from .companies import segment_section
+        cs = segment_section(b, data.registry, t, YEAR_AGO)
+        if cs:
+            parts.append(cs)
 
     # Entrants and deals
     ent = "".join(f'<li><b>{E(e["name"])}</b>{paren(e["parent"])} · '
@@ -774,6 +779,8 @@ def write_all(b, data, out, updated) -> dict:
     data.mom = L.mom
     data.reps = L.reps
     data.links = L
+    from . import companies
+    data.registry = companies.write_all(b, data, L, out, updated, YEAR_AGO)
     (out / "product").mkdir(exist_ok=True)
     for t in data.products:
         (out / f"product/{t}.html").write_text(topic_page(b, data, L, t, updated), encoding="utf-8")

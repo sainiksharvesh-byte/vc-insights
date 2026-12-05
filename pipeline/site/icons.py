@@ -79,7 +79,8 @@ SECTION = {
     "regulation": ("scale", "gray"), "checklist": ("check", "green"),
     "idea": ("bulb", "yellow"), "data": ("chart", "blue"), "papers": ("doc", "indigo"), "overview": ("chart", "blue"),
     "all": ("grid", "gray"), "coverage": ("layers", "teal"), "hot": ("trend", "orange"), "deals": ("coins", "green"),
-    "industries": ("grid", "gray"),
+    "industries": ("grid", "gray"), "companies": ("building", "blue"), "profile": ("building", "blue"),
+    "investments": ("coins", "green"), "competitors": ("swap", "purple"),
 }
 
 

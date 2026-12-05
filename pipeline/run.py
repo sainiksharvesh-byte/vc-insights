@@ -15,7 +15,7 @@ import json
 import sys
 
 from . import db
-from .collectors import interest, news, papers, sebi_drhp, theory_papers, upi
+from .collectors import companies_wd, interest, news, papers, sebi_drhp, theory_papers, upi
 from .http import Blocked, PoliteClient
 
 COLLECTORS = {
@@ -25,6 +25,7 @@ COLLECTORS = {
     "papers": ("openalex", lambda conn, client, a: papers.run(conn, client, a)),
     "theory-papers": ("openalex", lambda conn, client, a: theory_papers.run(conn, client, a)),
     "news": ("google_news", lambda conn, client, a: news.run(conn, client, a)),
+    "companies": ("wikidata_companies", lambda conn, client, a: companies_wd.run(conn, client, a)),
     "interest": ("wikipedia_pageviews", lambda conn, client, a: interest.run(conn, client, a)),
 }
 

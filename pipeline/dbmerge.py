@@ -178,7 +178,7 @@ def save(message: str, parts: list[str], attempts: int = 6, with_db: bool = True
     keep = tmp / "ours.db"
     shutil.copy(DB_PATH, keep)            # this job's own changes
     rel = DB_PATH.relative_to(Path.cwd()).as_posix()
-    data_dirs = [DB_PATH.parent / n for n in ("research", "news", "interest", "summaries")
+    data_dirs = [DB_PATH.parent / n for n in ("research", "news", "interest", "summaries", "companies")
                  if (DB_PATH.parent / n).exists()]
     for d in data_dirs:                   # text data files (papers, news) this job wrote
         shutil.copytree(d, tmp / d.name)

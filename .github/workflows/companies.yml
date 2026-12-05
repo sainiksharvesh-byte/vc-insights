@@ -1,0 +1,35 @@
+name: companies
+
+# Company facts from Wikidata (free, official API): Indian businesses plus every company and brand
+# named in the news. Each company refreshes every 30 days; a run stops after 40 minutes and the next
+# run carries on from what is saved.
+on:
+  schedule:
+    - cron: "15 3 * * *"   # daily, 08:45 IST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: companies
+  cancel-in-progress: false
+
+jobs:
+  companies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Companies
+        continue-on-error: true
+        run: python -m pipeline.run collect companies
+      - name: Save
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          python -m pipeline.dbmerge save-text "data: companies $(date -u +%F)"

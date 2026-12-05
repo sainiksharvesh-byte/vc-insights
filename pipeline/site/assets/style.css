@@ -330,3 +330,12 @@ p.small { font-size: 13.5px; }
 td .spark { margin: 0; width: 90px; height: 22px; }
 table.data .badges { flex-wrap: nowrap; margin-top: 0; }
 @media (max-width: 700px) { .story { font-size: 17px; } .report > aside { top: 92px; } }
+
+/* company screener and profiles */
+th[data-sort]::after { content: " ↕"; color: var(--rule-2); font-weight: 400; }
+th[data-dir="desc"]::after { content: " ↓"; color: var(--ink); } th[data-dir="asc"]::after { content: " ↑"; color: var(--ink); }
+table.screener td { font-size: 13.5px; }
+table.screener td:first-child { min-width: 220px; }
+table.facts th { text-align: left !important; width: 190px; color: var(--ink-3); font-size: 12px; text-transform: uppercase;
+  letter-spacing: .05em; border-bottom: 1px solid var(--grid); font-weight: 600; vertical-align: top; }
+table.facts td { min-width: 0 !important; }

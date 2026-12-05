@@ -153,3 +153,14 @@ url = "https://wikimedia.org/api/rest_v1/metrics/pageviews"
 cadence = "monthly"
 status = "active"
 notes = "Stand-in for search interest: Google Trends refuses scripts (429). Global readers of the English article, not India-only."
+
+[[source]]
+id = "wikidata_companies"
+name = "Wikidata (official API) - company facts: founders, HQ, parent, listing, employees, revenue"
+tier = 3
+sectors = ["fintech", "d2c"]
+access = "api"
+url = "https://www.wikidata.org/w/api.php"
+cadence = "monthly"
+status = "active"
+notes = "Free and open (CC0). Indian companies found by statement search; news names linked only on an exact label/alias match to a business item."

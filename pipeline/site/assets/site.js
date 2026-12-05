@@ -26,7 +26,8 @@
     var st = lists[id], ul = document.getElementById(id);
     if (!ul) return;
     ul.querySelectorAll(":scope > li, :scope > tr").forEach(function (li) {
-      var ok = (!st.k || li.getAttribute("data-k") === st.k) && (!st.q || li.textContent.toLowerCase().indexOf(st.q) !== -1);
+      var ok = (!st.k || li.getAttribute("data-k") === st.k) && (!st.q || li.textContent.toLowerCase().indexOf(st.q) !== -1)
+               && !(li.dataset && li.dataset.hideInd);
       li.style.display = ok ? "" : "none";
     });
   }
@@ -46,6 +47,42 @@
     var id = inp.getAttribute("data-for");
     lists[id] = lists[id] || { k: "", q: "" };
     inp.addEventListener("input", function () { lists[id].q = inp.value.trim().toLowerCase(); applyFor(id); });
+  });
+
+  // Industry dropdowns (select.indf[data-for]) filter rows by their data-ind.
+  document.querySelectorAll("select.indf[data-for]").forEach(function (sel) {
+    var id = sel.getAttribute("data-for");
+    lists[id] = lists[id] || { k: "", q: "" };
+    sel.addEventListener("change", function () {
+      var v = sel.value, body = document.getElementById(id);
+      body.querySelectorAll(":scope > tr").forEach(function (tr) {
+        tr.dataset.hideInd = v && tr.getAttribute("data-ind") !== v ? "1" : "";
+      });
+      applyFor(id);
+    });
+  });
+
+  // Sortable tables: click a header with data-sort ("n" numbers, "t" text); cells may carry data-v.
+  document.querySelectorAll("table.sortable").forEach(function (tb) {
+    tb.querySelectorAll("th[data-sort]").forEach(function (th, i) {
+      th.style.cursor = "pointer";
+      th.title = "Sort";
+      th.addEventListener("click", function () {
+        var body = tb.tBodies[0], num = th.getAttribute("data-sort") === "n";
+        var dir = th.getAttribute("data-dir") === "desc" ? "asc" : "desc";
+        tb.querySelectorAll("th[data-sort]").forEach(function (o) { o.removeAttribute("data-dir"); });
+        th.setAttribute("data-dir", dir);
+        var idx = Array.prototype.indexOf.call(th.parentNode.children, th);
+        var rows = Array.prototype.slice.call(body.rows);
+        rows.sort(function (a, b) {
+          var x = a.cells[idx], y = b.cells[idx];
+          var u = x.getAttribute("data-v") || x.textContent.trim(), w = y.getAttribute("data-v") || y.textContent.trim();
+          var r = num ? (parseFloat(u) || 0) - (parseFloat(w) || 0) : u.localeCompare(w);
+          return dir === "desc" ? -r : r;
+        });
+        rows.forEach(function (r) { body.appendChild(r); });
+      });
+    });
   });
 
   // Older pages: one list (#list) with chips (data-k) + optional search box.
