@@ -33,6 +33,9 @@ class Taxonomy(unittest.TestCase):
         self.assertTrue(mentions("Marico forays into shampoos", "shampoo"))
         self.assertIn("beer", products_in("Indian beer industry", "alcoholic_beverages"))
         self.assertIn("utaut", theories_in("we extend UTAUT2 with trust"))
+        self.assertIn("kirana", products_in("Survey of momand-pop stores in Pune"))     # glued hyphen term
+        self.assertIn("ecommerce", products_in("Indian ecommerce buyers"))
+        self.assertNotIn("shampoo", products_in("Champions of the poor"))
 
     def test_query_has_no_commas(self):        # commas separate OpenAlex filters
         for tid, t in load_products().items():

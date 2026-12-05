@@ -70,9 +70,9 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
-  save:
+  save:                        # also runs when nothing is due, to re-tag papers after theory changes
     needs: [plan, search]
-    if: always() && needs.plan.outputs.shards != '[]'
+    if: always() && needs.plan.result == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -81,6 +81,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
           pattern: theory-papers-*
           path: parts
@@ -91,10 +92,11 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           from pipeline import filestore
-          for part in sorted(Path("parts").iterdir()):
+          for part in sorted(Path("parts").iterdir()) if Path("parts").exists() else []:
               # upload-artifact keeps the common root: parts/<job>/papers, parts/<job>/theories
               root = part / "data" / "research" if (part / "data").exists() else part
               n = filestore.merge_tree(root, filestore.RESEARCH)
               print(part.name, n, "files merged")
           PY
+          python -m pipeline.run retag-theories        # stored tags, so the site build need not re-tag
           python -m pipeline.dbmerge save-text "data: theory papers $(date -u +%F)"

@@ -33,7 +33,7 @@ import requests
 
 from .. import db, filestore
 from ..config import load_industries, load_products
-from ..products import count_mentions, mentions, search_query, theories_in
+from ..products import count_mentions, mentions, search_query, theories_in, theories_version
 
 API = "https://api.openalex.org/works"
 UA = "vc-insights-research-db/0.1 (open-source research tool; github.com/sainiksharvesh-byte/vc-insights)"
@@ -172,6 +172,7 @@ def to_paper(w: dict) -> dict:
         "oa_url": (w.get("open_access") or {}).get("oa_url"),
         "findings": key_findings(abstract),
         "theories": theories_in(title + " " + abstract),
+        "theories_v": theories_version(),
         "fetched_at": db.now(),
     }
 
@@ -259,6 +260,17 @@ def due_topics(only: list[str] | None = None) -> list[tuple[str, bool]]:
             due.append((t, full_due, s.get("full_at", ""), s.get("fetched_at", "")))
     due.sort(key=lambda x: (bool(x[2]), x[2] if x[1] else "9", x[3]))
     return [(t, full) for t, full, _, _ in due]
+
+
+def retag() -> int:
+    """Tag stored papers again with the current theory list (after config/theories.toml changes). No network."""
+    v, todo = theories_version(), []
+    for p in filestore.load_papers().values():
+        if p.get("theories_v") != v:
+            p["theories"], p["theories_v"] = theories_in(p["title"] + " " + (p.get("abstract") or "")), v
+            todo.append(p)
+    filestore.save_papers(todo)
+    return len(todo)
 
 
 def refilter() -> int:

@@ -37,26 +37,12 @@ def count_mentions(text: str, product_id: str) -> int:
     return sum(len(p.findall(text or "")) for p in product_patterns()[product_id])
 
 
-def _keys(s: str) -> set[str]:
-    """Cheap word keys: words, hyphen-joined words glued together, each with and without a final s."""
-    s = s.lower()
-    words = re.findall(r"[a-z0-9]+", s) + [w.replace("-", "") for w in re.findall(r"[a-z0-9-]+", s)]
-    return {w for x in words if x for w in (x, x[:-1] if x.endswith("s") else x)}
-
-
 @lru_cache(maxsize=None)
-def _index() -> tuple[dict[str, str], dict[str, set[str]]]:
-    """industry per product, and the keys one of which any matching text must contain."""
+def _index() -> tuple[dict[str, str], dict[str, list[tuple[str, ...]]]]:
+    """industry per product, and per term its letter/digit pieces. A text can only match a term if every
+    piece occurs in it (as a substring, any case), so the regular expression runs only for those."""
     prods = load_products()
-    need = {}
-    for pid, p in prods.items():
-        k = set()
-        for t in p["terms"]:
-            t = t.lower()
-            first = re.findall(r"[a-z0-9]+", t)[:1]
-            glued = re.findall(r"[a-z0-9-]+", t)[:1]
-            k |= {w for w in first + [g.replace("-", "") for g in glued] if w}
-        need[pid] = k
+    need = {pid: [tuple(re.findall(r"[a-z0-9]+", t.lower())) for t in p["terms"]] for pid, p in prods.items()}
     return {pid: p["industry"] for pid, p in prods.items()}, need
 
 
@@ -65,9 +51,17 @@ def products_in(text: str, industry: str | None = None) -> list[str]:
     if not text:
         return []
     ind, need = _index()
-    keys = _keys(text)
-    return [pid for pid in product_patterns()
-            if (industry is None or ind[pid] == industry) and (need[pid] & keys or not need[pid]) and mentions(text, pid)]
+    low = text.lower()
+    pats = product_patterns()
+    return [pid for pid in pats if (industry is None or ind[pid] == industry)
+            and any(all(x in low for x in pieces) and pat.search(text) for pieces, pat in zip(need[pid], pats[pid]))]
+
+
+@lru_cache(maxsize=None)
+def theories_version() -> str:
+    """Changes whenever a theory or its patterns change: papers tagged with an older version are re-tagged."""
+    import hashlib
+    return hashlib.sha1(repr(sorted((t, v["patterns"]) for t, v in load_theories().items())).encode()).hexdigest()[:10]
 
 
 def theories_in(text: str) -> list[str]:

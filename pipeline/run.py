@@ -404,6 +404,8 @@ def main(argv=None) -> int:
     su.add_argument("--max-minutes", type=float, default=300)
     su.add_argument("--model", help="override the model in config/settings.toml")
     su.set_defaults(func=cmd_summaries)
+    rt = sub.add_parser("retag-theories", help="tag stored papers again after the theory list changed (no network)")
+    rt.set_defaults(func=cmd_retag)
     ts = sub.add_parser("theory-shards", help="JSON list of theory-id lists for the theory-papers matrix (for CI)")
     ts.add_argument("--jobs", type=int, default=12)
     ts.set_defaults(func=cmd_theory_shards)
@@ -412,6 +414,12 @@ def main(argv=None) -> int:
     sf.set_defaults(func=cmd_fact_sheet)
     args = p.parse_args(argv)
     return args.func(args)
+
+
+def cmd_retag(args) -> int:
+    from .collectors.papers import retag
+    print(f"{retag()} papers tagged again")
+    return 0
 
 
 def cmd_theory_shards(args) -> int:
