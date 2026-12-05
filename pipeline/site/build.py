@@ -524,8 +524,8 @@ def home(data: Data, updated) -> str:
                     (str(n_theories), "consumer-behaviour theories", ""),
                     (str(len(data.docs)), "IPO filings tracked", ""),
                     (f"{len(trusted):,}", "verified numbers from filings", "")])]
-    recent = sorted((a for a in data.articles.values() if a["published"] >= YEAR_AGO
-                     and event_type(a["title"]) in DEAL_EVENTS), key=lambda a: a["published"], reverse=True)[:12]
+    recent = [a for a in getattr(data, "reps", data.articles.values())        # Indian stories, de-duplicated
+              if a["published"] >= YEAR_AGO and event_type(a["title"]) in DEAL_EVENTS][:12]
     for a in recent:
         a["event"] = event_type(a["title"])
     mom = getattr(data, "mom", {}) or {}
@@ -699,7 +699,12 @@ edition) twice: once with business words (funding, launch, acquisition, revenue)
 demand, survey). Only the headline, source, date and link are kept, and only when the headline names the product.
 Each headline gets a type (funding, acquisition, IPO, launch, results, regulation, marketing, market, buyer guide)
 from fixed word rules. A free AI model on GitHub reads business headlines and lists the companies and brands in them;
-a name is kept only if it is printed in the headline. <b>Leading players</b> are ranked by how many business headlines
+a name is kept only if it is printed in the headline and the model calls it a company or brand (people, places,
+regulators are left out). Before anything is counted the news is cleaned by fixed rules: the same story from several
+outlets within 3 days is one line (the others are linked as "also"); headlines with no sign of India (no Indian place,
+rupee figure, regulator or Indian outlet) are listed apart as global or unclear and not counted; market-research press
+releases appear only under Market size; and headlines about another product that shares a word (pet shampoo, car
+perfume) are dropped from the product. <b>Leading players</b> are ranked by how many business headlines
 named them in the last 12 months: this is share of attention in the news, <b>not market share</b>. <b>New
 entrants</b> are brands the headline describes as new (a launch, a debut, a first funding round).
 <b>What drives buying</b> counts how many research papers' findings mention each driver (price, ingredients, trust,

@@ -20,6 +20,8 @@ from datetime import datetime, timedelta, timezone
 from .. import filestore
 from ..collectors.news import BUSINESS_EVENTS, EVENT_NAMES, event_type
 from ..drivers import drivers_for
+from ..extract.news_names import GENERIC, KEEP_KINDS, _norm
+from ..newsclean import is_india, is_report, stories, wrong_topic
 from ..products import mentions, products_in
 from .icons import SECTION, icon, industry_icon
 
@@ -66,18 +68,34 @@ class Links:
             for i in own[t]:
                 self.paper_topics[i].append(t)
 
-        # news
-        self.articles = defaultdict(list)
+        # news, cleaned (pipeline/newsclean.py): one entry per story, Indian news apart from global/unclear
+        # headlines and from market-report press releases, headlines about another product dropped
+        self.articles, self.global_news, self.reports = defaultdict(list), defaultdict(list), defaultdict(list)
         for a in data.articles.values():
             a["event"] = event_type(a["title"])              # current rules
-            for t in a["topics"]:
-                if t in T:
-                    self.articles[t].append(a)
-                    cat = T[t]["category"]
-                    if T[t]["kind"] == "product" and a not in self.articles[cat]:
-                        self.articles[cat].append(a)
-        for t in self.articles:
-            self.articles[t].sort(key=lambda a: a["published"], reverse=True)
+        groups = stories(list(data.articles.values()))
+        self.reps = []                                       # Indian news stories, all topics
+        for rid, ids in groups.items():
+            copies = [data.articles[i] for i in ids]
+            a = copies[0]
+            a["also"] = copies[1:]
+            a["india"] = any(is_india(c) for c in copies)
+            a["report"] = is_report(a)
+            a["all_topics"] = sorted({t for c in copies for t in c["topics"]})
+            target = self.reports if a["report"] else self.articles if a["india"] else self.global_news
+            if not a["report"] and a["india"]:
+                self.reps.append(a)
+            for t in a["all_topics"]:
+                if t not in T or wrong_topic(a["title"], T[t]):
+                    continue
+                target[t].append(a)
+                cat = T[t]["category"]
+                if T[t]["kind"] == "product" and a not in target[cat]:
+                    target[cat].append(a)
+        for lists in (self.articles, self.global_news, self.reports):
+            for t in lists:
+                lists[t].sort(key=lambda a: a["published"], reverse=True)
+        self.reps.sort(key=lambda a: a["published"], reverse=True)
 
         # filings: statements and market numbers that name the topic; companies in the industry
         self.claims, self.claims_wide = defaultdict(list), defaultdict(list)
@@ -121,7 +139,9 @@ class Links:
                 continue
             rec = self.data.names.get(a["id"])
             # the product itself ("UPI" on the UPI page) is not a player in its own category
-            names = [n for n in rec["names"] if not mentions(n["name"], t)] if rec else None
+            # older name records (before version 2) may hold regulators or people; drop what is known
+            names = [n for n in rec["names"] if not mentions(n["name"], t) and n.get("kind", "company") in KEEP_KINDS
+                     and _norm(n["name"]) not in GENERIC] if rec else None
             out.append((a, names))
         return out
 
@@ -226,7 +246,18 @@ def news_item(a, data=None) -> str:
             names = " · " + ", ".join(E(n["name"]) for n in rec["names"] if n["role"] == "subject")
     return (f'<li data-k="{E(a["event"])}"><span class="tag ev-{E(a["event"])}">{E(EVENT_NAMES.get(a["event"], a["event"]))}</span>'
             f'<a href="{E(a["link"])}" target="_blank" rel="noopener">{E(a["title"])}</a>'
-            f'<div class="pm">{E(date_short(a["published"]))} · {E(a["source"])}{names}</div></li>')
+            f'<div class="pm">{E(date_short(a["published"]))} · {E(a["source"])}{names}{also_html(a)}</div></li>')
+
+
+def also_html(a) -> str:
+    """'also in Mint, ET +2', each a link, when other outlets ran the same story."""
+    also = a.get("also") or []
+    if not also:
+        return ""
+    shown = "".join(f'<a class="also" href="{E(c["link"])}" target="_blank" rel="noopener">{E(c["source"])}</a>'
+                    for c in also[:3])
+    more = f' +{len(also) - 3}' if len(also) > 3 else ""
+    return f' · <span class="alsos">also {shown}{more}</span>'
 
 
 def news_list(items, data, lid="", chips=False) -> str:
@@ -358,9 +389,14 @@ def topic_page(b, data, L: Links, t, updated) -> str:
                          f"{len(theories)} consumer theories in the research."))
 
     # What's happening
-    recent =[a for a in arts if a["published"] >= QUARTER_AGO and a["event"] != "buyer_guide"][:20]
-    parts.append(section("now", "What's happening", news_list(recent, data),
-                         "Business and consumer headlines from the last 3 months. Buyer guides and listicles left out."))
+    recent = [a for a in arts if a["published"] >= QUARTER_AGO and a["event"] != "buyer_guide"][:20]
+    glob = [a for a in L.global_news.get(t, []) if a["published"] >= QUARTER_AGO and a["event"] != "buyer_guide"][:15]
+    gl = (f'<details class="more"><summary>Global or unclear headlines ({len(glob)})</summary>'
+          f'<p class="muted">No sign these are about India (no Indian place, rupee figure, regulator or outlet). '
+          f'They are not counted in players, deals or the story.</p>{news_list(glob, data)}</details>') if glob else ""
+    parts.append(section("now", "What's happening", news_list(recent, data) + gl,
+                         "Indian business and consumer headlines from the last 3 months, one line per story "
+                         "(other outlets that ran it are linked). Buyer guides and listicles left out."))
 
     # Players
     if players:
@@ -437,7 +473,9 @@ def topic_page(b, data, L: Links, t, updated) -> str:
                          + f'<h3>Consumer and market trend headlines</h3>{news_list(ctrend, data)}'))
 
     # Market size
-    reports = [a for a in year_arts if a["event"] == "market"][:10]
+    reports = sorted([a for a in year_arts if a["event"] == "market"]
+                     + [a for a in L.reports.get(t, []) if a["published"] >= YEAR_AGO],
+                     key=lambda a: a["published"], reverse=True)[:10]
     mk = ""
     if market:
         mk += b.facts_table(market, data, "../", rows_by="entity", who="Market or segment")
@@ -578,22 +616,22 @@ def browse_html(data, L: Links, root="") -> str:
 
 def deals_page(b, data, L: Links, updated) -> str:
     T = data.products
-    items = [a for a in data.articles.values() if a["event"] in DEAL_EVENTS | {"launch"} and a["published"] >= YEAR_AGO]
-    items.sort(key=lambda a: a["published"], reverse=True)
+    items = [a for a in L.reps if a["event"] in DEAL_EVENTS | {"launch"} and a["published"] >= YEAR_AGO]
     chips = ('<div class="chips" data-for="dl"><button class="chip on" data-k="">All</button>'
              + "".join(f'<button class="chip" data-k="{k}">{E(EVENT_NAMES[k])}</button>' for k in ("funding", "acquisition", "ipo", "launch"))
              + '</div>')
     lis = []
     for a in items[:1500]:
-        topics = ", ".join(f'<a href="product/{t}.html">{E(T[t]["name"])}</a>' for t in a["topics"] if t in T)
+        topics = ", ".join(f'<a href="product/{t}.html">{E(T[t]["name"])}</a>' for t in a["all_topics"]
+                           if t in T and not wrong_topic(a["title"], T[t]))
         rec = data.names.get(a["id"])
         who = ", ".join(E(n["name"]) for n in (rec or {}).get("names", []) if n["role"] == "subject")
         lis.append(f'<li data-k="{E(a["event"])}"><span class="tag ev-{E(a["event"])}">{E(EVENT_NAMES[a["event"]])}</span>'
                    f'<a href="{E(a["link"])}" target="_blank" rel="noopener">{E(a["title"])}</a>'
-                   f'<div class="pm">{E(date_short(a["published"]))} · {E(a["source"])}{" · " + who if who else ""} · {topics}</div></li>')
+                   f'<div class="pm">{E(date_short(a["published"]))} · {E(a["source"])}{" · " + who if who else ""} · {topics}{also_html(a)}</div></li>')
     return b.page("Deals and launches", f'<div class="page-head">{icon("bolt", "green", "xl")}<h1>Deals and launches</h1></div>'
                   '<p class="lede">Funding rounds, acquisitions, IPOs and launches '
-                  'across every product, last 12 months, newest first. Updated daily.</p><section>'
+                  'across every product, last 12 months, newest first; Indian news only, one line per story. Updated daily.</p><section>'
                   '<div class="filters"><input class="lf" data-for="dl" type="search" placeholder="Filter, e.g. seed, L\'Oréal, haircare"></div>'
                   + chips + f'<ul class="news" id="dl">{"".join(lis)}</ul></section>', "", "deals.html", updated)
 
@@ -633,6 +671,7 @@ def write_all(b, data, out, updated) -> dict:
     L = Links(data)
     L.mom = momentum.compute(data, L)
     data.mom = L.mom
+    data.reps = L.reps
     (out / "product").mkdir(exist_ok=True)
     for t in data.products:
         (out / f"product/{t}.html").write_text(topic_page(b, data, L, t, updated), encoding="utf-8")

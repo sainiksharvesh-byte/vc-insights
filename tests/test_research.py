@@ -94,6 +94,44 @@ class News(unittest.TestCase):
                       {"name": "India", "role": "other", "parent": "", "new": False}], title)  # generic
         self.assertEqual([n["name"] for n in got], ["H.I.M"])
 
+    def test_people_and_regulators_dropped(self):
+        title = "Bhuvan Bam backs Bingo; NPCI clears new UPI feature"
+        got = verify([{"name": "Bhuvan Bam", "kind": "person", "role": "subject", "parent": "", "new": False},
+                      {"name": "Bingo", "kind": "brand", "role": "other", "parent": "", "new": False},
+                      {"name": "NPCI", "kind": "company", "role": "subject", "parent": "", "new": True}], title)
+        self.assertEqual([n["name"] for n in got], ["Bingo"])
+
+
+class NewsClean(unittest.TestCase):
+    def art(self, i, title, source, day="2026-11-10"):
+        return {"id": i, "title": title, "source": source, "published": day + "T08:00:00", "topics": ["shampoo"]}
+
+    def test_same_story_grouped(self):
+        from pipeline.newsclean import stories
+        arts = [self.art("a", "Marico launches Parachute protein shampoo in India", "Mint"),
+                self.art("b", "Marico launches new Parachute protein shampoo", "Economic Times", "2026-11-11"),
+                self.art("c", "Dabur Q2 profit rises 8%", "Mint"),
+                self.art("d", "Marico launches Parachute protein shampoo", "Mint", "2026-11-12")]   # same outlet: kept apart
+        g = stories(arts)
+        self.assertEqual(g["a"], ["a", "b"])
+        self.assertIn("c", g)
+        self.assertIn("d", g)
+
+    def test_india_and_reports(self):
+        from pipeline.newsclean import is_india, is_report
+        self.assertTrue(is_india({"title": "Truth & Hair raises Rs 5.4 crore", "source": "Dealroom"}))
+        self.assertTrue(is_india({"title": "Shampoo brand raises seed round", "source": "Inc42"}))
+        self.assertFalse(is_india({"title": "Ulta Beauty raises annual forecast", "source": "Reuters"}))
+        self.assertTrue(is_report({"title": "Shampoo Market Size, Share & Trends [2034]", "source": "Fortune Business Insights"}))
+        self.assertFalse(is_report({"title": "Marico launches shampoo", "source": "Mint", "event": "launch"}))
+
+    def test_wrong_product(self):
+        from pipeline.newsclean import wrong_topic
+        self.assertTrue(wrong_topic("Drools launches dog shampoo range", {"industry": "beauty"}))
+        self.assertFalse(wrong_topic("Drools launches dog shampoo range", {"industry": "pet_care"}))
+        self.assertTrue(wrong_topic("Best car perfume for summer", {"industry": "beauty"}))
+        self.assertFalse(wrong_topic("Marico launches protein shampoo", {"industry": "beauty"}))
+
 
 class Summaries(unittest.TestCase):
     FACTS = [{"n": 1, "text": "Companies named most often in business headlines in the last 12 months: Marico (8), Head & Shoulders (1)."},

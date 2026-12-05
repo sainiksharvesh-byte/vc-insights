@@ -271,6 +271,8 @@ li.paper:last-child { border-bottom: 0; }
 .pt { font-weight: 620; color: var(--ink); font-size: 16.5px; letter-spacing: -0.015em; }
 .pt:hover { color: var(--link); }
 .pm { color: var(--ink-3); font-size: 13px; margin-top: 3px; }
+.pm .alsos a.also { color: var(--ink-3); text-decoration: underline; text-decoration-color: var(--line, #d2d2d7); margin-right: 6px; }
+.pm .alsos a.also:hover { color: var(--blue, #0071e3); }
 .pf { margin-top: 10px; font-size: 13px; color: var(--ink-2); }
 .pf blockquote { color: var(--ink); font-size: 14.5px; }
 .ptags { margin-top: 10px; }
