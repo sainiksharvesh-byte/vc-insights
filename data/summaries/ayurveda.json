@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T04:15:24+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: All India Institute of Ayurveda (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHBZZlJsVnNsYnhSNTJsd2RMMGVqWHZwZUx6SVNpbmJfbDU2TS12UG50WXAyTExhcTN6Vm51Q2RHUTRGMWFrVGk5ak9ialJ4TEtheFI5MWQ2MFhLd3pUdlFJcW9CN0hqenRRUWFtS2d5ZWc5MmZNUWxGN3FTdUxNYlhTZTFYTXhyYkRxNkU1dzdoMHY2MWtKS2xXT0JGNktab2lFbWFoR3NsTi1pMnM5NnBMZ2Q?oc=5",
+   "n": 2,
+   "text": "Funding headline, Dec 2025: \"WHO Traditional Medicine Summit In India To Make A Case For More Research Funding\" (Health Policy Watch)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnRRWlBlcG5CTE1nU0pQVnNJV3d5cXF3eUhEMHQtaVFBRmNpSnJ2ZXlYVGJGU0pNYl91cHZadnhpcXVnWjR6Ymt4MEk0M3BvYm5nY0ZOZktVbTFPc1lLNmFScWZubS1haXBIdGZ1NFVjSEMySmtjUVg1YVp6aUR2dnlqMk0yc2p6QkptUVFyYjNZVXFLS1RSeTRicjFaZnBKR2F4ZUJ1RHlKRDA4SXVuWmR4dVFQTC1wYXF1SFBPX1g2NlJxUHpuUjBTaURXNkw2RzItdGlseXRMUFpoTHE0UXIxYXFZQQ?oc=5",
+   "n": 3,
+   "text": "Launch headline, Oct 2026: \"Vice-President inaugurates KAUMARACON-2026 and launches digital initiatives of the All India Institute of Ayurveda\" (vicepresidentofindia.nic.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OUzhldTlPUFVaa3NicDRrVUVGcENCSFJxTDQxZFE2cUNrSDhWWjJEamFaWjRUaWN1MDlZUThZOUJUX1F1TlVWZ0xfc200WTZYWTVLc2FsUUZ5VUM5bFd5cm9CMUlIU0NY?oc=5",
+   "n": 4,
+   "text": "Launch headline, Oct 2026: \"Vice-President inaugurates KAUMARACON-2026 and launches digital initiatives of the All India Institute of Ayurveda\" (www.pib.gov.in)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Ayurveda and traditional wellness."
+  }
+ ],
+ "facts_hash": "63b61a6b665c",
+ "id": "ayurveda",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The All India Institute of Ayurveda is the company most often named in business headlines over the last 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "A funding headline from Dec 2025 notes a WHO Traditional Medicine Summit In India To Make A Case For More Research Funding."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "In Oct 2026, the Vice-President inaugurated KAUMARACON-2026 and launched digital initiatives of the All India Institute of Ayurveda."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for Ayurveda and traditional wellness in the last 12 months."
+  }
+ ]
+}

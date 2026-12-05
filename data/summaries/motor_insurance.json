@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:49:23+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Motor and general insurance are in the database; 9 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (4 papers); quality and performance (3 papers); usefulness and ease (technology) (3 papers); innovation and new features (3 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Motor and general insurance."
+  }
+ ],
+ "facts_hash": "23e018a79c74",
+ "id": "motor_insurance",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 15 research papers on Indian consumers of Motor and general insurance, with 9 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings most often name brand image, trust and loyalty (4 papers), quality and performance (3 papers), usefulness and ease (technology) (3 papers), and innovation and new features (3 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Motor and general insurance."
+  }
+ ]
+}

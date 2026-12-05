@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:34:27+00:00",
+ "dropped": 1,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcm5DeW12SjFBdzFUNzRkc1ZDdDBQREJ3M0NQWTVxWmhOZWY0UllQQUxyT1JEbzlJU2xaalhSQkF6U3VUUS14eVZEa2tleTYtdjZPeTE3Qi0wMTJ2b3BaY3I5UTY0Z2diZnUxc1AwcDBvbUlXT3lDcElaZlYzVTh3ZUJEdjNwdTFWU1Q4bjhLT1BPVVpjMTlucWVZano3NDJyY3BwX1RBLVRYeDh1QUtOdmN0NnFlZnljcEU2dGd1OWdMdjJlcy1EYUx4Z3dJTWFmT2hxbjVzY0xKbXNsQmRCUNIB5AFBVV95cUxNVHZnMTJwQVAzd2JsdXFicng5Qi1jU0JoYW5aQTlMSktHelZZbUNxTFFMRHU3ckNHb242UVFnYXhNWDVKSlhLNTJWWXI4Y29haGkxZ1Z1ODgxTWFvSjF3YXJnUldwOC1UY05hdDN6YUl4dE9sNGZORVNQbkpfNERFZU41dUJkZnpQeHJJMUFHRzFGUWx2SnpINUZtOFRqYUJITk0xWk0zMUU1WlVSekJjZ05Xd3I5QmZuN0Itc3VCS3hha3RNTTVUemhRdXU5TUdUaVdFMXRLc3QzNW1SZ3drLURRR2M?oc=5",
+   "n": 1,
+   "text": "Launch headline, Nov 2026: \"Dettol Introduces New Dettol Original Foaming Handwash, Elevating Indias Most Trusted Handwash with Foam\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT3pQSDVObzhUV1NOcGZDVjIwdlBjbEtmRnczVEFfNldrM2ZOV0dDdnlkTzVoWDMzWGxjdG1yaEFWLWZpcG5La3FJREJidTViS0tQdWh1MjRTd1RzMUtPV2x4b3NiUHByaUstQmhQYmZmVUFDbloyYXRueUhFLTNtbTlIV2pqSXZLWkM0UWJLaGVPLTJwNFRQTEwwVHhTYXBaakhzcFcxU3RsSEdvTWtZUVNVd1hjSUdWeVRwc21haExJOC1MZEk4cmtVd1pQY1U0STZxQTB5LWtQOHVEWTU40gHfAUFVX3lxTE5PelBINU5vOFRXU05wZkNWMjB2UGNsS2ZGdzNUQV82V2szZk5XR0N2eWRPNWhYMzNYbGN0bXJoQVYtZmlwbktrcUlEQmJ1NWJLS1B1aHUyNFN3VHMxS09XbHhvc2JQcHJpSy1CaFBiZmZVQUNuWjJhdG55SEUtM21tOUhXampJdktaQzRRYktoZU8tMnA0VFBMTDBUeFNhcFpqSHNwVzFTdGxIR29Na1lRU1V3WGNJR1Z5VHBzbWFoTEk4LUxkSThya1V3WlBjVTRJNnFBMHkta1A4dURZNTg?oc=5",
+   "n": 2,
+   "text": "Launch headline, Nov 2026: \"Dettol Introduces New Dettol Original Foaming Handwash, Elevating Indias Most Trusted Handwash With Foam\" (TheWire.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONkkwVk9UVWF4d01MRzl3NlBQXzJxcnluTk1SalhwN1FzMU1GUXVIUE5ZRnI4Z0FQTlp6VWY2aHZiUDdXX3JzakFmd09HVk9VWmZFdzJiNFFZU18xMmFzbXBDUmFPRHlKQnQxS0dpbWJsQ3UyaktBSmhDLUc1VFd0ZUV2V2tmLUVCMlNWV0tZWEE3NTVtSW9nemI1Zk1QVHlYQmFULXM5cktISE90M1VGMA?oc=5",
+   "n": 3,
+   "text": "Launch headline, Nov 2026: \"Dettol launches Original Foaming Handwash, promises 10X better germ protection\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hand wash and sanitiser."
+  }
+ ],
+ "facts_hash": "252e6d5546e0",
+ "id": "hand_wash",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    3
+   ],
+   "text": "Dettol launched a new Original Foaming Handwash in November 2026 with claims of 10X better germ protection."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hand wash and sanitiser."
+  }
+ ]
+}

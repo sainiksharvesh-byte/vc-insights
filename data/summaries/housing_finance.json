@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:38:10+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Home and vehicle loans are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (4 papers); income, age and demographics (4 papers); innovation and new features (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home and vehicle loans."
+  }
+ ],
+ "facts_hash": "5f02ce16cb96",
+ "id": "housing_finance",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 15 research papers on Indian consumers of Home and vehicle loans, with 2 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings most often name quality and performance as drivers of buying, cited in 4 papers, followed by income, age and demographics in 4 papers."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home and vehicle loans."
+  }
+ ]
+}

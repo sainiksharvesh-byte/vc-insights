@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:57:07+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Quick commerce are in the database; 15 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (7 papers); income, age and demographics (4 papers); habit and familiarity (2 papers); quality and performance (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Quick commerce."
+  }
+ ],
+ "facts_hash": "7295cbf913fd",
+ "id": "quick_commerce",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Fifteen research papers on Indian consumers of Quick commerce are in the database; 15 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (7 papers); income, age and demographics (4 papers); habit and familiarity (2 papers); quality and performance (2 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Quick commerce."
+  }
+ ]
+}

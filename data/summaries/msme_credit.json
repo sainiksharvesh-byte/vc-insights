@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:49:08+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "14 research papers on Indian consumers of MSME and small-business credit are in the database; 9 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (3 papers); sustainability and ethics (2 papers); price and affordability (2 papers); advertising and promotion (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for MSME and small-business credit."
+  }
+ ],
+ "facts_hash": "13ec7000150b",
+ "id": "msme_credit",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Fourteen research papers on Indian consumers of MSME and small-business credit are in the database; 9 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying include quality and performance (3 papers), sustainability and ethics (2 papers), price and affordability (2 papers), and advertising and promotion (1 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for MSME and small-business credit."
+  }
+ ]
+}

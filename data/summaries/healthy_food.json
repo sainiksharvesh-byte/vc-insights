@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-05T04:23:20+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Organic and better-for-you food are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (11 papers); health and safety (6 papers); income, age and demographics (6 papers); family, friends and social influence (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Reliance Consumer Products (1), Manna (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGEtcjd0UEwyOFllUklDcm9PZFd3RnVXZUhPdU5QOXo0TU5xYm1QdXM3SjBsdWRQMm5sM0J0T2JPWV9NcnBiM0J0NUJBY3UzU0NCNHFUVXg0dnQwRVh2YkRKUlRpV0VZNjZUZFNWZnVmTGd1RHV4ZTRWMVppXy15a09PaFNtNTNtNm5TcGJWdFd3VHFLay1vSm5tZHgwOXhkWl9JN2RieFVGaWY3VWFwRFlZNkdyaHNqdFlPUWE0TDlCZ0RsUEItcmpfWGUyZzhTbVBvd1JTalNHQTDSAegBQVVfeXFMTjlJOFdOM2xpS1k3MHVtNkVDRTlEX2tCSkdGa1o4c0I4UldSVHRsSWJRcHF1VC1aei1kZmdQQm56dVpucHoxRzh2UU9Od1lFY2EtQW9yU2FrRjJSeWZCeUN0eHY2YUF5S0xJVXl1RVhCQTJ3cm5nbDgwWDZPaF9id0pHdXNWTEZaNWVTTmNRM1RmUDZGZzRpLWdGMVIzVGhkSDY0MkZpZ2locmFXc29SWVJkWE9sbmU1NWlyNFBraTNHWDJZc0tDeTNxY0w5VHRZV2lDdkxvdjRPdzA3R19vVkNId05yak00cQ?oc=5",
+   "n": 4,
+   "text": "M&A headline, Feb 2026: \"Reliance Consumer Products strengthens health food portfolio with ₹156 cr acquisition of Manna\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hYlktN005QkRjOVZLUXlPWlp5S0dwRDlmQjIyZjl2c1N4V3ZXVjRwQ2R1aTJqYnpUbkp4aFFwMFJMZndzNlpjdHoxSGdtM2YyVEc3UUt0RGN5ZmdjVjd1Q2dobks5VUdLVlU3eng1VlI3OUxyeWc?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Dec 2026: \"Food recall: Health food brand sold in Lidl pulls snack bars over risk to shoppers — 'do not eat'\" (GB News)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Organic and better-for-you food."
+  }
+ ],
+ "facts_hash": "de58dcbe02a6",
+ "id": "healthy_food",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research on Indian consumers of Organic and better-for-you food includes 15 papers in the database with 1 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The most frequent drivers for buying identified in research are ingredients, natural and chemical-free (11 papers), health and safety (6 papers), income, age and demographics (6 papers), and family, friends and social influence (3 papers)."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "In the last 12 months, business headlines name Reliance Consumer Products (1) and Manna (1), while a Feb 2026 headline reports that Reliance Consumer Products strengthens health food portfolio with ₹156 cr acquisition of Manna."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headlines and 0 new brands named for Organic and better-for-you food in the last 12 months."
+  }
+ ]
+}

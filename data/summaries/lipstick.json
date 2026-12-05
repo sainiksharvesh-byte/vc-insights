@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-05T04:42:43+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Riceē (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 2,
+   "text": "Brands the news calls new in the last 12 months: Riceē (Dec 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bnd2TEtoQlBZTm5ScjNubDlGQXcyUjVHNjZ0cU5nblFpOVB6MUpjUHlUb1FWUFdFempFdnNmWW5DNy1oSXU1YTVyeS1McU4wc1E?oc=5",
+   "n": 3,
+   "text": "Launch headline, Dec 2026: \"Actor Huma Qureshi has entered the beauty market with Riceē, a cosmetics brand she co-founded with Priya Singh and Aryaman Mishra. The brand launched its debut matte lipstick collection in four shades, available through its official website. Qureshi took o\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemR6bFRzN2xKTzdGekJVWUZXOWlkZDlWWVY3YXhUOFRmS2RCLXQ0ZUNfNDlveFhTUGVDQlBXOUVJOTRxSjJfaXcwaDJVd1VJTWR5eEhIZy14cWJmcGsxekRWdmlCRnZ1TEV1QmpIRHMwejVaTTZKS0pTN3pmaVZ0Tmxxd3Zsb0NYOEkxQ1lnbVhIWE1IS08zOUMySURNN3pXcXZKV1dQbnR3Wm1oTXdFTnBwek1LQ3cwLVhQTGJ0bnNoOTZjcTV3?oc=5",
+   "n": 4,
+   "text": "Launch headline, Dec 2026: \"Huma Qureshi Co-Founds Premium Cosmetics Brand Riceē, Launches Debut Lipstick Collection\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUGhvbVA0UG1iUXBLRVplYjhBaGVONTBhRmxKeFBiTDZZM3Foa2NxWG9DempDcGF0cUxhSF9QVTgtOGtyOVBfemV3RURQZkNHY1NOM1dNRlVHZkZtTlRocnhKclBKc09LRkRQdDY3bjZ6WW16bHdBQ3FCX1VRUUpsN0pFWmtPZS05T09FTGJ0a0RzY1paNFgzVENzcHNrc0plaTJsbWQ5NjBhOE9BdHQ1RzFMRFRpZzJmX3hwMTdXUWtaNkJzS0Z0SjJMOWZTU3hXQ2UyNUtveV9yaVU4VTJZRzdYSjRIcWJIc2VnWHlB0gHzAUFVX3lxTE56YVY3VFh0ZHBOOWIzdHRPWmRBN1ExTm02RlRDdFhhcTBXSDBjMlkzNXBuWkJ3Q094eGF6aWo0ZWhyVVZPeXVyNGRBVG00V3FkWWJvbUpxZksybGFyLWZpeGhnZm9oLUNacTg3TWpuTmJGOW85eVZnZ2lYNHJMOVZSZUw0Vy13VXRwTWtTRnV4RWRtVUJaYjBSWHR6d2FzcTFrUlJ5T1lyNE9VRTZRZldpS1BMbTNUNjdhbGJYVUxTLVNSWHFRTFF5VTJ3VWZiUGpaRkhMOVFhWXZxRy03ZWZmRUtoYVBELXdEYUF5SWNuaGM3MA?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Aug 2026: \"Rs 900 lipstick, 3,400 kisses, Rs 5,500 fine, 55 lakh views: MP man’s viral car stunt math\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWXFZZmEybkJYeWw5d3pyTGpnTTZLbWtoTnd4LXB5RGZycWFta1Q4alR0aW43cHR1bGkydlVJa3pMTjZaODVzMUZVNVlYb2laZE90OVhFanY1bV9zU1l5ckRRcE1PMEcwTGhFdXhuSFBRY0dLdXZWZENaS3FGZjVvb2NkVW1rLXVDUDJVa3RiU0VsZU1ob09XVlV5MDM2NGJ2Si1pNlFxU1R0U2dESGwtY2ZjMTdlVUVHa3NZem5iNUFHS3V6SlE3LUttYlFwN3BObE9XZ3d0Nl84QQ?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Aug 2026: \"3,400 Lipstick Marks on Car? Gwalior Love Stunt Ends With Rs 5,500 Police Fine, Owner Asked to Clean It\" (Oneindia)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Lipstick and lip colour."
+  }
+ ],
+ "facts_hash": "49aae2f34f27",
+ "id": "lipstick",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2
+   ],
+   "text": "Riceē is the company most often named in business headlines and was identified as a new brand in December 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Actor Huma Qureshi co-founded Riceē with Priya Singh and Aryaman Mishra, launching its debut matte lipstick collection in four shades through its official website."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "In August 2026, headlines covered a viral stunt involving Rs 900 lipstick marks on a car that resulted in an Rs 5,500 police fine."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and only one new brand named for Lipstick and lip colour in the last 12 months."
+  }
+ ]
+}

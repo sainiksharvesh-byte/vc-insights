@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:55:35+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "13 research papers on Indian consumers of Ride-hailing and bike taxis are in the database; 7 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (6 papers); quality and performance (5 papers); sustainability and ethics (4 papers); income, age and demographics (4 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ride-hailing and bike taxis."
+  }
+ ],
+ "facts_hash": "4818a08bc7e4",
+ "id": "ride_hailing",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research on Indian consumers of Ride-hailing and bike taxis includes 13 papers in the database, with 7 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The most frequent drivers of buying identified by research are price and affordability (6 papers), quality and performance (5 papers), sustainability and ethics (4 papers), and income, age and demographics (4 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ride-hailing and bike taxis."
+  }
+ ]
+}

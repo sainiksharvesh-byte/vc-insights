@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:28:36+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Financial inclusion and small finance banks are in the database; 8 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (7 papers); income, age and demographics (5 papers); perceived risk, privacy and security (4 papers); brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Financial inclusion and small finance banks."
+  }
+ ],
+ "facts_hash": "5c0507b1a0dc",
+ "id": "financial_inclusion",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 15 research papers on Indian consumers of Financial inclusion and small finance banks, with 8 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name convenience and availability (7 papers), income, age and demographics (5 papers), perceived risk, privacy and security (4 papers), and brand image, trust and loyalty (2 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Financial inclusion and small finance banks."
+  }
+ ]
+}

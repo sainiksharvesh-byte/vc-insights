@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T04:19:48+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "30 research papers on Indian consumers of Restaurants and food service are in the database; 12 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (8 papers); quality and performance (8 papers); price and affordability (7 papers); income, age and demographics (4 papers)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdDNUejNSSWR5aEFRQVhQMlYwU0wwNm1OZ19zOG9LYWxFQ3JUOEZtWWFveldwT25XOW9PdFA5ckNkbm41SWttaVNWX1ZQdWJMdUl6VUl1cjMwaVgwY000TmJqanFQZk5kRzhHbTFtR29mWC1nc292NFZHYmJydTBkOVlyUm01TEJTOEZ0a1FNRS11X0RaZWlTTlNNUXh2TFRvRnVhSG9RaDlCLVhxdHNobm1ocXdpVENUM2N1ZXp3SlNnX2FXTkFlQlFzbC1USlkzRmhKa3F6SmpQbWcxUHBCSjlaRFBFWUpQUWNBQ1RVVEh4SzREM19VRDA4N0TSAYICQVVfeXFMTnIwRUlyYkRlc2ZZUVJNOFRUQW9sbXc4aHJsSmI3azJMMmEtOHBIRVVydHljYkppRzVYbzFQOVZ3dUtiSVNYNTFuYlI0aEMyT1VQaGRSWmdtTHhkZU5DQ0FQMXJ0YXhySlEyZnRSMzBkODlFSHJpdDF2QXpDSHMta1R4am5rMzJ5ODhNMURpZ0FOWWhyZmtleXI2STlqLWVzWTVtR1NnVXZkUGI5d3c2blVuMDljemdRQ1h0aDJoMF9KSXZoWG8wdjVkVThPQzVGNE9NbndXT0RtdXgxa1ZvajlFWkhmaURneHZULWxTaXNVWFlqdjdKOXk3SzBXcURMemhB?oc=5",
+   "n": 3,
+   "text": "Launch headline, Oct 2026: \"NRAI launches third chapter in Maharashtra giving restaurant industry a stronger voice in state's western r..\" (ETHospitalityWorld)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0dOQnBBYWswY2czTGVlamFOb0VIc3ExS0dVaUFMS1NEN09ZZUswc2NDTnk3M1hoTm44dXBTQ0ViVG03ckd1R2pFSm1pcnBrdU5RREpuMjJHU0N0Nmx2dFF3VDhyWGFzanMzeUVRc294U01OYWdRSm9TWVowX2Y1Q2hhYXBZeTZ4UjhHeG5ENHZuS21lMzg4WHlvaHp1eDJ4Rzl4czRPeFJTay1wcjNVY3NfYlh1Z3Z4WU5n0gHCAUFVX3lxTE9jbmVJNXJFNzBBYkxmWjF4MjNSU1Q3R21qZHBxWnFlSGpzS1ZtMjNUbmF3V1FsQnFsWERfZDVTVS1jbDV0NENIdjhCZFJUVHR5MGswdk1Fb3JUMkM5ZHllZFZ4TWdBV0dNVW1wS3prR0xMby1XRXVSNUl0Q0hFeDVTTHZIdWs2bDdPZW8yeTFRYkx6Y2E3VURpU0VsQU5MRENXY2ZXZjc0b1NIWUdtc3VmV2lzbmxUbHNJZFJWbmZMc0p3?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Sep 2026: \"IRCTC imposes Rs 5 lakh fine on food service provider after 25 students fell ill on train\" (The Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Restaurants and food service."
+  }
+ ],
+ "facts_hash": "15cfc9931ff1",
+ "id": "food_service",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that convenience and availability are the most frequently cited drivers of buying in this sector."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "Recent activity includes an NRAI launch in Maharashtra in October 2026 and a regulatory fine imposed by IRCTC in September 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Restaurants and food service."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "There are 30 research papers on Indian consumers of Restaurants and food service in the database, with 12 published since 2024."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T05:01:19+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Social commerce and influencer selling are in the database; 12 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (13 papers); social media and influencers (13 papers); quality and performance (4 papers); perceived risk, privacy and security (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Social commerce and influencer selling."
+  }
+ ],
+ "facts_hash": "13e53375d4d3",
+ "id": "social_commerce",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 15 research papers on Indian consumers of Social commerce and influencer selling, with 12 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name brand image, trust and loyalty as drivers in 13 papers, social media and influencers in 13 papers, quality and performance in 4 papers, and perceived risk, privacy and security in 2 papers."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Social commerce and influencer selling."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:16:32+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmVUZVl3SmtFYTYtNUlUTU1tVmlNalhHcDktOGI0ck1uS3FCOVhNV3NDSHJPM1ZqUWRFM1dWMUVwT3A0eWZwNGI1Qm9BTE9OSkYwYXUwdlhQMjNJSDBEUTBzVXhPa0hzbGliX1l1SmxsY3lKc0RfYnEtOExySUd2SXNVdXpRaUVsc1lwTnBFX0hkNXBCQXI5RHdMR1FzdWh1WWtUeg?oc=5",
+   "n": 1,
+   "text": "Regulation headline, May 2026: \"Laundry Soap Not Eligible for 5% GST as It Is Distinct from Toilet Soap\" (TaxGuru)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGUzSDJXSlU2QU1RUlJPRHNxTW1GSTRhV0xQdWk4ZGVNTzBMR3N3YnJ5d2pNamQ3bmJhR2lFNTViejBlejJoZzJBQ09KdEV0Q2pnaVRGRzlfVm52UlJqX2JmX3hnSVFqbzlBYUZCLVd6R0YyX3NTblhQRnBCNlZBaF8xcTJWdVR0SVFzMDNQN1JYR1lhazUzVlRoOENyWUNBUDl6VDZyNW1scE5YUEJSVQ?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Jan 2026: \"Medicated Toilet Soap Kept Outside 5% GST Slab Due to Distinct Therapeutic Use\" (TaxGuru)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bathing soap."
+  }
+ ],
+ "facts_hash": "3e9d96482a5a",
+ "id": "bar_soap",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Regulatory updates in early 2026 distinguish laundry soap from toilet soap regarding GST eligibility."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Medicated toilet soap remains outside the 5% GST slab due to its distinct therapeutic use as of January 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bathing soap."
+  }
+ ]
+}

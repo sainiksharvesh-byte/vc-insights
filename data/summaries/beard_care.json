@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T04:15:02+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDMtNWxfZHl4MFh6cUZSb0NVVDE4UWZFamlkalFhdnlZV0xZZnZpMkJEWmpqS3RrbGp5ZGRyYWhRRHhuZXRTZnNicklraF9DZUJtNmo4bC1mR25oVUVYQXVtV2pGaDVQeVRqcWZOcVhJUV9sa0dfMld1V3ROTFQ0WFhKWlVBQjJYc09BSDBKZEFnQU0z?oc=5",
+   "n": 1,
+   "text": "Funding headline, Nov 2026: \"Mannlich raises $294K to sell men's care beyond beard oil\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlNzWTZ0Vy02bV9QdkV5Rmh3N0JINmoySjYwc0k4bk9YSWFUX0xxQnZCLTNpWG5HaWZ6dWJld3dCWFFRUnFRZ0p2MGdPbzhTRjU0X0lxbW5uTmI0Y2k2aG9BOURERS1nX3poMWdLNmZnbFQ3NjdxT2Z1WXpfUkZHR3lTbDNZczJ1V0tSTEducHRvSDEydk5CdUt2Qm13LWNXRHJhajNMa2VwNVdHa3hJdGlFZXdLSWlSU3NDY2ZGUnjSAcMBQVVfeXFMTkNzYkZYZDIydjVRSWVSSzFCUmZLTDk0WTJGRk9NQ2ppaXZYbGd4cTM1WWtNa1pMOXdFWHJoVjdHZXVPSWQyRjlYenRtTjYybktLUi1aUFVGVWFzd1daMFJpLTVQRU5HeEdUaXNEdk1ndmp4QnBWUk5WeEhOc3NkbVJ3bDNFeXpOTEQxclEySXBweUxtY19aZlpVMVYxLTd3b04wUEdMOWlCTDN5RzBIb3dLZ21YZDNrLUNVbEloc0xvb1lR?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Jul 2026: \"Customer ordered iPhone, received beard oil; sellers fined Rs 1.8 lakh\" (Rediff.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkpCVTFTSTBqNjFBOXQwRnhoTFpDYjVWTWlhQ0IzVnVwbG1fLUd6S0c2UjFrNTFPZURnOFU5SmNsOHFyMlp0T2N5TVcxbXJDVUpBaTNiUnlkT25qbEhPa2ZPMXUza1Z3T0hxRTNrS21CelM4MUp3ZmJyUVk0SVQtNXB0cVc1LWMwOWZWVTBlVl92aGI5TXlrNlpHTU8xYTBBZmN0NWFR0gGrAUFVX3lxTE92YmRGaG44cS1EX0tkQWYtV3laQUJfUC1BTkhialpqcHFLVW9qZDVEaTRFSTJlTEpfX2pVTFEya2xZYVNfU185RXFPNWJYdDBOMUdWcEpyelU2dHN0bmd1aUJ6WVVRYVhDZW1RUmpSbHQ2VnlYMnRvc3I1SjQzT2lMU0padi1nVnQzUzNROU1xTTltOEVBTV9qMnliek04c3hnLXZlN0Y1VE42WQ?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Jul 2026: \"Ordered an iPhone got beard oil instead, court orders Flipkart to pay up\" (News9live)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Beard care."
+  }
+ ],
+ "facts_hash": "1719c6c0e50e",
+ "id": "beard_care",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Mannlich raised $294K in November 2026 to sell men's care beyond beard oil."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "In July 2026, sellers were fined Rs 1.8 lakh after a customer ordered an iPhone and received beard oil instead."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A court also ordered Flipkart to pay up in the same incident where an iPhone order resulted in a beard oil delivery."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, the database holds 1 funding, M&A or IPO headline and 0 new brands named for Beard care."
+  }
+ ]
+}

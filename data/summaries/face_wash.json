@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:18:28+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "4 research papers on Indian consumers of Face wash and cleansers are in the database; 2 were published since 2024. Research output on the topic changed +10% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: habit and familiarity (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Face wash and cleansers."
+  }
+ ],
+ "facts_hash": "f106ee951d9a",
+ "id": "face_wash",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research output on face wash and cleansers in India changed +10% in the last 3 years vs the 3 before, with 4 research papers on Indian consumers of Face wash and cleansers in the database and 2 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying are habit and familiarity according to 1 paper."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Face wash and cleansers."
+  }
+ ]
+}

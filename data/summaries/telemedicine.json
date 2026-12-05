@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T05:02:57+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Telemedicine and online consultation are in the database; 9 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (5 papers); quality and performance (4 papers); usefulness and ease (technology) (4 papers); price and affordability (3 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Telemedicine and online consultation."
+  }
+ ],
+ "facts_hash": "fb799ce018da",
+ "id": "telemedicine",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Fifteen research papers on Indian consumers of Telemedicine and online consultation are in the database; 9 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying are health and safety (5 papers); quality and performance (4 papers); usefulness and ease (technology) (4 papers); price and affordability (3 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Telemedicine and online consultation."
+  }
+ ]
+}

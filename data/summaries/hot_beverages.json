@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:23:48+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Biscoff (2), Tata Consumer (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOWVdRZjZMLUxJUnZyODRDcHB2eU5uOGthbkdmM0pFOWxMV0dfU1RqTHRBVEJ0cDR0Q1lkbkVPaktIdTBtY05XRXdFaXVqZFBRUWNvbVZZOWlialNkbG9TQXVoUF83TXdRTzgwTkZSRUlhd0F1ZWVmMjVjNlRVVE10UDZXODdTQzFaSno0djZtbW4waUFIZWpxSVJESXJzUzZrdTFYbGg2U1Fhdl9NeUc2UUFUMHd0SUpteDVreTNldkVxd044RkZLYXRjSlVOZmJOc2x2WWt2dVhEUFJlcy1mMlFxbmpFUkFWTGllZlpxWUZsWVNsMEtNZ3dYaEdJcFNCVHVjMTVieHBOSUVfZmhxVkRtZUpyd9IBmwJBVV95cUxQM3I5SUQ1R3lRYVc3dDNlX0thOC1oaGx0Y2tPcE41VjhPYWpZRGJYemozYlpGSFptamdWb3RUYTRxWTdxSk9VM1I5OVVtSng0YXRnOWd0QWdwX0NZR01lanhKSnY5eEpQemlURWF6STg4SnBuSW12aVBJdUkxZHFmeWZZbmlJMk13b1JJd0FLYTFXZHA3elJDZTNkYnhPdTIzVjEzakd0RmlLQ2dyZzk2WWVlcktzYmI0M1NOMlM2SFRBQTFSVnlVTUtUcS1icWZCMEtjZlE2MUVxeGJTeXo4bXM4N1dNejVDNnZYRVRkUERzSjRIYk4xVHJyTFRIN1VlTG5UakNFRW1qTTJpWFFnUDQwaFR0aFpPSXRr?oc=5",
+   "n": 2,
+   "text": "Regulation headline, May 2024: \"ICMR says avoid milk tea; suggests when to drink tea and coffee, raises concern over excess consumption in new guideline | Health\" (Hindustan Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tea, coffee and health drinks."
+  }
+ ],
+ "facts_hash": "deddcaf0312f",
+ "id": "hot_beverages",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, Biscoff (2) and Tata Consumer (1) are the companies named most often in business headlines."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "A regulation headline from May 2024 notes that ICMR says avoid milk tea and suggests when to drink tea and coffee."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tea, coffee and health drinks."
+  }
+ ]
+}

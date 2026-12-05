@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:11:29+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdFRkbkh3YldaaTFEQ3VvOUh3Z184RHFuNWFuRGpsemFXY0duaHdlbXpfM0V6eWMwNlBRVkRueXNYOFJUMVBybzdNSkVETUptSW5sempmX2MyRTlSb0pJcFNRNGFLMnNnT3hEclRQRURoSW5HSGs3a0xzNWpoRFl1VzBmQQ?oc=5",
+   "n": 1,
+   "text": "Regulation headline, Nov 2026: \"The best anti-ageing creams for men help you to age like fine wine\" (British GQ)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nVHBGVlpMODhRREhjLXFXWDVoNFhxM0lzY2ZJcGxTc1QyWFliNm1FTVkzMDBhU3lTNzVScWJUa2g0eW1yM1F2Z0lzckxlaENkMDlxZGM4QWx2MFlYWmtPVENobDI?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Sep 2026: \"Our Tester Was Skeptical About Anti-Aging Creams, but This $16 Option “Smoothed” Her “Fine Lines”\" (InStyle)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Anti-ageing skincare."
+  }
+ ],
+ "facts_hash": "2482e3380a6f",
+ "id": "anti_ageing",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Anti-ageing skincare in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Regulation headline, Nov 2026: \"The best anti-ageing creams for men help you to age like fine wine\" (British GQ)."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Regulation headline, Sep 2026: \"Our Tester Was Skeptical About Anti-Aging Creams, but This $16 Option \"Smoothed\" Her \"Fine Lines\"\" (InStyle)."
+  }
+ ]
+}

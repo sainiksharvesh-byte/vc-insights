@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T05:04:32+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Used cars are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); price and affordability (3 papers); sustainability and ethics (3 papers); convenience and availability (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Used cars."
+  }
+ ],
+ "facts_hash": "992e76fb6b48",
+ "id": "used_cars",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research on Indian consumers of used cars includes 15 papers in the database, with 6 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The most frequent drivers of buying identified by research are income, age and demographics (5 papers), price and affordability (3 papers), sustainability and ethics (3 papers), and convenience and availability (2 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for used cars."
+  }
+ ]
+}

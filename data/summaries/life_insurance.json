@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:45:44+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Life and term insurance are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (5 papers); convenience and availability (2 papers); perceived risk, privacy and security (2 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Life and term insurance."
+  }
+ ],
+ "facts_hash": "ee751cfc6092",
+ "id": "life_insurance",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research on Indian consumers of Life and term insurance includes 15 papers in the database with 1 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The most often named drivers of buying are quality and performance (5 papers), convenience and availability (2 papers), perceived risk, privacy and security (2 papers), and sustainability and ethics (1 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Life and term insurance."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:24:17+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Innerwear and lingerie are in the database; 5 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (8 papers); price and affordability (4 papers); social media and influencers (4 papers); income, age and demographics (3 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Innerwear and lingerie."
+  }
+ ],
+ "facts_hash": "7b535340028e",
+ "id": "innerwear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Fifteen research papers on Indian consumers of Innerwear and lingerie are in the database; 5 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (8 papers); price and affordability (4 papers); social media and influencers (4 papers); income, age and demographics (3 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Innerwear and lingerie."
+  }
+ ]
+}

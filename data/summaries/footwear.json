@@ -1,0 +1,77 @@
+{
+ "at": "2026-12-05T04:30:42+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Footwear are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (6 papers); price and affordability (4 papers); income, age and demographics (3 papers); advertising and promotion (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Rene Caovilla (2), RANNR (1), Evenflow Brands (1), Reebok (1), Puma (1), Venii (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Venii (Aug 2026), One8 (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWU1MZGFFcHlCbUg0SWdpWVVpTlF1X3ZLbEFGNTM2UVRLby1PRFdlaTg0US0tUjdTczZaQU5fMmZweGZfRjlyR09DdXoxdmhjTnptdkZoZWEzWmJBMVpNeG9SVlRkay12czg4SU9BUlhwT05SYTY1NUpQejhudGNGaGp5LUtyWlJjN3ExSVJTLVhJRWc1NGpfUGhwWDZRWXJJbVNzV1c3T2Rnc2pjV2JCbmlIdU5sWm1HeWNrTXBYX0Z4Slg1QnYyNW9fcFY2djBwVFg2NFRhb3ozT0cxTV8wMzBXSGRhN3hjYnpnVDVRWVJjSHJlcDFScjdIWVRNRm03MnVCUNIBigJBVV95cUxNTkkzVTQySjBodG1GaHU2ZWNsbnBEY1cwbmVZNDd1Zjdrb3NZdl9aWWtDSk9vWDJqOVBwajdacm5aLUN5Q2p0ZWw1YjMwT2p3clp0RzV6TnA0eUdOSzJIbVBGa1c1RlpvYjhXVWxuM0hkM2FyMmZsbmptOFcyWWNtQXppTmlGMTVHeVBtOFJkckQyejZSdUVManJrUTA3S3IzUDJxNEc0UXVvOEk2dldLbzdpZnFJNFM1WWhFQUZvT09aaEdHaUZGZ0lmQUU5WEdMeEhUbXRxTzJQSVVGcEl0Z3FZZG94S1VkaFhjQ1dKdmVPV3NRYjdVZVJwNzc0QjA4eFFTWWROVVFJZw?oc=5",
+   "n": 5,
+   "text": "Launch headline, Nov 2026: \"Italian luxury footwear brand Rene Caovilla enters India, opens first boutique in New Delhi\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3JEVThuTXJoZWVwSEVwS2RzOUlhRDRBYUttTUdxSXhsZUEzZzJaeV9WNFlNdTQ4M1BuT01vUDRtd1NsNzZRU3ZXa3JXZE8xVjYzRFk3dWJ0dlVnUkNXekZZeXA2clhXOFlUYkFweHlwekNSdkpEemdlVGc4LS1VZ2tyczVHYWlVMHB6am5wRHB3cVJYTWo2WWduT0dnZXRqdGlPVXQyc2czOGhuRHpPMXRPbWVPUFBz?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Italian luxury footwear brand Rene Caovilla launches first India boutique in New Delhi\" (India Retailing)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Footwear."
+  }
+ ],
+ "facts_hash": "7fd488c07f51",
+ "id": "footwear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 15 research papers on Indian consumers of Footwear, with 4 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name brand image, trust and loyalty (6 papers), price and affordability (4 papers), income, age and demographics (3 papers), and advertising and promotion (2 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Rene Caovilla (2), RANNR (1), Evenflow Brands (1), Reebok (1), Puma (1), and Venii (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Launch headlines from Nov 2026 state that Italian luxury footwear brand Rene Caovilla enters India, opens first boutique in New Delhi (ET Retail) and launches first India boutique in New Delhi (India Retailing)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Footwear."
+  }
+ ]
+}

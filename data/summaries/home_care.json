@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T04:37:18+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Scrubsy (1), V3 Ventures (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 2,
+   "text": "Brands the news calls new in the last 12 months: Scrubsy (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVVMQjl0SWIwcE1YdnBDVzBFTmhtNW9nWl9HcUpZNXZpREFEZUV5Nkg5WXFKWFRva0dReERBU3E2ZXQxNkJPNVI2YTUwTDJOMWUwSndVS0MzT2xITkJKenJtSnhnak5RNzMzTEdRZVRzVl9nSmNRX1d0eEhRaHVyWGpXd3hPLXJoMHNMa2Q5YUFMQ0NydDcxU1Bkd2JZUzRYQkNMQlZ2T0M0QU91bFVr0gGvAUFVX3lxTE1FVUxCOXRJYjBwTVh2cENXMEVOaG01b2daX0dxSlk1dmlEQURlRXk2SDlZcUpYVG9rR1F4REFTcTZldDE2Qk81UjZhNTBMMk4xZTBKd1VLQzNPbEhOQkp6cm1KeGdqTlE3MzNMR1FlVHNWX2dKY1FfV3R4SFFodXJYald3eE8tcmgwc0xrZDlhQUxDQ3J0NzFTUGR3YllTNFhCQ0xCVnZPQzRBT3VsVWs?oc=5",
+   "n": 3,
+   "text": "Funding headline, Aug 2026: \"Home cleaning products startup Scrubsy raises Rs 27 Cr from V3 Ventures\" (Entrackr)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Home care and cleaning."
+  }
+ ],
+ "facts_hash": "c82d990420eb",
+ "id": "home_care",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Scrubsy is the most frequently mentioned company in business headlines over the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "V3 Ventures is the investor named in a funding headline from August 2026 regarding Scrubsy."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The news identifies Scrubsy as a new brand launched in August 2026."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, the database holds one funding headline and one new brand named for Home care and cleaning."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "at": "2026-12-05T04:22:54+00:00",
+ "dropped": 3,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: APAG (1), Cremica Foods (1), KFC (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 2,
+   "text": "Brands the news calls new in the last 12 months: Cremica Foods (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdUc1R3o1LTV6dDlvekszdWlSaGNlN2RzYUtLSFRwYzdXQ2F3bGhURVBId0xkY0ptcS1LQm5wT0MtZHdHN2xvZ25JVTViU0VrWFQtbmlBNk1zOGdfSlVOdGY1U3R2bnlHRlNXRzQ1empyQTRDQzA3OEdVa1dSQWZ4TnluWC00TE5tc3gtTkVJUVlsQ3ZNRC1Qal82RVFtUW4zSTVFbFN3YktILWFGV0NFclVfMWhvSll0MjJXeWdSdkFkMUNnTjhBLXItaTFvREZvVXd3S1Bsa1bSAeYBQVVfeXFMT1VqUS1mWkhSWVJpcVE4dm9ZRHlZamtYQzltbDdRSzFEYW1rZjhyUmR1R2hRZVdPQkhvb2pQVnNmb2swN08tZVpuQnZOc3V0SFROc1FXR3I0NEsxMFpBLU9uN0JRWVR1SFBKcGw3NDdUazlVTl9mbS1YZmZjVXFtekhZZ1JZWk5JYVFQb1FrNEE5clVpOG1kaGV0eEhJNmE1bno1TmRxTkN3QVZ5WEkxb2NkNVBacGV4Uy04enFyVm9oaUNlVzRsM1owZlhLSmowbXVRa1pEZHd5VmtOb2k3dlRDb2lWOUE?oc=5",
+   "n": 3,
+   "text": "IPO headline, Oct 2026: \"Cremica Foods plans ₹600-700 crore IPO; targets global expansion, new products beyond condiments\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOW1xakFMRnpJRVFlOERubmdieDNtQU1DZjkxcGRZNVJSMGZhcVlJRFV3X285TjlOSGFXZWpVSldlTGpULU5yY3FWenlLMG8wUmpQdUZJb3VMQU55M1B0clhHWllpWExBVXpyZGxULVItOUpGYWNCbjZWUkVVQTVyNzZsdW1zVV9uT1NDbnNJbjAwQlU1T1hwZHpWdnpOSzTSAVZBVV95cUxNVWtOd1BTTzBHUEZQVTY5X2p5Tk8yM3J6cmZ0dHBNMDgyU2FXMkJMVDVad0pEejUtLUV3MkJIZm9FbDJ2a0xSNHFqMklGa3BVR2k5OS01Zw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Nov 2026: \"APAG launches premium Soya Supreme sauces, mayonnaise range\" (Business Recorder)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Sauces, spreads and condiments."
+  }
+ ],
+ "facts_hash": "332f19ad7f18",
+ "id": "condiments",
+ "model": "qwen3.5:9b",
+ "sentences": []
+}

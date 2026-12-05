@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T05:02:01+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "14 research papers on Indian consumers of Stock broking and trading apps are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); brand image, trust and loyalty (3 papers); quality and performance (2 papers); innovation and new features (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Stock broking and trading apps."
+  }
+ ],
+ "facts_hash": "119aebb908e8",
+ "id": "stock_broking",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Fourteen research papers on Indian consumers of Stock broking and trading apps are in the database; 6 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (3 papers); brand image, trust and loyalty (3 papers); quality and performance (2 papers); innovation and new features (2 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Stock broking and trading apps."
+  }
+ ]
+}

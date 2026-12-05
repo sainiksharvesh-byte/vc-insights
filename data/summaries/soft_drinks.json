@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:34:45+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Carbonated soft drinks are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (4 papers); income, age and demographics (4 papers); brand image, trust and loyalty (3 papers); advertising and promotion (3 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Carbonated soft drinks."
+  }
+ ],
+ "facts_hash": "3ac6f78947bf",
+ "id": "soft_drinks",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 15 research papers on Indian consumers of Carbonated soft drinks, with 2 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name price and affordability (4 papers), income, age and demographics (4 papers), brand image, trust and loyalty (3 papers), and advertising and promotion (3 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Carbonated soft drinks."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:31:43+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Furniture are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (6 papers); price and affordability (5 papers); quality and performance (3 papers); brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Furniture."
+  }
+ ],
+ "facts_hash": "8cd3178c67ac",
+ "id": "furniture",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 15 research papers on Indian consumers of Furniture, with 6 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name sustainability and ethics (6 papers), price and affordability (5 papers), quality and performance (3 papers), and brand image, trust and loyalty (2 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Furniture."
+  }
+ ]
+}

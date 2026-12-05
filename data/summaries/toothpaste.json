@@ -1,0 +1,39 @@
+{
+ "at": "2026-12-05T05:03:38+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNzRtem9oaHVfN1FlLVZmRUp4bTJ0Vm4wdGRHQmFRempaTTFONTRTekJSbU9ZVldJVFo1azVKQ283MG5jaEhVQ0NELTdTZnNnZ0wxWldmN0prUGhuWXZKRV8wemowemxheUsyOWtNSU5kd3VXOUluLU56ajNqRDRUMEdTek5TbzlHZ0JGYWl4RDM5WW9hWDYyeWhYam1JNVljaENSdk1VYWFmbGxnUHJB0gG2AUFVX3lxTE5uR0RDMVlMTkxUQ3JGTzZRbnFtdUpXZktuWUpnSHZ2NFNxWXhLZlpOZzMwV2Z0Yk1mYy1HWDlQQWJZXzNkRlJBRXBJOUZqRXBENWN5bWI5WHZYUGxpYTNCTEpBYklaM3hDX09pVkllVU9xT1U1NElRQmd6UWVNeUdRdzg2dFQ2WGM4R1N6bkNMRVBjN3duOHJxcklNbFluMFNEa3FtYWNGbUJUdTdYcERWcEF1emZB?oc=5",
+   "n": 1,
+   "text": "Regulation headline, Sep 2026: \"New vegetarian, non-veg labels for soaps, shampoos, toothpaste: What they mean for consumers\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS05GdnFzeTRyM3pmTk5XQWRTMTkzWVlkM2trSENialNEVWpZaHVZbEVoRS1VdkdmdXpyQ25kdnhfYjF1blVsNC1icUdwZ0JiZllvcnNrWVNuY2w0dnByWC1NTTRKMjh3M0hnbElxeDBEZWE1X3RhUmI2U3hHU0FDeThsVi1aZFZVd1RGdE9qelkzbW1Kdy16SUh5WnRLb01UVXJCSGsxSFRJWDFpa3FoYzA0TVNGTnQyZzJiSlY1SlVWTE9oWV9YYndEY1VIQ09TSHFnaNIB2gFBVV95cUxQUkxMN3JYb3F1eFcxNHNZZ3JPY05wVFpXWkh3NHh1UWxkcXRYN21zWTI1eU9OSk5kRW9SVVBFNkJkYUhHNHVMUWk5Z0xOekJEZXR6MmZJWjNWNGZwY0JrRm9mUTlnLTh5c3FmMml0S0MtYjVaUlo3SnNjZzBQaWtMeWdZT1lENDVLa2JCcUQ5VmRKWmR2S0hoYVc5MFNEMW5OcHNRTGlQdmNzMWJwR0FYTk5ibjZsSGFqdnFFVl9XVGJGaDEtWGptWDV6MVRsX2Q1ZjY0RkZzTHJWUQ?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Sep 2026: \"From soap to toothpaste: New rules make veg/non-veg symbols mandatory on toiletries\" (Moneycontrol.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Toothpaste."
+  }
+ ],
+ "facts_hash": "2b47b3b64646",
+ "id": "toothpaste",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2
+   ],
+   "text": "New regulations effective in September 2026 mandate vegetarian and non-vegetable symbols on toothpaste packaging."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Toothpaste."
+  }
+ ]
+}

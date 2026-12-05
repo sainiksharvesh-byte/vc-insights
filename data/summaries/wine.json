@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:37:39+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Wine are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (4 papers); brand image, trust and loyalty (2 papers); taste, smell and sensory appeal (2 papers); perceived risk, privacy and security (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Wine."
+  }
+ ],
+ "facts_hash": "03358240ac09",
+ "id": "wine",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research on Indian wine consumers includes 15 papers in the database, with 2 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Most cited drivers of buying are price and affordability (4 papers), brand image, trust and loyalty (2 papers), taste, smell and sensory appeal (2 papers), and perceived risk, privacy and security (2 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Wine."
+  }
+ ]
+}

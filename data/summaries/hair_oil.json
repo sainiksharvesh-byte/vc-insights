@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-05T04:22:01+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Gisou (1), Kiribati (1), Hair Oil Brand (1), Marico (1), Parachute Advansed Aloe Vera (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEJQSVNmYnNSTVBONVFGM2ZHSEhlVTE3bE5ZUjR6Y3I1T09YVzZUTWZQcjMtVG9pR0pEOVVwYTBXeVRuc3hMWGJSbC1TSGstWlZmeXJreS05SGlXdFFGZUxxMjJONnpSZkZhZnFvOVZvd3FpYkJheHlYRFJrbm5XUm0zT2FENjkxSWNQNk9uSzJ5U05XMWhpZ25IZXplN3BMSS14SWpUX3R2dWEwbEpKQ0s3Rll5N3Q1TzJ3djNUNkdHVW9CQldsLUItQkpHSmZ5Yk9rcDJrR0VwVDBmZW9F?oc=5",
+   "n": 2,
+   "text": "Launch headline, Nov 2026: \"Gisou on Nykaa: Everything you need to know about Negin Mirsalehi's honey hair oil India debut\" (t2ONLINE)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUpxdFRVQllMRVZ0T3Y1RDVJQWVNSXE3M2p1bEtFNDYtWmlVREhMWGxsMXRwWHlnT0RmdE16ejBoRVpTbEFhZk54UFB0MUJnSXk5eGlSLXNzSUV2eXZfZHhhVGxYYTk2OWw5MEVtLWR2WGNaZm9fWnRqbVRvTHh2SjlEQnBRRDZfaEJpQXNR?oc=5",
+   "n": 3,
+   "text": "Launch headline, Sep 2026: \"Kiribati Launches India-Backed Coconut Oil Project to Boost Value Addition and Livelihoods\" (The Wave Andaman)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbFU3TldKOWhWZTd1dVp6MmJBUFdUcTJHWFJqMDBGNndhZk5RMGcwSm53bDVtOV9PR0JVckpKemdaMVBoVWk2NFRmelVOMkFqOGgtd1o3Z0Z3MkdPZUVkV1RyM0JvQ0dIY2RWQWtCdUhtWkhERnZMNjRtOENTUktBRndKLWhjYzF5NGtud0JLVnNaWnd3UkFrMVZOUnIya05FRlRQcnNqakw4ZXht?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Feb 2020: \"Kerala bans 42 brands of coconut oil that did not match safety standards\" (The News Minute)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQek5PZGRsZkJnT25VUXVYSFdGalZnaF9sOHBMTl9pSk9tWmg2bm54RkJoeV9zMndxeDFvRkxzVkQzSVUteW1PWDRqTVZGbzNDRmUybFVUelFLeVNvUUdzRnE4OVFGQlVkbkRmenlEQ1E0SnVQaE4wdk8ydWhQYUo5bUtIRVNZM2VBanJNM2JaeUdwLTdwc1VwRHozbVVNOFljY1ZFaE41QmhMTmZ0STZBa01PLVFHMmdfM1HSAb8BQVVfeXFMTXdlTUZsSkt6b290cGdWanRSWDd2SjNuR3dHenByVXAybEszMEE4T3RTWEJUSXJ0T3pTNEduRlpRamYxVDgwQTZ1ejlpUWVRSi1aSExDa0EyQzd4UkczeUc3X2Rrd09UN3AzMExfTkFMYm5RYmtUYVRJRGh6YUIyN054ZVlLa283STBWVWtmM0lIV3hrUnl0S1Q4dDUzREdXdWdFclpqUnZvamo2Tjg5OWV0V3pBUE9ZN0FvRGJyUFU?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Apr 2016: \"One more coconut oil brand banned\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair oil."
+  }
+ ],
+ "facts_hash": "11597bf428a4",
+ "id": "hair_oil",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, companies named most often in business headlines include Gisou, Kiribati, Hair Oil Brand, Marico, and Parachute Advansed Aloe Vera."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Gisou is set to debut its honey hair oil in India on Nykaa in November 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Kiribati launched an India-backed coconut oil project in September 2026 to boost value addition and livelihoods."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair oil."
+  }
+ ]
+}

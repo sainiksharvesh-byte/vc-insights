@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T05:08:07+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZW85Y0pLYWNYeG96alpKTllMSkZDaDRfWXZLdDRKWE5fZ2p4UjducXJCcml1QWw5aFRLUndCaFpVcWx0YVFxbjdrejV3bzUyZzVfRmtUOG5ZZjVDMVFyLUZiTHJsZXhHMGpRX1RKc1RlS0h2Vl9iN0tnLWZhMUpKeUhvNk1HNXRZdFVWdUlLVTAyOXM2RWVHVDJLRHowMkNoLUVQNFVJMHFxQ0tqUEZpTmIzc1d3bHZuSllYR1ZSdE5IcW9xYU9Ld2hTWVZDY29tQThtbEg0X29HbGt0blo0ejM3ZW5YNVRVM0FOZkl6Z2pzWVNSeFlDMEcwd3NsbVFxTGFqctIBigJBVV95cUxPc3lfTG41em1wZk5jRC1wYXBCMEtxNmw1bzl6Y1hLN1pWczJqMUZPdnF0WDJPYXRTVzhicmRycFVFUU1FUXBBNjhGQU5FeGt1LWZHdTBINzhhUXJEbFg2WWZIakYyX19nNzUxZ25OVkJaSWRzU1dWMGRGc29YZzM2NW8zcktuWDZ6OGtqRHNFT1VweC1DaEt6aV9oMWpoTDJGdjQzRUpveEVQcEExSzFPMDd4V0NUbUFOMm93eFFlbTlqeW5LWXlRUEhYRGFjVnVwdlN0UklkR2Nha3JlNHJwXy1jNmlnWUtTZUZZMUUzanhzVzBGT2VzRENybVVEVjM2YkttTVRWOW5jZw?oc=5",
+   "n": 1,
+   "text": "IPO headline, Aug 2026: \"Purple Style Labs IPO: Rising losses and borrowings, womenswear concentration among key risks\" (ET BrandEquity)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1VDJwVllBeVpMc2NSZG1jNTZIbkVhU1hpN2ZfN1pqbGw0TjZOdXE4eTZMNUFqWjJHUm1XU2FSamtqQi1OOTJDVVh3aDladlN6X0E?oc=5",
+   "n": 2,
+   "text": "M&A headline, Jul 2026: \"SNITCH, a Bengaluru-based direct-to-consumer (D2C) menswear brand, has acquired women’s fashion label Berrylush, marking its entry into India’s growing womenswear market. Snitch founder Siddharth Dungarwal said on an instagram post, it planned to d\" (Instagram)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Women's western wear."
+  }
+ ],
+ "facts_hash": "2ff6751b999c",
+ "id": "womens_western",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "SNITCH, a Bengaluru-based direct-to-consumer (D2C) menswear brand, has acquired women's fashion label Berrylush, marking its entry into India's growing womenswear market."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The IPO headline from Aug 2026 notes that Purple Style Labs faces rising losses and borrowings with womenswear concentration among key risks."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Women's western wear."
+  }
+ ]
+}

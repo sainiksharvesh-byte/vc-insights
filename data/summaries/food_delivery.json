@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:29:24+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Online food delivery are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (5 papers); price and affordability (4 papers); quality and performance (2 papers); packaging and labelling (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online food delivery."
+  }
+ ],
+ "facts_hash": "90cdb61bb424",
+ "id": "food_delivery",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Six research papers on Indian consumers of Online food delivery were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name convenience and availability as the most often cited drivers of buying, followed by price and affordability."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online food delivery."
+  }
+ ]
+}

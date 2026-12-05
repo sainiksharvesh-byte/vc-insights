@@ -1,0 +1,38 @@
+{
+ "at": "2026-12-05T04:12:17+00:00",
+ "dropped": 1,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbmJEVmtGQmJaejhWeVk1cFd2UDY5elVfSDA4NlBwTXdpVkRKNy1DMVZIdkRVU1JER3d2MERMOFdJZkdsVlFKQ1NmTFdfbDVtbkZlNjFnYXQ3TDFxNGVYcWVpT0s3NnpiSkFycUtlQVgzamN5RF95WGx6N0J5SjRQeXNQVjEweEJfa1h1TkxJM1d0UGpsRGYtSEo2cXUyem5BZG9oMHpoc1Vyb1pvdmY3Q21Cc2k5NEFyUkt2bGdVN3NGX3hWbEE0V1BRRUswUm5sTDRkckh1bHNQTGRSYmdmX18zbFloRmpGSzZCWVZHc1NuVlV3M0hadzFUWl90QdIBgwJBVV95cUxQQjJkQmFVZjV2ZUpBTzFlb1ZPUWFYdXJqTXVtbGVObklldEc1WVBzSm05NzdIeG5TVG11ZWE3OUYyZVRwei1aTGNObWZFLXUxR1NleGpVWlI4SHFYeWpsTUlvWlRXM2F1VWx6NGhoM3hocjdKeTBUOGJTZnZUcnpBdVNSZ2xwcE9HWlpSakVobHJCenp4U29ZTkxmQTJYdHlyS2piOFVWd1c0VkFybXg3ZTdNTk1WV3plTWU5MkhUZk8xZkM5TVRoeVpvTC0zeHRSTE5wd0lEd05ZYlozb1gzNnVrLXVaM2VqbzBXcVNTd1BydXBsRGZ6YnpUcEJXSWZjUnlj?oc=5",
+   "n": 1,
+   "text": "Regulation headline, Mar 2026: \"Days after TN order, doctors seek similar rules nationwide as hair transplant boom raises safety alarm\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOajN0SzFraUVTdHNuNWJjYjFYQlJTNDExVDZ5OHB5ZXEwRzlucG95czZrTW44eVVwbkNzc0pNUC1nS3J6cEtNbFUtZFY0bGxvci0yVF9fMG1yMlRULXpSSGFSLThXYkg1Wk54YnlrbG9YbW5md092YlI0ZFJUWFp2M2RLcU9vN2FEYldjWEo3M0dZNzRLWFlvenI1WHVWQ3VmVEtwb3NsR3daTFQ4ZXV2T1ZqVm5zWjk2ZWNlR25DSWFaNjJTdk9uZU9ORDBCNGZiZUpkNXpaU2w3QzMwRGdzNXFaTnFhWnZ0WDAxWlRjUzJTV2ZrUm03dmRvdkl6OF9qWUHSAYcCQVVfeXFMTm5Ed2RheGZ3YjdNMFFDLWlWT1ZiaE8yYV9ZMmxwR3QwSG5HcXVoRG5qMXlsNW9zMHZwMlg5SGN2bE95R3pzS3ZTd1hmUWZwd1pUVkNlcDFfY3FSVzA0bC15aE02UW5lbVBVVmFOMXhZc3p4Vm5uaTR0a3RCUWNEbTNZUlNndW5nY2hqRmVTdmc3cmlYNmNrelEzMl9rR2NPY0dZd2NjVmM2VUo0Z29SWVhOczlVQklmVmpzNUZiT2FPNVlnb204NHlEbXFSSm1jNTFQWEI3UkFrSHNDVUI2bVNjRXVaYU1EQkdUWHl3aS0tQjkyc3RxY0NfVi1QX0hxQk5MNUZaUWc?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Mar 2026: \"Doctors flag unqualified practice, misleading ads, demand stricter regulations for hair transplant,...\" (Medical Dialogues)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Aesthetic and dermatology clinics."
+  }
+ ],
+ "facts_hash": "9c533cd84f30",
+ "id": "aesthetic_clinics",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Doctors flag unqualified practice and misleading ads while demanding stricter regulations for hair transplant."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Aesthetic and dermatology clinics."
+  }
+ ]
+}

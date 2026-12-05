@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:19:36+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QVDU0V3kxTnl6WDF4SmZxam5hcWJQMXE0X0tVWGxiVy1vSXBReDVNYWJ1VGNDUEhqZUtoYkwxTWh1NFVINkR1bDdVdnpPWnNOVXlUOGJZelRYdDNWVnktdWNpZ2t4dw?oc=5",
+   "n": 1,
+   "text": "Launch headline, Nov 2026: \"Hula Hoop By Foxtale Launches Sleep With Me, A 12.5% AHA BHA Resurfacing Body Lotion\" (IFAB MEDIA)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNS2txZ2hVT2dkV1ZtaF9Sa3FXYWtOejMtYlM4WmJqSWdpd2ZQbHhSb25BVmJBTFpqbUF6bmNKcG1uZzlxR3ZEV2dNNFZsMGtKN2JCNFZRT3FPb2l3N1BGNGxuLTMxZ0ZVbHFyZ0VfZFhOeFNSelVDaUpoOXh6WS1YeF9rc2ZKOWl2dkM5aUppdlNnbThON0Fvamg0MTNaTnVFYWVRX3l1azFRclRYNjJ6cDJxNklxdEstRzlzYVhxR0ZSa0poZ2Q3MXJENERXQmR0blVzU0pNSElialhEejRNUDEtM3oxeExuQmRnR21YM3JaY0FuaUE2V1V0bUxQdWl1ZkdTN0hZTkttQy04Q293cjBGU1hYVEk?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Apr 2024: \"ASCI bans 176 ads including Dabur Vatika, Saregama Carvaan, HUL Dove Go Body Lotion, Hyundai Creta, Oral-B, Good Knight Power, Dettol Cool in July 2018\" (Moneylife)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body lotion."
+  }
+ ],
+ "facts_hash": "d49607e5a5c7",
+ "id": "body_lotion",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Foxtale launched a new body lotion called Sleep With Me in November 2026."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "ASCI banned ads for HUL Dove Go Body Lotion among others in July 2018."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body lotion."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:31:12+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Quick-service restaurants (pizza, burger, chicken) are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (6 papers); convenience and availability (3 papers); price and affordability (3 papers); income, age and demographics (3 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Quick-service restaurants (pizza, burger, chicken)."
+  }
+ ],
+ "facts_hash": "0f9cfd5944f6",
+ "id": "qsr",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 15 research papers on Indian consumers of Quick-service restaurants (pizza, burger, chicken), with 6 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name quality and performance most often as drivers of buying, followed by convenience and availability, price and affordability, and income, age and demographics."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Quick-service restaurants (pizza, burger, chicken)."
+  }
+ ]
+}

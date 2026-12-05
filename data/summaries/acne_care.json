@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:10:32+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcGwyN1VrUU4xWHRLdGNnU1h6ZE1DNkJXR3dmNi1GdllWZUFJYXcyTFM3NGpjSWlSUThTYnJQaFV1VFA2d3FKVmxoTDFtY1VUWmZ1WGxXZC0wUGFjRl9Rbk4tYS14R3o1QUdjTm01T1NkZUpINDlpalh2dl8wUDQzU01BbUp3dzVBSUlzTDNwVmZYUUlIb3JOcjkzTXR3Z1ljOWxoMHVhQjlfVll5MVI2Z3NtNWVYS1hPblJGa0hIMGxSdmRCMEZsY3dmak5zcVFBWktqS2s3eWJpWjlodGZwVkJzOFREdw?oc=5",
+   "n": 1,
+   "text": "Regulation headline, Oct 2026: \"Delhi High Court grants injunction to Mankind against ‘ACNE SCAR’ mark for infringing ‘ACNESTAR’ trade mark\" (SCC Online)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZmFxNGpXb2FsTy1LRUJiTWJoV1lrenJYa3VpQnJTb0x4dFhxdDhmN1RTVHVhbVhkaW1neUc2cTVrRU0zZW1zNV9FUm5Ld1JDRTJBNmdpTm5IbGsyQXlTb3hnQ2tPTm5Uck10ZkV3ejBaTGRObTlzNW0wdGxTTzE3dVo3UDRYMmxHeFM3RHJzVUZuWXBIUFB5OE1UVmMwQzRyTEsxUlpVa1g3ajJZME9iREl0dGFaa05aWU9Ec0ZuaXdyU2dudzY0TGE3b2VxZW53azd1M2RDemVwZw?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Oct 2026: \"CDSCO's Safety Guidelines For Acne Drug ‘Isotretinoin'\" (Legal 500)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Acne and pimple care."
+  }
+ ],
+ "facts_hash": "62cec3ebcef9",
+ "id": "acne_care",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In October 2026, the Delhi High Court granted an injunction to Mankind against the 'ACNE SCAR' mark for infringing the 'ACNESTAR' trade mark."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Also in October 2026, CDSCO issued Safety Guidelines For Acne Drug 'Isotretinoin'."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Acne and pimple care."
+  }
+ ]
+}

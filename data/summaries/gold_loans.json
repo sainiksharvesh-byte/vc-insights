@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:21:22+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "9 research papers on Indian consumers of Gold loans are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (4 papers); quality and performance (3 papers); perceived risk, privacy and security (2 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gold loans."
+  }
+ ],
+ "facts_hash": "f28593706ba4",
+ "id": "gold_loans",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Nine research papers on Indian consumers of Gold loans are in the database, with six published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name convenience and availability as drivers of buying in four papers, quality and performance in three papers, perceived risk privacy and security in two papers, and income age and demographics in one paper."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds zero funding M&A or IPO headlines and zero new brands named for Gold loans."
+  }
+ ]
+}

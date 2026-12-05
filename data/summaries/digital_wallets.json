@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T04:23:30+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "15 research papers on Indian consumers of Digital wallets are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: usefulness and ease (technology) (6 papers); perceived risk, privacy and security (5 papers); income, age and demographics (5 papers); brand image, trust and loyalty (4 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital wallets."
+  }
+ ],
+ "facts_hash": "5aca77ef94bc",
+ "id": "digital_wallets",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research on Indian digital wallet consumers includes 15 papers in the database, with 2 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Most cited drivers of buying are usefulness and ease (technology) from 6 papers, perceived risk, privacy and security from 5 papers, income, age and demographics from 5 papers, and brand image, trust and loyalty from 4 papers."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital wallets."
+  }
+ ]
+}

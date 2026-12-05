@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T04:19:14+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "24 research papers on Indian consumers of Fintech infrastructure are in the database; 19 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (9 papers); brand image, trust and loyalty (7 papers); income, age and demographics (5 papers); quality and performance (4 papers)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM3luSk1lcGJhVWhLSEd1bFQwVC1yQlpjVGt3MFc0Xzc1cjE2LUpsZkJNMFk2a2lxMnMxZFBIQUVVZU5WZEFCRVMyc0ttakd2ZE1CQ3g3M0hpYWJHTDBjTXZ4MER2dk82d1pTX1pWc2NEVHR1VzlDMms0Z1ZjUThtRDI4ck9TanlPdXhyZkRYdkRqS0Q5ZXE1QmQ5VWVGd2ROVHh5UDh6WlR6S3ZYY01aVnRXQTZOOHpVNlJRa01pODgwS2trVzdtUGZCWk1HdTduYllrTnpESmR3VmRvMXV5WEdqZEYzZWdFRVRwUnRaRTQ0b2F2RmFkWHQ5eU1WRGhvMXc?oc=5",
+   "n": 3,
+   "text": "M&A headline, Jun 2026: \"Infinite Investment Systems Expands Foundational Financial Technology Services in Canada Through Acquisition of Paramax\" (PR Newswire Canada)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSGdkVG1COVZWZzhBMjNieWFHeUdERU9pQW5qVUVKRGFQeWNBWHR3eWtXYWIybFhScU41M3VQNkNmMHJNWmp1S2h6Ykhra1hCQi1PT2pSdzFBbEdpTkR3LV9WT2swSV85dS1wOVNqRW5iX1VtUFRPZktJVEJyMEMzR1I1bHZfQlk1S1dGa3M5azBseVdq?oc=5",
+   "n": 4,
+   "text": "M&A headline, Mar 2026: \"ECI Software acquires financial technology company\" (Fort Worth Report)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Fintech infrastructure."
+  }
+ ],
+ "facts_hash": "b61de865c5a7",
+ "id": "fintech_infra",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 24 research papers on Indian consumers of Fintech infrastructure, with 19 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name perceived risk, privacy and security (9 papers), brand image, trust and loyalty (7 papers), income, age and demographics (5 papers), and quality and performance (4 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Fintech infrastructure."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "M&A headlines include Infinite Investment Systems Expands Foundational Financial Technology Services in Canada Through Acquisition of Paramax (Jun 2026) and ECI Software acquires financial technology company (Mar 2026)."
+  }
+ ]
+}

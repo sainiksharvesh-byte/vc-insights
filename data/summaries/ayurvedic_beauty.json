@@ -1,0 +1,45 @@
+{
+ "at": "2026-12-05T04:12:57+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWTViNGtMdFlQZmNKQlhjM0JRakJPQkZYeE1yQmJrd3V5bDgxcGNMSzI0aHUwLXhkZElYaUh5aThNVzhmVlp4UUNQTlZfNUtuYnRFd0ZLMmRBVTVLSkJ0RDhwdGlGbG9SWXNPSDVVcFYySzhEYmMwWGNmQm5neC1XcTNyMHAyLXFnWThGci1KZ3NmSmZ1Z3dzZmExNlpGMnFhaVZBc0NaS2pEUHo0V043ZElNYUZ5NnJZelRueS02Mk1NM3p6X1U4bFU2VEt2S1lDaUNPS0l0S0NVX0JBMVBZXzVGWQ?oc=5",
+   "n": 1,
+   "text": "M&A headline, Mar 2026: \"Estée Lauder Companies to acquire the remaining interests in Ayurvedic beauty brand Forest Essentials\" (FashionNetwork - The World's Fashion Business News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTk9aOVdkQ0R6dnhkc1RieTJRT3hOb3l4MHhZYTR6X0R0YnN5RkJTSS0ybEd0bW54YWloVmJiQ19Wd3dnVWhtSzBtOWdLQnhQRVhKQ0ZzcnJscmo4NGh2eXlJY0drV2h5MzRXMmdSaUlVWHVSMUJSOG0xTUtvQTk0VHdRYk1HZWpOUjVwWUFkSjRUN3ZLcE5za01LUWd2enVLdldZOG9fMFZFZnFPWUttRXAwVEh3UXp1RGZITHlLcGk4QlRoYkxfZWVTSnFDLVQyVlFfYXdNRmRFS1FYc2ZtU1FZVkFaZHhla1E?oc=5",
+   "n": 2,
+   "text": "M&A headline, Mar 2026: \"Estée Lauder to buy remaining stake in Forest Essentials, take full control of Ayurvedic beauty brand\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZmQ0R1JiZ2dkb3pTd2hNTnpkRjNCQkF6ODJkSF9lSmloVUczLVFNRHNPWDN3OGpCSWIzQU9JZmU4Y0FDT1JRRlRubXR5djJpTnJkSm1pWTZaSWNwQ1NwcVRSU0xtem5fWVhWeTdaX2hNMWtOdDE0U3h6SDVKY0Y2MTJkcjVUN01uemNKNHdsT096a1AtYVVSQ0stX3dOd1VGeVozb2tyZnlDMGZ1bzYtc2JfVzdGMVdPMmJ3cTB6V1FEa0gxNmxvdDU3NVluajZrTy1HVW9VVnpZWWRLOHFwX3NpUQ?oc=5",
+   "n": 3,
+   "text": "M&A headline, Mar 2026: \"Estée Lauder Companies to acquire the remaining interests in Ayurvedic beauty brand Forest Essentials\" (FashionNetwork France)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic beauty."
+  }
+ ],
+ "facts_hash": "3753833c2549",
+ "id": "ayurvedic_beauty",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2,
+    3
+   ],
+   "text": "In March 2026, Estée Lauder Companies acquired the remaining interests in Ayurvedic beauty brand Forest Essentials."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 3 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic beauty in the last 12 months."
+  }
+ ]
+}
