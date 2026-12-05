@@ -1,1 +1,2 @@
-{"at": "2026-12-04T21:30:23+00:00", "id": "024d14974bc0a58c", "model": "qwen3.5:9b", "names": [{"name": "women's perfume", "new": true, "parent": "", "role": "other"}], "published": "2011-05-23T07:00:00+00:00"}
+{"at": "2026-12-05T08:41:29+00:00", "id": "024d14974bc0a58c", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "women's perfume", "new": false, "parent": "", "role": "other"}], "published": "2011-05-23T07:00:00+00:00", "v": 2}
+{"at": "2026-12-05T07:39:42+00:00", "id": "b7b93d71c79b0788", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "LAVIE", "new": true, "parent": "", "role": "other"}], "published": "2011-05-02T07:00:00+00:00", "v": 2}

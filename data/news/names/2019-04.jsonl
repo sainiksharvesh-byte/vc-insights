@@ -1,1 +1,3 @@
-{"at": "2026-12-04T20:36:52+00:00", "id": "f81d61c1629009aa", "model": "qwen3.5:9b", "names": [{"name": "Herbal Essences", "new": false, "parent": "", "role": "subject"}], "published": "2019-04-02T07:00:00+00:00"}
+{"at": "2026-12-05T09:32:56+00:00", "id": "113b7a9ae3635e55", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Amway India", "new": false, "parent": "", "role": "subject"}], "published": "2019-04-02T07:00:00+00:00", "v": 2}
+{"at": "2026-12-05T07:35:03+00:00", "id": "a5e35a85e075747b", "model": "qwen3.5:9b", "names": [], "published": "2019-04-16T07:00:00+00:00", "v": 2}
+{"at": "2026-12-05T07:55:58+00:00", "id": "f81d61c1629009aa", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Herbal Essences", "new": true, "parent": "", "role": "subject"}], "published": "2019-04-02T07:00:00+00:00", "v": 2}

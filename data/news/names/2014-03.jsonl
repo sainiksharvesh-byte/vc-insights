@@ -1,1 +1,1 @@
-{"at": "2026-12-04T21:29:17+00:00", "id": "5b5fa5302bf0e065", "model": "qwen3.5:9b", "names": [{"name": "The Ananda Spa", "new": true, "parent": "", "role": "subject"}], "published": "2014-03-04T08:00:00+00:00"}
+{"at": "2026-12-05T07:39:42+00:00", "id": "5b5fa5302bf0e065", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "The Ananda Spa", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Ananda Spa", "new": true, "parent": "The Ananda Spa", "role": "other"}], "published": "2014-03-04T08:00:00+00:00", "v": 2}

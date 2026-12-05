@@ -1,0 +1,2 @@
+{"at": "2026-12-05T07:39:17+00:00", "id": "30387ed112a30974", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Poney", "new": false, "parent": "", "role": "subject"}], "published": "2020-05-28T21:08:13+00:00", "v": 2}
+{"at": "2026-12-05T08:33:15+00:00", "id": "9475921e90032850", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Coles", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Jewel Fine Foods", "new": false, "parent": "", "role": "other"}], "published": "2020-05-04T07:00:00+00:00", "v": 2}

@@ -1,2 +1,6 @@
-{"at": "2026-12-04T20:28:41+00:00", "id": "58e425f7e21fe20d", "model": "qwen3.5:9b", "names": [{"name": "Anomaly", "new": false, "parent": "Priyanka Chopra Jonas", "role": "subject"}], "published": "2022-11-22T08:00:00+00:00"}
-{"at": "2026-12-04T21:09:46+00:00", "id": "7e4f846a8cdbf9f4", "model": "qwen3.5:9b", "names": [], "published": "2022-11-16T08:00:00+00:00"}
+{"at": "2026-12-05T09:12:59+00:00", "id": "094838b90283a0ac", "model": "qwen3.5:9b", "names": [], "published": "2022-11-04T07:00:00+00:00", "v": 2}
+{"at": "2026-12-05T08:30:14+00:00", "id": "58e425f7e21fe20d", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Anomaly", "new": true, "parent": "", "role": "other"}], "published": "2022-11-22T08:00:00+00:00", "v": 2}
+{"at": "2026-12-05T07:45:58+00:00", "id": "591ca4228e4b33de", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Bikaji Foods", "new": true, "parent": "", "role": "subject"}], "published": "2022-11-02T07:00:00+00:00", "v": 2}
+{"at": "2026-12-05T07:29:48+00:00", "id": "77fbd49e1dcfeb9f", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "82°E", "new": true, "parent": "", "role": "subject"}], "published": "2022-11-17T08:00:00+00:00", "v": 2}
+{"at": "2026-12-05T08:17:52+00:00", "id": "7e4f846a8cdbf9f4", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "John Jacobs", "new": false, "parent": "", "role": "subject"}], "published": "2022-11-16T08:00:00+00:00", "v": 2}
+{"at": "2026-12-05T07:25:58+00:00", "id": "e95f8cf68052184b", "model": "qwen3.5:9b", "names": [], "published": "2022-11-11T08:00:00+00:00", "v": 2}

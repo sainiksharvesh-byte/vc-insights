@@ -1,1 +1,4 @@
-{"at": "2026-12-04T21:29:17+00:00", "id": "4c8c0cb1b9c292b7", "model": "qwen3.5:9b", "names": [{"name": "Zota Healthcare", "new": false, "parent": "", "role": "subject"}], "published": "2017-09-29T07:00:00+00:00"}
+{"at": "2026-12-05T07:42:09+00:00", "id": "4c8c0cb1b9c292b7", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Zota Healthcare", "new": false, "parent": "", "role": "subject"}], "published": "2017-09-29T07:00:00+00:00", "v": 2}
+{"at": "2026-12-05T07:37:57+00:00", "id": "6e93aa9d028e3076", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Amante", "new": false, "parent": "", "role": "subject"}], "published": "2017-09-18T07:00:00+00:00", "v": 2}
+{"at": "2026-12-05T08:38:12+00:00", "id": "76a89fb156c29713", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Naturals Salon", "new": true, "parent": "", "role": "subject"}], "published": "2017-09-29T07:00:00+00:00", "v": 2}
+{"at": "2026-12-05T09:40:08+00:00", "id": "9feba9ab0510969f", "model": "qwen3.5:9b", "names": [], "published": "2017-09-15T07:00:00+00:00", "v": 2}

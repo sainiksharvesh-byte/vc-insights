@@ -1,0 +1,3 @@
+{"at": "2026-12-05T08:38:12+00:00", "id": "49c224d008c8ad52", "model": "qwen3.5:9b", "names": [], "published": "2018-02-27T08:00:00+00:00", "v": 2}
+{"at": "2026-12-05T09:40:08+00:00", "id": "a3131a8139773768", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Nivea India", "new": false, "parent": "", "role": "subject"}], "published": "2018-02-07T08:00:00+00:00", "v": 2}
+{"at": "2026-12-05T07:37:57+00:00", "id": "dbb33845793acda6", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Epigamia", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Artisanal Curd", "new": true, "parent": "Epigamia", "role": "other"}], "published": "2018-02-13T08:00:00+00:00", "v": 2}

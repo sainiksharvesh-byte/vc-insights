@@ -1,0 +1,1 @@
+{"at": "2026-12-05T09:44:17+00:00", "id": "5361a361ac64479e", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Sunglass Hut", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Sunglass Icon", "new": true, "parent": "Sunglass Hut", "role": "other"}], "published": "2014-01-08T08:00:00+00:00", "v": 2}
