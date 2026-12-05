@@ -1,4 +1,4 @@
-"""Small line icons (24x24, drawn as strokes) shown on coloured rounded squares.
+"""Small line icons (24x24, drawn as strokes) in a muted colour.
 
 icon("bag", "blue") -> <span class="ic" ...><svg>...</svg></span>
 Colours are names of the palette in style.css (--c-blue, --c-green, ...), so dark mode adapts.
@@ -77,12 +77,15 @@ SECTION = {
     "buying": ("cart", "pink"), "trends": ("chart", "orange"), "market": ("pie", "teal"),
     "alternatives": ("swap", "purple"), "research": ("doc", "indigo"), "filings": ("building", "blue"),
     "regulation": ("scale", "gray"), "checklist": ("check", "green"),
+    "idea": ("bulb", "yellow"), "data": ("chart", "blue"), "papers": ("doc", "indigo"), "overview": ("chart", "blue"),
+    "all": ("grid", "gray"), "coverage": ("layers", "teal"), "hot": ("trend", "orange"), "deals": ("coins", "green"),
+    "industries": ("grid", "gray"),
 }
 
 
 def icon(name: str, color: str = "blue", size: str = "") -> str:
     return (f'<span class="ic{" " + size if size else ""}" style="--c:var(--c-{color})" aria-hidden="true">'
-            f'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2">'
+            f'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">'
             f'{P.get(name, P["grid"])}</svg></span>')
 
 

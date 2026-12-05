@@ -69,7 +69,9 @@ def bar_chart(points: list[tuple[str, float]], fmt, title: str, note: str = "") 
                  f"Q{x + bw},{bot} {x + bw},{bot - r} V{y0} Z")
         tip = html.escape(f"{label}: {fmt(v)}")
         parts.append(f'<path class="bar" d="{d}" fill="var(--series-1)" tabindex="0" data-tip="{tip}"/>')
-        parts.append(f'<text class="tick" x="{x + bw / 2:.1f}" y="{H - 10}" text-anchor="middle">{html.escape(label)}</text>')
+        step = -(-len(points) // 10)               # at most ~10 labels; always label the last bar
+        if i % step == 0 and (len(points) - 1 - i >= step or i == len(points) - 1) or i == len(points) - 1:
+            parts.append(f'<text class="tick" x="{x + bw / 2:.1f}" y="{H - 10}" text-anchor="middle">{html.escape(label)}</text>')
     lx = L + (len(points) - 1) * pw + pw / 2
     lv = points[-1][1]
     ly = y(lv) - 6 if lv >= 0 else y(lv) + 14
@@ -144,7 +146,10 @@ def hbar_chart(points: list[tuple[str, float, str]], fmt, title: str, note: str 
     """Ranked horizontal bars, one series. points: (label, value, tooltip extra)."""
     if not points:
         return ""
-    row, L, R, W = 26, 330, 60, 720
+    longest = max(len(l) for l, _, _ in points)
+    row, R = 26, 60
+    L = min(330, 6.4 * min(longest, 52) + 14)       # label column as wide as the longest label needs
+    W = L + 300
     H = row * len(points) + 10
     hi = max(max(v for _, v, _ in points), 0) or 1
     parts = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{html.escape(title)}">']
@@ -162,3 +167,27 @@ def hbar_chart(points: list[tuple[str, float, str]], fmt, title: str, note: str 
     table = _table(["Item", "Value", "Detail"], [[html.escape(l), html.escape(fmt(v)), html.escape(e)] for l, v, e in points])
     return (f'<figure class="chart"><figcaption>{html.escape(title)}'
             f'{f"<span>{html.escape(note)}</span>" if note else ""}</figcaption>{"".join(parts)}{table}</figure>')
+
+
+def heat_table(rows: list[tuple[str, str]], cols: list[tuple[str, str]], value, link=None, title: str = "", note: str = "") -> str:
+    """Counts in a grid, each cell shaded light -> dark in one hue (sequential). rows/cols: (id, label);
+    value(row_id, col_id) -> number; link(row_id, col_id) -> href or None. Numbers stay in the cell."""
+    vals = [value(r, c) for r, _ in rows for c, _ in cols]
+    hi = max(vals, default=0) or 1
+    head = "".join(f'<th scope="col">{html.escape(l)}</th>' for _, l in cols)
+    body = []
+    for r, rl in rows:
+        cells = []
+        for c, cl in cols:
+            v = value(r, c)
+            if not v:
+                cells.append('<td class="z">·</td>')
+                continue
+            pct = 12 + 78 * (v / hi) ** 0.6           # perceptual spread; never fully white or fully dark
+            tip = html.escape(f"{rl} × {cl}: {v:,}")
+            inner = f'<a href="{html.escape(link(r, c))}">{v:,}</a>' if link and link(r, c) else f"{v:,}"
+            cells.append(f'<td style="--v:{pct:.0f}%" class="{"hi" if pct > 55 else ""}" data-tip="{tip}">{inner}</td>')
+        body.append(f'<tr><th scope="row">{html.escape(rl)}</th>{"".join(cells)}</tr>')
+    cap = (f'<figcaption>{html.escape(title)}{f"<span>{html.escape(note)}</span>" if note else ""}</figcaption>' if title else "")
+    return (f'<figure class="chart">{cap}<div class="scroll"><table class="heat"><thead><tr><th></th>{head}</tr></thead>'
+            f'<tbody>{"".join(body)}</tbody></table></div></figure>')

@@ -25,7 +25,7 @@
   function applyFor(id) {
     var st = lists[id], ul = document.getElementById(id);
     if (!ul) return;
-    ul.querySelectorAll(":scope > li").forEach(function (li) {
+    ul.querySelectorAll(":scope > li, :scope > tr").forEach(function (li) {
       var ok = (!st.k || li.getAttribute("data-k") === st.k) && (!st.q || li.textContent.toLowerCase().indexOf(st.q) !== -1);
       li.style.display = ok ? "" : "none";
     });

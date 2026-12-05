@@ -17,10 +17,12 @@ import shutil
 import sqlite3
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
+
+NOW_YEAR = datetime.now(timezone.utc).year
 from pathlib import Path
 
 from ..config import DB_PATH, ROOT, load_industries, load_products, load_theories
-from .charts import bar_chart, hbar_chart, line_chart, sparkline
+from .charts import bar_chart, hbar_chart, line_chart, sparkline, heat_table
 from .icons import icon, industry_icon
 
 OUT = ROOT / "site"
@@ -236,11 +238,12 @@ def page(title: str, body: str, root: str = "", active: str = "", updated: str =
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)} · India Consumer & Fintech Insights</title>
-<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
 <link rel="stylesheet" href="{root}assets/style.css?v={V}"></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{root}index.html"><span class="mark"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.2">
-<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>India Consumer &amp; Fintech Insights</a>
+<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span>India Consumer &amp; Fintech Insights<small>Research database for investors</small></span></a>
 <nav>{nav}</nav></div></header>
 <main class="wrap">{body}</main>
 <footer class="wrap"><p>Every item links to its source: research papers (OpenAlex), news headlines (Google News), IPO filings
@@ -513,46 +516,90 @@ def home(data: Data, updated) -> str:
     from ..collectors.news import event_type
     n_prod = sum(1 for p in data.products.values() if p["kind"] == "product")
     n_by_ind = Counter(p["industry"] for p in data.products.values() if p["kind"] == "product")
-    itiles = "".join(f'<a class="itile" href="industry/{iid}.html">{industry_icon(iid, "lg")}<span>{E(ind["name"])}'
+    itiles = "".join(f'<a class="itile" href="industry/{iid}.html">{industry_icon(iid)}<span>{E(ind["name"])}'
                      f'<small>{n_by_ind[iid]} products</small></span></a>'
                      for iid, ind in data.industries.items() if n_by_ind.get(iid))
     parts = ['<div class="hero"><div class="eyebrow">Research for investors · updated daily</div>',
-             '<h1>India’s consumer &amp; fintech markets. <span class="grad">From the source.</span></h1>',
-             '<p class="lede">Search any product to see what is happening, who leads, who is new, deals, what drives '
-             'buying, trends, market size, alternatives and every research paper on its Indian consumers.</p>',
+             '<h1>India’s consumer and fintech markets, read from the source.</h1>',
+             '<p class="lede">Every product has one page: what is happening, who leads, who is new, deals, what drives '
+             'buying, trends, market size, alternatives, and the research on its Indian consumers. Every line links to its source.</p>',
              '<form class="search" action="explore.html" method="get" role="search">'
-             '<input name="q" type="search" placeholder="Search shampoo, protein bars, UPI, sneakers…" aria-label="Search products"></form>',
-             '<p><a class="cta" href="explore.html">Explore the database</a> <a class="cta ghost more-link" href="deals.html">Latest deals</a></p></div>',
+             '<input name="q" type="search" placeholder="Search a product: shampoo, protein bars, UPI, sneakers…" aria-label="Search products"></form>',
+             '<p><a class="cta" href="explore.html">Explore the database</a> <a class="cta ghost" href="deals.html">Latest deals</a> '
+             '<a class="cta ghost" href="theories.html">Theory library</a></p></div>',
              tiles([(f"{n_prod}", f"products in {len({p['industry'] for p in data.products.values()})} industries", ""),
                     (f"{len(data.papers):,}", "research papers and theses", ""),
-                    (f"{len(data.articles):,}", "news headlines", ""),
-                    (str(n_theories), "consumer-behaviour theories", ""),
+                    (f"{len(getattr(data, 'reps', [])) or len(data.articles):,}", "Indian news stories", ""),
+                    (str(len(data.theories)), "consumer-behaviour theories", ""),
                     (str(len(data.docs)), "IPO filings tracked", ""),
                     (f"{len(trusted):,}", "verified numbers from filings", "")])]
     recent = [a for a in getattr(data, "reps", data.articles.values())        # Indian stories, de-duplicated
-              if a["published"] >= YEAR_AGO and event_type(a["title"]) in DEAL_EVENTS][:12]
+              if a["published"] >= YEAR_AGO and event_type(a["title"]) in DEAL_EVENTS][:10]
     for a in recent:
         a["event"] = event_type(a["title"])
     mom = getattr(data, "mom", {}) or {}
-    hot = sorted((t for t, s in mom.items() if s.get("heat") is not None and (s["deals"] or s["entrants"] or s["interest_rel"] is not None)),
-                 key=lambda t: -mom[t]["heat"])[:8]
+    hot = sorted((t for t, s in mom.items() if s.get("heat") is not None and data.products[t]["kind"] == "product"
+                  and (s["deals"] or s["entrants"] or s["interest_rel"] is not None)), key=lambda t: -mom[t]["heat"])[:12]
     if hot:
         from .research import badge
-        cards = "".join(
-            f'<a class="card hot" href="product/{t}.html">{industry_icon(data.products[t]["industry"])}'
-            f'<div class="ct">{E(data.products[t]["name"])}</div>'
-            f'<div class="cs">{E(data.industries.get(data.products[t]["industry"], {}).get("name", ""))}</div>'
-            f'{badge(mom[t])}<div class="cn"><div><b>{mom[t]["deals"]}</b><span>deals, 12m</span></div>'
-            f'<div><b>{mom[t]["entrants"]}</b><span>new brands</span></div>'
-            f'<div><b>{rel_pts(mom[t])}</b><span>interest vs typical</span></div></div></a>'
-            for t in hot)
-        parts.append('<h2 class="group">Heating up</h2><p class="muted" style="margin-top:-8px">Products ranked by deals, new '
-                     'brands, reader interest, research and news momentum. Open one for the full story.</p>'
-                     f'<div class="cards">{cards}</div>')
-    parts.append(f'<h2 class="group">Browse by industry</h2><div class="itiles">{itiles}</div>')
+        rows = []
+        for i, t in enumerate(hot, 1):
+            s_ = mom[t]
+            ser = [v for _, v in (s_.get("interest_series") or [])][-24:]
+            rows.append(f'<tr><td class="num">{i}</td><td><a href="product/{t}.html"><b>{E(data.products[t]["name"])}</b></a>'
+                        f'<div class="pm">{E(data.industries.get(data.products[t]["industry"], {}).get("name", ""))}</div></td>'
+                        f'<td class="left">{badge(s_)}</td><td class="num">{s_["deals"]}</td>'
+                        f'<td class="num">{s_["entrants"]}</td><td class="num">{E(rel_pts(s_))}</td>'
+                        f'<td>{sparkline(ser, 90, 22) if len(ser) >= 6 else ""}</td></tr>')
+        parts.append('<section id="hot"><h2>' + icon("trend", "orange") + 'Heating up</h2><p class="muted">Products ranked by a heat score '
+                     '(0-100) from deals, new brands, reader interest, research output and news momentum. '
+                     '<a href="method.html">How it is scored</a></p><div class="scroll"><table class="data left"><thead><tr>'
+                     '<th class="num">#</th><th>Product</th><th>Momentum</th><th class="num">Deals, 12m</th>'
+                     '<th class="num">New brands</th><th class="num">Interest vs typical</th><th>Readers, 24 months</th></tr></thead>'
+                     f'<tbody>{"".join(rows)}</tbody></table></div></section>')
+
+    # the database at a glance: charts that review what is collected
+    L = getattr(data, "links", None)
+    charts = []
+    yrs = Counter(p.get("year") for p in data.papers.values() if p.get("year"))
+    pts = [(str(y), yrs[y]) for y in range(2010, NOW_YEAR + 1)]
+    if sum(v for _, v in pts):
+        charts.append(bar_chart(pts, lambda x, short=False: f"{x:,.0f}", "Research on Indian consumers, per year",
+                                "papers and theses in the database by year published"))
+    reps = [a for a in getattr(data, "reps", []) if a["published"] >= YEAR_AGO]
+    this_month = datetime.now(timezone.utc).strftime("%Y-%m")
+    months = sorted({a["published"][:7] for a in reps} - {this_month})[-12:]     # full months only
+    if len(months) >= 3:
+        lab = lambda m: datetime.strptime(m, "%Y-%m").strftime("%b %y") if (len(months) - 1 - months.index(m)) % 2 == 0 else ""
+        ser = {name: [(m, sum(1 for a in reps if a["published"][:7] == m and a["event"] in evs)) for m in months]
+               for name, evs in (("Funding", {"funding"}), ("Acquisitions and IPOs", {"acquisition", "ipo"}), ("Launches", {"launch"}))}
+        charts.append(line_chart(ser, lambda x, short=False: f"{x:,.0f}", "Deals and launches per month",
+                                 "Indian news stories, one per story; history grows daily", xlabel=lab))
+    if L is not None:
+        T = data.products
+        deal_ind = Counter()
+        for a in reps:
+            if a["event"] in DEAL_EVENTS:
+                deal_ind.update({T[t]["industry"] for t in a["all_topics"] if t in T})
+        if deal_ind:
+            charts.append(hbar_chart([(data.industries.get(i, {"name": i})["name"], n, "") for i, n in deal_ind.most_common(10)],
+                                     lambda x, short=False: f"{x:,.0f}", "Where the deals are",
+                                     "funding, M&A and IPO stories in the last 12 months, by industry"))
+        res_ind = Counter()
+        for pid, ts in L.paper_topics.items():
+            res_ind.update({T[t]["industry"] for t in ts})
+        if res_ind:
+            charts.append(hbar_chart([(data.industries.get(i, {"name": i})["name"], n, "") for i, n in res_ind.most_common(10)],
+                                     lambda x, short=False: f"{x:,.0f}", "Where the research is",
+                                     "papers on Indian consumers, by industry"))
+    if charts:
+        parts.append(f'<section id="coverage"><h2>{icon("layers", "teal")}The database at a glance</h2>'
+                     f'<p class="muted">What has been collected so far. Hover a bar for its number; each chart has a table view.</p>'
+                     f'<div class="charts">{"".join(charts)}</div></section>')
     if recent:
-        parts.append(f'<section><h2>{icon("bolt", "green")}Latest deals</h2>{news_list(recent, data)}'
+        parts.append(f'<section id="deals"><h2>{icon("coins", "green")}Latest deals</h2>{news_list(recent, data)}'
                      f'<p><a class="more-link" href="deals.html">All deals and launches</a></p></section>')
+    parts.append(f'<section id="industries"><h2>{icon("grid", "gray")}Browse by industry</h2><div class="itiles">{itiles}</div></section>')
     cards = "".join(company_card(data, d) for d in data.extracted)
     parts.append(f'<section><h2>{icon("building", "blue")}Companies analysed from IPO filings</h2><div class="cards">{cards}</div></section>')
 
@@ -698,7 +745,12 @@ A paper is kept only if the product is named in its title (or twice in its abstr
 consumers, customers or adoption. Key findings are sentences copied unchanged from the abstract; nothing is
 rewritten by AI. A paper is tagged with a theory when its abstract names the theory or its core concepts. Searches are
 refreshed monthly, so new papers appear on their own. Without an OpenAlex API key the free daily budget covers about
-30 products a day, so the first pass over every product takes a couple of weeks.</p></section>
+30 products a day, so the first pass over every product takes a couple of weeks.</p>
+<p><b>Through the theories.</b> A second search looks for Indian consumer studies by the theory they apply (125 theories,
+from the Technology Acceptance Model to impulse buying and financial literacy), which finds research that names no
+single product. A paper is kept only if its abstract names the theory, India and the people studied. Such a paper also
+appears on a product page when it passes that product's rule above. Each theory's founding paper is looked up once
+in OpenAlex and linked only when the title and year match closely; "proposed by" is the attribution as commonly cited.</p></section>
 <section><h2>News, players and new entrants</h2><p>Every day, for every product, it searches Google News (India
 edition) twice: once with business words (funding, launch, acquisition, revenue) and once with consumer words (trend,
 demand, survey). Only the headline, source, date and link are kept, and only when the headline names the product.

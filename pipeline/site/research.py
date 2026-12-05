@@ -223,7 +223,7 @@ TYPE_NAMES = {"article": "Article", "review": "Review", "book-chapter": "Book ch
 
 
 def paper_item(p, theories, root="../") -> str:
-    tags = "".join(f'<a class="tag" href="{root}theories.html#{t}">{E(theories[t]["name"])}</a>'
+    tags = "".join(f'<a class="tag" href="{root}theory/{t}.html">{E(theories[t]["name"])}</a>'
                    for t in p["theories"] if t in theories)
     kind = TYPE_NAMES.get(p.get("type") or "", "")
     meta = " · ".join(x for x in [kind, authors_short(p), str(p["year"] or ""), p["venue"] or ""] if x) + cited(p)
@@ -387,7 +387,9 @@ def topic_page(b, data, L: Links, t, updated) -> str:
     parts = [crumb, f'<div class="page-head">{industry_icon(v["industry"], "xl")}<div><h1>{E(v["name"])}</h1>{badge(s)}</div></div>',
              f'<p class="lede">{"Category" if is_cat else "Product"} in {E(ind["name"])}. Updated daily from '
              f'research papers, news and IPO filings; every item links to its source.</p>',
-             '<nav class="toc" aria-label="Sections">' + "".join(f'<a href="#{k}">{icon(*SECTION[k])}{E(n)}</a>' for k, n in toc) + '</nav>']
+             ]
+    tocnav = ('<aside><p class="eyebrow">On this page</p><nav class="toc" aria-label="Sections">'
+              + "".join(f'<a href="#{k}">{icon(*SECTION[k])}{E(n)}</a>' for k, n in toc) + '</nav></aside>')
 
     if siblings:
         label = "In this category" if is_cat else f"Also in {cat['name']}"
@@ -447,7 +449,7 @@ def topic_page(b, data, L: Links, t, updated) -> str:
                      + '</details>' for d in drivers[:12])
     else:
         chart, ev = '<p class="muted">Not enough research findings yet.</p>', ""
-    th = "".join(f'<li><a href="../theories.html#{k}"><b>{E(data.theories[k]["name"])}</b></a> '
+    th = "".join(f'<li><a href="../theory/{k}.html"><b>{E(data.theories[k]["name"])}</b></a> '
                  f'<span class="muted">· {n} paper{"s" if n != 1 else ""}</span><br>{E(data.theories[k]["idea"])}</li>'
                  for k, n in theories.most_common(10) if k in data.theories)
     consumer_claims = [c for c in claims if c["kind"] == "consumer_behaviour"]
@@ -552,7 +554,10 @@ def topic_page(b, data, L: Links, t, updated) -> str:
                          f'<div class="scroll"><table class="data plain"><thead><tr><th>Question</th><th class="num">Items</th>'
                          f'<th></th><th>Status</th></tr></thead><tbody>{rows}</tbody></table></div>',
                          "What the database holds on each question a VC asks before investing. A gap means no source has it yet."))
-    return b.page(v["name"], "".join(parts), "../", "explore.html", updated)
+    head = [x for x in parts if not x.startswith("<section")]
+    body = [x for x in parts if x.startswith("<section")]
+    return b.page(v["name"], "".join(head) + f'<div class="report">{tocnav}<div>{"".join(body)}</div></div>',
+                  "../", "explore.html", updated)
 
 
 def cat_id(v) -> str:
@@ -646,34 +651,120 @@ def deals_page(b, data, L: Links, updated) -> str:
                   + chips + f'<ul class="news" id="dl">{"".join(lis)}</ul></section>', "", "deals.html", updated)
 
 
+def _theory_stats(data, L: Links, tid):
+    ps = L.theory_papers[tid]
+    years = Counter(p["year"] for p in ps if p.get("year"))
+    inds = Counter()
+    prods = Counter()
+    for p in ps:
+        tops = L.paper_topics.get(p["id"], [])
+        prods.update(t for t in tops if data.products[t]["kind"] == "product")
+        inds.update({data.products[t]["industry"] for t in tops})
+    return ps, years, inds, prods
+
+
+def theory_page(b, data, L: Links, tid, updated) -> str:
+    T = data.theories
+    t = T[tid]
+    ps, years, inds, prods = _theory_stats(data, L, tid)
+    tf = getattr(data, "theory_files", {}).get(tid) or {}
+    sem = tf.get("seminal")
+    head = (f'<p class="crumb"><a href="../theories.html">Theory library</a> / {E(t["group"])}</p>'
+            f'<h1>{E(t["name"])}</h1>'
+            + (f'<p class="origin">Proposed by {E(t["origin"])}</p>' if t.get("origin") else ""))
+    found = ""
+    if sem:
+        url = sem.get("doi") or f'https://openalex.org/{sem["id"]}'
+        who = ", ".join(sem.get("authors") or [])
+        found = (f'<div class="founding"><p class="eyebrow">Founding paper</p><a class="pt" href="{E(url)}" target="_blank" rel="noopener">'
+                 f'{E(sem["title"])}</a><div class="pm">{E(who)}{", " if who else ""}{sem.get("year") or ""}'
+                 f'{" · " + E(sem["venue"]) if sem.get("venue") else ""} · cited {sem.get("cited_by", 0):,}× (OpenAlex)</div></div>')
+    idea = section("idea", "In plain words",
+                   f'<div class="kv"><div><p class="eyebrow">The idea</p><p>{E(t["idea"])}</p></div>'
+                   f'<div><p class="eyebrow">Why it matters to an investor</p><p>{E(t["so_what"])}</p></div></div>{found}')
+    charts = []
+    yrs = sorted((y, c) for y, c in years.items() if 2005 <= y <= NOW.year)
+    if len(yrs) >= 3:
+        charts.append(b.bar_chart([(str(y), c) for y, c in yrs], lambda x, short=False: f"{x:,.0f}",
+                                  "Indian studies using it, per year", "papers in this database that name the theory"))
+    allyrs = sorted((y, c) for y, c in (tf.get("years") or {}).items() if y.isdigit() and 2005 <= int(y) <= NOW.year)
+    if len(allyrs) >= 3:
+        charts.append(b.bar_chart(allyrs, lambda x, short=False: f"{x:,.0f}", "All matching research, per year",
+                                  "every OpenAlex work matching the search (before relevance checks)"))
+    if inds:
+        charts.append(b.hbar_chart([(data.industries.get(i, {"name": i})["name"], n, "") for i, n in inds.most_common(10)],
+                                   lambda x, short=False: f"{x:,.0f}", "Where it is applied, by industry",
+                                   "papers linked to a product in each industry"))
+    if prods:
+        charts.append(b.hbar_chart([(data.products[x]["name"], n, "") for x, n in prods.most_common(10)],
+                                   lambda x, short=False: f"{x:,.0f}", "Products studied with it", "papers per product"))
+    parts = [idea]
+    if charts:
+        parts.append(section("data", "What the research shows", f'<div class="charts">{"".join(charts)}</div>',
+                             f"{len(ps):,} Indian consumer studies in the database name this theory."))
+    top = sorted(ps, key=lambda p: -p["cited_by"])[:40]
+    recent = sorted(ps, key=lambda p: -(p.get("year") or 0))[:40]
+    if ps:
+        parts.append(section("papers", "Studies",
+                             f'<div class="filters"><input class="lf" data-for="tp" type="search" placeholder="Filter studies, e.g. UPI, women, rural"></div>'
+                             f'<h3>Most cited</h3><ul class="papers" id="tp">{"".join(paper_item(p, T) for p in top)}</ul>'
+                             + (f'<details class="more"><summary>Newest studies</summary><ul class="papers">'
+                                f'{"".join(paper_item(p, T) for p in recent)}</ul></details>' if len(ps) > 5 else ""),
+                             "Key findings are sentences copied from each abstract."))
+    else:
+        parts.append(section("papers", "Studies", '<p class="muted">No Indian study in the database names it yet; '
+                             'the theory search adds them over the coming days.</p>'))
+    return b.page(t["name"], head + "".join(parts), "../", "theories.html", updated)
+
+
 def theories_page(b, data, L: Links, updated) -> str:
     T = data.theories
     groups = defaultdict(list)
     for tid, t in T.items():
         groups[t["group"]].append(tid)
-    toc, body = [], []
+    tagged = {p["id"] for ps in L.theory_papers.values() for p in ps}
+    founding = sum(1 for f in getattr(data, "theory_files", {}).values() if f.get("seminal"))
+    figs = b.tiles([(str(len(T)), "theories", ""), (str(len(groups)), "groups", ""),
+                    (f"{len(tagged):,}", "Indian studies that use one", ""), (str(founding), "founding papers linked", "")])
+    ranked = sorted(T, key=lambda x: -len(L.theory_papers[x]))
+    top = b.hbar_chart([(T[x]["name"], len(L.theory_papers[x]), T[x]["group"]) for x in ranked[:15] if L.theory_papers[x]],
+                       lambda x, short=False: f"{x:,.0f}", "Most-used theories in Indian consumer research",
+                       "studies in the database naming each theory")
+    # theory groups x industries
+    cell = Counter()
     for g, tids in groups.items():
-        tids.sort(key=lambda t: -len(L.theory_papers[t]))
-        toc.append(f'<li><b>{E(g)}</b>: ' + ", ".join(f'<a href="#{t}">{E(T[t]["name"])}</a>' for t in tids) + '</li>')
+        seen = defaultdict(set)
         for tid in tids:
-            t = T[tid]
-            ps = sorted(L.theory_papers[tid], key=lambda p: -p["cited_by"])
-            used = Counter(x for p in ps for x in L.paper_topics[p["id"]])
-            prods = ", ".join(f'<a href="product/{pid}.html">{E(data.products[pid]["name"])}</a> ({n})'
-                              for pid, n in used.most_common(15))
-            top = "".join(f'<li><a href="{E(paper_url(p))}" target="_blank" rel="noopener">{E(p["title"])}</a> '
-                          f'<span class="muted">{E(authors_short(p))}, {p["year"] or ""}{cited(p)}</span></li>' for p in ps[:6])
-            body.append(f'<section id="{tid}"><p class="crumb">{E(t["group"])}</p><h2>{E(t["name"])}</h2>'
-                        f'<p><b>The idea.</b> {E(t["idea"])}</p><p><b>Why it matters to an investor.</b> {E(t["so_what"])}</p>'
-                        + (f'<p class="muted">Used in {len(ps)} papers in the database. Products: {prods}</p>' if ps else
-                           '<p class="muted">No paper in the database names it yet.</p>')
-                        + (f'<h3>Most-cited papers using it</h3><ul class="plain">{top}</ul>' if top else "")
-                        + '</section>')
-    return b.page("Theories", f'<div class="page-head">{icon("bulb", "yellow", "xl")}<h1>Theory library</h1></div>'
-                  '<p class="lede">The consumer-behaviour and adoption theories '
-                  'that research on Indian consumers uses, in plain words, with the papers and products where each '
-                  f'appears.</p><section><ul class="plain">{"".join(toc)}</ul></section>{"".join(body)}',
-                  "", "theories.html", updated)
+            for p in L.theory_papers[tid]:
+                for t in L.paper_topics.get(p["id"], []):
+                    seen[data.products[t]["industry"]].add(p["id"])
+        for i, ids in seen.items():
+            cell[(g, i)] = len(ids)
+    inds = [i for i, _ in Counter({i: sum(v for (g, j), v in cell.items() if j == i) for i in data.industries}).most_common() if _]
+    grid = b.heat_table([(g, g) for g in sorted(groups, key=lambda g: -sum(cell[(g, i)] for i in inds))],
+                        [(i, data.industries[i]["name"]) for i in inds], lambda g, i: cell[(g, i)],
+                        title="Which ideas are studied where", note="Indian studies per theory group and industry (a study counts once per cell). "
+                        "Empty cells are research gaps.")
+    rows = []
+    this = NOW.year
+    for g in sorted(groups):
+        for tid in sorted(groups[g], key=lambda x: -len(L.theory_papers[x])):
+            ps = L.theory_papers[tid]
+            ys = Counter(p.get("year") for p in ps)
+            series = [ys.get(y, 0) for y in range(this - 9, this + 1)]
+            spark = b.sparkline(series, 90, 22) if sum(series) >= 3 else ""
+            rows.append(f'<tr><td><a href="theory/{tid}.html"><b>{E(T[tid]["name"])}</b></a><div class="pm">{E(T[tid]["idea"])}</div></td>'
+                        f'<td class="left">{E(g)}</td><td class="left">{E(T[tid].get("origin", ""))}</td>'
+                        f'<td class="num">{len(ps):,}</td><td>{spark}</td></tr>')
+    table = ('<div class="filters"><input class="lf" data-for="tl" type="search" placeholder="Filter, e.g. trust, price, Kahneman"></div>'
+             '<div class="scroll"><table class="data left"><thead><tr><th>Theory</th><th>Group</th><th>Proposed by</th>'
+             f'<th class="num">Indian studies</th><th>Last 10 years</th></tr></thead><tbody id="tl">{"".join(rows)}</tbody></table></div>')
+    body = (f'<div class="page-head">{icon("bulb", "yellow", "xl")}<div><p class="eyebrow">Theory library</p><h1>Why Indian consumers buy</h1></div></div>'
+            '<p class="lede">The consumer-behaviour, decision and adoption theories used in research on Indian buyers: '
+            'what each says in plain words, who proposed it, its founding paper, and the Indian studies that apply it.</p>'
+            + figs + section("overview", "The research at a glance", f'<div class="charts">{top}</div>{grid}')
+            + section("all", "All theories", table))
+    return b.page("Theory library", body, "", "theories.html", updated)
 
 
 def write_all(b, data, out, updated) -> dict:
@@ -682,11 +773,15 @@ def write_all(b, data, out, updated) -> dict:
     L.mom = momentum.compute(data, L)
     data.mom = L.mom
     data.reps = L.reps
+    data.links = L
     (out / "product").mkdir(exist_ok=True)
     for t in data.products:
         (out / f"product/{t}.html").write_text(topic_page(b, data, L, t, updated), encoding="utf-8")
     (out / "explore.html").write_text(explore_page(b, data, L, updated), encoding="utf-8")
     (out / "theories.html").write_text(theories_page(b, data, L, updated), encoding="utf-8")
+    (out / "theory").mkdir(exist_ok=True)
+    for tid in data.theories:
+        (out / f"theory/{tid}.html").write_text(theory_page(b, data, L, tid, updated), encoding="utf-8")
     (out / "deals.html").write_text(deals_page(b, data, L, updated), encoding="utf-8")
     (out / "assets" / "index.json").write_text(json.dumps(index_json(data, L), ensure_ascii=False, separators=(",", ":")),
                                                encoding="utf-8")
