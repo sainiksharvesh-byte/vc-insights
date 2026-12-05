@@ -1,0 +1,29 @@
+{
+ "fetched_at": "2026-12-05T09:41:49+00:00",
+ "found": 22,
+ "full_at": "2026-12-05T09:41:49+00:00",
+ "id": "kitchen",
+ "papers": [
+  "W7217529125",
+  "W2266377581"
+ ],
+ "query": "(\"kitchen appliances\" OR \"small appliances\" OR kitchenware) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2266377581": 0.9585,
+  "W7217529125": 1.2481
+ },
+ "years": {
+  "2010": 1,
+  "2011": 1,
+  "2012": 2,
+  "2014": 2,
+  "2016": 1,
+  "2017": 1,
+  "2020": 2,
+  "2021": 2,
+  "2022": 1,
+  "2023": 1,
+  "2024": 5,
+  "2026": 3
+ }
+}

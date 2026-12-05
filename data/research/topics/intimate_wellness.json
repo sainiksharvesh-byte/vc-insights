@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-05T09:41:30+00:00",
+ "found": 14,
+ "full_at": "2026-12-05T09:41:30+00:00",
+ "id": "intimate_wellness",
+ "papers": [
+  "W7160764897",
+  "W4413815390",
+  "W7105890869"
+ ],
+ "query": "(\"sexual wellness\" OR \"intimate wellness\" OR \"intimate hygiene\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4413815390": 1.4542,
+  "W7105890869": 0.39,
+  "W7160764897": 1.6
+ },
+ "years": {
+  "2012": 1,
+  "2013": 1,
+  "2018": 1,
+  "2021": 1,
+  "2022": 1,
+  "2024": 1,
+  "2025": 5,
+  "2026": 3
+ }
+}

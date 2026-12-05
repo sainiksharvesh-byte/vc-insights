@@ -1,0 +1,39 @@
+{
+ "fetched_at": "2026-12-05T09:39:12+00:00",
+ "found": 36,
+ "full_at": "2026-12-05T09:39:12+00:00",
+ "id": "beauty_services",
+ "papers": [
+  "W4238361613",
+  "W2974331759",
+  "W189015242",
+  "W7223063151",
+  "W4381434716"
+ ],
+ "query": "(\"beauty services\" OR \"beauty parlour\" OR \"beauty salon\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W189015242": 1.2378,
+  "W2974331759": 1.3903,
+  "W4238361613": 1.3999,
+  "W4381434716": 0.279,
+  "W7223063151": 0.7522
+ },
+ "years": {
+  "2007": 1,
+  "2008": 1,
+  "2009": 1,
+  "2012": 1,
+  "2014": 1,
+  "2015": 2,
+  "2016": 1,
+  "2018": 1,
+  "2019": 5,
+  "2020": 4,
+  "2021": 1,
+  "2022": 1,
+  "2023": 3,
+  "2024": 4,
+  "2025": 6,
+  "2026": 3
+ }
+}
