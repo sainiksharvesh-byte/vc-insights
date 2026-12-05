@@ -200,6 +200,10 @@ class Data:
         self.papers = filestore.load_papers()
         self.articles = filestore.load_articles()
         self.names = filestore.load_names()
+        from ..collectors.interest import load_all as load_interest
+        from ..extract.summaries import load_all as load_summaries
+        self.interest = load_interest()
+        self.summaries = load_summaries()
         self.paper_links = {t: f.get("papers", []) for t, f in self.topic_files.items()}
 
     def doc_facts(self, doc_id, stype=None, trusted=True):
@@ -491,6 +495,11 @@ def company_card(data: Data, d, root="") -> str:
             f'<p>{E(desc)}</p><div class="cn">{nums}</div></a>')
 
 
+def rel_pts(s) -> str:
+    r = s.get("interest_rel")
+    return "–" if r is None else f"{r:+.0f}"
+
+
 def home(data: Data, updated) -> str:
     trusted = [f for f in data.facts if f["method"].startswith("llm:") and f["trusted"]]
     covered = {d["industry"] for d in data.extracted if d["industry"]}
@@ -519,6 +528,22 @@ def home(data: Data, updated) -> str:
                      and event_type(a["title"]) in DEAL_EVENTS), key=lambda a: a["published"], reverse=True)[:12]
     for a in recent:
         a["event"] = event_type(a["title"])
+    mom = getattr(data, "mom", {}) or {}
+    hot = sorted((t for t, s in mom.items() if s.get("heat") is not None and (s["deals"] or s["entrants"] or s["interest_rel"] is not None)),
+                 key=lambda t: -mom[t]["heat"])[:8]
+    if hot:
+        from .research import badge
+        cards = "".join(
+            f'<a class="card hot" href="product/{t}.html">{industry_icon(data.products[t]["industry"])}'
+            f'<div class="ct">{E(data.products[t]["name"])}</div>'
+            f'<div class="cs">{E(data.industries.get(data.products[t]["industry"], {}).get("name", ""))}</div>'
+            f'{badge(mom[t])}<div class="cn"><div><b>{mom[t]["deals"]}</b><span>deals, 12m</span></div>'
+            f'<div><b>{mom[t]["entrants"]}</b><span>new brands</span></div>'
+            f'<div><b>{rel_pts(mom[t])}</b><span>interest vs typical</span></div></div></a>'
+            for t in hot)
+        parts.append('<h2 class="group">Heating up</h2><p class="muted" style="margin-top:-8px">Products ranked by deals, new '
+                     'brands, reader interest, research and news momentum. Open one for the full story.</p>'
+                     f'<div class="cards">{cards}</div>')
     parts.append(f'<h2 class="group">Browse by industry</h2><div class="itiles">{itiles}</div>')
     if recent:
         parts.append(f'<section><h2>{icon("bolt", "green")}Latest deals</h2>{news_list(recent, data)}'

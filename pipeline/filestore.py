@@ -194,9 +194,10 @@ def merge_file(ours: Path, theirs: Path) -> None:
     elif ours.name == "state.json":
         a, b = read_json(ours, {}), read_json(theirs, {})
         write_json(theirs, {k: max(a.get(k, ""), b.get(k, "")) for k in set(a) | set(b)})
-    else:                                    # topic files: the newer search wins
+    else:                                    # topic, interest and summary files: the newer one wins
         a, b = read_json(ours, {}), read_json(theirs, {})
-        if a.get("fetched_at", "") >= b.get("fetched_at", ""):
+        stamp = lambda x: x.get("fetched_at") or x.get("at") or ""
+        if stamp(a) >= stamp(b):
             write_json(theirs, a)
 
 

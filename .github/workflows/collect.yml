@@ -42,6 +42,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 30
         run: python -m pipeline.run collect news --limit 40
+      # Reader interest (Wikipedia pageviews, official API); each product refreshes every 25 days.
+      - name: Reader interest
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python -m pipeline.run collect interest
       - name: Health check
         if: always()
         run: python -m pipeline.health

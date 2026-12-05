@@ -15,7 +15,7 @@ import json
 import sys
 
 from . import db
-from .collectors import news, papers, sebi_drhp, upi
+from .collectors import interest, news, papers, sebi_drhp, upi
 from .http import Blocked, PoliteClient
 
 COLLECTORS = {
@@ -24,6 +24,7 @@ COLLECTORS = {
         conn, client, download_pdfs=a.download_pdfs)),
     "papers": ("openalex", lambda conn, client, a: papers.run(conn, client, a)),
     "news": ("google_news", lambda conn, client, a: news.run(conn, client, a)),
+    "interest": ("wikipedia_pageviews", lambda conn, client, a: interest.run(conn, client, a)),
 }
 
 
@@ -392,8 +393,50 @@ def main(argv=None) -> int:
     nn.add_argument("--max-minutes", type=float, default=300)
     nn.add_argument("--model", help="override the model in config/settings.toml")
     nn.set_defaults(func=cmd_news_names)
+    ss = sub.add_parser("summary-shards", help="JSON list of shards for the summaries matrix (for CI)")
+    ss.add_argument("--per-shard", type=int, default=40)
+    ss.add_argument("--max", type=int, default=10)
+    ss.set_defaults(func=cmd_summary_shards)
+    su = sub.add_parser("summaries", help="write checked investor briefings per product with the local model")
+    su.add_argument("--shard", type=int, default=0)
+    su.add_argument("--of", type=int, default=1)
+    su.add_argument("--max-minutes", type=float, default=300)
+    su.add_argument("--model", help="override the model in config/settings.toml")
+    su.set_defaults(func=cmd_summaries)
+    sf = sub.add_parser("fact-sheet", help="print the fact sheet a summary is written from (no model)")
+    sf.add_argument("topic")
+    sf.set_defaults(func=cmd_fact_sheet)
     args = p.parse_args(argv)
     return args.func(args)
+
+
+def cmd_summary_shards(args) -> int:
+    from .extract.summaries import build_context, pending
+    n = len(pending(*build_context()))
+    shards = min(args.max, -(-n // args.per_shard)) if n else 0
+    print(json.dumps([[i, shards] for i in range(shards)]))
+    return 0
+
+
+def cmd_summaries(args) -> int:
+    from .extract.llm import LLMUnavailable, LocalLLM
+    from .extract.summaries import run
+    llm = LocalLLM(args.model)
+    try:
+        llm.check()
+    except LLMUnavailable as e:
+        print(e)
+        return 2
+    print(json.dumps(run(llm, args.shard, args.of, args.max_minutes * 60)))
+    return 0
+
+
+def cmd_fact_sheet(args) -> int:
+    from .extract.summaries import build_context, fact_sheet
+    data, L, mom = build_context()
+    for f in fact_sheet(args.topic, data, L, mom):
+        print(f"{f['n']}. {f['text']}  [{f['link'][:60]}]")
+    return 0
 
 
 def cmd_news_shards(args) -> int:

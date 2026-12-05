@@ -31,7 +31,7 @@ def load_industries() -> dict[str, dict]:
 def load_products() -> dict[str, dict]:
     """Every topic of config/taxonomy.toml, categories first then their products:
     {id: {"name", "industry", "kind": "category"|"product", "category", "terms", "search"?,
-          "news"?, "alt": [...], "products": [...] (categories only)}}."""
+          "news"?, "wiki"?, "alt": [...], "products": [...] (categories only)}}."""
     with open(CONFIG_DIR / "taxonomy.toml", "rb") as f:
         cats = tomllib.load(f)["categories"]
     out: dict[str, dict] = {}
@@ -40,7 +40,8 @@ def load_products() -> dict[str, dict]:
                     "terms": c["terms"], "alt": c.get("alt", []),
                     "products": [p["id"] for p in c.get("products", [])],
                     **({"search": c["search"]} if c.get("search") else {}),
-                    **({"news": c["news"]} if c.get("news") else {})}
+                    **({"news": c["news"]} if c.get("news") else {}),
+                    **({"wiki": c["wiki"]} if "wiki" in c else {})}
     for cid, c in cats.items():
         for p in c.get("products", []):
             if p["id"] in out:
@@ -48,7 +49,8 @@ def load_products() -> dict[str, dict]:
             out[p["id"]] = {"name": p["name"], "industry": c["industry"], "kind": "product", "category": cid,
                             "terms": p["terms"], "alt": p.get("alt", []),
                             **({"search": p["search"]} if p.get("search") else {}),
-                            **({"news": p["news"]} if p.get("news") else {})}
+                            **({"news": p["news"]} if p.get("news") else {}),
+                            **({"wiki": p["wiki"]} if "wiki" in p else {})}
     return out
 
 

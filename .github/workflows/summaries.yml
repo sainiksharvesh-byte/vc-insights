@@ -1,0 +1,107 @@
+name: summaries
+
+# Writes the short investor briefing at the top of each product page with the free local model,
+# on GitHub's servers (never the laptop). Only products whose facts changed are rewritten, at most
+# once a week each. Every sentence is checked against the facts it cites (pipeline/extract/summaries.py).
+#   plan      - which products need a new summary -> how many parallel jobs
+#   summaries - one job per share
+#   save      - merge every job's results and commit
+
+on:
+  schedule:
+    - cron: "0 6 * * *"    # daily, 11:30 IST (after news names)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: summaries
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.list.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - id: list
+        run: |
+          shards=$(python -m pipeline.run summary-shards)
+          echo "Shards: $shards"
+          echo "shards=$shards" >> "$GITHUB_OUTPUT"
+
+  summaries:
+    needs: plan
+    if: needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.shards) }}
+    env:
+      LLM_CPU_THREADS: "0"
+      OLLAMA_MODELS: /home/runner/.ollama/models
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Read model name from config
+        id: cfg
+        run: |
+          echo "model=$(python -c "import tomllib;print(tomllib.load(open('config/settings.toml','rb'))['llm']['model'])")" >> "$GITHUB_OUTPUT"
+      - name: Cache model files
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/.ollama/models
+          key: ollama-${{ steps.cfg.outputs.model }}
+      - name: Install and start Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+          sudo systemctl disable ollama || true
+          mkdir -p "$OLLAMA_MODELS"
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:11434/api/version && break; sleep 1; done
+          ollama pull "${{ steps.cfg.outputs.model }}"
+      - name: Write summaries (share ${{ matrix.shard[0] }} of ${{ matrix.shard[1] }})
+        run: python -m pipeline.run summaries --shard ${{ matrix.shard[0] }} --of ${{ matrix.shard[1] }} --max-minutes 300
+      - name: Keep this job's results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: summaries-${{ matrix.shard[0] }}
+          path: data/summaries
+          retention-days: 7
+          if-no-files-found: ignore
+
+  save:
+    needs: [plan, summaries]
+    if: always() && needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: summaries-*
+          path: parts
+      - name: Merge results and save
+        run: |
+          git config user.name "summary-bot"
+          git config user.email "summary-bot@users.noreply.github.com"
+          mkdir -p data/summaries
+          for d in parts/summaries-*; do cp -f "$d"/*.json data/summaries/ 2>/dev/null || true; done
+          python -m pipeline.dbmerge save-text "data: summaries $(date -u +%F)"

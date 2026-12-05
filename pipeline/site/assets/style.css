@@ -292,3 +292,26 @@ ul.news li > a:hover { color: var(--link); text-decoration: none; }
 .ok::before { content: "● "; }
 .gap { color: var(--ink-3); font-weight: 500; }
 .gap::before { content: "○ "; }
+
+/* ---------- momentum badge, signals and the written story */
+.badges { display: flex; gap: 8px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
+.badge { --t: var(--c-gray); display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 650;
+  color: var(--t); background: color-mix(in srgb, var(--t) 14%, transparent); padding: 4px 11px; border-radius: 999px; }
+.heat { font-size: 13px; font-weight: 600; color: var(--ink-2); background: var(--grid); padding: 4px 11px; border-radius: 999px; cursor: help; }
+.signals { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 18px; }
+.sig { background: var(--surface-2); box-shadow: 0 0 0 1px var(--ring); border-radius: 14px; padding: 14px 16px; }
+.sl { font-size: 12px; font-weight: 600; color: var(--ink-3); text-transform: uppercase; letter-spacing: .04em; }
+.sv { font-size: 26px; font-weight: 700; letter-spacing: -0.03em; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.sv.up { color: var(--c-green); } .sv.down { color: var(--c-orange); }
+@media (prefers-color-scheme: light) { .sv.up { color: #248a3d; } .sv.down { color: #c93400; } }
+.ss { font-size: 12.5px; color: var(--ink-2); line-height: 1.35; margin-top: 2px; }
+.spark { display: block; margin-top: 8px; width: 120px; height: 32px; overflow: visible; }
+.story { font-size: 19px; line-height: 1.55; letter-spacing: -0.015em; margin: 4px 0 8px; max-width: 860px; }
+.cites { white-space: nowrap; }
+a.cite { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 4px; margin-left: 3px; border-radius: 6px;
+  font-size: 11px; font-weight: 700; vertical-align: 3px; color: var(--c-purple); background: color-mix(in srgb, var(--c-purple) 14%, transparent); }
+a.cite:hover { text-decoration: none; background: var(--c-purple); color: #fff; }
+ol.facts { list-style: none; padding: 0; margin: 8px 0 0; font-size: 13.5px; color: var(--ink-2); }
+ol.facts li { padding: 5px 0; border-bottom: 1px solid var(--grid); }
+p.small { font-size: 13.5px; }
+.page-head > div h1 { margin: 0; }

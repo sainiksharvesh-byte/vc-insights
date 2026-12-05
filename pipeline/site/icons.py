@@ -73,7 +73,7 @@ INDUSTRY = {
 
 # product-page section id -> (icon, colour)
 SECTION = {
-    "now": ("pulse", "red"), "players": ("crown", "yellow"), "entrants": ("rocket", "green"),
+    "summary": ("bulb", "purple"), "now": ("pulse", "red"), "players": ("crown", "yellow"), "entrants": ("rocket", "green"),
     "buying": ("cart", "pink"), "trends": ("chart", "orange"), "market": ("pie", "teal"),
     "alternatives": ("swap", "purple"), "research": ("doc", "indigo"), "filings": ("building", "blue"),
     "regulation": ("scale", "gray"), "checklist": ("check", "green"),

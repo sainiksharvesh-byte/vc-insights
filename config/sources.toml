@@ -142,3 +142,14 @@ url = "https://news.google.com/rss/search"
 cadence = "daily"
 status = "active"
 notes = "Headlines, source, date and link only; articles are not downloaded. Two searches per topic (business, consumer). A headline must name the topic."
+
+[[source]]
+id = "wikipedia_pageviews"
+name = "Wikipedia pageviews (Wikimedia REST API) - monthly readers per product article"
+tier = 4
+sectors = ["fintech", "d2c"]
+access = "api"
+url = "https://wikimedia.org/api/rest_v1/metrics/pageviews"
+cadence = "monthly"
+status = "active"
+notes = "Stand-in for search interest: Google Trends refuses scripts (429). Global readers of the English article, not India-only."

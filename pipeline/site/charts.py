@@ -80,8 +80,22 @@ def bar_chart(points: list[tuple[str, float]], fmt, title: str, note: str = "") 
             f'{f"<span>{html.escape(note)}</span>" if note else ""}</figcaption>{"".join(parts)}{table}</figure>')
 
 
-def line_chart(series: dict[str, list[tuple[str, float]]], fmt, title: str, note: str = "") -> str:
-    """Up to 4 series on one shared x (periods) and one y-axis (same unit)."""
+def sparkline(values: list[float], w: int = 120, h: int = 32) -> str:
+    """Tiny trend line for a stat tile (no axes); the full chart with hover is elsewhere on the page."""
+    if len(values) < 3:
+        return ""
+    lo, hi = min(values), max(values)
+    span = (hi - lo) or 1
+    pts = " ".join(f"{2 + (w - 4) * i / (len(values) - 1):.1f},{2 + (h - 4) * (hi - v) / span:.1f}" for i, v in enumerate(values))
+    ex, ey = pts.split()[-1].split(",")
+    return (f'<svg class="spark" viewBox="0 0 {w} {h}" width="{w}" height="{h}" aria-hidden="true">'
+            f'<polyline points="{pts}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'
+            f'<circle cx="{ex}" cy="{ey}" r="3" fill="var(--series-1)"/></svg>')
+
+
+def line_chart(series: dict[str, list[tuple[str, float]]], fmt, title: str, note: str = "", xlabel=None) -> str:
+    """Up to 4 series on one shared x (periods) and one y-axis (same unit).
+    xlabel(p) -> text or "" picks which periods get an axis label (default: all)."""
     series = {k: v for k, v in list(series.items())[:4] if v}
     if not series:
         return ""
@@ -99,7 +113,10 @@ def line_chart(series: dict[str, list[tuple[str, float]]], fmt, title: str, note
         parts.append(f'<line class="grid" x1="{L}" x2="{W - R}" y1="{y(t):.1f}" y2="{y(t):.1f}"/>'
                      f'<text class="tick" x="{L - 6}" y="{y(t) + 4:.1f}" text-anchor="end">{html.escape(fmt(t, short=True))}</text>')
     for p in xs:
-        parts.append(f'<text class="tick" x="{x(p):.1f}" y="{H - 10}" text-anchor="middle">{html.escape(p)}</text>')
+        lab = xlabel(p) if xlabel else p
+        if lab:
+            parts.append(f'<text class="tick" x="{x(p):.1f}" y="{H - 10}" text-anchor="middle">{html.escape(lab)}</text>')
+    dot_r = 4 if len(xs) <= 24 else 0              # long series: no dots, hover still works
     legend = []
     for i, (name, pts) in enumerate(series.items()):
         col = SERIES[i]
@@ -108,8 +125,9 @@ def line_chart(series: dict[str, list[tuple[str, float]]], fmt, title: str, note
         parts.append(f'<path d="{d}" fill="none" stroke="{col}" stroke-width="2"/>')
         for p, v in pts:
             tip = html.escape(f"{name}, {p}: {fmt(v)}")
-            parts.append(f'<circle class="dot" cx="{x(p):.1f}" cy="{y(v):.1f}" r="4" fill="{col}"/>'
-                         f'<circle class="hit" cx="{x(p):.1f}" cy="{y(v):.1f}" r="12" tabindex="0" data-tip="{tip}"/>')
+            hit_r = 12 if len(xs) <= 24 else max(4, (W - L - R) / (len(xs) - 1) / 2 + 1)
+            parts.append((f'<circle class="dot" cx="{x(p):.1f}" cy="{y(v):.1f}" r="{dot_r}" fill="{col}"/>' if dot_r else "")
+                         + f'<circle class="hit" cx="{x(p):.1f}" cy="{y(v):.1f}" r="{hit_r:.1f}" tabindex="0" data-tip="{tip}"/>')
         ep, ev = pts[-1]
         parts.append(f'<text class="end" x="{x(ep) + 8:.1f}" y="{y(ev) + 4:.1f}">{html.escape(name[:16])} {html.escape(fmt(ev, short=True))}</text>')
         legend.append(f'<span><i style="background:{col}"></i>{html.escape(name)}</span>')

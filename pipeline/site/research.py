@@ -126,14 +126,28 @@ class Links:
     def players(self, t, limit=15):
         """Companies/brands ranked by business headlines naming them (12 months)."""
         count, display, parent, latest = Counter(), {}, {}, {}
-        for a, names in self.named(t):
+        named = self.named(t)
+        keys = {norm_name(n["name"]) for _, ns in named for n in ns or []}
+
+        def root(k):          # "parachute advansed protein shampoo" -> "parachute advansed" when both are named
+            shorter = [s for s in keys if s != k and k.startswith(s + " ")]
+            return min(shorter, key=len) if shorter else k
+
+        for a, names in named:
+            seen = set()
             for n in names or []:
-                k = norm_name(n["name"])
+                k = root(norm_name(n["name"]))
+                display.setdefault(k, Counter())[n["name"]] += norm_name(n["name"]) == k
+                if k in seen:
+                    continue
+                seen.add(k)
                 count[k] += 1
-                display.setdefault(k, Counter())[n["name"]] += 1
                 if n["parent"]:
                     parent[k] = n["parent"]
                 latest.setdefault(k, a)
+        for k in display:
+            if not +display[k]:
+                display[k] = Counter({k: 1})
         return [{"name": display[k].most_common(1)[0][0], "parent": parent.get(k, ""), "n": c, "latest": latest[k]}
                 for k, c in count.most_common(limit)]
 
@@ -229,6 +243,73 @@ def section(sid, title, body, note="") -> str:
     return (f'<section id="{sid}"><h2>{ic}{E(title)}</h2>' + (f'<p class="muted">{note}</p>' if note else "") + body + '</section>')
 
 
+# ----------------------------------------------------------------- summary and momentum
+
+ARROW = {"Rising": "▲", "Cooling": "▼", "Steady": "●", "Early data": "○"}
+
+
+def badge(s) -> str:
+    word, colour = s["label"]
+    heat = f'<span class="heat" title="Rank among all products on interest, research, deals, entrants and news (0-100)">Heat {s["heat"]}</span>' \
+        if s.get("heat") is not None else ""
+    return f'<div class="badges"><span class="badge" style="--t:var(--c-{colour})">{ARROW[word]} {E(word)}</span>{heat}</div>'
+
+
+def _sig(value, label, sub="", tone="", extra="") -> str:
+    cls = {"up": "up", "down": "down"}.get(tone, "")
+    return (f'<div class="sig"><div class="sl">{E(label)}</div><div class="sv {cls}">{value}</div>'
+            f'{f"<div class=ss>{sub}</div>" if sub else ""}{extra}</div>')
+
+
+def signals_html(s, b) -> str:
+    out = []
+    if s["interest_rel"] is not None:
+        r = s["interest_rel"]
+        spark = b.sparkline([v for _, v in s["interest_series"][-36:]])
+        out.append(_sig(f'{"▲" if r >= 0 else "▼"} {r:+.0f} pts', "Reader interest vs typical product",
+                        f'{s["interest"]:+.0f}% a year (typical {s["interest_median"]:+.0f}%) · Wikipedia', "up" if r >= 0 else "down", spark))
+    else:
+        out.append(_sig("–", "Reader interest", "no Wikipedia article matched, or too few readers"
+                        if s.get("interest_checked") else "being collected; appears within a few days"))
+    if s["research"] is not None:
+        out.append(_sig(f'{"▲" if s["research"] >= 0 else "▼"} {s["research"]:+.0f}%', "Research output",
+                        "papers, last 3 years vs the 3 before", "up" if s["research"] >= 0 else "down"))
+    else:
+        out.append(_sig("–", "Research output", "too few papers to compare"))
+    out.append(_sig(str(s["deals"]), "Funding, M&A, IPOs", "headlines, last 12 months"))
+    out.append(_sig(str(s["entrants"]), "New entrants", "brands named as new, 12 months"))
+    if s["news_ok"]:
+        ch = s["news_90"] - s["news_prev_90"]
+        out.append(_sig(str(s["news_90"]), "Business news, 90 days", f'{ch:+d} vs the 90 days before'))
+    else:
+        out.append(_sig(str(s["news_90"]), "Business news, 90 days", "trend shown after 6 months of tracking"))
+    return f'<div class="signals">{"".join(out)}</div>'
+
+
+def summary_html(t, data) -> str:
+    rec = data.summaries.get(t) or {}
+    if not rec.get("sentences"):
+        return ('<p class="muted">A written briefing appears here after the next daily AI run on GitHub. '
+                'Until then, the signals below and the sections that follow hold every fact.</p>')
+    facts = {f["n"]: f for f in rec["facts"]}
+
+    def cite(n):
+        f = facts.get(n)
+        if not f:
+            return ""
+        ext = not f["link"].startswith("#")
+        attrs = ' target="_blank" rel="noopener"' if ext else ""
+        return f'<a class="cite" href="{E(f["link"] or "#")}"{attrs} title="{E(f["text"])}">{n}</a>'
+
+    text = " ".join(f'{E(s["text"])}<span class="cites">{"".join(cite(n) for n in s["facts"])}</span>' for s in rec["sentences"])
+    flist = "".join(f'<li><b>{f["n"]}.</b> {E(f["text"])}</li>' for f in rec["facts"])
+    return (f'<p class="story">{text}</p>'
+            f'<details class="more"><summary>How this was written</summary><p class="muted small">A free AI model wrote these '
+            f'sentences on {E(date_short(rec["at"]))} from the numbered facts below, nothing else. Every name and number in a '
+            f'sentence was checked against the facts it cites; {rec.get("dropped", 0)} sentence(s) failed and were removed. '
+            f'Click a number to open its source.</p><ol class="facts">{flist}</ol></details>')
+
+
 # ----------------------------------------------------------------- topic dossier
 
 def topic_page(b, data, L: Links, t, updated) -> str:
@@ -258,22 +339,24 @@ def topic_page(b, data, L: Links, t, updated) -> str:
            ("buying", "What drives buying"), ("trends", "Trends"), ("market", "Market size"),
            ("alternatives", "Alternatives"), ("research", "Research"), ("filings", "From IPO filings"),
            ("regulation", "Regulation"), ("checklist", "Investor checklist")]
-    parts = [crumb, f'<div class="page-head">{industry_icon(v["industry"], "xl")}<h1>{E(v["name"])}</h1></div>',
+    s = L.mom[t]
+    toc.insert(0, ("summary", "The story"))
+    parts = [crumb, f'<div class="page-head">{industry_icon(v["industry"], "xl")}<div><h1>{E(v["name"])}</h1>{badge(s)}</div></div>',
              f'<p class="lede">{"Category" if is_cat else "Product"} in {E(ind["name"])}. Updated daily from '
              f'research papers, news and IPO filings; every item links to its source.</p>',
-             b.tiles([(f"{len(papers):,}", "research papers and theses", ""),
-                      (f"{len(business):,}", "business headlines, 12 months", ""),
-                      (str(len(deals)), "funding, M&A and IPO news, 12 months", ""),
-                      (str(len(entrants)), "new entrants named, 12 months", ""),
-                      (str(len(theories)), "consumer theories in the research", "")]),
              '<nav class="toc" aria-label="Sections">' + "".join(f'<a href="#{k}">{icon(*SECTION[k])}{E(n)}</a>' for k, n in toc) + '</nav>']
 
     if siblings:
         label = "In this category" if is_cat else f"Also in {cat['name']}"
         parts.append(f'<div class="siblings"><span>{E(label)}</span>' + "".join(f'<a href="{s}.html">{E(T[s]["name"])}</a>' for s in siblings) + '</div>')
 
+    # The story so far: written briefing + momentum signals
+    parts.append(section("summary", "The story so far", summary_html(t, data) + signals_html(s, b),
+                         f"{len(papers):,} research papers · {len(business):,} business headlines in 12 months · "
+                         f"{len(theories)} consumer theories in the research."))
+
     # What's happening
-    recent = [a for a in arts if a["published"] >= QUARTER_AGO and a["event"] != "buyer_guide"][:20]
+    recent =[a for a in arts if a["published"] >= QUARTER_AGO and a["event"] != "buyer_guide"][:20]
     parts.append(section("now", "What's happening", news_list(recent, data),
                          "Business and consumer headlines from the last 3 months. Buyer guides and listicles left out."))
 
@@ -328,6 +411,13 @@ def topic_page(b, data, L: Links, t, updated) -> str:
 
     # Trends
     tr = []
+    iv = s["interest_series"]
+    if len(iv) >= 12:
+        tr.append(b.line_chart({"Readers": iv}, lambda x, short=False: (f"{x / 1000:,.0f}k" if short and x >= 1000 else f"{x:,.0f}"),
+                               "Reader interest per month",
+                               f"readers of the English Wikipedia article '{s['article']}': global, not India-only; "
+                               "a free stand-in for search interest (Google Trends refuses automated access)",
+                               xlabel=lambda p: p[:4] if p.endswith("-01") else ""))
     years = (data.topic_files.get(t) or {}).get("years", {})
     yrs = sorted((y, c) for y, c in years.items() if 2010 <= int(y) <= NOW.year)
     if len(yrs) >= 3:
@@ -537,7 +627,10 @@ def theories_page(b, data, L: Links, updated) -> str:
 
 
 def write_all(b, data, out, updated) -> dict:
+    from .. import momentum
     L = Links(data)
+    L.mom = momentum.compute(data, L)
+    data.mom = L.mom
     (out / "product").mkdir(exist_ok=True)
     for t in data.products:
         (out / f"product/{t}.html").write_text(topic_page(b, data, L, t, updated), encoding="utf-8")

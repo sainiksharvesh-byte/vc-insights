@@ -95,6 +95,51 @@ class News(unittest.TestCase):
         self.assertEqual([n["name"] for n in got], ["H.I.M"])
 
 
+class Summaries(unittest.TestCase):
+    FACTS = [{"n": 1, "text": "Companies named most often in business headlines in the last 12 months: Marico (8), Head & Shoulders (1)."},
+             {"n": 2, "text": "Funding headline, Nov 2026: \"Puresta raises $3.5M, launches AI skincare platform EVERQ in India\" (Dealroom)."},
+             {"n": 3, "text": "Readers of the English Wikipedia article 'Shampoo': 70,123 in the last 12 months, -4% vs the 12 months "
+                              "before; the median product changed -9%, so Shampoo did 5 points better than a typical product."}]
+
+    def check(self, text, facts):
+        from pipeline.extract.summaries import verify
+        return verify([{"text": text, "facts": facts}], self.FACTS, "Shampoo shampoo Beauty and personal care")
+
+    def test_good_sentence_kept(self):
+        self.assertTrue(self.check("Marico is the most active company, named in 8 business headlines.", [1]))
+        self.assertTrue(self.check("Reader interest held up 5 points better than a typical product.", [3]))
+
+    def test_invented_number_dropped(self):
+        self.assertFalse(self.check("Marico is named in 9 business headlines.", [1]))
+        self.assertFalse(self.check("Marico is named in 81 headlines.", [1]))        # "8" must not cover "81"
+
+    def test_invented_name_dropped(self):
+        self.assertFalse(self.check("Marico and Dabur lead the category.", [1]))
+
+    def test_name_must_be_in_cited_fact(self):
+        self.assertFalse(self.check("Puresta raised $3.5M.", [1]))          # true, but cites the wrong fact
+        self.assertTrue(self.check("Puresta raised $3.5M in November.", [2]))
+
+    def test_hype_and_uncited_dropped(self):
+        self.assertFalse(self.check("Shampoo demand is booming.", [3]))
+        self.assertFalse(self.check("Marico leads.", []))
+
+
+class Momentum(unittest.TestCase):
+    def test_interest_change(self):
+        from pipeline.momentum import _months_back, interest_change
+        m = _months_back(24)
+        months = {x: 200 for x in m[:12]} | {x: 100 for x in m[12:]}
+        self.assertAlmostEqual(interest_change(months), 100.0)
+        self.assertIsNone(interest_change({x: 10 for x in m}))          # too few readers
+
+    def test_research_change(self):
+        from pipeline.momentum import NOW, research_change
+        y = NOW.year - 1
+        years = {str(k): 10 for k in (y, y - 1, y - 2)} | {str(k): 5 for k in (y - 3, y - 4, y - 5)}
+        self.assertAlmostEqual(research_change(years), 100.0)
+
+
 class FileMerge(unittest.TestCase):
     def test_union_by_id_and_topics(self):
         d = Path(tempfile.mkdtemp())
