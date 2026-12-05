@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:34:27+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Plant milk': 45,464 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Plant-based milk and dairy alternatives did 2 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "2 research papers on Indian consumers of Plant-based milk and dairy alternatives are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); quality and performance (1 papers); convenience and availability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plant-based milk and dairy alternatives."
+  }
+ ],
+ "facts_hash": "1b15bea9c85b",
+ "id": "plant_milk",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plant-based milk and dairy alternatives."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Plant milk' were 45,464 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Plant-based milk and dairy alternatives did 2 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (1 papers), quality and performance (1 papers), and convenience and availability (1 papers)."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "2 research papers on Indian consumers of Plant-based milk and dairy alternatives are in the database; 2 were published since 2024."
+  }
+ ]
+}

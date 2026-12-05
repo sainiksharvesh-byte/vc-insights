@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-05T15:58:11+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Winter clothing': 12,199 in the last 12 months, -27% vs the 12 months before; the median product changed -27%, so Winterwear did 0 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: SMK Helmets (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ0FOVmF3dVYzUHdfMHRjT0ZCTVhjSzJIOEhJcTlOcnVQdU9lNFo0bkwwVlo4RWNtcjE4UVFKaW1KQ1Rrb2hxVFNEb3VGMDM1S1BESkowQTRHTnZOTks5QUxKazNubHVvRlVOd05HNDh1QmZ4Ump5N3A4eDNGS0xfV21ZQ3VfR0o2ZlM4YlV0WXBTWWg1TDBLNExhSS1iOXAteGVLNHBSMnNwOGVKS0FpQnpEcUF4Z1BqZ0JkQTdhVTBLWXVuelE5YtIBzwFBVV95cUxNNkFPekZBRDR6eXN0VG9Ta3QyUDdoYU81dEJseGtMRHZybmdMbkdvNjlpRlFieDM2U3NxRFdRbnRyNnlXMDZod2Y0OWlWSVFRTHlXc0wwYy13U0ZWMHlSdW1fRUFxRDZfblN6T2hDT21lXzgwT01tdHpmR0xsSkhtYmlBYVlUbldCcThaU1VDYmVpX1h5OW1EbHpKa0lyb1U2YzVQNHBudXlOdmZPdlZIbk9hZ0VqVEExWXdveDZrSVh3UmhYV1hJRF9rVEVTVXc?oc=5",
+   "n": 3,
+   "text": "M&A headline, Nov 2026: \"From Leather Trenches To Fur-Lined Jackets: 5 Winter Trends 2026 To Buy This Year\" (Herzindagi)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYjFqXzFkblBjSkp2YzNyaXZjOHZyWDNxLVRXbUJseVlNallYbGM5UjZmQk9YNlNMRWthNG5IbXhlcDgxNTBfWkM5cVlJMDZLQnNYb0t1Q1dDUTRmR3dUNFcyQVhTVFU3dFIydEQtaGZoUGFzeThWbFZsWWpQaUJCUWc4QkdZMjA0ZWxRYW1GT0hmT2pPZGhvR25aM1VEeFZrU2kyUm1ubFVPRGRoQ0RRWjNSZ2dUbDIxS2hyR3JjWUTSAccBQVVfeXFMTXluSTRXeWtiZHpHOTY5OC15eTVyS05LQUpUX1ZaaUtkS0JESEJaMXk4NzVQZnJ0YlJkUnRPU2I0d0dBZDVIVGd2d1huSG9CVWthRFhISkxMQXJ5S1FYb3pZYUM4SmFoMENtM1ZJSHBWZ1cyS2FMX1VNY0tCYnBFZDIzTTY5a2Z1ZWwtVWl6U3oyQl9DVHc3MXdkZm9fMUpWQU02dFJGT2pYRTNGSEdJcU8wTHVjSUNXdkVmeFBkVnBWem1hSW5tMA?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Mar 2026: \"Relief for Myntra: Why CESTAT quashed Rs 3.47 crore customs penalty over imported jackets\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmVsTXpuYTNnQU9uTFRJQ1k4bWhHSndFNVgyTUJ2VlhnY2MxWk1seW90LUh2cHotS19RS3BDVHhLMkpha191dnA5R0dzaElOOC00bU16OXRaZG91TzlUSXFBc2ZDajhveHN5OG1zbmJ3dGNMM3V4NlA4YnNVdk9UM2VFQ19wSmswb1hoYnJaS3RWdWo4VWx6S2ptN1czMjla0gGuAUFVX3lxTE5fUGRwRGdTYVZEdV9VYnRjVzdXX0Iyd0FqeHFjME10NmhKQnF5aFh3eWZzLTlOVWxXOGVJWWVwbjZUSGRFam01ZS1XQjcyOEd6cURWaHhqaG1McFRPLTBMaF9GOS05ekJDRm5lVmtoa3lxS2Z3V0tFRmV2Mmc5ZkJaOFRQdktWdmlmcDg2V3RYa1N4eFhNMDMtUExWcUZRNXhoY1lTcFFpRWR4d1ZtUQ?oc=5",
+   "n": 5,
+   "text": "Regulation headline, May 2022: \"4 Contemporary Indian Labels Redefining Artisanal Jackets\" (Homegrown)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Winterwear."
+  }
+ ],
+ "facts_hash": "8cc8ec362760",
+ "id": "winterwear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Winter clothing' was 12,199 in the last 12 months, representing -27% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Winterwear did 0 points better than a typical product."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Winterwear."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A regulation headline from Mar 2026 notes 'Relief for Myntra: Why CESTAT quashed Rs 3.47 crore customs penalty over imported jackets'."
+  }
+ ]
+}

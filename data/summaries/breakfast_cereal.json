@@ -1,0 +1,82 @@
+{
+ "at": "2026-12-05T15:14:12+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Breakfast cereal': 101,408 in the last 12 months, -23% vs the 12 months before; the median product changed -27%, so Breakfast cereals, oats and muesli did 4 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Breakfast cereals, oats and muesli are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); brand image, trust and loyalty (2 papers); price and affordability (1 papers); packaging and labelling (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Alpino (3), Parle G (1), Doctor's Choice (1), Goat Life (1), pitcher (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Goat Life (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeEZFNFBVZWRqVm1FZmlaTFp6TFBiQ1ZjVnNpd2Z1cV9ZOUlSYVJPVmJ4SlJhcThQamg1VDh6TF95dHFhUEJKdlVmZXpWLS1pdUVtNk9fWHpnS09hVlRBTEdyVjd6Q19WdU9SWVVER3hHWkZSdGJwbFBoeEdSekhreXEyVVlpenlUbE5fSFdMc21TZmhFcWhXZ1NKQjRQOUxuOWlIVHNEYlNfUmFBNExYdXVaeVZ2dw?oc=5",
+   "n": 6,
+   "text": "Funding headline, Jan 2026: \"{Funding Alert} High-Protein Oats Brand Goat Life Raises Rs 2 Cr on Shark Tank India\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1JuTXFXTldJb0VfQ1JDNUF2a1RkaUJvcHFoMEhKZzlTWXpxZnJrejJhZnRpRVluaFJmeFRhOTZOQ0RiaGhrcmlDcXBXV01GaEVLVHFTN3F4VzNBU2h0b0xTSmJET2x4U0FTQzdtUGlrQUtpRXliRDY5SG1BOWlQRUJwOGE1TzBqTGVfbEUtaC1FeFpkbXdVckRFRlVpSVNFNjF6Vi15OFk1UWJxa3kzV1hGU21XNmxOWHRxOFEtZDZreXVHWEtyYjE4VHEwUVgtdHVDSk14OVVjWk1uWmEw0gHkAUFVX3lxTE5ud3Bza2dLUUpzc2tFV285SzVmZ05VN1RZbm91Xzcza2lZVzh1OFpqWnNFLURVbFAwUG5ydXZyUVFWLUNDeVVha2ZIWEkycG1aSVpDTmJrSDUyZnFGRHNaX2VpbTFKWlZwd1ZteVJEWGtjVFdJNXFlRTBWb1VVal9Fa3g3bzdIMUs5bUg0bG42bzgtNFZlbWpMYW1JcmNqN2hzOUdKTl9RbmN5Y2s0QzRKUVk5bzlibFYwSDljS294WVl3MlJLejk5V3Y5YlU1M1lGWEtrUDFwbFZiNjh6UG5wVlIzUw?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Saffola Masala Oats launches micro-drama series ‘Kuch Light Sa’\" (ET BrandEquity)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Breakfast cereals, oats and muesli."
+  }
+ ],
+ "facts_hash": "ea685d10c4fb",
+ "id": "breakfast_cereal",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months, the database holds 1 funding, M&A or IPO headline and 1 new brand named for Breakfast cereals, oats and muesli."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "The only new brand called in news is Goat Life (Jan 2026), which raised Rs 2 Cr on Shark Tank India in Jan 2026."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "Saffola Masala Oats launched a micro-drama series 'Kuch Light Sa' in Dec 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research papers name quality and performance (2 papers), brand image, trust and loyalty (2 papers), price and affordability (1 papers), and packaging and labelling (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines are Alpino (3), Parle G (1), Doctor's Choice (1), Goat Life (1), and pitcher (1)."
+  }
+ ]
+}

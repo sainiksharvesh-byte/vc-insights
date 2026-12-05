@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:39:39+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Mouthwash': 38,794 in the last 12 months, -47% vs the 12 months before; the median product changed -27%, so Mouthwash did 20 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Dyson (1), CameraJet Toothbrush (1), Salt Oral Care (1), Laneige (1), Sterling (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: CameraJet Toothbrush (Sep 2026)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Mouthwash."
+  }
+ ],
+ "facts_hash": "ff96e1c498fa",
+ "id": "mouthwash",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, the database holds zero funding, M&A, or IPO headlines and one new brand named for Mouthwash."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The only new brand news calls out is CameraJet Toothbrush in September 2026."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines include Dyson, CameraJet Toothbrush, Salt Oral Care, Laneige, and Sterling."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Mouthwash' was 38,794 in the last 12 months, which is -47% versus the previous 12 months."
+  }
+ ]
+}

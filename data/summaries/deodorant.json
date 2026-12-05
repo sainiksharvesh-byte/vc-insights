@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:15:02+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Deodorant': 74,275 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Deodorant and body spray did 2 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Ananta Capital (1), Phitku (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOVYzZWE5U3QzZGh5clNYRmlDdV84U2ViN2hzOGlweHRpbk1YV1ZfdHN3Q3htOHNxbk1YNEJseDJNbkZLQlVYaTlXeDBVc3BtTDNNTkI0TXA1MWxnaEdBQzZWWFh4WTJEcjlmSGFkbVA2Z19YcjJSRVZOVGlLYzNnZlpyajhGQzZSVlJWRnF1UXdpY0wwNVZqMnJsQ3JVaEhpUzRZU1BaWmNrSDl2WkJ4T2U3Mk5pcTM3azhteW9nT3U2b3czaS1hQkgzQnpjQnNWdlE3WXNSV2lJZ9IB3wFBVV95cUxOOE8zOC0yOHVUMkIydVVWLUxIX0xNdkFrb085OHZGcXllT3BfTW1HUUJwc0twMExlQV9wNXVEWjd4ellMeFFkZC1yN0wxQnlwTXpzVl9MaG1Ka2xCa3BLOVI2Zk1sTEZBM1RlNXVFQUFsdWYyTFIzWnp3c05BTm9VQ244ajJROW8zS244dW5peW1lakRNcUI1ck11aWtPb3g4cDE3c2dfS0hFSUx1Z3JOTzNYalpBQTJGSDVGQlZGVDk2bjM4djNpdnlJVGVvT002N1g1dmlHakYyLXFCa0hN?oc=5",
+   "n": 3,
+   "text": "M&A headline, Jul 2026: \"PE firm Ananta Capital buys majority stake in D2C deodorant brand Phitku\" (The Economic Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Deodorant and body spray."
+  }
+ ],
+ "facts_hash": "9b56e3aa82a5",
+ "id": "deodorant",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "PE firm Ananta Capital bought a majority stake in D2C deodorant brand Phitku in July 2026."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Ananta Capital and Phitku."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Deodorant and body spray."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Deodorant' were 74,275 in the last 12 months, which is -29% vs the 12 months before."
+  }
+ ]
+}

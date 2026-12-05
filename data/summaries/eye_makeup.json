@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-05T15:25:03+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Eye liner': 21,284 in the last 12 months, -21% vs the 12 months before; the median product changed -27%, so Kajal, eyeliner and eye makeup did 6 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Eight-Hour Shift (1), Forever52 (1), JioHotstar (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZ3VSY2FWVUkzamg3MjUzX2l2dHFDSmltdEQwS3h1ZnhZRWFNalEyTEZSOUxDV0prZUI5SGx0T0FIN3FJRXJPMHBRcFJvRnlMMDQteHlydkhlV21fMk9CSkJEa2RsYUhkR2hiejZzdEpRNGpRUmw5UmRLX0ZraEpFWEFtblNZVWw1bHQ3V2JhR0pRNFlKVGx1VXlBdFFYWHlNRjEwbjhSS3VEYUgxV2NEMDVhd0NpejltVXZlOVV1T1dWSVhDalNublp2TEhOb0FxLTdmRWF6MmdiMGttTkpZbXRxNkJJRUt0SFhVdlliTzdyS283NTRjZmxBODZzcFl6bHc?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Dec 2026: \"| 3 delivery partners, new RFID rules: Who bears Kohl's expansion costs?\" (Fibre2Fashion)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kajal, eyeliner and eye makeup."
+  }
+ ],
+ "facts_hash": "00cf4f3522be",
+ "id": "eye_makeup",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on eye liner declined by 21% in the last 12 months, yet Kajal, eyeliner and eye makeup performed 6 points better than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kajal, eyeliner and eye makeup in the last 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Eight-Hour Shift (1), Forever52 (1), and JioHotstar (1)."
+  }
+ ]
+}

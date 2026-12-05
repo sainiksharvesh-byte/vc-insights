@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:39:15+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Menstrual pad': 54,173 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Sanitary pads and period care did 3 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "2 research papers on Indian consumers of Sanitary pads and period care are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); social media and influencers (1 papers); family, friends and social influence (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sanitary pads and period care."
+  }
+ ],
+ "facts_hash": "3e5dd3a4ea0b",
+ "id": "sanitary_pads",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Menstrual pad' was 54,173 in the last 12 months, which is -24% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Sanitary pads and period care did 3 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are health and safety (2 papers), social media and influencers (1 papers), family, friends and social influence (1 papers), and sustainability and ethics (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sanitary pads and period care."
+  }
+ ]
+}

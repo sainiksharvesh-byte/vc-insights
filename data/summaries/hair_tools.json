@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-05T15:32:52+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Croma (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUWNqYUlVcmw5cFg1OVc5eVZ3U3l4VFdDSVgyUlhCaUlNUW94Q09NRWJlcVBCZlFkcVhZem1iY3JEbUVHbldlZXNGeG9TN0huOVMxVEZvdU9NM0c3NlNmUnBTM21RWFFxeXNleEZiVzdIYjRNYjR3TDNCTXRkUEhpaGNrT0lYWFdoTGwyd2FBcm43MS1MTGZMSU8tajF2N2RHdDRfaEh2cjlkQ3JaeHQtV1A2UC1wYTJQTkc0RlpQVEwxbWQ0cHZ2eS1IbmxTY1N2MGxn0gHYAUFVX3lxTE5NS1VKeWpITXFpTGJuOWp4SnpJRXBuOW9yYkZaTXRwZ2RMQnN1S1RHN0E1OFpoX1ZHY056T0U2UEE5WlIxT1VOSWhzRFJIVTV5ME8wWDZwYUxBSmJhamVGeFR0eWl2Wlp0Vk9mRU15WUZDcXVtTXlPRkVKWkZSMnUyZVNVdE5YMHZ1NUpMd2dYLXl5VmNpbGpFVGZDbWJGY01CRGlobzNWUVdjbUU4QjRJeXEzS1o0YkdoS3dyd2g1clExaDFyRnBvcFl2UmZXNnZTNkFKZlB3UQ?oc=5",
+   "n": 2,
+   "text": "Funding headline, Sep 2026: \"EDT raises $2.4 million in Pre-Series A, enters beauty-tech with SUKI hair dryer\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1VqUm5vTXhlYnR2VVJ2X1BTc01PQ0pVNkRxRXZicXpQYm1QOTJOMjg3UzNQSjh0YUFrd3Boa0hSRW5kbGF4b1NRQVZhd21uN0VNU2x6Z1Y4d2J0d0ZyRFE0V1p1ZVZRLWgtUUlNa1BxOGFEZmZRbmFCejhUbWZVbnVPc0p3SkxKUWVNemRBX2NPQW9WUHdERWJsTTVkS2Z6Q25LanQ0dVNtSE4wVWxMWmNTNlhub0k?oc=5",
+   "n": 3,
+   "text": "Launch headline, Dec 2026: \"Dyson has launched the Airwrap Co-anda 2x in India at ₹58,600, its most premium hair styler yet. The launch comes as the company records its slowest growth in 5 years. Dyson crossed ₹1,000 crore in India sales for the first time in FY26, according to its RoC\" (LinkedIn)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSWJac1poYkxpbEpvUllIZ2NHM09MVjhTczZKM3pEV2I1SkRCakJPZnBZelB0a3NkTVhVU2xnU05nSDJqZTVNUEh5cVlqTFd5ME45MXpiWlpSUWU3bTFubjF6OFBLVURYcGMxMi1MUWhldVNjelNPcUt2V0FwZlBFejUzYkphUHJRVEJOall6RFpnUW5LNDFHazFRVHpibFlWbWxDZlBUWjJvcXBRWWx5TzEwYUxhUjBXdzVlYkhLVk1yZ0MtZWJPbzhLVlRGUUt3bzlxbXVnM3h1cGJUTDFMVm1YZWEtVnZuSlhN0gHwAUFVX3lxTE9oZjRNLUtmOWoxZlhXZkVIeW40Y3NEbWNYOGdOSWZUM0RQTjA4ZmJLUVJEcmVncmVXUEtvdDYxWnZ6NzJRcDg2ZDNOYlZoUzZKM2xZRmhhR0NlVE4zeU1zVm5jN2xsRTc4d3ZWakRJUWxXN2pLYjFTLUROSk5SeURrTVFmRVpGZ3lwdnFmVXpLY2NpWFh3MG9HNnFQWWxiejB1RjVwczhlaWtuZXp1dUF1dXZXZHJ3VVdtZTc4YUJ5RTFkaU13YnE0MWZUMUQ5UGlMRjZiRVlkdU1mNGpCM085dmhZZFpmb3NsUUlUU1dnWA?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Mar 2026: \"CDSCO Cancels Import Registration of Beauty Garage Hair Straightener Over High Formaldehyde Content\" (Medical Dialogues)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Hair dryers, straighteners and stylers."
+  }
+ ],
+ "facts_hash": "b614a9728d4f",
+ "id": "hair_tools",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "EDT raised $2.4 million in Pre-Series A to enter beauty-tech with the SUKI hair dryer."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Dyson launched the Airwrap Co-anda 2x in India at ₹58,600 while recording its slowest growth in 5 years."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Croma is the company named most often in business headlines regarding this category."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The CDSCO cancelled import registration for a Beauty Garage Hair Straightener due to high formaldehyde content."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months, the database holds 1 funding headline and 0 new brands named for hair dryers, straighteners and stylers."
+  }
+ ]
+}

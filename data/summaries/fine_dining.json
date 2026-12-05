@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:22:40+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "6 research papers on Indian consumers of Fine dining are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); income, age and demographics (1 papers); sustainability and ethics (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fine dining."
+  }
+ ],
+ "facts_hash": "9d6d0fe0c0e3",
+ "id": "fine_dining",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Six research papers on Indian consumers of Fine dining are in the database; 2 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying include quality and performance (2 papers); income, age and demographics (1 papers); sustainability and ethics (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fine dining."
+  }
+ ]
+}

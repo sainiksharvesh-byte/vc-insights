@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:19:10+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Online pharmacy': 7,987 in the last 12 months, -36% vs the 12 months before; the median product changed -27%, so E-pharmacy did 9 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "13 research papers on Indian consumers of E-pharmacy are in the database; 10 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (9 papers); price and affordability (8 papers); health and safety (6 papers); quality and performance (5 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for E-pharmacy."
+  }
+ ],
+ "facts_hash": "e914d1acaa03",
+ "id": "e_pharmacy",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Online pharmacy' was 7,987 in the last 12 months, -36% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so E-pharmacy did 9 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are convenience and availability (9 papers), price and affordability (8 papers), health and safety (6 papers), and quality and performance (5 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for E-pharmacy."
+  }
+ ]
+}

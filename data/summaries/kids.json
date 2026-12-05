@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:27:24+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "13 research papers on Indian consumers of Kids' products are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (4 papers); family, friends and social influence (3 papers); quality and performance (3 papers); habit and familiarity (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kids' products."
+  }
+ ],
+ "facts_hash": "f2579558cf9c",
+ "id": "kids",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 13 research papers on Indian consumers of Kids' products, with 4 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings most often name brand image, trust and loyalty as drivers of buying, followed by family, friends and social influence, quality and performance, and habit and familiarity."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kids' products."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:16:02+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Box office': 127,485 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Cinema and live events did 4 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "6 research papers on Indian consumers of Cinema and live events are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); taste, smell and sensory appeal (1 papers); quality and performance (1 papers); perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cinema and live events."
+  }
+ ],
+ "facts_hash": "223464cce1a7",
+ "id": "cinema",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Box office' was 127,485 in the last 12 months, representing a -24% change versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "This category performed 4 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies convenience and availability (1 papers), taste, smell and sensory appeal (1 papers), quality and performance (1 papers), and perceived risk, privacy and security (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database holds 6 research papers on Indian consumers of Cinema and live events, with 3 published since 2024."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cinema and live events."
+  }
+ ]
+}

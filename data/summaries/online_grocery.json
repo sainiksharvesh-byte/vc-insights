@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:32:42+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Online grocer': 8,005 in the last 12 months, -21% vs the 12 months before; the median product changed -27%, so Online grocery did 6 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "28 research papers on Indian consumers of Online grocery are in the database; 17 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (12 papers); quality and performance (8 papers); brand image, trust and loyalty (8 papers); usefulness and ease (technology) (7 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online grocery."
+  }
+ ],
+ "facts_hash": "ea9c026cd91a",
+ "id": "online_grocery",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Online grocer' was 8,005 in the last 12 months, representing -21% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Online grocery did 6 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "28 research papers on Indian consumers of Online grocery are in the database, with 17 published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include convenience and availability (12 papers), quality and performance (8 papers), brand image, trust and loyalty (8 papers), and usefulness and ease (technology) (7 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online grocery."
+  }
+ ]
+}

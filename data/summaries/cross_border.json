@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:17:00+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Remittance': 96,308 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Cross-border payments and remittances did 5 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "6 research papers on Indian consumers of Cross-border payments and remittances are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (3 papers); income, age and demographics (2 papers); usefulness and ease (technology) (1 papers); quality and performance (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cross-border payments and remittances."
+  }
+ ],
+ "facts_hash": "830d8f06730f",
+ "id": "cross_border",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Remittance' was 96,308 in the last 12 months, -32% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Cross-border payments and remittances did 5 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are convenience and availability (3 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cross-border payments and remittances."
+  }
+ ]
+}

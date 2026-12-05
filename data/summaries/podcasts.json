@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:26:16+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "3 research papers on Indian consumers of Podcasts and audio are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); quality and performance (2 papers); social media and influencers (1 papers); appearance, self-image and status (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Podcasts and audio."
+  }
+ ],
+ "facts_hash": "fdb0f189a2d3",
+ "id": "podcasts",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Three research papers on Indian consumers of Podcasts and audio are in the database; 2 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (2 papers); quality and performance (2 papers); social media and influencers (1 papers); appearance, self-image and status (1 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Podcasts and audio."
+  }
+ ]
+}

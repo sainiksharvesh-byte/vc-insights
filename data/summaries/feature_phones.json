@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-05T15:20:58+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Feature phone': 64,654 in the last 12 months, -19% vs the 12 months before; the median product changed -27%, so Feature phones did 9 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Feature phones are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Feature phones."
+  }
+ ],
+ "facts_hash": "9b01bdd0f400",
+ "id": "feature_phones",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Feature phone' was 64,654 in the last 12 months, -19% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Feature phones did 9 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Feature phones."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "1 research papers on Indian consumers of Feature phones are in the database; 1 were published since 2024."
+  }
+ ]
+}

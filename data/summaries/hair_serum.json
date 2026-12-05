@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-05T15:23:05+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Hair conditioner': 36,147 in the last 12 months, -27% vs the 12 months before; the median product changed -27%, so Hair serum and styling did 0 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Bombae Hairplay Pro (1), Philips India (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Bombae Hairplay Pro (May 2026)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Hair serum and styling."
+  }
+ ],
+ "facts_hash": "48f7efb9196f",
+ "id": "hair_serum",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2,
+    3
+   ],
+   "text": "Bombae Hairplay Pro is the only company named in business headlines and was called a new brand in May 2026."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Hair serum and styling in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Hair conditioner' was 36,147 in the last 12 months, which is -27% vs the 12 months before."
+  }
+ ]
+}

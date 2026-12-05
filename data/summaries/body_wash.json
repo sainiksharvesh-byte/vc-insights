@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-05T15:12:11+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Shower gel': 18,947 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Body wash and shower gel did 10 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Yuthika (1), sandalwood ka remix (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body wash and shower gel."
+  }
+ ],
+ "facts_hash": "8f736386a27b",
+ "id": "body_wash",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Shower gel' was 18,947 in the last 12 months, representing a -37% decline versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Body wash and shower gel did 10 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Yuthika (1) and sandalwood ka remix (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body wash and shower gel."
+  }
+ ]
+}

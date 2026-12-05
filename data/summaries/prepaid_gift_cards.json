@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:45:53+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "2 research papers on Indian consumers of Prepaid and gift cards are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); appearance, self-image and status (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Prepaid and gift cards."
+  }
+ ],
+ "facts_hash": "b56df2fb5d3d",
+ "id": "prepaid_gift_cards",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Two research papers on Indian consumers of Prepaid and gift cards are in the database; 0 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (1 papers) and appearance, self-image and status (1 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Prepaid and gift cards."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:30:56+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Mayonnaise and dips are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mayonnaise and dips."
+  }
+ ],
+ "facts_hash": "195b46f89627",
+ "id": "mayonnaise",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that brand image, trust and loyalty are the most often cited drivers of buying for Mayonnaise and dips in India."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database holds 1 research paper on Indian consumers of Mayonnaise and dips, with 0 papers published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months, there are 0 funding, M&A or IPO headlines and 0 new brands named for Mayonnaise and dips."
+  }
+ ]
+}

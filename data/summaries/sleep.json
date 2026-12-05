@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:28:50+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Sleep': 289,072 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Sleep products and sleep tech did 10 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Sleep products and sleep tech are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); health and safety (2 papers); quality and performance (1 papers); social media and influencers (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sleep products and sleep tech."
+  }
+ ],
+ "facts_hash": "fb004837e76f",
+ "id": "sleep",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Sleep' was 289,072 in the last 12 months, showing a -17% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "While the median product changed -27%, Sleep products and sleep tech did 10 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name income, age and demographics (2 papers) and health and safety (2 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sleep products and sleep tech."
+  }
+ ]
+}

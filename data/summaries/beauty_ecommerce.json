@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:15:04+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Beauty e-commerce are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); quality and performance (1 papers); advertising and promotion (1 papers); innovation and new features (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Beauty e-commerce."
+  }
+ ],
+ "facts_hash": "4dfb3e343d69",
+ "id": "beauty_ecommerce",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that price and affordability, quality and performance, advertising and promotion, and innovation and new features are the most often cited drivers of buying in Indian beauty e-commerce."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months, there have been 0 funding, M&A or IPO headlines and 0 new brands named for Beauty e-commerce."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database holds only 1 research paper on Indian consumers of Beauty e-commerce, with 1 published since 2024."
+  }
+ ]
+}

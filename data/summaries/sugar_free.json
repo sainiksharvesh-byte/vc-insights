@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-05T15:53:10+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Sugar substitute': 98,083 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Sugar-free and diabetic food did 5 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Sugar-free and diabetic food are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Varun Beverages (3), ITC (3), Ultra Mintz (2), Coca-Cola (1), Gold Spot (1), Liquid I.V. (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcG1ZVUF1Qmg3WExGTGJ6cG92djk1M1FSZThldHROYnVKOER3cHBhWTl5NVk1UHRaZFRuSEhCemFKQTg1RFFKaFZmQ3dLdDFqOXRQUURnY25zVDNraU9CYkhwLXR4TjFWTHNCTFRRMzRjUkdLUUczTnAyWjlUci1zdFhINzNiYlNadVlOYkNqZWhHUC1meHI1ZzdpSnpYc0xUeERKbUo3ZUZqSVhzZ05LLVdYU0cyejd3M2RhVDNCRWVqQk1rQnJNdmFVSGRLR3ZFNEp0ZVlmeHNRZDdSZkdOUEppODNkUkx0Njlz0gHwAUFVX3lxTE0tdmRGNEZURDRLREYtSFd1NjBrMV9QT3NXYzJBN1dCU0ItQmE3LVBaZm9fQzZlRnpxYjBYTk84Qk9WZVdhRU56TzNydG53aVlUaDJDTFItakhCREp5UG1acFhpLTI4eE9yRjBmY2lvTFV0enQwRWNqanoxeEVwVkJVdzJjSUd6NGpZSWc4NXZ6UFphVzl5d0FZTmFTbEdaazg2cmtwa2owS29TWHgwQzdmdWlYay16THZOVWxoZmJoNW9MVXkyWk1iSDVpMDBSY2dkTGFDVWFJOFJ3X29QS3lRdGlHbDd6YU5yUzZjVFJuXw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Nov 2026: \"Coca-Cola plans Gold Spot comeback after 26 years, may launch low-sugar variant: Report | India News\" (Hindustan Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHM5UHBDeGVXZVhUV09WelZkeU5FTjgtdklacjk1dkpnaXgxOVpwSlhINHZMdGlwb3gtZjVwMmFtMThxbk01VWZZeHBVSTFVU1FtWkQ4WktWREUwalc1NHBaMUx3dEJaNVpzNGVndzBpeFpMREpJQzlsNVlIMEdINDFsbDA5MzZraUxPdnYwLTRxUjhMZnZaOGh1V3BDY1FNN2xkcWlB?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Aug 2026: \"Is Amul Flouting FSSAI Rules On The Pretext Of Sugar Free Icecream?\" (Inventiva)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sugar-free and diabetic food."
+  }
+ ],
+ "facts_hash": "806ec7c80094",
+ "id": "sugar_free",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sugar-free and diabetic food."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Companies named most often in business headlines are Varun Beverages (3), ITC (3), Ultra Mintz (2), Coca-Cola (1), Gold Spot (1), and Liquid I.V. (1)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A launch headline from Nov 2026 reports that Coca-Cola plans a Gold Spot comeback after 26 years and may launch a low-sugar variant."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A regulation headline from Aug 2026 questions if Amul is flouting FSSAI rules on the pretext of Sugar Free Icecream."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership for the English Wikipedia article 'Sugar substitute' was 98,083 in the last 12 months, which is -33% vs the 12 months before."
+  }
+ ]
+}

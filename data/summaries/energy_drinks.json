@@ -1,0 +1,82 @@
+{
+ "at": "2026-12-05T15:27:27+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Energy drink': 141,963 in the last 12 months, -20% vs the 12 months before; the median product changed -27%, so Energy and sports drinks did 8 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Energy and sports drinks are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); price and affordability (1 papers); family, friends and social influence (1 papers); social media and influencers (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: PepsiCo India (2), Adrenaline Rush (2), HELL ZERO (1), Zero-Sugar Range (1), 28 BLACK (1), Blinkit (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Zero-Sugar Range (Jun 2026), Adrenaline Rush (Jun 2026), Sting Classic Kick (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFJ4bGZTZERVWDlybHYwZXZYQ2tMQmZQU1VuVUFSS3JkYU94dzNwaTV2NllWbklNSlUtR0J1OFZSZm43aF9VdFFkdEhDNHoxekhKaGZGYzNXVTVaQjB0VFpHb3VWZGFibklQUnJsR2J6ZEFHTTdfVFdyUGZGRmh3TkJFV3FaOTVZbjRoV3d4Q24zRGdyZEdyaFdZRGs1Uk9QWlRVY2o2OGx2WEw3UjB6QjI0VkNiY1VZSW5DVmhCWjgyUWpwY19ad0lKNG5rd9IB0wFBVV95cUxOdkt5SHRlcHVKUG5OQXJ2azJOZnB2WXIzdEUtdGsxTHF4VWpKNC16V3JNRGNhd1k1VFBUNUVjVFB0T2U4a2tFMXhueU44UUZBc05qS01mODc3YWo5NUtlZktjRHY2N05KSG5ucTlWbUpOYnpKV1dadFZTS1Y2NjZ0WDMwdzdpLVp1MFp4NzhuQnh1SV9rclFzdXJ2ajVpWE53Wm5fcWVPdVkzYUs2ejJUU2EwT2stTG05eHpaSFRfZHJXanJlbXVDdHh4NmU1RFd0OTlN?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Nov 2026: \"Do energy drinks really boost health? 1 in 2 consumers get them wrong, FSSAI steps in\" (India Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTnRoODVkc21SVDdBVHZoTnF1SWVvSWpjRDV3dktOakh2QVJMMGhMSy0wVjRHWXVJN19ET3huUnc2MENYbnEtTWEyN2RIdmxBdXMweEFqdVFJRFBoUC1vTDA2YVRVVEpaQUt1ejItS1FSdXZsc3BIdWxhME5MYmpHNG9rYjZLcWcyNFVIejJ0bXNILU5IV21feXE3V3JJWVJRS2QtR2xTZFJmNmlPZ1QyaWMwRWo3SlpaR3NwRFBSQzNmanZsbWwxRmN1UlZUMVlkckNadDQ0bm4zc1NwNVZzWlFlNGFEaXlPaVEzUS0td2VXN0RXNWJLbWhaQdIBgAJBVV95cUxQUGRCWFBGUzN5VTBMbG5jZWdMVzFMbzZodlRjQ0ZyMmxORFRQeWkzX29OdlNVY3J1V1hKcjhRM1B0bjJRVzdPbmUxRlFzeHpoM0xBaEs1OUZ2bkdBejA0YV9ZcGVmWFA2a3U1NERFWFljcHZvdkhBT2tSUXNYVUxtQUZwbjBlMUs5cDN3Nmt2MGVOdUdkd1Qxb3IzZ3BNaFkzTGlfMVVfYUpMamdhQmRCdkR6aWhUNHVTMW9ucHlkS2lMNWM4S0M5M201M2NWMlV3LXNRUUFLd01tLTE3YmlYZmsyLWl6Qmx5WW9mV3hkeE96ZmxHaGt1U1BjOTR3OF9x?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Nov 2026: \"Energy drink or sugar? FSSAI sends notice to Red Bull over composition of beverage\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Energy and sports drinks."
+  }
+ ],
+ "facts_hash": "af2d4a4c71bf",
+ "id": "energy_drinks",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Energy drink' was 141,963 in the last 12 months, showing a -20% change versus the previous year."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines include PepsiCo India (2), Adrenaline Rush (2), HELL ZERO (1), Zero-Sugar Range (1), 28 BLACK (1), and Blinkit (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are Zero-Sugar Range (Jun 2026), Adrenaline Rush (Jun 2026), and Sting Classic Kick (May 2026)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are health and safety (1 papers), price and affordability (1 papers), family, friends and social influence (1 papers), and social media and influencers (1 papers)."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Regulation headlines from Nov 2026 include 'Do energy drinks really boost health? 1 in 2 consumers get them wrong, FSSAI steps in' (India Today) and 'Energy drink or sugar? FSSAI sends notice to Red Bull over composition of beverage' (The Times of India)."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:35:38+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Kitchen storage and bottles are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); family, friends and social influence (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kitchen storage and bottles."
+  }
+ ],
+ "facts_hash": "0d1f3623f46f",
+ "id": "kitchen_storage",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that price and affordability, family and social influence, and sustainability are the primary drivers for buying kitchen storage and bottles in India."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "However, there have been no funding deals, M&A activities, IPOs, or new brand launches recorded for this category in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Only one research paper on Indian consumers of kitchen storage and bottles has been published since 2024."
+  }
+ ]
+}

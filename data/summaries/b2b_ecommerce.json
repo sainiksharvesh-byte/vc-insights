@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:12:50+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of B2B e-commerce for retailers are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for B2B e-commerce for retailers."
+  }
+ ],
+ "facts_hash": "d5545b2c830d",
+ "id": "b2b_ecommerce",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name quality and performance as drivers of buying, while brand image, trust and loyalty are also cited."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for B2B e-commerce for retailers."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "There are 1 research papers on Indian consumers of B2B e-commerce for retailers in the database; 0 were published since 2024."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:11:42+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Milkfood Limited (1), Ghee (1), Vantara (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 2,
+   "text": "Brands the news calls new in the last 12 months: Ghee (Aug 2026)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for A2 and farm-fresh milk."
+  }
+ ],
+ "facts_hash": "85cd00d9ba2d",
+ "id": "a2_milk",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, companies named most often in business headlines include Milkfood Limited, Ghee, and Vantara."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The news identifies Ghee as a new brand launched in Aug 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "For A2 and farm-fresh milk specifically, the database holds 0 funding, M&A or IPO headlines and 1 new brands named in the last 12 months."
+  }
+ ]
+}

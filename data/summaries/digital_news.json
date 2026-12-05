@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:18:59+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Online newspaper': 33,965 in the last 12 months, -19% vs the 12 months before; the median product changed -27%, so Digital news and subscriptions did 8 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Digital news and subscriptions are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); usefulness and ease (technology) (2 papers); habit and familiarity (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital news and subscriptions."
+  }
+ ],
+ "facts_hash": "57daaadb14f8",
+ "id": "digital_news",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on online newspapers totaled 33,965 in the last 12 months, showing a -19% change versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Digital news and subscriptions performed 8 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings most often name quality and performance, usefulness and ease (technology), and habit and familiarity as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital news and subscriptions in the last 12 months."
+  }
+ ]
+}

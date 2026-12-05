@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:28:39+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Ceiling fan': 49,436 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Fans and lighting did 2 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "16 research papers on Indian consumers of Fans and lighting are in the database; 8 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (6 papers); brand image, trust and loyalty (4 papers); price and affordability (4 papers); income, age and demographics (3 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fans and lighting."
+  }
+ ],
+ "facts_hash": "1c5802ef52ec",
+ "id": "fans",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Ceiling fan' fell to 49,436 in the last 12 months, a -30% drop versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "This decline represents 2 points worse performance than a typical product, which saw its median product change at -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies sustainability and ethics as the most often named drivers of buying, cited in 6 papers."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Other research findings name brand image, trust and loyalty (4 papers), price and affordability (4 papers), and income, age and demographics (3 papers) as drivers."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fans and lighting in the last 12 months."
+  }
+ ]
+}

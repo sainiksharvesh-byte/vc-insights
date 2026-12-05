@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:20:50+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Student loan': 28,436 in the last 12 months, +8% vs the 12 months before; the median product changed -27%, so Education loans did 35 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Education loans are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Education loans."
+  }
+ ],
+ "facts_hash": "294588af23e8",
+ "id": "education_loans",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Student loan' reached 28,436 in the last 12 months, representing an increase of +8% versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Education loans did 35 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance (1 papers) and income, age and demographics (1 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Education loans."
+  }
+ ]
+}

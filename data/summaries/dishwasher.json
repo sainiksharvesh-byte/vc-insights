@@ -1,0 +1,45 @@
+{
+ "at": "2026-12-05T15:15:27+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Dishwashers are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dishwashers."
+  }
+ ],
+ "facts_hash": "f062201d49c9",
+ "id": "dishwasher",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2
+   ],
+   "text": "Research indicates that convenience and availability are the most often cited drivers of buying dishwashers in India."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dishwashers."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Only 1 research paper on Indian consumers of Dishwashers is in the database, with 1 published since 2024."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:29:46+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'In vitro fertilisation': 281,965 in the last 12 months, -46% vs the 12 months before; the median product changed -27%, so IVF and fertility did 19 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "2 research papers on Indian consumers of IVF and fertility are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for IVF and fertility."
+  }
+ ],
+ "facts_hash": "16c9f8dea77c",
+ "id": "fertility",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia content on in vitro fertilisation fell by 46% in the last 12 months, performing 19 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for IVF and fertility in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance as drivers of buying in 1 paper, while perceived risk, privacy and security are cited in another."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Only 2 research papers on Indian consumers of IVF and fertility are in the database, with 2 published since 2024."
+  }
+ ]
+}

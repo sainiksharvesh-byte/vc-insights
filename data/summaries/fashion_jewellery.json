@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-05T15:17:00+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Costume jewelry': 31,897 in the last 12 months, +23% vs the 12 months before; the median product changed -27%, so Fashion and demi-fine jewellery did 51 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: VEIA (1), GIVA (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa2J2LXhKTUVwLWM4WUkwa3ZvVDdxTkRudWc5LTJRZjc5MXExUmdlRTQ5UmF5dUE0VTEtWDZoOWR4TmVKajlaVkJWNUxRcTNMRUlUSU4tR3JVVkE3ajEzNFROSU91cThXMUlYWWVLd0xLMXpNQlJIY0N6eWo3bVQ4Y3NKQUE0QzdZRXFpNVRxZHhsbHBDcExnWTdlalpBb0pOd19fbmhDNFM3bDFZV2NmUW1Td0xZWjVSWjcxWnZFQ3ZhdW8zbWY40gHHAUFVX3lxTFBrYnYteEpNRXAtYzhZSTBrdm9UN3FORG51ZzktMlFmNzkxcTFSZ2VFNDlSYXl1QTRVMS1YNmg5ZHhOZUpqOVpWQlY1TFFxM0xFSVRJTi1HclVWQTdqMTM0VE5JT3VxOFcxSVhZZUt3TEsxek1CUkhjQ3p5ajdtVDhjc0pBQTRDN1lFcWk1VHFkeGxscENwTGdZN2VqWkFvSk53X19uaEM0UzdsMVlXY2ZRbVN3TFlaNVJaNzFadkVDdmF1bzNtZjg?oc=5",
+   "n": 3,
+   "text": "Launch headline, Dec 2026: \"VEIA Prepares for June 2027 Launch with a Focus on Silver and Demi-Fine Jewellery\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZTV6aU9WMDR0a1phWWxGWmJJOE9QLTRQWTVSd0lZc2tLeVlwM2Z0RWlhTFpTVFRIQk1xS1dOcXlIUUdSeW9kQmVzdWlGbVdKQU9pOHhjaE8zeVhOOXpaTG5kbnlTRnd4Wlc2Z0ZkTWZsanl0TTBpcFNfMGtXWE0wZGpDaTJBaGJ3R3lqNmt0b2Jja1dGVVV0Z0d4ZUJXTFZRS3V6WmFRa2gwazNYSlZScDg3MnVzdHNhUThCYWFPX2hJdVU?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Jul 2026: \"75 Stores, One New Category: How Palmonas Is Scaling an Omnichannel Demi-Fine Jewellery Business\" (India Retailing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYXdUdHh4eXVhMHkwRTVlVDVvWkVUTXBoaDczdGo4ODBWb0xLQmhoLXdhdDIyMHN0ajN3Y29LQ1VjTUx0YVdKNFBXWS03OEkxVFpnRXNzNmQtOFZKUEhmOXlBY3JjYzdSUmJ6ZllibUUtTGR2bWNUWGhQa195cGYyc0lrS3FleVpKSHp3ckUwWDI0Vkd0TUE?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Aug 2025: \"Palmonas Bags INR 55 Cr To Scale Its Demi-Fine Jewellery Line\" (Inc42)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fashion and demi-fine jewellery."
+  }
+ ],
+ "facts_hash": "0eb0d54f1537",
+ "id": "fashion_jewellery",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "VEIA and GIVA are the companies most often named in business headlines regarding this category."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Palmonas is scaling its omnichannel demi-fine jewellery business with a new category launch across 75 stores and secured INR 55 Cr to expand its line."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "VEIA announced preparations for a June 2027 launch focused on silver and demi-fine jewellery."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Wikipedia readership for costume jewelry increased by 23% in the last 12 months, outperforming the median product change by 51 points."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for fashion and demi-fine jewellery in the last 12 months."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "at": "2026-12-05T15:33:56+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Rum': 281,485 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Rum did 3 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Old Monk (2), Third Eye Distillery (2), Radico Khaitan (2), Mohan Meakin (1), Angostura (1), Aspri Spirits (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Lost & Found (Mar 2026), single malts (Dec 2025), vodkas (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZktPU0dRSHJQX19zY3hPanNpcVE2TE5iQVpMbkJKTUYxVG5tMFpSbXJxSTRmUUpZV2FLWlFBQ2VTa0pSVWFHQjZOWGNPVWRCaDJybFBTMXYwaGJBWlB1WWtBc29jZTRMbThZSHh1VmtlVFBZcVowTXEtUjRTTFhTbkI1LWZtbUVwWGJuY2lVd19fYjV5OXJyTGl4ZW9QdndLdzdEOW5QbzBIX1NZY0d4OG1GNTBhQzZWZndaTHdDY3FYb1pPVmJydWxnbWxob2pJ0gHeAUFVX3lxTE1SRjB0eVBMUm1zY0J4eWpnRlNuYkUwVkxvNE1tTU84NHlCUXY4UkU2SElnNGxuWlBzX3oyT2lqdjNzY3dKS2lETGFCRklHeEpxMl9ZM25Oa0dkQ1B5R04wRFRvaWMwUXVaeWpZaWExeEpNb3E1VDE2NGQ2RGNENFl4bEdTazNPd1FJel95eWtWanQzTFJoTUJfRk11bUk1REozamJYV2RyelB6R0hfUkMwUnVoT0JzQjJNMjdnV1ktTzc0LUhHcUZoV09TeDBkSlpZUzk1cTQ5U09hRU4zZw?oc=5",
+   "n": 4,
+   "text": "M&A headline, Oct 2026: \"Alcohol To Buy From Goa: The Best Premium Whisky, Gin And Rum To Bring Home\" (Esquire India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3Q1OVpRVEtMVmR2dEtGQkJVQ3h5SnF0RGRSdnZNMVNqZ25zTzREdVBzSzctRjExNjBVTjh0eW1rSkFYN0NyWktoMklYa2lwclZOX1FDRy1Xc3JGMXgwdnJMaHBKMmZVV2dXamczQVFRTnBiU3c3Q09XYTljM0xkZGZpQmxPZFNfZ2dHMjNzQzktNHJXdVF1MHFPdlJmblFwbWF6WDZ1UWNBT2d3ckZMdEtXRVluMzBCbF9Yd054M1UtQQ?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Sep 2026: \"Video | Old Monk Isn't Actually Rum? FSSAI Drops Huge Bombshell On India's Most Loved Liquor Brand\" (NDTV)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNlpFeEJKVDJBUTJKZlVrSjFxb01KU043MkFsTXlITVdudnVMb0RtZTU5eURtck5hZ3pJQ1RkRzBfYUdkRWVxWUFBU19LS0FvSC1IT1Q1TGNZbkZDdGN2dVJzenNoQ2h0XzZGR3FsWm1VRmVVRUNOejRxMV9JMU9mNVhiX2oxSWZQUEJaMVJCU213WkZhWGsxbVBsdktHUjRWelJVS3NnWlgyVE9hY3hYN0Vjb3U0ZjA?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Sep 2026: \"Old Monk isn't rum, says FSSAI: What Indians really drink as whisky and rum\" (The Federal)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Rum."
+  }
+ ],
+ "facts_hash": "e9b806e5bac3",
+ "id": "rum",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Rum' was 281,485, which is -30% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Rum did 3 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Old Monk (2), Third Eye Distillery (2), Radico Khaitan (2), Mohan Meakin (1), Angostura (1), and Aspri Spirits (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Brands the news calls new in the last 12 months are Lost & Found (Mar 2026), single malts (Dec 2025), and vodkas (Dec 2025)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Rum."
+  }
+ ]
+}

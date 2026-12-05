@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:25:11+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Streaming television': 134,605 in the last 12 months, +7% vs the 12 months before; the median product changed -27%, so OTT video streaming did 34 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "73 research papers on Indian consumers of OTT video streaming are in the database; 55 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (27 papers); quality and performance (23 papers); convenience and availability (17 papers); brand image, trust and loyalty (12 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for OTT video streaming."
+  }
+ ],
+ "facts_hash": "67f9fc320dd2",
+ "id": "ott_video",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on streaming television rose by 7% in the last 12 months, with OTT video streaming performing 34 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings identify price and affordability as the most frequent driver of buying, cited in 27 papers, followed by quality and performance in 23 papers."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database contains 73 research papers on Indian consumers of OTT video streaming, with 55 published since 2024."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for OTT video streaming."
+  }
+ ]
+}

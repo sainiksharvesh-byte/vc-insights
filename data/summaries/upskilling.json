@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:57:14+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Retraining': 6,789 in the last 12 months, +4% vs the 12 months before; the median product changed -27%, so Upskilling and online higher education did 32 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "7 research papers on Indian consumers of Upskilling and online higher education are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (3 papers); usefulness and ease (technology) (3 papers); convenience and availability (2 papers); family, friends and social influence (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Upskilling and online higher education."
+  }
+ ],
+ "facts_hash": "ba494a5fc585",
+ "id": "upskilling",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Retraining' reached 6,789 in the last 12 months, showing a +4% increase versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Upskilling and online higher education performed 32 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance (3 papers), usefulness and ease (technology) (3 papers), convenience and availability (2 papers), and family, friends and social influence (2 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database holds 7 research papers on Indian consumers of Upskilling and online higher education, with 3 published since 2024."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Upskilling and online higher education."
+  }
+ ]
+}

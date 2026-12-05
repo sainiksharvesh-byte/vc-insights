@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:34:15+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Homestay': 21,815 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Homestays and short-term rentals did 2 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "9 research papers on Indian consumers of Homestays and short-term rentals are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: social media and influencers (4 papers); quality and performance (3 papers); family, friends and social influence (3 papers); brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Homestays and short-term rentals."
+  }
+ ],
+ "facts_hash": "4535ac6ab6af",
+ "id": "homestays",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Homestay' was 21,815 in the last 12 months, representing a -26% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Homestays and short-term rentals did 2 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "9 research papers on Indian consumers of Homestays and short-term rentals are in the database, with 6 published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include social media and influencers (4 papers), quality and performance (3 papers), family, friends and social influence (3 papers), and brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Homestays and short-term rentals."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:16:17+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "102 research papers on Indian consumers of Casual and fine dining are in the database; 48 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (28 papers); price and affordability (22 papers); convenience and availability (20 papers); sustainability and ethics (15 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Casual and fine dining."
+  }
+ ],
+ "facts_hash": "945b84fc3680",
+ "id": "casual_dining",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research on Indian consumers of Casual and fine dining includes 102 papers in the database, with 48 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The most cited drivers for buying are quality and performance (28 papers), price and affordability (22 papers), convenience and availability (20 papers), and sustainability and ethics (15 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months, there have been 0 funding, M&A or IPO headlines and 0 new brands named for Casual and fine dining."
+  }
+ ]
+}

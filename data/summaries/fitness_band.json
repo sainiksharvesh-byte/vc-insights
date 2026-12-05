@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:17:32+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Fitness tracker': 15,137 in the last 12 months, -13% vs the 12 months before; the median product changed -27%, so Fitness bands and smart rings did 15 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Fitness bands and smart rings are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); perceived risk, privacy and security (1 papers); quality and performance (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fitness bands and smart rings."
+  }
+ ],
+ "facts_hash": "2a1d5d2aade5",
+ "id": "fitness_band",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Fitness tracker' was 15,137 in the last 12 months, representing a -13% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "While the median product changed -27%, Fitness bands and smart rings did 15 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name health and safety, perceived risk privacy and security, quality and performance, and price and affordability as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fitness bands and smart rings."
+  }
+ ]
+}

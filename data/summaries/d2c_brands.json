@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:22:30+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Direct-to-consumer': 39,169 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so D2C brands (direct-to-consumer) did 10 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "22 research papers on Indian consumers of D2C brands (direct-to-consumer) are in the database; 19 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (9 papers); sustainability and ethics (8 papers); quality and performance (6 papers); social media and influencers (5 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for D2C brands (direct-to-consumer)."
+  }
+ ],
+ "facts_hash": "bbf4b885dd45",
+ "id": "d2c_brands",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Direct-to-consumer' fell to 39,169 in the last 12 months, which is -37% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so D2C brands (direct-to-consumer) did 10 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (9 papers), sustainability and ethics (8 papers), quality and performance (6 papers), and social media and influencers (5 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for D2C brands (direct-to-consumer)."
+  }
+ ]
+}

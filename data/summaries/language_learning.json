@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-05T15:36:13+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Language acquisition': 52,651 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Language and English learning did 5 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Language and English learning are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Language and English learning."
+  }
+ ],
+ "facts_hash": "72c329a38198",
+ "id": "language_learning",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Language acquisition' was 52,651 in the last 12 months, -33% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Language and English learning did 5 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Language and English learning."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "There are 1 research papers on Indian consumers of Language and English learning in the database; 0 were published since 2024."
+  }
+ ]
+}

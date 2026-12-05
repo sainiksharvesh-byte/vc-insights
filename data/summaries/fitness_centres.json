@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:28:18+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Gym': 73,013 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Gyms and fitness centres did 2 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "4 research papers on Indian consumers of Gyms and fitness centres are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); price and affordability (1 papers); health and safety (1 papers); family, friends and social influence (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gyms and fitness centres."
+  }
+ ],
+ "facts_hash": "afcd3fe2c211",
+ "id": "fitness_centres",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Gym' was 73,013 in the last 12 months, which is -26% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Gyms and fitness centres did 2 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "4 research papers on Indian consumers of Gyms and fitness centres are in the database; 3 were published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); price and affordability (1 papers); health and safety (1 papers); family, friends and social influence (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gyms and fitness centres."
+  }
+ ]
+}

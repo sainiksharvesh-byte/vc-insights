@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-05T15:43:51+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Sunscreen': 121,828 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Sunscreen did 3 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Sunscreen are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (2 papers); quality and performance (1 papers); health and safety (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (2), Fixderma (1), Shadow (1), Bluetyga (1), Global Finance & Technology Network (1), Startup Policy Forum (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Dot & Key Skincare (Aug 2026)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sunscreen."
+  }
+ ],
+ "facts_hash": "2fa9a8782537",
+ "id": "sunscreen",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research on Indian consumers identifies ingredients, natural and chemical-free options, quality and performance, and health and safety as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Business headlines in the last 12 months name Dot & Key (2), Fixderma (1), Shadow (1), Bluetyga (1), Global Finance & Technology Network (1), and Startup Policy Forum (1) as active companies."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "News sources call Dot & Key Skincare a new brand launched in Aug 2026."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sunscreen in the last 12 months."
+  }
+ ]
+}

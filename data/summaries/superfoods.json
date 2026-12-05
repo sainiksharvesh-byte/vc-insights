@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:30:02+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Superfoods are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); brand image, trust and loyalty (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Superfoods."
+  }
+ ],
+ "facts_hash": "a3d4075cd060",
+ "id": "superfoods",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research on Indian consumers of Superfoods shows that quality and performance, brand image, trust and loyalty, and sustainability and ethics are the most often named drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Superfoods."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "There are 1 research papers on Indian consumers of Superfoods in the database; 0 were published since 2024."
+  }
+ ]
+}

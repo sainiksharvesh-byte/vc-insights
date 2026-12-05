@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:20:18+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Face serums and actives are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); health and safety (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Face serums and actives."
+  }
+ ],
+ "facts_hash": "45644d07c2fd",
+ "id": "face_serum",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that quality and performance, ingredients, natural and chemical-free attributes, and health and safety are the most often cited drivers of buying for face serums and actives in India."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "However, there have been no funding, M&A, IPO headlines, or new brands named for this category in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Only one research paper on Indian consumers of face serums and actives is in the database, with just one published since 2024."
+  }
+ ]
+}

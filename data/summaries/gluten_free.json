@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:25:01+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Gluten-free food are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: innovation and new features (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gluten-free food."
+  }
+ ],
+ "facts_hash": "33b5ba39f12a",
+ "id": "gluten_free",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that innovation and new features are the most often cited drivers of buying for gluten-free food in India."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "However, there have been no funding, M&A, IPO headlines, or new brands named for this category in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Additionally, only one research paper on Indian consumers of gluten-free food exists in the database, with zero published since 2024."
+  }
+ ]
+}

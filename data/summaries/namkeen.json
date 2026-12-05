@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-05T15:41:29+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Namkeen': 20,633 in the last 12 months, -4% vs the 12 months before; the median product changed -27%, so Namkeen and ethnic snacks did 23 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Nolen Gur (1), ghee (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdnFoZE1oeE5BRHg1XzQ2WUxPN1pDSlRUSVR2aHEyWG5iX0ZKSGJ5TWxPZTJ1bWxGSFFHUUxRVFZ5S1lBcG9oSEZKM0JqYzhzYWhvQ0JhSWN6VDhEdGZuTjVocHBpbFdiei1ORl9HelJsNTluX1lsbkt6dHlNQnlobjlFTllMN3hOR0RZQ1loMklqakpFVjFHQWZlaGoxNEcycDdVelVEUUl0MDI3NnRaODJjNFlMMjE4YjVzYnJZV01RdHNPbzBONGZqZzFoTThxUFBfWWhCN3NDaDQzMGJreGE5N2NFRG_SAewBQVVfeXFMTWVSOHZ5bnh6TXoyWXFaYk9VYWd1YnFKbkFXRTlDNzhsdkIyLUlRTTZYMWtJbVZjclF2SS1JWC1WcXcyUk1acGc2djhQWEdXdWlTMngtbUF3YnFUUkl0QUhfUXVBR2NzT2I4RVJNRk5HUVRnak1uSVA2QXBFVkVzdFVmdkgyZVR3QU5SWGs3N1FFR2FxdDI5X1QwNG5RVGdfQVZrYkp0TzBndlc0bmw2NHhaMllOMUVJcTZnaXF5SDk5ajItbjNYMEo5c3dkM2ZxZG9yRUFOWkFFMWFaenRzVmN4Ul9BLWpYYUxvc20?oc=5",
+   "n": 3,
+   "text": "Launch headline, Nov 2026: \"MP’s Maheshwar Residents Demand Namkeen Factories Be Shifted Out Of Town As Smoke From Short Chimneys Enters\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZkJBM0VnVzFGVmVnS1FPTHhjeDQ4cmxUbUVkRm1oWHVWRE5zSkVSdmg3S3BUMFc5WkhHR01vOTRyRGZsTkFZaW40S3Z3eFZYQmlHV1h1VXJHSE1YS21Ya2licnU1UDJFcDJlcHdNbXJsX0FTT0w2WDA0Z0dQTXlsTXZFSmZmWVNxOER4VnNpU1duTGt0VzhyYnFFel91clZVTUZmWnh3ZEdEWnU2cmtFNFlITUZzeVd3VExpd1hKNXZ5U2lqNS02ekE0Ykk3b2pBNUhvWEVMZWtxVnB1VXhOR1NDdHJOTDhT?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Nov 2026: \"FSSAI halts bhujia production at CG Foods plant after hygiene lapses\" (food.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc19Yck9LQ256Nk1UcU9fQ2ZkUi1HSmtWbFBBV3ppVFJEOUpXX0J1UjdWTWJtZnIzYkVFQVpuZEJZdTVWbjlmNlJ0MFJKdUVKb1FCckNScVAwQjFpeUY0NFhYbXdTYmJHc2xvZjhoSWpxNHRwMzgyV1NiZGluSGJfcXAyRTdvV0NVY1p0QThURUFTMHR0eXpQQ0tPZWQ?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Sep 2026: \"Wai Wai Bhujia Banned In India Over Hygiene Issues At Rajasthan Factory\" (Trak.in)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Namkeen and ethnic snacks."
+  }
+ ],
+ "facts_hash": "3a1709b62fbc",
+ "id": "namkeen",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Namkeen' was 20,633 in the last 12 months, showing a -4% change versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Namkeen and ethnic snacks did 23 points better than a typical product."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Namkeen and ethnic snacks."
+  },
+  {
+   "facts": [
+    3,
+    5
+   ],
+   "text": "Recent headlines include a Nov 2026 report that MP's Maheshwar Residents Demand Namkeen Factories Be Shifted Out Of Town As Smoke From Short Chimneys Enters and a Sep 2026 headline stating Wai Wai Bhujia Banned In India Over Hygiene Issues At Rajasthan Factory."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Nolen Gur (1) and ghee (1)."
+  }
+ ]
+}

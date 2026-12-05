@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-05T15:29:51+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Low-alcohol beer': 83,977 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Non-alcoholic and low-alcohol drinks did 1 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Reliance Industries (1), Coolberg (1), AB InBev India (1), Corona Cero (1), United Spirits Limited (1), Sober (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPamg5anhneXNKcms5M2xVaTViRXVyNDFiMVFLUXh0RTVFRHJHNk84SW02OEZieDBZeWZhVWM0b2txZGJURFB4b1lLUXJtekVLZXRwWjl4V3pjNy1WemNZVDd1eHVEX2VfOVlFMmIwZGFudG43Y1Z4ZUFMNlJIcTljYW9YRzZpdFBoTFY3aWZkYm5HZENUTnVMZ25vM3g1dHVPTG52MHRYTmtmSG1KYzl5dy1kanVrY0trZlE0N0FGYm03d2p0Ul84QXdGQzJyd1Q0eDB2SlpIdlhuTjk4eFNmOVpjLW9ucm5acU5QMkJHR1E?oc=5",
+   "n": 3,
+   "text": "M&A headline, Jan 2026: \"United Spirits Limited Increases Stake in Zero-Alcohol Brand Sober to 25% with ₹3.20 Crore Investment\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY2xGQzVVRm9zUm1kQms4V3dKRmxwLThjMGI3Z1AtZ0lwMGI2bEVfLWw4a0xOMG1sNnZ1Y0NzcVFOeFlNbjBHUXF3NHl1VTBIR3ZaaDg3TE5GLUQxQmFoQl9QWUZiYmVrTkRkMXVmT0tfR0RzQ0QzeFYwX0pOTF9YSVRpWG9jLV9TVFBSRmo2eWNsQkExT2VrR0t2SXFKaTB5Vzl3NXNiX3M5MlpuQkllQ2ZNcnlfRFY0LTFHajBKNnRyTUNzNmlQcXU2aGVteVlmUTBhaXFsbTdzT2IwLUctc1E1X2U2aHNk0gHuAUFVX3lxTFB2QlRFSVdjT1YxTHFHSGhyX0xLaGd2Q2VIVjN4UkRsSEVtUjQ0aE1EaWxrbV9xbDZWd3JHQmFEX3ZTNzVwNm9pSDBveDBDcHR0Qkc3ZUY5WUV1REVaZmxkb3pQVnVhVG5acVN4SU5PWGZUQWRabFBSbTNtZFNEV3hrd3YwSUk5RTZkdUVWYkVxVTFZbjZ2QWZRSXZQelJPMklPckJWelBxd1MybHBndXgyYXVkTEVDcFRPdnhzUmdHS20zel8xZmdJSWloYmJtcHZuMDdNTDBmRkZYQlF6WGRlTEpxSFdmWEFfaEZGMVE?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Aug 2026: \"Everest hing ban: FSSAI cites 'excessive starch, low alcohol soluble extract' in compounded asafetida\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ0hNVldDTnJ4U1Q3aHJ1Yzk1TWtxSjEtczBKczlzLWpCNEJYSjcyNThMVDN0VHpMbUpiT1Y1WmFrSTRNY0FMQkh3X1RiMzhBMG1BbTJiMC05NS1rMTM5MzBtUm9kcGw5TlU3eElacTlrd1FaSlpOZ0llVlFxR05GTmNZdFNQczFkSWJkUFd0X0w0aTR3Z2JlU3lnbWQwYlo3Q3JheVZQbDRuZTBuVk90U3BMZ1M3WWlkMkhiS01neFRaT2dEZmUxNHRvR0lpZkRJd1h0cHNldGd3X01aZ3lvWG96bGZiRFE?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Jul 2020: \"Asia’s non-alcohol woes: India tightens regulations for alcohol-free beers as Thailand mulls tax raises\" (FoodNavigator.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Non-alcoholic and low-alcohol drinks."
+  }
+ ],
+ "facts_hash": "554e4870cba3",
+ "id": "non_alcoholic_beer",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "United Spirits Limited increased its stake in Zero-Alcohol Brand Sober to 25% with a ₹3.20 Crore investment in Jan 2026."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines include Reliance Industries, Coolberg, AB InBev India, Corona Cero, United Spirits Limited, and Sober."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership for Low-alcohol beer dropped -28% in the last 12 months, performing 1 point worse than a typical product."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Regulatory headlines mention an Everest hing ban in Aug 2026 and tightened regulations for alcohol-free beers from Jul 2020."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for Non-alcoholic and low-alcohol drinks in the last 12 months."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:29:01+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Mattress': 47,391 in the last 12 months, -15% vs the 12 months before; the median product changed -27%, so Mattresses and sleep did 12 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Mattresses and sleep are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); health and safety (1 papers); social media and influencers (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mattresses and sleep."
+  }
+ ],
+ "facts_hash": "78aa63053d0b",
+ "id": "mattresses",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Mattress' was 47,391 in the last 12 months, which is -15% vs the 12 months before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance (1 papers), health and safety (1 papers), social media and influencers (1 papers), and income, age and demographics (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mattresses and sleep."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "There are 1 research papers on Indian consumers of Mattresses and sleep in the database; 1 were published since 2024."
+  }
+ ]
+}

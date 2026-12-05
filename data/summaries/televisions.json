@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:40:49+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Television set': 91,620 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Televisions did 4 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "35 research papers on Indian consumers of Televisions are in the database; 7 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: advertising and promotion (16 papers); social media and influencers (11 papers); brand image, trust and loyalty (10 papers); quality and performance (7 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Televisions."
+  }
+ ],
+ "facts_hash": "8f86be8c276b",
+ "id": "televisions",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Television set' fell to 91,620 in the last 12 months, which is -31% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Televisions did 4 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include advertising and promotion (16 papers), social media and influencers (11 papers), brand image, trust and loyalty (10 papers), and quality and performance (7 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Televisions."
+  }
+ ]
+}

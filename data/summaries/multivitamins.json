@@ -1,0 +1,76 @@
+{
+ "at": "2026-12-05T15:31:49+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Multivitamin': 26,662 in the last 12 months, -46% vs the 12 months before; the median product changed -27%, so Vitamins and minerals did 19 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Vitamins and minerals are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Sunfeast Marie Light (2), Alkem (2), A to Z Daily (2), Aayush Wellness (1), Revital (1), ITC (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: A to Z Daily (Apr 2026), Sunfeast Marie Light (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNnhMTXFEd19ZSlFfbDVkMnUzNnpMRUtKSG9mSWlGLW9MemhZN3pybHNrTDFrcllSQ3Y1aTNZckFMaGdjUzl1T1dNanB4eWs4WEQ1WHg4SlNDSkJtR2cxUVFwVlV4dWl4UmFjZzRCMGFBS0JabThNdG1QUHM3cWY2NDdEUEl2Q295QlQtZXFubUYydmlNTTNjUjZWNnd0UjVtNldrTVc5ZjU5VVB5SS05cVk5dXBzV0tnMl9TMWdObUpWOG1nUlQzd0NfM0ppMUhZWEhKZi1FZ0x0QW9GU3JaS2NIVGdzXzdocl9SOFhOSVV4VzU1SC0tNNIB_gFBVV95cUxNN2dnUldkSjJUcUp2M2JQbThKa1h5YmdFdWFyT3U1d01wNTZsWURRdWZDaXBmcXpCZHZCS1ZRWmhJQXdFSTVFZDB4YWdpOE5rZlZZODZCYjhHbi00aXR6ZlJ1WmxRN3o1ZTZtaGpJSVIwZWdscVI0emRHMkF3Smh6OFpVWFlGdDROWE93YXpSemRGVzB1Wm5Jd1l0NEE0WGYwZ1Fvb0xzY01USE9OaDVVZFg3V1JqUWhmODFoVzhKbzNEaXNySkRnekJzZnZ6dHh3dEE2TXQtY0VtOXhUQk53TWFxOWxEQXR2bjktN2d3Vlk3UTZoYjB1WUptRGhsZw?oc=5",
+   "n": 5,
+   "text": "Launch headline, Oct 2026: \"Aayush Wellness launches calcium, vitamin supplements; enters $16.3-billion bone & joint health...\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcW5uYlJackhGZUYyUlpITkxBT0lGZ0xBbHk3MlNRSjM2S0w1VElVa0FLd3Jzbkl6WXVjdUtOWHFjd1h6bFFLT0dlYmp4UmpfN1lvcEhLWi1oRGVaaFRCVlZqZHVqQzAtZzEzeW1NWExBR3haN2VJVUx1WEFXOGFJS1J5ZngyU204M3dsblNxNFl1ZXFVeWEwR2tjeWxvcGduaEo0dkZlMWVJbUVlSi1tLVM4cjlGVlNoS05WbkJ30gHDAUFVX3lxTE1QNXQwWUxSc0ZWN2R4S3EzNjNrQ3J1S0l2c3ZsVmlZRGpEWkpiV2MzWU4tZEFaYzFldUFTaGMtU0kwMEVwRzRCdmZvaWlibzh0ZUNrMlo2RWQ5TVpOOC1ZVnROc2dqUF9SR2FRR05LeFUtNl9hbzRtUlVfckNGcUNqLW9QT1dZbHp4T1ZmbjEyT25qZHJvNGNzVUNzVUVpYU1jQlVXTXZCekFmSnotaEF3UVpFWnNkSURtelhpVVo4SVNQZw?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Jul 2026: \"Fermenta Biotech’s Vitamin D supplement gets FSSAI nod\" (ET HealthWorld)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Vitamins and minerals."
+  }
+ ],
+ "facts_hash": "3b7ca3dcb0e2",
+ "id": "multivitamins",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Multivitamin' fell to 26,662 in the last 12 months, a -46% drop compared to the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Vitamins and minerals performed 19 points worse than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Companies named most often in business headlines include Sunfeast Marie Light (2), Alkem (2), A to Z Daily (2), Aayush Wellness (1), Revital (1), and ITC (1)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "New brands called out in the news are A to Z Daily (Apr 2026) and Sunfeast Marie Light (Jan 2026)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Vitamins and minerals."
+  }
+ ]
+}

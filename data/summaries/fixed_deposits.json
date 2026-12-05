@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:21:46+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Fixed deposit': 21,841 in the last 12 months, -51% vs the 12 months before; the median product changed -27%, so Fixed deposits and savings did 23 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "23 research papers on Indian consumers of Fixed deposits and savings are in the database; 18 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (13 papers); income, age and demographics (9 papers); quality and performance (4 papers); family, friends and social influence (4 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fixed deposits and savings."
+  }
+ ],
+ "facts_hash": "39e46f0d9e3d",
+ "id": "fixed_deposits",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Fixed deposit' was 21,841 in the last 12 months, representing -51% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Fixed deposits and savings did 23 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include perceived risk, privacy and security (13 papers), income, age and demographics (9 papers), quality and performance (4 papers), and family, friends and social influence (4 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fixed deposits and savings."
+  }
+ ]
+}

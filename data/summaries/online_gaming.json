@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:40:46+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Mobile game': 106,216 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Online and mobile gaming did 10 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "6 research papers on Indian consumers of Online and mobile gaming are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (3 papers); quality and performance (2 papers); advertising and promotion (2 papers); social media and influencers (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online and mobile gaming."
+  }
+ ],
+ "facts_hash": "e978fe946726",
+ "id": "online_gaming",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Mobile game' was 106,216 in the last 12 months, -17% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Online and mobile gaming did 10 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (3 papers), quality and performance (2 papers), advertising and promotion (2 papers), and social media and influencers (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online and mobile gaming."
+  }
+ ]
+}

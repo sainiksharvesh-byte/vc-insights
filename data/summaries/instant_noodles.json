@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-05T15:34:47+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Instant noodles': 115,025 in the last 12 months, -20% vs the 12 months before; the median product changed -27%, so Instant noodles and pasta did 8 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "11 research papers on Indian consumers of Instant noodles and pasta are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (5 papers); quality and performance (4 papers); taste, smell and sensory appeal (3 papers); social media and influencers (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Nestle India (1), KitKat (1), Chhota Bheem (1), Green Gold Animation (1), Indo Nissin Foods (1), Nestlé India (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWUwV3JFeE8yRmNiWDdpOFVnTXNjZk1LWlN0YVJ5NEdsUktmaWlrQWtMajJDRWpLb0FLYUVpeU9BVGh4eGJpZ2JzYW1jLWNpWldQUUo0MFU5T2dxWUI3TWRBNXRWWElLTFZGUnFQTlE0eGwzRy1PMVRHeFh2QnRVTFhycDMyUUpLeVFheWJZeW0?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Sep 2026: \"Maggi Ban in India: How It Reshaped Nestlé India\" (HDFC Sky)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWNPLWFhUFlnQTc3b1M5bHY0YjRkRUYwSWt2dVNJMWplRi1fS05aTFVfNkZRUTgyMko0b1FzbTRKQzg0M0lHeEduNkgxcFBNQ1RqMjJhWG1uemk0QldPdlhJaDZJY0lsX1NiajBhQUVqYUhnY1hVQVZNU3BnSGdTTVpQVVNpbmVLX0d2X0paOVMzaVFrZ3ZjcWJSdGtNckt5UmtBRHYwRlLSAa8BQVVfeXFMTkh1aU0tYWMydWhBTzRnZGMyV3NuRkJBbmFQX1Zxa284cHR0cVBLTi1OSGJRcVlLb3FpZkJwUG9vX05Nbm5Hak01Tlp6YndqTHRaSzBsNk5WdWMxNTZCYTItNUdJSURTWFdzaTV2VGN2OTJUMjBFMGJrWUsydXVtaHplSXJiNnlSaXZUbWNHM1pnWG9KalBlOGt2SlhEd0Z3a2dWbFZvS0tWdWVzLWNmTQ?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Sep 2026: \"‘Floor-collected noodles turned into bhujia’: FSSAI cracks down on Ajmer firm\" (The Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Instant noodles and pasta."
+  }
+ ],
+ "facts_hash": "841b06b3435b",
+ "id": "instant_noodles",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research indicates that brand image, trust and loyalty are the most frequently cited drivers of buying for this category."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In business headlines over the last 12 months, companies named include Nestle India, KitKat, Chhota Bheem, Green Gold Animation, Indo Nissin Foods, and Nestlé India."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Regulatory headlines from September 2026 mention a 'Maggi Ban in India' affecting Nestlé India and an FSSAI crackdown on an Ajmer firm regarding floor-collected noodles turned into bhujia."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for Instant noodles and pasta in the last 12 months."
+  }
+ ]
+}

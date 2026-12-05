@@ -1,0 +1,105 @@
+{
+ "at": "2026-12-05T15:31:43+00:00",
+ "dropped": 1,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Vodka': 427,999 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Vodka and gin did 2 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: ROSIND (3), Soyuzprod (3), Diageo (2), Pernod Ricard (2), Aspri Spirits (2), Radico Khaitan (2)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Shelter6 (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZktPU0dRSHJQX19zY3hPanNpcVE2TE5iQVpMbkJKTUYxVG5tMFpSbXJxSTRmUUpZV2FLWlFBQ2VTa0pSVWFHQjZOWGNPVWRCaDJybFBTMXYwaGJBWlB1WWtBc29jZTRMbThZSHh1VmtlVFBZcVowTXEtUjRTTFhTbkI1LWZtbUVwWGJuY2lVd19fYjV5OXJyTGl4ZW9QdndLdzdEOW5QbzBIX1NZY0d4OG1GNTBhQzZWZndaTHdDY3FYb1pPVmJydWxnbWxob2pJ0gHeAUFVX3lxTE1SRjB0eVBMUm1zY0J4eWpnRlNuYkUwVkxvNE1tTU84NHlCUXY4UkU2SElnNGxuWlBzX3oyT2lqdjNzY3dKS2lETGFCRklHeEpxMl9ZM25Oa0dkQ1B5R04wRFRvaWMwUXVaeWpZaWExeEpNb3E1VDE2NGQ2RGNENFl4bEdTazNPd1FJel95eWtWanQzTFJoTUJfRk11bUk1REozamJYV2RyelB6R0hfUkMwUnVoT0JzQjJNMjdnV1ktTzc0LUhHcUZoV09TeDBkSlpZUzk1cTQ5U09hRU4zZw?oc=5",
+   "n": 4,
+   "text": "M&A headline, Oct 2026: \"Alcohol To Buy From Goa: The Best Premium Whisky, Gin And Rum To Bring Home\" (Esquire India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnMTIzbWJncXRiQUVMT3l0bDQwR0Q5ZE80eEUxOGliWGliVHJvak5QRnpFdkxwRVU4bFlpYW9ZakstYzFQUV93MmZWcFlPakt0NGNiVGVWOU1qSG1zNUtnakZkZHNXZmxjdlo1M096YXBpcG9ySXVCbw?oc=5",
+   "n": 5,
+   "text": "IPO headline, Sep 2026: \"Absolut Vodka maker Pernod Ricard onboards Goldman Sachs, JP Morgan for $1 billion India IPO\" (NiftyTrader)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOW5RQzNJa0JGU0JVUUlBTVRQd29TWjU0VGlqWHZfX2xhOHc0eGVjSGxzMGpYVXZPV2lScjBrLUJwRHdDM2swbmloUEY4aVdrdm9keHRWZG1FMXg2T1YzNGRabmp3REV0b2s0Q2cxTGhSUHdCby1ZMEEzSVVTUjFnSTRqR0drdmp0ak5OY2tnTWdOdW4td1NSX0ZvUlp1emxqTnE2T2NsSG5tU2daRFZnUWtldkdCNkU1LTB4Z3BVTzRrXzlXb0NpbklpbzdIeWfSAdQBQVVfeXFMTzNVWkpmZmZueFFQcEg4SzBtWTkzUkRmNWtmWG1oaHhyRms3Z0s1T0FsVzVhaXlDWWd4RjhwTWp6eV8zcnFzVFNwN1lYal9TRWhZaHgwcERabzhxT0JocS1FR0VKQTBTMC14ZmJvd09LUGVwQjNqLUI0bktrNFExX2FDbXZGeHJQRmxvN1FoVHItazJfV2V2bElyM2puSXQ2VzdIbEVCZ1NRbkV3SnU4MUl3bWw4Nk1YdEZhRkl4UFd1WU11VnhCOHl0NWVPWlBuMkVxclg?oc=5",
+   "n": 6,
+   "text": "IPO headline, Sep 2026: \"Chivas Regal Whisky, Absolut Vodka maker Pernod Ricard picks 4 bankers for over $1-bn India IPO\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaWlaWmt3WTJraDQ4bk1GS05zV3pTV0J5TlNnbS1pOXloYWxubHBoOUdSeXdKb1dWdDFnUFlldlhwTnl0N2Z3VmtrdjFTWG9DbTBFV3FTZzRPQ3VhZENhTUFxa2QwaXBRNkJ5TnBSc1lFUDh2c3NBTjZMQ1doYUlJc2FuaXRBUlZzUHkwNl8yMWFKU3RYZFVpZGZTYU5zWGhDZ3haWWJ3QTZyeGl5Mll3eUR4aVRKWk1adnpqNHZiWGR4MHdtRGhHdXNIYW5DdGVhcjRzbjBqLUFtMEtSS1BIQ1NGdk5YYXJ1U3E5V2wxMU0?oc=5",
+   "n": 7,
+   "text": "M&A headline, Aug 2026: \"Aspri Spirits Acquires Global Ownership of U’Luvka Vodka, Strengthening Its Portfolio of Premium International Brands\" (Hospitality Biz India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnhLQnhRZVZfTEQxU0JyM2pKS3hMNjcxSnlYelBqVnpyQVBkanFPWlByRkEtWDZZNXEyeTFZb3luaDZabUxvbGNpWUNyZGlNbjhEY2YyaUp3ZnA2OHE2bGN6dkZLSTlRQnI3TnJuRVJlOU1GTVd2QnZ4MHNBcHRxaExaNlN3dENWV3BjdUZSTk9fQTg3dFV2eWplYXdkYlpqb0M2Y2JHS0gxaUU?oc=5",
+   "n": 8,
+   "text": "M&A headline, Aug 2026: \"Aspri Spirits acquires U’Luvka Vodka, takes global ownership of Polish brand\" (Hotelier India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaTg0Zk1lc0hXNEVSRURaaFBRWUhPNl96MGZuaFRFTWlEUk0yRVB4UGlWX2cwQWotQXNjTTM4UEFGbmdUbjh5RDNaTHg2X1BEWDZFRzdyVTgwUGVUcnhRaGpCZmNEZXlKZEZ4bTNyQThkdk9SRlJjMTVXUjAzamt0bVJndzZMbVdLQkFFTm5TUkdaRV81czRlTHZXM0FVNnp4OUdxb3gxT0tJZHU1ZmtyUnV5Z0xwR2NwWjFranliTTdCbUYxY01CQ2NLUmozbkJrUWRfeXZUcmR5OFBwSllVdVFGYw?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Vanaha launches world's first Buransh gin in four Indian markets\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVRFaXA3cUVjaFpJMXo1SjFUWWNJX0ZDRDhyTmo1MzJ6aXBNOE1Wa2M4dzFXNDZZUEZWXzlSZlZUb1VWRmtlM0NrZXc4QTJoeVBOcEhsdmVCWWpKdDlLV3JpLXVfbjYtTDdGR3N1UmlUTnBteTB1Y2RMWWt1VWVyd0paYUFYYjRJM0JtUA?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Absolut & Tabasco launch spicy vodka in India\" (afaqs!)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVM4dFVERXFDQk5nbGZiU21MSmxwYlRja1hwXzZNV3Fwa2pmUHV2ZkxBOG12Rl8tVXlLVnVIZzRQWUpkOWdPVGZYT1VrNnlzSjZYQWRxTFFhc1ZmQVJmZC1GZ0VibWVxRzBQRVBLWUJVeDNTMjZGSmVacEZlalF6R0dkc2Z0cFFEZkdDZFpVbUFrR1pCQmpkY2dtVjQ4ZTZXcmpaVjE1LUxxb2pmbHA4QUtWRmFKXzVCdFBIWC1UalZSUzg3YUNDVnRjNmhSeERQVERsSFRQOXV4Q2pKaGlfbXZmNC0tZDjSAewBQVVfeXFMT3pWYmQ1c2tuLU5FUkFOR1U5Z2FaNmExeFhQcEFkUUtJWjJodmMtUGo4YU5GS2FuN3lvMU9QOHpmWHd6bGxDRzk4amhmMmprMEVoSklDSUp5cUZHNWpNS054QmloUE9yb1JWVFc2bXNTQlNsQUpDR1BLNmNNU0V6NjhsME9taUJmYlpIWTVvSDdXTl9UTWlwTDJJV2VqMDVMYndqZEMtUmlxVHNHY0RISWQtb1JhX3dWMkFjVGxQeXFhM3hSUXhDdUNLRk1mRlV0VHJseU9ZTWpTUGllbTY4a0lJb0JtakJiRGhRWHc?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"Smoke Lab, AABBCC launch popcorn-flavoured vodka in New Delhi\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZlFxeDdWQnZhS3gzVEhRMEp1MXF6TU8xSTl3dWV6cVNnVnd1MVB2bjdNR3hYRGdiWlRFUXh5aHhOVl9iVU1RdGtGUVY5MDFmbGNsZ3hXVFduRkJWNGh1TlZCd3VReHFNUlp6ZVk3dTczM2lFR1hyZXp3THlMUGxDMXBtVWV0RDZ4SFItRVVFSjRNaXhhNHU5Q2lld0I0bFFnZUx4TXBwcHM5THVRZko0SlFCZkljVW9IeWFwWEpBb2k5ZWs?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Local Heroes: Vanaha gin from Goa, India celebrates new launch and eyes travel retail expansion\" (Moodie Davitt Report)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 1 new brands named for Vodka and gin."
+  }
+ ],
+ "facts_hash": "2de1b932c6b1",
+ "id": "vodka_gin",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Vodka' was 427,999, showing a -26% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines include ROSIND (3), Soyuzprod (3), Diageo (2), Pernod Ricard (2), Aspri Spirits (2), and Radico Khaitan (2)."
+  },
+  {
+   "facts": [
+    3,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "text": "New brands and launches in the last 12 months include Shelter6 (Mar 2026), Vanaha gin (Nov 2026), Absolut & Tabasco spicy vodka (Nov 2026), Smoke Lab popcorn-flavoured vodka (Nov 2026), and U'Luvka Vodka acquired by Aspri Spirits (Aug 2026)."
+  },
+  {
+   "facts": [
+    13
+   ],
+   "text": "The database holds 5 funding, M&A or IPO headlines and 1 new brands named for Vodka and gin in the last 12 months."
+  }
+ ]
+}

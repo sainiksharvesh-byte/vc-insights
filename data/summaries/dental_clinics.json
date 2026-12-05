@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:18:05+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Dentistry': 92,229 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Dental clinics and aligners did 2 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Dental clinics and aligners are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dental clinics and aligners."
+  }
+ ],
+ "facts_hash": "31f4e9e34888",
+ "id": "dental_clinics",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Dentistry' was 92,229 in the last 12 months, -26% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Dental clinics and aligners did 2 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dental clinics and aligners."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "1 research papers on Indian consumers of Dental clinics and aligners are in the database; 0 were published since 2024."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:35:24+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Intercity bus service': 17,663 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Bus and rail travel did 10 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Bus and rail travel are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bus and rail travel."
+  }
+ ],
+ "facts_hash": "f3786b15ab1b",
+ "id": "rail_bus",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Intercity bus service' was 17,663 in the last 12 months, representing a -37% decline versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Bus and rail travel performed 10 points worse than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bus and rail travel in the last 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Only 1 research paper on Indian consumers of Bus and rail travel is in the database, with 1 published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (1 papers)."
+  }
+ ]
+}

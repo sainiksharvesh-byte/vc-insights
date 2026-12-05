@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:16:26+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Coffeehouse': 111,567 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Cafes and coffee chains did 10 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "13 research papers on Indian consumers of Cafes and coffee chains are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (6 papers); price and affordability (6 papers); quality and performance (4 papers); taste, smell and sensory appeal (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cafes and coffee chains."
+  }
+ ],
+ "facts_hash": "563e8249810e",
+ "id": "cafes",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Coffeehouse' was 111,567 in the last 12 months, showing a -17% change versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Cafes and coffee chains did 10 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Six research papers on Indian consumers of Cafes and coffee chains are in the database, with 6 published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (6 papers); price and affordability (6 papers); quality and performance (4 papers); taste, smell and sensory appeal (2 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cafes and coffee chains."
+  }
+ ]
+}

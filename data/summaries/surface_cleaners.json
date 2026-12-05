@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:54:21+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Cleaning agent': 21,202 in the last 12 months, -43% vs the 12 months before; the median product changed -27%, so Floor, toilet and surface cleaners did 16 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Floor, toilet and surface cleaners are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); sustainability and ethics (1 papers); price and affordability (1 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Floor, toilet and surface cleaners."
+  }
+ ],
+ "facts_hash": "5396210e6d01",
+ "id": "surface_cleaners",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Cleaning agent' was 21,202 in the last 12 months, representing a -43% decline versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Floor, toilet and surface cleaners performed 16 points worse than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name health and safety (1 papers), sustainability and ethics (1 papers), price and affordability (1 papers), and brand image, trust and loyalty (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Floor, toilet and surface cleaners."
+  }
+ ]
+}

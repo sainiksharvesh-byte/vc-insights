@@ -1,0 +1,39 @@
+{
+ "at": "2026-12-05T15:13:20+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Infant formula are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Infant formula."
+  }
+ ],
+ "facts_hash": "1c79d6bab951",
+ "id": "baby_formula",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2
+   ],
+   "text": "Research on Indian consumers of Infant formula identifies perceived risk, privacy and security as the most often named drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Infant formula."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "at": "2026-12-05T15:37:36+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Sandal': 51,141 in the last 12 months, -20% vs the 12 months before; the median product changed -27%, so Sandals, slippers and chappals did 7 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Prada (16), Sparx (2), Crocs (2), LIDCOM (1), LIDKAR (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Prada (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVFYSkZBMmU4NGhRd2s4S1J3a2oyb192RnVjUl9CRmxvSmRVSjdiUnpWYzBuYmN3UmloOXBha1duTTVVTzZFdUxoWkYxNXFKZzNKZi1rcV8td1RueDNUUWl2cmNheEtrMlI0T1RkV0ZxeUc3MEFlYzRxRTVzZmV5NzFuNGUxdw?oc=5",
+   "n": 4,
+   "text": "M&A headline, Jun 2026: \"Thong Sandals Are Still Having A Moment — These Are The Ones To Buy\" (ELLE India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUVRtVWxyTElEcG9zUTZnY3E1czBCNmhfSkVYRUVxT1ItRS04TFIwNDNOSkdaS1lSdUt5dkw0TkJxc0docDZSRXlFVnZ4RWt5V3pxQnpMRzVnQjZac0VwSk11MGp0Y3h0eXZ6SlZwNnVnZElVVlZfRktVLTI5Q18wemdxQlI2Wk9hVlJaT21tcUVDQ0h0WThZaUxPWnQ2MTh4Nk1NeXJkX2ExX0t5WFNTcHhWQkhEMFF2V3M0Q1pQTVpLd3BYRlQ5N1dxZmZWcUhSN2UtOVhGdEIwTlFqMndRbTU0ekVBX3M4MXFiekpKaW5LYnBaS0EzVmVDT27SAYMCQVVfeXFMTmdlY3Bxenl3MlFzV1RrU2FtTms3Q2RyeFlRVEVjUW50MUZsRloyam5zdHhOVG1ZRWVNMWpxT3dYVUsyU3BUVTJDSFZydHdPdXUzM3duSjZxZUhXb2YtMVF5ckctSHpWYmlBOGVLQlNuSXh1Nk5KU3Q4UDdDTTQzN1lzMnBYRXV0OENWd2R4NlN3c2JPZUlwdnJ0OFpVRC15MHBEYnJua2F0akZBaE1zd1NRYzlzMW16Q01kMnNabFoyMDl0b1U4bXd0SUxSUHJYMUtvanZzdUp2Q084dVItWmVxN0hiU0ZJdW1ZNUt0MGFmbDRibHZZclV5Ty03b3NLTm1ocw?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Dec 2025: \"Advocate Rakesh Kishore who hurled shoe at former Supreme Court Chief Justice B R Gavai attacked with slippers in Delhi court\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1RzQTlzaWpxalNxY3JRbWJRQXdoVXJDVFRRUGxpZjFNemx3ZGJ6cDJhT1BTRGVCOEhDWXJnRnEyVHBTWnBlWTF0UmZNekJ6MlVwQkxMNGpRSVBRUk9zYmM0NXpoUm5CaTkwbzNxX0NwVmE1TU81SlA5a0hmdTNWalpfZ0UzU1Q1b0VrOUtxdlBzMVBRZFlDMEZRck0tbmwtTVZqV2psZFlnbUZ3cFdlRTZMSW5Zd9IBvgFBVV95cUxOWGlVY2s5Z1laSUpXYzVwUGtXdEtoR1N2RmQtVGFkTUdJTWZndF92QlhzMVRwUlR1SXpaR1BBNVF4WjFabHBRcFFZQkpFRlRUSkJaOFVPNTJyNldaTi1MeW9JUGxlWVZ4RU1fa1h1dHZ4Q0VDb1ZKVS1LWWh0TGU0VkxaZ1hMNm5LajhYb2t5aVJKV1RJNENZOTVDYTBtRS1RTEVlTFg3ZTYyOVlLMk1CLU5kRWo3WDhES0labU5B?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Jul 2025: \"Prada Dragged To Court Over Rs 1.2 Lakh Kolhapuri Chappals: \"Pay Back Indians\"\" (NDTV)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Sandals, slippers and chappals."
+  }
+ ],
+ "facts_hash": "f17376e6606c",
+ "id": "sandals_slippers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Sandal' was 51,141, which is -20% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Sandals, slippers and chappals did 7 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Prada (16), Sparx (2), Crocs (2), LIDCOM (1), and LIDKAR (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Brands the news calls new in the last 12 months include Prada (Jan 2026)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Sandals, slippers and chappals."
+  }
+ ]
+}

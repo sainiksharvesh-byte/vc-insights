@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:19:40+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "35 research papers on Indian consumers of Crypto are in the database; 25 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (16 papers); convenience and availability (12 papers); usefulness and ease (technology) (10 papers); family, friends and social influence (9 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Crypto."
+  }
+ ],
+ "facts_hash": "aaef01cbbb22",
+ "id": "crypto",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 35 research papers on Indian consumers of Crypto, with 25 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name perceived risk, privacy and security (16 papers), convenience and availability (12 papers), usefulness and ease (technology) (10 papers), and family, friends and social influence (9 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Crypto."
+  }
+ ]
+}

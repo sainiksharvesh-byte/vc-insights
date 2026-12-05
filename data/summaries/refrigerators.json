@@ -1,0 +1,43 @@
+{
+ "at": "2026-12-05T15:46:56+00:00",
+ "dropped": 1,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Refrigerator': 229,008 in the last 12 months, -21% vs the 12 months before; the median product changed -27%, so Refrigerators did 6 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "5 research papers on Indian consumers of Refrigerators are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); price and affordability (1 papers); advertising and promotion (1 papers); quality and performance (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Refrigerators."
+  }
+ ],
+ "facts_hash": "1d181299a884",
+ "id": "refrigerators",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name brand image, trust and loyalty as drivers of buying in 2 papers, while price and affordability, advertising and promotion, and quality and performance are cited in 1 paper each."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Refrigerators in the last 12 months."
+  }
+ ]
+}

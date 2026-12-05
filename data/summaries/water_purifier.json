@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-05T15:58:19+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Water purification': 80,930 in the last 12 months, -55% vs the 12 months before; the median product changed -27%, so Water purifiers did 28 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Water purifiers are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Water purifiers."
+  }
+ ],
+ "facts_hash": "167903f42d42",
+ "id": "water_purifier",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Water purification' was 80,930 in the last 12 months, -55% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Water purifiers did 28 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Water purifiers."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "There are 1 research papers on Indian consumers of Water purifiers in the database; 0 were published since 2024."
+  }
+ ]
+}

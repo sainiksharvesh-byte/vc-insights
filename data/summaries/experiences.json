@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:16:22+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Experiential travel': 5,819 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Holidays, experiences and religious tourism did 1 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "2 research papers on Indian consumers of Holidays, experiences and religious tourism are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: habit and familiarity (1 papers); perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Holidays, experiences and religious tourism."
+  }
+ ],
+ "facts_hash": "32859d933d94",
+ "id": "experiences",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Experiential travel' was 5,819 in the last 12 months, a -29% drop compared to the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Holidays, experiences and religious tourism did 1 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Holidays, experiences and religious tourism."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are habit and familiarity (1 papers) and perceived risk, privacy and security (1 papers)."
+  }
+ ]
+}

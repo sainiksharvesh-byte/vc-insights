@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:21:02+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Charging station': 39,215 in the last 12 months, -45% vs the 12 months before; the median product changed -27%, so EV charging did 17 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "4 research papers on Indian consumers of EV charging are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (3 papers); family, friends and social influence (3 papers); sustainability and ethics (2 papers); quality and performance (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for EV charging."
+  }
+ ],
+ "facts_hash": "79d56f7b450b",
+ "id": "ev_charging",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Charging station' was 39,215 in the last 12 months, representing a -45% decline versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so EV charging did 17 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for EV charging."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include price and affordability (3 papers), family, friends and social influence (3 papers), sustainability and ethics (2 papers), and quality and performance (2 papers)."
+  }
+ ]
+}

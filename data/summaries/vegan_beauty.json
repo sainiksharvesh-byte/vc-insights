@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-05T15:41:42+00:00",
+ "dropped": 1,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Cruelty-free': 7,262 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Vegan and cruelty-free beauty did 3 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Vegan and cruelty-free beauty are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Strokes (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Strokes (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUmV0UXVsaGtpRHJwV01lamVKaTRNTzRCMXJvMFNqVWRiemt2OHMzWDZhU3JPQlJraEJCOEd5YldOa2NwTDVMMzZlMWpmU3VBZGtJWjRLT1ZsUlVnNGIzSmdwMlBaM0VJczRSZk9nTEhDREVsdDlQRENKOTNSM2NWYi1kcXJFT2VjTElhM0QwU1RMbjFnNl9wQTBRX1NTcHBZaHpCSVI2TUFKSGdoZWszOFdGUi04YW5CMENsc0tNWHY5cU9JMWl5MEJ3T0k4T090TjJFblRZbzJHQQ?oc=5",
+   "n": 5,
+   "text": "Funding headline, Oct 2026: \"Cruelty-Free Lifestyle Brand Strokes by Namrata Mehta Raises Rs 3.3 Crore from Shriyam Bhagnani\" (Mid-Day)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Vegan and cruelty-free beauty."
+  }
+ ],
+ "facts_hash": "ded8c7f795d3",
+ "id": "vegan_beauty",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4,
+    3
+   ],
+   "text": "Strokes is also listed as a new brand in October 2026 and appears once in business headlines."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership for the English Wikipedia article 'Cruelty-free' dropped by 30% while the median product changed -27%, meaning Vegan and cruelty-free beauty performed 3 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database holds only 1 research paper on Indian consumers of Vegan and cruelty-free beauty, with just 1 published since 2024."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "Overall, the last 12 months show 1 funding headline, 1 M&A or IPO headline, and 1 new brand named for this category."
+  }
+ ]
+}

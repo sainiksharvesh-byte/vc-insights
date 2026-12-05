@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:21:57+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "19 research papers on Indian consumers of Fashion e-commerce are in the database; 17 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (7 papers); quality and performance (7 papers); social media and influencers (6 papers); advertising and promotion (3 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fashion e-commerce."
+  }
+ ],
+ "facts_hash": "ea388f085b31",
+ "id": "fashion_ecommerce",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 19 research papers on Indian consumers of Fashion e-commerce, with 17 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name brand image, trust and loyalty (7 papers), quality and performance (7 papers), social media and influencers (6 papers), and advertising and promotion (3 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fashion e-commerce."
+  }
+ ]
+}

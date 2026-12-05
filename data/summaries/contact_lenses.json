@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:16:04+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Contact lens': 104,017 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Contact lenses did 1 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Cooper Companies (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Contact lenses."
+  }
+ ],
+ "facts_hash": "98014ee142bf",
+ "id": "contact_lenses",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Cooper Companies is the only company named in business headlines regarding contact lenses in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands for this category in the same period."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Contact lens' was 104,017 in the last 12 months, which is -26% vs the 12 months before."
+  }
+ ]
+}

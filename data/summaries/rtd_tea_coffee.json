@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-05T15:48:05+00:00",
+ "dropped": 1,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Canned tea': 1,708 in the last 12 months, -12% vs the 12 months before; the median product changed -27%, so Ready-to-drink tea and coffee did 15 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Parag Milk Foods (2)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3M5SkY4SkVNVmpoWHhraGdKQjZJSmlkQ3FybEhyMmdXNFU5bTh5TEZvV2pId0hmWDdaU1lmZEktWEt1Q1EyZXpIbUZadXR1WW1JN0k5NGhZcWg2TkFadlFBZm5ZZ3U5MDd4Uk84b0JHa2hzVkNQWDNDTVlfYUpTSUhkd19nQWNrNnZnWmNkYXZ4STF0ajlZaHJXUWlwZFZZalBMdTFvWlFvdVlydlpTQS1UdzZ1UnJpbER0a1FsaEJmWV9taDBj?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Mar 2026: \"Non-Alcoholic Beverages are taxable at 40% GST, while Iced Tea and Tea Extracts are at 5%:AAR [Read Order]\" (Taxscan)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ready-to-drink tea and coffee."
+  }
+ ],
+ "facts_hash": "81b6dd13c080",
+ "id": "rtd_tea_coffee",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Parag Milk Foods is the only company named in business headlines regarding this category."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on canned tea fell by 12% over the last 12 months, yet Ready-to-drink tea and coffee performed 15 points better than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for Ready-to-drink tea and coffee in the last 12 months."
+  }
+ ]
+}

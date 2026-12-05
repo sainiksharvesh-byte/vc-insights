@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-05T15:11:25+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Adult diaper': 36,263 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Adult diapers and incontinence care did 11 points better than a typical product."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQODB1Y1ItWlZpUF9XelRvcHlEekZLOGQ1eHpHSy1QUnJVSHhvRk9wemNodEx0TFZGcUcxZWM0aUI4V0pDYjlQNWlsVmlham11Q1BmNFNsWDBpWFFmNC1BM3NNM25fakpQM3Y3OGd0Tmxqcm9SX0gtb3FIWWFiT0Y5U1hQb1hscVB2dEl2RDNsdWpXdw?oc=5",
+   "n": 2,
+   "text": "Launch headline, Oct 2026: \"Nobel Hygiene adult diaper brand Friends launches TVC\" (MediaBrief)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Adult diapers and incontinence care."
+  }
+ ],
+ "facts_hash": "d7eae964eb27",
+ "id": "adult_diapers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Adult diaper' was 36,263 in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "This represents a -17% change versus the 12 months before, while the median product changed -27%."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "In Oct 2026, Nobel Hygiene adult diaper brand Friends launched a TVC."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Adult diapers and incontinence care in the last 12 months."
+  }
+ ]
+}

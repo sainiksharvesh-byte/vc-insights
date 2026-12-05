@@ -1,0 +1,45 @@
+{
+ "at": "2026-12-05T15:14:32+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Cruises are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); advertising and promotion (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cruises."
+  }
+ ],
+ "facts_hash": "ad48640a11c0",
+ "id": "cruises",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2
+   ],
+   "text": "Research on Indian cruise consumers shows that convenience, availability, advertising, promotion, sustainability, and ethics are cited as buying drivers across one paper."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "No funding, M&A, IPO headlines, or new brands have been recorded for cruises in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Only one research paper on Indian cruise consumers exists in the database, and none were published since 2024."
+  }
+ ]
+}

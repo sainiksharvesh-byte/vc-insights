@@ -1,0 +1,80 @@
+{
+ "at": "2026-12-05T15:17:40+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Curd': 87,593 in the last 12 months, -23% vs the 12 months before; the median product changed -27%, so Curd, yogurt and buttermilk did 4 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "4 research papers on Indian consumers of Curd, yogurt and buttermilk are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); family, friends and social influence (1 papers); health and safety (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: smöoy (2), Epigamia (1), Heritage Foods (1), Myfroyoland (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: smöoy (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONkY2YXliQTNYR1c1cWNuV3FzdWd1RW5IUXZOSW9SbThXMTQ3bjh4QTUyc2xQczZkZTlfaWZidmRielE3dUhzM2pNSXlVdjc5YUNKZHcyWkY5Q0g1TzJCZjRSaGlCOEFlTnE5V2QtUGtFRnBEWG1kSWhhU2xsbEpIN0JJa3FEYmlFOUpvVEVJWHpiQ3d4VElnakhJaUxSLUJHYWphZS0zd0RLci1iQTdtZVExcDYtNnpsXzRVX1dzSDlwM2tuQ0hycnVCdjUyX1k?oc=5",
+   "n": 6,
+   "text": "Launch headline, Sep 2026: \"Franchise TV Exclusive: French Brand Yogurt Factory Opens New Outlet in Hyderabad\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVlMwdE03aU9XWVBNQ2hnbmFkaG01eW92UVAtMU5vck95S01UekZKRS1rRkFUa0IzQU9WZzVRYW9Qa05maW82VVJyOFM1TkQtMEVHOHA0dEVsWlU4SkVqQXhJQXlRM053NkdubzdzQ21MRWlyNy16cDlDY0lleXQwMlJxQzRUejMyU1ZuX0MwWjR6Q1ZOS2QyYUd3WDZ6cnc0aTBQSUdDZWtUTjhlb0YtcWRWNTBqRDAwZk1rQ0xzQ2ktSmR5QjNBdDMwLW1IdU5E0gHWAUFVX3lxTE5mWkdIYkVDa0VGZmJmNk5UdDlSUEoxMDAxVHlWZVRGVkdNRGw2UEdDZ09iQXJSY0N2eXNYNWRqTkFPd0JGN25peWRlaXZsb2tCX3RIdUpzUE5GYU9GUkpjcjBzdHpyTmhhT2V1MDZkdk4zVF9BR3Q3QTk0X0FtRWpFWExZelhJaHI4Sm9WYmxmMkZCMTk0SjQzbUhJNkk1UUhiOGVoMDNMR3JhTi15bUlJZkxveGk3TU55b0paOC05ZmNHdnMtY2NGOEV4NEQ1M3luS0d2SlE?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Nov 2026: \"FSSAI mandates new logo on milk, curd and paneer packets from July 1, 2028: What to know\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGtkbTViOXNHWGh2UXQwMnRWVGd4QnFPNXNJTVhUMXdtcUVleXFFd3poOW1na2RPMXEyYk0tNE4ya05tbVdUZGY5SW1Uc2hyMmFuWjV4TDVKVDIzb3ZNYkdxVk5SSEVxSDVQQzhiaWJ0aC00M3NQWktjZEluajU5UHk2NVhhYkdkeGVkRlNFQ0NSN1VpbmIwZWoydmFKQ1JRbEhfTXhYZGFlNlhh?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Sep 2026: \"Dahi Handi Rules Explained: How Human Pyramids Are Organised Safely\" (Outlook India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Curd, yogurt and buttermilk."
+  }
+ ],
+ "facts_hash": "5a0ee4a8a585",
+ "id": "curd_yogurt",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months, smöoy (Aug 2026) is the only new brand named for Curd, yogurt and buttermilk."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies most often named in business headlines are smöoy (2), Epigamia (1), Heritage Foods (1), and Myfroyoland (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name income, age and demographics (3 papers) as the most frequent drivers of buying."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines for this category in the last 12 months."
+  }
+ ]
+}

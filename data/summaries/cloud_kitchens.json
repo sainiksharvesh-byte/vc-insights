@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:15:20+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Virtual restaurant': 90,174 in the last 12 months, -4% vs the 12 months before; the median product changed -27%, so Cloud kitchens did 23 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "4 research papers on Indian consumers of Cloud kitchens are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); brand image, trust and loyalty (3 papers); innovation and new features (2 papers); sustainability and ethics (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cloud kitchens."
+  }
+ ],
+ "facts_hash": "543feebd2ca7",
+ "id": "cloud_kitchens",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Virtual restaurant' was 90,174 in the last 12 months, -4% vs the 12 months before; the median product changed -27%, so Cloud kitchens did 23 points better than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cloud kitchens."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); brand image, trust and loyalty (3 papers); innovation and new features (2 papers); sustainability and ethics (2 papers)."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "4 research papers on Indian consumers of Cloud kitchens are in the database; 4 were published since 2024."
+  }
+ ]
+}

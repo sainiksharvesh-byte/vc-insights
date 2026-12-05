@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:14:10+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "2 research papers on Indian consumers of Cookies and premium biscuits are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (2 papers); health and safety (1 papers); habit and familiarity (1 papers); quality and performance (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cookies and premium biscuits."
+  }
+ ],
+ "facts_hash": "b9b671b4cfd8",
+ "id": "cookies",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Two research papers on Indian consumers of Cookies and premium biscuits are in the database, with one published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name perceived risk, privacy and security as drivers of buying most often across two papers, while health and safety, habit and familiarity, and quality and performance are cited in one paper each."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cookies and premium biscuits."
+  }
+ ]
+}

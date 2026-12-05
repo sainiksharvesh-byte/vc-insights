@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:24:39+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Nail polish': 76,197 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Nail polish and nail care did 3 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: nailinit (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: nailinit (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmhwQWJ1ZFpYWDNLekdQUWJyYXctZzFEclVDbE1aRk13MDVyWkpKR2RQZktoQmNiWkJkVjktWW5uTWJ6UnBWWGN4QUtZb09wUzVSMzBkbVIzWF9rX1psNWhRUE40bGdDMGNqUENvVDFlUGc1SGV4SGhiSWlraWNtNnlrZy01T1JfLVhIWnVOdVJkaWFGMDBmZFF2VFQ?oc=5",
+   "n": 4,
+   "text": "Funding headline, Feb 2026: \"Pre-seed funding fuels nailinit, India’s new-age nail care brand\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Nail polish and nail care."
+  }
+ ],
+ "facts_hash": "6c4c4c1026ec",
+ "id": "nail_care",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "In the last 12 months, one company named nailinit received pre-seed funding and was identified as a new brand in February 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database records exactly one funding headline and one new brand for Nail polish and nail care during this period."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Nail polish' fell by 24% in the last 12 months, yet Nail polish and nail care performed 3 points better than a typical product which saw a median change of -27%."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Among companies named most often in business headlines, nailinit appears once."
+  }
+ ]
+}

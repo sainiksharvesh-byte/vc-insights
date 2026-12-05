@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:19:42+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "4 research papers on Indian consumers of Embedded insurance are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Embedded insurance."
+  }
+ ],
+ "facts_hash": "11a6d47a93b2",
+ "id": "embedded_insurance",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Four research papers on Indian consumers of Embedded insurance are in the database, with four published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name convenience and availability as drivers of buying in one paper, while income, age and demographics are cited in another."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Embedded insurance."
+  }
+ ]
+}

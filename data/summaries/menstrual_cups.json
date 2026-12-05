@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:38:29+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Menstrual cup': 57,203 in the last 12 months, -52% vs the 12 months before; the median product changed -27%, so Menstrual cups, tampons and period underwear did 25 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "2 research papers on Indian consumers of Menstrual cups, tampons and period underwear are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (2 papers); health and safety (1 papers); family, friends and social influence (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Menstrual cups, tampons and period underwear."
+  }
+ ],
+ "facts_hash": "de195d38c84c",
+ "id": "menstrual_cups",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Menstrual cup' was 57,203 in the last 12 months, representing -52% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Menstrual cups, tampons and period underwear did 25 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include sustainability and ethics (2 papers), health and safety (1 papers), family, friends and social influence (1 papers), and price and affordability (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Menstrual cups, tampons and period underwear."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:27:50+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Online counseling': 3,007 in the last 12 months, -48% vs the 12 months before; the median product changed -27%, so Mental health and therapy apps did 21 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Mental health and therapy apps are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); price and affordability (2 papers); convenience and availability (1 papers); social media and influencers (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mental health and therapy apps."
+  }
+ ],
+ "facts_hash": "98b0eae937d1",
+ "id": "mental_health",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on online counseling fell by 48% in the last 12 months, with Mental health and therapy apps performing 21 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name health and safety as the most frequent driver of buying, followed by price and affordability, convenience and availability, and social media and influencers."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mental health and therapy apps in the last 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "There are 3 research papers on Indian consumers of Mental health and therapy apps in the database, with 2 published since 2024."
+  }
+ ]
+}

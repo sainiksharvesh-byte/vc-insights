@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:20:35+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "2 research papers on Indian consumers of Dermatology and hair clinics are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dermatology and hair clinics."
+  }
+ ],
+ "facts_hash": "1c543df39b65",
+ "id": "dermatology",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Two research papers on Indian consumers of Dermatology and hair clinics are in the database; 1 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying include health and safety (2 papers); quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dermatology and hair clinics."
+  }
+ ]
+}

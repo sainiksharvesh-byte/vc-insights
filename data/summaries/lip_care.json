@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:22:33+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Lip balm': 30,428 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Lip care did 0 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Oteria (1), La Pink (1), Mamaearth (1), Annapoora Hotel (1), Deconstruct Skincare (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Lip care."
+  }
+ ],
+ "facts_hash": "c0734c51ed70",
+ "id": "lip_care",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Lip care."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Oteria, La Pink, Mamaearth, Annapoora Hotel, and Deconstruct Skincare."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Lip balm' totaled 30,428 in the last 12 months, which is -28% vs the 12 months before."
+  }
+ ]
+}

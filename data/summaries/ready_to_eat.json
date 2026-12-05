@@ -1,0 +1,77 @@
+{
+ "at": "2026-12-05T15:27:05+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Convenience food': 37,079 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Ready-to-eat meals did 1 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "12 research papers on Indian consumers of Ready-to-eat meals are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); sustainability and ethics (2 papers); convenience and availability (2 papers); taste, smell and sensory appeal (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: PepsiCo India (1), Doritos (1), Kurkure (1), Licious (1), Emami Agrotech (1), WeMe (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Licious (Aug 2026), WeMe (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdWxoYWMxOC1WOVdYX0xBMGVyRDlBM0Z3T2o5RjdudDBTTU9Vcm1PZEplc0t6UDRyLWZHQUw2c0RtV1ozdk1wV0h4OVpUX2NWdW5yb1d2ZEhjZ3dFY3lXY1RGSVlncTE3TVVyck5WTG1ySEpTc0ZodUxWdjBlbERqUmZvRDdSVkRzbl85cnYtdXJKdE5HU3ZIS2p0X3ozNXRPVmloVGxDb2NXZDU5eGNEUDN3?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"PepsiCo India launches ready-to-eat snacking kits under Doritos, Kurkure\" (afaqs!)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Ready-to-eat meals."
+  }
+ ],
+ "facts_hash": "b2d9b8ea5674",
+ "id": "ready_to_eat",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, news headlines mention PepsiCo India, Doritos, Kurkure, Licious, Emami Agrotech, and WeMe as active companies in the Ready-to-eat meals category."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands named for Ready-to-eat meals include Licious in Aug 2026 and WeMe in Aug 2026."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "A launch headline from Nov 2026 states that PepsiCo India launches ready-to-eat snacking kits under Doritos, Kurkure."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name income, age and demographics as the most often cited drivers of buying, followed by sustainability and ethics, convenience and availability, and taste, smell and sensory appeal."
+  },
+  {
+   "facts": [
+    1,
+    7
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines for Ready-to-eat meals in the last 12 months, while Wikipedia readership for Convenience food declined -28% with Ready-to-eat meals performing 1 points worse than a typical product."
+  }
+ ]
+}

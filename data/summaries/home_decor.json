@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:23:49+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Interior design': 122,581 in the last 12 months, -4% vs the 12 months before; the median product changed -27%, so Home decor did 23 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Home decor are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home decor."
+  }
+ ],
+ "facts_hash": "bb7b3b107792",
+ "id": "home_decor",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Interior design' was 122,581 in the last 12 months, showing a -4% change versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "While the median product changed -27%, Home decor did 23 points better than a typical product during that period."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance (1 papers) and sustainability and ethics (1 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home decor."
+  }
+ ]
+}

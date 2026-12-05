@@ -1,0 +1,45 @@
+{
+ "at": "2026-12-05T15:13:32+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Board games and puzzles are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Board games and puzzles."
+  }
+ ],
+ "facts_hash": "18870ba57ec2",
+ "id": "board_games",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2
+   ],
+   "text": "Research on Indian consumers of board games and puzzles shows that income, age and demographics are the most often named drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for board games and puzzles."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Only 1 research paper on Indian consumers of board games and puzzles is in the database; 0 were published since 2024."
+  }
+ ]
+}

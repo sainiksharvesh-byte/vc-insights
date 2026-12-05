@@ -1,0 +1,87 @@
+{
+ "at": "2026-12-05T15:15:22+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Bread': 538,708 in the last 12 months, +30% vs the 12 months before; the median product changed -27%, so Bread did 58 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Bread are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); habit and familiarity (2 papers); perceived risk, privacy and security (1 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Bonn (3), Bimbo Bakeries India (1), Kati Patang Lifestyle (1), ChatGPT (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDlZQzJ3MzAwMGxIU2V0VzliMkkwNWVXaWMydFQ4SkFVYnVwVEh6M0RwYlB2a0NjYUpZX3haN3A4YUdfbXlrZlJUeDhZT0FiTF91cDJwZEhReGpYSGJvZkxsZkp5cnlnSF9sczRYdUpMSnNOWjBlSkhyZW9PSFJaTG1MU2pVdWtWS1dhc1RSdEwwaDdSVWdlVGRQUGRxdkJDa1RmekU1TFBQOTJjSDd2dWFXREVka3NmWldHbDJrNNIBxAFBVV95cUxNYWp2WTNfMnhHcVVTZ19iNlR1OHc2YTJjWVU3Tjc5QzhYYWR3RjhKcG1TZmsyVzhDTkdKVkZyUDZSM1o2VDh5UFlicmsycEl5STBCM3FXRHhfVk1lcnp4SGlHMk5iSW9CM1NzUkxsM1NSaHJsN005V0xnbV9FdkVUS3BndW1YcHFzZXU2SGlKYWMzNWxORW5la3hqVjhGWXpTMkhQUHMtWmdqZms1WVhDTnhfUGVsR3pHdE42QnV5RzMybkww?oc=5",
+   "n": 5,
+   "text": "M&A headline, Oct 2026: \"Kati Patang Lifestyle To Acquire 10% Stake In Bread Private Limited Via Share Swap\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbnRTeC0yRTV6WThwNlhnOWRKa1RzUU5GNDZHRkRPa2kxZDlWVGVGYk9VaDUzcmVVdkhaN2lqZ3hkLVVqV19GTE9YdlBXYzJUZFBmVkZSV1N4X0c4SzVUVHdHSXNlWFhUb0I4amhBSzFuM1otOENMMUpxUE9fMXBuOTNmMzdnNUY3WjZ1MWtDWUxTdGxzTDNXaXo1NDdjSHNLMk9pUFFZRGR6UQ?oc=5",
+   "n": 6,
+   "text": "Launch headline, Oct 2026: \"Bonn Group becomes the first bread brand in India to launch on ChatGPT Ads\" (India Technology News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTHRjY2VZc2I0cnMwdTlfWlhuWkx2WS1HZlFDeFltaVQwZlQ3V0I2aWdUZEljMXp0U015NVlvb0o0NU1RSVp0NHU4M0FTQ2pFT0FFbEs3Qm13UkZfQmU4?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Jun 2016: \"India food watchdog bans 'toxic' bread chemical\" (BBC)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UNGExb3JheXdBdFRtbHhRdTBUeWxqYnNydVVlVGxIVldlLUpoQVlnTUtwbWJPTFg3ZGhHaHZEbW5XOHBnODI0Q1FLLVJVVERFUUlsSTFpV2k0Tk42LXFJ?oc=5",
+   "n": 8,
+   "text": "Regulation headline, May 2016: \"India food watchdog for ban on 'toxic bread'\" (BBC)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Bread."
+  }
+ ],
+ "facts_hash": "9a2d667ff17c",
+ "id": "bread",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Bread' reached 538,708 in the last 12 months, representing a +30% increase versus the previous 12 months."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Bread."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Bonn (3), Bimbo Bakeries India (1), Kati Patang Lifestyle (1), and ChatGPT (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "A M&A headline from Oct 2026 states 'Kati Patang Lifestyle To Acquire 10% Stake In Bread Private Limited Via Share Swap' and a launch headline from Oct 2026 notes 'Bonn Group becomes the first bread brand in India to launch on ChatGPT Ads'."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are health and safety (2 papers), habit and familiarity (2 papers), perceived risk, privacy and security (1 papers), and brand image, trust and loyalty (1 papers)."
+  }
+ ]
+}

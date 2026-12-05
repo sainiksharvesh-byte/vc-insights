@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:44:41+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Tiffin and meal subscriptions are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); usefulness and ease (technology) (1 papers); family, friends and social influence (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tiffin and meal subscriptions."
+  }
+ ],
+ "facts_hash": "68ff266cc06d",
+ "id": "tiffin_services",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that convenience, availability, usefulness, ease of technology, and social influence are the primary drivers for buying tiffin and meal subscriptions in India."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "No new brands, funding, M&A deals, or IPO headlines have been recorded for this category in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains only one research paper on Indian consumers of tiffin and meal subscriptions, with zero papers published since 2024."
+  }
+ ]
+}

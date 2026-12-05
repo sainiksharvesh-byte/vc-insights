@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:51:29+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Home automation': 59,143 in the last 12 months, -39% vs the 12 months before; the median product changed -27%, so Smart home devices and security cameras did 11 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "9 research papers on Indian consumers of Smart home devices and security cameras are in the database; 6 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (4 papers); price and affordability (2 papers); income, age and demographics (2 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Smart home devices and security cameras."
+  }
+ ],
+ "facts_hash": "b66fa1225f1d",
+ "id": "smart_home",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Home automation' fell by 39% in the last 12 months, with Smart home devices and security cameras performing 11 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Smart home devices and security cameras in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance (4 papers), price and affordability (2 papers), income, age and demographics (2 papers), and sustainability and ethics (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "There are 9 research papers on Indian consumers of Smart home devices and security cameras in the database, with 6 published since 2024."
+  }
+ ]
+}

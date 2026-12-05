@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:15:56+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Comics, webtoons and anime are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: social media and influencers (1 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Comics, webtoons and anime."
+  }
+ ],
+ "facts_hash": "6268b6d373ba",
+ "id": "comics_webtoons",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that social media, influencers, brand image, trust and loyalty are the most often cited drivers of buying for Comics, webtoons and anime in India."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months, there have been 0 funding, M&A or IPO headlines and 0 new brands named for this category."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Only 1 research paper on Indian consumers of Comics, webtoons and anime is in the database, with 1 published since 2024."
+  }
+ ]
+}

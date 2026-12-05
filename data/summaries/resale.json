@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:46:55+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Reseller': 15,656 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Resale and recommerce did 5 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "11 research papers on Indian consumers of Resale and recommerce are in the database; 8 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (4 papers); perceived risk, privacy and security (4 papers); family, friends and social influence (3 papers); sustainability and ethics (3 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Resale and recommerce."
+  }
+ ],
+ "facts_hash": "7a131061f195",
+ "id": "resale",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Reseller' fell by 32% in the last 12 months, performing 5 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Resale and recommerce in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name brand image, trust and loyalty (4 papers), perceived risk, privacy and security (4 papers), family, friends and social influence (3 papers), and sustainability and ethics (3 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "There are 11 research papers on Indian consumers of Resale and recommerce in the database, with 8 published since 2024."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:21:05+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "108 research papers on Indian consumers of Creator economy are in the database; 98 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: social media and influencers (90 papers); brand image, trust and loyalty (64 papers); advertising and promotion (28 papers); quality and performance (28 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Creator economy."
+  }
+ ],
+ "facts_hash": "beec29721c69",
+ "id": "creator_economy",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research on Indian consumers of Creator economy includes 108 papers in the database, with 98 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying are social media and influencers (90 papers), brand image, trust and loyalty (64 papers), advertising and promotion (28 papers), and quality and performance (28 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Creator economy."
+  }
+ ]
+}

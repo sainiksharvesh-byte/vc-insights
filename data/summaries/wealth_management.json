@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:42:21+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "52 research papers on Indian consumers of Wealth management and advisory are in the database; 45 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (17 papers); perceived risk, privacy and security (16 papers); income, age and demographics (11 papers); usefulness and ease (technology) (10 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Wealth management and advisory."
+  }
+ ],
+ "facts_hash": "a1672e08e465",
+ "id": "wealth_management",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 52 research papers on Indian consumers of Wealth management and advisory, with 45 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name brand image, trust and loyalty as drivers in 17 papers, perceived risk, privacy and security in 16 papers, income, age and demographics in 11 papers, and usefulness and ease of technology in 10 papers."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Wealth management and advisory."
+  }
+ ]
+}

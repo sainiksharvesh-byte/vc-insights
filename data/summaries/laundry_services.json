@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:30:13+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Self-service laundry': 32,467 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Laundry and home services did 10 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "5 research papers on Indian consumers of Laundry and home services are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); income, age and demographics (1 papers); quality and performance (1 papers); perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laundry and home services."
+  }
+ ],
+ "facts_hash": "4a1e03a8287f",
+ "id": "laundry_services",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Self-service laundry' was 32,467 in the last 12 months, representing a -37% decline compared to the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "This category performed 10 points worse than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name brand image, trust and loyalty as drivers of buying in 3 papers, with other factors including income, age and demographics in 1 paper, quality and performance in 1 paper, and perceived risk, privacy and security in 1 paper."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laundry and home services."
+  }
+ ]
+}

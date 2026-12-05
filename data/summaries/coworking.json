@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:18:36+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Co-living': 18,811 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Co-living and co-working did 2 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Co-living and co-working are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: habit and familiarity (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Co-living and co-working."
+  }
+ ],
+ "facts_hash": "76e4e7d25f6f",
+ "id": "coworking",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Co-living' was 18,811 in the last 12 months, -30% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Co-living and co-working did 2 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Co-living and co-working."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying: habit and familiarity (1 papers)."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "1 research papers on Indian consumers of Co-living and co-working are in the database; 0 were published since 2024."
+  }
+ ]
+}

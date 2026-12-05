@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:39:55+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Supermarket': 118,823 in the last 12 months, -23% vs the 12 months before; the median product changed -27%, so Supermarkets and modern retail did 5 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "54 research papers on Indian consumers of Supermarkets and modern retail are in the database; 19 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (16 papers); income, age and demographics (12 papers); convenience and availability (11 papers); price and affordability (11 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Supermarkets and modern retail."
+  }
+ ],
+ "facts_hash": "12e0f6ed3f49",
+ "id": "modern_retail",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Supermarket' was 118,823 in the last 12 months, representing -23% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Supermarkets and modern retail did 5 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "54 research papers on Indian consumers of Supermarkets and modern retail are in the database, with 19 published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include quality and performance (16 papers), income, age and demographics (12 papers), convenience and availability (11 papers), and price and affordability (11 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Supermarkets and modern retail."
+  }
+ ]
+}

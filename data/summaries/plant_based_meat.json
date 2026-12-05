@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-05T15:44:02+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Meat alternative': 41,173 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Plant-based meat did 9 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "8 research papers on Indian consumers of Plant-based meat are in the database; 5 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (4 papers); health and safety (3 papers); taste, smell and sensory appeal (2 papers); price and affordability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Hilton Hotels (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plant-based meat."
+  }
+ ],
+ "facts_hash": "7766a60944d2",
+ "id": "plant_based_meat",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Meat alternative' fell by 37% in the last 12 months, with Plant-based meat performing 9 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research papers on Indian consumers of Plant-based meat number 8 in the database, with 5 published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include sustainability and ethics (4 papers), health and safety (3 papers), taste, smell and sensory appeal (2 papers), and price and affordability (2 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Hilton Hotels is the only company named in business headlines for Plant-based meat in the last 12 months."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plant-based meat in the last 12 months."
+  }
+ ]
+}

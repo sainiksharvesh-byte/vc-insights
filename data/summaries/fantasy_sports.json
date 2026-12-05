@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:22:05+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Fantasy sport': 23,489 in the last 12 months, -41% vs the 12 months before; the median product changed -27%, so Fantasy sports and real-money gaming did 14 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Fantasy sports and real-money gaming are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fantasy sports and real-money gaming."
+  }
+ ],
+ "facts_hash": "c7cedeb80545",
+ "id": "fantasy_sports",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on fantasy sport fell by 41% in the last 12 months, performing 14 points worse than a typical product which saw a median change of -27%."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for fantasy sports and real-money gaming in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "One research paper identifies quality and performance as the most often named drivers of buying among Indian consumers."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "No research papers on Indian consumers of fantasy sports and real-money gaming were published since 2024."
+  }
+ ]
+}

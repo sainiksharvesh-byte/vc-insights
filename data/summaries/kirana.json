@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:22:06+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "39 research papers on Indian consumers of Kirana stores and general trade are in the database; 20 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (11 papers); price and affordability (9 papers); convenience and availability (8 papers); income, age and demographics (8 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kirana stores and general trade."
+  }
+ ],
+ "facts_hash": "cfe7170e7489",
+ "id": "kirana",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains 39 research papers on Indian consumers of Kirana stores and general trade, with 20 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name quality and performance (11 papers), price and affordability (9 papers), convenience and availability (8 papers), and income, age and demographics (8 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kirana stores and general trade."
+  }
+ ]
+}

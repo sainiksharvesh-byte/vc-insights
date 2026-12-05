@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-05T15:24:06+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Confectionery store': 128,134 in the last 12 months, +625% vs the 12 months before; the median product changed -27%, so Sweets (mithai) and Indian snacks chains did 653 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "4 research papers on Indian consumers of Sweets (mithai) and Indian snacks chains are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: innovation and new features (2 papers); brand image, trust and loyalty (2 papers); advertising and promotion (2 papers); health and safety (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sweets (mithai) and Indian snacks chains."
+  }
+ ],
+ "facts_hash": "d55945e827c9",
+ "id": "mithai",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Confectionery store' reached 128,134 in the last 12 months, representing a +625% increase versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "During this period, Sweets (mithai) and Indian snacks chains performed 653 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name innovation and new features, brand image, trust and loyalty, advertising and promotion, and health and safety as drivers of buying."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database holds 4 research papers on Indian consumers of Sweets (mithai) and Indian snacks chains, with 3 published since 2024."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sweets (mithai) and Indian snacks chains."
+  }
+ ]
+}

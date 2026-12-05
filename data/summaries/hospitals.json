@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:27:38+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Hospital': 167,156 in the last 12 months, -21% vs the 12 months before; the median product changed -27%, so Hospitals did 6 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "61 research papers on Indian consumers of Hospitals are in the database; 20 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (24 papers); health and safety (17 papers); brand image, trust and loyalty (12 papers); income, age and demographics (7 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hospitals."
+  }
+ ],
+ "facts_hash": "a2cc43c652f9",
+ "id": "hospitals",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Hospital' was 167,156 in the last 12 months, which is -21% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Hospitals did 6 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (24 papers), health and safety (17 papers), brand image, trust and loyalty (12 papers), and income, age and demographics (7 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hospitals."
+  }
+ ]
+}

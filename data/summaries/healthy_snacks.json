@@ -1,0 +1,83 @@
+{
+ "at": "2026-12-05T15:20:04+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Euryale ferox': 88,975 in the last 12 months, -41% vs the 12 months before; the median product changed -27%, so Healthy snacks (makhana, bars, millet snacks) did 14 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Healthy snacks (makhana, bars, millet snacks) are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Twiddles (1), Open Secret (1), Agri univ (1), Good Goodies (1), Cutis Consumer (1), RiteBite Max Protein (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Twiddles (Nov 2026), Open Secret (Jul 2026), Good Goodies (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qYzRyM3NSa2lSVXRheFNCSUVhZjFuRjhZVXBybmxOa0xOZGNoMzFJNGF6WHFOS0xDQlJfMEoxT2lIRFZnZ2hvb01RZEhndlBlQkdqeW1vaGMtbzFzVG5qN1Y0ZVBGR2JQcE9wVHJKdTlCWHhBMGc5U3loV3o4Tkk?oc=5",
+   "n": 5,
+   "text": "Funding headline, Oct 2026: \"Mr. Makhana Startup Deep Dive: Funding, Model, Risks\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTAzNHNuWEUzTkthRlh4QkJXLW9USm1hbl9EWnQydUpjSjgxYjVqZGhXbGhBc2h1WkJGSUtHLUpXNUVuLUFuYXRET2JlVkVOd1VpTEdjX0JlRS0wX0Q3eFpXQmhidVd3Z3duSU9GN29tUVVFaHdVc09WYnNVVjRTeGhzVHJRQjFN?oc=5",
+   "n": 6,
+   "text": "Funding headline, Jul 2026: \"Healthy snacks brand Open Secret raises over Rs 50 Cr funding\" (YourStory.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYi1wTzh2XzlaUzhUSFRjeXVwZ2xZdFRoLURKSHVXcjJrYjhUNTVEOGd2RE9aT3hoaFEyR2h3aFN5ZG5MSzZFTEVBY29DMUw4OFRRdDBId3NkakZSZUNSSklVUy02Q0JZcWtVanFYTndRSlJFS092LTFfeVBXRTZFYVNHUmdIdUtwRF81bS0ydF9UaFNTUmNsUHZzSlFUeklwazFyaQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Yuvraj Singh’s Twiddles Launches its First Range of Protein Bars\" (Passionate In Marketing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZnQ0WU04dzl0UHZ3NUxDX09mcWpUS2pNNFZmQkR5ZVYzajAxSGYzTFZWdnpjSVh0em16YkRld1RERGpjaU5GeGZLX0JhY21yN1NOdXdDV3dJYlZBZUs4LWdObTRENnFEbjdxVGYwajRSN0tZT1o0QkVMWkdnOGVON19UbFN6amhySEJxVTcxOVFmempqc21Kc2dMZF9wcTg4bVZ4dXktMGxsOFduNi1aUnhaTWtNUmVyMzU5cDdacUNTb1k2OExoRzQya2xINjFGa3pwTV8wc1dzRmRVenRlcGVIdVpwSzVxZElR0gH4AUFVX3lxTE5hbU5RUVlvT0ozR3FJUjRQbG9JVmNKcktwWTZXdlpWbE00ZGR2N0VpdFdFemhJM3ltaVlCSnNLTTV3aTAwZEY0WXdQbGVKQWw5dE9fanU1ejRJREs1MHg4a04tZGIzbGJwdHRzVjRxMGNYU1gxWXVSRU56MjZFMW5FQ2c0VWlDeVVxejlxYmlYSTE0M1k1X1BsTGtCLW9wYjZ4dzBSN3oybnR1Mi1rSGtyZ2p3czNHNHI2SXFtWEJZYVlJWmNqRlNyZmVFV2hSXzYwd1lzYV82OFpVM2dCdy00NHQ2VmVSZ2ladDNpbkVDOXZ5cDFQYlVX?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"AAU and NABARD Form Strategic Alliance to Launch Makhana Cultivation in Nine Assam Districts\" (The Sentinel - of this Land, for its People)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 3 new brands named for Healthy snacks (makhana, bars, millet snacks)."
+  }
+ ],
+ "facts_hash": "cfb1c067a3a6",
+ "id": "healthy_snacks",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "text": "In the last 12 months, Twiddles launched its first range of protein bars in November 2026, while Open Secret raised over Rs 50 Cr funding in July 2026 and Good Goodies was named a new brand in April 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Companies most often appearing in business headlines include Twiddles, Open Secret, Agri univ, Good Goodies, Cutis Consumer, and RiteBite Max Protein."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research indicates that readership for the English Wikipedia article 'Euryale ferox' dropped 41% in the last 12 months, with Healthy snacks (makhana, bars, millet snacks) performing 14 points worse than a typical product."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "The database holds two funding, M&A or IPO headlines and three new brands named for this category in the last 12 months."
+  }
+ ]
+}

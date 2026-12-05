@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:38:26+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Short-form content': 106,165 in the last 12 months, +66% vs the 12 months before; the median product changed -27%, so Short video and creator platforms did 93 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "16 research papers on Indian consumers of Short video and creator platforms are in the database; 15 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (7 papers); social media and influencers (5 papers); quality and performance (3 papers); advertising and promotion (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Short video and creator platforms."
+  }
+ ],
+ "facts_hash": "0c497d1853f7",
+ "id": "short_video",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Short-form content' reached 106,165 in the last 12 months, representing a +66% increase versus the previous 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name brand image, trust and loyalty (7 papers), social media and influencers (5 papers), quality and performance (3 papers), and advertising and promotion (2 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database holds 16 research papers on Indian consumers of Short video and creator platforms, with 15 published since 2024."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Short video and creator platforms."
+  }
+ ]
+}

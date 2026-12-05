@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:39:38+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Yoga': 504,336 in the last 12 months, -27% vs the 12 months before; the median product changed -27%, so Yoga and meditation did 0 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "17 research papers on Indian consumers of Yoga and meditation are in the database; 12 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (7 papers); price and affordability (4 papers); income, age and demographics (3 papers); health and safety (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Yoga and meditation."
+  }
+ ],
+ "facts_hash": "28b7722c8cc6",
+ "id": "yoga",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia content on 'Yoga' totaled 504,336 in the last 12 months, representing a -27% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database contains 17 research papers on Indian consumers of Yoga and meditation, with 12 published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings most often name sustainability and ethics (7 papers), price and affordability (4 papers), income, age and demographics (3 papers), and health and safety (2 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Yoga and meditation."
+  }
+ ]
+}

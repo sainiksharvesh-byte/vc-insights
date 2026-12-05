@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-05T15:29:09+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Children's clothing': 13,295 in the last 12 months, -4% vs the 12 months before; the median product changed -27%, so Kids' wear did 24 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: MiniKlub (1), Angel & Rocket (1), SageOne (1), Karnika Industries (1), Odette (1), Apparel Group (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFFKbDlOdGtnMkhtNkFDeXlVVV9FQzQzYlRBbF84WHRkUVJyNFVzYnFwWE1hUEJNZV94dnhTWXFmQmI4R0laazdQVjJ1UzlNVEdpV3RtQVZkTG9nQzlTMW1uYXd2akxPQS1oTFJDcjlJUXZyd0FxbktBT1JzSEJoUExiN0JaRU95Zk1BR1dZX0pRcExDOWJLOUY1aEE3WjdMSmEyM1RpYS1PZGlGaEVYc1ZxYVdZWVJLTk1aeEdmR19UUlp0NHkwTW1OSdIB0AFBVV95cUxQQlNsa3lKUjRkb2Q3SURWaDZvZEIyNE9DZU1PeDZ0ZFV2X3YwYXdjU0ZZQ2JfR2hJMnliY2JNdXhiS2E0cXVoR1VVZllIV2FGOG1rY0xaaTlkd216a2FKZ2tKektjWk01aXY0VndIWjNWdEgxcXhWSGtxa0k2V2xtQVI2eTkzMTVscktPdmNqSF9zenBNOHd4bmN3WGthUU15MWVvcF83Sk9qTTZLamNwM1dUMkhjTUQyeDBJejRCVUUtcVo4ZDE2RkFyMUtXck9M?oc=5",
+   "n": 3,
+   "text": "M&A headline, Jul 2026: \"SageOne buys 3.2% stake in kidswear manufacturer Karnika Industries\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc1RkdjZuRnVNU2c5aFNJS3JXUWxQQ2ZaRml0bzUyb1gyY25tS3o3UkZjTjFNZTNWRUdSakNQRnluVkFSMXMxZUJNZzgyX2YxUzVvN2s2TDMwd0hyRTh1a3NDX2pJTUlJb1JmSFpJQ1dGek8wek5vV29kREFGa1VYc0FTZ0lwMVA2ajJhYzRkMGxxdEF6YjZvTVV1NjJ2SmRJODVlTloyU3BGUm1GdVVwN2M2RjREMkliVjZYYmhJNjBBcFRRcklOV0ZMNHdfbUt6c0JzT1lSUmZJZw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Sep 2026: \"Premium Kidswear Brand MiniKlub Strengthens Its Physical Footprint; Plans to Unveil New Retail Identity\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZnpSV2FZVzJFQXR5N3RlQjlhcnVlSU9ieEpjdmI3ZGVHQ1F5YVRqc3lrX3RhNl9ZS2ZlUTVfcGhjRUxadmtTRHRqajJaTDRNWHZvcV9Eeng4UUVmSFN0SlJwNVNRS2tOaEt4VmRIT1Y3Rjd2VWZFVHppeWJDR3E0NkRRNkpLLVh5Yjd6ZkpMQS1PRllzS0MxX3pwRTFvWDByZi1ENXZlRUM2TDRqSzJXQlh2anh6dVAtTm5qMXE5dnNCNVVoT1Y2Uw?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Feb 2026: \"Inside an Indian kidswear label where fun meets functionality\" (Forbes India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Kids' wear."
+  }
+ ],
+ "facts_hash": "e96c87934231",
+ "id": "kids_wear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Children's clothing' was 13,295 in the last 12 months, representing a -4% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Kids' wear did 24 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include MiniKlub (1), Angel & Rocket (1), SageOne (1), Karnika Industries (1), Odette (1), and Apparel Group (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In Jul 2026, 'SageOne buys 3.2% stake in kidswear manufacturer Karnika Industries' appeared as an M&A headline on Moneycontrol.com."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A launch headline from Sep 2026 stated 'Premium Kidswear Brand MiniKlub Strengthens Its Physical Footprint; Plans to Unveil New Retail Identity' in Indian Retailer."
+  }
+ ]
+}

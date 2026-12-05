@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:24:02+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'E-scooter': 30,766 in the last 12 months, +21% vs the 12 months before; the median product changed -27%, so Electric two-wheelers did 49 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "17 research papers on Indian consumers of Electric two-wheelers are in the database; 15 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (10 papers); quality and performance (9 papers); brand image, trust and loyalty (7 papers); sustainability and ethics (5 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric two-wheelers."
+  }
+ ],
+ "facts_hash": "a5060dbaca2c",
+ "id": "electric_two_wheelers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'E-scooter' was 30,766 in the last 12 months, representing a +21% increase versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Electric two-wheelers did 49 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (10 papers), quality and performance (9 papers), brand image, trust and loyalty (7 papers), and sustainability and ethics (5 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric two-wheelers."
+  }
+ ]
+}

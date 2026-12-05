@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:34:27+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Over-the-counter drug': 74,274 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so OTC medicines (pain balms, cough and cold) did 1 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "9 research papers on Indian consumers of OTC medicines (pain balms, cough and cold) are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (4 papers); price and affordability (3 papers); income, age and demographics (2 papers); advertising and promotion (2 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for OTC medicines (pain balms, cough and cold)."
+  }
+ ],
+ "facts_hash": "db480642bb8e",
+ "id": "otc_medicines",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Over-the-counter drug' was 74,274 in the last 12 months, which is -26% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so OTC medicines (pain balms, cough and cold) did 1 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are brand image, trust and loyalty (4 papers); price and affordability (3 papers); income, age and demographics (2 papers); advertising and promotion (2 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for OTC medicines (pain balms, cough and cold)."
+  }
+ ]
+}

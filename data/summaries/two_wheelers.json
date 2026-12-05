@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:37:35+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Two-wheeler': 4,707 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Motorcycles and scooters did 4 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "56 research papers on Indian consumers of Motorcycles and scooters are in the database; 38 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (21 papers); quality and performance (19 papers); brand image, trust and loyalty (19 papers); sustainability and ethics (14 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Motorcycles and scooters."
+  }
+ ],
+ "facts_hash": "c7a2c18fb500",
+ "id": "two_wheelers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Two-wheeler' was 4,707 in the last 12 months, -32% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Motorcycles and scooters did 4 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (21 papers), quality and performance (19 papers), brand image, trust and loyalty (19 papers), and sustainability and ethics (14 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Motorcycles and scooters."
+  }
+ ]
+}

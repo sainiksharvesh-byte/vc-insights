@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:35:10+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "4 research papers on Indian consumers of K-12 edtech and tutoring are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); innovation and new features (1 papers); quality and performance (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for K-12 edtech and tutoring."
+  }
+ ],
+ "facts_hash": "93e60a5bd39b",
+ "id": "k12_edtech",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Four research papers on Indian consumers of K-12 edtech and tutoring are in the database; 3 were published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (2 papers); innovation and new features (1 papers); quality and performance (1 papers)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for K-12 edtech and tutoring."
+  }
+ ]
+}

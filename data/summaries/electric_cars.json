@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:20:01+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Electric car': 130,647 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Electric cars did 10 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "126 research papers on Indian consumers of Electric cars are in the database; 102 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (60 papers); price and affordability (48 papers); quality and performance (37 papers); family, friends and social influence (32 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric cars."
+  }
+ ],
+ "facts_hash": "9f6f79a4dc8a",
+ "id": "electric_cars",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Electric car' fell to 130,647 in the last 12 months, which is -37% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Electric cars did 10 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are sustainability and ethics (60 papers), price and affordability (48 papers), quality and performance (37 papers), and family, friends and social influence (32 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric cars."
+  }
+ ]
+}

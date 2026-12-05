@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-05T15:28:51+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Moisturizer': 39,100 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Moisturisers and creams did 4 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Moisturisers and creams are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); health and safety (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (1), Dot and Key (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ05odDM3YjBzcE45SUtVX25UY3plVU4tanJHb21YWDhPX0tNd0JIZnZKa2lmV3VleTFYdUprYnBGRHNseE1pQ1NpRGdUTUNKdVJHRzFqX0ppN0ZYTGQ5RzJua1hmc2hHdE5FYjNuanN6ejFzSUdweTNCM1lOaDJxaURmLWl2R2pKOVk3RUxnLURzSmtJSF9Nb3JGN3puSDhnZV93V9IBqgFBVV95cUxObG16TW0yaHdmWkRzczFubDEzMHlPZHRtR0tOX0xXMEdfeWZWMjBXaHk3OVFmS1dUNktTM1ZETmdGWTYxSWg0c1ZGSE43dEN6UzdXLWdveDdmU3lTR1hKWFFRSDdzdnFQT1ZHX2pMZ3BUWUU0UDZkMy02aExSLU1wZzhicE51Zm1qdC1Rd25pWlBlXzMyZF9Sdk5zOG81VldSVkZGcm1kTWxUQQ?oc=5",
+   "n": 5,
+   "text": "Launch headline, Oct 2026: \"Dot & Key Launches Evolved Barrier Repair Moisturizer Formulation\" (TheWire.in)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Moisturisers and creams."
+  }
+ ],
+ "facts_hash": "7d1fec443545",
+ "id": "moisturiser",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Moisturizer' was 39,100 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Moisturisers and creams did 4 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); health and safety (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (1), Dot and Key (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A launch headline, Oct 2026 states: 'Dot & Key Launches Evolved Barrier Repair Moisturizer Formulation' (TheWire.in)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Moisturisers and creams."
+  }
+ ]
+}

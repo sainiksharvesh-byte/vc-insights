@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-05T15:46:50+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Weight management': 12,364 in the last 12 months, -50% vs the 12 months before; the median product changed -27%, so Weight management did 23 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "4 research papers on Indian consumers of Weight management are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); perceived risk, privacy and security (2 papers); quality and performance (1 papers); convenience and availability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Weight management."
+  }
+ ],
+ "facts_hash": "f089b67a2e3c",
+ "id": "weight_management",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Weight management' fell by 50% in the last 12 months, performing 23 points worse than a typical product which saw a median change of -27%."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database holds 4 research papers on Indian consumers of Weight management, with 2 published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name health and safety (2 papers), perceived risk, privacy and security (2 papers), quality and performance (1 papers), and convenience and availability (1 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Weight management."
+  }
+ ]
+}

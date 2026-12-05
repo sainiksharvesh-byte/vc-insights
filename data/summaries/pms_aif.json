@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:36:00+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Alternative investment funds are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); perceived risk, privacy and security (1 papers); quality and performance (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Alternative investment funds."
+  }
+ ],
+ "facts_hash": "bf52a066ecaf",
+ "id": "pms_aif",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research on Indian consumers of Alternative investment funds shows that brand image, trust and loyalty are primary drivers alongside perceived risk, privacy and security, quality and performance, as well as income, age and demographics."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months, there have been 0 funding, M&A or IPO headlines and 0 new brands named for Alternative investment funds."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Only 1 research paper on Indian consumers of Alternative investment funds is in the database, with 1 published since 2024."
+  }
+ ]
+}

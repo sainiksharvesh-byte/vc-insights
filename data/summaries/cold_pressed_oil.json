@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-05T15:17:20+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "2 research papers on Indian consumers of Cold-pressed and wood-pressed oils are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); family, friends and social influence (1 papers); advertising and promotion (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cold-pressed and wood-pressed oils."
+  }
+ ],
+ "facts_hash": "585639fc5135",
+ "id": "cold_pressed_oil",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Two research papers on Indian consumers of Cold-pressed and wood-pressed oils are in the database, with one published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name health and safety as drivers of buying most often, followed by family, friends and social influence, advertising and promotion, and price and affordability."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cold-pressed and wood-pressed oils."
+  }
+ ]
+}
