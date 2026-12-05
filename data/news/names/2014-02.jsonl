@@ -1,0 +1,1 @@
+{"at": "2026-12-05T13:13:30+00:00", "id": "eba373c0ca82a6ef", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Cargill", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Leonardo Olive Oil", "new": false, "parent": "Cargill", "role": "other"}], "published": "2014-02-20T08:00:00+00:00", "v": 2}
