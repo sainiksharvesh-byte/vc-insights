@@ -25,7 +25,8 @@ from ..products import mentions
 API = "https://en.wikipedia.org/w/api.php"
 VIEWS = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/"
          "{title}/monthly/2016010100/{end}00")
-UA = "IndiaConsumerInsightsResearch/1.0 (non-commercial research database; monthly, low volume)"
+# Wikimedia's user-agent policy asks scripts for a contact; the project's public site is it (approved by the owner).
+UA = "IndiaConsumerInsightsResearch/1.0 (https://sainiksharvesh-byte.github.io/vc-insights/; non-commercial, low volume)"
 REFRESH_DAYS = 25
 DELAY = 1.0
 
@@ -67,7 +68,8 @@ def resolve(session, titles: list[str]) -> dict[str, str]:
         r.raise_for_status()
         q = r.json().get("query") or {}
         step = {x["from"]: x["to"] for x in q.get("normalized", [])}
-        redir = {x["from"]: x["to"] for x in q.get("redirects", [])}
+        # a redirect to a section ("Air fryer" -> "Convection oven#Air fryer") would count the whole bigger article
+        redir = {x["from"]: (x["to"] if not x.get("tofragment") else None) for x in q.get("redirects", [])}
         ok = {p["title"] for p in q.get("pages", {}).values()
               if "missing" not in p and "invalid" not in p and "disambiguation" not in (p.get("pageprops") or {})}
         for t in chunk:
@@ -79,12 +81,11 @@ def resolve(session, titles: list[str]) -> dict[str, str]:
 
 
 def find_articles(session, topics: dict[str, dict]) -> dict[str, str]:
-    asked = {tid: candidates(t) for tid, t in topics.items() if t.get("wiki") is None}
+    # a hand-set `wiki` title is the only candidate ("" = no fair match); it still goes through redirects
+    asked = {tid: ([t["wiki"]] if t["wiki"] else []) if t.get("wiki") is not None else candidates(t)
+             for tid, t in topics.items()}
     found = resolve(session, sorted({c for cs in asked.values() for c in cs}))
-    out = {tid: t["wiki"] for tid, t in topics.items() if t.get("wiki") is not None}
-    for tid, cs in asked.items():
-        out[tid] = next((found[c] for c in cs if c in found), "")
-    return out
+    return {tid: next((found[c] for c in cs if c in found), "") for tid, cs in asked.items()}
 
 
 def fetch_views(session, title: str) -> dict[str, int]:
