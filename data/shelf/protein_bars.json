@@ -1,0 +1,187 @@
+{
+ "failed": [
+  "food:protein-bars"
+ ],
+ "fetched_at": "2026-12-05T11:30:17+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "MULTIGRAIN ENERGY BAR CHOCOLATE CHUNK NUT",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144359",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Breakfast protein bar",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144366",
+   "db": "food",
+   "labels": [
+    "whole-grain"
+   ],
+   "name": "Breakfast Protein Bar Apricot Fig",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Nature Valley"
+   ],
+   "code": "8410076601445",
+   "db": "food",
+   "labels": [
+    "no-colorings",
+    "no-preservatives",
+    "triman"
+   ],
+   "name": "Nature valley crunchy",
+   "owner": "",
+   "quantity": "10 Barres"
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532998",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Nutrition Bar",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009715",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Kelloggs Crunchy Granola Almonds & Cranberries",
+   "owner": "",
+   "quantity": "460 g"
+  },
+  {
+   "brands": [
+    "Unions"
+   ],
+   "code": "8906009079707",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit And Nut Energy Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009531236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "RiteBite Nutrition Bar",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144441",
+   "db": "food",
+   "labels": [],
+   "name": "Breakfast protein Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335602064",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga bar Breakfast Protein Bar",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Wingreens Harvest"
+   ],
+   "code": "0787099843700",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Granola Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alteza"
+   ],
+   "code": "8480024754288",
+   "db": "food",
+   "labels": [
+    "source-of-fibre",
+    "no-palm-oil"
+   ],
+   "name": "Barritas de platano y chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604133",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Crunch",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

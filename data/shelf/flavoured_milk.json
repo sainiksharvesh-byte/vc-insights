@@ -1,0 +1,1169 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T11:11:16+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Parle Agro"
+   ],
+   "code": "8902579002299",
+   "db": "food",
+   "labels": [],
+   "name": "Smoodh chocolate",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "Godrej Jersey"
+   ],
+   "code": "8906016413792",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Badam Flavoured Milk",
+   "owner": "",
+   "quantity": "185 ml"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732413",
+   "db": "food",
+   "labels": [],
+   "name": "Milk shake chocolate flavour 180ml",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Creambell"
+   ],
+   "code": "8906023416656",
+   "db": "food",
+   "labels": [],
+   "name": "Kesar Badam Flavoured Milk",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "parley Agro"
+   ],
+   "code": "8902579002329",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Smoodh toffee caramel",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "Cavins"
+   ],
+   "code": "8902979050913",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Covins chocolate milkshake 180ml",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Boost energy"
+   ],
+   "code": "8901030975530",
+   "db": "food",
+   "labels": [],
+   "name": "Boost milk shake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063146457",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Britannia winking cow chocolate 180ml",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151337",
+   "db": "food",
+   "labels": [],
+   "name": "Kool Strawberry Flavoured Milk",
+   "owner": "",
+   "quantity": "200 mL"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300748",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanillla Milk Shake",
+   "owner": "",
+   "quantity": "220ml"
+  },
+  {
+   "brands": [
+    "DODLA"
+   ],
+   "code": "8906024484142",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "badam flavored milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732451",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hershey's milk shake almond flavor",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Cavin's"
+   ],
+   "code": "8902979010559",
+   "db": "food",
+   "labels": [],
+   "name": "Belgian Chocolate Milkshake",
+   "owner": "",
+   "quantity": "170ml"
+  },
+  {
+   "brands": [
+    "Epigamia Turbo"
+   ],
+   "code": "8906059636615",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Milkshake",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059637285",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turbo Protein Milkshake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Govind"
+   ],
+   "code": "8906027714451",
+   "db": "food",
+   "labels": [],
+   "name": "Funzz Badam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089974844",
+   "db": "food",
+   "labels": [],
+   "name": "Heritage Milk Shake",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059639890",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Milk Shake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "CavinKare"
+   ],
+   "code": "8902979050883",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cavin's Vanilla Milkshake 180ml",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Milo"
+   ],
+   "code": "8901058004120",
+   "db": "food",
+   "labels": [],
+   "name": "Milo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151313",
+   "db": "food",
+   "labels": [],
+   "name": "Kool Koko Chocolate Flavoured Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258703077",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raw Pressery Protein Milkshake Choco Mint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Smoodh"
+   ],
+   "code": "8902579003609",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Smoodh Flavoured Milk",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "Smoodh"
+   ],
+   "code": "8902579003616",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732444",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hershey's cookies 'n' creme flavor milk shake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Cavin's"
+   ],
+   "code": "8902979050906",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cavins kaju Butterscotch Milkshake 180ml",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725001124",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Dark Fantasy Chocolate Shake 300ml",
+   "owner": "",
+   "quantity": "8"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300953",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MilkyMist Strawberry Milk Shake",
+   "owner": "",
+   "quantity": "220ml"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301578",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milky Mist Butterscotch Milk Shake",
+   "owner": "",
+   "quantity": "220ml"
+  },
+  {
+   "brands": [
+    "Kenty's"
+   ],
+   "code": "8906049780700",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kenty's Badam Flavoured Milk",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "3948262153300",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cream bell"
+   ],
+   "code": "8906023418971",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cream bell Vanilla Milk Shake",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Govind"
+   ],
+   "code": "8906027714475",
+   "db": "food",
+   "labels": [],
+   "name": "Funzz Rose",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132977235",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Independence Chocolate Flavoured Milkshake",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Parle agro",
+    "Smoodh"
+   ],
+   "code": "8902579003654",
+   "db": "food",
+   "labels": [],
+   "name": "Smoodh toffee caramel",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Cavin's"
+   ],
+   "code": "8902979051934",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "iso-22000",
+    "fsc-mix",
+    "FSC C014047"
+   ],
+   "name": "Chocolate Milkshake",
+   "owner": "",
+   "quantity": "1 Liter"
+  },
+  {
+   "brands": [
+    "Godrej Jersey"
+   ],
+   "code": "8906016413112",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thick Shake Chocolate Flavour",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "mars International india pvt ltd"
+   ],
+   "code": "8902433003707",
+   "db": "food",
+   "labels": [],
+   "name": "galaxy milk chocolate smooth milk",
+   "owner": "",
+   "quantity": "56g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262152402",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butterscotch milkshake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151832",
+   "db": "food",
+   "labels": [],
+   "name": "Kool Classic Latte Flavoured Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Arun"
+   ],
+   "code": "8904057305106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Arun Ice Cream Shake",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Jimmy's"
+   ],
+   "code": "8906190870091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jimmy's Kesar Thandai",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baskin-Robbins",
+    "BR"
+   ],
+   "code": "8906006853119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baskin Robbins Flavored Milk Vanilla Milkshake",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Sangam"
+   ],
+   "code": "8902133055297",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Flavoured Milk Pistachio",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "HERSHEY'S",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GoodLife",
+    "Nandini"
+   ],
+   "code": "8906153561707",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango Lassi",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725008376",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Kesar Badam Milkshake",
+   "owner": "",
+   "quantity": "300Ml"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233018362",
+   "db": "food",
+   "labels": [],
+   "name": "Bournvita",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89008430",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Iced Latte",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Parlē Agro"
+   ],
+   "code": "8902579002664",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Smoodh Chocolate",
+   "owner": "",
+   "quantity": "150 ml"
+  },
+  {
+   "brands": [
+    "Cavin’s"
+   ],
+   "code": "8902979052405",
+   "db": "food",
+   "labels": [],
+   "name": "Cavins butterscotch milkshake",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036676665",
+   "db": "food",
+   "labels": [],
+   "name": "GoodLife Pista Flavoured Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732468",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milkshake vanilla Ice cream flavor",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262152136",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Shake Double Chocolate",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089927383",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla Milk",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8904011302967",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Aavin Chocolate Health Drink",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Hatsun"
+   ],
+   "code": "8904057396739",
+   "db": "food",
+   "labels": [],
+   "name": "Flaovoured Milk - Chocolate",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Phab"
+   ],
+   "code": "8908013172269",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Strawberries & Cream Protein Milk Shake",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Storia"
+   ],
+   "code": "8904982600055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Mango Shake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8908001347471",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milma strawberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089927338",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "no-preservatives",
+    "green-dot-india",
+    "ab-agriculture-biologique"
+   ],
+   "name": "Livo Badam Milk",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826903105",
+   "db": "food",
+   "labels": [
+    "no-trans-fat"
+   ],
+   "name": "Pio' -  Badam",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018003445",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Chocolate shake",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023030",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Masala milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648000860",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Flavoured Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Phab"
+   ],
+   "code": "8908022254956",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Phab 10g Protein Milkshake Coffee Tiramisu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cavin's"
+   ],
+   "code": "8902979011532",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KESAR FLAVOURED MILK",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8909106042216",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Horlicks milkshake",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Smoodh"
+   ],
+   "code": "4902179003676",
+   "db": "food",
+   "labels": [],
+   "name": "Smoodh",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058021950",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Nestle Milkmaid Mini",
+   "owner": "",
+   "quantity": "190g"
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059637452",
+   "db": "food",
+   "labels": [],
+   "name": "Turbo+ 30gr Protein Shake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081005435",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Vanilla Milkshake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MilkyMist"
+   ],
+   "code": "8904083300403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Milk Shake",
+   "owner": "",
+   "quantity": "170 ml"
+  },
+  {
+   "brands": [
+    "Parlē Agro"
+   ],
+   "code": "8902579004316",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "contains-milk",
+    "green-dot-india"
+   ],
+   "name": "SMOODH Flavoured Milk (kesar Badam)",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063146938",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Winkin' Cow Bourbon Shake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parlé Agro"
+   ],
+   "code": "8902579004279",
+   "db": "food",
+   "labels": [],
+   "name": "Smoodh Kesar Badam",
+   "owner": "",
+   "quantity": "150 ml"
+  },
+  {
+   "brands": [
+    "Boost",
+    "HUL"
+   ],
+   "code": "8909106061439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Boost Milkshake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "HuL"
+   ],
+   "code": "8909106061446",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Boost Milkshake Badam flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071733038",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hershey's Milkshake coffee mocha flavor",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hindustan Unilever Limited"
+   ],
+   "code": "8909106085114",
+   "db": "food",
+   "labels": [],
+   "name": "Horlicks Milkshake",
+   "owner": "",
+   "quantity": "130ml"
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084522075",
+   "db": "food",
+   "labels": [],
+   "name": "A2 Milk Drink Dry Fruit",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117367109",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "25g Protein Chocolate Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258704388",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cold Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089993869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Milk Shake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081005428",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Chocolate Milkshake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262152075",
+   "db": "food",
+   "labels": [],
+   "name": "Kool Cafe Cinnamon Flavoured Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262153362",
+   "db": "food",
+   "labels": [],
+   "name": "Kool Rose Flavoured Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262153683",
+   "db": "food",
+   "labels": [],
+   "name": "Velvett Chocolate Milkshake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cavin's"
+   ],
+   "code": "8902979052863",
+   "db": "food",
+   "labels": [],
+   "name": "Rabdi Milkshake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262152068",
+   "db": "food",
+   "labels": [],
+   "name": "Kool Cafe Hazelnut Flavoured Milk",
+   "owner": "",
+   "quantity": "200ml"
+  }
+ ]
+}

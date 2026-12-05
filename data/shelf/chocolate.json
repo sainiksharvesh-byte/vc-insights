@@ -1,0 +1,2624 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T11:22:35+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Cadbury",
+    "Dairy Milk"
+   ],
+   "code": "7622202334009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "dairy milk",
+   "owner": "",
+   "quantity": "11 g"
+  },
+  {
+   "brands": [
+    "KitKat",
+    "Nestle nutrition"
+   ],
+   "code": "8901058005233",
+   "db": "food",
+   "labels": [],
+   "name": "Kitkat mini chocolate coated wafer",
+   "owner": "",
+   "quantity": "11.9g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070546",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "green-dot-india",
+    "no-artificial-flavourings-or-sweeteners"
+   ],
+   "name": "Chocominis",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202325960",
+   "db": "food",
+   "labels": [],
+   "name": "Bournville Intense 70% Dark",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202318078",
+   "db": "food",
+   "labels": [],
+   "name": "5 Star Chocolate Bar",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070676",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Dark Chocolate",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202272639",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": "21g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058875577",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071864",
+   "db": "food",
+   "labels": [
+    "no-cholesterol"
+   ],
+   "name": "99% Cacao Ultimate Dark Chocolate",
+   "owner": "",
+   "quantity": "125 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058861921",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milky bar",
+   "owner": "",
+   "quantity": "42 g"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123005403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Lotto Choco Pie With Rich Marshmallow",
+   "owner": "",
+   "quantity": "336g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058903966",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milkybar Moosha",
+   "owner": "",
+   "quantity": "38g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762063",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "Dairy milk chocolate",
+   "owner": "",
+   "quantity": "123g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202245558",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070454",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Product part of the 2018 GSOC Summit Chocolate Table"
+   ],
+   "name": "Amul Dark Chocolate",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Galaxy"
+   ],
+   "code": "8902433005763",
+   "db": "food",
+   "labels": [],
+   "name": "70%coCÓA",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202307171",
+   "db": "food",
+   "labels": [],
+   "name": "shots",
+   "owner": "",
+   "quantity": "3.15"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071048",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Sugar free chocolate",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Ferrero"
+   ],
+   "code": "80135890",
+   "db": "food",
+   "labels": [],
+   "name": "Kinder joy boy",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Cadbury Bournville"
+   ],
+   "code": "7622202325991",
+   "db": "food",
+   "labels": [],
+   "name": "50% Dark Chocolate",
+   "owner": "",
+   "quantity": "75"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89008492",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202324871",
+   "db": "food",
+   "labels": [],
+   "name": "Gadour Dairy milk chocolate fruit & nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058018639",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "24.5gms"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202346385",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009708",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Choco fills",
+   "owner": "",
+   "quantity": "153"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070539",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "FRUIT N' NUT Dark Chocolate",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Cadbury Bournville"
+   ],
+   "code": "7622202030819",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cranberry",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202025426",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy milk",
+   "owner": "",
+   "quantity": "134g"
+  },
+  {
+   "brands": [
+    "Cadbary"
+   ],
+   "code": "7622202290428",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Silk Roast Almond",
+   "owner": "",
+   "quantity": "58"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202237942",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury dairy milk",
+   "owner": "",
+   "quantity": "12.5 g"
+  },
+  {
+   "brands": [
+    "Cadbury Bournville"
+   ],
+   "code": "7622202294365",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Bournville Classic",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Mars"
+   ],
+   "code": "8906002482481",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers",
+   "owner": "",
+   "quantity": "22 g"
+  },
+  {
+   "brands": [
+    "Ferrero Rocher"
+   ],
+   "code": "8000500126936",
+   "db": "food",
+   "labels": [
+    "sistema-de-etiquetado-frontal-de-alimentos-y-bebidas",
+    "pure-cocoa-butter",
+    "exceso-azucares",
+    "exceso-calorias",
+    "exceso-grasas-saturadas"
+   ],
+   "name": "Ferrero Rocher",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071703",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Twilight Tryst Single Origin Dark Chocolate",
+   "owner": "",
+   "quantity": "125"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202031618",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "nutties",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Mars"
+   ],
+   "code": "8906002484003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers",
+   "owner": "",
+   "quantity": "12g"
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433003134",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SNICKERS BUTTERSCOTCH FLAVOUR",
+   "owner": "",
+   "quantity": "40 g 2 servings"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058009439",
+   "db": "food",
+   "labels": [],
+   "name": "munch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202326110",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo Silk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202324604",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Family Pack",
+   "owner": "",
+   "quantity": "112 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202329494",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk (Classic milk chocolate variant)",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Cadbury Dairy Milk"
+   ],
+   "code": "7622202326202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Silk Fruit and Nut Chocolate Bar",
+   "owner": "",
+   "quantity": "129 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202818332",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk",
+   "owner": "",
+   "quantity": "12g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202030758",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202030840",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bournville 50% Dark",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury bournville"
+   ],
+   "code": "7622202294396",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "Bournvle Dark 50% Fruit And Nut",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070836",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Bitter Chocolate",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Morde"
+   ],
+   "code": "8906051682207",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Compound",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202818400",
+   "db": "food",
+   "labels": [],
+   "name": "5 Star",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071130",
+   "db": "food",
+   "labels": [],
+   "name": "Amul 90% Bitter Intense Dark Chocolate",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081000249",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy",
+   "owner": "",
+   "quantity": "79g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070324",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sugar free dark chocolate",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Dairy Milk"
+   ],
+   "code": "7622202329555",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit And Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202324758",
+   "db": "food",
+   "labels": [],
+   "name": "Crispello",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719136450",
+   "db": "food",
+   "labels": [],
+   "name": "Parle -fab bourbon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202245589",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk",
+   "owner": "",
+   "quantity": "46 g"
+  },
+  {
+   "brands": [
+    "5star"
+   ],
+   "code": "7622201710606",
+   "db": "food",
+   "labels": [],
+   "name": "5 star chocolate",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058852165",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058005905",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat Dark Chocolate Coated Wafer",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Passion Coated Wafer Layers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202398735",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Galaxy"
+   ],
+   "code": "8902433005688",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Galaxy Fusions Dark Chocolate",
+   "owner": "",
+   "quantity": "110g"
+  },
+  {
+   "brands": [
+    "Cadbury Dairy Milk"
+   ],
+   "code": "7622202292927",
+   "db": "food",
+   "labels": [],
+   "name": "Silk Hearts And Roses Tiny Treats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lal sweets"
+   ],
+   "code": "8906020491342",
+   "db": "food",
+   "labels": [],
+   "name": "Mysore pak",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury Dairy Milk"
+   ],
+   "code": "7622202290756",
+   "db": "food",
+   "labels": [],
+   "name": "Silk Ganache",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202320330",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury 5 Star Oreo",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Mars",
+    "Mars international"
+   ],
+   "code": "8902433030598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers",
+   "owner": "",
+   "quantity": "11.5 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202398698",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": "23g g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201415662",
+   "db": "food",
+   "labels": [],
+   "name": "Dairymilk crispello",
+   "owner": "",
+   "quantity": "13g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890510",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "The Whole Truth Hazelnut Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262072670",
+   "db": "food",
+   "labels": [],
+   "name": "55 % dark chocolate",
+   "owner": "",
+   "quantity": "125 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262072267",
+   "db": "food",
+   "labels": [
+    "No label and certification"
+   ],
+   "name": "Amul White Chocolate",
+   "owner": "",
+   "quantity": "Net Weight: 150g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "6942836717957",
+   "db": "food",
+   "labels": [],
+   "name": "Cream Milk Chocolate",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Qadbury"
+   ],
+   "code": "7622202329586",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Crackle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Select Aisle"
+   ],
+   "code": "8906144680127",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Chocolate Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Didier & Frank"
+   ],
+   "code": "8906088701223",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Wicked Dark Chocolate 85%",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071704892",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Delights",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202325250",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury fuse",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mondelez"
+   ],
+   "code": "8901233030548",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": "13.2 g"
+  },
+  {
+   "brands": [
+    "Dairy Milk"
+   ],
+   "code": "7622201761530",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "Fruit & Nut Silk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201150242",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy milk chocolate fruit and nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058004786",
+   "db": "food",
+   "labels": [],
+   "name": "Nestle classic (15g)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233029856",
+   "db": "food",
+   "labels": [
+    "Per 100g- Energy 534 kcal",
+    "Protein 8.1g"
+   ],
+   "name": "Cadbury Dairy Milk Chocolate Bar",
+   "owner": "",
+   "quantity": "130g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "3948262153300",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Fruit 'N&quot; Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury Dairy Milk",
+    "Cadbury"
+   ],
+   "code": "7622202225024",
+   "db": "food",
+   "labels": [],
+   "name": "Silk Deserts Brownie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127786",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Melody Chocolaty",
+   "owner": "",
+   "quantity": "175.95g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202318009",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury 5 STAR",
+   "owner": "",
+   "quantity": "33gram"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202335655",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Temptations Rum & Raisins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071701945",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's kisses almonds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "5 Star",
+    "Cadbury"
+   ],
+   "code": "7622202818431",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "5 Star",
+   "owner": "",
+   "quantity": "9.8 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233030517",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Diary Milk Chocolate",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201150181",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk",
+   "owner": "",
+   "quantity": "36g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201761561",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Silk Fruit & Nut",
+   "owner": "",
+   "quantity": "137g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762476",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "Dairy Milk Minis",
+   "owner": "",
+   "quantity": "119 g"
+  },
+  {
+   "brands": [
+    "Mondelez"
+   ],
+   "code": "7622201149543",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Chocolate",
+   "owner": "",
+   "quantity": "36 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201440046",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "dairy milk",
+   "owner": "",
+   "quantity": "12 gram"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201150273",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Shots",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890473",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "The Whole Truth 71% Dark Chocolate",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201758042",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Silk Minis",
+   "owner": "",
+   "quantity": "153 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201758639",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Perk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "amul milk chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201759742",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Dairy Milk Silk Ganache",
+   "owner": "",
+   "quantity": "146 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201761820",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal"
+   ],
+   "name": "Dairy Milk Silk Bubbly",
+   "owner": "",
+   "quantity": "46g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071109",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Fruit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071702201",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "HERSHEY'S EXOTIC DARK",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890480",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar",
+    "no-flavors",
+    "No Erythritol",
+    "No Stevia",
+    "no Maltitol"
+   ],
+   "name": "The Whole Truth 55% Dark Chocolate",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622210400291",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy milk Roast almonds",
+   "owner": "",
+   "quantity": "130g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890497",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "The Whole Truth Almond Raisin Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's",
+    "Hershey"
+   ],
+   "code": "6942836723576",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hershey's 49% Dark",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Royal De Dolton"
+   ],
+   "code": "9556863110789",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Almond Chocolate",
+   "owner": "",
+   "quantity": "450 gm"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202216800",
+   "db": "food",
+   "labels": [],
+   "name": "Diary Milk Silk",
+   "owner": "",
+   "quantity": "155g"
+  },
+  {
+   "brands": [
+    "Milkybar"
+   ],
+   "code": "8901058009002",
+   "db": "food",
+   "labels": [],
+   "name": "Choo Strawberry Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Smoor"
+   ],
+   "code": "8904303410585",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "True classics chocolate bar- Bitter",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071702638",
+   "db": "food",
+   "labels": [],
+   "name": "HERSHEY'S Kisses Moments Assorted Chocolate",
+   "owner": "",
+   "quantity": "129g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202290633",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy milk silk bubbly",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "6942836717858",
+   "db": "food",
+   "labels": [],
+   "name": "Whole Almonds Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dairy Milk"
+   ],
+   "code": "7622202320163",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate",
+   "owner": "",
+   "quantity": "21g"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044059325",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Mapro Mazaana Milk Chocolate",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "4901068070676",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Dark Chocolate",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Entisi"
+   ],
+   "code": "8906116820759",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Macadamia Dragees",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Didier and Frank"
+   ],
+   "code": "8906088705146",
+   "db": "food",
+   "labels": [],
+   "name": "99% Cacao Dark Chocolate",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705806",
+   "db": "food",
+   "labels": [
+    "Imitation chocolate"
+   ],
+   "name": "Hershey’s Cookies ‘N’ Creme 90g (India)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campco"
+   ],
+   "code": "8906010852191",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Delight",
+   "owner": "",
+   "quantity": "17g"
+  },
+  {
+   "brands": [
+    "Jaglate"
+   ],
+   "code": "8908017000002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Milk Chocolate Disc",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083321781",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "70% Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201149406",
+   "db": "food",
+   "labels": [
+    "Dairy Milk"
+   ],
+   "name": "Cadbury Dairy Milk Chocolate",
+   "owner": "",
+   "quantity": "24g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202210372",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mondelez"
+   ],
+   "code": "7622201150419",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury 5 Star",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Mondelez International"
+   ],
+   "code": "7622201762193",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Silk Oreo",
+   "owner": "",
+   "quantity": "58.5g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058897159",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "24.5 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201442019",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk",
+   "owner": "",
+   "quantity": "23 g"
+  },
+  {
+   "brands": [
+    "Galaxy"
+   ],
+   "code": "8902433003738",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Galaxy Milk Chocolate with Cookie Crumble",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202030901",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Temptations Rum & Raisins",
+   "owner": "",
+   "quantity": "72 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201822163",
+   "db": "food",
+   "labels": [
+    "contains-milk",
+    "pure-cocoa-butter"
+   ],
+   "name": "Dairy milk",
+   "owner": "",
+   "quantity": "55g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233025612",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233036731",
+   "db": "food",
+   "labels": [],
+   "name": "dairy milk silk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262072052",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Twilight Tryst Milk Chocolate",
+   "owner": "",
+   "quantity": "125 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233031712",
+   "db": "food",
+   "labels": [],
+   "name": "fuse",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201138394",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life"
+   ],
+   "name": "Cadbury Temptations Rum & Raisin Chocolate Bar",
+   "owner": "",
+   "quantity": "72 g"
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433003998",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kesar Pista",
+   "owner": "",
+   "quantity": "42 g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071701952",
+   "db": "food",
+   "labels": [],
+   "name": "Hershy's Kisses cookies 'n' creme",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "6627208398698",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "Dairy milk",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Regal foods and Beverages"
+   ],
+   "code": "8906089380304",
+   "db": "food",
+   "labels": [],
+   "name": "Soklet",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Mondelez"
+   ],
+   "code": "7622201138363",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "Dark 70%",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201763213",
+   "db": "food",
+   "labels": [],
+   "name": "Silk Oreo Red Velvet",
+   "owner": "",
+   "quantity": "130 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201761738",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Silk Hazelnut",
+   "owner": "",
+   "quantity": "58g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202023545",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fuse",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Lo!"
+   ],
+   "code": "8906112993228",
+   "db": "food",
+   "labels": [],
+   "name": "Keto Dark Chocolate",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201710934",
+   "db": "food",
+   "labels": [],
+   "name": "5star",
+   "owner": "",
+   "quantity": "1 and 20g"
+  },
+  {
+   "brands": [
+    "Ditch the Guilt"
+   ],
+   "code": "0796554039794",
+   "db": "food",
+   "labels": [],
+   "name": "Blueberry Cheese Cake Bar",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "dclainlol"
+   ],
+   "code": "8906039953077",
+   "db": "food",
+   "labels": [],
+   "name": "dclainlol",
+   "owner": "",
+   "quantity": "000"
+  },
+  {
+   "brands": [
+    "DIRCH THE GUILT"
+   ],
+   "code": "0796554039732",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "kaju katli cheese cake",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725017620",
+   "db": "food",
+   "labels": [],
+   "name": "fantastik choco delights",
+   "owner": "",
+   "quantity": "136g"
+  },
+  {
+   "brands": [
+    "scmitten"
+   ],
+   "code": "8906058710286",
+   "db": "food",
+   "labels": [],
+   "name": "hoppits",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Ritter Sport"
+   ],
+   "code": "4000417224002",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "made-in-germany"
+   ],
+   "name": "DARK WHOLE HAZELNUTS",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233030272",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Perk",
+   "owner": "",
+   "quantity": "14.3 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233020624",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk - Home Treats",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Cadbury",
+    "Cadbury Dairy Milk"
+   ],
+   "code": "8901233022086",
+   "db": "food",
+   "labels": [
+    "No vegan"
+   ],
+   "name": "dairy milk silk bubbly",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058859331",
+   "db": "food",
+   "labels": [],
+   "name": "milkybar ( choo - mix fruit )",
+   "owner": "",
+   "quantity": "308 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070973",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Product part of the 2018 GSOC Summit Chocolate Table"
+   ],
+   "name": "Venezuela Ebony Twist",
+   "owner": "",
+   "quantity": "125 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233033570",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Silk",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201452889",
+   "db": "food",
+   "labels": [],
+   "name": "silk oreo",
+   "owner": "",
+   "quantity": "130g"
+  },
+  {
+   "brands": [
+    "Lil'Goodness"
+   ],
+   "code": "0637740481198",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lil'Goodness Milk Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071702195",
+   "db": "food",
+   "labels": [
+    "pure-cocoa-butter"
+   ],
+   "name": "Exotic dark",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201685638",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Silky Bubbly BubbleGum",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Galaxy",
+    "Mars"
+   ],
+   "code": "8902433005787",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Galaxy Milk Chocolate Smooth Milk",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Godiva"
+   ],
+   "code": "0031290721818",
+   "db": "food",
+   "labels": [],
+   "name": "Milk chocolate",
+   "owner": "",
+   "quantity": "90 g /3.2 OZ"
+  },
+  {
+   "brands": [
+    "2m CocoA"
+   ],
+   "code": "8908006267392",
+   "db": "food",
+   "labels": [],
+   "name": "Dark chocolate 55%",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Mason & Co"
+   ],
+   "code": "0701098245433",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "SHARES"
+   ],
+   "code": "8901071704496",
+   "db": "food",
+   "labels": [],
+   "name": "HERSHEY KISSes",
+   "owner": "",
+   "quantity": "100.8g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890527",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "Sea Salt Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Didier & Frank"
+   ],
+   "code": "8906088700493",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Ultimate Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071536",
+   "db": "food",
+   "labels": [],
+   "name": "55% Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ditch The Guilt"
+   ],
+   "code": "8904042350067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dubai Kunafa Cheese Cake",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Puramate"
+   ],
+   "code": "8907065117532",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Compound Chips",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202334511",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PERK",
+   "owner": "",
+   "quantity": "10.3g"
+  },
+  {
+   "brands": [
+    "Delita"
+   ],
+   "code": "6290360698090",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Luxury Cream Fudge",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705684",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's Special Dark Chocolate Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890503",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Orange Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast Dark Fantasy"
+   ],
+   "code": "8909081007255",
+   "db": "food",
+   "labels": [],
+   "name": "ChocoRolls",
+   "owner": "",
+   "quantity": "9g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "6945016062403",
+   "db": "food",
+   "labels": [],
+   "name": "Amul chocominis",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "WOFELLE"
+   ],
+   "code": "8920068534038",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "WOFELLE TASTE OF COCONUT",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dairy milk"
+   ],
+   "code": "1234567899999",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071208",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Probiotic Chocolate, 150g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202815096",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Crackle Chocolate",
+   "owner": "",
+   "quantity": "10.5g"
+  },
+  {
+   "brands": [
+    "Alluvia Chocolatier"
+   ],
+   "code": "8938506900857",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Signature Hoi An",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202846816",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Fuse",
+   "owner": "",
+   "quantity": "43g"
+  },
+  {
+   "brands": [
+    "Paul and Mike"
+   ],
+   "code": "8906091685053",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate 87%",
+   "owner": "",
+   "quantity": "68g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058028959",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "11g"
+  },
+  {
+   "brands": [
+    "Hazel Twirl",
+    "Thoughtful"
+   ],
+   "code": "8904192222788",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202823862",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Bournville Intense Orange 70%",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705646",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Chocolate",
+   "owner": "",
+   "quantity": "38 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058029949",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "24.5g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202820823",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fuse",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705585",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco tubes",
+   "owner": "",
+   "quantity": "21g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083321743",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Capella Dark Chocolate 55% Fruit & Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "dumyum"
+   ],
+   "code": "8906202220456",
+   "db": "food",
+   "labels": [],
+   "name": "sweet dark chocolate with mixed dried berries",
+   "owner": "",
+   "quantity": "28g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089993869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Milk Shake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202846786",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fuse",
+   "owner": "",
+   "quantity": "23 g"
+  },
+  {
+   "brands": [
+    "Bikanervala"
+   ],
+   "code": "8901414052840",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fruit & Nut Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Didier & Frank"
+   ],
+   "code": "8906088700561",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Spanish Orange Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Loyka"
+   ],
+   "code": "8908019839104",
+   "db": "food",
+   "labels": [],
+   "name": "Almond Rosette Brittle",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Liso"
+   ],
+   "code": "8908007808198",
+   "db": "food",
+   "labels": [],
+   "name": "Rocs",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Svashicalis"
+   ],
+   "code": "8959707477108",
+   "db": "food",
+   "labels": [],
+   "name": "Dark classic bar",
+   "owner": "",
+   "quantity": "18 g"
+  },
+  {
+   "brands": [
+    "plaay"
+   ],
+   "code": "6298043908306",
+   "db": "food",
+   "labels": [],
+   "name": "70% Dark Chocolate",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262072601",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Velvet Milk Chocolate",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

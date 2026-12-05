@@ -1,0 +1,1203 @@
+{
+ "failed": [
+  "food:granolas"
+ ],
+ "fetched_at": "2026-12-05T11:33:52+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010513",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Fruit, Nut & Seeds",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335604150",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Yoga Bar Millet Muesli",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8908005144632",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "whole-grain"
+   ],
+   "name": "Muesli dark chocolate cranberry",
+   "owner": "",
+   "quantity": "400"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499023339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Fruit, Nut & Seeds",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113490887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Soulfull Millet Muesli",
+   "owner": "",
+   "quantity": "1KG"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144618",
+   "db": "food",
+   "labels": [],
+   "name": "Yoga Bar Super Muesli 0% Added Sugar",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010483",
+   "db": "food",
+   "labels": [],
+   "name": "Kelloggs Muesli",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550850",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "High protein super oats chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335601869",
+   "db": "food",
+   "labels": [],
+   "name": "Yoga bar 23G protein muesli + choco almond + cranberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144649",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli+ (Fruits + Nuts & Seeds)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Baggry’s"
+   ],
+   "code": "8902710500752",
+   "db": "food",
+   "labels": [],
+   "name": "Nutty Fruity Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335601890",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga bar High Protein Muesli+",
+   "owner": "",
+   "quantity": "850g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113490795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet Muesli",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "High Protein Muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8908002984958",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata soulfull millet muesli",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335600336",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli+",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011398",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Museli Nuts delight",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662803",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "yoga bar"
+   ],
+   "code": "8904335600343",
+   "db": "food",
+   "labels": [],
+   "name": "chocolate cranberry museli",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010476",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli 0% Added Sugar",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651975",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "whole-grain"
+   ],
+   "name": "High Protein Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010452",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's muesli crunchy fruit",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058610982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gaia Muesli Mixed Fruit",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8906113490894",
+   "db": "food",
+   "labels": [],
+   "name": "Soulfull Millet muesli",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335600329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "omega-3",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate And Cranberry Muesli",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Tata Soulfoul"
+   ],
+   "code": "8908002984965",
+   "db": "food",
+   "labels": [],
+   "name": "Millet muesli",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "YogaBar"
+   ],
+   "code": "8904335600312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "YogaBar Muesli+",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011992",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's Chocolate Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335602521",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335603405",
+   "db": "food",
+   "labels": [],
+   "name": "High Protein Muesli+ Choco Almond + Cranberry",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906014903592",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Fruit & Nut",
+   "owner": "",
+   "quantity": "1 kh"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010506",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Muesli With 20% Nuts Delight",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602910",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Muesli nuts & seeds crunch",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088897655",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010490",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nuts Delight Muesli",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335603931",
+   "db": "food",
+   "labels": [
+    "whole-grain"
+   ],
+   "name": "High Protein Muesli Fruit+ Nuts & Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8908000097933",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Muesli",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662766",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010469",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's muesli nuts delight",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335603412",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Super Muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112669253",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "0944445602521",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296902968",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Muesli Fruit N' Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662759",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136652521",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "whole-grain"
+   ],
+   "name": "High Protein muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "YogaBar"
+   ],
+   "code": "8904335602859",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "YogaBar Nuts & Seeds Crunch Super Muesli",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710508727",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Fruit & Nut Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507001166",
+   "db": "food",
+   "labels": [],
+   "name": "First Crop Fruit & Nut Muesli",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132969094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aarambh Muesli fruit & nuts",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132928558",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SUPER MUESLI Chocolate",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906172780141",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli, Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutty Gritties"
+   ],
+   "code": "8904150207154",
+   "db": "food",
+   "labels": [],
+   "name": "Mom's Superfood Mix",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890008",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "5 Grain Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wingreens Harvest"
+   ],
+   "code": "0787099843700",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Granola Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011596",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pro Muesli",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Baggry's"
+   ],
+   "code": "8902710501513",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Whey Protien with Almonds Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491002196",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats Muesli",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Quaker"
+   ],
+   "code": "8901491002820",
+   "db": "food",
+   "labels": [],
+   "name": "Oats Muesli Fruit & Nut",
+   "owner": "",
+   "quantity": "160g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710500776",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bagrry`s Crunchy Muesli",
+   "owner": "",
+   "quantity": "425g"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8908000097681",
+   "db": "food",
+   "labels": [],
+   "name": "Healthy Breakfast Cereal",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602507",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres"
+   ],
+   "name": "Yoga Bar Muesli+",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479887",
+   "db": "food",
+   "labels": [],
+   "name": "Nuts, Fruits & Seeds Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amazon solimo"
+   ],
+   "code": "00000839",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710508512",
+   "db": "food",
+   "labels": [],
+   "name": "Healthy Crunchy Muesli",
+   "owner": "",
+   "quantity": "400g (net quantity)"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "0750958739841",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli Cranberry & Blueberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Monsoon Harvest"
+   ],
+   "code": "0784927150344",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Monsoon Harvest Toasted Millet Muesli Cranberry & Almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Rooted co"
+   ],
+   "code": "8908009587114",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Roasted muesli super seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fit & Flex"
+   ],
+   "code": "8908013252015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Granola",
+   "owner": "",
+   "quantity": "275g"
+  },
+  {
+   "brands": [
+    "Kellogs"
+   ],
+   "code": "19999926",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli - Crunchy Fruit and Nut",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890398",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The Whole Truth Choco Fruit Crunch Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710510027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "HIGH FIBRE MUESLI",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Snacq"
+   ],
+   "code": "8906159680068",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "omega-3",
+    "green-dot-india"
+   ],
+   "name": "Almond Butter With Pecan Granola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499023742",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg’s Millet Muesli",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Nourish You"
+   ],
+   "code": "8908005459927",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Super Muesli Fruit & Nut",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710511017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "GRANOLA CHOCOLATE & ALMONDS",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fit & Flex"
+   ],
+   "code": "8908013252077",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "no-colorings",
+    "no-palm-oil",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Crunchy Granola Happy Berries",
+   "owner": "",
+   "quantity": "15.87 oz (450 g)"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906157570521",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutty Delight Cereal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112663541",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Nuts & Berries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499025531",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's Muesli",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499027610",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Millet Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088897631",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088897648",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola musli  berry crunch",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906172784842",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "28g High Protein Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Spar"
+   ],
+   "code": "8904146307851",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ei8ht Am"
+   ],
+   "code": "8901782000726",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet Muesli chocolate and cranberry",
+   "owner": "",
+   "quantity": "375 gram"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551710",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Muesli Cold Coffee",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550393",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Fruits, Nuts & Seeds SUPER MUESLI",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "YogaBar"
+   ],
+   "code": "8904335607090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The OG Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112660595",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Fruits, Nuts & Seeds",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

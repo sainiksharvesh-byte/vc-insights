@@ -1,0 +1,1797 @@
+{
+ "failed": [
+  "food:nuts"
+ ],
+ "fetched_at": "2026-12-05T11:27:34+00:00",
+ "packs": [
+  {
+   "brands": [
+    "LION"
+   ],
+   "code": "8906006721821",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "lion kimjo Dates",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "BAT",
+    "Bait Al Tamur"
+   ],
+   "code": "8908002506969",
+   "db": "food",
+   "labels": [],
+   "name": "BAT Shamim  Dates",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Chheda's"
+   ],
+   "code": "8904071700024",
+   "db": "food",
+   "labels": [],
+   "name": "Salt-n-Pepper Banana Chips",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Date Crown",
+    "Khenaizi"
+   ],
+   "code": "6291100213160",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Khenaizi Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019776092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutraj Premium Arabian Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "kimia"
+   ],
+   "code": "8906105470095",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "kimia dates",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Qyno Dates",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132929142",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Arabian Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004408911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yellow Banana Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Garden"
+   ],
+   "code": "8902979009898",
+   "db": "food",
+   "labels": [],
+   "name": "Yellow Banana Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006722194",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Arabian dates",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786270507",
+   "db": "food",
+   "labels": [],
+   "name": "Dry Mango Powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Dmart"
+   ],
+   "code": "8903363011435",
+   "db": "food",
+   "labels": [],
+   "name": "Premia nuts and seeds mix",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120109918",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Farmley Date Bites",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120108904",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Farmley Date Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Green Leaf"
+   ],
+   "code": "8906124460787",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Raisins",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "WONDERLAND Foods"
+   ],
+   "code": "8906095126927",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "no-added-sugar"
+   ],
+   "name": "Zahidi Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Wonderland Foods"
+   ],
+   "code": "8906095126651",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Arabian Dates",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Date Crown"
+   ],
+   "code": "6291108230541",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Emirates Dates",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120106320",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Trail Mix",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Emperor Dates",
+    "Royal Peacock"
+   ],
+   "code": "8908002506495",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Royal Peacock Emperor Dates",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120106344",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Farmley Berry Mix",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Dmart",
+    "Premia"
+   ],
+   "code": "8903363011350",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dryfruit Mix",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Appu TStar"
+   ],
+   "code": "8906094870555",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Appu TStar Zahidi Dates",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081126900",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Happilo Arabian Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019779451",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DryFruit Mix",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019771974",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Raisins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Greenfinity"
+   ],
+   "code": "8908025353090",
+   "db": "food",
+   "labels": [],
+   "name": "Nuts Fusion",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720497",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Layina Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019770236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutraj Round Raisins 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Chheda’s"
+   ],
+   "code": "8904071702196",
+   "db": "food",
+   "labels": [],
+   "name": "Banana chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dmart Premia"
+   ],
+   "code": "8903363002778",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dmart Premia Raisins Indian (Golden)",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nahid"
+   ],
+   "code": "9070000579081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Buman Dates",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363002143",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DMart Premia Mix Dry Fruit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Candor Foods"
+   ],
+   "code": "8906064917501",
+   "db": "food",
+   "labels": [],
+   "name": "Dried Cranberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "proV"
+   ],
+   "code": "8906185460573",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indian Raisin",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sweet Karam Coffee"
+   ],
+   "code": "8906169990980",
+   "db": "food",
+   "labels": [],
+   "name": "Nendran Banana Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nature's Choice"
+   ],
+   "code": "8906140202217",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Arabian  DATES",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "royal crown"
+   ],
+   "code": "8906021910200",
+   "db": "food",
+   "labels": [],
+   "name": "dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Wonderlands Food"
+   ],
+   "code": "8906095120079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Wonderland California In-Shell Walnuts 1kg",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021924436",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Royal Zahidi Premium Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "More Choice"
+   ],
+   "code": "8903023013281",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Choice Zahidi Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Green Leaf"
+   ],
+   "code": "8906124460107",
+   "db": "food",
+   "labels": [],
+   "name": "Anjeer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Afrodille"
+   ],
+   "code": "8908014021153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Afrodille Dried Blueberry",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Nick Mics"
+   ],
+   "code": "8908017674080",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dates",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023006559",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Cranberries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8908004114445",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raisins",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081123619",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "iso-22000-2018",
+    "FSSAI Lic. No. - 10018043002117"
+   ],
+   "name": "Californian Almonds",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112661790",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "7-in-1 Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "proV select"
+   ],
+   "code": "8908019758306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "proV select Indian Whole Natural Raisin",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Whole Farm"
+   ],
+   "code": "8906167241350",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Anjeer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019772735",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutraj Dried Figs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bolas"
+   ],
+   "code": "8906142774934",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bolas Panchmewa Dry fruit mix",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120100519",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Farmley Black Raisins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901227161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life raisin yellow 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720015",
+   "db": "food",
+   "labels": [
+    "100-natural"
+   ],
+   "name": "Qyno Deseeded Dates",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120101721",
+   "db": "food",
+   "labels": [
+    "source-of-fibre",
+    "100-natural",
+    "high-fibres",
+    "Fssai"
+   ],
+   "name": "Farmley Premium Raisins",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Ashapura Agrocomm"
+   ],
+   "code": "8908017778887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indian Raisins",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081120434",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "natural-product",
+    "no-added-sugar",
+    "no-trans-fat",
+    "4% Fiber",
+    "High Antioxidant"
+   ],
+   "name": "Premium Afghani Seedless Black Raisins",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Nutri Organics"
+   ],
+   "code": "00084984",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Raisins",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023002353",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Raisins",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Supreme Harvest"
+   ],
+   "code": "00015741",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Supreme Harvest Indian Raisins",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363011992",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DMart Swaad Kismis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "POPULAR ESSENTIALS"
+   ],
+   "code": "8906108304021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Black Raisins [Seedless]",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8906095120727",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wonderland  Anjeer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023002254",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raisins",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081123206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dried Strawberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120100427",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Figs (Anjeer)",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Afrodille"
+   ],
+   "code": "8908014021092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dried Kiwi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081120236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Happilo Green Raisins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Popular"
+   ],
+   "code": "8906108306254",
+   "db": "food",
+   "labels": [
+    "100-natural"
+   ],
+   "name": "Zahidi Dates",
+   "owner": "",
+   "quantity": "500 gms"
+  },
+  {
+   "brands": [
+    "Healthfull"
+   ],
+   "code": "8904226500523",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dried Cranberries",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063200525",
+   "db": "food",
+   "labels": [],
+   "name": "Salted Banana Chips",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "ProV"
+   ],
+   "code": "8908011491546",
+   "db": "food",
+   "labels": [],
+   "name": "Raisins",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "good life"
+   ],
+   "code": "8902901224252",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "yellow raisins",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246004833",
+   "db": "food",
+   "labels": [
+    "Dried-cranberries"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019775118",
+   "db": "food",
+   "labels": [
+    "Antioxidant rich superfood"
+   ],
+   "name": "Dried Cranberries",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "sheer coco"
+   ],
+   "code": "8908014531065",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "desiccated coconut powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063258410",
+   "db": "food",
+   "labels": [],
+   "name": "Yellow banana chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901224238",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life raisins green 500gm",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 mantra"
+   ],
+   "code": "8904083506614",
+   "db": "food",
+   "labels": [],
+   "name": "Kismis",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Molsi's"
+   ],
+   "code": "8906142772848",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Dates Arabian",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "N2H"
+   ],
+   "code": "8904226700688",
+   "db": "food",
+   "labels": [],
+   "name": "Pitted Prunes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "the nut house"
+   ],
+   "code": "8906158700842",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The nuthouse raisins",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246002945",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dried Cranberries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "api's"
+   ],
+   "code": "8906021925716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Select Dates",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006722972",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lion Muscat Dates 500 gm",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "chirag wafers"
+   ],
+   "code": "0000932743634",
+   "db": "food",
+   "labels": [],
+   "name": "banana chips",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "paperboat"
+   ],
+   "code": "8906080603419",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "paperboat fruit and nuts super mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "proV"
+   ],
+   "code": "8906185460641",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "proV Multipack",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Türkel"
+   ],
+   "code": "8696740100029",
+   "db": "food",
+   "labels": [],
+   "name": "Dried Apricots",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063206336",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Banana Chips",
+   "owner": "",
+   "quantity": "180 g"
+  },
+  {
+   "brands": [
+    "Kozhi"
+   ],
+   "code": "8906064701018",
+   "db": "food",
+   "labels": [],
+   "name": "Banana chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Frubites"
+   ],
+   "code": "8908008615849",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "vegan",
+    "no-added-sugar"
+   ],
+   "name": "Freeze dried pomegranate",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478684",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heart Healthy Trail Mix",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "flipkart grocery"
+   ],
+   "code": "8904293724563",
+   "db": "food",
+   "labels": [],
+   "name": "raisins",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224108",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Fig Anjeer 100g",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901224221",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Raisins green",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901069976",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Munakka 200gm",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Madhuban"
+   ],
+   "code": "8908016958440",
+   "db": "food",
+   "labels": [],
+   "name": "Raisins",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Mahafruit"
+   ],
+   "code": "8908011380093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Long Seedless Raisins",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901224078",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Mixed Dry Fruits 200gm",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "KLF"
+   ],
+   "code": "8906002666041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KLF coconad Desiccated Coconut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Prov"
+   ],
+   "code": "8908019758344",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Prov select Fard Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Flyberry Gourmet"
+   ],
+   "code": "8906107210644",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sublime Strawberries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Regency"
+   ],
+   "code": "8906059160110",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Regency Apricots Dried",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043908052",
+   "db": "food",
+   "labels": [],
+   "name": "Dried Figs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019770243",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutraj long Raisins",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "4666660409209",
+   "db": "food",
+   "labels": [],
+   "name": "mixed dry fruits",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901427165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "raisins yellow",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8908004114278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wonderland Dried Cranberries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019772773",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutraj Afghan munakka (abjoshi)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "0182972341081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life mixed dry fruits",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081120168",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sliced Cranberries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "D Mart Premia"
+   ],
+   "code": "8903363009692",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cranberries",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Bolas"
+   ],
+   "code": "8906142774385",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Prunes",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081126405",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Raisins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pluckk"
+   ],
+   "code": "8906189580857",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Freshly Frozen Grated Coconut",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Bazana"
+   ],
+   "code": "8908012126829",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Prunes",
+   "owner": "",
+   "quantity": "210g"
+  },
+  {
+   "brands": [
+    "Popular Fit-Eats"
+   ],
+   "code": "8906108305295",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Pitted Prunes",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Nuts About You"
+   ],
+   "code": "8904155822192",
+   "db": "food",
+   "labels": [],
+   "name": "Raisins",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019776641",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dry Dates",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Selected Dry Fruits"
+   ],
+   "code": "8901011144399",
+   "db": "food",
+   "labels": [],
+   "name": "Selected Dry Fruits GREEN KISHMISH",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Hands"
+   ],
+   "code": "8908013074167",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Fresh Grated coconut",
+   "owner": "",
+   "quantity": "7Oz (200g)"
+  },
+  {
+   "brands": [
+    "Kalbavi"
+   ],
+   "code": "8906046642865",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dry Fruit Mix",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DMart",
+    "SWAAD"
+   ],
+   "code": "8903363013712",
+   "db": "food",
+   "labels": [],
+   "name": "Raisins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "9907301224214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "green raisins",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Bolas Gold"
+   ],
+   "code": "8906142774507",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indian raisins",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "9055301223161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life yellow raisins 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8904905224078",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life mixed dry fruits",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Open Secret"
+   ],
+   "code": "8906166362278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Anjeer Dried Fig",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ceregrow"
+   ],
+   "code": "8901058031362",
+   "db": "food",
+   "labels": [],
+   "name": "Multigrain Cereal",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

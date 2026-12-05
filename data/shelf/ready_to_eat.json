@@ -1,0 +1,1231 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T11:38:34+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030902369",
+   "db": "food",
+   "labels": [],
+   "name": "Knorr hot & sour veg soup",
+   "owner": "",
+   "quantity": "10"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "19010588",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken noodles",
+   "owner": "",
+   "quantity": "71 G"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595851218",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Hakka Noodles",
+   "owner": "",
+   "quantity": "140 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030902383",
+   "db": "food",
+   "labels": [],
+   "name": "Manchow Veg",
+   "owner": "",
+   "quantity": "11g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058003017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Pazzta Masala Penne",
+   "owner": "",
+   "quantity": "69.5 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058003079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Maggi cheesy Tomato",
+   "owner": "",
+   "quantity": "68.5"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030902376",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Vegetable Soup",
+   "owner": "",
+   "quantity": "9.5g"
+  },
+  {
+   "brands": [
+    "Ching's"
+   ],
+   "code": "8901595971220",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Ching's Secret"
+   ],
+   "name": "Manchow instant soup",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900112",
+   "db": "food",
+   "labels": [],
+   "name": "Hot and sour vegetable soup",
+   "owner": "",
+   "quantity": "50"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019664",
+   "db": "food",
+   "labels": [],
+   "name": "Aarogya Multigrain Biscuits",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058002997",
+   "db": "food",
+   "labels": [],
+   "name": "Pazzta mashroom",
+   "owner": "",
+   "quantity": "68.5"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030921636",
+   "db": "food",
+   "labels": [],
+   "name": "knorr cream of Broccoli",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900105",
+   "db": "food",
+   "labels": [],
+   "name": "knorr Thick tomato soup",
+   "owner": "",
+   "quantity": "51g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900297",
+   "db": "food",
+   "labels": [],
+   "name": "knorr hong kong manchow soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yum"
+   ],
+   "code": "8906090575546",
+   "db": "food",
+   "labels": [],
+   "name": "K-Bomv Ramen",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Cup Noodles"
+   ],
+   "code": "8901014004935",
+   "db": "food",
+   "labels": [],
+   "name": "spiced chunky chicken",
+   "owner": "",
+   "quantity": "1 70g"
+  },
+  {
+   "brands": [
+    "Chings Secret"
+   ],
+   "code": "8901595853403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Veg Hakka Noodles",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8901725135218",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sunfeast yippe",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002028",
+   "db": "food",
+   "labels": [],
+   "name": "Biryani Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ching's"
+   ],
+   "code": "8901595971237",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "100-vegetable"
+   ],
+   "name": "Sweet Corn Veg Instant Soup",
+   "owner": "",
+   "quantity": "13"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900129",
+   "db": "food",
+   "labels": [],
+   "name": "Sweet Corn Vegetable Soup",
+   "owner": "",
+   "quantity": "42 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725135201",
+   "db": "food",
+   "labels": [],
+   "name": "yippeei pasta cheese",
+   "owner": "",
+   "quantity": "3"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058014822",
+   "db": "food",
+   "labels": [],
+   "name": "pazzta masala penne",
+   "owner": "",
+   "quantity": "69.5g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058014846",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PAZZTA Cheesy Tomato Twist",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8909106048553",
+   "db": "food",
+   "labels": [],
+   "name": "Cup-a-Soup Tomato Chatpata",
+   "owner": "",
+   "quantity": "13.5g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900136",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Vegetable Soup",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030757501",
+   "db": "food",
+   "labels": [],
+   "name": "Knorr",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058006292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2 - Minute Noodles",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "International Mexican Tomato Corn Soup",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900310",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058003055",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi pazzta cheese macaroni",
+   "owner": "",
+   "quantity": "150"
+  },
+  {
+   "brands": [
+    "Trader Joe's"
+   ],
+   "code": "00850001",
+   "db": "food",
+   "labels": [],
+   "name": "Mandarin Crunch Salad",
+   "owner": "",
+   "quantity": "10.8 oz"
+  },
+  {
+   "brands": [
+    "Cravve"
+   ],
+   "code": "8908024409002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cravve Momos",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tasty"
+   ],
+   "code": "8904238400187",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chicken 65 Masala",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "mom"
+   ],
+   "code": "8906084413021",
+   "db": "food",
+   "labels": [],
+   "name": "mom 3 cheese pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058014839",
+   "db": "food",
+   "labels": [],
+   "name": "maggi PAZZTA Cheese Macaroni",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030555442",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hot & Sour Veg Cup a Soup",
+   "owner": "",
+   "quantity": "11 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900150",
+   "db": "food",
+   "labels": [
+    "halal",
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Knorr soup",
+   "owner": "",
+   "quantity": "42 gram"
+  },
+  {
+   "brands": [
+    "1"
+   ],
+   "code": "8901042970660",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Upma",
+   "owner": "",
+   "quantity": "160g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058019568",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggi Pazzta",
+   "owner": "",
+   "quantity": "68.5g"
+  },
+  {
+   "brands": [
+    "Hocco"
+   ],
+   "code": "8908014757045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mumbai Bhaji",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Eat Easy"
+   ],
+   "code": "0706502578329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-artificial-additives"
+   ],
+   "name": "Jain Misal",
+   "owner": "",
+   "quantity": "85g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725116729",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Yippee! noodles Magic Masala",
+   "owner": "",
+   "quantity": "405 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030518232",
+   "db": "food",
+   "labels": [],
+   "name": "Cup-a-Soup Sweet Corn Veg",
+   "owner": "",
+   "quantity": "12 g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595961412",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hot and sour soup",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058847482",
+   "db": "food",
+   "labels": [],
+   "name": "Maggie Pazzta Chese Macaroni",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola",
+    "Marico"
+   ],
+   "code": "8901088068772",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala oats",
+   "owner": "",
+   "quantity": "38g"
+  },
+  {
+   "brands": [
+    "tushraj herbs"
+   ],
+   "code": "8906040400027",
+   "db": "food",
+   "labels": [],
+   "name": "oregano",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008811766",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "hecho-en-india",
+    "Millets",
+    "Plant based products"
+   ],
+   "name": "Punjabi Khichdi",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "HappyChef"
+   ],
+   "code": "8904256723015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Happychef Tandoori Paneer Tikka Pizza",
+   "owner": "",
+   "quantity": "240 g"
+  },
+  {
+   "brands": [
+    "Fast&Up",
+    "goodeatz"
+   ],
+   "code": "8906097592911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "goodeatz Lentil Soup",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "inchi"
+   ],
+   "code": "8906108530802",
+   "db": "food",
+   "labels": [],
+   "name": "sweet corn soup",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "Organic Roots"
+   ],
+   "code": "7108326644922",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-flavour-enhancer",
+    "no-preservatives",
+    "vegan",
+    "no-msg"
+   ],
+   "name": "Pumpkin & Lentil Soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537078314",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Biryani Kit Lucknowi",
+   "owner": "",
+   "quantity": "334 g"
+  },
+  {
+   "brands": [
+    "Adukele",
+    "Sankethi"
+   ],
+   "code": "8906095290079",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "100-natural"
+   ],
+   "name": "Instant Rava Pongal Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "4712211212221",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Herbalife Formula 1 Nutrional Shake Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturally Yours"
+   ],
+   "code": "8906083301190",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "gluten-free Quinoa Pasta",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Pierre Martinet"
+   ],
+   "code": "3281780055511",
+   "db": "food",
+   "labels": [],
+   "name": "Pierre Martinet Mon taboulé a poulet à la ciboulette la barquette de 300 g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Topvalu"
+   ],
+   "code": "4549741159241",
+   "db": "food",
+   "labels": [],
+   "name": "Bestprice Udon",
+   "owner": "",
+   "quantity": "71g"
+  },
+  {
+   "brands": [
+    "Ashoka"
+   ],
+   "code": "8901552023450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "halal",
+    "no-preservatives",
+    "vegan",
+    "with-sunflower-oil",
+    "curry",
+    "vegetalien"
+   ],
+   "name": "Chana Pulao",
+   "owner": "",
+   "quantity": "280g (10oz)"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058847505",
+   "db": "food",
+   "labels": [
+    "100% Suji/Rawa"
+   ],
+   "name": "Maggi Pazzta Masala 65Grm Pc",
+   "owner": "",
+   "quantity": "1 unit"
+  },
+  {
+   "brands": [
+    "Menu Fraîcheur"
+   ],
+   "code": "3564706633872",
+   "db": "food",
+   "labels": [],
+   "name": "Torti surimi",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030743146",
+   "db": "food",
+   "labels": [],
+   "name": "sweet corn veg soup",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Kohinoor"
+   ],
+   "code": "8904250701521",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Palak Paneer",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Kohinoor"
+   ],
+   "code": "8901047816208",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-artificial-preservatives",
+    "no-flavour-enhancer",
+    "no-artificial-colours-or-flavours",
+    "no-msg"
+   ],
+   "name": "Dal Makhani",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Foodles"
+   ],
+   "code": "2000000146145",
+   "db": "food",
+   "labels": [],
+   "name": "Jambon braisé, lentilles",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Snac tac"
+   ],
+   "code": "8904132918818",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sweet Corn Insta Soup",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Gits"
+   ],
+   "code": "9907455093124",
+   "db": "food",
+   "labels": [],
+   "name": "dal palak",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Herta",
+    "Tarte en or"
+   ],
+   "code": "3154230805458",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-colorings",
+    "triman"
+   ],
+   "name": "Tarte en or",
+   "owner": "",
+   "quantity": "690 g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042957104",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives"
+   ],
+   "name": "Alu Methi",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Yumside"
+   ],
+   "code": "8904043905648",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Tomato Pasta",
+   "owner": "",
+   "quantity": "285 gm"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725110536",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ready To Cook Chapati",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Slurrp Farm"
+   ],
+   "code": "8906131683063",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Wheat, Apple & Date With Milk Cereal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262220965",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Pizza Margherita",
+   "owner": "",
+   "quantity": "210 g"
+  },
+  {
+   "brands": [
+    "Nongshim",
+    "Shin Ramyun"
+   ],
+   "code": "8801043018470",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Toomba spicy & creamy stir fry",
+   "owner": "",
+   "quantity": "137g"
+  },
+  {
+   "brands": [
+    "Samrat Snacks"
+   ],
+   "code": "0839423002557",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Samrat Snacks Alu Sev",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "FreshCon"
+   ],
+   "code": "8906195000011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cooked Kabuli Chana",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "FreshCon"
+   ],
+   "code": "8906195000004",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cooked Rajma (Kidney Beans)",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Hello Tempay"
+   ],
+   "code": "8908016501486",
+   "db": "food",
+   "labels": [],
+   "name": "Classic Veggies Momos",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042971117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MTR Quick breakfast multipack poha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "HyFun"
+   ],
+   "code": "8906078782454",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Margherita Pizza",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8909106048591",
+   "db": "food",
+   "labels": [],
+   "name": "Sweet Corn Veg",
+   "owner": "",
+   "quantity": "9.5 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058029130",
+   "db": "food",
+   "labels": [],
+   "name": "Pazzta cheese macaroni",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Shaka Harry"
+   ],
+   "code": "8908017366367",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Fusilli Pasta",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Licious"
+   ],
+   "code": "8906108192475",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Korean Chicken Momos",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kabhib"
+   ],
+   "code": "8904092498023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pizza bread",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "3948662028161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chiken masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066204111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Keya Mixed Veg Soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cookd"
+   ],
+   "code": "8908019489163",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-preservatives",
+    "green-dot-india",
+    "no-artificial-colors",
+    "no-palm-oil"
+   ],
+   "name": "Dindigul biryani paste",
+   "owner": "",
+   "quantity": "250 g + 5g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595965427",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ching's Secret Tomato Soup 55 gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Curryit"
+   ],
+   "code": "0724022008461",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Soup",
+   "owner": "",
+   "quantity": "55"
+  },
+  {
+   "brands": [
+    "Sunrise"
+   ],
+   "code": "8901781001786",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "chicken tikka masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr. Idly Mrs. Saambhaarr"
+   ],
+   "code": "00002899",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Ennai kathirikai",
+   "owner": "",
+   "quantity": "200g"
+  }
+ ]
+}

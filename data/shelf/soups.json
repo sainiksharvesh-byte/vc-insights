@@ -1,0 +1,359 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T11:38:18+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030902369",
+   "db": "food",
+   "labels": [],
+   "name": "Knorr hot & sour veg soup",
+   "owner": "",
+   "quantity": "10"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030902383",
+   "db": "food",
+   "labels": [],
+   "name": "Manchow Veg",
+   "owner": "",
+   "quantity": "11g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030902376",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Vegetable Soup",
+   "owner": "",
+   "quantity": "9.5g"
+  },
+  {
+   "brands": [
+    "Ching's"
+   ],
+   "code": "8901595971220",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Ching's Secret"
+   ],
+   "name": "Manchow instant soup",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900112",
+   "db": "food",
+   "labels": [],
+   "name": "Hot and sour vegetable soup",
+   "owner": "",
+   "quantity": "50"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030921636",
+   "db": "food",
+   "labels": [],
+   "name": "knorr cream of Broccoli",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900105",
+   "db": "food",
+   "labels": [],
+   "name": "knorr Thick tomato soup",
+   "owner": "",
+   "quantity": "51g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900297",
+   "db": "food",
+   "labels": [],
+   "name": "knorr hong kong manchow soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ching's"
+   ],
+   "code": "8901595971237",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "100-vegetable"
+   ],
+   "name": "Sweet Corn Veg Instant Soup",
+   "owner": "",
+   "quantity": "13"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900129",
+   "db": "food",
+   "labels": [],
+   "name": "Sweet Corn Vegetable Soup",
+   "owner": "",
+   "quantity": "42 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8909106048553",
+   "db": "food",
+   "labels": [],
+   "name": "Cup-a-Soup Tomato Chatpata",
+   "owner": "",
+   "quantity": "13.5g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900136",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Vegetable Soup",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030757501",
+   "db": "food",
+   "labels": [],
+   "name": "Knorr",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "International Mexican Tomato Corn Soup",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900310",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030555442",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hot & Sour Veg Cup a Soup",
+   "owner": "",
+   "quantity": "11 g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030900150",
+   "db": "food",
+   "labels": [
+    "halal",
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Knorr soup",
+   "owner": "",
+   "quantity": "42 gram"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030518232",
+   "db": "food",
+   "labels": [],
+   "name": "Cup-a-Soup Sweet Corn Veg",
+   "owner": "",
+   "quantity": "12 g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595961412",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hot and sour soup",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "Fast&Up",
+    "goodeatz"
+   ],
+   "code": "8906097592911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "goodeatz Lentil Soup",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "inchi"
+   ],
+   "code": "8906108530802",
+   "db": "food",
+   "labels": [],
+   "name": "sweet corn soup",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "Organic Roots"
+   ],
+   "code": "7108326644922",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-flavour-enhancer",
+    "no-preservatives",
+    "vegan",
+    "no-msg"
+   ],
+   "name": "Pumpkin & Lentil Soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030743146",
+   "db": "food",
+   "labels": [],
+   "name": "sweet corn veg soup",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Snac tac"
+   ],
+   "code": "8904132918818",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sweet Corn Insta Soup",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8909106048591",
+   "db": "food",
+   "labels": [],
+   "name": "Sweet Corn Veg",
+   "owner": "",
+   "quantity": "9.5 g"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066204111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Keya Mixed Veg Soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595965427",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ching's Secret Tomato Soup 55 gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Curryit"
+   ],
+   "code": "0724022008461",
+   "db": "food",
+   "labels": [],
+   "name": "Tomato Soup",
+   "owner": "",
+   "quantity": "55"
+  }
+ ]
+}

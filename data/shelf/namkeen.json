@@ -1,0 +1,153 @@
+{
+ "failed": [
+  "food:indian-snacks"
+ ],
+ "fetched_at": "2026-12-05T11:16:28+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500764",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "balaji wafers chataka pataka",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004400410",
+   "db": "food",
+   "labels": [],
+   "name": "Ratlami Sev",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500290",
+   "db": "food",
+   "labels": [],
+   "name": "Shing Bhujia",
+   "owner": "",
+   "quantity": "210g"
+  },
+  {
+   "brands": [
+    "Bikaji"
+   ],
+   "code": "8906005509284",
+   "db": "food",
+   "labels": [],
+   "name": "Lite Chiwda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good morning"
+   ],
+   "code": "8906054110691",
+   "db": "food",
+   "labels": [],
+   "name": "Bhel puri",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "annapurna swadisht"
+   ],
+   "code": "8908022617218",
+   "db": "food",
+   "labels": [],
+   "name": "crispy diet chidwa",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bikano"
+   ],
+   "code": "8901414004481",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spicy Coated Peanuts",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090573689",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aloo Bhujia",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8906017862353",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Charliee"
+   ],
+   "code": "8906005671820",
+   "db": "food",
+   "labels": [],
+   "name": "Jeera Khakhra",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Chipo"
+   ],
+   "code": "8906035140204",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Bengali Mixture",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "lalaji namkeen"
+   ],
+   "code": "8906202940019",
+   "db": "food",
+   "labels": [],
+   "name": "laung sev",
+   "owner": "",
+   "quantity": "200g"
+  }
+ ]
+}

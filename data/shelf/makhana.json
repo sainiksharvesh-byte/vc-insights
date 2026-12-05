@@ -1,0 +1,588 @@
+{
+ "failed": [
+  "food:makhana"
+ ],
+ "fetched_at": "2026-12-05T11:28:56+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906163830640",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Farmley Makha Shaka Masala Stix",
+   "owner": "",
+   "quantity": "33g"
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120100663",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalayan Salt Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120100830",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Farmley Makhana Peri Peri",
+   "owner": "",
+   "quantity": "77g"
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120100847",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8906160650722",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Mr Makhana (Black Salt)",
+   "owner": "",
+   "quantity": "60 grams"
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120100823",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Farmley Cream & Onion Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Madhubani"
+   ],
+   "code": "8906148200017",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Raw Makhana",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901011388",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "makhana",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8906160650661",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Piri Piri Paradise",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Purva Bites"
+   ],
+   "code": "8906184890029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Purva Bites Roasted Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kepps"
+   ],
+   "code": "8906188370053",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Salt & Pepper Makhana",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "MOM (Meal of the Moment)"
+   ],
+   "code": "8906084414196",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-colors",
+    "no-artificial-preservatives",
+    "no-flavour-enhancer",
+    "no-trans-fat",
+    "green-dot-india",
+    "no-artificial-colours-and-preservatives"
+   ],
+   "name": "MOM Roasted Makhana Cheddar Cheese",
+   "owner": "",
+   "quantity": "64 g"
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8908006646746",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Makhana piri piri",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola",
+    "Munchiez"
+   ],
+   "code": "8901088074063",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Makhana",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Mix Box Snacks"
+   ],
+   "code": "8908005667049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Taali"
+   ],
+   "code": "0811307031761",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Makhana Sriracha Spice",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097402937",
+   "db": "food",
+   "labels": [
+    "halal",
+    "no-preservatives",
+    "haccp"
+   ],
+   "name": "Makhana",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117363637",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Makhana Chatpati Imli",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Snack Factory Inc"
+   ],
+   "code": "8907083111024",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snack Factory Makhana Popped Fox Nuts",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "M.O.M"
+   ],
+   "code": "8906084410877",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dinoo's"
+   ],
+   "code": "8904272904566",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dinoo's Makhana Sour Cream & Onion",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "51010770",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Makhana 50g (12)",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Taali"
+   ],
+   "code": "0726472031730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Roasted makhana",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Granos"
+   ],
+   "code": "0712179202535",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-trans-fat",
+    "green-dot-india"
+   ],
+   "name": "Roasted Makhana Mint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222357",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "phool makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081122667",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cream And Onion Makhana",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "4700 BC Gourmet Snacks"
+   ],
+   "code": "8906125982042",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Protein Pops Hawaiian Barbecue",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8908004114728",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wonderland roasted makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8908004114704",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wonderland Roasted makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8908004114643",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wonderland roasted makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lotus Makhana"
+   ],
+   "code": "8906193330783",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spanish Tomato",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Lotus Makhana"
+   ],
+   "code": "8906193330776",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lotus Makhana Pudina Punch",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8906160651279",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Makhana - Himalayan Salt And Pepper",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120100533",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8906160650111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mr Makhana Piri Piri Paradise",
+   "owner": "",
+   "quantity": "85g"
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "0949403646241",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Makhana Butter tomato",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rooted Delights"
+   ],
+   "code": "8939123285808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Bold Cheddar Makhana",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "MAKHANA JI"
+   ],
+   "code": "8908031662018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Makhana ji premium raw makhana 200 gms",
+   "owner": "",
+   "quantity": "200 gms"
+  },
+  {
+   "brands": [
+    "Shrishti Traders"
+   ],
+   "code": "0197644655847",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amritbhog Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bikano"
+   ],
+   "code": "8901414062627",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MOM"
+   ],
+   "code": "8906084414493",
+   "db": "food",
+   "labels": [],
+   "name": "MOM Popped Lotus Seeds Raw Makhana",
+   "owner": "",
+   "quantity": "250 g"
+  }
+ ]
+}

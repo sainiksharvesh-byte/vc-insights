@@ -1,0 +1,2115 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T11:10:52+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Pasteurized Butter",
+   "owner": "",
+   "quantity": "100.0 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010320",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Butter",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001023050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gowardhan pure cow ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001023036",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pure Cow Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010023",
+   "db": "food",
+   "labels": [],
+   "name": "Amul pasteurised butter",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Govind"
+   ],
+   "code": "8906027712235",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030243",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul gee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010344",
+   "db": "food",
+   "labels": [],
+   "name": "Garlic & Herbs Buttery Spread",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010207",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter School Pack",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030700",
+   "db": "food",
+   "labels": [],
+   "name": "Amul pure ghee 1 ltr",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010360085",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "182 g (200 ml)"
+  },
+  {
+   "brands": [
+    "Sonai"
+   ],
+   "code": "8906056450320",
+   "db": "food",
+   "labels": [],
+   "name": "Danedar Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030151",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Ghee 1ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301813",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutralite"
+   ],
+   "code": "8901542002090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DoodhShakti Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030366",
+   "db": "food",
+   "labels": [],
+   "name": "AMUL PURE GHEE",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8906009504131",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010436",
+   "db": "food",
+   "labels": [],
+   "name": "Amul White Unsalted Butter",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030670",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "500 mL (452 g)"
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010360115",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "grb pure ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030564",
+   "db": "food",
+   "labels": [],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030458",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030663",
+   "db": "food",
+   "labels": [
+    "Butter"
+   ],
+   "name": "amul cow ghee",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024482032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dodla Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648094746",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother Dairy pure ghee 1 ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906078260563",
+   "db": "food",
+   "labels": [],
+   "name": "butter bke",
+   "owner": "",
+   "quantity": "37g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300595",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Cup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725100339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Svasti pure cow ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300656",
+   "db": "food",
+   "labels": [],
+   "name": "Cooking Butter Unsalted Pasteurised",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Sifti"
+   ],
+   "code": "8906016781129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Ghee",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Soul Flavor (Modicare)"
+   ],
+   "code": "8904037212721",
+   "db": "food",
+   "labels": [],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300625",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milky Mist Cooking Butter - Unsalted",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024482056",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dodla Ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207039348",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur Cow Ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "4901960000016",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Pasteurised Butter",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Nutralite"
+   ],
+   "code": "8901548310403",
+   "db": "food",
+   "labels": [],
+   "name": "DoodhShakti",
+   "owner": "",
+   "quantity": "500gms"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "4901488010320",
+   "db": "food",
+   "labels": [],
+   "name": "Butter",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422702233",
+   "db": "food",
+   "labels": [
+    "new"
+   ],
+   "name": "cow ghee",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Paras"
+   ],
+   "code": "8906001727026",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124100115",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ananda Pure Ghee",
+   "owner": "",
+   "quantity": "900 ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036672292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pasteurised Table Butter Unsalted",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016414058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648091325",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother Dairy Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023641010",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109490545",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali COW'S GHEE",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Zydus Wellness"
+   ],
+   "code": "8901548100370",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030601",
+   "db": "food",
+   "labels": [],
+   "name": "Amul cow ghee",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "nandini"
+   ],
+   "code": "8906036670830",
+   "db": "food",
+   "labels": [],
+   "name": "butter",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Aabad"
+   ],
+   "code": "8904342400134",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Udhaya Krishna"
+   ],
+   "code": "8908000655140",
+   "db": "food",
+   "labels": [],
+   "name": "Agmark Ghee",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Godrej"
+   ],
+   "code": "5909449414056",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "1 lit"
+  },
+  {
+   "brands": [
+    "Paras"
+   ],
+   "code": "8906001727149",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi ghee",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Sudarshan"
+   ],
+   "code": "8908010012452",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sudarshan Agmark Cow Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725111625",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad svasti",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Fresho"
+   ],
+   "code": "8904256728256",
+   "db": "food",
+   "labels": [],
+   "name": "Pure Cow Ghee",
+   "owner": "",
+   "quantity": "200 ml (182 g)"
+  },
+  {
+   "brands": [
+    "Udhaya Krishna"
+   ],
+   "code": "8908000655201",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Udhaya Krishna Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670885",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "AGMARK"
+   ],
+   "name": "Pure Ghee",
+   "owner": "",
+   "quantity": "1 l (905 g)"
+  },
+  {
+   "brands": [
+    "Madhusudan"
+   ],
+   "code": "8906017815076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Madhusudan Desi Ghee jar",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "milma"
+   ],
+   "code": "8906029780218",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "milma ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Vastu"
+   ],
+   "code": "8908010819044",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vastu Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nilgiris"
+   ],
+   "code": "8901018028531",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "tidy-man"
+   ],
+   "name": "Pasteurised Unsalted Cooking Butter",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648031147",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother Dairy cow ghee 1 ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023649566",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thirumala cow ghee",
+   "owner": "",
+   "quantity": "1000ml, 910g"
+  },
+  {
+   "brands": [
+    "Ashtavinayak"
+   ],
+   "code": "8908022080098",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Modern Dairy"
+   ],
+   "code": "8904106400455",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "DAIRY KRISHNA"
+   ],
+   "code": "8900220231000575",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DAIRY KRISHNA PURE DESI GHEE",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826301512",
+   "db": "food",
+   "labels": [],
+   "name": "Verka Cow Milk Fat Ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Godrej Jersey"
+   ],
+   "code": "8906016410753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Godrej Jersey Ghee",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262031059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul ghee",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "Hatsun"
+   ],
+   "code": "8904057395534",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hatsun butter",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Akshayakalpa"
+   ],
+   "code": "8908003249049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "195ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023337",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Cow ghee",
+   "owner": "",
+   "quantity": "5ltr"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023320",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Pure ghee",
+   "owner": "",
+   "quantity": "5ltr"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023139",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Cow ghee",
+   "owner": "",
+   "quantity": "1ltr"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023146",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Cow ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023115",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Pure ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023108",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Pure ghee",
+   "owner": "",
+   "quantity": "1ltr"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "0400008023153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Cow ghee",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Pure ghee",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010360054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GHEE",
+   "owner": "",
+   "quantity": "45.5g"
+  },
+  {
+   "brands": [
+    "RKG"
+   ],
+   "code": "8901745100012",
+   "db": "food",
+   "labels": [
+    "Classic Ghee"
+   ],
+   "name": "RKG Pure Cow Ghee",
+   "owner": "",
+   "quantity": "1 Litre"
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137051910",
+   "db": "food",
+   "labels": [],
+   "name": "Milma pasteurized unsalted butter",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648093329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670809",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nandini Pasteurised Table Butter Salted 100g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "6909046672292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nandini Pasteurised Table Butter Unsalted",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "AkshayaKalpa"
+   ],
+   "code": "8908003249131",
+   "db": "food",
+   "labels": [],
+   "name": "Organic Butter Unsalted",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249681",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Cooking Butter Unsalted",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001023043",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gowardhan pure cow ghee 500ml",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030519",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Cow Ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648019725",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670878",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pure Ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301158",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MilkyMist Cow Ghee",
+   "owner": "",
+   "quantity": "2L"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700222",
+   "db": "food",
+   "labels": [],
+   "name": "Cow's ghee",
+   "owner": "",
+   "quantity": "905g"
+  },
+  {
+   "brands": [
+    "aavin"
+   ],
+   "code": "8904011311051",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Agmark Ghee Special Grade",
+   "owner": "",
+   "quantity": "910 g"
+  },
+  {
+   "brands": [
+    "Roja"
+   ],
+   "code": "8908000655225",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2005"
+   ],
+   "name": "Agmark Ghee",
+   "owner": "",
+   "quantity": "200 ml (182g)"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024482049",
+   "db": "food",
+   "labels": [],
+   "name": "Cow ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137050111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MADHUSUDAN"
+   ],
+   "code": "8906017815038",
+   "db": "food",
+   "labels": [],
+   "name": "DESI GHEE",
+   "owner": "",
+   "quantity": "1 Litre"
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8906025501251",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vijaya Cow Ghee",
+   "owner": "",
+   "quantity": "500 ml (452.5 g)"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030540",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul pure ghee 500ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030908",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Cow Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "Svasti"
+   ],
+   "code": "8901725002466",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee Organic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "milma"
+   ],
+   "code": "8906033400058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "milma ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030892",
+   "db": "food",
+   "labels": [],
+   "name": "Amul buffalo ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Shri Vallabh"
+   ],
+   "code": "8904315300782",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132973718",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030618",
+   "db": "food",
+   "labels": [],
+   "name": "Amul cow ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Barosi"
+   ],
+   "code": "8908017853003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Barosi A2 Desi Cow Ghee",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Dairy Best"
+   ],
+   "code": "8906112480544",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Morton"
+   ],
+   "code": "8908004203033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Morton brand Ghee 500ml",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055442524",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "green-dot-india",
+    "in-bio-149"
+   ],
+   "name": "Organic Tattva mustard oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030175",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul pure ghee 5 ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030267",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul pur ghee 500ml",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089923415",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "1000ml"
+  },
+  {
+   "brands": [
+    "Annapurna"
+   ],
+   "code": "8901832205002",
+   "db": "food",
+   "labels": [],
+   "name": "Annapurna ghee 500ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030533",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul pure ghee 200ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8904084511396",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baidyanath prm Cow Ghee 200ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Red Cow"
+   ],
+   "code": "8908002753028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Cow Ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Jharna"
+   ],
+   "code": "8908003463025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jharna Ghee",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8904084511372",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baidyanath premim Cow Ghee",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Prabhat Dairy"
+   ],
+   "code": "8906019730445",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "SAGAR"
+   ],
+   "code": "8901262030182",
+   "db": "food",
+   "labels": [],
+   "name": "Sagar Pure Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "SARAS"
+   ],
+   "code": "8906020971516",
+   "db": "food",
+   "labels": [],
+   "name": "Cow GHEE",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "G. Pulla Reddy"
+   ],
+   "code": "8906033950720",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "fssc-iso-22000",
+    "fssai"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262030144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Pure Ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Morton"
+   ],
+   "code": "8904336700356",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Morton Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "8906136781825",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "144g"
+  },
+  {
+   "brands": [
+    "BAIDYANATH"
+   ],
+   "code": "8904084503551",
+   "db": "food",
+   "labels": [],
+   "name": "BAIDYANATH PREMIUM COW GHEE",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Govardhan"
+   ],
+   "code": "2934440303743",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Govardhan PURE COW GHEE",
+   "owner": "",
+   "quantity": "500ML"
+  },
+  {
+   "brands": [
+    "Govardhan"
+   ],
+   "code": "8906901033050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pure Cow Ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Annapurna"
+   ],
+   "code": "9907932000027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Annapurna Desi Ghee 1 L",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249926",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124100665",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bilona Ghee",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301851",
+   "db": "food",
+   "labels": [],
+   "name": "milky mist ghee",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Vijaya Telangana"
+   ],
+   "code": "8907848000280",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vijaya Ghee",
+   "owner": "",
+   "quantity": "1000ml"
+  },
+  {
+   "brands": [
+    "Red Cow Dairy"
+   ],
+   "code": "8908002753530",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Durga"
+   ],
+   "code": "9909415470174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670861",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8906009504124",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "500ml, 1000ml"
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010360122",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300809",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "12ml"
+  },
+  {
+   "brands": [
+    "Haribol"
+   ],
+   "code": "8908018207188",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Gir Cow Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301837",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "1000 ml"
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084521016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Aksharveda"
+   ],
+   "code": "5949998832178",
+   "db": "food",
+   "labels": [],
+   "name": "Aksharveda ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084521023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117361404",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Danedar Ghee",
+   "owner": "",
+   "quantity": "700 ml"
+  },
+  {
+   "brands": [
+    "Vita"
+   ],
+   "code": "8908008011238",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vita ghee",
+   "owner": "",
+   "quantity": "905g"
+  },
+  {
+   "brands": [
+    "Milkfood"
+   ],
+   "code": "8906004971075",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk food pure ghee",
+   "owner": "",
+   "quantity": "300gm"
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8904429601720",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Dairy Gopal"
+   ],
+   "code": "8939117585938",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Ghee",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Nova"
+   ],
+   "code": "8901842444224",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shudh Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sangam"
+   ],
+   "code": "8902133053156",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "naman"
+   ],
+   "code": "8906018020967",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saras"
+   ],
+   "code": "8906009440323",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8906025501367",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "WellBe"
+   ],
+   "code": "8906115422879",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826305008",
+   "db": "food",
+   "labels": [],
+   "name": "Verka Ghee",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Rosier"
+   ],
+   "code": "6150009954935",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

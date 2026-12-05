@@ -1,0 +1,4042 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T11:32:05+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Wafers Sev Murmura",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008169",
+   "db": "food",
+   "labels": [],
+   "name": "Chocos",
+   "owner": "",
+   "quantity": ","
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Quaker"
+   ],
+   "code": "8901491103794",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Quaker Oats",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010513",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Fruit, Nut & Seeds",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088068734",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Masala Oats - Classic Masala",
+   "owner": "",
+   "quantity": "38 g"
+  },
+  {
+   "brands": [
+    "Britannia Industries Ltd"
+   ],
+   "code": "8901063014299",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Vita Marie Gold Biscuits",
+   "owner": "",
+   "quantity": "248 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335604150",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Yoga Bar Millet Muesli",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8908005144632",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "whole-grain"
+   ],
+   "name": "Muesli dark chocolate cranberry",
+   "owner": "",
+   "quantity": "400"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491103800",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651968",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Oats Chocolate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499023339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Fruit, Nut & Seeds",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491702188",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola",
+    "Marico"
+   ],
+   "code": "8901088213608",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113490887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Soulfull Millet Muesli",
+   "owner": "",
+   "quantity": "1KG"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144618",
+   "db": "food",
+   "labels": [],
+   "name": "Yoga Bar Super Muesli 0% Added Sugar",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010483",
+   "db": "food",
+   "labels": [],
+   "name": "Kelloggs Muesli",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550850",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "High protein super oats chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335601869",
+   "db": "food",
+   "labels": [],
+   "name": "Yoga bar 23G protein muesli + choco almond + cranberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010742",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocos Crunchy Bites",
+   "owner": "",
+   "quantity": "375g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335601951",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "100% Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144649",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli+ (Fruits + Nuts & Seeds)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008800",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's chochos",
+   "owner": "",
+   "quantity": "24g"
+  },
+  {
+   "brands": [
+    "Baggry’s"
+   ],
+   "code": "8902710500752",
+   "db": "food",
+   "labels": [],
+   "name": "Nutty Fruity Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088155496",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088055772",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "whole-grain"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008244",
+   "db": "food",
+   "labels": [],
+   "name": "Chocos Moons & Stars",
+   "owner": "",
+   "quantity": "28.6g"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335601890",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga bar High Protein Muesli+",
+   "owner": "",
+   "quantity": "850g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113490795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet Muesli",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009661",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's corn flakes original",
+   "owner": "",
+   "quantity": "65g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009043",
+   "db": "food",
+   "labels": [],
+   "name": "kelloggs chocos multigrain",
+   "owner": "",
+   "quantity": "1.20kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010728",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's chocos",
+   "owner": "",
+   "quantity": "385"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651951",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009708",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Choco fills",
+   "owner": "",
+   "quantity": "153"
+  },
+  {
+   "brands": [
+    "10"
+   ],
+   "code": "8901491363020",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Chatka",
+   "owner": "",
+   "quantity": "10rs"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008183",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes Original",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009623",
+   "db": "food",
+   "labels": [],
+   "name": "Chocos Fills",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Vijay"
+   ],
+   "code": "8906080349652",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Murmura, Kurmura",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Doctor's Choice"
+   ],
+   "code": "0641837433199",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Protein Oats",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's Corn Flakes  Strawberry Puree",
+   "owner": "",
+   "quantity": "21 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "High Protein Muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042967325",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "MTR POHA 60 g",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010704",
+   "db": "food",
+   "labels": [],
+   "name": "Chocos",
+   "owner": "",
+   "quantity": "127"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009883",
+   "db": "food",
+   "labels": [],
+   "name": "Kellags chocos 1.2kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8908002984958",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata soulfull millet muesli",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Nutri Delite"
+   ],
+   "code": "8903363007643",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutri Delite Crunchies",
+   "owner": "",
+   "quantity": "25 gms"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335600336",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli+",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010711",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg'sCHOCOS",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011398",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Museli Nuts delight",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499006936",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Chocos",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662803",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "tata"
+   ],
+   "code": "8906113490719",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Soulful choco",
+   "owner": "",
+   "quantity": "24g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Whole Grain Council"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "yoga bar"
+   ],
+   "code": "8904335600343",
+   "db": "food",
+   "labels": [],
+   "name": "chocolate cranberry museli",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008190",
+   "db": "food",
+   "labels": [],
+   "name": "Corn flakes",
+   "owner": "",
+   "quantity": "475 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009135",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes Original",
+   "owner": "",
+   "quantity": "251"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491702409",
+   "db": "food",
+   "labels": [],
+   "name": "Quaker Oats",
+   "owner": "",
+   "quantity": "600g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010476",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli 0% Added Sugar",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Saffola Oats"
+   ],
+   "code": "8901088213974",
+   "db": "food",
+   "labels": [],
+   "name": "Creamy Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088772433",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Masala Millets",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335600800",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-gmos"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651975",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "whole-grain"
+   ],
+   "name": "High Protein Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010452",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's muesli crunchy fruit",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350500",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010216",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes1.20 kg",
+   "owner": "",
+   "quantity": "260g"
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Quaker"
+   ],
+   "code": "8901491103787",
+   "db": "food",
+   "labels": [],
+   "name": "Flocon d'avoine pour poridg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010773",
+   "db": "food",
+   "labels": [],
+   "name": "Chocos Moons and Stars",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Nutri Delite"
+   ],
+   "code": "8903363007636",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Nutri Delite 2 in 1s",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008893",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Corn flakes original",
+   "owner": "",
+   "quantity": "900 g"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058610982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gaia Muesli Mixed Fruit",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011367",
+   "db": "food",
+   "labels": [],
+   "name": "Chocos variety pack 7 packs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008343",
+   "db": "food",
+   "labels": [],
+   "name": "CornFlakes Almond Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320002565",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "OATS",
+   "owner": "",
+   "quantity": "1 KG"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alpino Super Oats Chocolate",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Kellog's"
+   ],
+   "code": "8901499010230",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058003970",
+   "db": "food",
+   "labels": [],
+   "name": "Munch Crunchilicious Cereal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8906113490894",
+   "db": "food",
+   "labels": [],
+   "name": "Soulfull Millet muesli",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088759533",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Oats Classic Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335600329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "omega-3",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate And Cranberry Muesli",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008299",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes Original",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Tata Soulfoul"
+   ],
+   "code": "8908002984965",
+   "db": "food",
+   "labels": [],
+   "name": "Millet muesli",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113490801",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Oats and Millets",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011466",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes Real Almond Honey",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "YogaBar"
+   ],
+   "code": "8904335600312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "YogaBar Muesli+",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutri Delite"
+   ],
+   "code": "8903363008770",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132928657",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kanaiya"
+   ],
+   "code": "8908003833002",
+   "db": "food",
+   "labels": [],
+   "name": "Mamra / Murmura / Roasted Rice",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kellogs"
+   ],
+   "code": "8901499011176",
+   "db": "food",
+   "labels": [],
+   "name": "kellogs froot loops",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551437",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "high protein super oats",
+   "owner": "",
+   "quantity": "2.5 kg"
+  },
+  {
+   "brands": [
+    "Nutri Delite"
+   ],
+   "code": "8903363011985",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yellow Diamond"
+   ],
+   "code": "8906004562051",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Sev Mamra",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011992",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's Chocolate Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335602521",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335603405",
+   "db": "food",
+   "labels": [],
+   "name": "High Protein Muesli+ Choco Almond + Cranberry",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008176",
+   "db": "food",
+   "labels": [],
+   "name": "Kelloggs Corn Flakes",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906002348169",
+   "db": "food",
+   "labels": [],
+   "name": "Poha Mota",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009289",
+   "db": "food",
+   "labels": [],
+   "name": "Cornflakes Almond Honey (Kellogg's)",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Bagrry’s"
+   ],
+   "code": "8902710100150",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009715",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Kelloggs Crunchy Granola Almonds & Cranberries",
+   "owner": "",
+   "quantity": "460 g"
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906014903592",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Fruit & Nut",
+   "owner": "",
+   "quantity": "1 kh"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010506",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Muesli With 20% Nuts Delight",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710205206",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes+",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010445",
+   "db": "food",
+   "labels": [],
+   "name": "kellogg-s",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602910",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Muesli nuts & seeds crunch",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Sundrop Heart"
+   ],
+   "code": "8901512927804",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491702539",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats Multigrain",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363002853",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha Jada",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088897655",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010490",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nuts Delight Muesli",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335603429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins",
+    "6.3-Breakfast Cereal"
+   ],
+   "name": "26g High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058015799",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "vegetarian",
+    "halal",
+    "no-preservatives",
+    "green-dot-india",
+    "no-sugar"
+   ],
+   "name": "Nestle Cerelac Wheat Apple Carrot",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335603931",
+   "db": "food",
+   "labels": [
+    "whole-grain"
+   ],
+   "name": "High Protein Muesli Fruit+ Nuts & Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8908000097933",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Muesli",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Kellogs"
+   ],
+   "code": "8901499007704",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011534",
+   "db": "food",
+   "labels": [
+    "Vegitarian"
+   ],
+   "name": "Kellogg's oats",
+   "owner": "",
+   "quantity": "425"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's",
+   "owner": "",
+   "quantity": "500 grams"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662766",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010469",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's muesli nuts delight",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008312",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's corn flakes real honey (12)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335601593",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Choco Cereal",
+   "owner": "",
+   "quantity": "345 g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112660519",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "fortune"
+   ],
+   "code": "8906008812817",
+   "db": "food",
+   "labels": [],
+   "name": "poha (thick)",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083504870",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "24 Mantra Puffed Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335603412",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Super Muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550294",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alpino unsweetened super oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Sowbhagya Foods"
+   ],
+   "code": "8906087420309",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Bengaluru's Special Mixture",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499010759",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's Multigrain Chocos Chhota Laddoo",
+   "owner": "",
+   "quantity": "391 g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512915603",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutrify Honey Roasted Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710100600",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901223347",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life poha/aval mota",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651456",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Jumbo Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Yellow Diamond"
+   ],
+   "code": "8906004562389",
+   "db": "food",
+   "labels": [],
+   "name": "Yellow Diamond Plain Sev Mamra",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8908002984491",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Slurrp farm"
+   ],
+   "code": "8906131680628",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "choco crunch ragi star",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112669253",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Morning"
+   ],
+   "code": "8906054111049",
+   "db": "food",
+   "labels": [],
+   "name": "Good Morning Corn Flakes Mixture",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296903378",
+   "db": "food",
+   "labels": [],
+   "name": "OATS",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117362302",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Country Delight Instant Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Natraj"
+   ],
+   "code": "8908011084045",
+   "db": "food",
+   "labels": [],
+   "name": "Maize Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "0944445602521",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296902968",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Muesli Fruit N' Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Little Joys"
+   ],
+   "code": "8906133407001",
+   "db": "food",
+   "labels": [],
+   "name": "Millet Choco Crunch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662759",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136652521",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "whole-grain"
+   ],
+   "name": "High Protein muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "yogabar"
+   ],
+   "code": "8904335600657",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "super muesli no added sugar",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350470",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011305",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Special K Original",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491703055",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oat Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906014902168",
+   "db": "food",
+   "labels": [],
+   "name": "Multigrain Choco Flakes",
+   "owner": "",
+   "quantity": "9 g"
+  },
+  {
+   "brands": [
+    "Eco valley"
+   ],
+   "code": "8901808003137",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "rolled oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008671",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's Corn Flakes - With Real Almond & Honey",
+   "owner": "",
+   "quantity": "650 g"
+  },
+  {
+   "brands": [
+    "YogaBar"
+   ],
+   "code": "8904335602859",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "YogaBar Nuts & Seeds Crunch Super Muesli",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710508727",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Fruit & Nut Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8908002984972",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Soulfull Millet Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132928640",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1.5kg"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491001243",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats with Flavour Mix",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043904061",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Sampann Poha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350050",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-colorings",
+    "no-added-sugar",
+    "no-additives",
+    "no-artificial-colours-or-flavours",
+    "no-flavors"
+   ],
+   "name": "Manna Health Mix",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507001166",
+   "db": "food",
+   "labels": [],
+   "name": "First Crop Fruit & Nut Muesli",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Enerva"
+   ],
+   "code": "8906031312735",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Enerva Breakfast Cereal",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132928510",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes",
+   "owner": "",
+   "quantity": "1.2kg"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363000040",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha Jada",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132969094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aarambh Muesli fruit & nuts",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132928558",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350890",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SUPER MUESLI Chocolate",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906172780141",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli, Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Moti Mahal"
+   ],
+   "code": "8900082139617",
+   "db": "food",
+   "labels": [],
+   "name": "Moti Mahal Poha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unifit"
+   ],
+   "code": "8906166220226",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unifit Corn Flakes",
+   "owner": "",
+   "quantity": "425g"
+  },
+  {
+   "brands": [
+    "Aaha! Life"
+   ],
+   "code": "8909177010503",
+   "db": "food",
+   "labels": [],
+   "name": "Plain Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906014905404",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019053",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491709446",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats Multigrain",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "0941125448899",
+   "db": "food",
+   "labels": [],
+   "name": "Corn Flakes Original",
+   "owner": "",
+   "quantity": "24 g"
+  },
+  {
+   "brands": [
+    "Nutty Gritties"
+   ],
+   "code": "8904150207154",
+   "db": "food",
+   "labels": [],
+   "name": "Mom's Superfood Mix",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890008",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "5 Grain Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906014903394",
+   "db": "food",
+   "labels": [],
+   "name": "Kwality Choco Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058012897",
+   "db": "food",
+   "labels": [],
+   "name": "munch crunchilious cereal",
+   "owner": "",
+   "quantity": "18"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008213",
+   "db": "food",
+   "labels": [],
+   "name": "Kelloyy's Wheat Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wingreens Harvest"
+   ],
+   "code": "0787099843700",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Granola Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123290",
+   "db": "food",
+   "labels": [],
+   "name": "Fills",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008701",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's Special K Original",
+   "owner": "",
+   "quantity": "900 g"
+  },
+  {
+   "brands": [
+    "GoodDiet"
+   ],
+   "code": "8904256727822",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sprouted ragi powder porridge",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Bhikharam Chandmal"
+   ],
+   "code": "0820294212589",
+   "db": "food",
+   "labels": [],
+   "name": "kaju cornflakes",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011596",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pro Muesli",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Slurrp Farm"
+   ],
+   "code": "8906131680635",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Berry Crunch",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Natureland"
+   ],
+   "code": "8906066851452",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Natureland Organics Barley Dalia",
+   "owner": "",
+   "quantity": "500Gm"
+  },
+  {
+   "brands": [
+    "Nutri Delite"
+   ],
+   "code": "8903363010025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutri Delite Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551178",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alpino Super Muesli",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "Nestle la laitiere"
+   ],
+   "code": "8901058005752",
+   "db": "food",
+   "labels": [],
+   "name": "a+ masala millet",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Baggry's"
+   ],
+   "code": "8902710501513",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Whey Protien with Almonds Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009470",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Soulfull"
+   ],
+   "code": "8908002984262",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Soulfull Ragi Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "33"
+   ],
+   "code": "9789388676229",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "tz-bio-177"
+   ],
+   "name": "an",
+   "owner": "",
+   "quantity": "gg"
+  },
+  {
+   "brands": [
+    "Fit and Flex"
+   ],
+   "code": "8908013252046",
+   "db": "food",
+   "labels": [],
+   "name": "mixed fruit granola",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112665354",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Granola",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "harvest crunch"
+   ],
+   "code": "8906009200866",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "White Oats",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725000899",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Multi -Millet Mix",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491002196",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats Muesli",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019282",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "5900114490627",
+   "db": "food",
+   "labels": [],
+   "name": "Ragi Bites",
+   "owner": "",
+   "quantity": "375g"
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Quaker"
+   ],
+   "code": "8901491002820",
+   "db": "food",
+   "labels": [],
+   "name": "Oats Muesli Fruit & Nut",
+   "owner": "",
+   "quantity": "160g"
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335602262",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cornflakes+",
+   "owner": "",
+   "quantity": "850g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710500776",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bagrry`s Crunchy Muesli",
+   "owner": "",
+   "quantity": "425g"
+  },
+  {
+   "brands": [
+    "Spencer's"
+   ],
+   "code": "8902570811227",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spencer's Smart Choice Cornflakes",
+   "owner": "",
+   "quantity": "475 g"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8908000097681",
+   "db": "food",
+   "labels": [],
+   "name": "Healthy Breakfast Cereal",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Nourish You"
+   ],
+   "code": "8908005459941",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Jumbo Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602507",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres"
+   ],
+   "name": "Yoga Bar Muesli+",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019138",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli Fruit & Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vijay Gold"
+   ],
+   "code": "8906012230119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "iso-22000",
+    "100-natural",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Vijay Gold Poha Medium",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Yum Yum"
+   ],
+   "code": "8902331002383",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "YumYum Instant Porridge Honey",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479887",
+   "db": "food",
+   "labels": [],
+   "name": "Nuts, Fruits & Seeds Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350852",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Health Mix",
+   "owner": "",
+   "quantity": "675g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004412543",
+   "db": "food",
+   "labels": [],
+   "name": "lite cornflakes",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058610708",
+   "db": "food",
+   "labels": [],
+   "name": "gaia crunchy muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906014900997",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Corn Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "slurrp farm"
+   ],
+   "code": "8906131680291",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "slurrp farm Cereal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amazon solimo"
+   ],
+   "code": "00000839",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "00012139",
+   "db": "food",
+   "labels": [
+    "Kellogg's"
+   ],
+   "name": "Kellogg's fruit loops",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710508512",
+   "db": "food",
+   "labels": [],
+   "name": "Healthy Crunchy Muesli",
+   "owner": "",
+   "quantity": "400g (net quantity)"
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135091048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "apis Corn Flakes",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kurkure",
+    "Playz"
+   ],
+   "code": "8901491003704",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Puff Balls Pudina Punch Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "5000108478119",
+   "db": "food",
+   "labels": [],
+   "name": "Quaker White Oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "nüMorning"
+   ],
+   "code": "3760287220122",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "General Mills"
+   ],
+   "code": "0016000122536",
+   "db": "food",
+   "labels": [],
+   "name": "Cinnamon Toast Crunch Cereal",
+   "owner": "GENERAL MILLS SALES INC.",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710508666",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009814",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KELLOGG'S CORN FLAKES REAL ALMOND HONEY",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "4901198103794",
+   "db": "food",
+   "labels": [],
+   "name": "Quaker Oats",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112666474",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Wheat Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Laxmi"
+   ],
+   "code": "9972223558020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "0750958739841",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli Cranberry & Blueberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "0038000198915",
+   "db": "food",
+   "labels": [],
+   "name": "Froot loops marshmallows",
+   "owner": "The Kellogg Company",
+   "quantity": "10.5 oz (297 g)"
+  },
+  {
+   "brands": [
+    "First Crop",
+    "Vishal"
+   ],
+   "code": "8905507001180",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "First Crop Corn Flakes",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507001210",
+   "db": "food",
+   "labels": [],
+   "name": "Poha",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363000279",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha Jada",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8541810205206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bagrry's Corn Flakes Plus",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083525646",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Ragi Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Desi Kitchen"
+   ],
+   "code": "8904132924390",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha Khatta Meetha Mix",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499012005",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's chacos",
+   "owner": "",
+   "quantity": "170g"
+  },
+  {
+   "brands": [
+    "Monsoon Harvest"
+   ],
+   "code": "0784927150344",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Monsoon Harvest Toasted Millet Muesli Cranberry & Almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499008787",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Cornflakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Desi Kitchen"
+   ],
+   "code": "8904132919419",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha Mix",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Masti Oye!"
+   ],
+   "code": "8904132946323",
+   "db": "food",
+   "labels": [],
+   "name": "Masti Oye Poha",
+   "owner": "",
+   "quantity": "60"
+  },
+  {
+   "brands": [
+    "Nourish You"
+   ],
+   "code": "8908005459187",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Quinoa Muesli - Chocolate and Banana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bagrry’s"
+   ],
+   "code": "8902710100044",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Oats",
+   "owner": "",
+   "quantity": "1.5 kg"
+  },
+  {
+   "brands": [
+    "The Rooted co"
+   ],
+   "code": "8908009587114",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Roasted muesli super seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fit & Flex"
+   ],
+   "code": "8908013252015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crunchy Granola",
+   "owner": "",
+   "quantity": "275g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088068789",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Masala Oats",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "Kellogs"
+   ],
+   "code": "19999926",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli - Crunchy Fruit and Nut",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "Urban Platter"
+   ],
+   "code": "0701098206885",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901223378",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Super Oats, Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Qualinut"
+   ],
+   "code": "9019720775793",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "KVTR Foods"
+   ],
+   "code": "03000078",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KVTR Foods Sprouted Porridge Mix (mulapicha kanji koottu)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901223569",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "murmura",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890398",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The Whole Truth Choco Fruit Crunch Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710510027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "HIGH FIBRE MUESLI",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bawarchi"
+   ],
+   "code": "8939117993566",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bawarchi POHA",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "BAGRRY'S"
+   ],
+   "code": "8902710100648",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088745109",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Masala Oats Veggie Twist",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Snacq"
+   ],
+   "code": "8906159680068",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "omega-3",
+    "green-dot-india"
+   ],
+   "name": "Almond Butter With Pecan Granola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499023742",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg’s Millet Muesli",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Nourish You"
+   ],
+   "code": "8908022410192",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Jumbo Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutri Delite"
+   ],
+   "code": "8903363006141",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906116956243",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906014901857",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multi Grain Choco Flakes",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Nourish You"
+   ],
+   "code": "8908005459927",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Super Muesli Fruit & Nut",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710511017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "GRANOLA CHOCOLATE & ALMONDS",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117363033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Corn Flakes",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Fit & Flex"
+   ],
+   "code": "8908013252077",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "no-colorings",
+    "no-palm-oil",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Crunchy Granola Happy Berries",
+   "owner": "",
+   "quantity": "15.87 oz (450 g)"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906157570521",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutty Delight Cereal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eatrite",
+    "MedPlus"
+   ],
+   "code": "0004444444390",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey Corn Flakes",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058018608",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cerelac",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335605713",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710205244",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Corn Flakes Honey And Almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499027511",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multigrain+ Corn Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112663541",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Nuts & Berries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499025951",
+   "db": "food",
+   "labels": [],
+   "name": "Millet Muesli",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551727",
+   "db": "food",
+   "labels": [],
+   "name": "27% High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Eatrite"
+   ],
+   "code": "0004444444389",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Squares",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202386497",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BournVita",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491100243",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499025531",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kellogg's Muesli",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499027610",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Millet Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TATA Soulful"
+   ],
+   "code": "0946223490351",
+   "db": "food",
+   "labels": [],
+   "name": "Millet Muesli",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088897631",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088897648",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola musli  berry crunch",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8909106070561",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Malt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eatrite"
+   ],
+   "code": "0004444444392",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Corn flakes",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491100106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats (Natural Wholegrain)",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Aaha! Life"
+   ],
+   "code": "8909177010411",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Corn Flakes",
+   "owner": "",
+   "quantity": "1.2kg"
+  },
+  {
+   "brands": [
+    "Health Sutra"
+   ],
+   "code": "8908012374046",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Barley Flakes",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Proskii"
+   ],
+   "code": "8908027899015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Cereal - Double Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Proskii"
+   ],
+   "code": "8908027899022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Proskii High Protein Cereal Honey Crunch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906172784842",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "28g High Protein Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Spar"
+   ],
+   "code": "8904146307851",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335600879",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Vijay"
+   ],
+   "code": "8906080348884",
+   "db": "food",
+   "labels": [],
+   "name": "Vijay mamra",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491100304",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1.2kg"
+  },
+  {
+   "brands": [
+    "Ei8ht Am"
+   ],
+   "code": "8901782000726",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet Muesli chocolate and cranberry",
+   "owner": "",
+   "quantity": "375 gram"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551710",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Muesli Cold Coffee",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Town Grocer"
+   ],
+   "code": "0013980070332",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Puffed Rice",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550393",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Fruits, Nuts & Seeds SUPER MUESLI",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Unifit"
+   ],
+   "code": "8906166220189",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019299",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali rolled Oats 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "bagrrys"
+   ],
+   "code": "8902710100228",
+   "db": "food",
+   "labels": [],
+   "name": "Bagrry's Oats Atta 500g - High-Fiber, Gluten-Free Flour",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042964430",
+   "db": "food",
+   "labels": [],
+   "name": "MTR Oats Idli 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "BB Royal"
+   ],
+   "code": "8904256726290",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Fills",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "YogaBar"
+   ],
+   "code": "8904335607090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The OG Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043904054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poha (Thin)",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "2000000162509",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats (Jumbo)",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112660595",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muesli Fruits, Nuts & Seeds",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

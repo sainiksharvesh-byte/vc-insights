@@ -1,0 +1,1449 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T11:32:29+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Pepsico",
+    "Quaker"
+   ],
+   "code": "8901491103794",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Quaker Oats",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088068734",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Masala Oats - Classic Masala",
+   "owner": "",
+   "quantity": "38 g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491103800",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491702188",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola",
+    "Marico"
+   ],
+   "code": "8901088213608",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550850",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "High protein super oats chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335601951",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "100% Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088155496",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088055772",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "whole-grain"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Doctor's Choice"
+   ],
+   "code": "0641837433199",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Protein Oats",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Whole Grain Council"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491702409",
+   "db": "food",
+   "labels": [],
+   "name": "Quaker Oats",
+   "owner": "",
+   "quantity": "600g"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335600800",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-gmos"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350500",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Quaker"
+   ],
+   "code": "8901491103787",
+   "db": "food",
+   "labels": [],
+   "name": "Flocon d'avoine pour poridg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320002565",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "OATS",
+   "owner": "",
+   "quantity": "1 KG"
+  },
+  {
+   "brands": [
+    "Kellog's"
+   ],
+   "code": "8901499010230",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335600329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "omega-3",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate And Cranberry Muesli",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113490801",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Oats and Millets",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Nutri Delite"
+   ],
+   "code": "8903363008770",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132928657",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Bagrry’s"
+   ],
+   "code": "8902710100150",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Sundrop Heart"
+   ],
+   "code": "8901512927804",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Kellogs"
+   ],
+   "code": "8901499007704",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011534",
+   "db": "food",
+   "labels": [
+    "Vegitarian"
+   ],
+   "name": "Kellogg's oats",
+   "owner": "",
+   "quantity": "425"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112660519",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710100600",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651456",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Jumbo Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296903378",
+   "db": "food",
+   "labels": [],
+   "name": "OATS",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350470",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Eco valley"
+   ],
+   "code": "8901808003137",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "rolled oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132928640",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1.5kg"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350890",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aaha! Life"
+   ],
+   "code": "8909177010503",
+   "db": "food",
+   "labels": [],
+   "name": "Plain Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009470",
+   "db": "food",
+   "labels": [],
+   "name": "Kellogg's Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019282",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nourish You"
+   ],
+   "code": "8908005459941",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Jumbo Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "5000108478119",
+   "db": "food",
+   "labels": [],
+   "name": "Quaker White Oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "4901198103794",
+   "db": "food",
+   "labels": [],
+   "name": "Quaker Oats",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Bagrry’s"
+   ],
+   "code": "8902710100044",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Oats",
+   "owner": "",
+   "quantity": "1.5 kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088068789",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Masala Oats",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "Urban Platter"
+   ],
+   "code": "0701098206885",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Super Oats, Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Qualinut"
+   ],
+   "code": "9019720775793",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "BAGRRY'S"
+   ],
+   "code": "8902710100648",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088745109",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Masala Oats Veggie Twist",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Nourish You"
+   ],
+   "code": "8908022410192",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Jumbo Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutri Delite"
+   ],
+   "code": "8903363006141",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906116956243",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551727",
+   "db": "food",
+   "labels": [],
+   "name": "27% High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491100243",
+   "db": "food",
+   "labels": [],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "TATA Soulful"
+   ],
+   "code": "0946223490351",
+   "db": "food",
+   "labels": [],
+   "name": "Millet Muesli",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491100106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats (Natural Wholegrain)",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335600879",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491100304",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "1.2kg"
+  },
+  {
+   "brands": [
+    "Unifit"
+   ],
+   "code": "8906166220189",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019299",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali rolled Oats 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "bagrrys"
+   ],
+   "code": "8902710100228",
+   "db": "food",
+   "labels": [],
+   "name": "Bagrry's Oats Atta 500g - High-Fiber, Gluten-Free Flour",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042964430",
+   "db": "food",
+   "labels": [],
+   "name": "MTR Oats Idli 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "2000000162509",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolled Oats (Jumbo)",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088068741",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Oats - Peppy Tomato",
+   "owner": "",
+   "quantity": "38g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651968",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Oats Chocolate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088068758",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Masala Veggie Twist Oats",
+   "owner": "",
+   "quantity": "38 g"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335601890",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga bar High Protein Muesli+",
+   "owner": "",
+   "quantity": "850g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088129800",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Oats",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491702546",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats Multigrain",
+   "owner": "",
+   "quantity": "600g"
+  },
+  {
+   "brands": [
+    "Muscle blaze"
+   ],
+   "code": "8906116957585",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alpino Super Oats Chocolate",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602071",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga Bar Oats+ Choco Almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551437",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "high protein super oats",
+   "owner": "",
+   "quantity": "2.5 kg"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136652033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335603429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins",
+    "6.3-Breakfast Cereal"
+   ],
+   "name": "26g High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602606",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga Bar Instant Oats+",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117362302",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Country Delight Instant Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335601081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats+ Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602293",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga Bar Instant Oats+",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058611194",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "8901491001243",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats with Flavour Mix",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Quaker"
+   ],
+   "code": "9556174815458",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "3 in 1 Oat Cereal Drink, Original flavour",
+   "owner": "",
+   "quantity": "420 g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499011213",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "OATS",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512930101",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sundrop Heart Oats Cheese n Herbs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112661233",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088704625",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Oats Multigrain",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "harvest crunch"
+   ],
+   "code": "8906009200866",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "White Oats",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335600794",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga Bar Masala Oats+",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112661059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "True Elements Steel Cut Oats",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Morton"
+   ],
+   "code": "8901439001786",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Morton Oats",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499007728",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MuscleBlaze"
+   ],
+   "code": "4906537989848",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Oats (Dark Chocolate)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "WeFeasto"
+   ],
+   "code": "8908015450075",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Steel Cut Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Oats Banana Creme",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605522",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "High Protein Oats Filter Kappi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605782",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Oats Mum's Masala",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605546",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Oats Korean Fire",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906172784071",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "True Elements High Protein Oats Indi Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551703",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats - Classic Coffee",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Profitness"
+   ],
+   "code": "8904327602805",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Choco Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605799",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "whole-grain"
+   ],
+   "name": "High Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605737",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Nutrabay"
+   ],
+   "code": "8906170520916",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "High Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335606055",
+   "db": "food",
+   "labels": [],
+   "name": "High Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Goat Life"
+   ],
+   "code": "8908026834024",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choconut Crunch Overnight Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yu"
+   ],
+   "code": "8906143042445",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "High Protein Super Oats Plain Rolled",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "3948088068772",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Prustlr"
+   ],
+   "code": "0784300220770",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Double Chocolate Everyday Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008351934",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Troll"
+   ],
+   "code": "8905507001173",
+   "db": "food",
+   "labels": [],
+   "name": "Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doctor's Choice"
+   ],
+   "code": "0641837433687",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein OATS",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

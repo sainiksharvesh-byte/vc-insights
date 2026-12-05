@@ -1,0 +1,2647 @@
+{
+ "failed": [
+  "food:sodas"
+ ],
+ "fetched_at": "2026-12-05T11:42:31+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764042911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thums up",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola",
+    "Sprite"
+   ],
+   "code": "8901764032912",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-caffeine"
+   ],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola",
+    "Sprite"
+   ],
+   "code": "3948764032912",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "thumsup"
+   ],
+   "code": "3948764042911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "thums up",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764042904",
+   "db": "food",
+   "labels": [],
+   "name": "Thumsup",
+   "owner": "",
+   "quantity": "1 litter"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764032707",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "vegetarian",
+    "low-sugar",
+    "reduced-sugar",
+    "10-less-sugar",
+    "green-dot-india"
+   ],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": "600 ml"
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080104581",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pepsi",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764061257",
+   "db": "food",
+   "labels": [],
+   "name": "Diet coke",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola",
+    "Sprite"
+   ],
+   "code": "8901764032905",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": "2.25l"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764061257",
+   "db": "food",
+   "labels": [
+    "Coke"
+   ],
+   "name": "Diet Coke Can 250ml",
+   "owner": "",
+   "quantity": "4"
+  },
+  {
+   "brands": [
+    "Cola"
+   ],
+   "code": "8901764042706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thumsup",
+   "owner": "",
+   "quantity": "740ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola Company"
+   ],
+   "code": "3948764032707",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": "740ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764042300",
+   "db": "food",
+   "labels": [],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8901764032301",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "3948764032301",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "parle agro appy fizz"
+   ],
+   "code": "8902579002039",
+   "db": "food",
+   "labels": [],
+   "name": "appy fizz",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "The Coca-Cola Company"
+   ],
+   "code": "8901764012914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Coca-Cola",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Red Bull"
+   ],
+   "code": "90162602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Bull Energy Drink",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764012273",
+   "db": "food",
+   "labels": [],
+   "name": "Coca Cola Coke Brand 750ml",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "Cocacola"
+   ],
+   "code": "3948764012914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cocacola zero",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Coca Cola Company"
+   ],
+   "code": "8901764042270",
+   "db": "food",
+   "labels": [],
+   "name": "Thumbs Up 750ml",
+   "owner": "",
+   "quantity": "24"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764032271",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sprite 750ml",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "7UP"
+   ],
+   "code": "8902080003075",
+   "db": "food",
+   "labels": [],
+   "name": "nimbooz",
+   "owner": "",
+   "quantity": "345ml"
+  },
+  {
+   "brands": [
+    "PepsiCo Inc"
+   ],
+   "code": "8902080002283",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "7up",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "kinley"
+   ],
+   "code": "8901764072277",
+   "db": "food",
+   "labels": [],
+   "name": "Kinley Strong Soda Orignal",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764012273",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Coca cola Soft Drink 750ml",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8902579002442",
+   "db": "food",
+   "labels": [],
+   "name": "Appy fizz",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thumps up"
+   ],
+   "code": "3948764042270",
+   "db": "food",
+   "labels": [],
+   "name": "Thumbs Up 750ml pet",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8901764052910",
+   "db": "food",
+   "labels": [],
+   "name": "Limca",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola",
+    "St-Hubert"
+   ],
+   "code": "8901764022913",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fanta",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080204342",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi Brand Mirinda orange flv 2ltr",
+   "owner": "",
+   "quantity": "18"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764012600",
+   "db": "food",
+   "labels": [],
+   "name": "Coca-Cola Original Taste",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PepsiCo Inc"
+   ],
+   "code": "8902080001828",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi Zero Sugar",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764032271",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-caffeine"
+   ],
+   "name": "Sprite Lemon-Lime Flavoured",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080364022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mountain Dew",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Mirinda"
+   ],
+   "code": "8902080204588",
+   "db": "food",
+   "labels": [],
+   "name": "8902080204588",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290774",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soda",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "johnson and Johnson"
+   ],
+   "code": "8901012350010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Apple drink",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Coca cola zero"
+   ],
+   "code": "8901764112270",
+   "db": "food",
+   "labels": [],
+   "name": "Coca Cola Zero Sugar",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Monster",
+    "Monster"
+   ],
+   "code": "4897036692455",
+   "db": "food",
+   "labels": [],
+   "name": "Monster Energy Ultra",
+   "owner": "",
+   "quantity": "350ml"
+  },
+  {
+   "brands": [
+    "Lahori Zeera"
+   ],
+   "code": "8908013982646",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lahori Zeera",
+   "owner": "",
+   "quantity": "160 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764111259",
+   "db": "food",
+   "labels": [],
+   "name": "Coca cola zero sugar 300ml",
+   "owner": "",
+   "quantity": "16"
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764972041",
+   "db": "food",
+   "labels": [],
+   "name": "Thums Up XForce",
+   "owner": "",
+   "quantity": "400 ml"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080364589",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mountain Dew",
+   "owner": "",
+   "quantity": "400 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764011252",
+   "db": "food",
+   "labels": [],
+   "name": "Coca cola Original Taste 300ml can",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Mirinda",
+    "PepsiCo Inc"
+   ],
+   "code": "8902080204021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mirinda",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Fanta"
+   ],
+   "code": "3948764022913",
+   "db": "food",
+   "labels": [],
+   "name": "Fanta Orange",
+   "owner": "",
+   "quantity": "Pepsi cold drink produced & Li"
+  },
+  {
+   "brands": [
+    "The Coca-Cola Company"
+   ],
+   "code": "8902080104055",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi Drink 750ml",
+   "owner": "",
+   "quantity": "11"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764012600",
+   "db": "food",
+   "labels": [],
+   "name": "Coca cola 400",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764011252",
+   "db": "food",
+   "labels": [],
+   "name": "CocaCola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Duke's",
+    "PepsiCo"
+   ],
+   "code": "8902080614059",
+   "db": "food",
+   "labels": [],
+   "name": "Duke's Club Soda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764042805",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": "1.25 l"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132975408",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "campa cola",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764112270",
+   "db": "food",
+   "labels": [],
+   "name": "Zero cocacola",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080364053",
+   "db": "food",
+   "labels": [],
+   "name": "Mountain Dew",
+   "owner": "",
+   "quantity": "750"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080304059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "7up Super Duper 750ml",
+   "owner": "",
+   "quantity": "16"
+  },
+  {
+   "brands": [
+    "The Coca-Cola Company",
+    "कोका कोला क"
+   ],
+   "code": "8901764032400",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite Lemon Lime flv Coke Brand 2ltr",
+   "owner": "",
+   "quantity": "9"
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764048319",
+   "db": "food",
+   "labels": [
+    "not-advised-for-specific-people",
+    "not-advised-for-children-and-pregnant-women"
+   ],
+   "name": "Charged berry bolt",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764012303",
+   "db": "food",
+   "labels": [],
+   "name": "Coca-Cola",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764042508",
+   "db": "food",
+   "labels": [],
+   "name": "Coke Brand Thumbs up 2ltr",
+   "owner": "",
+   "quantity": "9"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764012907",
+   "db": "food",
+   "labels": [],
+   "name": "8901764012907",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Coca-cola company"
+   ],
+   "code": "8901764022272",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fanta Orange Flv 750ml",
+   "owner": "",
+   "quantity": "24"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764041259",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Thums Up 300ml can",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Parle Agro"
+   ],
+   "code": "8902579002053",
+   "db": "food",
+   "labels": [],
+   "name": "Appy fizz",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle Agro"
+   ],
+   "code": "8902579002046",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Appy fizz",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132976368",
+   "db": "food",
+   "labels": [],
+   "name": "campa energy drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080104024",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi",
+   "owner": "",
+   "quantity": "1 8902080104024"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080704057",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Lehar Soda 750ml pet",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "3948764042508",
+   "db": "food",
+   "labels": [],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": "2 L"
+  },
+  {
+   "brands": [
+    "Campa Cola",
+    "Reliance Industries"
+   ],
+   "code": "8904132948198",
+   "db": "food",
+   "labels": [],
+   "name": "Campa Lemon",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Thumbs Up"
+   ],
+   "code": "19017648",
+   "db": "food",
+   "labels": [
+    "Fssai 10012011000620"
+   ],
+   "name": "The Coca Cola Company",
+   "owner": "",
+   "quantity": "2.25Litres"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080104345",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi Brand Drink 2.25 l",
+   "owner": "",
+   "quantity": "54"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764052309",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Limca",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132975392",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "campa cola",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080001156",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pepsi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca Cola Company"
+   ],
+   "code": "3948764041259",
+   "db": "food",
+   "labels": [],
+   "name": "Thumbs Up (Indian coke)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764112911",
+   "db": "food",
+   "labels": [],
+   "name": "Coke Zero",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8901764031250",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite Lemon drink 300ml can",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8901764032806",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": "1.25L"
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080000333",
+   "db": "food",
+   "labels": [],
+   "name": "8902080000333",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bindu"
+   ],
+   "code": "8908000589292",
+   "db": "food",
+   "labels": [],
+   "name": "Fizz Jeera Masala",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764012471",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coke",
+   "owner": "",
+   "quantity": "475ml"
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132917347",
+   "db": "food",
+   "labels": [],
+   "name": "Water with minerals",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "7UP"
+   ],
+   "code": "8902080304349",
+   "db": "food",
+   "labels": [],
+   "name": "7up 2.25",
+   "owner": "",
+   "quantity": "99"
+  },
+  {
+   "brands": [
+    "7UP",
+    "PepsiCo Inc"
+   ],
+   "code": "19020808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "7up Nimbooz",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764061189",
+   "db": "food",
+   "labels": [],
+   "name": "Coca Cola",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764012501",
+   "db": "food",
+   "labels": [],
+   "name": "Coca cola 2ltr",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603280",
+   "db": "food",
+   "labels": [],
+   "name": "Green Apple Sparkling Water",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764022302",
+   "db": "food",
+   "labels": [],
+   "name": "Fanta",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764112751",
+   "db": "food",
+   "labels": [],
+   "name": "Coke Zero Sugar",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "7UP"
+   ],
+   "code": "8902080334049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "7Up Nimbooz",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764112263",
+   "db": "food",
+   "labels": [],
+   "name": "Coke Zero",
+   "owner": "",
+   "quantity": "400 ml"
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8901764312021",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764972065",
+   "db": "food",
+   "labels": [],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764012501",
+   "db": "food",
+   "labels": [],
+   "name": "Coke Brand Coca Cola 2ltr",
+   "owner": "",
+   "quantity": "18"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080364084",
+   "db": "food",
+   "labels": [],
+   "name": "Mountain Dew",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fanta"
+   ],
+   "code": "3948764022272",
+   "db": "food",
+   "labels": [],
+   "name": "Fanta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764111105",
+   "db": "food",
+   "labels": [],
+   "name": "Coke Zero Can",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764052279",
+   "db": "food",
+   "labels": [],
+   "name": "Limca lime lemon drink 750ml",
+   "owner": "",
+   "quantity": "132"
+  },
+  {
+   "brands": [
+    "MEWATI 🔔"
+   ],
+   "code": "8902080364565",
+   "db": "food",
+   "labels": [],
+   "name": "Mountain Dew",
+   "owner": "",
+   "quantity": "1.25 l"
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080001354",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi Black",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132975507",
+   "db": "food",
+   "labels": [],
+   "name": "Campa Orange Flavour",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132976351",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Energy Drink Berry Kick",
+   "owner": "",
+   "quantity": "185 ml"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132953413",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Campa Cola",
+   "owner": "",
+   "quantity": "185 ml"
+  },
+  {
+   "brands": [
+    "Kaycee"
+   ],
+   "code": "8908000682856",
+   "db": "food",
+   "labels": [
+    "not-advised-for-specific-people",
+    "not-advised-for-children-and-pregnant-women",
+    "not-advised-for-pregnant-women"
+   ],
+   "name": "English jeera",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Kaycee English"
+   ],
+   "code": "8908000682085",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kaycee English Lime & Lemon",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132975491",
+   "db": "food",
+   "labels": [],
+   "name": "Orange Flavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080365043",
+   "db": "food",
+   "labels": [],
+   "name": "Dew Mountain",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tropicana",
+    "Fruitz"
+   ],
+   "code": "8902080002740",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Appletini",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132976962",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Campa Jeera Up",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080002528",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sting Blue Current",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Schweppes"
+   ],
+   "code": "8901764211256",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Original Ginger Ale",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola Company"
+   ],
+   "code": "8901764022401",
+   "db": "food",
+   "labels": [
+    "health-star-rating",
+    "health-star-rating-1"
+   ],
+   "name": "Fanta Orange Flv 2L",
+   "owner": "",
+   "quantity": "Orange flavour"
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080104062",
+   "db": "food",
+   "labels": [],
+   "name": "pepsi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080304028",
+   "db": "food",
+   "labels": [],
+   "name": "7up lemon 250ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080364091",
+   "db": "food",
+   "labels": [],
+   "name": "Mountain Dew",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsi",
+    "PepsiCo Inc"
+   ],
+   "code": "8902080105045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "Fssai"
+   ],
+   "name": "Pepsi",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Limca"
+   ],
+   "code": "8901764051128",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "fsc-mix"
+   ],
+   "name": "Gluco Charge",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8901764031106",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603990",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparkling Water Lemon Lime",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017291368",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pop",
+   "owner": "",
+   "quantity": "160ml"
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080001286",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi black",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764052408",
+   "db": "food",
+   "labels": [],
+   "name": "Limca 2ltr pet",
+   "owner": "",
+   "quantity": "2L"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080002290",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "Carbonated Water"
+   ],
+   "name": "7up",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080105021",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi Cola 250ml Can",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080001347",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "7UP"
+   ],
+   "code": "8902080304097",
+   "db": "food",
+   "labels": [],
+   "name": "Frooti FOR MKT ADDS",
+   "owner": "",
+   "quantity": "600ML"
+  },
+  {
+   "brands": [
+    "Bindu"
+   ],
+   "code": "8908000589391",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fizz Jeera Masala",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132952621",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon Flavoured 2ltr",
+   "owner": "",
+   "quantity": "2L(2000ml)"
+  },
+  {
+   "brands": [
+    "Reliance"
+   ],
+   "code": "8904132949799",
+   "db": "food",
+   "labels": [],
+   "name": "Campa Orange Flv 1ltr pet",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Mokto",
+    "Stallion Drinks"
+   ],
+   "code": "8229300996734",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mokto Mojito",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "Epicos"
+   ],
+   "code": "8908014378462",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Epicos Lemon",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8908019286373",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spring Cola Carbonated water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dolphins"
+   ],
+   "code": "8904405939953",
+   "db": "food",
+   "labels": [],
+   "name": "Dolphins Tasty Lemon salt soda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080602634",
+   "db": "food",
+   "labels": [],
+   "name": "Swing Jeera",
+   "owner": "",
+   "quantity": "600 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola",
+    "Coca-Cola"
+   ],
+   "code": "89000564",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Johnson & Johnson"
+   ],
+   "code": "8901012350041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ORSL Plus Electrolyte Drink Orange",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "NL KALIS SPARKLING WATER"
+   ],
+   "code": "8908014480073",
+   "db": "food",
+   "labels": [],
+   "name": "Bovonto",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017291429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Limonata",
+   "owner": "",
+   "quantity": "160 ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080602948",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparkling water Peach",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8901764032608",
+   "db": "food",
+   "labels": [],
+   "name": "sprite",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764102912",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rim Zim",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "kalimark"
+   ],
+   "code": "8908002515046",
+   "db": "food",
+   "labels": [],
+   "name": "kalimark vibro paneer",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Bloody Bubbly"
+   ],
+   "code": "8908025069106",
+   "db": "food",
+   "labels": [],
+   "name": "Bloody Bubbly Paan Soda",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Monster",
+    "Monster"
+   ],
+   "code": "5061013949910",
+   "db": "food",
+   "labels": [],
+   "name": "Energy Ultra Rosà",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Jimmy's"
+   ],
+   "code": "8908013140459",
+   "db": "food",
+   "labels": [],
+   "name": "Sparkling Water",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Dobra"
+   ],
+   "code": "8908019882117",
+   "db": "food",
+   "labels": [],
+   "name": "pop goli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hajoori"
+   ],
+   "code": "8908000729025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sosyo Drink Mixed Fruit",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "coco-cola"
+   ],
+   "code": "89000601",
+   "db": "food",
+   "labels": [],
+   "name": "limca",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "pepsico"
+   ],
+   "code": "8902080285020",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi Cola Zero Sugar 250ml Can",
+   "owner": "",
+   "quantity": "7"
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080204564",
+   "db": "food",
+   "labels": [],
+   "name": "Mirinda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fizz",
+    "Parle Agro"
+   ],
+   "code": "8902579000653",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bfizz",
+   "owner": "",
+   "quantity": "160ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603518",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paper boat Zero Sparkling Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080365029",
+   "db": "food",
+   "labels": [],
+   "name": "Mountain dew 250ml",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Reliance"
+   ],
+   "code": "8904132949775",
+   "db": "food",
+   "labels": [],
+   "name": "Campa Lemon Flv 1ltr",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "7UP"
+   ],
+   "code": "8902080304561",
+   "db": "food",
+   "labels": [],
+   "name": "7 up",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080104048",
+   "db": "food",
+   "labels": [],
+   "name": "Pepsi",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Cravova"
+   ],
+   "code": "8908013746101",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Lemonade",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080000104",
+   "db": "food",
+   "labels": [],
+   "name": "Peps",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Mr. Fresh"
+   ],
+   "code": "8906151150545",
+   "db": "food",
+   "labels": [],
+   "name": "Zeera Masala Soda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kinley"
+   ],
+   "code": "3948764072017",
+   "db": "food",
+   "labels": [],
+   "name": "Soda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle Agro"
+   ],
+   "code": "8902579003159",
+   "db": "food",
+   "labels": [],
+   "name": "Dhisoom",
+   "owner": "",
+   "quantity": "125ml"
+  },
+  {
+   "brands": [
+    "coolberg"
+   ],
+   "code": "8904304365853",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "CRANBERRY BEER (Non-alcoholic)",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Fanta"
+   ],
+   "code": "8901764132919",
+   "db": "food",
+   "labels": [],
+   "name": "Fanta Apple Delite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764062704",
+   "db": "food",
+   "labels": [],
+   "name": "Diet Coke Mobile Pack",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Sepoy & Co"
+   ],
+   "code": "8908012471004",
+   "db": "food",
+   "labels": [],
+   "name": "Indian tonic water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsi"
+   ],
+   "code": "8902080001293",
+   "db": "food",
+   "labels": [],
+   "name": "Black",
+   "owner": "",
+   "quantity": "Bottle of 600ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017291542",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rev",
+   "owner": "",
+   "quantity": "160 ml"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8908004804308",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Clear Diet",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080001170",
+   "db": "food",
+   "labels": [],
+   "name": "Mirinda",
+   "owner": "",
+   "quantity": "475 ml"
+  },
+  {
+   "brands": [
+    "coolberg"
+   ],
+   "code": "8904304365730",
+   "db": "food",
+   "labels": [],
+   "name": "coolberg high on strawberry",
+   "owner": "",
+   "quantity": "330ml"
+  },
+  {
+   "brands": [
+    "Fanta"
+   ],
+   "code": "8906000379134",
+   "db": "food",
+   "labels": [],
+   "name": "Orange",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "pip pulpy"
+   ],
+   "code": "0908445454610",
+   "db": "food",
+   "labels": [],
+   "name": "pio pulpy mix fruit pulp juice",
+   "owner": "",
+   "quantity": "150"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "5449000043382",
+   "db": "food",
+   "labels": [],
+   "name": "Cocacola original taste",
+   "owner": "",
+   "quantity": "355 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "54491496",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "natural-flavors"
+   ],
+   "name": "Diet Coke",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Nestlé",
+    "Perrier",
+    "Nestlé Waters"
+   ],
+   "code": "7613035833272",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot",
+    "triman"
+   ],
+   "name": "Perrier",
+   "owner": "",
+   "quantity": "1000 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764112706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coca Cola Zero",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Fanta",
+    "Coca-Cola"
+   ],
+   "code": "42116011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Fanta cocktail de fruits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290965",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bisleri Limonata",
+   "owner": "",
+   "quantity": "600 ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017291412",
+   "db": "food",
+   "labels": [],
+   "name": "Spyci",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132950788",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Campa cricket with electrolytes",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "COCA-COLA SERVICES SA/NV"
+   ],
+   "code": "5449000000996",
+   "db": "food",
+   "labels": [
+    "made-in-the-eu",
+    "triman"
+   ],
+   "name": "Coca-Cola",
+   "owner": "",
+   "quantity": "330 ml"
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8992761002022",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Sprite 390ml",
+   "owner": "",
+   "quantity": "390ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8992761002060",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Coca Cola Zero Sugar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cravova"
+   ],
+   "code": "8908013746033",
+   "db": "food",
+   "labels": [],
+   "name": "Cravova",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fanta",
+    "Coca-cola company"
+   ],
+   "code": "8992761130992",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "FANTA JERUK 1L",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Tapre"
+   ],
+   "code": "8906128673114",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeera Soda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8901764311253",
+   "db": "food",
+   "labels": [],
+   "name": "Sprite Zero Sugar Lemon-Lime Flavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764061103",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "no-added-calories",
+    "no-sugar"
+   ],
+   "name": "Diet Coke",
+   "owner": "",
+   "quantity": "330 ml"
+  },
+  {
+   "brands": [
+    "Kali Mark"
+   ],
+   "code": "8908014480080",
+   "db": "food",
+   "labels": [],
+   "name": "Bovonto",
+   "owner": "",
+   "quantity": "1.5 l"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764112751",
+   "db": "food",
+   "labels": [],
+   "name": "Coca-Cola Zero Sugar",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604300",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "zero sparkling cranberry lime",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola",
+    "Sprite"
+   ],
+   "code": "3948764032967",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon-Lime Favoured",
+   "owner": "",
+   "quantity": "740 ml"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8906197380159",
+   "db": "food",
+   "labels": [],
+   "name": "Clear carbonated water flavoured with Peach",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764012990",
+   "db": "food",
+   "labels": [],
+   "name": "Coca-Cola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604416",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparkling Water Mint Mojito",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "0944242985087",
+   "db": "food",
+   "labels": [],
+   "name": "Campa Lemon Flavoured",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Jameson"
+   ],
+   "code": "8901522005158",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ginger Ale (Zero Sugar)",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Sprite"
+   ],
+   "code": "8901764692017",
+   "db": "food",
+   "labels": [],
+   "name": "Carbonate Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764971020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "3948764012990",
+   "db": "food",
+   "labels": [],
+   "name": "Coco cola",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "English",
+    "Kaycee"
+   ],
+   "code": "8908000682788",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeera Masala Soda",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Hajmola"
+   ],
+   "code": "8901207051449",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zeera Mast Chatpata",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Jimmy's"
+   ],
+   "code": "8906190870206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparkling water Jamun Mint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132959309",
+   "db": "food",
+   "labels": [],
+   "name": "Campa cola",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132959347",
+   "db": "food",
+   "labels": [],
+   "name": "Campa Power Up",
+   "owner": "",
+   "quantity": "550 g"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132992122",
+   "db": "food",
+   "labels": [],
+   "name": "Campa cola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bombay Bunta"
+   ],
+   "code": "0726436140836",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "Bombay Bunta Masala Soda",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764041105",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": "330ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764012778",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132985056",
+   "db": "food",
+   "labels": [],
+   "name": "Campa cola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thumps up xforce"
+   ],
+   "code": "8901764972034",
+   "db": "food",
+   "labels": [],
+   "name": "Thumps up xforce",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Thumps up xforce"
+   ],
+   "code": "3948764972034",
+   "db": "food",
+   "labels": [
+    "Na"
+   ],
+   "name": "Thumps up xforce",
+   "owner": "",
+   "quantity": "750ml"
+  }
+ ]
+}

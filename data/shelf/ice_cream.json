@@ -1,0 +1,2686 @@
+{
+ "failed": [
+  "food:ice-creams"
+ ],
+ "fetched_at": "2026-12-05T11:05:07+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030735097",
+   "db": "food",
+   "labels": [],
+   "name": "Vanilla Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262172448",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Chocolate Brownie",
+   "owner": "",
+   "quantity": "1L / 540 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262174114",
+   "db": "food",
+   "labels": [],
+   "name": "King Alphonso Gold Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262173490",
+   "db": "food",
+   "labels": [],
+   "name": "Vanilla ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262172493",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Chocochips Icecream",
+   "owner": "",
+   "quantity": "540g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262173483",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Fruit 'N' Nut Fantasy",
+   "owner": "",
+   "quantity": "540 gm"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262175845",
+   "db": "food",
+   "labels": [],
+   "name": "Icecream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262173599",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Rajbhog",
+   "owner": "",
+   "quantity": "1L/540 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262174107",
+   "db": "food",
+   "labels": [],
+   "name": "Butterscotch Gold",
+   "owner": "",
+   "quantity": "1 L / 553 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262173506",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262300612",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tender Coconut",
+   "owner": "",
+   "quantity": "67g"
+  },
+  {
+   "brands": [
+    "Milky mist"
+   ],
+   "code": "8904083320005",
+   "db": "food",
+   "labels": [],
+   "name": "Prime strawberry icecream",
+   "owner": "",
+   "quantity": "550g"
+  },
+  {
+   "brands": [
+    "Arun Icecreams"
+   ],
+   "code": "8904057303331",
+   "db": "food",
+   "labels": [],
+   "name": "Butterscotch Flavored Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262178068",
+   "db": "food",
+   "labels": [
+    "Choco almonds n kesar badam sundae"
+   ],
+   "name": "Choco Almond N' Kesar Badam Double Sundae",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Magnum"
+   ],
+   "code": "8909106034921",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "rainforest-alliance"
+   ],
+   "name": "Almond Magnum",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262176224",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Chocobar Probiotic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262173223",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butterscotch Bliss",
+   "owner": "",
+   "quantity": "750 mL"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262176446",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pista malai kulfi",
+   "owner": "",
+   "quantity": "1,54.6g(60ml)"
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023414348",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Zero Vanilla Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023411125",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cream Bell Sacch Mucch Aam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dairy Day"
+   ],
+   "code": "8906010916008",
+   "db": "food",
+   "labels": [],
+   "name": "CHOCO BAR ,CHOCO VANILLA STICK",
+   "owner": "",
+   "quantity": "35ml/28g"
+  },
+  {
+   "brands": [
+    "Hindustan Unilever limited"
+   ],
+   "code": "8901030846304",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Crackle",
+   "owner": "",
+   "quantity": "420g"
+  },
+  {
+   "brands": [
+    "Cornetto"
+   ],
+   "code": "8901030837616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chokissimo Choco Brownie",
+   "owner": "",
+   "quantity": "72 g, 110 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262178259",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ice Cream Sandwich Vanilla",
+   "owner": "",
+   "quantity": "80ml, 53g"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030735363",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo and cream",
+   "owner": "",
+   "quantity": "380 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262300117",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Crackle Ice cream",
+   "owner": "",
+   "quantity": "540gm"
+  },
+  {
+   "brands": [
+    "Havmor"
+   ],
+   "code": "8904089322508",
+   "db": "food",
+   "labels": [],
+   "name": "Jumbo Raspberry Dolly",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hocco"
+   ],
+   "code": "8906172540868",
+   "db": "food",
+   "labels": [],
+   "name": "Hazelnut Mudslide Cone",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262170093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Butterscotch Bliss",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262173216",
+   "db": "food",
+   "labels": [],
+   "name": "AMUL VANILLA ROYALE",
+   "owner": "",
+   "quantity": "405g"
+  },
+  {
+   "brands": [
+    "Vadilal"
+   ],
+   "code": "8901777979105",
+   "db": "food",
+   "labels": [],
+   "name": "Vadilal Gourmet Ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul kulfi"
+   ],
+   "code": "8901262176521",
+   "db": "food",
+   "labels": [],
+   "name": "Amul kulfi",
+   "owner": "",
+   "quantity": "good"
+  },
+  {
+   "brands": [
+    "Arun"
+   ],
+   "code": "8904057302570",
+   "db": "food",
+   "labels": [],
+   "name": "Ice Cream Sandwich",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262174480",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Butterscotch Gold",
+   "owner": "",
+   "quantity": "69g"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8909106034938",
+   "db": "food",
+   "labels": [],
+   "name": "Magnum Chocolate Truffle",
+   "owner": "",
+   "quantity": "63g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262174244",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Vanilla Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cammery"
+   ],
+   "code": "8906151991506",
+   "db": "food",
+   "labels": [],
+   "name": "Cammery Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Get-A-Way"
+   ],
+   "code": "8904406102226",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate brownie fudge",
+   "owner": "",
+   "quantity": "125ml"
+  },
+  {
+   "brands": [
+    "Nic"
+   ],
+   "code": "8906082370289",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "chocochips",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "GO ZERO"
+   ],
+   "code": "8908019757675",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MADAGASCAR CHOCOBAR",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Arun Icecream"
+   ],
+   "code": "8904057301566",
+   "db": "food",
+   "labels": [],
+   "name": "Double Chocolate Flavoured Ice Cream",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023418391",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Forest Ice Cream Cake",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Havmore"
+   ],
+   "code": "8904089326643",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate chip ice cream",
+   "owner": "",
+   "quantity": "110ml"
+  },
+  {
+   "brands": [
+    "Hangyo"
+   ],
+   "code": "8906015614886",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hangyo Black Currant Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "NIC"
+   ],
+   "code": "8906082370005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "NIC SUGARLESS ANJEER ICE CREAM",
+   "owner": "",
+   "quantity": "500ML"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262300155",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aamras Kulfi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dairy Day"
+   ],
+   "code": "8906010913045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Casatta",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262301435",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Berry Dazzle",
+   "owner": "",
+   "quantity": "125ml / 67g"
+  },
+  {
+   "brands": [
+    "ideal"
+   ],
+   "code": "8904156100619",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ideal Vanilla Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dairy Day"
+   ],
+   "code": "8906010913052",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Matka Kulfi",
+   "owner": "",
+   "quantity": "100ml / 55g"
+  },
+  {
+   "brands": [
+    "Arun"
+   ],
+   "code": "8904057303539",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butterscotch Ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262170420",
+   "db": "food",
+   "labels": [],
+   "name": "Chocochips Ice Cream",
+   "owner": "",
+   "quantity": "270g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262178365",
+   "db": "food",
+   "labels": [],
+   "name": "Black Currant Tri Cone",
+   "owner": "",
+   "quantity": "120ml/77g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262178198",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Epic Choco Almond with Beligian Chocolate",
+   "owner": "",
+   "quantity": "80 ml / 55 g"
+  },
+  {
+   "brands": [
+    "Dinshaw"
+   ],
+   "code": "8904052566069",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "Veg ice cream vanilla"
+   ],
+   "name": "Vanilla ice cream",
+   "owner": "",
+   "quantity": "700ml"
+  },
+  {
+   "brands": [
+    "Cream Pot"
+   ],
+   "code": "8906082371279",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kesar Pista Kulfi",
+   "owner": "",
+   "quantity": "70 ml"
+  },
+  {
+   "brands": [
+    "nic"
+   ],
+   "code": "8906082372283",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alphonso Mango lite",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262176552",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Punjabi Kulfi Mawa Elaichi",
+   "owner": "",
+   "quantity": "60ml / 48 g"
+  },
+  {
+   "brands": [
+    "Scoops"
+   ],
+   "code": "8906044172562",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Scoops Gold Madagascar Vanilla",
+   "owner": "",
+   "quantity": "394g"
+  },
+  {
+   "brands": [
+    "Dinshaw's"
+   ],
+   "code": "8904052503804",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dinshaw's Butterscotch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262301695",
+   "db": "food",
+   "labels": [],
+   "name": "Ice Malai",
+   "owner": "",
+   "quantity": "67g"
+  },
+  {
+   "brands": [
+    "Dinshaw's"
+   ],
+   "code": "8904052503798",
+   "db": "food",
+   "labels": [],
+   "name": "Dinshaw's Rajwadi Chappan Bhog",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262300520",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Frostik Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "nic"
+   ],
+   "code": "8906082370098",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "nic alphonso mango",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Frenchdairy"
+   ],
+   "code": "8904406345401",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ice cream sandwich",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Supreme"
+   ],
+   "code": "8906024487747",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Supreme Ice Cream Belgian Chocolate",
+   "owner": "",
+   "quantity": "125ml"
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023415109",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cream Bell Maxum",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cream bell"
+   ],
+   "code": "0046406414348",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Vanilla",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Dairy Day"
+   ],
+   "code": "8906010911218",
+   "db": "food",
+   "labels": [],
+   "name": "Bada Cup Vanilla Ice Cream",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "Cream Pot"
+   ],
+   "code": "8906082370388",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Malai Kulfi",
+   "owner": "",
+   "quantity": "70 ml"
+  },
+  {
+   "brands": [
+    "nic"
+   ],
+   "code": "8906082371545",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Tender Coconut",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Vadilal"
+   ],
+   "code": "8901777950173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ice Cream Belgian Chocolate",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "11928227",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Feast",
+   "owner": "",
+   "quantity": "62g"
+  },
+  {
+   "brands": [
+    "MASQATI"
+   ],
+   "code": "8904002501904",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MASQATI BADAM PISTA KULFI",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MASQATI"
+   ],
+   "code": "8904002501881",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Duet",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MASQATI"
+   ],
+   "code": "8904002500631",
+   "db": "food",
+   "labels": [],
+   "name": "MASQATI SITAPHAL ICECREAM",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Havmor ice cream"
+   ],
+   "code": "8904089325943",
+   "db": "food",
+   "labels": [],
+   "name": "Zulubar dark crunch",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648015413",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kulfi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Magnum",
+    "Unilever"
+   ],
+   "code": "8901030739019",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Magnum Chocolate Truffle",
+   "owner": "",
+   "quantity": "62 g, 80 ml"
+  },
+  {
+   "brands": [
+    "Arun Icecreams"
+   ],
+   "code": "8904057300040",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "Contains added flavor",
+    "Contains artificial flavouring substances"
+   ],
+   "name": "Chocobar",
+   "owner": "",
+   "quantity": "38 g, 58 ml"
+  },
+  {
+   "brands": [
+    "Kwality x Wall's"
+   ],
+   "code": "8901030834820",
+   "db": "food",
+   "labels": [
+    "Ice cream"
+   ],
+   "name": "Kwality x Wall's Desi Twist Creamy Kulfi",
+   "owner": "",
+   "quantity": "700ml"
+  },
+  {
+   "brands": [
+    "Baskin-Robbins"
+   ],
+   "code": "8906006855014",
+   "db": "food",
+   "labels": [],
+   "name": "Ice Cream Rocks Cotton Candy",
+   "owner": "",
+   "quantity": "228 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262176477",
+   "db": "food",
+   "labels": [],
+   "name": "Mawa Malai Kulfi",
+   "owner": "",
+   "quantity": "60ml/50g"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030945786",
+   "db": "food",
+   "labels": [],
+   "name": "Boost Sandwich",
+   "owner": "",
+   "quantity": "52g"
+  },
+  {
+   "brands": [
+    "Arun Icecreams"
+   ],
+   "code": "8904057301269",
+   "db": "food",
+   "labels": [],
+   "name": "Butterscotch Flavored Ice cream",
+   "owner": "",
+   "quantity": "125ml, 68g"
+  },
+  {
+   "brands": [
+    "Merriboy"
+   ],
+   "code": "8908002145212",
+   "db": "food",
+   "labels": [],
+   "name": "Ice Cream Alphonso Mango",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Papacream X Rhea Kapoor"
+   ],
+   "code": "5727282581328",
+   "db": "food",
+   "labels": [],
+   "name": "Papacream X Rhea Kapoor Hazelnut Cold Coffee",
+   "owner": "",
+   "quantity": "450ml"
+  },
+  {
+   "brands": [
+    "Arun Icecreams"
+   ],
+   "code": "8904057300842",
+   "db": "food",
+   "labels": [],
+   "name": "Vanilla Flavored Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "0041102177191",
+   "db": "food",
+   "labels": [],
+   "name": "Cassatta",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262178075",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Magic Sundae",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030891854",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Vanilla Cornetto",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030735349",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit & Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044652090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mapro Toppings Chocolate Syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262300766",
+   "db": "food",
+   "labels": [],
+   "name": "Frostik Dark Chocolate",
+   "owner": "",
+   "quantity": "70ml / 60g"
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023414805",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Caremel Butterscotch",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "havmor"
+   ],
+   "code": "8904089325486",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "tajmahal ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725117948",
+   "db": "food",
+   "labels": [],
+   "name": "Mishti Doi",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030891847",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kwality Wall's Cornetto - Butterscotch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020580350",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "iD Fresh Frozen Pineapple Pulp",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Go Desi"
+   ],
+   "code": "8906108893549",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Go Desi Ice Popz",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030771699",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "cornetto oreo disc",
+   "owner": "",
+   "quantity": "72g"
+  },
+  {
+   "brands": [
+    "Vadilal"
+   ],
+   "code": "8901777729175",
+   "db": "food",
+   "labels": [],
+   "name": "American Nuts Ice cream",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Magic Pops"
+   ],
+   "code": "6923634953136",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "not-advised-for-specific-people",
+    "green-dot-india",
+    "not-recommended-for-children-under-3-years"
+   ],
+   "name": "Magic Pops",
+   "owner": "",
+   "quantity": "5.5g"
+  },
+  {
+   "brands": [
+    "Arun Icecreams"
+   ],
+   "code": "8904057303454",
+   "db": "food",
+   "labels": [],
+   "name": "Strawberry & Mango Duet",
+   "owner": "",
+   "quantity": "275 g , 500 ml"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030891830",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "double chocolate cornetto",
+   "owner": "",
+   "quantity": "61g"
+  },
+  {
+   "brands": [
+    "Baskin-Robbins"
+   ],
+   "code": "8906006854178",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bavarian Chocolate Mega Saver Pack",
+   "owner": "",
+   "quantity": "700 ml"
+  },
+  {
+   "brands": [
+    "Skippi"
+   ],
+   "code": "8908014602031",
+   "db": "food",
+   "labels": [],
+   "name": "Ice pops",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mercely's Ice Cream"
+   ],
+   "code": "8906140521103",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Jackfruit",
+   "owner": "",
+   "quantity": "125 ml"
+  },
+  {
+   "brands": [
+    "Skippi"
+   ],
+   "code": "8908014602048",
+   "db": "food",
+   "labels": [],
+   "name": "Ice Pops",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "HF Super"
+   ],
+   "code": "8906021401067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Brooklyn Creamery"
+   ],
+   "code": "4906400744024",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Kulfi",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "nic"
+   ],
+   "code": "8906082372566",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "chocochips",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262174404",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sundae Gudbud",
+   "owner": "",
+   "quantity": "125 ml / 75 g"
+  },
+  {
+   "brands": [
+    "Dairy Day"
+   ],
+   "code": "8906010913175",
+   "db": "food",
+   "labels": [],
+   "name": "Kwikie Sundae",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262178440",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cookie Sub",
+   "owner": "",
+   "quantity": "80 ml"
+  },
+  {
+   "brands": [
+    "MilkyMist"
+   ],
+   "code": "8904083320425",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MilkyMist Pista Badam Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030538162",
+   "db": "food",
+   "labels": [],
+   "name": "Feast",
+   "owner": "",
+   "quantity": "62 g / 70 ml"
+  },
+  {
+   "brands": [
+    "BR",
+    "BaskinRobbins"
+   ],
+   "code": "8906006850828",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BaskinRobbins Cotton Candy Ice Cream",
+   "owner": "",
+   "quantity": "450ml"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030792168",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kwality Wall's Choco Cone",
+   "owner": "",
+   "quantity": "70Ml"
+  },
+  {
+   "brands": [
+    "Kiwi"
+   ],
+   "code": "8906059861413",
+   "db": "food",
+   "labels": [],
+   "name": "Kiwi Ice Cream Indian Jackfruit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lazza"
+   ],
+   "code": "8903950701114",
+   "db": "food",
+   "labels": [],
+   "name": "Lazza Ice Creams",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dairy Day"
+   ],
+   "code": "8906010911065",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Day Strawberry Medium Fat Frozen Dessert",
+   "owner": "",
+   "quantity": "29g"
+  },
+  {
+   "brands": [
+    "WhiteCub"
+   ],
+   "code": "8908005733331",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Kesar Kulfi",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Ideal"
+   ],
+   "code": "8904156100411",
+   "db": "food",
+   "labels": [],
+   "name": "Vanilla Ice cream",
+   "owner": "",
+   "quantity": "1.5L"
+  },
+  {
+   "brands": [
+    "MilkyMist"
+   ],
+   "code": "8904083320517",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MilkyMist Italian Chocolate Delight Ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vadilal"
+   ],
+   "code": "8901777909119",
+   "db": "food",
+   "labels": [],
+   "name": "Sundae Spin Strawberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036677907",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butterscotch ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Get-A-Way"
+   ],
+   "code": "8904406097256",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Mango Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648000174",
+   "db": "food",
+   "labels": [],
+   "name": "Rocket Vannila Ice Cream",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Havmor"
+   ],
+   "code": "8904089306140",
+   "db": "food",
+   "labels": [],
+   "name": "Cookie Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030691508",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sandwich Chocolate and Vanilla",
+   "owner": "",
+   "quantity": "57 g"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030421501",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cassatta",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023413501",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fantasia Ice Cream Sandwich",
+   "owner": "",
+   "quantity": "80 ml"
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023415017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Vanilla",
+   "owner": "",
+   "quantity": "65 ml"
+  },
+  {
+   "brands": [
+    "Vadilal"
+   ],
+   "code": "8901777759127",
+   "db": "food",
+   "labels": [],
+   "name": "Vadilal Gourmet Nutty Belgian Dark chocolate Super Premium Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Häagen-Dazs"
+   ],
+   "code": "3415581117189",
+   "db": "food",
+   "labels": [
+    "halal",
+    "made-in-france",
+    "Halal Indonesia"
+   ],
+   "name": "Caramel Biscuit & Cream Ice Cream",
+   "owner": "",
+   "quantity": "392 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262172363",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Ice Cream",
+   "owner": "",
+   "quantity": "2L"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262175074",
+   "db": "food",
+   "labels": [],
+   "name": "Amul nutty ice ceam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030739026",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Magnum Almond",
+   "owner": "",
+   "quantity": "62 g"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030783661",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Kwality Wall's Choco Brownie Fudge Ice Cream",
+   "owner": "",
+   "quantity": "420 g / 700 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262173605",
+   "db": "food",
+   "labels": [],
+   "name": "Icecream American Nuts",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648021629",
+   "db": "food",
+   "labels": [],
+   "name": "Vanilla flavoured Medium Fat Ice Cream",
+   "owner": "",
+   "quantity": "48 g"
+  },
+  {
+   "brands": [
+    "NOTO"
+   ],
+   "code": "8906145150612",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Extra Chill Chocolate Brownie",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "Havmor"
+   ],
+   "code": "8904089313810",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla Ice Cream",
+   "owner": "",
+   "quantity": "90ml"
+  },
+  {
+   "brands": [
+    "Havmor"
+   ],
+   "code": "8904089313964",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Blockbuster Mango magic",
+   "owner": "",
+   "quantity": "90 ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089974981",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butterscotch Crunch",
+   "owner": "",
+   "quantity": "60 ml"
+  },
+  {
+   "brands": [
+    "Dinshaw's"
+   ],
+   "code": "8904052500940",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MEDIUM FAT ICE CREAM",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Top N Town"
+   ],
+   "code": "8904119633178",
+   "db": "food",
+   "labels": [],
+   "name": "Sitaphal Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083320081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Litchi Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Arun Icecreams",
+    "Hatsun Agro Product Ltd"
+   ],
+   "code": "8904057300415",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Arun Icecreams Bites (Choco & Toffee Flavored Ice Cream)",
+   "owner": "",
+   "quantity": "7 g / 11 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262300278",
+   "db": "food",
+   "labels": [],
+   "name": "Coffee-Bar",
+   "owner": "",
+   "quantity": "60 ml / 49g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262301152",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aamras Kulfi",
+   "owner": "",
+   "quantity": "60ml/ 50g"
+  },
+  {
+   "brands": [
+    "Huber&Holly"
+   ],
+   "code": "8906172544798",
+   "db": "food",
+   "labels": [],
+   "name": "Belgian Chocolate & brownie Ice Cream",
+   "owner": "",
+   "quantity": "500gms"
+  },
+  {
+   "brands": [
+    "Get-A-Way"
+   ],
+   "code": "8908025188043",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Triple Chocolate Ice-cream Cake",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Huber Holly"
+   ],
+   "code": "8906172544521",
+   "db": "food",
+   "labels": [],
+   "name": "Baked Strawberry Cheesecake Icecream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Minus Thirty"
+   ],
+   "code": "8908012811800",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Coconut Mini",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Go Zero"
+   ],
+   "code": "8908019757132",
+   "db": "food",
+   "labels": [],
+   "name": "Go Zero Mocha Fudge Brownie",
+   "owner": "",
+   "quantity": "500ml (300g)"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262174619",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "American Nuts",
+   "owner": "",
+   "quantity": "125 ml"
+  },
+  {
+   "brands": [
+    "Go Zero"
+   ],
+   "code": "8908019757064",
+   "db": "food",
+   "labels": [],
+   "name": "Belgian Dark Chocolate Guilt Free Ice Cream Tub",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Nic"
+   ],
+   "code": "8906082372276",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Alphonso Mango Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Minus Thirty"
+   ],
+   "code": "8908012811930",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Double Choco Mini",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Scoops"
+   ],
+   "code": "8906044171565",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Caramel Nuts Ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Get A Way"
+   ],
+   "code": "0769503843209",
+   "db": "food",
+   "labels": [],
+   "name": "Brownie Crunch",
+   "owner": "",
+   "quantity": "70 gm"
+  },
+  {
+   "brands": [
+    "Cornetto"
+   ],
+   "code": "8721274500400",
+   "db": "food",
+   "labels": [],
+   "name": "almond crunch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vadilal"
+   ],
+   "code": "8901777816172",
+   "db": "food",
+   "labels": [],
+   "name": "Crunchy Butterscotch Ice Cream",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Minus Thirty"
+   ],
+   "code": "8906197140012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Choco Club",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262175814",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Amul VANILLA ROYALE",
+   "owner": "",
+   "quantity": "125 mL / 67 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262176637",
+   "db": "food",
+   "labels": [],
+   "name": "Kashmiri Kulfi",
+   "owner": "",
+   "quantity": "48g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262301107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sky Scooper Multi-layered ice cream",
+   "owner": "",
+   "quantity": "77g"
+  },
+  {
+   "brands": [
+    "Dinshaw's"
+   ],
+   "code": "0944452551195",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mawa kulfi icecream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vadilal"
+   ],
+   "code": "8901777960042",
+   "db": "food",
+   "labels": [],
+   "name": "Vadilal bomber",
+   "owner": "",
+   "quantity": "65ml"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8909106048928",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Ice Cream",
+   "owner": "",
+   "quantity": "700ml"
+  },
+  {
+   "brands": [
+    "Arun Ice cream"
+   ],
+   "code": "0944457302648",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bites cotton candy flavored ice cream",
+   "owner": "",
+   "quantity": "7g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262301411",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Berry Dazzle Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Brooklyn Creamery"
+   ],
+   "code": "8906006854024",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kulfi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Polar Bear"
+   ],
+   "code": "8906010917869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kulfi",
+   "owner": "",
+   "quantity": "290g"
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030970238",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Brownie Fudge",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hocco"
+   ],
+   "code": "8906172545016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "aamchi Mango Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baskin-Robbins"
+   ],
+   "code": "8906006852709",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alphonso Mango Ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Havmor"
+   ],
+   "code": "8904089309868",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Block",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Go Zero"
+   ],
+   "code": "4908419757941",
+   "db": "food",
+   "labels": [],
+   "name": "Death by chocolate Guilt free icecream cone",
+   "owner": "",
+   "quantity": "120ml"
+  },
+  {
+   "brands": [
+    "Havmor"
+   ],
+   "code": "8904089328739",
+   "db": "food",
+   "labels": [],
+   "name": "Kesar Pista Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Arun Ice Cream"
+   ],
+   "code": "8904057301757",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Velvet Flavoured Ice Cream",
+   "owner": "",
+   "quantity": "79 g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648002338",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Brownie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Huber & Holly"
+   ],
+   "code": "8906172546501",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Icecream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Diary"
+   ],
+   "code": "8901648024682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ice Cream",
+   "owner": "",
+   "quantity": "48g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089994743",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturals"
+   ],
+   "code": "8906191550251",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Polar Bear"
+   ],
+   "code": "8906010917838",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla Ice Cream",
+   "owner": "",
+   "quantity": "500ml / 280g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "4901167300643",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla Sugar Free",
+   "owner": "",
+   "quantity": "67g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083320524",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alphonso Mango Delight Ice cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023411903",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mawa Malai",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality Wall's"
+   ],
+   "code": "8901030543067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ice cream Butterscotch",
+   "owner": "",
+   "quantity": "48g"
+  },
+  {
+   "brands": [
+    "Lean"
+   ],
+   "code": "8908029337034",
+   "db": "food",
+   "labels": [],
+   "name": "Banana Walnut Ice Cream",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "huber & holly"
+   ],
+   "code": "8906172544507",
+   "db": "food",
+   "labels": [],
+   "name": "Milk & Cookies Ice Cream",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262302876",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Tru Sitaphal Bliss",
+   "owner": "",
+   "quantity": "1 quantity & 125ml/67g weight"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906153560717",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vanilla Meidum Fat Icecream",
+   "owner": "",
+   "quantity": "15 g / 30 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262175012",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Ice Cream Caramel Cookies",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262302500",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Amul Tru Chikoo Charm",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262302647",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Amul Tru Santra Mantra",
+   "owner": "",
+   "quantity": "125 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262171878",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Amul Ice Cream Sugar Free Shahi Anjir",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262174503",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Amul Chocobar Probiotic Gold",
+   "owner": "",
+   "quantity": "60 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262300582",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Gold Butterscotch Bliss",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262176729",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Chocobar Probiotic Gold",
+   "owner": "",
+   "quantity": "60 ml"
+  },
+  {
+   "brands": [
+    "Arun Icecreams"
+   ],
+   "code": "8904057300453",
+   "db": "food",
+   "labels": [],
+   "name": "Arun Icecreams Double Chocolate Crunch",
+   "owner": "",
+   "quantity": "80 ml"
+  },
+  {
+   "brands": [
+    "Arun Icecreams"
+   ],
+   "code": "8904057302686",
+   "db": "food",
+   "labels": [],
+   "name": "Arun Icecreams Cotton Candy Bites",
+   "owner": "",
+   "quantity": "154 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262300759",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocobar Dark Chocolate",
+   "owner": "",
+   "quantity": "60ml / 42g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262178594",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "EPIC Choco Truffle",
+   "owner": "",
+   "quantity": "80ml / 55g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262174497",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Punjabi Kulfi Gold",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089972079",
+   "db": "food",
+   "labels": [],
+   "name": "Alpenvie Premium Ice Cream",
+   "owner": "",
+   "quantity": "950ml"
+  }
+ ]
+}

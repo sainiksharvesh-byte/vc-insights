@@ -1,0 +1,1847 @@
+{
+ "failed": [
+  "food:juices-and-nectars"
+ ],
+ "fetched_at": "2026-12-05T11:44:10+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Minute Maid"
+   ],
+   "code": "8901764362804",
+   "db": "food",
+   "labels": [],
+   "name": "Pulpy Orange",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola Company"
+   ],
+   "code": "8901764092800",
+   "db": "food",
+   "labels": [],
+   "name": "Maaza",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8902579002442",
+   "db": "food",
+   "labels": [],
+   "name": "Appy fizz",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Minute Maid"
+   ],
+   "code": "8901764362309",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pulpy orange",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Mirinda"
+   ],
+   "code": "8902080204588",
+   "db": "food",
+   "labels": [],
+   "name": "8902080204588",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "johnson and Johnson"
+   ],
+   "code": "8901012350010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Apple drink",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Coca-Cola"
+   ],
+   "code": "8901764175015",
+   "db": "food",
+   "labels": [],
+   "name": "Maaza",
+   "owner": "",
+   "quantity": "125ml"
+  },
+  {
+   "brands": [
+    "Frooti",
+    "Parle Agro"
+   ],
+   "code": "8902579103170",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Frooti",
+   "owner": "",
+   "quantity": "600 ml"
+  },
+  {
+   "brands": [
+    "Tropicana",
+    "Pepsico"
+   ],
+   "code": "8902080002771",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tropicana Fruitz",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Sappe Public Company Limited"
+   ],
+   "code": "8850389100684",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "hecho-en-thailandia",
+    "Pensez au tri"
+   ],
+   "name": "Mogu lychee",
+   "owner": "MOGU MOGU",
+   "quantity": "320 ml"
+  },
+  {
+   "brands": [
+    "Minute Maid"
+   ],
+   "code": "8901764362750",
+   "db": "food",
+   "labels": [],
+   "name": "Pulpy Orange",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parlé Agro"
+   ],
+   "code": "8902579107017",
+   "db": "food",
+   "labels": [],
+   "name": "Frooti",
+   "owner": "",
+   "quantity": "2 l"
+  },
+  {
+   "brands": [
+    "ITC Limied"
+   ],
+   "code": "8901725100025",
+   "db": "food",
+   "labels": [
+    "rich-in-vitamin-c",
+    "vitamin-e-source"
+   ],
+   "name": "B Natural Mixed fruit 1ltr tpk",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207004421",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real fruits juss anar",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901888000347",
+   "db": "food",
+   "labels": [],
+   "name": "Cranberry Juice By Real",
+   "owner": "",
+   "quantity": "1 litters"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080601934",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swing Juicier Drink Yummy Guava",
+   "owner": "",
+   "quantity": "125 ml"
+  },
+  {
+   "brands": [
+    "Drink"
+   ],
+   "code": "3948764362309",
+   "db": "food",
+   "labels": [],
+   "name": "Minute maid pulpy orenge",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258700540",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "alphonso mango juice",
+   "owner": "",
+   "quantity": "1 liter"
+  },
+  {
+   "brands": [
+    "B Natural",
+    "ITC"
+   ],
+   "code": "8901725100131",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "B Natural Orange Juice 1ltr tpk",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Slice"
+   ],
+   "code": "8902080404025",
+   "db": "food",
+   "labels": [
+    "Slice Drink"
+   ],
+   "name": "Slice",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Glucovita"
+   ],
+   "code": "8901399088124",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Glucovita Bolts",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "CAMPA COLA"
+   ],
+   "code": "8904132973084",
+   "db": "food",
+   "labels": [],
+   "name": "RAS KIK MANGO",
+   "owner": "",
+   "quantity": "150 ml"
+  },
+  {
+   "brands": [
+    "7UP"
+   ],
+   "code": "8902080334179",
+   "db": "food",
+   "labels": [
+    "Soft Drink"
+   ],
+   "name": "Nimbooz",
+   "owner": "",
+   "quantity": "350ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207004391",
+   "db": "food",
+   "labels": [],
+   "name": "Real Fruit Power Mango",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "7UP",
+    "PepsiCo Inc"
+   ],
+   "code": "19020808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "7up Nimbooz",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Kapiva"
+   ],
+   "code": "8906082520004",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kapiva Wild Amla Juice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080002665",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tropicana Frutz",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764972065",
+   "db": "food",
+   "labels": [],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258700465",
+   "db": "food",
+   "labels": [
+    "cold-pressed"
+   ],
+   "name": "Raw Pressery Valencia Orange",
+   "owner": "",
+   "quantity": "1000ml"
+  },
+  {
+   "brands": [
+    "Mogu Mogu"
+   ],
+   "code": "8850389100769",
+   "db": "food",
+   "labels": [],
+   "name": "MANGO FLAVORED DRINK WITH NATA DE COCO",
+   "owner": "",
+   "quantity": "320 mL"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901888030351",
+   "db": "food",
+   "labels": [],
+   "name": "Pineapple",
+   "owner": "",
+   "quantity": "1 litter"
+  },
+  {
+   "brands": [
+    "raw"
+   ],
+   "code": "8904258700250",
+   "db": "food",
+   "labels": [],
+   "name": "8904258700250",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044473572",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Orange Fruit Crush",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "real"
+   ],
+   "code": "8901207021220",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "real apple juice",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Dabur",
+    "Real"
+   ],
+   "code": "8901888005410",
+   "db": "food",
+   "labels": [],
+   "name": "Real activ 100% mixed fruit juice",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080013296",
+   "db": "food",
+   "labels": [],
+   "name": "Tropicana Orange Delight juice 1ltr",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Minute Maid"
+   ],
+   "code": "8901764395161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Minute Maid Mixed Fruit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tropicana",
+    "Fruitz"
+   ],
+   "code": "8902080002740",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Appletini",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080002085",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tropicana Orange Delight 180ml",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258702100",
+   "db": "food",
+   "labels": [
+    "pure-juice"
+   ],
+   "name": "RAW-P MIXED FRUIT 200ML",
+   "owner": "",
+   "quantity": "200mL"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080602092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swing Mixed Fruit Medley",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901888006370",
+   "db": "food",
+   "labels": [],
+   "name": "Real Orange Fruit juice",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Dabur",
+    "Real"
+   ],
+   "code": "8901888005397",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real active 100% orange juice",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "real fruit power"
+   ],
+   "code": "8901207043185",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Tetra pak"
+   ],
+   "name": "mixed fruit vitamin boost",
+   "owner": "",
+   "quantity": "1 litter"
+  },
+  {
+   "brands": [
+    "Real",
+    "dabur"
+   ],
+   "code": "8901207050893",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Apple",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080002733",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tropicana Fruitz Mixed Fruit Magic",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080013395",
+   "db": "food",
+   "labels": [],
+   "name": "Tropicana Mixed Fruit Delight 1ltr Juice",
+   "owner": "",
+   "quantity": "24"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207024559",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real Fruit Power Alphonso Mango Nectar",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080013265",
+   "db": "food",
+   "labels": [],
+   "name": "Tropicana Guava Juice (25)",
+   "owner": "",
+   "quantity": "10"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8901725100063",
+   "db": "food",
+   "labels": [],
+   "name": "B Natural apple juice 1ltr tpk",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080600616",
+   "db": "food",
+   "labels": [],
+   "name": "Alphonso Mango",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "RAW Pressery"
+   ],
+   "code": "8904258700243",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raw Valencia Orange Juice 250ml Imp",
+   "owner": "",
+   "quantity": "7"
+  },
+  {
+   "brands": [
+    "Dabur Real"
+   ],
+   "code": "4796008920056",
+   "db": "food",
+   "labels": [],
+   "name": "Real Fruit Power Orange",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080600180",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paper Boat Apple Drink 150ml",
+   "owner": "",
+   "quantity": "150 ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901888006578",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cranberry",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901207032110",
+   "db": "food",
+   "labels": [],
+   "name": "Real litchi juice 180ml",
+   "owner": "",
+   "quantity": "180"
+  },
+  {
+   "brands": [
+    "Minutes Maid Gritty Guava"
+   ],
+   "code": "8901764122613",
+   "db": "food",
+   "labels": [],
+   "name": "Minute maid gritty guava",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Storia"
+   ],
+   "code": "8904272600543",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Storia pomegranate 180ml pet",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080002047",
+   "db": "food",
+   "labels": [],
+   "name": "Tropicana guava",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066202292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Keya Lemon Juice",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "b natural"
+   ],
+   "code": "8901725105167",
+   "db": "food",
+   "labels": [
+    "rich-in-vitamin-c"
+   ],
+   "name": "B Natural Guava juice",
+   "owner": "",
+   "quantity": "180"
+  },
+  {
+   "brands": [
+    "Cavinkare"
+   ],
+   "code": "8902979005319",
+   "db": "food",
+   "labels": [],
+   "name": "Maa Guva juice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "o'cean"
+   ],
+   "code": "8908001658591",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "o'cean fruit drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604676",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Paper boat Indigo exclusive mango basil",
+   "owner": "",
+   "quantity": "170ml"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066202308",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon Juice",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080002795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tropicana Frutz Mixed Fruit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604539",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paper Boat Mixed Fruit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Forest Secrets"
+   ],
+   "code": "8905529000871",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Forest Secrets Cold Pressed Amla Juice",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Orawet"
+   ],
+   "code": "8906099093270",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Orawet Apple",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080002689",
+   "db": "food",
+   "labels": [],
+   "name": "APPLETINI",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258700748",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit",
+   "owner": "",
+   "quantity": "1000 ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207034145",
+   "db": "food",
+   "labels": [],
+   "name": "Amla Juice",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017291429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Limonata",
+   "owner": "",
+   "quantity": "160 ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080600647",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Santra",
+   "owner": "",
+   "quantity": "1L(1000ml)"
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8904379600002",
+   "db": "food",
+   "labels": [],
+   "name": "Amla Juice",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258700557",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raw Pressery 250ml pet Sugarcane Juice",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Alkem"
+   ],
+   "code": "8902269501200",
+   "db": "food",
+   "labels": [],
+   "name": "ORS Orange Flavour",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901207038648",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pomegranate Mini Goodness",
+   "owner": "",
+   "quantity": "125 ml"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258703589",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raw Pressery Sugarcane",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amrutanjan",
+    "Fruit Nik"
+   ],
+   "code": "8906014140164",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fruit Nik ELECTRO REHYDRATE ORANGE DRINK",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Poko Loko",
+    "Sapphire"
+   ],
+   "code": "8906097549571",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Orange Juice Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Richyum"
+   ],
+   "code": "8938555026263",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "no-preservatives",
+    "haccp",
+    "no-added-sugar",
+    "Concentrate Free",
+    "GMP Quality"
+   ],
+   "name": "Tender Coconut Water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901207039973",
+   "db": "food",
+   "labels": [],
+   "name": "Pineapple Juice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080002023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Delight",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080013845",
+   "db": "food",
+   "labels": [],
+   "name": "Tropicana CRANBERRY",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080013272",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tropicana Litchi Delight Juice 1Ltr (Pckt)",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080002054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tropicana Litchi Delight",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "dabur"
+   ],
+   "code": "3948888005717",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "lemoneez",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Cravova"
+   ],
+   "code": "8908013746101",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Lemonade",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "chinar"
+   ],
+   "code": "3260420053216",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "apple beer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fruitaco"
+   ],
+   "code": "8564324165644",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon Juice",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604720",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Basil Sabja Seeds Mixed Fruit",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080013036",
+   "db": "food",
+   "labels": [],
+   "name": "Tropicana Apple Juice 100%",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080013500",
+   "db": "food",
+   "labels": [],
+   "name": "Tropicana Mixed Fruit Juice",
+   "owner": "",
+   "quantity": "3"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080011513",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Delight",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "4796008920049",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "fsc-mix"
+   ],
+   "name": "Real Mixed fruit juice",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Tropicana"
+   ],
+   "code": "8902080011612",
+   "db": "food",
+   "labels": [],
+   "name": "Pomegranate Delight",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Smoodies"
+   ],
+   "code": "8908007946029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Mighty mango",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Parle Agro"
+   ],
+   "code": "8902579000387",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "appy",
+   "owner": "",
+   "quantity": "150 ml"
+  },
+  {
+   "brands": [
+    "Parle Agro"
+   ],
+   "code": "8902579001681",
+   "db": "food",
+   "labels": [],
+   "name": "Appy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Breeo"
+   ],
+   "code": "8908016118028",
+   "db": "food",
+   "labels": [],
+   "name": "Apple Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "4901189005410",
+   "db": "food",
+   "labels": [],
+   "name": "100% Mixed Fruit Juice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Krishna's Herbal & Ayurveda"
+   ],
+   "code": "8906037150799",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-added-sugar",
+    "no-artificial-colours-or-flavours",
+    "no-bisphenol-a"
+   ],
+   "name": "Papaya Leaf Juice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901888008411",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Real activ 100% juice cranberry",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Maa"
+   ],
+   "code": "8902153000031",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Apple",
+   "owner": "",
+   "quantity": "600ml"
+  },
+  {
+   "brands": [
+    "raw pressery"
+   ],
+   "code": "8904258702278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raw Mango",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Bisleri"
+   ],
+   "code": "8906017290965",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bisleri Limonata",
+   "owner": "",
+   "quantity": "600 ml"
+  },
+  {
+   "brands": [
+    "Cravova"
+   ],
+   "code": "8908013674602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peach Mojito",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "B Natural",
+    "ITC"
+   ],
+   "code": "8901725105181",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "B Natural Litchi Juice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast Smoothies"
+   ],
+   "code": "8901725006341",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast smoothies Litchi with fruit chunks 300ml",
+   "owner": "",
+   "quantity": "11"
+  },
+  {
+   "brands": [
+    "B Natural"
+   ],
+   "code": "8901725102760",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "B Natural Pomegranate Juice",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Fresca"
+   ],
+   "code": "8906070590125",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fresca Apple",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Slice",
+    "Coca-Cola"
+   ],
+   "code": "8902080003068",
+   "db": "food",
+   "labels": [],
+   "name": "Slice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "B Natural"
+   ],
+   "code": "8909081005756",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "B Natural Guava 1L",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "97276722",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paper boat NaTa mixed berries",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "B Natural"
+   ],
+   "code": "8909081011177",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Low Calorie Cranberry Juice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RASKIK GOLD"
+   ],
+   "code": "8904132990074",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Campa Energy"
+   ],
+   "code": "8904132992221",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon Boost",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "mapro"
+   ],
+   "code": "8901044570578",
+   "db": "food",
+   "labels": [],
+   "name": "Mapro Lime Juice Cordial 750 ml",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Frooti"
+   ],
+   "code": "8902579002763",
+   "db": "food",
+   "labels": [],
+   "name": "Buy Frooti 40 pcs*125 ml Tetra Pack - Stock Up on Mango Juice",
+   "owner": "",
+   "quantity": "40*125 ml"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8908019286243",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Jira Digestive Juice 1.25 Ltr -Natural Aid for Digestion",
+   "owner": "",
+   "quantity": "1.25 ltr"
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246910517",
+   "db": "food",
+   "labels": [],
+   "name": "Priya Lime Pickle in Lime Juice",
+   "owner": "",
+   "quantity": "300 gm"
+  },
+  {
+   "brands": [
+    "fresca"
+   ],
+   "code": "8906070597438",
+   "db": "food",
+   "labels": [],
+   "name": "Fresca Hazam Jeera Juice 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "fruit jump"
+   ],
+   "code": "8906116880432",
+   "db": "food",
+   "labels": [],
+   "name": "Buy Fruit Jump Lychee Drink 1 Ltr - Pure, Fresh Lychee Juice",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "itc limited"
+   ],
+   "code": "8901764125201",
+   "db": "food",
+   "labels": [],
+   "name": "minute maid mixed fruit juice 1 ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "real"
+   ],
+   "code": "8901888050359",
+   "db": "food",
+   "labels": [],
+   "name": "Real Tomato Juice 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "fresca"
+   ],
+   "code": "8906070598084",
+   "db": "food",
+   "labels": [],
+   "name": "Fresca Hazam Jeera Juice 200 ml - Natural Refreshment",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "b natural"
+   ],
+   "code": "8901725115135",
+   "db": "food",
+   "labels": [],
+   "name": "B Natural Mixed Fruit Juice 20 pcs",
+   "owner": "",
+   "quantity": "20 pcs*125 ml"
+  },
+  {
+   "brands": [
+    "b natural"
+   ],
+   "code": "8901725115159",
+   "db": "food",
+   "labels": [],
+   "name": "B Natural Apple Juice",
+   "owner": "",
+   "quantity": "20 pcs*125 ml"
+  },
+  {
+   "brands": [
+    "Frooti"
+   ],
+   "code": "0890257900136",
+   "db": "food",
+   "labels": [],
+   "name": "Good Frooti 125 ml Tetra Pack",
+   "owner": "",
+   "quantity": "125 ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080602184",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swing Pulpy Orange",
+   "owner": "",
+   "quantity": "140ml"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8902579000738",
+   "db": "food",
+   "labels": [],
+   "name": "Frooti",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Yoga Pulp"
+   ],
+   "code": "8908005573258",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Guava with Aloe Vera Pulp",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apollo",
+    "Apollo life"
+   ],
+   "code": "8904355400053",
+   "db": "food",
+   "labels": [
+    "low-or-no-fat",
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-fat",
+    "hecho-en-india"
+   ],
+   "name": "Electro choice pomegranate",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Skitos"
+   ],
+   "code": "8908020496440",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango Fruit Juice",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Mazza",
+    "The Coca-Cola Company"
+   ],
+   "code": "8901764092206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maaza",
+   "owner": "",
+   "quantity": "600 ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swing",
+   "owner": "",
+   "quantity": "1.2 L"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901888005748",
+   "db": "food",
+   "labels": [],
+   "name": "Real Masala Mixed Fruit Juice",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080602726",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Paper Boat Swing yummy Guava 600ml pet",
+   "owner": "",
+   "quantity": "600 ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080600357",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "paper boat orange pch",
+   "owner": "",
+   "quantity": "3"
+  },
+  {
+   "brands": [
+    "Storia"
+   ],
+   "code": "8904272601533",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Storia sugarcane 750ml pet",
+   "owner": "",
+   "quantity": "4"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258700595",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Raw Pressery Sugarcane Juice",
+   "owner": "",
+   "quantity": "1L"
+  }
+ ]
+}

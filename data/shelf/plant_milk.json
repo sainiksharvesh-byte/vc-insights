@@ -1,0 +1,477 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-05T11:11:00+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Mogu Mogu"
+   ],
+   "code": "8850389100769",
+   "db": "food",
+   "labels": [],
+   "name": "MANGO FLAVORED DRINK WITH NATA DE COCO",
+   "owner": "",
+   "quantity": "320 mL"
+  },
+  {
+   "brands": [
+    "Hommade"
+   ],
+   "code": "8901207014147",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Coconut Milk",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "4792024016476",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042954677",
+   "db": "food",
+   "labels": [],
+   "name": "Badam drink mix",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "sofit"
+   ],
+   "code": "8901071732796",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "soya drink",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258701547",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "Almond Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's",
+    "Sofit"
+   ],
+   "code": "8901071732802",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Sofit Soya Chocolate Flavor Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "so good india"
+   ],
+   "code": "0841541001206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india",
+    "no-lactose"
+   ],
+   "name": "almond fresh",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "B Natural"
+   ],
+   "code": "8901725008307",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "B Natural Select Tender Coconut Water",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "137 Degrees",
+    "137 ดีกรี"
+   ],
+   "code": "8854761951413",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "fsc",
+    "no-preservatives",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Almond Milk Unsweetened",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Soy Milky"
+   ],
+   "code": "0841541000025",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "no-added-sugar"
+   ],
+   "name": "Soy beverage",
+   "owner": "",
+   "quantity": "1litre"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201766269",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bournvita",
+   "owner": "",
+   "quantity": "2 kg"
+  },
+  {
+   "brands": [
+    "So Good"
+   ],
+   "code": "0841541001220",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Almond milk unsweetened",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "paperboat"
+   ],
+   "code": "8906080604744",
+   "db": "food",
+   "labels": [],
+   "name": "paperboat Swing Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "So Good"
+   ],
+   "code": "0841541001008",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "Almond vanillia",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "AltCo"
+   ],
+   "code": "8904406390623",
+   "db": "food",
+   "labels": [],
+   "name": "Oat Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rango"
+   ],
+   "code": "8908009523013",
+   "db": "food",
+   "labels": [],
+   "name": "Badam Flavoured Milk",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Sofit"
+   ],
+   "code": "8901071301022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-lactose",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Sofit Soya Milk",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Goodmylk"
+   ],
+   "code": "0610825925084",
+   "db": "food",
+   "labels": [],
+   "name": "Goodmylk Mylk",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "sofit"
+   ],
+   "code": "8901071359023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Soya Drink Vanilla Flavour",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "sofit"
+   ],
+   "code": "8901071302036",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Sofit Soya Drink Chocolate",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Hershey's India"
+   ],
+   "code": "8901071306119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "enriched-with-calcium",
+    "no-lactose",
+    "no-preservatives",
+    "source-of-fibre",
+    "vegan",
+    "contains-soy"
+   ],
+   "name": "Sofit Soya Drink (Kesar Pista Flavour) 1ltr",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Oatey"
+   ],
+   "code": "8908019140019",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "fsc",
+    "no-artificial-flavors",
+    "no-lactose",
+    "vegan",
+    "fsc-mix",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Oat Drink",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "So Good"
+   ],
+   "code": "0841541000032",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "fsc-mix"
+   ],
+   "name": "Protein+ Soy Beverage",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Hershey's Sofit"
+   ],
+   "code": "890107130110713",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Soya Milk",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Parle Agro"
+   ],
+   "code": "8902579004309",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "contains-milk",
+    "green-dot-india"
+   ],
+   "name": "SMOODH Kesar Badam",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "KLF"
+   ],
+   "code": "8906002661176",
+   "db": "food",
+   "labels": [],
+   "name": "Coconãd Coconut Milk",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "Palmo"
+   ],
+   "code": "8902065000211",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Milk Powder",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Sofit"
+   ],
+   "code": "8901071706537",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Soy Beverage",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sofit"
+   ],
+   "code": "8901071706544",
+   "db": "food",
+   "labels": [],
+   "name": "Vanilla Soy Beverage",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sofit"
+   ],
+   "code": "8901071706551",
+   "db": "food",
+   "labels": [],
+   "name": "Natural Soy Beverage",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Only Earth"
+   ],
+   "code": "8906134530234",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Shake Oat Beverage",
+   "owner": "",
+   "quantity": "165 ml"
+  },
+  {
+   "brands": [
+    "Only Earth"
+   ],
+   "code": "8906134530241",
+   "db": "food",
+   "labels": [],
+   "name": "Cold Coffee Shake Oat Beverage",
+   "owner": "",
+   "quantity": "165 ml"
+  },
+  {
+   "brands": [
+    "Only Earth"
+   ],
+   "code": "8906134530371",
+   "db": "food",
+   "labels": [],
+   "name": "Vanilla Shake Oat Beverage",
+   "owner": "",
+   "quantity": "165 ml"
+  },
+  {
+   "brands": [
+    "Jan Aushadhi"
+   ],
+   "code": "8908012922018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jan Aushadhi Soy Protein Chocolate Flavour",
+   "owner": "",
+   "quantity": "500g"
+  }
+ ]
+}

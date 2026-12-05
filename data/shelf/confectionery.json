@@ -1,0 +1,5430 @@
+{
+ "failed": [
+  "food:candies"
+ ],
+ "fetched_at": "2026-12-05T11:26:03+00:00",
+ "packs": [
+  {
+   "brands": [
+    "KitKat",
+    "Nestle nutrition"
+   ],
+   "code": "8901058005233",
+   "db": "food",
+   "labels": [],
+   "name": "Kitkat mini chocolate coated wafer",
+   "owner": "",
+   "quantity": "11.9g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121630",
+   "db": "food",
+   "labels": [],
+   "name": "20-20",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058903164",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat win gold",
+   "owner": "",
+   "quantity": "38.5 gm"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123001214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lotte Choco Pie",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Maaza"
+   ],
+   "code": "8901764175091",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "fsc-mix"
+   ],
+   "name": "Fruit drink",
+   "owner": "",
+   "quantity": "135ml"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202216695",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gems",
+   "owner": "",
+   "quantity": "7.11g"
+  },
+  {
+   "brands": [
+    "Parle Biscuits PVT Ltd"
+   ],
+   "code": "8901719130144",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Hide & Seek Cookies",
+   "owner": "",
+   "quantity": "412.5g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058005080",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Munch Max",
+   "owner": "",
+   "quantity": "38.5 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725000622",
+   "db": "food",
+   "labels": [],
+   "name": "sunfeast Mom",
+   "owner": "",
+   "quantity": "30"
+  },
+  {
+   "brands": [
+    "Hellmann's"
+   ],
+   "code": "8901030877131",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real Mayonnaise",
+   "owner": "",
+   "quantity": "85 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202318078",
+   "db": "food",
+   "labels": [],
+   "name": "5 Star Chocolate Bar",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202315152",
+   "db": "food",
+   "labels": [],
+   "name": "5 Star",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058015171",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nestle KitKat",
+   "owner": "",
+   "quantity": "22.1"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202272639",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": "21g"
+  },
+  {
+   "brands": [
+    "Chocolove"
+   ],
+   "code": "0716270001660",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "rainforest-alliance",
+    "non-gmo-project"
+   ],
+   "name": "Ginger Crystallized In Dark Chocolate",
+   "owner": "Creative Natural Products, Inc.",
+   "quantity": "3.2 g"
+  },
+  {
+   "brands": [
+    "Sunfest"
+   ],
+   "code": "8909081001123",
+   "db": "food",
+   "labels": [],
+   "name": "Bounce Chocho",
+   "owner": "",
+   "quantity": "31"
+  },
+  {
+   "brands": [
+    "KitKat"
+   ],
+   "code": "8901058904741",
+   "db": "food",
+   "labels": [],
+   "name": "Nestle kit Kat (Ind)",
+   "owner": "",
+   "quantity": "28.5 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202216916",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Chocobakes 17gm",
+   "owner": "",
+   "quantity": "17g"
+  },
+  {
+   "brands": [
+    "KitKat"
+   ],
+   "code": "8901058016116",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat 50",
+   "owner": "",
+   "quantity": "19 gm"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004405415",
+   "db": "food",
+   "labels": [],
+   "name": "Haldiram's Soan Papdi (indian Sweets)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202265525",
+   "db": "food",
+   "labels": [],
+   "name": "Perk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fassi",
+    "Fssai",
+    "Maggie"
+   ],
+   "code": "8901058010749",
+   "db": "food",
+   "labels": [],
+   "name": "Maggie",
+   "owner": "",
+   "quantity": "280 gram"
+  },
+  {
+   "brands": [
+    "Happydent"
+   ],
+   "code": "8901393019452",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Happydent Gum",
+   "owner": "",
+   "quantity": "30.6"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063004139",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Good day Chocolate Cookies 400g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071701372",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's spreads",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058861921",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milky bar",
+   "owner": "",
+   "quantity": "42 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058022087",
+   "db": "food",
+   "labels": [],
+   "name": "Munch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hot Tamales",
+    "Hot Tamale"
+   ],
+   "code": "0070970474088",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Chewy spicy candies",
+   "owner": "Just Born, Inc.",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202245558",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070454",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Product part of the 2018 GSOC Summit Chocolate Table"
+   ],
+   "name": "Amul Dark Chocolate",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017702",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "50 50 Gol Maal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Papadopoulos"
+   ],
+   "code": "8901314717429",
+   "db": "food",
+   "labels": [],
+   "name": "Papadopoulos caprice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tic Tac"
+   ],
+   "code": "8000500165607",
+   "db": "food",
+   "labels": [],
+   "name": "Tic Tac Spearmint",
+   "owner": "",
+   "quantity": "13 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202307171",
+   "db": "food",
+   "labels": [],
+   "name": "shots",
+   "owner": "",
+   "quantity": "3.15"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071048",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Sugar free chocolate",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Ferrero"
+   ],
+   "code": "80135890",
+   "db": "food",
+   "labels": [],
+   "name": "Kinder joy boy",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Gits"
+   ],
+   "code": "8901155101210",
+   "db": "food",
+   "labels": [],
+   "name": "Gulab Jamun",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Cadbury Bournville"
+   ],
+   "code": "7622202325991",
+   "db": "food",
+   "labels": [],
+   "name": "50% Dark Chocolate",
+   "owner": "",
+   "quantity": "75"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365933",
+   "db": "food",
+   "labels": [],
+   "name": "Gobbles fruit cake",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202271861",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Silk Bubbly Chocolate",
+   "owner": "",
+   "quantity": "46g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89008492",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202324871",
+   "db": "food",
+   "labels": [],
+   "name": "Gadour Dairy milk chocolate fruit & nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058018639",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "24.5gms"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202346385",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Wrigley's"
+   ],
+   "code": "89006610",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit Chewing Gum",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Tic Tac"
+   ],
+   "code": "8000500411018",
+   "db": "food",
+   "labels": [],
+   "name": "Tic Tac Orange",
+   "owner": "",
+   "quantity": "13 g"
+  },
+  {
+   "brands": [
+    "karia's"
+   ],
+   "code": "8906036300027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "peanut chikki",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Kinder"
+   ],
+   "code": "80768258",
+   "db": "food",
+   "labels": [],
+   "name": "Kinderjoy For Girl",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130854",
+   "db": "food",
+   "labels": [],
+   "name": "Melody Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058022445",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KitKat Minis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202325939",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Cadbury Bournville",
+   "owner": "",
+   "quantity": "78"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070539",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "FRUIT N' NUT Dark Chocolate",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Happydent"
+   ],
+   "code": "89000816",
+   "db": "food",
+   "labels": [],
+   "name": "Happydent",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Chupa Chups"
+   ],
+   "code": "8901393016680",
+   "db": "food",
+   "labels": [
+    "Unknown"
+   ],
+   "name": "Chupa Chups Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900216",
+   "db": "food",
+   "labels": [],
+   "name": "PEANUT BUTTER",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Tic Tac",
+    "Ferrero"
+   ],
+   "code": "8000500410998",
+   "db": "food",
+   "labels": [],
+   "name": "Tic Tac Mint",
+   "owner": "",
+   "quantity": "13g"
+  },
+  {
+   "brands": [
+    "nutritius"
+   ],
+   "code": "8908006989386",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "nutritius rajgira peanut chikki",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Glucovita"
+   ],
+   "code": "8901399088124",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Glucovita Bolts",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Wrigley's"
+   ],
+   "code": "8906002488490",
+   "db": "food",
+   "labels": [],
+   "name": "doublement",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063032927",
+   "db": "food",
+   "labels": [],
+   "name": "treat burst",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058007060",
+   "db": "food",
+   "labels": [],
+   "name": "Milkmaid Mini",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chupa Chups"
+   ],
+   "code": "8901393016635",
+   "db": "food",
+   "labels": [],
+   "name": "Sour belt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010503253",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Wafers Dum Bar",
+   "owner": "",
+   "quantity": "19g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202326172",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Dairy Milk Silk Roast Almond",
+   "owner": "",
+   "quantity": "52g"
+  },
+  {
+   "brands": [
+    "Mars"
+   ],
+   "code": "8906002482481",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers",
+   "owner": "",
+   "quantity": "22 g"
+  },
+  {
+   "brands": [
+    "Mars"
+   ],
+   "code": "8906002482450",
+   "db": "food",
+   "labels": [],
+   "name": "Snickers Chocolate Bar",
+   "owner": "",
+   "quantity": "1 and 45g"
+  },
+  {
+   "brands": [
+    "Orbit"
+   ],
+   "code": "89006627",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit mixed fruit chewing gum",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071703",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Twilight Tryst Single Origin Dark Chocolate",
+   "owner": "",
+   "quantity": "125"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202031618",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "nutties",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732857",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mars"
+   ],
+   "code": "8906002484003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers",
+   "owner": "",
+   "quantity": "12g"
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433003134",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SNICKERS BUTTERSCOTCH FLAVOUR",
+   "owner": "",
+   "quantity": "40 g 2 servings"
+  },
+  {
+   "brands": [
+    "Cadbury CHOCOBAKES"
+   ],
+   "code": "7622202218620",
+   "db": "food",
+   "labels": [],
+   "name": "CHOC- LAYERED CAKES",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719220173",
+   "db": "food",
+   "labels": [],
+   "name": "Melody Chocolaty",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kopiko"
+   ],
+   "code": "8907459000365",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kopiko",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058009439",
+   "db": "food",
+   "labels": [],
+   "name": "munch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900209",
+   "db": "food",
+   "labels": [],
+   "name": "Dark chocolate peanut butter creamy",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202318047",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury 5Star",
+   "owner": "",
+   "quantity": "33g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262175869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Shalimar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Makson Pharmaceutical"
+   ],
+   "code": "7622202237379",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Lolly",
+   "owner": "",
+   "quantity": "7.4"
+  },
+  {
+   "brands": [
+    "Cadbury Dairy Milk"
+   ],
+   "code": "7622202326202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Silk Fruit and Nut Chocolate Bar",
+   "owner": "",
+   "quantity": "129 g"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123005724",
+   "db": "food",
+   "labels": [],
+   "name": "Coffee Bite",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202030840",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bournville 50% Dark",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sweet Kaaram Coffee"
+   ],
+   "code": "8906169990058",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Chikki Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Choki Choki",
+    "Mayora"
+   ],
+   "code": "8996001357194",
+   "db": "food",
+   "labels": [],
+   "name": "Choki choki rollz",
+   "owner": "",
+   "quantity": "5x10g"
+  },
+  {
+   "brands": [
+    "Cadburys"
+   ],
+   "code": "7622202230257",
+   "db": "food",
+   "labels": [],
+   "name": "Perk Plus",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Morde"
+   ],
+   "code": "8906051682207",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Chocolate Compound",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080601262",
+   "db": "food",
+   "labels": [],
+   "name": "chikki",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202225536",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fuse",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092402",
+   "db": "food",
+   "labels": [],
+   "name": "Good Day",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fruit-tella"
+   ],
+   "code": "8935001726449",
+   "db": "food",
+   "labels": [],
+   "name": "fruit-tella",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Orion"
+   ],
+   "code": "8906130900079",
+   "db": "food",
+   "labels": [],
+   "name": "Orion Choco Pie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89009871",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Polo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ferrero",
+    "Kinder"
+   ],
+   "code": "8000500418512",
+   "db": "food",
+   "labels": [],
+   "name": "Schokobons crispy",
+   "owner": "",
+   "quantity": "4 x 5,6 g = 22.4 g"
+  },
+  {
+   "brands": [
+    "Nestle nutrition"
+   ],
+   "code": "8901058004809",
+   "db": "food",
+   "labels": [],
+   "name": "Nestle classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bounty M"
+   ],
+   "code": "5000159567435",
+   "db": "food",
+   "labels": [],
+   "name": "Bounty Coconut Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wrigley's"
+   ],
+   "code": "89007877",
+   "db": "food",
+   "labels": [],
+   "name": "wrigley-s",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dairy Milk"
+   ],
+   "code": "7622202329555",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit And Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719128202",
+   "db": "food",
+   "labels": [],
+   "name": "Poppins",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Superyou"
+   ],
+   "code": "8908024977013",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Superyou Protein Wafer",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Tic Tac"
+   ],
+   "code": "8000500410974",
+   "db": "food",
+   "labels": [],
+   "name": "Tic tac strawberry",
+   "owner": "",
+   "quantity": "13"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202324758",
+   "db": "food",
+   "labels": [],
+   "name": "Crispello",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "5star"
+   ],
+   "code": "7622201710606",
+   "db": "food",
+   "labels": [],
+   "name": "5 star chocolate",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "WRIGLEYS"
+   ],
+   "code": "8906002488551",
+   "db": "food",
+   "labels": [],
+   "name": "Doublemint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058005905",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat Dark Chocolate Coated Wafer",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "KitKat",
+    "Nestlé"
+   ],
+   "code": "8901058852141",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kitkat delights caramel",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Perfetti"
+   ],
+   "code": "8901393004007",
+   "db": "food",
+   "labels": [],
+   "name": "HappyDent Wave",
+   "owner": "",
+   "quantity": "14.7 g"
+  },
+  {
+   "brands": [
+    "Wrigley's"
+   ],
+   "code": "8902433040207",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Boomer Bubble Gum",
+   "owner": "",
+   "quantity": "18.6g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127366",
+   "db": "food",
+   "labels": [],
+   "name": "Hide & Seek Choco Rolls",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Orbit"
+   ],
+   "code": "89007716",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit sweet mint sugar free gum",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "PERFEITI vanMelle"
+   ],
+   "code": "8901393019483",
+   "db": "food",
+   "labels": [],
+   "name": "Chupa Chups",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202215056",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Dairy Milk Shots",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058014341",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat Delights dark",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004405064",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "soan Papdi Chocolate",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365285",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia roll yo cake 24g",
+   "owner": "",
+   "quantity": "24 g"
+  },
+  {
+   "brands": [
+    "Gula Gula"
+   ],
+   "code": "8903363002006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gula Gula Sugar Boiled Confectionary Lemon Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202320330",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury 5 Star Oreo",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058021066",
+   "db": "food",
+   "labels": [],
+   "name": "Munich choco fills",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mars"
+   ],
+   "code": "8902433030123",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Mars",
+    "Mars international"
+   ],
+   "code": "8902433030598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers",
+   "owner": "",
+   "quantity": "11.5 g"
+  },
+  {
+   "brands": [
+    "Centerfruit"
+   ],
+   "code": "8901393024289",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Centerfruit Watermelon Flavour",
+   "owner": "",
+   "quantity": "588g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070430",
+   "db": "food",
+   "labels": [],
+   "name": "Amul",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Natura"
+   ],
+   "code": "8904008100361",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Fruit Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004405729",
+   "db": "food",
+   "labels": [],
+   "name": "Rasgulla",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201415662",
+   "db": "food",
+   "labels": [],
+   "name": "Dairymilk crispello",
+   "owner": "",
+   "quantity": "13g"
+  },
+  {
+   "brands": [
+    "Mentos"
+   ],
+   "code": "8901393016192",
+   "db": "food",
+   "labels": [],
+   "name": "Mentos pure and fresh gum",
+   "owner": "",
+   "quantity": "54.6g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201521905",
+   "db": "food",
+   "labels": [],
+   "name": "Fuse bites",
+   "owner": "",
+   "quantity": "108.5"
+  },
+  {
+   "brands": [
+    "PERFETTI"
+   ],
+   "code": "8901393017953",
+   "db": "food",
+   "labels": [],
+   "name": "Mentos - Mint Flavour, Chewy Toffee",
+   "owner": "",
+   "quantity": "36.4g"
+  },
+  {
+   "brands": [
+    "Pickwick"
+   ],
+   "code": "8902041020417",
+   "db": "food",
+   "labels": [],
+   "name": "Creamy Water Biscuits",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Tic Tac"
+   ],
+   "code": "8000500426029",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "13 g"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123000439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lotte Jellies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070379",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bindaaz",
+   "owner": "",
+   "quantity": "12 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123443",
+   "db": "food",
+   "labels": [
+    "Bar"
+   ],
+   "name": "Kismis",
+   "owner": "",
+   "quantity": "12g"
+  },
+  {
+   "brands": [
+    "Impact Mints"
+   ],
+   "code": "4005292001557",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Impact Mints Ice Mints",
+   "owner": "",
+   "quantity": "14 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202290572",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Silk Oreo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262072267",
+   "db": "food",
+   "labels": [
+    "No label and certification"
+   ],
+   "name": "Amul White Chocolate",
+   "owner": "",
+   "quantity": "Net Weight: 150g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762285",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy milk silk mousse",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wrigley's"
+   ],
+   "code": "8906002488520",
+   "db": "food",
+   "labels": [],
+   "name": "doublemint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mars International India Pvt Ltd"
+   ],
+   "code": "8902433030109",
+   "db": "food",
+   "labels": [],
+   "name": "Snickers Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "NutrAmla"
+   ],
+   "code": "8908000462076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "NutrAmla Amla Candy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yum Nuts"
+   ],
+   "code": "8939116506682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yum Nuts Peanut Chikki",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262170093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Butterscotch Bliss",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Shree"
+   ],
+   "code": "8906036300348",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shree Rajgira Laddu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Didier & Frank"
+   ],
+   "code": "8906088701223",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Wicked Dark Chocolate 85%",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202325250",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury fuse",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mondelez"
+   ],
+   "code": "8901233030548",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Dairy Milk",
+   "owner": "",
+   "quantity": "13.2 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89009802",
+   "db": "food",
+   "labels": [],
+   "name": "Munch",
+   "owner": "",
+   "quantity": "8.9g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201798260",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury gems",
+   "owner": "",
+   "quantity": "7.9g"
+  },
+  {
+   "brands": [
+    "Kravour"
+   ],
+   "code": "19060668",
+   "db": "food",
+   "labels": [],
+   "name": "Wafer Biscuit",
+   "owner": "",
+   "quantity": "⁷⁵g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365087",
+   "db": "food",
+   "labels": [],
+   "name": "Brit 100% veg cake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202236341",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Celebrations",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719107870",
+   "db": "food",
+   "labels": [],
+   "name": "Choco rolls",
+   "owner": "",
+   "quantity": "12.5 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121661",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2020 blue",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "PASSPASS"
+   ],
+   "code": "8904340700342",
+   "db": "food",
+   "labels": [],
+   "name": "PASSPASS Pulse",
+   "owner": "",
+   "quantity": "190 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127144",
+   "db": "food",
+   "labels": [],
+   "name": "poppins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233029856",
+   "db": "food",
+   "labels": [
+    "Per 100g- Energy 534 kcal",
+    "Protein 8.1g"
+   ],
+   "name": "Cadbury Dairy Milk Chocolate Bar",
+   "owner": "",
+   "quantity": "130g"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603938",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swing+ Slurpy Mango",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719126376",
+   "db": "food",
+   "labels": [],
+   "name": "kaccha mango",
+   "owner": "",
+   "quantity": "637.56 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Fruit 'N&quot; Nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pulse"
+   ],
+   "code": "8904340700137",
+   "db": "food",
+   "labels": [],
+   "name": "Pulse Shoots Kacha Aam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpen Leba"
+   ],
+   "code": "8901393018769",
+   "db": "food",
+   "labels": [],
+   "name": "Candy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury Dairy Milk",
+    "Cadbury"
+   ],
+   "code": "7622202225024",
+   "db": "food",
+   "labels": [],
+   "name": "Silk Deserts Brownie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpenliebe",
+    "Perfetti",
+    "Perfetti van melle"
+   ],
+   "code": "8901393024401",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alpenliebe Creamfills Butter Toffee",
+   "owner": "",
+   "quantity": "144g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127786",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Melody Chocolaty",
+   "owner": "",
+   "quantity": "175.95g"
+  },
+  {
+   "brands": [
+    "Gits"
+   ],
+   "code": "8901155101111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Gulab Jamun mix",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010367879",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soan Papdi",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Maganlal"
+   ],
+   "code": "8906009780214",
+   "db": "food",
+   "labels": [],
+   "name": "Chikki",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Loyka"
+   ],
+   "code": "8908014250003",
+   "db": "food",
+   "labels": [],
+   "name": "Almond Brittle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Allwin"
+   ],
+   "code": "8906069560993",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Fill Eclairs",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8908002984491",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719128226",
+   "db": "food",
+   "labels": [],
+   "name": "Rol-a-Cola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mazaana"
+   ],
+   "code": "8901044117216",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mazaana Chocolate Almond Dates",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bakemate"
+   ],
+   "code": "8906009800837",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bakemate Snap It",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Shivam"
+   ],
+   "code": "8908010405025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shivam Jelly Sweets",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Pass Pass"
+   ],
+   "code": "8904340700168",
+   "db": "food",
+   "labels": [],
+   "name": "Pulse Kachcha Aam with Tangy Twist",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Winkles"
+   ],
+   "code": "8906005618603",
+   "db": "food",
+   "labels": [],
+   "name": "Mini Swiss Roll (Choco-Vanilla) [10 Rs]",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutrine"
+   ],
+   "code": "8901071700320",
+   "db": "food",
+   "labels": [],
+   "name": "Nutrine Lollipop",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "0846203004731",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Kaju Katli Classic",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036675521",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dharwad Peda",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202335655",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Temptations Rum & Raisins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081002199",
+   "db": "food",
+   "labels": [],
+   "name": "Fantastik",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705387",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Tubes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071701945",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's kisses almonds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Orion"
+   ],
+   "code": "8906130900031",
+   "db": "food",
+   "labels": [],
+   "name": "Chocopie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Beryl's"
+   ],
+   "code": "9556247514318",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "haccp"
+   ],
+   "name": "Raisin Coated With Milk Chocolate",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Cadbury",
+    "Dairy Milk"
+   ],
+   "code": "7622202819445",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crispello",
+   "owner": "",
+   "quantity": "14.1 g"
+  },
+  {
+   "brands": [
+    "5 Star",
+    "Cadbury"
+   ],
+   "code": "7622202818431",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "5 Star",
+   "owner": "",
+   "quantity": "9.8 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058001846",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kitkat",
+   "owner": "",
+   "quantity": "18.5g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233030517",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Diary Milk Chocolate",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202210433",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "5 Star",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201150181",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk",
+   "owner": "",
+   "quantity": "36g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201761561",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Silk Fruit & Nut",
+   "owner": "",
+   "quantity": "137g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762476",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "Dairy Milk Minis",
+   "owner": "",
+   "quantity": "119 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233020273",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury 5 star",
+   "owner": "",
+   "quantity": "5 gm"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201150273",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Shots",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422702417",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amla Chatpata Candy",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "fssai"
+   ],
+   "code": "8901393017908",
+   "db": "food",
+   "labels": [],
+   "name": "mentos",
+   "owner": "",
+   "quantity": "28.6g"
+  },
+  {
+   "brands": [
+    "Orbit"
+   ],
+   "code": "8902433003196",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201758639",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Perk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201761820",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal"
+   ],
+   "name": "Dairy Milk Silk Bubbly",
+   "owner": "",
+   "quantity": "46g"
+  },
+  {
+   "brands": [
+    "Chupa Chups"
+   ],
+   "code": "8901393017311",
+   "db": "food",
+   "labels": [],
+   "name": "chupa chups",
+   "owner": "",
+   "quantity": "12 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071246",
+   "db": "food",
+   "labels": [],
+   "name": "Amul chocolate syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036675163",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Milk Peda",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Morde"
+   ],
+   "code": "8906051680135",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Compound",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vicks"
+   ],
+   "code": "4987176170347",
+   "db": "food",
+   "labels": [],
+   "name": "CoughDrops",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kinder"
+   ],
+   "code": "8000500347508",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "no-artificial-preservatives",
+    "no-artificial-colors",
+    "no-artificial-colours-and-preservatives"
+   ],
+   "name": "Kinder Cards 3шт",
+   "owner": "",
+   "quantity": "76,8 g"
+  },
+  {
+   "brands": [
+    "Alpenliebe",
+    "Perfetti",
+    "Perfetti van melle"
+   ],
+   "code": "8901393012828",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Alpenliebe Juzt Jelly",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Royal"
+   ],
+   "code": "8903363002327",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rasgulla",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Wrigley's"
+   ],
+   "code": "8902433008979",
+   "db": "food",
+   "labels": [
+    "Sugar Boiled Confectionery"
+   ],
+   "name": "Boomer Lollipop",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dilbahar"
+   ],
+   "code": "8906012240019",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dilbahar Anardana Goli",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725018092",
+   "db": "food",
+   "labels": [],
+   "name": "Fantastik frut n nut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202290633",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy milk silk bubbly",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Luvit"
+   ],
+   "code": "8906079011362",
+   "db": "food",
+   "labels": [],
+   "name": "Smackers lollipop",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "0846203002201",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Special Burfi Combo",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Almond Choco Fudge",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campco"
+   ],
+   "code": "8906010850753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Campco Dietier Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201448837",
+   "db": "food",
+   "labels": [],
+   "name": "Shots",
+   "owner": "",
+   "quantity": "58 x 3.6g"
+  },
+  {
+   "brands": [
+    "Impact Mints"
+   ],
+   "code": "4005292650670",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "made-in-germany"
+   ],
+   "name": "Impact Mints Watermelon Mints",
+   "owner": "",
+   "quantity": "14 g"
+  },
+  {
+   "brands": [
+    "Date Crown"
+   ],
+   "code": "6291108230961",
+   "db": "food",
+   "labels": [],
+   "name": "Date Crown Chocolate Dates",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070096",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Almond Bar",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Bonfire"
+   ],
+   "code": "6985523101516",
+   "db": "food",
+   "labels": [],
+   "name": "Cool Mint Candy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturo"
+   ],
+   "code": "8904008100446",
+   "db": "food",
+   "labels": [],
+   "name": "Naturo Fruit Bar",
+   "owner": "",
+   "quantity": "10gm"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202324369",
+   "db": "food",
+   "labels": [],
+   "name": "CADBURY CHOCOLAIRS",
+   "owner": "",
+   "quantity": "62 Prices 310 gram"
+  },
+  {
+   "brands": [
+    "Bharatgold"
+   ],
+   "code": "8908020395002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soan Papdi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Neuro"
+   ],
+   "code": "8906114851540",
+   "db": "food",
+   "labels": [],
+   "name": "Energy and focus",
+   "owner": "",
+   "quantity": "9 gums"
+  },
+  {
+   "brands": [
+    "Sri Krishna Sweets"
+   ],
+   "code": "21078900350006001711",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kaju Rabi Fills",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hoppin'"
+   ],
+   "code": "8906164162047",
+   "db": "food",
+   "labels": [],
+   "name": "watermelon pop",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Campco"
+   ],
+   "code": "8906010852191",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Delight",
+   "owner": "",
+   "quantity": "17g"
+  },
+  {
+   "brands": [
+    "Bolas"
+   ],
+   "code": "8906142773913",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kaju Katli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nova Nova"
+   ],
+   "code": "8908019726374",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Filled Cones",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jaglate"
+   ],
+   "code": "8908017000002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Milk Chocolate Disc",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262070928",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Cracker",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063203229",
+   "db": "food",
+   "labels": [],
+   "name": "Patisa",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Ciplahealth"
+   ],
+   "code": "8904455003253",
+   "db": "food",
+   "labels": [],
+   "name": "Nicotex",
+   "owner": "",
+   "quantity": "9 gums"
+  },
+  {
+   "brands": [
+    "Tango"
+   ],
+   "code": "9556032030733",
+   "db": "food",
+   "labels": [
+    "halal",
+    "haccp"
+   ],
+   "name": "Maxcrunch (Tango Chocolatey Rice Cereal)",
+   "owner": "",
+   "quantity": "140 g"
+  },
+  {
+   "brands": [
+    "Bonfire"
+   ],
+   "code": "6917489453125",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit mallows",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Crawlers"
+   ],
+   "code": "8901393026481",
+   "db": "food",
+   "labels": [],
+   "name": "Chupa chups crawlers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Charliee"
+   ],
+   "code": "8901725000738",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Charliee till laddu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "WRIGLEYS"
+   ],
+   "code": "8902433007385",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit",
+   "owner": "",
+   "quantity": "3 piece, 3.3g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202335488",
+   "db": "food",
+   "labels": [],
+   "name": "CADBURY NUTTIES CHOCOLATE 30G",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Slurrp Farm"
+   ],
+   "code": "8908006217120",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Mighty Puffs Choco ragi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201149406",
+   "db": "food",
+   "labels": [
+    "Dairy Milk"
+   ],
+   "name": "Cadbury Dairy Milk Chocolate",
+   "owner": "",
+   "quantity": "24g"
+  },
+  {
+   "brands": [
+    "Mondelez"
+   ],
+   "code": "7622201150419",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury 5 Star",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058869002",
+   "db": "food",
+   "labels": [],
+   "name": "Munch",
+   "owner": "",
+   "quantity": "12.5 g"
+  },
+  {
+   "brands": [
+    "Mondelez International"
+   ],
+   "code": "7622201762193",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Silk Oreo",
+   "owner": "",
+   "quantity": "58.5g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207044144",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058897159",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "24.5 g"
+  },
+  {
+   "brands": [
+    "Galaxy"
+   ],
+   "code": "8902433003738",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Galaxy Milk Chocolate with Cookie Crumble",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201756918",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Oreo Vanilla 481.25g",
+   "owner": "",
+   "quantity": "581.25 g"
+  },
+  {
+   "brands": [
+    "KitKat"
+   ],
+   "code": "0941458001846",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "0941458000702",
+   "db": "food",
+   "labels": [],
+   "name": "Munch",
+   "owner": "",
+   "quantity": "160.2g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233025612",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Belgian chocolate",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058000702",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Munch",
+   "owner": "",
+   "quantity": "18 and 100g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201150303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shots",
+   "owner": "",
+   "quantity": "18 g"
+  },
+  {
+   "brands": [
+    "Tic Tac"
+   ],
+   "code": "8000500257173",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Center Fresh"
+   ],
+   "code": "8901393024814",
+   "db": "food",
+   "labels": [],
+   "name": "Center Fresh Mints",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bambino"
+   ],
+   "code": "8901242226604",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bambino Soan Papdi Badam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233036625",
+   "db": "food",
+   "labels": [],
+   "name": "5star",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433000416",
+   "db": "food",
+   "labels": [],
+   "name": "Snickers Almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433001918",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "chocolates"
+   ],
+   "code": "3607264512156",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury celebrations",
+   "owner": "",
+   "quantity": "135.7g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233028651",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Nutties",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Snac tac"
+   ],
+   "code": "8904132913264",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "Snac tac Mango Jam",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "CENTER FRESH"
+   ],
+   "code": "8901393019049",
+   "db": "food",
+   "labels": [],
+   "name": "Center Fresh GUM",
+   "owner": "",
+   "quantity": "7.2g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109463549",
+   "db": "food",
+   "labels": [],
+   "name": "Amla Chatpata Candy",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Tic Tac Ferrero"
+   ],
+   "code": "8000500257265",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201715670",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Celebrations",
+   "owner": "",
+   "quantity": "113.80 g"
+  },
+  {
+   "brands": [
+    "Karachi's"
+   ],
+   "code": "8906133310592",
+   "db": "food",
+   "labels": [],
+   "name": "Almond Bon Bon",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058904093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Munch Max",
+   "owner": "",
+   "quantity": "42g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762490",
+   "db": "food",
+   "labels": [],
+   "name": "5 Star Bites Home Treats",
+   "owner": "",
+   "quantity": "191.9g"
+  },
+  {
+   "brands": [
+    "Magic Pops"
+   ],
+   "code": "6923634953136",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "not-advised-for-specific-people",
+    "green-dot-india",
+    "not-recommended-for-children-under-3-years"
+   ],
+   "name": "Magic Pops",
+   "owner": "",
+   "quantity": "5.5g"
+  },
+  {
+   "brands": [
+    "Lay's"
+   ],
+   "code": "3168930007432",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors",
+    "no-palm-oil",
+    "no-preservatives",
+    "green-dot"
+   ],
+   "name": "Chips barbecue",
+   "owner": "",
+   "quantity": "130 g"
+  },
+  {
+   "brands": [
+    "Kitty"
+   ],
+   "code": "8902027000105",
+   "db": "food",
+   "labels": [],
+   "name": "Crem Bite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Karachi bakery"
+   ],
+   "code": "8906133100063",
+   "db": "food",
+   "labels": [],
+   "name": "Snacky",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Orbit"
+   ],
+   "code": "89007600",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Delfi",
+    "Twister"
+   ],
+   "code": "8991001780775",
+   "db": "food",
+   "labels": [],
+   "name": "Wafer Roll",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058857245",
+   "db": "food",
+   "labels": [],
+   "name": "Kitkat",
+   "owner": "",
+   "quantity": "28.3g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719210419",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Mango Bite",
+   "owner": "",
+   "quantity": "333.8g"
+  },
+  {
+   "brands": [
+    "Markfed Sohna"
+   ],
+   "code": "8906001211891",
+   "db": "food",
+   "labels": [
+    "Amla candy source of Vitamin C"
+   ],
+   "name": "Amla Candy",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "coco- cola"
+   ],
+   "code": "8903363002556",
+   "db": "food",
+   "labels": [],
+   "name": "mango merry",
+   "owner": "",
+   "quantity": "2l"
+  },
+  {
+   "brands": [
+    "Happydent"
+   ],
+   "code": "4796001651513",
+   "db": "food",
+   "labels": [],
+   "name": "Happydent white",
+   "owner": "",
+   "quantity": "10.2g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058868012",
+   "db": "food",
+   "labels": [],
+   "name": "Kitkat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Madhur"
+   ],
+   "code": "8906075172623",
+   "db": "food",
+   "labels": [],
+   "name": "Pineapple Chat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719119286",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango bite",
+   "owner": "",
+   "quantity": "195g"
+  },
+  {
+   "brands": [
+    "Guru Krupa Products"
+   ],
+   "code": "8906024040058",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "Ginger Chat",
+   "owner": "",
+   "quantity": "70 Ml"
+  },
+  {
+   "brands": [
+    "Daadi's"
+   ],
+   "code": "8906000921081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Badam Ghee Laddoo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "4901059046345",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kitkat Butterscotch Flavour",
+   "owner": "",
+   "quantity": "27.5g"
+  },
+  {
+   "brands": [
+    "Abhi"
+   ],
+   "code": "8906103400391",
+   "db": "food",
+   "labels": [],
+   "name": "Benzo Cocoa with Creamy Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestle SA"
+   ],
+   "code": "0089000498871",
+   "db": "food",
+   "labels": [],
+   "name": "Nestle Polo - The Mint With The Hole, 12g Pouch",
+   "owner": "",
+   "quantity": "12g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201763213",
+   "db": "food",
+   "labels": [],
+   "name": "Silk Oreo Red Velvet",
+   "owner": "",
+   "quantity": "130 g"
+  },
+  {
+   "brands": [
+    "Karia's"
+   ],
+   "code": "8906036303950",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soan Papdi Elaichi",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Rainbow Hearts"
+   ],
+   "code": "8904329100835",
+   "db": "food",
+   "labels": [],
+   "name": "Rainbow Hearts",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461307",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crem Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpenliebe"
+   ],
+   "code": "8901393019889",
+   "db": "food",
+   "labels": [],
+   "name": "Alpenliebe Juzt Jelly Cars & Planes",
+   "owner": "",
+   "quantity": "71.5g"
+  },
+  {
+   "brands": [
+    "Kinder"
+   ],
+   "code": "8000500394854",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kinder Joy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "dclainlol"
+   ],
+   "code": "8906039953077",
+   "db": "food",
+   "labels": [],
+   "name": "dclainlol",
+   "owner": "",
+   "quantity": "000"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058010701",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nestle Munch Vanilla Flavour",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Chupa Chups"
+   ],
+   "code": "8901393016376",
+   "db": "food",
+   "labels": [],
+   "name": "Chupa Chups Gum Filled Lollipop",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "wholy"
+   ],
+   "code": "8908020710102",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Coffee Fudge",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "WRIGLEYS"
+   ],
+   "code": "0940042488551",
+   "db": "food",
+   "labels": [],
+   "name": "Doublemint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233016146",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725017620",
+   "db": "food",
+   "labels": [],
+   "name": "fantastik choco delights",
+   "owner": "",
+   "quantity": "136g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8902592000739",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Haldiram Soan Papdi",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "Sapphire"
+   ],
+   "code": "8906097546167",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Toffees Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083536529",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "24 Mantra Organic Festive Collection",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Impact Minis"
+   ],
+   "code": "4005292008792",
+   "db": "food",
+   "labels": [],
+   "name": "Xylitol Gum Lime & Mint Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Roleks"
+   ],
+   "code": "6909047537316",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut butter Chikki",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Excel",
+    "Wrigley's"
+   ],
+   "code": "06494437",
+   "db": "food",
+   "labels": [],
+   "name": "Polar Ice Gum",
+   "owner": "",
+   "quantity": "16.8 g"
+  },
+  {
+   "brands": [
+    "Boni"
+   ],
+   "code": "5400141138863",
+   "db": "food",
+   "labels": [],
+   "name": "Mélange de bonbons",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "Bikano"
+   ],
+   "code": "8901414001619",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "FSSAI"
+   ],
+   "name": "Kesar Rasbari Barfi",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "choko la"
+   ],
+   "code": "8906044441231",
+   "db": "food",
+   "labels": [
+    "Product part of the 2018 GSOC Summit Chocolate Table"
+   ],
+   "name": "Fennel fusion",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "KitKat"
+   ],
+   "code": "0034000077557",
+   "db": "food",
+   "labels": [],
+   "name": "kitkat",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Ferrero",
+    "Kinder"
+   ],
+   "code": "8000500066027",
+   "db": "food",
+   "labels": [
+    "halal",
+    "made-in-italy"
+   ],
+   "name": "kinder bueno",
+   "owner": "",
+   "quantity": "43 g"
+  },
+  {
+   "brands": [
+    "Aldi"
+   ],
+   "code": "4088600023700",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Handmade Chocolate Orange Honeycomb",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Soul Flavours"
+   ],
+   "code": "8904037212653",
+   "db": "food",
+   "labels": [],
+   "name": "Chatpata Amla Candy",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kinder",
+    "Ferrero"
+   ],
+   "code": "80824107",
+   "db": "food",
+   "labels": [],
+   "name": "Kinder Creamy Milky & Crunchy",
+   "owner": "",
+   "quantity": "19 g"
+  },
+  {
+   "brands": [
+    "Chupa Chups"
+   ],
+   "code": "8901393017106",
+   "db": "food",
+   "labels": [],
+   "name": "Chupa chups butes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058868036",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "KitKat",
+   "owner": "",
+   "quantity": "55g"
+  },
+  {
+   "brands": [
+    "Ferrero",
+    "Tic Tac"
+   ],
+   "code": "8000500366769",
+   "db": "food",
+   "labels": [],
+   "name": "Tic Tac",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lil'Goodness"
+   ],
+   "code": "0637740481198",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lil'Goodness Milk Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chupa Chups"
+   ],
+   "code": "8901393024043",
+   "db": "food",
+   "labels": [],
+   "name": "Chupa chups mango + orange flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233033525",
+   "db": "food",
+   "labels": [],
+   "name": "Dairy Milk Silk Oreo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201715717",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury celebrations",
+   "owner": "",
+   "quantity": "178.8g"
+  },
+  {
+   "brands": [
+    "Bikano"
+   ],
+   "code": "8901414000551",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bikano soan papdi 250g",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762896",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury chocolairs gold 557.5g",
+   "owner": "",
+   "quantity": "557.5 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201762919",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolairs Gold coffee",
+   "owner": "",
+   "quantity": "577.5g"
+  },
+  {
+   "brands": [
+    "Mars",
+    "Snickers"
+   ],
+   "code": "8452433000232",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers Almond",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Pass Pass"
+   ],
+   "code": "9900440700328",
+   "db": "food",
+   "labels": [],
+   "name": "Pulse kachcha aam",
+   "owner": "",
+   "quantity": "209g"
+  },
+  {
+   "brands": [
+    "Pass Pass"
+   ],
+   "code": "8904340503288",
+   "db": "food",
+   "labels": [],
+   "name": "Pulse",
+   "owner": "",
+   "quantity": "209g"
+  },
+  {
+   "brands": [
+    "Candyman",
+    "ITC"
+   ],
+   "code": "10012031000312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "FruiteeFun 3 in 1",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433005398",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers Miniatures",
+   "owner": "",
+   "quantity": "132g"
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433005411",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snickers 13x Family treats",
+   "owner": "",
+   "quantity": "156g"
+  },
+  {
+   "brands": [
+    "Sur Dhenu"
+   ],
+   "code": "8906033661367",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soan papdi Nagpur Orange",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Paansmith"
+   ],
+   "code": "8906069416092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Annardana Goli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "0941458852165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KitKat Rich Chocolate Coated Wafer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "6294017124031",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KitKat Chunky Caramel",
+   "owner": "",
+   "quantity": "42 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207042263",
+   "db": "food",
+   "labels": [],
+   "name": "Honitus Cough Drops Ginger",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Chupa Chups"
+   ],
+   "code": "8901393017212",
+   "db": "food",
+   "labels": [],
+   "name": "SOUR BELT",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vicks"
+   ],
+   "code": "4937577033710",
+   "db": "food",
+   "labels": [],
+   "name": "CoughDrops Menthol",
+   "owner": "",
+   "quantity": "20 pis"
+  },
+  {
+   "brands": [
+    "Snactac"
+   ],
+   "code": "8904132918214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Besan Ladoo",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Jack & jill"
+   ],
+   "code": "8906072845407",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut candy",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Indiaah"
+   ],
+   "code": "8906017863169",
+   "db": "food",
+   "labels": [],
+   "name": "Soan Papdi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rinka's"
+   ],
+   "code": "8908015694325",
+   "db": "food",
+   "labels": [],
+   "name": "Chatmola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Loyka"
+   ],
+   "code": "8906161670163",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Loyka Almond Brittle Dates",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Impact mints"
+   ],
+   "code": "4005292008761",
+   "db": "food",
+   "labels": [],
+   "name": "XYLITOL GUM LEMON FLAVOUR",
+   "owner": "",
+   "quantity": "30gm"
+  },
+  {
+   "brands": [
+    "Bambino"
+   ],
+   "code": "8904477300385",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bambino Soan Papdi Orange Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Halwa"
+   ],
+   "code": "00010022",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010365592",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GRB Mango Soan papdi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010367312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GRB Orange Soan Papdi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Snactac"
+   ],
+   "code": "8904132917156",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Besan Ladoo",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "CAMPCO"
+   ],
+   "code": "8906010851798",
+   "db": "food",
+   "labels": [],
+   "name": "TURBO",
+   "owner": "",
+   "quantity": "22 g"
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010368821",
+   "db": "food",
+   "labels": [],
+   "name": "coconut soan papdi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Fabelle",
+    "ITC"
+   ],
+   "code": "8909081002380",
+   "db": "food",
+   "labels": [],
+   "name": "Dessert Inspired Minis",
+   "owner": "",
+   "quantity": "63g"
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433007699",
+   "db": "food",
+   "labels": [],
+   "name": "Snickers miniatures",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202218262",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "5star pack of 6",
+   "owner": "",
+   "quantity": "108 g"
+  },
+  {
+   "brands": [
+    "Bounty"
+   ],
+   "code": "8902433007989",
+   "db": "food",
+   "labels": [],
+   "name": "Miniatures",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haribo"
+   ],
+   "code": "6666666704856",
+   "db": "food",
+   "labels": [],
+   "name": "Haribo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202334511",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PERK",
+   "owner": "",
+   "quantity": "10.3g"
+  },
+  {
+   "brands": [
+    "Mayora"
+   ],
+   "code": "8996001375334",
+   "db": "food",
+   "labels": [],
+   "name": "Choki choki",
+   "owner": "",
+   "quantity": "0.44g per piece"
+  },
+  {
+   "brands": [
+    "KAKADA"
+   ],
+   "code": "00000723",
+   "db": "food",
+   "labels": [],
+   "name": "KAJU KATLI",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Luvit"
+   ],
+   "code": "8906079010334",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Luvit Pops!",
+   "owner": "",
+   "quantity": "63.65g"
+  },
+  {
+   "brands": [
+    "Chupa Chups",
+    "Perfetti"
+   ],
+   "code": "8901393019377",
+   "db": "food",
+   "labels": [],
+   "name": "Chula Chups",
+   "owner": "",
+   "quantity": "10.8g"
+  },
+  {
+   "brands": [
+    "Shree"
+   ],
+   "code": "8906067051073",
+   "db": "food",
+   "labels": [],
+   "name": "Imli candy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Orbit",
+    "Wrigley's"
+   ],
+   "code": "8902433030383",
+   "db": "food",
+   "labels": [],
+   "name": "Chewing gum",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Brand"
+   ],
+   "code": "8908012731047",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sakariya",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Haribo"
+   ],
+   "code": "0609966704856",
+   "db": "food",
+   "labels": [],
+   "name": "Haribo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pélican"
+   ],
+   "code": "8906060950144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kesar Penda",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "prabhuji"
+   ],
+   "code": "8901721003122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "soan papdi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sapphire"
+   ],
+   "code": "8906097549052",
+   "db": "food",
+   "labels": [],
+   "name": "truffle selection, orange",
+   "owner": "",
+   "quantity": "440g"
+  },
+  {
+   "brands": [
+    "Gone mad"
+   ],
+   "code": "8906065458218",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gone mad Gang of 5 Premium Badam Sticks",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ganesha Vilas"
+   ],
+   "code": "8908004037058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chikki",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Cocoatini"
+   ],
+   "code": "8906133312886",
+   "db": "food",
+   "labels": [],
+   "name": "Dubai Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "CRISHLEY’S"
+   ],
+   "code": "8920059524000",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut Toffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202818462",
+   "db": "food",
+   "labels": [],
+   "name": "5 Star Softer Bar",
+   "owner": "",
+   "quantity": "35.2 g"
+  },
+  {
+   "brands": [
+    "Just Jelly"
+   ],
+   "code": "8901393018530",
+   "db": "food",
+   "labels": [],
+   "name": "Alpenliebe",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpenliebe"
+   ],
+   "code": "8901393024944",
+   "db": "food",
+   "labels": [],
+   "name": "Alpenliebe FAMILY PACK",
+   "owner": "",
+   "quantity": "64g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "0552545625939",
+   "db": "food",
+   "labels": [],
+   "name": "Bournville Cranberry",
+   "owner": "",
+   "quantity": "78g"
+  },
+  {
+   "brands": [
+    "Candzey"
+   ],
+   "code": "8906149990887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nimboo Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202815096",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Dairy Milk Crackle Chocolate",
+   "owner": "",
+   "quantity": "10.5g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202819933",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gems",
+   "owner": "",
+   "quantity": "2 units x 12.48 = 24.97"
+  },
+  {
+   "brands": [
+    "Diary Milk"
+   ],
+   "code": "7622202342196",
+   "db": "food",
+   "labels": [],
+   "name": "Diary Milk Silk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Desi Pop",
+    "Go Desi"
+   ],
+   "code": "8906108890005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058028935",
+   "db": "food",
+   "labels": [],
+   "name": "Milkybar Choo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chupa Chupa"
+   ],
+   "code": "8901393025705",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705783",
+   "db": "food",
+   "labels": [],
+   "name": "COOKIES 'N' CREME",
+   "owner": "",
+   "quantity": "38g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705646",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Chocolate",
+   "owner": "",
+   "quantity": "38 g"
+  },
+  {
+   "brands": [
+    "Schani"
+   ],
+   "code": "4019041009503",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut laddu",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058029949",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milkybar",
+   "owner": "",
+   "quantity": "24.5g"
+  },
+  {
+   "brands": [
+    "Ganesha Vilas"
+   ],
+   "code": "8908004037003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Chikki",
+   "owner": "",
+   "quantity": "12 g"
+  },
+  {
+   "brands": [
+    "Aparshree"
+   ],
+   "code": "8906192033173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aparshree Sweet Jelly Hearts Candy",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Go Coco"
+   ],
+   "code": "8908010698786",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmiri Mukhwas",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hanobar"
+   ],
+   "code": "8904057308084",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mango creme milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202820823",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fuse",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Fast & Up Reload"
+   ],
+   "code": "8906097590832",
+   "db": "food",
+   "labels": [],
+   "name": "Orange Electrolytes Tablet",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705585",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco tubes",
+   "owner": "",
+   "quantity": "21g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058026290",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kuka"
+   ],
+   "code": "8904045417835",
+   "db": "food",
+   "labels": [],
+   "name": "Kuka cough lozenges",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GKs"
+   ],
+   "code": "8906024040287",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aamla Candy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Puramate"
+   ],
+   "code": "8907065100985",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Compound Chips",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "CandyMan"
+   ],
+   "code": "8901044154228",
+   "db": "food",
+   "labels": [],
+   "name": "FruiteeFun",
+   "owner": "",
+   "quantity": "660g"
+  },
+  {
+   "brands": [
+    "Eatbit"
+   ],
+   "code": "8908015866050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Chikki",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202334450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "cocoa-life",
+    "green-dot-india"
+   ],
+   "name": "5 Star Oreo",
+   "owner": "",
+   "quantity": "23.6"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719122835",
+   "db": "food",
+   "labels": [],
+   "name": "Grand Londonderry Candy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Olee"
+   ],
+   "code": "8906010504496",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dynobite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063368750",
+   "db": "food",
+   "labels": [],
+   "name": "Fudge It! Choco Brownie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ravalgon"
+   ],
+   "code": "8904132983519",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Filter Coffy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Shahi spoon"
+   ],
+   "code": "00170000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mix Fruit Candy",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "No!ce"
+   ],
+   "code": "00685020",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate rochers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Only"
+   ],
+   "code": "8908001105828",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Anardan Goli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Multani Kuka"
+   ],
+   "code": "8904045413301",
+   "db": "food",
+   "labels": [],
+   "name": "Cough lozenges",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Troo Good"
+   ],
+   "code": "8908018906203",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet Chikki",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fruit & veggie solution co",
+    "Sour punk"
+   ],
+   "code": "8859796140030",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-gelatin"
+   ],
+   "name": "Sour punk bites spicy tamarind",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "CHOCO ROYALE"
+   ],
+   "code": "8908006330447",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Truffles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "CHECK'S"
+   ],
+   "code": "8437010453229",
+   "db": "food",
+   "labels": [
+    "made-in-spain"
+   ],
+   "name": "Chewing Gum Strawberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kuche"
+   ],
+   "code": "6297675943556",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Dates",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Just Bake"
+   ],
+   "code": "8908024395374",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango Chocolate",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202846786",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fuse",
+   "owner": "",
+   "quantity": "23 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058033045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KitKat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Delita"
+   ],
+   "code": "6290360698984",
+   "db": "food",
+   "labels": [],
+   "name": "Delita Butter Cookies",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "Bikaji"
+   ],
+   "code": "8906005503060",
+   "db": "food",
+   "labels": [],
+   "name": "Sadabahar Soanpapdi",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138011628",
+   "db": "food",
+   "labels": [
+    "Ayurvedic Proprietary Medicine"
+   ],
+   "name": "Koflet Lozenges",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138009731",
+   "db": "food",
+   "labels": [
+    "Ayurvedic Proprietary Medicine"
+   ],
+   "name": "Koflet-H",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Daadi's"
+   ],
+   "code": "8906000920558",
+   "db": "food",
+   "labels": [],
+   "name": "Besan Ghee Laddoo",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019287",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Little Hearts",
+   "owner": "",
+   "quantity": "13 g, 6 Biscuits"
+  },
+  {
+   "brands": [
+    "chandan"
+   ],
+   "code": "8904018600295",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "fennel seeds",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "ZUBI"
+   ],
+   "code": "8908001958264",
+   "db": "food",
+   "labels": [],
+   "name": "ZUBI THE SUN CANDY",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sapient"
+   ],
+   "code": "8906140100568",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Kids Gummy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Impact Mints"
+   ],
+   "code": "4005292006804",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wonder Woman Strawberry Mints",
+   "owner": "",
+   "quantity": "16 g"
+  },
+  {
+   "brands": [
+    "Karja's"
+   ],
+   "code": "8906036306142",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Elaichi Soan Papdi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262071062",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Chocolate Syrup",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Joy Land"
+   ],
+   "code": "8902901044126",
+   "db": "food",
+   "labels": [],
+   "name": "Joy LAND ORANGE fun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Joy Land"
+   ],
+   "code": "8902901043921",
+   "db": "food",
+   "labels": [],
+   "name": "JOY LAND KACCHA AAM",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lovelux"
+   ],
+   "code": "0711746419031",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Center filled candy",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Lovelux"
+   ],
+   "code": "0711746419048",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "iso-22000-2018"
+   ],
+   "name": "Chocolate centre filled candy",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Lovelux"
+   ],
+   "code": "0711746419055",
+   "db": "food",
+   "labels": [],
+   "name": "Honey centre filled candy",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Lovelux"
+   ],
+   "code": "0711746419079",
+   "db": "food",
+   "labels": [],
+   "name": "Butterscotch centre filled candy",
+   "owner": "",
+   "quantity": "1kg"
+  }
+ ]
+}

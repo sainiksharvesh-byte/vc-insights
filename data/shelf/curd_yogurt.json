@@ -1,0 +1,1241 @@
+{
+ "failed": [
+  "food:yogurts"
+ ],
+ "fetched_at": "2026-12-05T11:07:44+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Govind"
+   ],
+   "code": "8906027713560",
+   "db": "food",
+   "labels": [],
+   "name": "Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262200622",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Masti",
+   "owner": "",
+   "quantity": "390 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262202220",
+   "db": "food",
+   "labels": [],
+   "name": "Dahi Yogurt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "heritage"
+   ],
+   "code": "8904089920490",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heritage Total Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083305071",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pro Biotic Curd",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Govind"
+   ],
+   "code": "8906027713645",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Govind Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hatsun"
+   ],
+   "code": "8904057395503",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hatsun Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262200011",
+   "db": "food",
+   "labels": [],
+   "name": "Masti Dahi",
+   "owner": "",
+   "quantity": "85 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262200677",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "amul masti dahi",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262202381",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Curd",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262202299",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "PROTEIN DAHL",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089921008",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Total curd",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262200271",
+   "db": "food",
+   "labels": [],
+   "name": "Amul dahi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648022169",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Mother dairy classic dahi",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083306085",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Milky Mist Curd",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648026167",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Classic Dahi",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Sangam"
+   ],
+   "code": "8902133055662",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sangam Curd",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089920629",
+   "db": "food",
+   "labels": [],
+   "name": "Curd",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001022626",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gowardhan Star Dahi",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Hatsun"
+   ],
+   "code": "8904057396289",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Hatsun Curd",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8906025502777",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vijaya Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Arokya"
+   ],
+   "code": "8904057395169",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Arokya Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083303015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648097983",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Mother Dairy Ultimate Dahi",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725117948",
+   "db": "food",
+   "labels": [],
+   "name": "Mishti Doi",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8906009503080",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Dilicia"
+   ],
+   "code": "8904284201035",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dilicia Classic Curd",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024481035",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dodla Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sids Farm"
+   ],
+   "code": "0746935596262",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Buffalo Curd",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670205",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nandini Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089993159",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Total Curd",
+   "owner": "",
+   "quantity": "425g"
+  },
+  {
+   "brands": [
+    "sangam"
+   ],
+   "code": "8902133055655",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089923682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Jersey"
+   ],
+   "code": "8906016413259",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jersey Curd",
+   "owner": "",
+   "quantity": "480 g"
+  },
+  {
+   "brands": [
+    "Hatsun"
+   ],
+   "code": "8904057395992",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ID"
+   ],
+   "code": "8906020580565",
+   "db": "food",
+   "labels": [],
+   "name": "Creamy Thick Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Madhusudan"
+   ],
+   "code": "8906017815526",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Madhusudan Dahi Lite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117360018",
+   "db": "food",
+   "labels": [],
+   "name": "Country Delight Curd",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063408203",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Come Alive Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gokul"
+   ],
+   "code": "8908015845086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gokul Dahi",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "HATSUN"
+   ],
+   "code": "8904057395602",
+   "db": "food",
+   "labels": [],
+   "name": "Curd",
+   "owner": "",
+   "quantity": "85g"
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137053242",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PROBIOTIC CURD",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058022384",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gyan"
+   ],
+   "code": "8908012271055",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Meetha Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023649832",
+   "db": "food",
+   "labels": [],
+   "name": "Thirumala Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826902405",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648096955",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutrifit probiotic dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "vachan"
+   ],
+   "code": "8908006014040",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083306047",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd",
+   "owner": "",
+   "quantity": "135g"
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826803702",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "contains-milk",
+    "green-dot-india"
+   ],
+   "name": "Verka Dahi Cup",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Golden Hill"
+   ],
+   "code": "8939108857716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Golden Hill Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Madhusudan"
+   ],
+   "code": "8906017815656",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Madhusudan Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "White Cub"
+   ],
+   "code": "8908005733461",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "Fssi"
+   ],
+   "name": "Soy - Coconut Curd",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083303152",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milky Mist CurD",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Diary"
+   ],
+   "code": "8901648021537",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Curd",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Karimnagar Dairy"
+   ],
+   "code": "8904405902452",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Karimnagar Dairy Curd",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023054",
+   "db": "food",
+   "labels": [],
+   "name": "Patanwala Dahi",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "8908018023061",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Dahi",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "0084226303152",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milky Mist Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ANANDA"
+   ],
+   "code": "8904124116161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic Mandya"
+   ],
+   "code": "8906083037020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "A2 Set Curd",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089920551",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heritage probiotic curd",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Pragati"
+   ],
+   "code": "8906060690026",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648004455",
+   "db": "food",
+   "labels": [],
+   "name": "Mother dairy dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "0921086215372",
+   "db": "food",
+   "labels": [],
+   "name": "Mother dairy dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089974776",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lotus"
+   ],
+   "code": "8906018901563",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutrilicious Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117361398",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Red Cow"
+   ],
+   "code": "8908002753578",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "red cow tak doi 200g(p)",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124115287",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084521962",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Low Fat Dahi",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Paras"
+   ],
+   "code": "8906001721017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pasteurised Toned Milk Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Red Cow"
+   ],
+   "code": "8908002753561",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red cow dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137050869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Skimmed milk curd",
+   "owner": "",
+   "quantity": "525 g"
+  },
+  {
+   "brands": [
+    "KPN Fresh"
+   ],
+   "code": "3195773165487",
+   "db": "food",
+   "labels": [],
+   "name": "KPN Fresh Set Curd",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001021599",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "ITC",
+    "Svasti"
+   ],
+   "code": "8901725106560",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd Pouch",
+   "owner": "",
+   "quantity": "380g"
+  },
+  {
+   "brands": [
+    "Dairy Tales",
+    "Dairy Tales By Namdharis"
+   ],
+   "code": "8904192208782",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "A2 Set Curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ananda"
+   ],
+   "code": "8904124116475",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Moo"
+   ],
+   "code": "8908002036329",
+   "db": "food",
+   "labels": [],
+   "name": "Milky Moo Probiotic Dahi",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Thacker Dairy"
+   ],
+   "code": "0006496800490",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thacker dairy Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thacker Dairy"
+   ],
+   "code": "8906026800360",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thacker Dairy Dahi",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249629",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Organic Probiotic Curd",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Farm Fresh"
+   ],
+   "code": "02377551",
+   "db": "food",
+   "labels": [
+    "pasteurized"
+   ],
+   "name": "Atheya curd",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Lakshya"
+   ],
+   "code": "8906053370652",
+   "db": "food",
+   "labels": [],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036673510",
+   "db": "food",
+   "labels": [],
+   "name": "Nandini curd",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alepa Farm"
+   ],
+   "code": "8908012131281",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india"
+   ],
+   "name": "Low Fat Curd Organic",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Sid's Farm"
+   ],
+   "code": "0746935596255",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow curd 400g",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084521801",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Akshaykalpa"
+   ],
+   "code": "8908003249162",
+   "db": "food",
+   "labels": [],
+   "name": "Organic Artisanal Set Curd",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117361473",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Homestyle Curd",
+   "owner": "",
+   "quantity": "1kg"
+  }
+ ]
+}
