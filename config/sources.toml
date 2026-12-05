@@ -186,3 +186,25 @@ url = "https://en.wikipedia.org/w/api.php"
 cadence = "monthly"
 status = "active"
 notes = "Free (CC BY-SA). Implied valuation = amount / equity offered. On-air deals are not always completed."
+
+[[source]]
+id = "nse_equity_list"
+name = "NSE equity lists (main board and Emerge SME) - every listed company: symbol, name, listing date, ISIN"
+tier = 1
+sectors = ["fintech", "d2c"]
+access = "download"
+url = "https://archives.nseindia.com/content/equities/EQUITY_L.csv"
+cadence = "monthly"
+status = "active"
+notes = "Two public CSV files from NSE's archives, one download each per run."
+
+[[source]]
+id = "wikipedia_companies"
+name = "Wikipedia (official API) - company articles under Indian company categories, linked to Wikidata"
+tier = 3
+sectors = ["fintech", "d2c"]
+access = "api"
+url = "https://en.wikipedia.org/w/api.php"
+cadence = "monthly"
+status = "active"
+notes = "Category trail places each company in an industry; out-of-scope trees (mining, defence, energy...) are not followed."

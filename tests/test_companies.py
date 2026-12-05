@@ -94,5 +94,21 @@ class SharkTank(unittest.TestCase):
         self.assertEqual([[t for _, t in r] for r in g], [["Ep", "Brand"], ["Ep", "A"]])
 
 
+
+class Placement(unittest.TestCase):
+    def test_listed_names(self):
+        from pipeline.site.companies import name_industry
+        self.assertEqual(name_industry("Bikaji Foods International"), "food_beverage")
+        self.assertEqual(name_industry("HDFC Bank"), "banking")
+        self.assertEqual(name_industry("Tata Steel"), "")
+
+    def test_wikipedia_categories(self):
+        from pipeline.collectors.wiki_companies import SKIP, industry_of
+        self.assertEqual(industry_of(["Food and drink companies of India", "Breweries in India"]), "alcoholic_beverages")
+        self.assertEqual(industry_of(["Cosmetics companies of India"]), "beauty_personal_care")
+        self.assertEqual(industry_of(["Mining companies of India"]), "")
+        self.assertTrue(SKIP.search("Defence companies of India"))
+
+
 if __name__ == "__main__":
     unittest.main()

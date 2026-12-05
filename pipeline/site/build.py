@@ -233,7 +233,8 @@ class Data:
 
 NAV = [("index.html", "Overview"), ("explore.html", "Explore"), ("deals.html", "Deals"),
        ("industries.html", "Industries"), ("theories.html", "Theories"), ("companies.html", "Companies"),
-       ("insights.html", "Filing insights"), ("pipeline.html", "IPO pipeline"), ("method.html", "Method")]
+       ("insights.html", "Filing insights"), ("pipeline.html", "IPO pipeline"), ("method.html", "Method"),
+       ("about.html", "About")]
 
 
 def page(title: str, body: str, root: str = "", active: str = "", updated: str = "") -> str:
@@ -251,7 +252,7 @@ def page(title: str, body: str, root: str = "", active: str = "", updated: str =
 <main class="wrap">{body}</main>
 <footer class="wrap"><p>Every item links to its source: research papers (OpenAlex), news headlines (Google News), IPO filings
 (SEBI) and government data. Numbers from filings are checked against the page they came from. Updated {E(updated)} ·
-<a href="{root}method.html">How this works</a></p></footer>
+<a href="{root}method.html">How this works</a> · <a href="{root}about.html">About this tool</a></p></footer>
 <div id="tip" role="tooltip"></div><script src="{root}assets/site.js?v={V}"></script></body></html>"""
 
 
@@ -816,6 +817,8 @@ def build(db_path: Path = DB_PATH, out: Path = OUT) -> dict:
         write(f"industry/{iid}.html", industry_page(data, iid, data.industries.get(iid, {"name": "Other", "sector": "other"}),
                                                     by_ind.get(iid, []), updated))
     write("index.html", home(data, updated))
+    from .about import about_page
+    write("about.html", about_page(sys.modules[__name__], data, updated))
     write("industries.html", industries_page(data, by_ind, updated))
     write("insights.html", insights_page(data, updated))
     write("pipeline.html", pipeline_page(data, updated))

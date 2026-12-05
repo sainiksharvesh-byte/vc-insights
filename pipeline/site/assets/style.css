@@ -342,3 +342,37 @@ table.facts td { min-width: 0 !important; }
 ul.insights { margin: 0; padding-left: 20px; font-family: var(--serif); font-size: 17px; line-height: 1.6; }
 ul.insights li { margin: 4px 0; }
 td .up { color: #15803d; } td .down { color: #b91c1c; }
+
+/* company profile: quote strip and tabs */
+dl.kstrip { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0; margin: 18px 0 8px;
+  background: #fff; border: 1px solid var(--rule); }
+dl.kstrip > div { padding: 10px 14px; border-right: 1px solid var(--grid); border-bottom: 1px solid var(--grid); min-width: 0; }
+dl.kstrip dt { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); font-weight: 600; }
+dl.kstrip dd { margin: 2px 0 0; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; }
+dl.kstrip span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+nav.tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 2px; overflow-x: auto; margin: 18px 0 0;
+  background: var(--bg, #f7f6f2); border-bottom: 2px solid var(--rule); }
+nav.tabs a { padding: 10px 16px; font-size: 14px; font-weight: 600; color: var(--ink-2); text-decoration: none; white-space: nowrap;
+  border-bottom: 2px solid transparent; margin-bottom: -2px; }
+nav.tabs a:hover { color: var(--ink); }
+nav.tabs a.on { color: var(--accent, #1d4ed8); border-bottom-color: var(--accent, #1d4ed8); }
+.js .tabpanel { display: none; } .js .tabpanel.on { display: block; }
+
+/* screener filters */
+form.screen { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px 14px; padding: 14px;
+  background: #fff; border: 1px solid var(--rule); margin-bottom: 12px; }
+form.screen label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; color: var(--ink-3);
+  text-transform: uppercase; letter-spacing: .04em; }
+form.screen label.chk { flex-direction: row; align-items: center; text-transform: none; letter-spacing: 0; font-size: 13.5px; color: var(--ink-2); }
+form.screen input[type=number], form.screen select, form.screen input[type=search] { font: inherit; font-size: 14px; padding: 6px 8px;
+  border: 1px solid var(--rule); border-radius: 4px; text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--ink); }
+form.screen .pair { display: flex; gap: 6px; } form.screen .pair input { width: 50%; }
+.screen-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 0 0 10px; font-size: 13.5px; }
+.screen-bar .count { font-weight: 600; }
+.screen-bar button, .screen-bar details summary { font: inherit; font-size: 13px; padding: 5px 10px; border: 1px solid var(--rule);
+  background: #fff; border-radius: 4px; cursor: pointer; list-style: none; }
+.screen-bar details { position: relative; }
+.screen-bar details[open] .cols { position: absolute; z-index: 6; background: #fff; border: 1px solid var(--rule); padding: 10px 14px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; min-width: 340px; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.screen-bar .cols label { font-size: 13px; white-space: nowrap; }

@@ -110,3 +110,106 @@
   if (q) q.addEventListener("input", apply);
   apply();
 })();
+
+// Company profile tabs: one panel at a time, remembered in the address (#t-financials).
+(function () {
+  var tabs = document.querySelector("nav.tabs");
+  if (!tabs) return;
+  document.documentElement.classList.add("js");
+  function sel(id) {
+    tabs.querySelectorAll("a[data-tab]").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-tab") === id); });
+    document.querySelectorAll(".tabpanel").forEach(function (p) { p.classList.toggle("on", p.getAttribute("data-tab") === id); });
+  }
+  tabs.addEventListener("click", function (e) {
+    var a = e.target.closest("a[data-tab]");
+    if (!a) return;
+    e.preventDefault();
+    sel(a.getAttribute("data-tab"));
+    history.replaceState(null, "", "#t-" + a.getAttribute("data-tab"));
+  });
+  var h = location.hash.replace("#t-", "");
+  var first = tabs.querySelector("a[data-tab]");
+  sel(document.querySelector('.tabpanel[data-tab="' + h + '"]') ? h : first.getAttribute("data-tab"));
+})();
+
+// Screener: filters on row data attributes, a live count, a column picker and CSV download.
+(function () {
+  document.querySelectorAll("form.screen[data-for]").forEach(function (form) {
+    var id = form.getAttribute("data-for"), body = document.getElementById(id);
+    if (!body) return;
+    var table = body.closest("table"), rows = Array.prototype.slice.call(body.rows);
+    var count = document.querySelector('[data-count-for="' + id + '"]');
+    var timer = null;
+    function tests() {
+      var out = [];
+      form.querySelectorAll("[data-f]").forEach(function (inp) {
+        var f = inp.getAttribute("data-f"), op = inp.getAttribute("data-op") || "eq";
+        var v = inp.type === "checkbox" ? (inp.checked ? "1" : "") : inp.value.trim();
+        if (!v) return;
+        var lv = v.toLowerCase(), nv = parseFloat(v);
+        out.push(function (tr) {
+          var x = tr.getAttribute("data-" + f) || "";
+          if (op === "text") return tr.textContent.toLowerCase().indexOf(lv) !== -1;
+          if (op === "min") return x !== "" && parseFloat(x) >= nv;
+          if (op === "max") return x !== "" && parseFloat(x) <= nv;
+          if (op === "flag") return x !== "" && x !== "0";
+          if (op === "sign") return x !== "" && (v === "pos" ? parseFloat(x) >= 0 : parseFloat(x) < 0);
+          return x === v;
+        });
+      });
+      return out;
+    }
+    function apply() {
+      var t = tests(), n = 0;
+      rows.forEach(function (tr) {
+        var ok = t.every(function (fn) { return fn(tr); });
+        tr.style.display = ok ? "" : "none";
+        if (ok) n++;
+      });
+      if (count) count.textContent = n.toLocaleString() + " of " + rows.length.toLocaleString() + " companies";
+    }
+    form.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(apply, 120); });
+    form.addEventListener("change", apply);
+    form.addEventListener("submit", function (e) { e.preventDefault(); });
+    form.addEventListener("reset", function () { setTimeout(apply, 0); });
+    apply();
+
+    // column picker
+    var cols = document.querySelector('[data-cols-for="' + id + '"]');
+    var heads = table.tHead.rows[0].cells, style = document.createElement("style");
+    document.head.appendChild(style);
+    var hidden = {};
+    function paint() {
+      style.textContent = Object.keys(hidden).filter(function (k) { return hidden[k]; }).map(function (k) {
+        return "#" + table.id + " tr > :nth-child(" + k + "){display:none}";
+      }).join("\n");
+    }
+    if (!table.id) table.id = "tbl-" + id;
+    if (cols) {
+      Array.prototype.forEach.call(heads, function (th, i) {
+        if (i === 0) return;
+        var l = document.createElement("label"), c = document.createElement("input");
+        c.type = "checkbox"; c.checked = true;
+        c.addEventListener("change", function () { hidden[i + 1] = !c.checked; paint(); });
+        l.appendChild(c); l.appendChild(document.createTextNode(" " + th.textContent.replace(/[↕↓↑]/g, "").trim()));
+        cols.appendChild(l);
+      });
+    }
+
+    // CSV of the rows on screen
+    var btn = document.querySelector('[data-csv-for="' + id + '"]');
+    if (btn) btn.addEventListener("click", function () {
+      function cell(td) {
+        var first = td.firstElementChild && td.firstElementChild.tagName === "A" ? td.firstElementChild : null;
+        var txt = (first ? first.textContent : (td.childNodes[0] ? td.childNodes[0].textContent : td.textContent)) || "";
+        return '"' + txt.trim().replace(/"/g, '""') + '"';
+      }
+      var out = [Array.prototype.map.call(heads, function (th) { return '"' + th.textContent.replace(/[↕↓↑]/g, "").trim() + '"'; }).join(",")];
+      rows.forEach(function (tr) { if (tr.style.display !== "none") out.push(Array.prototype.map.call(tr.cells, cell).join(",")); });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([out.join("\n")], { type: "text/csv" }));
+      a.download = "companies.csv";
+      a.click();
+    });
+  });
+})();

@@ -25,6 +25,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: NSE listed companies (main board and SME)
+        continue-on-error: true
+        run: python -m pipeline.run collect nse
+      - name: Company articles under Indian company categories (Wikipedia)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python -m pipeline.run collect wiki-companies
       - name: Shark Tank India pitches (Wikipedia)
         continue-on-error: true
         run: python -m pipeline.run collect sharktank

@@ -56,6 +56,17 @@ DISCOVER = [   # Wikidata search queries: Indian businesses
     "haswbstatement:P17=Q668 haswbstatement:P31=Q507619",
     "haswbstatement:P17=Q668 haswbstatement:P31=Q270791",
     "haswbstatement:P17=Q668 haswbstatement:P31=Q15911314",
+    "haswbstatement:P17=Q668 haswbstatement:P159",
+    "haswbstatement:P17=Q668 haswbstatement:P112",
+    "haswbstatement:P17=Q668 haswbstatement:P1128",
+    "haswbstatement:P17=Q668 haswbstatement:P2139",
+    "haswbstatement:P17=Q668 haswbstatement:P749",
+    "haswbstatement:P17=Q668 haswbstatement:P169",
+    "haswbstatement:P17=Q668 haswbstatement:P946",
+    "haswbstatement:P495=Q668 haswbstatement:P31=Q431289",
+    "haswbstatement:P17=Q668 haswbstatement:P31=Q18388277",
+    "haswbstatement:P17=Q668 haswbstatement:P31=Q1331793",
+    "haswbstatement:P17=Q668 haswbstatement:P31=Q46970",
 ]
 BUSINESS_PROPS = {"P452", "P414", "P1056", "P159", "P112", "P1128", "P2139", "P749", "P127", "P355", "P169", "P946", "P1278"}
 BUSINESS_TYPES = {"Q4830453", "Q891723", "Q6881511", "Q783794", "Q431289", "Q1589009", "Q22687", "Q650241", "Q778575",
@@ -199,13 +210,18 @@ def to_record(e: dict) -> dict:
     return r
 
 
-def fetch(s, ids: list[str]) -> list[dict]:
+def fetch(s, ids: list[str], trusted: frozenset = frozenset()) -> list[dict]:
+    """Records for business items; `trusted` ids (filed under a company category on Wikipedia) need only
+    not be a person, place or the like."""
     out = []
     for i in range(0, len(ids), 50):
         d = _get(s, action="wbgetentities", ids="|".join(ids[i:i + 50]), props="labels|descriptions|aliases|claims|sitelinks",
                  languages="en", sitefilter="enwiki")
         for e in d.get("entities", {}).values():
-            if "missing" not in e and is_business(e):
+            if "missing" in e:
+                continue
+            types = set(_qids(e.get("claims", {}), "P31"))
+            if is_business(e) or (e["id"] in trusted and not types & NOT_BUSINESS):
                 out.append(to_record(e))
     return out
 
@@ -240,9 +256,12 @@ def lookup_names(s, names: list[str], known: dict[str, dict], deadline: float = 
     have = filestore.read_json(_dir() / "lookup.json", {}) or {}
     cutoff = (datetime.now(timezone.utc) - timedelta(days=REFRESH_DAYS)).isoformat()
     by_norm = {}
+    for q, r in known.items():                  # names first; short aliases (AIR, ACC) collide with other names
+        by_norm.setdefault(norm(r["name"]), q)
     for q, r in known.items():
-        for n in [r["name"], *r.get("aliases", [])]:
-            by_norm.setdefault(norm(n), q)
+        for n in r.get("aliases", []):
+            if len(norm(n)) > 4:
+                by_norm.setdefault(norm(n), q)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     done = 0
     for name in names:
@@ -261,7 +280,8 @@ def lookup_names(s, names: list[str], known: dict[str, dict], deadline: float = 
             d = _get(s, action="wbgetentities", ids="|".join(qids), props="labels|aliases|claims", languages="en")
             for q in qids:                       # keep search order (relevance)
                 e = d["entities"].get(q, {})
-                names_e = [(e.get("labels", {}).get("en") or {}).get("value", "")] + [a["value"] for a in e.get("aliases", {}).get("en", [])]
+                names_e = [(e.get("labels", {}).get("en") or {}).get("value", "")] + [
+                    a["value"] for a in e.get("aliases", {}).get("en", []) if len(norm(a["value"])) > 4]
                 if k in {norm(n) for n in names_e} and is_business(e):
                     found = q
                     break
@@ -273,13 +293,13 @@ def lookup_names(s, names: list[str], known: dict[str, dict], deadline: float = 
     return {k: v["id"] for k, v in have.items()}
 
 
-def fetch_save(s, ids: list[str], deadline: float) -> int:
+def fetch_save(s, ids: list[str], deadline: float, trusted: frozenset = frozenset()) -> int:
     """Fetch, label and save in chunks of 500 so a stopped run keeps what it got."""
     n = 0
     for i in range(0, len(ids), 500):
         if time.monotonic() > deadline:
             break
-        recs = fetch(s, ids[i:i + 500])
+        recs = fetch(s, ids[i:i + 500], trusted)
         refs = {q for r in recs for k in ITEM_PROPS for q in r[k]}
         names = labels(s, refs)
         for r in recs:
@@ -298,8 +318,10 @@ def run(conn=None, client=None, args=None) -> list[dict]:
     due = lambda ids: sorted(q for q in ids if known.get(q, {}).get("fetched_at", "") < cutoff)
     found, news_names, n = {}, [], 0
     try:
-        ids = discover(s)
-        n += fetch_save(s, due(ids), deadline)
+        from .wiki_companies import load as load_wiki
+        wiki = frozenset(load_wiki())
+        ids = discover(s) | wiki
+        n += fetch_save(s, due(ids), deadline, wiki)
         known = load_all()
         news_names = sorted({n_["name"] for r in filestore.load_names().values() for n_ in r["names"]
                              if n_.get("kind", "company") in ("company", "brand")} | shelf_brands())
