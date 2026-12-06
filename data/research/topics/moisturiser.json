@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-06T09:21:56+00:00",
+ "found": 44,
+ "full_at": "2026-12-06T09:21:56+00:00",
+ "id": "moisturiser",
+ "papers": [
+  "W7105923567"
+ ],
+ "query": "(moisturiser OR moisturizer OR \"face cream\" OR \"cold cream\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7105923567": 0.3262
+ },
+ "years": {
+  "2013": 4,
+  "2014": 1,
+  "2015": 2,
+  "2016": 1,
+  "2018": 1,
+  "2019": 3,
+  "2021": 1,
+  "2022": 1,
+  "2023": 2,
+  "2024": 3,
+  "2025": 10,
+  "2026": 15
+ }
+}

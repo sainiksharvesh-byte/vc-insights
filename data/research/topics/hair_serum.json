@@ -1,0 +1,18 @@
+{
+ "fetched_at": "2026-12-06T09:21:19+00:00",
+ "found": 9,
+ "full_at": "2026-12-06T09:21:19+00:00",
+ "id": "hair_serum",
+ "papers": [],
+ "query": "(\"hair serum\" OR \"hair gel\" OR \"hair wax\" OR \"hair styling\" OR \"hair spray\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2007": 1,
+  "2008": 2,
+  "2011": 1,
+  "2023": 1,
+  "2024": 2,
+  "2025": 1,
+  "2026": 1
+ }
+}

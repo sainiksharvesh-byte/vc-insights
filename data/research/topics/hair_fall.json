@@ -1,0 +1,45 @@
+{
+ "fetched_at": "2026-12-06T09:21:27+00:00",
+ "found": 64,
+ "full_at": "2026-12-06T09:21:27+00:00",
+ "id": "hair_fall",
+ "papers": [
+  "W7116983240",
+  "W7215929628",
+  "W3116462102",
+  "W4417062089",
+  "W4296007267",
+  "W4294308719",
+  "W4319919005",
+  "W2799913371"
+ ],
+ "query": "(\"hair fall\" OR \"hair loss\" OR \"hair growth\" OR hairfall OR minoxidil OR \"hair regrowth\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2799913371": 0.2059,
+  "W3116462102": 0.5852,
+  "W4294308719": 0.3132,
+  "W4296007267": 0.3267,
+  "W4319919005": 0.2115,
+  "W4417062089": 0.5314,
+  "W7116983240": 1.237,
+  "W7215929628": 0.7452
+ },
+ "years": {
+  "2011": 1,
+  "2012": 1,
+  "2013": 1,
+  "2014": 2,
+  "2015": 1,
+  "2016": 2,
+  "2017": 2,
+  "2018": 4,
+  "2019": 3,
+  "2020": 5,
+  "2021": 5,
+  "2022": 6,
+  "2023": 4,
+  "2024": 9,
+  "2025": 9,
+  "2026": 9
+ }
+}

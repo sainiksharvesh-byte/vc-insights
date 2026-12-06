@@ -1,0 +1,19 @@
+{
+ "fetched_at": "2026-12-06T09:23:39+00:00",
+ "found": 9,
+ "full_at": "2026-12-06T09:23:39+00:00",
+ "id": "k_beauty",
+ "papers": [
+  "W7237058817"
+ ],
+ "query": "(\"K-beauty\" OR \"Korean skincare\" OR \"Korean beauty\" OR \"J-beauty\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7237058817": 0.3699
+ },
+ "years": {
+  "2020": 1,
+  "2023": 1,
+  "2025": 2,
+  "2026": 5
+ }
+}

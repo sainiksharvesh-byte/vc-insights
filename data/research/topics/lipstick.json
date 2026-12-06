@@ -1,0 +1,29 @@
+{
+ "fetched_at": "2026-12-06T09:23:51+00:00",
+ "found": 29,
+ "full_at": "2026-12-06T09:23:51+00:00",
+ "id": "lipstick",
+ "papers": [
+  "W2184538488"
+ ],
+ "query": "(lipstick OR \"lip gloss\" OR \"lip colour\" OR \"lip color\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2184538488": 1.4355
+ },
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2009": 1,
+  "2010": 1,
+  "2011": 2,
+  "2015": 1,
+  "2016": 1,
+  "2019": 3,
+  "2020": 1,
+  "2021": 3,
+  "2022": 4,
+  "2023": 2,
+  "2025": 5,
+  "2026": 3
+ }
+}

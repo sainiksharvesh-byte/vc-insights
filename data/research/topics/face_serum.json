@@ -1,0 +1,31 @@
+{
+ "fetched_at": "2026-12-06T09:22:12+00:00",
+ "found": 29,
+ "full_at": "2026-12-06T09:22:12+00:00",
+ "id": "face_serum",
+ "papers": [
+  "W7105923567"
+ ],
+ "query": "(\"face serum\" OR \"vitamin C serum\" OR niacinamide OR retinol OR \"hyaluronic acid\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7105923567": 0.4968
+ },
+ "years": {
+  "2007": 1,
+  "2008": 1,
+  "2009": 1,
+  "2012": 3,
+  "2013": 1,
+  "2014": 1,
+  "2015": 2,
+  "2016": 1,
+  "2018": 1,
+  "2019": 2,
+  "2021": 1,
+  "2022": 2,
+  "2023": 2,
+  "2024": 2,
+  "2025": 4,
+  "2026": 4
+ }
+}

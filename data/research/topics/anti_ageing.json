@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-06T09:22:57+00:00",
+ "found": 42,
+ "full_at": "2026-12-06T09:22:57+00:00",
+ "id": "anti_ageing",
+ "papers": [],
+ "query": "(\"anti-ageing\" OR \"anti-aging\" OR \"anti-wrinkle\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2010": 1,
+  "2012": 2,
+  "2014": 1,
+  "2015": 1,
+  "2017": 5,
+  "2018": 2,
+  "2019": 5,
+  "2021": 2,
+  "2022": 1,
+  "2023": 3,
+  "2024": 7,
+  "2025": 4,
+  "2026": 6
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "fetched_at": "2026-12-06T09:23:28+00:00",
+ "found": 4,
+ "full_at": "2026-12-06T09:23:28+00:00",
+ "id": "eye_cream",
+ "papers": [
+  "W2112135733"
+ ],
+ "query": "(\"under-eye cream\" OR \"under eye cream\" OR \"eye cream\" OR \"dark circles\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2112135733": 1.2043
+ },
+ "years": {
+  "2012": 1,
+  "2022": 1,
+  "2024": 1,
+  "2026": 1
+ }
+}

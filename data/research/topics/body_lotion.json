@@ -1,0 +1,17 @@
+{
+ "fetched_at": "2026-12-06T09:22:39+00:00",
+ "found": 8,
+ "full_at": "2026-12-06T09:22:39+00:00",
+ "id": "body_lotion",
+ "papers": [],
+ "query": "(\"body lotion\" OR \"body butter\" OR \"body cream\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2009": 1,
+  "2015": 1,
+  "2019": 1,
+  "2022": 1,
+  "2024": 1,
+  "2025": 3
+ }
+}

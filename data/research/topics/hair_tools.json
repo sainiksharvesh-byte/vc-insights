@@ -1,0 +1,16 @@
+{
+ "fetched_at": "2026-12-06T09:21:49+00:00",
+ "found": 6,
+ "full_at": "2026-12-06T09:21:49+00:00",
+ "id": "hair_tools",
+ "papers": [],
+ "query": "(\"hair dryer\" OR \"hair straightener\" OR \"hair curler\" OR \"hair styler\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2008": 2,
+  "2011": 1,
+  "2023": 1,
+  "2024": 1,
+  "2026": 1
+ }
+}

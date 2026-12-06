@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-06T09:23:06+00:00",
+ "found": 741,
+ "full_at": "2026-12-06T09:23:06+00:00",
+ "id": "toner",
+ "papers": [],
+ "query": "(\"face toner\" OR toner OR \"face mist\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2005": 6,
+  "2006": 19,
+  "2007": 22,
+  "2008": 17,
+  "2009": 16,
+  "2010": 12,
+  "2011": 26,
+  "2012": 24,
+  "2013": 32,
+  "2014": 27,
+  "2015": 27,
+  "2016": 33,
+  "2017": 29,
+  "2018": 42,
+  "2019": 36,
+  "2020": 29,
+  "2021": 44,
+  "2022": 55,
+  "2023": 57,
+  "2024": 45,
+  "2025": 63,
+  "2026": 80
+ }
+}

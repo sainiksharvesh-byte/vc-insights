@@ -1,0 +1,30 @@
+{
+ "fetched_at": "2026-12-06T09:24:13+00:00",
+ "found": 37,
+ "full_at": "2026-12-06T09:24:13+00:00",
+ "id": "eye_makeup",
+ "papers": [
+  "W4286502338"
+ ],
+ "query": "(kajal OR eyeliner OR mascara OR kohl OR \"eye makeup\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4286502338": 1.6
+ },
+ "years": {
+  "2007": 2,
+  "2012": 2,
+  "2013": 1,
+  "2014": 1,
+  "2015": 2,
+  "2016": 4,
+  "2017": 3,
+  "2018": 1,
+  "2019": 2,
+  "2021": 3,
+  "2022": 6,
+  "2023": 1,
+  "2024": 3,
+  "2025": 3,
+  "2026": 3
+ }
+}
