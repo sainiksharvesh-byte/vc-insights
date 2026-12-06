@@ -1,0 +1,35 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:25:55+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Smirnoff"
+   ],
+   "code": "8901655216148",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Triple Distilled Vodka Added Orange Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Beefeater"
+   ],
+   "code": "5000329002179",
+   "db": "food",
+   "labels": [
+    "not-advised-for-specific-people",
+    "green-dot",
+    "not-advised-for-pregnant-women"
+   ],
+   "name": "London dry gin",
+   "owner": "",
+   "quantity": "500 ml"
+  }
+ ]
+}

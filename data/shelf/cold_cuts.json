@@ -1,0 +1,33 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:11:26+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006601",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "8906002006601",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Venky's"
+   ],
+   "code": "8904043603049",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Chicken Sausages",
+   "owner": "",
+   "quantity": "500g"
+  }
+ ]
+}

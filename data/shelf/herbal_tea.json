@@ -1,0 +1,399 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:09:04+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Dmart"
+   ],
+   "code": "8903363002693",
+   "db": "food",
+   "labels": [],
+   "name": "Funnel seeds roasted",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Samadhan"
+   ],
+   "code": "8908010404080",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Samadhan Dhanasaunf",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ITC",
+    "WIMCO"
+   ],
+   "code": "8906016579993",
+   "db": "food",
+   "labels": [],
+   "name": "Homelites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Blue Tea"
+   ],
+   "code": "8906153090467",
+   "db": "food",
+   "labels": [],
+   "name": "Blue Tea Chamomile Flower Herbal Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222654",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "coriander whole",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Popular"
+   ],
+   "code": "8906108302478",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Popular Coriander (Dhaniya Seeds)",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "TE-A-ME"
+   ],
+   "code": "8901035054513",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Assam Tea",
+   "owner": "",
+   "quantity": "100 tea bags"
+  },
+  {
+   "brands": [
+    "The Green Ritual"
+   ],
+   "code": "8909900155129",
+   "db": "food",
+   "labels": [
+    "FSSAI"
+   ],
+   "name": "Golden Start",
+   "owner": "",
+   "quantity": "10 pieces"
+  },
+  {
+   "brands": [
+    "The Green Ritual"
+   ],
+   "code": "8909900155112",
+   "db": "food",
+   "labels": [],
+   "name": "Heaven's Velvet",
+   "owner": "",
+   "quantity": "10 pieces"
+  },
+  {
+   "brands": [
+    "The Green Ritual"
+   ],
+   "code": "8909900155136",
+   "db": "food",
+   "labels": [
+    "FSSAI"
+   ],
+   "name": "Rooted Mints",
+   "owner": "",
+   "quantity": "10 tea bags"
+  },
+  {
+   "brands": [
+    "The Green Ritual"
+   ],
+   "code": "8909900155143",
+   "db": "food",
+   "labels": [
+    "FSSAI"
+   ],
+   "name": "Nectar of Night",
+   "owner": "",
+   "quantity": "10 tea bags"
+  },
+  {
+   "brands": [
+    "FlipkartGrocery"
+   ],
+   "code": "8904293709706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fennel (Saunf)",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222692",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Big Fennel",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "wayback"
+   ],
+   "code": "8906098831286",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-added-sugar"
+   ],
+   "name": "wayback moong cheese n herbs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293709874",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Flipkart Grocery Coriander",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Bikaji"
+   ],
+   "code": "8906005506924",
+   "db": "food",
+   "labels": [],
+   "name": "bikaji sub-kuch namkeen",
+   "owner": "",
+   "quantity": "1, 48g"
+  },
+  {
+   "brands": [
+    "Duncans"
+   ],
+   "code": "08774440",
+   "db": "food",
+   "labels": [],
+   "name": "Darjeeling Tea",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030553134",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton Green tea",
+   "owner": "",
+   "quantity": "13g"
+  },
+  {
+   "brands": [
+    "Golden Victoria"
+   ],
+   "code": "8901035056876",
+   "db": "food",
+   "labels": [],
+   "name": "Thé",
+   "owner": "",
+   "quantity": "37g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293728813",
+   "db": "food",
+   "labels": [],
+   "name": "Saunf",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "More",
+    "More Choice"
+   ],
+   "code": "8903023188675",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saunf Gujrati",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "More",
+    "More Choice"
+   ],
+   "code": "8903023004449",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fennel (Saunf) Lucknow",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8908003623122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV Souff",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Navdurga"
+   ],
+   "code": "8908008551017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Navdurga Flavoured Fennel",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "URBAN PLATTER"
+   ],
+   "code": "0701098279094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheddar Cheeze Style Seasoning",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Chukde"
+   ],
+   "code": "8904137451389",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Small Fennel / saunf barik",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Popular Essentials"
+   ],
+   "code": "8906108302256",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "saunf - Fennel Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DMart",
+    "Premia"
+   ],
+   "code": "8903363004956",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "star anise",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "BLUE TEA"
+   ],
+   "code": "8906153090573",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chamomile Flower Tea",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "BLUE TEA"
+   ],
+   "code": "8906153094656",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hibiscus Flower Tea",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

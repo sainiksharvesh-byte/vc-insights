@@ -1,0 +1,69 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:17:16+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Minimalist"
+   ],
+   "code": "8906128100818",
+   "db": "beauty",
+   "labels": [],
+   "name": "Body wash",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "rosette"
+   ],
+   "code": "4901696506899",
+   "db": "beauty",
+   "labels": [],
+   "name": "rosette gommage",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Medicube"
+   ],
+   "code": "8800256108374",
+   "db": "beauty",
+   "labels": [],
+   "name": "Zero pore pad",
+   "owner": "",
+   "quantity": "70 pcs (155 g)"
+  },
+  {
+   "brands": [
+    "FCL (FIXDERMA COSMETIC LABORATORY"
+   ],
+   "code": "8906058337612",
+   "db": "beauty",
+   "labels": [],
+   "name": "AHA Resurfacing lotion 20",
+   "owner": "",
+   "quantity": "100 ml 3.38oz"
+  },
+  {
+   "brands": [
+    "mCaffeine"
+   ],
+   "code": "8906129572317",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals",
+    "without-mineral-oil",
+    "without-paraben",
+    "without-silicon",
+    "without-sls-sles"
+   ],
+   "name": "Naked & Raw Coffee Body Scrub",
+   "owner": "",
+   "quantity": "15 g"
+  }
+ ]
+}

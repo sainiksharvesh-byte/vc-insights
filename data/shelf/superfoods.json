@@ -1,0 +1,374 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:12:19+00:00",
+ "packs": [
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112662438",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Quinoa",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725000899",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Multi -Millet Mix",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901011241",
+   "db": "food",
+   "labels": [],
+   "name": "Quinoa",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120100137",
+   "db": "food",
+   "labels": [
+    "100-natural",
+    "FSSAI Lic. No. - 11421850000414"
+   ],
+   "name": "Chia seeds",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019779659",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chia Seeds",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363014351",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DMart Healthy Choice Chia Seeds",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "True Elements"
+   ],
+   "code": "8906112661332",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chia Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363008879",
+   "db": "food",
+   "labels": [],
+   "name": "Chia Seeds",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043906584",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chia seeds",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023010075",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Raw Chia Seeds",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019772018",
+   "db": "food",
+   "labels": [],
+   "name": "Chia Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081122421",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "source-of-proteins",
+    "high-proteins",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres"
+   ],
+   "name": "Happilo chia seeds",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "proV"
+   ],
+   "code": "8908011491386",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chia Seed",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tulsi"
+   ],
+   "code": "8906016016153",
+   "db": "food",
+   "labels": [],
+   "name": "CHIA SEEDS",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8906095124732",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Chia seeds",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Hobby"
+   ],
+   "code": "8939122323204",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chia Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "True Elements",
+    "True elemene"
+   ],
+   "code": "8906112662667",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chia Seeds (Raw)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Delight nuts"
+   ],
+   "code": "8908005072690",
+   "db": "food",
+   "labels": [
+    "haccp"
+   ],
+   "name": "Chia Seeds",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "The Spice Club"
+   ],
+   "code": "2000000133524",
+   "db": "food",
+   "labels": [],
+   "name": "Chia Seeds",
+   "owner": "",
+   "quantity": "1005 / 3.5 oz"
+  },
+  {
+   "brands": [
+    "Nourish you"
+   ],
+   "code": "8908005459095",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "fair-trade",
+    "green-dot-india"
+   ],
+   "name": "Black chia seeds",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Bolas"
+   ],
+   "code": "8906142774408",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Chia Seeds",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "4903999487028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "CHIA SEEDS",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156487028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chia Seeds",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "eatanytime"
+   ],
+   "code": "8906083023313",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mindful essentials Chia Seeds",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132963580",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "chia seed",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Khari foods"
+   ],
+   "code": "8906126394592",
+   "db": "food",
+   "labels": [],
+   "name": "Premium chia seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmse"
+   ],
+   "code": "8906056240563",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chia seeds",
+   "owner": "",
+   "quantity": "100g"
+  }
+ ]
+}

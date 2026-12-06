@@ -1,0 +1,75 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:31:58+00:00",
+ "packs": [
+  {
+   "brands": [
+    "hk vitals"
+   ],
+   "code": "8906116956885",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "hk vitals Collagen",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939116155064",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Marine Collagen Orange",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Wellbeing Nutrition"
+   ],
+   "code": "8908012692522",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Glow Collagen",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081920201",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Hydrolyzed Collagen",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MyFitFuel"
+   ],
+   "code": "8904491200777",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Collagen+",
+   "owner": "",
+   "quantity": "250 g"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:21:17+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004402056",
+   "db": "food",
+   "labels": [],
+   "name": "All in one",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Nutrela"
+   ],
+   "code": "8906032018926",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soya Chunks",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Pushp"
+   ],
+   "code": "8906040412853",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pushp Soya Chunks",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007283144",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune Soya Chunks-225g",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088072236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Soya Chunks",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901232363",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life soya chunks 200gm",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nutrela"
+   ],
+   "code": "8906032010982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutrela Soya Chunks",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Nutriking"
+   ],
+   "code": "8908005035008",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soya Chunks",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088072267",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soya Chunks",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Godrej Tyson"
+   ],
+   "code": "8902756331891",
+   "db": "food",
+   "labels": [],
+   "name": "Yummiez Veg. Cheese Fingers",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "McCain"
+   ],
+   "code": "8906000610909",
+   "db": "food",
+   "labels": [],
+   "name": "Potato Cheese Shotz",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Gooddot"
+   ],
+   "code": "0850015415975",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unmutton Dhaba Curry KIT",
+   "owner": "",
+   "quantity": "Net Quantity: 520g and Drained"
+  },
+  {
+   "brands": [
+    "VegPro"
+   ],
+   "code": "8908013398010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "VegPro Soya Chunks",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Nilon's"
+   ],
+   "code": "8901560600223",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soya chunks",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132926783",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life soya mini chunks",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Blue Tribe"
+   ],
+   "code": "8908016809377",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soya Chaap Tandoori",
+   "owner": "",
+   "quantity": "250g"
+  }
+ ]
+}

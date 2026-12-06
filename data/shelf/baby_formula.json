@@ -1,0 +1,155 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:11:34+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Aptamil"
+   ],
+   "code": "8906048501238",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "green-dot-india"
+   ],
+   "name": "Aptamil Gold Stage 3 Follow-up Formula Powder (From 12 Months Onwards)",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "8904145912629",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Similac",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042957968",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MTR DOSA",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058905526",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nestle NAN Excellapro",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "8904145912650",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Similac Advance",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058901689",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lactogen 1",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "0941038897487",
+   "db": "food",
+   "labels": [],
+   "name": "nan pro formula milk nestle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "8886451008619",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Similac Plus",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Gangwal"
+   ],
+   "code": "8906021510035",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gangwal Dosa / Uttapam Instant Mix/Premix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058901627",
+   "db": "food",
+   "labels": [],
+   "name": "Lactogen pro 3",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Danone"
+   ],
+   "code": "8906048502174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aptamil Gold",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

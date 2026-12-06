@@ -1,0 +1,30 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:33:11+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Godrej"
+   ],
+   "code": "8901023029561",
+   "db": "products",
+   "labels": [
+    "India"
+   ],
+   "name": "Car Fragrance - musk after smoke",
+   "owner": "",
+   "quantity": "7.5 g"
+  },
+  {
+   "brands": [
+    "Meadows"
+   ],
+   "code": "7903395006868",
+   "db": "products",
+   "labels": [],
+   "name": "Meadows Lavender Blossom",
+   "owner": "",
+   "quantity": "240ml/137g"
+  }
+ ]
+}

@@ -1,0 +1,3543 @@
+{
+ "failed": [
+  "food:dietary-supplements"
+ ],
+ "fetched_at": "2026-12-06T21:28:51+00:00",
+ "packs": [
+  {
+   "brands": [
+    "MAX PROTEIN"
+   ],
+   "code": "8906009532356",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "CHOCOLAMOND SNACK BAR",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207006241",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Chyawanprash",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207040337",
+   "db": "food",
+   "labels": [
+    "Clinically tested"
+   ],
+   "name": "Chyawanprash Awaleha",
+   "owner": "",
+   "quantity": "950 g"
+  },
+  {
+   "brands": [
+    "Max Protein"
+   ],
+   "code": "8906009531533",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Classic Bar",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602392",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Daily 10g Protein Bar",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207036989",
+   "db": "food",
+   "labels": [],
+   "name": "Chyawanprash",
+   "owner": "",
+   "quantity": "550 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144649",
+   "db": "food",
+   "labels": [],
+   "name": "Muesli+ (Fruits + Nuts & Seeds)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "GOMAN AS"
+   ],
+   "code": "00001233",
+   "db": "food",
+   "labels": [],
+   "name": "Coop Croissant Naturell 60g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "00001569",
+   "db": "food",
+   "labels": [],
+   "name": "Personalized Protein Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ritebite"
+   ],
+   "code": "8906009532363",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "MAX protein bar",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144359",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Breakfast protein bar",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207900631",
+   "db": "food",
+   "labels": [
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "no-artificial-flavourings-or-sweeteners"
+   ],
+   "name": "Chyawanprash",
+   "owner": "",
+   "quantity": "575g"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335601890",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga bar High Protein Muesli+",
+   "owner": "",
+   "quantity": "850g"
+  },
+  {
+   "brands": [
+    "Nutritius"
+   ],
+   "code": "8908006989508",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Peanut butter chikki",
+   "owner": "",
+   "quantity": "26 gm"
+  },
+  {
+   "brands": [
+    "british biologicals"
+   ],
+   "code": "8906011145049",
+   "db": "food",
+   "labels": [],
+   "name": "B protein",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602385",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Yoga Bar Protein Bar",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651951",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pintola High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144076",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Multigrain Energy Bar",
+   "owner": "",
+   "quantity": "38 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602408",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Coffe Rush 10g Protein Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Prohance"
+   ],
+   "code": "8901127034270",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "vegetarian",
+    "no-gluten",
+    "no-lactose",
+    "no-trans-fat",
+    "green-dot-india",
+    "no-sugar"
+   ],
+   "name": "Prohance - HP Vanilla Flavour",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Wellcore"
+   ],
+   "code": "8904463100111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Creatine Monohydrate",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Plix"
+   ],
+   "code": "8908013950362",
+   "db": "food",
+   "labels": [],
+   "name": "Plix ACV",
+   "owner": "",
+   "quantity": "63g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144366",
+   "db": "food",
+   "labels": [
+    "whole-grain"
+   ],
+   "name": "Breakfast Protein Bar Apricot Fig",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Danone",
+    "Protinex"
+   ],
+   "code": "8906048500668",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protinex Rich Chocolate Flavour 400g Jar",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Optimum Nutrition"
+   ],
+   "code": "0748927066623",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "Micronized Creatine Powder",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Muscle blaze"
+   ],
+   "code": "8906116953310",
+   "db": "food",
+   "labels": [],
+   "name": "MB biozyme whey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335601937",
+   "db": "food",
+   "labels": [],
+   "name": "Yoga bar 20g protein oats+",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248704014",
+   "db": "food",
+   "labels": [],
+   "name": "Zandu Pancharishta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Superyou"
+   ],
+   "code": "8908024977020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "no-artificial-colors",
+    "no-artificial-preservatives",
+    "no-palm-oil",
+    "green-dot-india",
+    "no-added-sugar",
+    "no-artificial-colours-and-preservatives"
+   ],
+   "name": "Superyou Protein Wafer",
+   "owner": "",
+   "quantity": "10 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207001888",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honitus",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GNC"
+   ],
+   "code": "0048107238940",
+   "db": "food",
+   "labels": [],
+   "name": "Creatine monohydrate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nucgnex"
+   ],
+   "code": "8908023008022",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Celnutra 2.0",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "HIMALAYA"
+   ],
+   "code": "8901138110666",
+   "db": "food",
+   "labels": [],
+   "name": "Liv.52",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Wellcore"
+   ],
+   "code": "8904463100241",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wellcore Creatine Monohydrate",
+   "owner": "",
+   "quantity": "122g"
+  },
+  {
+   "brands": [
+    "Protinex"
+   ],
+   "code": "8906048501450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins"
+   ],
+   "name": "Protinex creamy vanilla",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "wellcore"
+   ],
+   "code": "8939111430166",
+   "db": "food",
+   "labels": [],
+   "name": "Creatine Monohydrate",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221697860",
+   "db": "food",
+   "labels": [],
+   "name": "As It Is Whey Protein",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "00001232",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Formula 2",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "HK Vitals"
+   ],
+   "code": "8906067021427",
+   "db": "food",
+   "labels": [],
+   "name": "Mulivitamin",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmley"
+   ],
+   "code": "8906120106337",
+   "db": "food",
+   "labels": [],
+   "name": "Seed Mix",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Blackbelt Protein"
+   ],
+   "code": "00001248",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate + Vanila Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Optimum nutrition"
+   ],
+   "code": "0748927065725",
+   "db": "food",
+   "labels": [],
+   "name": "Optimum nutrition whey protein",
+   "owner": "",
+   "quantity": "907g"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906116958995",
+   "db": "food",
+   "labels": [],
+   "name": "Whey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TR"
+   ],
+   "code": "8901220448684",
+   "db": "food",
+   "labels": [],
+   "name": "Churna Mild Laxative Triphala NAGPUR",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335603894",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Protein shake cold coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hindustan Unilever Limited"
+   ],
+   "code": "8901030817281",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BOOST",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Rite bite"
+   ],
+   "code": "8906009532158",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Max Protein Ultimate",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "FuelOne"
+   ],
+   "code": "8906165781995",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "FuelOne Whey Max",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "British Biologicals"
+   ],
+   "code": "8906011145315",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "British Biologicals D-Protin",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891661",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-lactose",
+    "green-dot-india"
+   ],
+   "name": "Whey Protein Concentrate Unflavoured",
+   "owner": "",
+   "quantity": "1KG"
+  },
+  {
+   "brands": [
+    "MAX PROTEIN ACTIVE"
+   ],
+   "code": "8906009531335",
+   "db": "food",
+   "labels": [],
+   "name": "Max Protein Active Choco Fudge Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059636639",
+   "db": "food",
+   "labels": [],
+   "name": "Epigamia turbo protein shake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Danone"
+   ],
+   "code": "8906048500361",
+   "db": "food",
+   "labels": [],
+   "name": "Protinex Original",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891654",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Light Cocoa Whey Protein",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059637285",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turbo Protein Milkshake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Well core"
+   ],
+   "code": "8904463100128",
+   "db": "food",
+   "labels": [],
+   "name": "Creatine",
+   "owner": "",
+   "quantity": "300gms"
+  },
+  {
+   "brands": [
+    "Stroom"
+   ],
+   "code": "8906161540251",
+   "db": "food",
+   "labels": [
+    "no-added-sugar",
+    "no-cholesterol"
+   ],
+   "name": "Protein bar",
+   "owner": "",
+   "quantity": "10 g"
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939999780988",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Whey Protein Concentrate Chocolate Flavour",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551437",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "high protein super oats",
+   "owner": "",
+   "quantity": "2.5 kg"
+  },
+  {
+   "brands": [
+    "MUSCLEBLAZE"
+   ],
+   "code": "8906116953181",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Greenfinity"
+   ],
+   "code": "8908025353090",
+   "db": "food",
+   "labels": [],
+   "name": "Nuts Fusion",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Gnc"
+   ],
+   "code": "0048107238759",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pro Performance Weight Gainer double chocolate",
+   "owner": "",
+   "quantity": "3 kg (6.6 lb.)"
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248703291",
+   "db": "food",
+   "labels": [],
+   "name": "Zandu Chyawanprash",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Freaking Protein Oats"
+   ],
+   "code": "0051111407592",
+   "db": "food",
+   "labels": [],
+   "name": "Birthday Cake Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abbott",
+    "Ensure"
+   ],
+   "code": "8904145911257",
+   "db": "food",
+   "labels": [],
+   "name": "Ensure Vanilla Flavour",
+   "owner": "",
+   "quantity": "375g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262260152",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Slim 'n' Trim",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207002533",
+   "db": "food",
+   "labels": [],
+   "name": "SITOPALADI CHURNA",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207045035",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Chyawanprash",
+   "owner": "",
+   "quantity": "900 g"
+  },
+  {
+   "brands": [
+    "Optimum nutrition"
+   ],
+   "code": "0748927066012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "performance whey",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8901030976179",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Malt Based Food"
+   ],
+   "name": "Horlicks Classic Malt",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Abbott",
+    "PediaSure"
+   ],
+   "code": "8904145912377",
+   "db": "food",
+   "labels": [],
+   "name": "Pedia Sure Vanilla Delight Flavour",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "8904145912049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PediaSure 7+",
+   "owner": "",
+   "quantity": "400"
+  },
+  {
+   "brands": [
+    "British Biologicals"
+   ],
+   "code": "8906011145018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "B-Protin Chocolate Flavour",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Optimum Nutrition"
+   ],
+   "code": "0748927068818",
+   "db": "food",
+   "labels": [],
+   "name": "Micronised Creatine Powder",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Max Protein"
+   ],
+   "code": "8906009536675",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Date Almond Snack Bar",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Gritzo"
+   ],
+   "code": "8906116954881",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Gritzo Supermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144441",
+   "db": "food",
+   "labels": [],
+   "name": "Breakfast protein Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Centrum"
+   ],
+   "code": "8901571014026",
+   "db": "food",
+   "labels": [],
+   "name": "Instant Energy Mix",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001022848",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Protein powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pedia Gold plus"
+   ],
+   "code": "8906013890695",
+   "db": "food",
+   "labels": [],
+   "name": "Protein powder",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Superyou"
+   ],
+   "code": "8908024977037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Strawberry Creme",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Lupin Life"
+   ],
+   "code": "8901107042486",
+   "db": "food",
+   "labels": [],
+   "name": "Lupin Life Apptivate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335602064",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yoga bar Breakfast Protein Bar",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906165781773",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Gainer Black",
+   "owner": "",
+   "quantity": "3kg"
+  },
+  {
+   "brands": [
+    "GNC"
+   ],
+   "code": "0048107237547",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Fish Oil 1000 Mg",
+   "owner": "",
+   "quantity": "60 N"
+  },
+  {
+   "brands": [
+    "Healthy Hey"
+   ],
+   "code": "8908009477019",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Triple strength Omega 3 fish oil",
+   "owner": "",
+   "quantity": "60 capsules"
+  },
+  {
+   "brands": [
+    "Unilever"
+   ],
+   "code": "8909106065468",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Boost",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Healthy Hey"
+   ],
+   "code": "8908009477712",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Magnesium Glycinate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700765",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Chyawanprash",
+   "owner": "",
+   "quantity": "Net Quantityt: 1kg"
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335605218",
+   "db": "food",
+   "labels": [
+    "no-artificial-flavors"
+   ],
+   "name": "Coffee Flavour Plant Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Protinex"
+   ],
+   "code": "8906048500835",
+   "db": "food",
+   "labels": [],
+   "name": "Protinex Original",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "GSK"
+   ],
+   "code": "8901571011001",
+   "db": "food",
+   "labels": [],
+   "name": "Eno Fruit Salt - Regular",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "hk vitals"
+   ],
+   "code": "8906116956885",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "hk vitals Collagen",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Big Muscle"
+   ],
+   "code": "0754083605446",
+   "db": "food",
+   "labels": [],
+   "name": "Essential Whey Protein",
+   "owner": "",
+   "quantity": "1000gm"
+  },
+  {
+   "brands": [
+    "centrum"
+   ],
+   "code": "8901571011759",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "centrum women",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532981",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "RiteBite Nutrition Bar Nuts & Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479139",
+   "db": "food",
+   "labels": [],
+   "name": "The Whole Truth Bar Cranberry",
+   "owner": "",
+   "quantity": "52g"
+  },
+  {
+   "brands": [
+    "British Biologicals"
+   ],
+   "code": "8906011145322",
+   "db": "food",
+   "labels": [],
+   "name": "British Biologicals D-Protin",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532509",
+   "db": "food",
+   "labels": [],
+   "name": "Max Protein - Active Peanut Butter Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abbot",
+    "PediaSure"
+   ],
+   "code": "8904145912469",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PediaSure Chocolate Flavour",
+   "owner": "",
+   "quantity": "375g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891647",
+   "db": "food",
+   "labels": [],
+   "name": "Cold Coffee Whey Protein Isolate + Concentrate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207026492",
+   "db": "food",
+   "labels": [],
+   "name": "Ashwagandha teblets",
+   "owner": "",
+   "quantity": "60 tablets"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207031717",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Amla hair oil 3 HAIR BENEFITS",
+   "owner": "",
+   "quantity": "550ml"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8908005144311",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "yoga bar 20g protein hazelnut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Phab"
+   ],
+   "code": "8908013172207",
+   "db": "food",
+   "labels": [],
+   "name": "Mocha Nut Fudge Protein bar by Phab",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apollo Life"
+   ],
+   "code": "8904355402859",
+   "db": "food",
+   "labels": [],
+   "name": "Apollo Life Vitamin B-12 Tablets",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143892002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "low-or-no-sodium",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar",
+    "no-sodium"
+   ],
+   "name": "Whole truth hazelnut 20g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Avatar"
+   ],
+   "code": "8906001025252",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Whey Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata 1mg"
+   ],
+   "code": "8908011479117",
+   "db": "food",
+   "labels": [],
+   "name": "Calcium + Vitamin D3",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335604358",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Power Up Choco Peanut Butter Bar",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335604518",
+   "db": "food",
+   "labels": [],
+   "name": "Power Up 20g Protein Bar Coffee Crush",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891630",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Creatine"
+   ],
+   "code": "0031603555598",
+   "db": "food",
+   "labels": [],
+   "name": "Creatine",
+   "owner": "",
+   "quantity": "125 ml"
+  },
+  {
+   "brands": [
+    "MUSCLEBLAZE"
+   ],
+   "code": "8906165782251",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058007701",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221695873",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Atom Creatine Monohydrate",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335604280",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Minis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali",
+    "Nutrela"
+   ],
+   "code": "8908017139138",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Nutrela Spirulina",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133024888",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Perform Whey Protein Concentrate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Tata 1mg"
+   ],
+   "code": "8906151140188",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Tata 1mg Cod Liver capsules",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GNC"
+   ],
+   "code": "0048107255930",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coffee flavour Protein Wafer Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081923646",
+   "db": "food",
+   "labels": [],
+   "name": "Carbamide Forte Chewable Vitamin D3",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Oziva"
+   ],
+   "code": "8908009918048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Protein & Herbs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081922939",
+   "db": "food",
+   "labels": [],
+   "name": "Carbamide Forte Fish Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunline"
+   ],
+   "code": "4897091281304",
+   "db": "food",
+   "labels": [],
+   "name": "Alaska Deep Sea Fish Oil Omega 3",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133026240",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Impact Why Protein Isolate & Concentrate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Truebasics"
+   ],
+   "code": "8906198980532",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Isolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Centrum"
+   ],
+   "code": "8901571014149",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Centrum Kids Recharge Orangle Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335604532",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Choco Peanut Butter",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Gold Standard"
+   ],
+   "code": "0748927066692",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey",
+   "owner": "",
+   "quantity": "2.5kg"
+  },
+  {
+   "brands": [
+    "Oziva"
+   ],
+   "code": "8908009918635",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oziva Plant Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "4906409532363",
+   "db": "food",
+   "labels": [
+    "no-added-sugar",
+    "Lx Protein Daily ChocoBerry Bar"
+   ],
+   "name": "Max Protein by RiteBite",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479122",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Peanut Butter Protein Bar",
+   "owner": "",
+   "quantity": "52g"
+  },
+  {
+   "brands": [
+    "Nutrica",
+    "Protinex"
+   ],
+   "code": "8906048500651",
+   "db": "food",
+   "labels": [],
+   "name": "Protinex Chocolate Flavour",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Nutrabay Pro"
+   ],
+   "code": "8906170520008",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Active Multivitamin Men",
+   "owner": "",
+   "quantity": "30 Tablets"
+  },
+  {
+   "brands": [
+    "Protinex"
+   ],
+   "code": "8906048501382",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protinex Chocolate Flavour",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144335",
+   "db": "food",
+   "labels": [],
+   "name": "Almond Coconut Breakfast Protein Bar",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Cosmix"
+   ],
+   "code": "8903236680003",
+   "db": "food",
+   "labels": [
+    "no-added-sugar",
+    "no-lactose"
+   ],
+   "name": "Cosmix Plant Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Oziva"
+   ],
+   "code": "8908009918055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oziva Protein & Herbs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8908005144175",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "20G protein bar almond fudge",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mankind"
+   ],
+   "code": "8904103331295",
+   "db": "food",
+   "labels": [],
+   "name": "Health Ok 30n",
+   "owner": "",
+   "quantity": "30"
+  },
+  {
+   "brands": [
+    "Apollo Life"
+   ],
+   "code": "8904355403559",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey Protein Chocolate Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891302",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "pure-cocoa-butter"
+   ],
+   "name": "The Whole Truth High Protein Peanut Cocoa",
+   "owner": "",
+   "quantity": "67g"
+  },
+  {
+   "brands": [
+    "oziva"
+   ],
+   "code": "8908009918284",
+   "db": "food",
+   "labels": [],
+   "name": "oziva protein and herbs",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Melts"
+   ],
+   "code": "8908012692157",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Melatonin",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "My Protein"
+   ],
+   "code": "5059883417059",
+   "db": "food",
+   "labels": [],
+   "name": "Impact Whey Protein",
+   "owner": "",
+   "quantity": "2.5kg"
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081920706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vitamin C + Amla Extract 1000mg + Zinc",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bio-Engineered Supplements & Nutrition",
+    "Inc"
+   ],
+   "code": "0834266007202",
+   "db": "food",
+   "labels": [],
+   "name": "SYNTHA-6 Ultra Premium Protein Matrix, Chocolate Milkshake",
+   "owner": "",
+   "quantity": "2.27 kg"
+  },
+  {
+   "brands": [
+    "NOW FOODS"
+   ],
+   "code": "0733739016614",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "kosher"
+   ],
+   "name": "Ultra Omega-3 Fish Oil",
+   "owner": "",
+   "quantity": "90 Softgel"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891296",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "The Whole Truth Coffee Cocoa",
+   "owner": "",
+   "quantity": "67g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey Protein Cold Coffee",
+   "owner": "",
+   "quantity": "210 g"
+  },
+  {
+   "brands": [
+    "The Wholetruth"
+   ],
+   "code": "8906143891678",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-lactose"
+   ],
+   "name": "Whey Protein Isolate",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "Danone",
+    "protinex"
+   ],
+   "code": "8906048500903",
+   "db": "food",
+   "labels": [],
+   "name": "protinex mama",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891784",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pista Badaam Whey Protein",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262110266",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "Whey Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "nutrabay"
+   ],
+   "code": "8906170520688",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "micronized creatine monohydrate",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891562",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Cocoa",
+   "owner": "",
+   "quantity": "210g"
+  },
+  {
+   "brands": [
+    "Tata 1mg"
+   ],
+   "code": "8906151141345",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Tata 1mg Omega 3 Capsules",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "7613039542026",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Peptamen peptide based formula",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Little Joys"
+   ],
+   "code": "8906133401399",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Little Joys Protein Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "6901045144350",
+   "db": "food",
+   "labels": [],
+   "name": "Yoga bar",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939116154906",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Naturaltein The Good Prot",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Almond Choco Fudge",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001026600",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Performance Whey Unflavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The whole truth"
+   ],
+   "code": "8906143891289",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "double cocoa",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Man Matters"
+   ],
+   "code": "9909133407674",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Man Matters Shilajit Gummies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutrabox"
+   ],
+   "code": "8906091301106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Soy Isolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "As It Is"
+   ],
+   "code": "8904221694784",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Atom Whey Protein Creamy Strawberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mettle"
+   ],
+   "code": "8908007322106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Energy Bar Quinoa Almond",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Carbamide forte"
+   ],
+   "code": "8906081922090",
+   "db": "food",
+   "labels": [],
+   "name": "Plant protein +",
+   "owner": "",
+   "quantity": "500g 14 servings"
+  },
+  {
+   "brands": [
+    "JBPS Nutra"
+   ],
+   "code": "8906108762418",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "JBPS Nutra Omega 3 6 9",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bioton"
+   ],
+   "code": "8983202752453",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Bioton Soy Protein Isolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906165744655",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muscleblaze Micronised Creatine Monohydrate",
+   "owner": "",
+   "quantity": "320g"
+  },
+  {
+   "brands": [
+    "Good Monk"
+   ],
+   "code": "8908020908004",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Family Nutrition Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "One Science Nutrition"
+   ],
+   "code": "8900740227120",
+   "db": "food",
+   "labels": [],
+   "name": "ISO Gold Whey Protein Isolate",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "MuscleBlaze"
+   ],
+   "code": "8906116957882",
+   "db": "food",
+   "labels": [],
+   "name": "PRE Workout 200 Xtreme",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081920485",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chelated Magnesium Glycinate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GNC",
+    "Guardian Healthcare Services Pvt. Ltd"
+   ],
+   "code": "0048107251123",
+   "db": "food",
+   "labels": [
+    "Banned Substances Tested",
+    "Informed Choice"
+   ],
+   "name": "100% Whey Protein Pro Performance",
+   "owner": "",
+   "quantity": "907g"
+  },
+  {
+   "brands": [
+    "Ronnie Coleman Signature Series"
+   ],
+   "code": "0855231007010",
+   "db": "food",
+   "labels": [],
+   "name": "L-Carnitine XS 3000 mg Liquid, Blue Razz flavor",
+   "owner": "",
+   "quantity": "473.28 ml"
+  },
+  {
+   "brands": [
+    "Max Protein"
+   ],
+   "code": "8906009534008",
+   "db": "food",
+   "labels": [],
+   "name": "Protein bar",
+   "owner": "",
+   "quantity": "6 bars, 50g each"
+  },
+  {
+   "brands": [
+    "Little Joys"
+   ],
+   "code": "8906133406707",
+   "db": "food",
+   "labels": [],
+   "name": "Nutrimix",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605201",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pro clean Plant protein",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207001246",
+   "db": "food",
+   "labels": [],
+   "name": "Shilajit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Power gummies"
+   ],
+   "code": "8908010907918",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Sleep gummies",
+   "owner": "",
+   "quantity": "3.1 g per gummy"
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133026233",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Double Rich Chocolate Impact Whey Protein",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "3948207025716",
+   "db": "food",
+   "labels": [],
+   "name": "Chyawanprash",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "00001247",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shake Mix Vanilla Flavour Formula 1",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8908005144168",
+   "db": "food",
+   "labels": [],
+   "name": "Protien bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Powerus"
+   ],
+   "code": "8908008669712",
+   "db": "food",
+   "labels": [
+    "Raw protein"
+   ],
+   "name": "Raw Whey Protein",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Snickers"
+   ],
+   "code": "8902433000416",
+   "db": "food",
+   "labels": [],
+   "name": "Snickers Almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MuscleMeds"
+   ],
+   "code": "0891597003662",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doctor's Choice"
+   ],
+   "code": "0631661998704",
+   "db": "food",
+   "labels": [
+    "Preworkout"
+   ],
+   "name": "Pre X5",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Fast&Up"
+   ],
+   "code": "8906097590054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar",
+    "suisse-garantie"
+   ],
+   "name": "Fast&Up Vitalize",
+   "owner": "",
+   "quantity": "20x3 tablets"
+  },
+  {
+   "brands": [
+    "O'Ziva"
+   ],
+   "code": "4908409918048",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors",
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "Protein & Herbs For Men",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Wellbeing Nutrition"
+   ],
+   "code": "8908012692300",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Slow",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Little Joys"
+   ],
+   "code": "8906133402686",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Little Joys Eye Health Gummies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fast & Up"
+   ],
+   "code": "8906097597169",
+   "db": "food",
+   "labels": [],
+   "name": "Fast & Up Man extend",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Smartway"
+   ],
+   "code": "8906144332583",
+   "db": "food",
+   "labels": [],
+   "name": "Multiblist Syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Max Protein"
+   ],
+   "code": "8906009653235",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "Max Protein Daily Choco Almond Bar",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Danone"
+   ],
+   "code": "0900640031375",
+   "db": "food",
+   "labels": [],
+   "name": "Protinex Cream Vanilla Flavour",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Optimum nutrition"
+   ],
+   "code": "0748927068900",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221694814",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Creatine Monohydrate",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "nutrabud"
+   ],
+   "code": "0198715535891",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "nutrabud spirulina",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturamore"
+   ],
+   "code": "8908012289128",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Naturamore French Vanilla flavour",
+   "owner": "",
+   "quantity": "350gm"
+  },
+  {
+   "brands": [
+    "Big Basket Good Diet"
+   ],
+   "code": "8904256715478",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GoodDiet Protein Bar Coconut",
+   "owner": "",
+   "quantity": "65g"
+  },
+  {
+   "brands": [
+    "Holland & Barrett"
+   ],
+   "code": "5017174349366",
+   "db": "food",
+   "labels": [
+    "red dot india"
+   ],
+   "name": "Vitamin D3",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "19378426",
+   "db": "food",
+   "labels": [],
+   "name": "formula 1",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Isopro"
+   ],
+   "code": "0859072007437",
+   "db": "food",
+   "labels": [],
+   "name": "Isopro Whey Rich Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "8904145912957",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ensure Chocolate Flavour",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "MYPROTEIN"
+   ],
+   "code": "5056185745460",
+   "db": "food",
+   "labels": [],
+   "name": "Impact Whey Isolate Chocolate Brownie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "yogabar"
+   ],
+   "code": "8908005144052",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "multigrain energy bar",
+   "owner": "",
+   "quantity": "228g"
+  },
+  {
+   "brands": [
+    "Nutricharge"
+   ],
+   "code": "8908005543459",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Veg Omega",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "USN"
+   ],
+   "code": "6009544950523",
+   "db": "food",
+   "labels": [],
+   "name": "Anabolic Amino Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Asitis",
+    "as·it·is"
+   ],
+   "code": "8904221698997",
+   "db": "food",
+   "labels": [],
+   "name": "Whey Protein Concentrate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutrabay Pure"
+   ],
+   "code": "8906045140614",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Concentrate Whey Protein Unflavoured",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "4906459636639",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cookie Cream Protein Shake",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Vestige"
+   ],
+   "code": "8906031310472",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Calcium Tablets",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MuscleBlaze"
+   ],
+   "code": "8906116957387",
+   "db": "food",
+   "labels": [],
+   "name": "Biozyme Whey Protein - Ice-cream Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "6900258701282",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "Protein Milkshake- Choco mint flavour",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Apollo Life"
+   ],
+   "code": "0004535400090",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Omega-3 Fish Oil",
+   "owner": "",
+   "quantity": "1000 mg"
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532172",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "Max Protein Daily Choco Almond",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479382",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The Whole Truth Protein Bar Cranberry mini",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "4712211212221",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Herbalife Formula 1 Nutrional Shake Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "neuherbs"
+   ],
+   "code": "8906102430139",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "True Vitamin",
+   "owner": "",
+   "quantity": "60 tablets"
+  },
+  {
+   "brands": [
+    "Doctors choice"
+   ],
+   "code": "0700721646531",
+   "db": "food",
+   "labels": [],
+   "name": "Advanced Mass And Weight Gainer",
+   "owner": "",
+   "quantity": "2 kg"
+  },
+  {
+   "brands": [
+    "HK Vitals"
+   ],
+   "code": "8903163041731",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "HK Vitals Omega 3",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "what's up"
+   ],
+   "code": "8908016363008",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "what's up eye health zeaxanthin & lutein gummies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "fit nutrition"
+   ],
+   "code": "0731788453046",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutritin Ultra"
+   ],
+   "code": "8906151482400",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutritin Ultra Protein Shake",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "olena"
+   ],
+   "code": "8908009186713",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "plant-based"
+   ],
+   "name": "olena womans protein & superfoods",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Ensure"
+   ],
+   "code": "8904145912346",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ensure Diabetes Care Chocolate flavour",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Rasayanam"
+   ],
+   "code": "0742488364839",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Plant Based Vitamin B12",
+   "owner": "",
+   "quantity": "60 capsules"
+  },
+  {
+   "brands": [
+    "ANS"
+   ],
+   "code": "8902420000160",
+   "db": "food",
+   "labels": [],
+   "name": "ANS Next Gen Whey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Cellucor"
+   ],
+   "code": "0842595106121",
+   "db": "food",
+   "labels": [],
+   "name": "Cellucor C4",
+   "owner": "",
+   "quantity": "390 g"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138846596",
+   "db": "food",
+   "labels": [],
+   "name": "Himalaya Quista Active",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wellbeing Nutrition"
+   ],
+   "code": "0003012692614",
+   "db": "food",
+   "labels": [],
+   "name": "melts into hairfall control",
+   "owner": "",
+   "quantity": "8.7 g"
+  },
+  {
+   "brands": [
+    "Bold Care"
+   ],
+   "code": "8908017525016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bold Care Forever - Ashwagandha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8904084504657",
+   "db": "food",
+   "labels": [],
+   "name": "Baidyanath Chyawanprash",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Plix"
+   ],
+   "code": "8906142025920",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Plix Super Multi Vitamin",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dehlvi"
+   ],
+   "code": "8904338700002",
+   "db": "food",
+   "labels": [],
+   "name": "A-gile Herbal Health Tonic",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Danone"
+   ],
+   "code": "8906048501672",
+   "db": "food",
+   "labels": [],
+   "name": "Protinex",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Dr Reddy's"
+   ],
+   "code": "8901148256996",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Celevida Liv",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "else nutrition"
+   ],
+   "code": "0850016323637",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "nutrition shake",
+   "owner": "",
+   "quantity": "236ml"
+  },
+  {
+   "brands": [
+    "Unived"
+   ],
+   "code": "8906095143542",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Plant Based Vegan D3",
+   "owner": "",
+   "quantity": "60 Capsules"
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081920669",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Carbamide Forte Vitamin D3+K2",
+   "owner": "",
+   "quantity": "120 tablets"
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133020811",
+   "db": "food",
+   "labels": [],
+   "name": "Creatinine Monohydrate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133027735",
+   "db": "food",
+   "labels": [],
+   "name": "Nakpro Wheyzyme",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Plix"
+   ],
+   "code": "8908013950232",
+   "db": "food",
+   "labels": [],
+   "name": "Super Strength Plant Protein Shake - Raw Chocolate Flavour",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Nveda"
+   ],
+   "code": "8906100500124",
+   "db": "food",
+   "labels": [],
+   "name": "Nveda Calcium, Magnesium, Zinc, Vitamin D3 & B12",
+   "owner": "",
+   "quantity": "60 tablets"
+  },
+  {
+   "brands": [
+    "Swissie"
+   ],
+   "code": "9311770604918",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Calcium + Vitamin D",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gro"
+   ],
+   "code": "8907661013887",
+   "db": "food",
+   "labels": [],
+   "name": "Gro",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Optimum Nutrition"
+   ],
+   "code": "0748927029864",
+   "db": "food",
+   "labels": [],
+   "name": "100% Whey Protein Powder Drink Mix Strawberry Banana",
+   "owner": "",
+   "quantity": "5lb"
+  },
+  {
+   "brands": [
+    "On"
+   ],
+   "code": "0748927060393",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "On Micronized Creatine Powder",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058847789",
+   "db": "food",
+   "labels": [
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "no-artificial-flavourings-or-sweeteners"
+   ],
+   "name": "Nestle Resource High Protein",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "Optimum Nutrition"
+   ],
+   "code": "0748927056372",
+   "db": "food",
+   "labels": [
+    "Banned Substance Tested",
+    "Informed-Choice"
+   ],
+   "name": "ON Gold Standard 100% Whey Protein",
+   "owner": "",
+   "quantity": "2.27 kg"
+  },
+  {
+   "brands": [
+    "BIG MUSCLES NUTRITION"
+   ],
+   "code": "0754083603695",
+   "db": "food",
+   "labels": [],
+   "name": "The Real Vitamin",
+   "owner": "",
+   "quantity": "30 caps"
+  },
+  {
+   "brands": [
+    "Prorganiq"
+   ],
+   "code": "8906102980764",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vitamin B12",
+   "owner": "",
+   "quantity": "60 tablets"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144090",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Chunk Nuts",
+   "owner": "",
+   "quantity": "1pc, 38 g per serving"
+  },
+  {
+   "brands": [
+    "Wow Life Science"
+   ],
+   "code": "8906105617933",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "halal",
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Omega 3",
+   "owner": "",
+   "quantity": "180 N"
+  },
+  {
+   "brands": [
+    "Pfizer"
+   ],
+   "code": "8902393003250",
+   "db": "food",
+   "labels": [],
+   "name": "BECOSULES Z capsules",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Optimum nutrition"
+   ],
+   "code": "0748927060041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold Standard 100% Whey Extreme Milk Chocolate Flavour",
+   "owner": "",
+   "quantity": "907 g"
+  },
+  {
+   "brands": [
+    "Tata 1mg"
+   ],
+   "code": "2000000147562",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Tata 1mg Pro+ 2.0 High Protein High Calorie Protein Powder Vanilla",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Lord's"
+   ],
+   "code": "8904248980006",
+   "db": "food",
+   "labels": [],
+   "name": "Vitamin D",
+   "owner": "",
+   "quantity": "60 tablets"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906116954805",
+   "db": "food",
+   "labels": [],
+   "name": "Biozyme Performance Whey",
+   "owner": "",
+   "quantity": "1 piece, 36g"
+  },
+  {
+   "brands": [
+    "Laxmi Brand"
+   ],
+   "code": "8908003133003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sat-Isabgol",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248756037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amla Health Juice",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248756075",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aloe Vera Health Juice",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "ISOPURE"
+   ],
+   "code": "0089094025694",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "BMXX - BODYMAXX SPORTS NUTRITION"
+   ],
+   "code": "0881314858125",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-gmos",
+    "crossed-grain-trademark",
+    "dzg-gluten-free",
+    "GM",
+    "ISO"
+   ],
+   "name": "ISO WHEY",
+   "owner": "",
+   "quantity": "2000g"
+  },
+  {
+   "brands": [
+    "Optimum nutrition"
+   ],
+   "code": "0748927026245",
+   "db": "food",
+   "labels": [
+    "Primary source"
+   ],
+   "name": "Gold standard 100% Whey Protein",
+   "owner": "",
+   "quantity": "2 lb (909 g)"
+  },
+  {
+   "brands": [
+    "ON",
+    "Optimum nutrition"
+   ],
+   "code": "0748927052756",
+   "db": "food",
+   "labels": [],
+   "name": "Pre-workout Watermelon Candy",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "MYPROTEIN"
+   ],
+   "code": "5056185745231",
+   "db": "food",
+   "labels": [],
+   "name": "MYPROTEIN Impact Whey Protein Strawberry Cream",
+   "owner": "",
+   "quantity": "2.5kg"
+  }
+ ]
+}

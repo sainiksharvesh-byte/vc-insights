@@ -1,0 +1,133 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:32:05+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Wellcore"
+   ],
+   "code": "8904463100111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Creatine Monohydrate",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Wellcore"
+   ],
+   "code": "8904463100241",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wellcore Creatine Monohydrate",
+   "owner": "",
+   "quantity": "122g"
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221695873",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Atom Creatine Monohydrate",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "nutrabay"
+   ],
+   "code": "8906170520688",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "micronized creatine monohydrate",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906165744655",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muscleblaze Micronised Creatine Monohydrate",
+   "owner": "",
+   "quantity": "320g"
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133020811",
+   "db": "food",
+   "labels": [],
+   "name": "Creatinine Monohydrate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "On"
+   ],
+   "code": "0748927060393",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "On Micronized Creatine Powder",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Atom",
+    "asitis"
+   ],
+   "code": "8904221695569",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Creatine Monohydrate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133025748",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Creatine Monohydrate",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

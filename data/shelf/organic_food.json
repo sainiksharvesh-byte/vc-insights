@@ -1,0 +1,1293 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:21:34+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207025372",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "ab-agriculture-biologique",
+    "No Sugar ADULTERATION"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "0846203004885",
+   "db": "food",
+   "labels": [
+    "organic",
+    "bio-suisse"
+   ],
+   "name": "BAKARWADI",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109449239",
+   "db": "food",
+   "labels": [
+    "organic",
+    "india-organic"
+   ],
+   "name": "Patanjali Honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "adani Wilmar"
+   ],
+   "code": "8906007280952",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Fortune premium kachi ghani pure mustard oil",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725019730",
+   "db": "food",
+   "labels": [
+    "organic",
+    "certified-by-veritas",
+    "india-organic",
+    "no-pesticides"
+   ],
+   "name": "Aashirvaad Organic Whole Wheat Atta",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Kapiva"
+   ],
+   "code": "8904427705123",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Moringa Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "fhxyiyc"
+   ],
+   "code": "89009550",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "bt-bio-180"
+   ],
+   "name": "hii b di KH do",
+   "owner": "",
+   "quantity": "thxj chjg"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440568",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Peanuts",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Teabox"
+   ],
+   "code": "0723172769604",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Organic Chamomile Green Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic India"
+   ],
+   "code": "0801541070435",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "organic",
+    "halal",
+    "usda-organic",
+    "non-gmo-project"
+   ],
+   "name": "TULSI GREEN TEA CLASSIC",
+   "owner": "",
+   "quantity": "43.75 g"
+  },
+  {
+   "brands": [
+    "Organic tattva"
+   ],
+   "code": "8906055440643",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Organic brown sugar",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Organic tattva"
+   ],
+   "code": "8906055440261",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "non-eu-agriculture",
+    "vegan",
+    "green-dot",
+    "in-bio-149",
+    "no-additives"
+   ],
+   "name": "Organic Suji",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440704",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "vegan"
+   ],
+   "name": "Organic tattva organic Arhar (Tur) dal 1kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Organic"
+   ],
+   "code": "8906055440001",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "vegan"
+   ],
+   "name": "Organic Tur dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440278",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "usda-organic",
+    "jaivik bharat"
+   ],
+   "name": "Organic besan",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249834",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Plain Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nature Land Organics"
+   ],
+   "code": "8906066852206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Rajma Jammu",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Florida Crystals"
+   ],
+   "code": "0075779311145",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "no-gmos",
+    "usda-organic",
+    "vegan",
+    "non-gmo-project",
+    "vegan-action"
+   ],
+   "name": "Organic Raw Cane Sugar",
+   "owner": "Florida Crystals, Inc.",
+   "quantity": "32 oz"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "ITC"
+   ],
+   "code": "8901725121129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "green-dot-india"
+   ],
+   "name": "Shudh Chakki Atta",
+   "owner": "",
+   "quantity": "5 kg"
+  },
+  {
+   "brands": [
+    "Natureland Organics"
+   ],
+   "code": "8146066850127",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic",
+    "no-cholesterol"
+   ],
+   "name": "Organic Whole Wheat Chakki Atta",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "33"
+   ],
+   "code": "9789388676229",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "tz-bio-177"
+   ],
+   "name": "an",
+   "owner": "",
+   "quantity": "gg"
+  },
+  {
+   "brands": [
+    "sheer coco"
+   ],
+   "code": "8908014531065",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "desiccated coconut powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "ducthv"
+   ],
+   "code": "8904215501661",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "uz-bio-161"
+   ],
+   "name": "ujoygnhyyhyyhhggyhhh",
+   "owner": "",
+   "quantity": "hkb"
+  },
+  {
+   "brands": [
+    "7985"
+   ],
+   "code": "8903285074280",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "zw-bio-149"
+   ],
+   "name": "zaid",
+   "owner": "",
+   "quantity": "khan"
+  },
+  {
+   "brands": [
+    "Shri Neelkamal"
+   ],
+   "code": "8908008806094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india"
+   ],
+   "name": "Refined Wheat Flour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Bambind"
+   ],
+   "code": "8901242604709",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "green-dot-india",
+    "Plant-based-products"
+   ],
+   "name": "Ginger Garlic paste",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063208101",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "no-colorings",
+    "no-preservatives",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "Delista macaroni",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "9901410900069",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "canada-organic"
+   ],
+   "name": "WholeGrain Brown rice cakes",
+   "owner": "",
+   "quantity": "130g with 16 rice cakes"
+  },
+  {
+   "brands": [
+    "Wellbeing Nutrition"
+   ],
+   "code": "8908012692065",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Wellbeing Nutrition Apple Cider Vinegar",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Inewa",
+    "Scratch And Peck Feeds"
+   ],
+   "code": "00001101",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "organic",
+    "non-gmo-project"
+   ],
+   "name": "Organic Goat Feed - Mash",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083536529",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "24 Mantra Organic Festive Collection",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "Bragg"
+   ],
+   "code": "0074305001161",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-gmos",
+    "organic",
+    "usda-organic",
+    "certified-b-corporation",
+    "made-in-usa",
+    "non-gmo-project"
+   ],
+   "name": "Apple Cider Vinegar",
+   "owner": "BRAGG",
+   "quantity": "16 FL OZ (473 ml)"
+  },
+  {
+   "brands": [
+    "Roger Vidal"
+   ],
+   "code": "3265490008012",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cannabia"
+   ],
+   "code": "4021912006023",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "not-advised-for-specific-people",
+    "eg-öko-verordnung",
+    "de-oko-012",
+    "green-dot",
+    "not-advised-for-pregnant-women",
+    "Mehrwegflasche"
+   ],
+   "name": "Hemp beer",
+   "owner": "",
+   "quantity": "33 cl"
+  },
+  {
+   "brands": [
+    "Lima"
+   ],
+   "code": "5411788046442",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "organic",
+    "eu-organic",
+    "non-eu-agriculture",
+    "vegan",
+    "nl-bio-01",
+    "ab-agriculture-biologique"
+   ],
+   "name": "Tamari soya sauce",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Mysore Royal coffee day"
+   ],
+   "code": "8906001141006",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Mysore Royal",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "nüMorning"
+   ],
+   "code": "3760287220122",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Simply Nature"
+   ],
+   "code": "4099100033595",
+   "db": "food",
+   "labels": [
+    "organic",
+    "kosher",
+    "usda-organic",
+    "orthodox-union-kosher"
+   ],
+   "name": "Coconut oil",
+   "owner": "",
+   "quantity": "414 ml"
+  },
+  {
+   "brands": [
+    "Trader Joe's"
+   ],
+   "code": "00630399",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Organic Spicy Avocado Hummus",
+   "owner": "",
+   "quantity": "8 oz"
+  },
+  {
+   "brands": [
+    "Elworld"
+   ],
+   "code": "8907592000598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Arhar Dal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Enerzal"
+   ],
+   "code": "8902346050379",
+   "db": "food",
+   "labels": [
+    "organic",
+    "india-organic"
+   ],
+   "name": "Enerzal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083505914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Urad Dal White Split-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083503941",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "usda-organic"
+   ],
+   "name": "Organic Urad Black Split",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083514091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "india-organic",
+    "usda-organic",
+    "green-dot-india",
+    "in-bio-149"
+   ],
+   "name": "Organic Masoor Malka-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506232",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "in-bio-149"
+   ],
+   "name": "Organic Sattu-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506393",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "organic",
+    "india-organic",
+    "usda-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Organic Rice Flour-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Vezlay Food Pvt Ltd"
+   ],
+   "code": "2000000131241",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Shami Kabab",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Migros"
+   ],
+   "code": "7610632976494",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "ch-bio-086"
+   ],
+   "name": "Bio-Sprossen Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunwarrior"
+   ],
+   "code": "0814784025315",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "vegan"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055442524",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "green-dot-india",
+    "in-bio-149"
+   ],
+   "name": "Organic Tattva mustard oil",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440148",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "no-additives"
+   ],
+   "name": "Organic Urad dal whole",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Neuherbs"
+   ],
+   "code": "8906102430504",
+   "db": "food",
+   "labels": [
+    "organic",
+    "india-organic",
+    "iso-22000",
+    "usda-organic",
+    "iso-22000-2018"
+   ],
+   "name": "Apple Cider Vinegar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506218",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "green-dot-india",
+    "in-bio-149"
+   ],
+   "name": "Organic Ragi Flour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Phalada",
+    "Pure & Sure"
+   ],
+   "code": "8906047001616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Castor oil",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Organic india"
+   ],
+   "code": "0801541100507",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "organic",
+    "usda-organic",
+    "non-gmo-project"
+   ],
+   "name": "Tulsi Original",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Carmel Organics"
+   ],
+   "code": "8906133472320",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "024B007/023218",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic"
+   ],
+   "code": "8906055440018",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "usda-organic"
+   ],
+   "name": "Organic moong green dal 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089927338",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "eu-organic",
+    "no-preservatives",
+    "green-dot-india",
+    "ab-agriculture-biologique"
+   ],
+   "name": "Livo Badam Milk",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Zama"
+   ],
+   "code": "8906104694652",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Cold Pressed Rice Bran Oil",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "MaraNatha"
+   ],
+   "code": "8904394734836",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Creamy Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "00709358",
+   "db": "food",
+   "labels": [
+    "organic",
+    "india-organic"
+   ],
+   "name": "Patanjali Chyawanprash",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083505549",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Moong dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Organic tattva"
+   ],
+   "code": "8906055440858",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "organic",
+    "india-organic",
+    "usda-organic",
+    "green-dot-india",
+    "jaivik bharat"
+   ],
+   "name": "Masoor dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083505808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Tur dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Organic tattva"
+   ],
+   "code": "8906055440513",
+   "db": "food",
+   "labels": [
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Poha",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "organic tattva"
+   ],
+   "code": "8906055440162",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "usda-organic"
+   ],
+   "name": "mix dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Yogi Tea"
+   ],
+   "code": "4012824401075",
+   "db": "food",
+   "labels": [
+    "organic",
+    "soil-association-organic"
+   ],
+   "name": "Yogi Tea Teabags",
+   "owner": "",
+   "quantity": "30.6g"
+  },
+  {
+   "brands": [
+    "Hab Organics"
+   ],
+   "code": "0978689076798",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Sanjivani Vermi",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "PRABHAT"
+   ],
+   "code": "8343564256043",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "PRABHAT SAJIVA",
+   "owner": "",
+   "quantity": "1.5 kg to 2kg"
+  },
+  {
+   "brands": [
+    "Mo's Bakery"
+   ],
+   "code": "0723803344989",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "vegan"
+   ],
+   "name": "Ginger Snaps",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Garant"
+   ],
+   "code": "7311043002245",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "no-lactose",
+    "se-eko-01",
+    "krav",
+    "fran-sverige"
+   ],
+   "name": "Laktosfri ekologisk mellanmjölkdryck, 1,5% fett",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "24 mantra organic"
+   ],
+   "code": "8904083506911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "GELLHI GOLD"
+   ],
+   "code": "8905555000012",
+   "db": "food",
+   "labels": [
+    "organic",
+    "farm-verified-organic"
+   ],
+   "name": "Tadka Dal Mix",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249629",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Organic Probiotic Curd",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "True Story"
+   ],
+   "code": "8906014888868",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Organic Jaggery Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055441480",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "CINNAMON",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Organeekz"
+   ],
+   "code": "8904368901837",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Brown Sugar",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249681",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Cooking Butter Unsalted",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Alepa Farm"
+   ],
+   "code": "8908012131281",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "india-organic",
+    "green-dot-india"
+   ],
+   "name": "Low Fat Curd Organic",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055442043",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Organic Turmeric Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "NATUR'S ORGANIC"
+   ],
+   "code": "6299200064750",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-agriculture",
+    "eu-organic",
+    "non-eu-agriculture",
+    "eu-non-eu-agriculture",
+    "it-bio-006"
+   ],
+   "name": "Organic Extra Virgin Olive Oil",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906016492209",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Elite Premium Milk Rusk",
+   "owner": "",
+   "quantity": "116g"
+  }
+ ]
+}

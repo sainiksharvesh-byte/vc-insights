@@ -1,0 +1,1556 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:03:28+00:00",
+ "packs": [
+  {
+   "brands": [
+    "GOMAN AS"
+   ],
+   "code": "00001233",
+   "db": "food",
+   "labels": [],
+   "name": "Coop Croissant Naturell 60g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "00001569",
+   "db": "food",
+   "labels": [],
+   "name": "Personalized Protein Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Prohance"
+   ],
+   "code": "8901127034270",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "vegetarian",
+    "no-gluten",
+    "no-lactose",
+    "no-trans-fat",
+    "green-dot-india",
+    "no-sugar"
+   ],
+   "name": "Prohance - HP Vanilla Flavour",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Muscle blaze"
+   ],
+   "code": "8906116953310",
+   "db": "food",
+   "labels": [],
+   "name": "MB biozyme whey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Protinex"
+   ],
+   "code": "8906048501450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins"
+   ],
+   "name": "Protinex creamy vanilla",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221697860",
+   "db": "food",
+   "labels": [],
+   "name": "As It Is Whey Protein",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Blackbelt Protein"
+   ],
+   "code": "00001248",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate + Vanila Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906116958995",
+   "db": "food",
+   "labels": [],
+   "name": "Whey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "FuelOne"
+   ],
+   "code": "8906165781995",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "FuelOne Whey Max",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891654",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Light Cocoa Whey Protein",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939999780988",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Whey Protein Concentrate Chocolate Flavour",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "MUSCLEBLAZE"
+   ],
+   "code": "8906116953181",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Optimum nutrition"
+   ],
+   "code": "0748927066012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "performance whey",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "British Biologicals"
+   ],
+   "code": "8906011145018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "B-Protin Chocolate Flavour",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001022848",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Protein powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pedia Gold plus"
+   ],
+   "code": "8906013890695",
+   "db": "food",
+   "labels": [],
+   "name": "Protein powder",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335605218",
+   "db": "food",
+   "labels": [
+    "no-artificial-flavors"
+   ],
+   "name": "Coffee Flavour Plant Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Big Muscle"
+   ],
+   "code": "0754083605446",
+   "db": "food",
+   "labels": [],
+   "name": "Essential Whey Protein",
+   "owner": "",
+   "quantity": "1000gm"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891647",
+   "db": "food",
+   "labels": [],
+   "name": "Cold Coffee Whey Protein Isolate + Concentrate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Avatar"
+   ],
+   "code": "8906001025252",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Whey Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MUSCLEBLAZE"
+   ],
+   "code": "8906165782251",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133024888",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Perform Whey Protein Concentrate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Oziva"
+   ],
+   "code": "8908009918048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Protein & Herbs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Truebasics"
+   ],
+   "code": "8906198980532",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Isolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gold Standard"
+   ],
+   "code": "0748927066692",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey",
+   "owner": "",
+   "quantity": "2.5kg"
+  },
+  {
+   "brands": [
+    "Oziva"
+   ],
+   "code": "8908009918635",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oziva Plant Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cosmix"
+   ],
+   "code": "8903236680003",
+   "db": "food",
+   "labels": [
+    "no-added-sugar",
+    "no-lactose"
+   ],
+   "name": "Cosmix Plant Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Oziva"
+   ],
+   "code": "8908009918055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oziva Protein & Herbs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apollo Life"
+   ],
+   "code": "8904355403559",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey Protein Chocolate Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "oziva"
+   ],
+   "code": "8908009918284",
+   "db": "food",
+   "labels": [],
+   "name": "oziva protein and herbs",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "My Protein"
+   ],
+   "code": "5059883417059",
+   "db": "food",
+   "labels": [],
+   "name": "Impact Whey Protein",
+   "owner": "",
+   "quantity": "2.5kg"
+  },
+  {
+   "brands": [
+    "Bio-Engineered Supplements & Nutrition",
+    "Inc"
+   ],
+   "code": "0834266007202",
+   "db": "food",
+   "labels": [],
+   "name": "SYNTHA-6 Ultra Premium Protein Matrix, Chocolate Milkshake",
+   "owner": "",
+   "quantity": "2.27 kg"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey Protein Cold Coffee",
+   "owner": "",
+   "quantity": "210 g"
+  },
+  {
+   "brands": [
+    "The Wholetruth"
+   ],
+   "code": "8906143891678",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-lactose"
+   ],
+   "name": "Whey Protein Isolate",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262110266",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "Whey Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891562",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Cocoa",
+   "owner": "",
+   "quantity": "210g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "7613039542026",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Peptamen peptide based formula",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Little Joys"
+   ],
+   "code": "8906133401399",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Little Joys Protein Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939116154906",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Naturaltein The Good Prot",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001026600",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Performance Whey Unflavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "As It Is"
+   ],
+   "code": "8904221694784",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Atom Whey Protein Creamy Strawberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bioton"
+   ],
+   "code": "8983202752453",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Bioton Soy Protein Isolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "MuscleBlaze"
+   ],
+   "code": "8906116957882",
+   "db": "food",
+   "labels": [],
+   "name": "PRE Workout 200 Xtreme",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GNC",
+    "Guardian Healthcare Services Pvt. Ltd"
+   ],
+   "code": "0048107251123",
+   "db": "food",
+   "labels": [
+    "Banned Substances Tested",
+    "Informed Choice"
+   ],
+   "name": "100% Whey Protein Pro Performance",
+   "owner": "",
+   "quantity": "907g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605201",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pro clean Plant protein",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Powerus"
+   ],
+   "code": "8908008669712",
+   "db": "food",
+   "labels": [
+    "Raw protein"
+   ],
+   "name": "Raw Whey Protein",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "O'Ziva"
+   ],
+   "code": "4908409918048",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors",
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "Protein & Herbs For Men",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Danone"
+   ],
+   "code": "0900640031375",
+   "db": "food",
+   "labels": [],
+   "name": "Protinex Cream Vanilla Flavour",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Isopro"
+   ],
+   "code": "0859072007437",
+   "db": "food",
+   "labels": [],
+   "name": "Isopro Whey Rich Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutrabay Pure"
+   ],
+   "code": "8906045140614",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Concentrate Whey Protein Unflavoured",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Herbalife"
+   ],
+   "code": "4712211212221",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Herbalife Formula 1 Nutrional Shake Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doctors choice"
+   ],
+   "code": "0700721646531",
+   "db": "food",
+   "labels": [],
+   "name": "Advanced Mass And Weight Gainer",
+   "owner": "",
+   "quantity": "2 kg"
+  },
+  {
+   "brands": [
+    "olena"
+   ],
+   "code": "8908009186713",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "plant-based"
+   ],
+   "name": "olena womans protein & superfoods",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "ANS"
+   ],
+   "code": "8902420000160",
+   "db": "food",
+   "labels": [],
+   "name": "ANS Next Gen Whey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Danone"
+   ],
+   "code": "8906048501672",
+   "db": "food",
+   "labels": [],
+   "name": "Protinex",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Optimum Nutrition"
+   ],
+   "code": "0748927029864",
+   "db": "food",
+   "labels": [],
+   "name": "100% Whey Protein Powder Drink Mix Strawberry Banana",
+   "owner": "",
+   "quantity": "5lb"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058847789",
+   "db": "food",
+   "labels": [
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "no-artificial-flavourings-or-sweeteners"
+   ],
+   "name": "Nestle Resource High Protein",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "Optimum Nutrition"
+   ],
+   "code": "0748927056372",
+   "db": "food",
+   "labels": [
+    "Banned Substance Tested",
+    "Informed-Choice"
+   ],
+   "name": "ON Gold Standard 100% Whey Protein",
+   "owner": "",
+   "quantity": "2.27 kg"
+  },
+  {
+   "brands": [
+    "Optimum nutrition"
+   ],
+   "code": "0748927060041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold Standard 100% Whey Extreme Milk Chocolate Flavour",
+   "owner": "",
+   "quantity": "907 g"
+  },
+  {
+   "brands": [
+    "Tata 1mg"
+   ],
+   "code": "2000000147562",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Tata 1mg Pro+ 2.0 High Protein High Calorie Protein Powder Vanilla",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906116954805",
+   "db": "food",
+   "labels": [],
+   "name": "Biozyme Performance Whey",
+   "owner": "",
+   "quantity": "1 piece, 36g"
+  },
+  {
+   "brands": [
+    "ISOPURE"
+   ],
+   "code": "0089094025694",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Optimum nutrition"
+   ],
+   "code": "0748927026245",
+   "db": "food",
+   "labels": [
+    "Primary source"
+   ],
+   "name": "Gold standard 100% Whey Protein",
+   "owner": "",
+   "quantity": "2 lb (909 g)"
+  },
+  {
+   "brands": [
+    "MYPROTEIN"
+   ],
+   "code": "5056185745231",
+   "db": "food",
+   "labels": [],
+   "name": "MYPROTEIN Impact Whey Protein Strawberry Cream",
+   "owner": "",
+   "quantity": "2.5kg"
+  },
+  {
+   "brands": [
+    "Nack"
+   ],
+   "code": "0759159789853",
+   "db": "food",
+   "labels": [],
+   "name": "Whey Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906116956571",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Muscleblaze Biozyme Whey",
+   "owner": "",
+   "quantity": "1.75kg"
+  },
+  {
+   "brands": [
+    "MYPROTEIN"
+   ],
+   "code": "5060746508470",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MyProtein Impact Whey Protein - Coffee Caramel",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143891791",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango Whey Protein",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "MuscleBlaze"
+   ],
+   "code": "8906165780868",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Biozyme Performance Whey",
+   "owner": "",
+   "quantity": "2kgs"
+  },
+  {
+   "brands": [
+    "Muscleblaze"
+   ],
+   "code": "8906116958797",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Biozyme Performance Whey - Blue Tokai Coffee Flavour",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "Plix"
+   ],
+   "code": "8908009186461",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "SPORT EVOLVE PERFORMANCE PLANT PROTEIN -TROPICAL MANGO",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Tata Gofit"
+   ],
+   "code": "8934043905379",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-lactose",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Tata Gofit plant protein",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Bodypower Nutrition"
+   ],
+   "code": "8904304353102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bodypower Nutrition Whey Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ISOPURE"
+   ],
+   "code": "0089094022495",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PROTEIN POWDER DRINK MIX",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutrabay Pure"
+   ],
+   "code": "8906045141505",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Micellar Casein Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "healthy hey"
+   ],
+   "code": "8908009477996",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-lactose",
+    "green-dot-india"
+   ],
+   "name": "HealthyHey pea and rice protein powder",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Oziva"
+   ],
+   "code": "8908009918239",
+   "db": "food",
+   "labels": [],
+   "name": "Plant Protien Unflavored",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127551338",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Protein Dark Chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Deep Impact"
+   ],
+   "code": "8906185240090",
+   "db": "food",
+   "labels": [],
+   "name": "Isolated Whey Chocolate Chip",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MuscleTech"
+   ],
+   "code": "0631656260175",
+   "db": "food",
+   "labels": [],
+   "name": "MuscleTech 100% Whey Isolate",
+   "owner": "",
+   "quantity": "1.81kg"
+  },
+  {
+   "brands": [
+    "Qnt"
+   ],
+   "code": "5404017406155",
+   "db": "food",
+   "labels": [],
+   "name": "Light Digest Whey Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Truebasics"
+   ],
+   "code": "8906165788123",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Clean Whey Protein Isolate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Asitis"
+   ],
+   "code": "8904221699390",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Soy Protein Isolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143892231",
+   "db": "food",
+   "labels": [],
+   "name": "Cold Coffee Whey Protein Isolate + Concentrate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cosmix"
+   ],
+   "code": "8909340000072",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Plant Protein Pro",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Carbamide Forte"
+   ],
+   "code": "8906081926067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Plant Protein+",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939116157358",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "The Good Prot Chocolate Caramel Flavour",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Only What's Needed"
+   ],
+   "code": "8906133408695",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Whey Protein Concentrate (Cocoa Edition)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335605225",
+   "db": "food",
+   "labels": [
+    "no-artificial-flavors"
+   ],
+   "name": "Unflavoured Plant Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Food Strong"
+   ],
+   "code": "8906128673527",
+   "db": "food",
+   "labels": [],
+   "name": "Whey Protein",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Cosmic"
+   ],
+   "code": "8909340000027",
+   "db": "food",
+   "labels": [],
+   "name": "No nonsense plant protein pro",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Supr"
+   ],
+   "code": "9100268998628",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Protein powder Chocolate Fudge",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Cureveda"
+   ],
+   "code": "0048553677799",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Pro build Plant protein",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "The Func. Lab"
+   ],
+   "code": "8906199680615",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey Protein Isolate Coffee",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262110303",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "Whey Shake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GlenSmith"
+   ],
+   "code": "8904240606775",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Neuprotein-DF",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939112781762",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Whey Isolate Protein Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happy Cultures"
+   ],
+   "code": "8908017087439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-lactose",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Plant Protein - Mango",
+   "owner": "",
+   "quantity": "505g"
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "5059606405202",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "Whey Protein Isolate Chocolate Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GNC"
+   ],
+   "code": "0048107238810",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pro Performance Power Protein Double Rich Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939122247456",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "YES Protein, Fermented Yeast Rich Coffee Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133024833",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Plant Protein (Pea & Brown Rice)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Butternut Co"
+   ],
+   "code": "8906150472631",
+   "db": "food",
+   "labels": [],
+   "name": "Plant Protein Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cosmix"
+   ],
+   "code": "8909340000317",
+   "db": "food",
+   "labels": [],
+   "name": "No Nonsense Plant Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133024505",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Flavoured Soy Protein Isolate",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Happy Cultures"
+   ],
+   "code": "8908017087613",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar",
+    "no-lactose"
+   ],
+   "name": "Yeast Protein",
+   "owner": "",
+   "quantity": "505g"
+  },
+  {
+   "brands": [
+    "Cosmix"
+   ],
+   "code": "8909340000386",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "no-nonsense plant protein Kerala Vanilla Bean",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturaltein"
+   ],
+   "code": "8939122247838",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yes Protein Thandai Flavour",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Only What's Needed"
+   ],
+   "code": "8906214980324",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whey Protein Concentrate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133023027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nakpro Perform Whey Protein Concentrate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "SUPERYOU"
+   ],
+   "code": "8908024977549",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Fermented Yeast Protein",
+   "owner": "",
+   "quantity": "180 g"
+  },
+  {
+   "brands": [
+    "PLIX"
+   ],
+   "code": "8908009186089",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Evolve Plant Protein Shake",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Jan Aushadhi"
+   ],
+   "code": "8908012922018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jan Aushadhi Soy Protein Chocolate Flavour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Ultimate nutrition"
+   ],
+   "code": "0099071801371",
+   "db": "food",
+   "labels": [],
+   "name": "Prostar ultimate Whey protein",
+   "owner": "",
+   "quantity": "2.39kg"
+  },
+  {
+   "brands": [
+    "Apollo Pharmacy"
+   ],
+   "code": "6900335406314",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Powder",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Qnt"
+   ],
+   "code": "5404017406704",
+   "db": "food",
+   "labels": [],
+   "name": "Qnt Nitra pure whey protein",
+   "owner": "",
+   "quantity": "1 kg with creatine"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:19:38+00:00",
+ "packs": [
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080000227",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Sting Energy",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Hell"
+   ],
+   "code": "5999884034469",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "with-caffeine"
+   ],
+   "name": "Hell energy drink Cl 25 cl",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Red Bull"
+   ],
+   "code": "90162602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Bull Energy Drink",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Campa"
+   ],
+   "code": "8904132976368",
+   "db": "food",
+   "labels": [],
+   "name": "campa energy drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gatorade"
+   ],
+   "code": "8902080002375",
+   "db": "food",
+   "labels": [],
+   "name": "Gatorade Zero Sugar Blue Bolt Flavour",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Rio"
+   ],
+   "code": "8906026600458",
+   "db": "food",
+   "labels": [],
+   "name": "Boom Energy Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8902080100361",
+   "db": "food",
+   "labels": [],
+   "name": "Adrenaline rush",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "PepsiCo Inc"
+   ],
+   "code": "8902080100491",
+   "db": "food",
+   "labels": [],
+   "name": "Sting energy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080100415",
+   "db": "food",
+   "labels": [],
+   "name": "Adrenaline Rush Ultimate Performance Energy Drink",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Sting"
+   ],
+   "code": "8902080100637",
+   "db": "food",
+   "labels": [],
+   "name": "Sting Energy Classic Kick",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

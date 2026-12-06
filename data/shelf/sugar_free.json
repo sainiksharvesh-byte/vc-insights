@@ -1,0 +1,2346 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:15:12+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207025365",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207005527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "Dabur"
+   ],
+   "name": "Honey Squeezy",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207025372",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "ab-agriculture-biologique",
+    "No Sugar ADULTERATION"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207006241",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Chyawanprash",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paawak"
+   ],
+   "code": "8906053810264",
+   "db": "food",
+   "labels": [],
+   "name": "Paawak Jaggery Cubes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071706834",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "HERSHEY'S SYRUP 623g",
+   "owner": "",
+   "quantity": "623 g"
+  },
+  {
+   "brands": [
+    "madhur"
+   ],
+   "code": "8906026900022",
+   "db": "food",
+   "labels": [],
+   "name": "sugar",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207005374",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207036989",
+   "db": "food",
+   "labels": [],
+   "name": "Chyawanprash",
+   "owner": "",
+   "quantity": "550 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207026553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Glucon-D"
+   ],
+   "code": "8901542016226",
+   "db": "food",
+   "labels": [],
+   "name": "Glucon-D Regular",
+   "owner": "",
+   "quantity": "125 g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmir Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088882583",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pitambari",
+    "Ruchiyana"
+   ],
+   "code": "8901468119780",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pitambari Ruchiyana Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069120",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey Active",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saffola Honey Sundarbans",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Keshar"
+   ],
+   "code": "8908006734054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Keshar Premium Desi Gud",
+   "owner": "",
+   "quantity": "900 g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720343",
+   "db": "food",
+   "labels": [],
+   "name": "Lion honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "AGVS Bandhu"
+   ],
+   "code": "8908013889143",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "AGVS Bandhu Jaggery Bytes",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700826",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069083",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Honey 1 Kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "8906009010106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "JAGGERY POWDER",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207045370",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700819",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248749527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zandu Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8901220600686",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764972065",
+   "db": "food",
+   "labels": [],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109449239",
+   "db": "food",
+   "labels": [
+    "organic",
+    "india-organic"
+   ],
+   "name": "Patanjali Honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Madhur"
+   ],
+   "code": "8906026900053",
+   "db": "food",
+   "labels": [],
+   "name": "Sugar",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Nycil"
+   ],
+   "code": "8901542001307",
+   "db": "food",
+   "labels": [],
+   "name": "Nycil Germ Expert Classic",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "8906009011301",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Sulphur Free Process"
+   ],
+   "name": "White Label Sugar",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "parrys"
+   ],
+   "code": "8906009013008",
+   "db": "food",
+   "labels": [],
+   "name": "8906009013008",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922067",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-artificial-sweeteners",
+    "green-dot-india",
+    "no-artificial-flavourings-or-sweeteners"
+   ],
+   "name": "Himalaya honey",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007034",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901031195",
+   "db": "food",
+   "labels": [],
+   "name": "Crystal Sugar",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Organic India"
+   ],
+   "code": "0801541512775",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8901030976179",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Malt Based Food"
+   ],
+   "name": "Horlicks Classic Malt",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Nature's Nectar"
+   ],
+   "code": "8906022070347",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic honey",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Glucovita"
+   ],
+   "code": "8901399084515",
+   "db": "food",
+   "labels": [],
+   "name": "glucose",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "KOKANRAJ"
+   ],
+   "code": "8908001551007",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KOKANRAJ KOKUM SYRUP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207053467",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur Glucose D 1kg pet",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207044168",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur Glucoplus C",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DiSano Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207051166",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Zydus Wellness Products Limited"
+   ],
+   "code": "8901542001765",
+   "db": "food",
+   "labels": [
+    "Fssai",
+    "Instant Energy"
+   ],
+   "name": "Glucon-D",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922494",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047879",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "agmark"
+   ],
+   "name": "Dabur Honey Squeezy",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Sunraja Oil Industries Private Limited"
+   ],
+   "code": "8906125670246",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Gulas Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Aadisha"
+   ],
+   "code": "9780201379020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aadisha Jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177014730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Good Sugar",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmir Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "White Vale"
+   ],
+   "code": "8106329418938",
+   "db": "food",
+   "labels": [],
+   "name": "Acacia Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Adsans"
+   ],
+   "code": "8908025349048",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207051173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207872624",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "650 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207035364",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Madhur"
+   ],
+   "code": "8906026900046",
+   "db": "food",
+   "labels": [],
+   "name": "Pure & Hygienic Sugar",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Wellversed"
+   ],
+   "code": "0787099822569",
+   "db": "food",
+   "labels": [],
+   "name": "Ketofy Zero Sugar",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135091079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Parth",
+    "ligade's parth jaggery"
+   ],
+   "code": "8908010881003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "fssai"
+   ],
+   "name": "Jaggery",
+   "owner": "",
+   "quantity": "950 g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047169",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004406313",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Agra Taj petha",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138100629",
+   "db": "food",
+   "labels": [],
+   "name": "Koflet syrup",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Kunjall"
+   ],
+   "code": "8908006734153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Kunjall Jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Miltop"
+   ],
+   "code": "8902929003716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Kolhapuri Jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8904471310939",
+   "db": "food",
+   "labels": [],
+   "name": "Organic Wild Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207045660",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Agmark"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "650g"
+  },
+  {
+   "brands": [
+    "Naaval"
+   ],
+   "code": "8921823461500",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "RMP"
+   ],
+   "code": "8904238426842",
+   "db": "food",
+   "labels": [],
+   "name": "Natural Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296909240",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296900414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Phondaghat Pharmacy"
+   ],
+   "code": "8906018100157",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Parivar"
+   ],
+   "code": "8906008630305",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parivar Sugar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baidyanath"
+   ],
+   "code": "8901220600372",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baidyanath Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "smart one"
+   ],
+   "code": "8909177008210",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "smart one sugar",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "4901049749928",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Zandu pure honey",
+   "owner": "",
+   "quantity": "650g"
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "3004136380620",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "haccp",
+    "GMP"
+   ],
+   "name": "Wild forest honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Paawak"
+   ],
+   "code": "3990020265039",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery Cubes",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "DK's",
+    "Kesar"
+   ],
+   "code": "8908006734214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Desi Gud Jaggery",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Florida Crystals"
+   ],
+   "code": "0075779311145",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "no-gmos",
+    "usda-organic",
+    "vegan",
+    "non-gmo-project",
+    "vegan-action"
+   ],
+   "name": "Organic Raw Cane Sugar",
+   "owner": "Florida Crystals, Inc.",
+   "quantity": "32 oz"
+  },
+  {
+   "brands": [
+    "parry's"
+   ],
+   "code": "8906009011318",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sugar",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922050",
+   "db": "food",
+   "labels": [],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135090713",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071731072",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rasmalai Gold"
+   ],
+   "code": "8908008252242",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Premium Jaggery pieces",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Kimia"
+   ],
+   "code": "8906105470071",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Dates Syrup",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006720336",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021920933",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "apis Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "himalayan"
+   ],
+   "code": "61992887",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "Himalayan pink rock salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "16121816",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "honey",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719119040",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Parle Mazelo Candy",
+   "owner": "",
+   "quantity": "198 g"
+  },
+  {
+   "brands": [
+    "Sunpure"
+   ],
+   "code": "8908000502987",
+   "db": "food",
+   "labels": [],
+   "name": "Sunpure Sugar",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "SNJ"
+   ],
+   "code": "8908008828287",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "granulated sugar",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "food circle"
+   ],
+   "code": "8908884700202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey gulkand",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Papas"
+   ],
+   "code": "8903023269602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Paawak"
+   ],
+   "code": "8906053813166",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469261",
+   "db": "food",
+   "labels": [],
+   "name": "Lemon Infused Honey",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "0946446320244",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Dates Syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mishti"
+   ],
+   "code": "8902195000013",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Quality Sugar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DevBhumi"
+   ],
+   "code": "8908001137102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DevBhumi Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "DiSano Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Sugar Free"
+   ],
+   "code": "8901548431108",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sugar Free Green Sweetner",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bonphool"
+   ],
+   "code": "8908018095006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bonphool Natural Mangrove Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Miltop"
+   ],
+   "code": "8902929009688",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Miltop Jaggery Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TS Girijan"
+   ],
+   "code": "8908011844014",
+   "db": "food",
+   "labels": [],
+   "name": "TS Girijan Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "8903023003633",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Daily Sugar",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021922760",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalaya Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lotus Foods"
+   ],
+   "code": "5521765330553",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Honey and Spice"
+   ],
+   "code": "8906112121034",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey and Spice Himalayan Wild Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coorg"
+   ],
+   "code": "2000000064216",
+   "db": "food",
+   "labels": [],
+   "name": "Coorg Bee Honey",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "RELIANCE"
+   ],
+   "code": "8904132907829",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "HEALTHY LIFE PURE GRADE HONEY",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Bb royal"
+   ],
+   "code": "8904256700320",
+   "db": "food",
+   "labels": [],
+   "name": "Bb royal Honey",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Lune decMiel"
+   ],
+   "code": "3088545004445",
+   "db": "food",
+   "labels": [
+    "made-in-france"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Coastal Bay confections"
+   ],
+   "code": "0639277143303",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "no-sugar"
+   ],
+   "name": "Hard Candy",
+   "owner": "",
+   "quantity": "85g"
+  },
+  {
+   "brands": [
+    "Taali"
+   ],
+   "code": "0811307030344",
+   "db": "food",
+   "labels": [
+    "no-artificial-flavors"
+   ],
+   "name": "Taali Roasted Makhna",
+   "owner": "",
+   "quantity": "58g"
+  },
+  {
+   "brands": [
+    "Honeyman"
+   ],
+   "code": "8906070210030",
+   "db": "food",
+   "labels": [],
+   "name": "Ginger with honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pro Nature 100% Organic"
+   ],
+   "code": "8904117904003",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bebe"
+   ],
+   "code": "8908016386021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fennel Cane Jaggery",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parth"
+   ],
+   "code": "0940010861003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parth jaggery",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8908018014007",
+   "db": "food",
+   "labels": [],
+   "name": "Certified Organic Wild Honey",
+   "owner": "",
+   "quantity": "530g"
+  },
+  {
+   "brands": [
+    "Gula's"
+   ],
+   "code": "8906125670420",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "GoldMine"
+   ],
+   "code": "8906053812978",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery Bites",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906081500465",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207047473",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Himalayan Natives"
+   ],
+   "code": "8906115980218",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jabsons"
+   ],
+   "code": "8904067709369",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Peanut Gud",
+   "owner": "",
+   "quantity": "210g"
+  },
+  {
+   "brands": [
+    "BeeYogi"
+   ],
+   "code": "8906091723199",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BeeYogi Honey",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Parry’s"
+   ],
+   "code": "8906009010854",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold Premium Brown Sugar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zydus Wellness"
+   ],
+   "code": "8901120146710",
+   "db": "food",
+   "labels": [],
+   "name": "sugar free",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Slurrp Farm"
+   ],
+   "code": "8906131680512",
+   "db": "food",
+   "labels": [
+    "no-additives"
+   ],
+   "name": "Date Powder",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422707252",
+   "db": "food",
+   "labels": [],
+   "name": "honey",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "just gud"
+   ],
+   "code": "8908022173202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469155",
+   "db": "food",
+   "labels": [],
+   "name": "Cinnamon Infused Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Honey Twigs"
+   ],
+   "code": "8908005469162",
+   "db": "food",
+   "labels": [],
+   "name": "Honey Twigs Vanilla Infused Honey",
+   "owner": "",
+   "quantity": "240 g"
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "8906009011004",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parry's Pure Refined - Sugar Sulphur Free Process",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Two Brothers"
+   ],
+   "code": "8906153882734",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multifloral Forest Honey",
+   "owner": "",
+   "quantity": "360g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "4901030464335",
+   "db": "food",
+   "labels": [],
+   "name": "Dabur honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "8906009011370",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "white label sugar",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "qpis"
+   ],
+   "code": "8906135093141",
+   "db": "food",
+   "labels": [],
+   "name": "Honey From The Honey Specialist Squeezy",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705448",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's Genuine Syrup Chocolate Flavor",
+   "owner": "",
+   "quantity": "600gm"
+  },
+  {
+   "brands": [
+    "Jhonson & Smith Co"
+   ],
+   "code": "8904029415833",
+   "db": "food",
+   "labels": [],
+   "name": "Glucomin-D",
+   "owner": "",
+   "quantity": "550g"
+  },
+  {
+   "brands": [
+    "Praakritik"
+   ],
+   "code": "8906095192274",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raw Sugar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parry's"
+   ],
+   "code": "0009449011301",
+   "db": "food",
+   "labels": [],
+   "name": "sugar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anveshan"
+   ],
+   "code": "8906136782396",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wild Forest Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "beecraft"
+   ],
+   "code": "8906107380163",
+   "db": "food",
+   "labels": [],
+   "name": "stingless honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088894128",
+   "db": "food",
+   "labels": [],
+   "name": "Forest Honey",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Nectaflor"
+   ],
+   "code": "7610184004928",
+   "db": "food",
+   "labels": [],
+   "name": "Acacia Honey",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262275804",
+   "db": "food",
+   "labels": [],
+   "name": "Honey Suva Dill Flower",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zandu"
+   ],
+   "code": "8901248749664",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dehaat"
+   ],
+   "code": "8906159661876",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "dehaat jaggery lumps gur",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr Brand"
+   ],
+   "code": "8908012731054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Parrys"
+   ],
+   "code": "8906009011448",
+   "db": "food",
+   "labels": [],
+   "name": "Sugar Brown",
+   "owner": "",
+   "quantity": "750 grams"
+  },
+  {
+   "brands": [
+    "Oswal"
+   ],
+   "code": "8906011676055",
+   "db": "food",
+   "labels": [],
+   "name": "desi khand",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Indigenous Honey"
+   ],
+   "code": "8908018014885",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "530g"
+  },
+  {
+   "brands": [
+    "Wayanad Premium"
+   ],
+   "code": "0006925644011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Paawak"
+   ],
+   "code": "8908020265039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PAAWAK JAGGERY CUBES",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207042935",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dabur Honey",
+   "owner": "",
+   "quantity": "1.3 kg"
+  },
+  {
+   "brands": [
+    "Sunpure"
+   ],
+   "code": "8906157630171",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Sugar Free"
+   ],
+   "code": "8901120143221",
+   "db": "food",
+   "labels": [],
+   "name": "Sugar free natura",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "bigbasket"
+   ],
+   "code": "8904256714174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Kashmir Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "24 mantra organic"
+   ],
+   "code": "8904083506911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "usda-organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Jaggery Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Rajdhani"
+   ],
+   "code": "8906125310210",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "trunativ"
+   ],
+   "code": "8908012987475",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sugar Replacer",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Bb Royal",
+    "BigBasket"
+   ],
+   "code": "8904256702492",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kolhapuri Jaggery",
+   "owner": "",
+   "quantity": "450 grams"
+  },
+  {
+   "brands": [
+    "Bb Royal"
+   ],
+   "code": "8904256710572",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sugar (Sulpherless)",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Himgiri"
+   ],
+   "code": "8908000476028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700376",
+   "db": "food",
+   "labels": [],
+   "name": "Desi Khand",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Éléphant"
+   ],
+   "code": "8908019118889",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Forest Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088069113",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906008812190",
+   "db": "food",
+   "labels": [],
+   "name": "Sugar",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "True Story"
+   ],
+   "code": "8906014888868",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Organic Jaggery Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Hatta"
+   ],
+   "code": "6297001169063",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Eatopia"
+   ],
+   "code": "8906134790102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "farmer's harvest honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic India"
+   ],
+   "code": "0801541520787",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Stevia",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296908564",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Supreme Harvest"
+   ],
+   "code": "00091201",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Supreme Harvest"
+   ],
+   "code": "00015755",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crystal Sugar",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422713024",
+   "db": "food",
+   "labels": [],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207056673",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DownUnder Honey"
+   ],
+   "code": "9421906276268",
+   "db": "food",
+   "labels": [],
+   "name": "Manuka Multifloral Honey",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

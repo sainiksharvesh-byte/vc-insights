@@ -1,0 +1,278 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:17:31+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Aqualogica"
+   ],
+   "code": "8904417308440",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Illuminate Hydra Smooth Facewash",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "beauty & planet"
+   ],
+   "code": "8901030868719",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "plant-based",
+    "Plant",
+    "not-tested-on-animals",
+    "without-paraben"
+   ],
+   "name": "Conditioner",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Hyphen"
+   ],
+   "code": "8906171510039",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "no-alcohol",
+    "without-paraben",
+    "without-sls-sles"
+   ],
+   "name": "All I Need Sunscreen SPF 50 PA++++",
+   "owner": "",
+   "quantity": "50 ml"
+  },
+  {
+   "brands": [
+    "Bare anatomy"
+   ],
+   "code": "8906157900533",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "dermatologically-tested",
+    "not-tested-on-animals",
+    "Cruelty Free and vegan",
+    "Fda",
+    "GMP"
+   ],
+   "name": "Curly intensifying leave-in conditioner",
+   "owner": "",
+   "quantity": "140 ml"
+  },
+  {
+   "brands": [
+    "Plum"
+   ],
+   "code": "8906118410644",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Plum body lovin shower gel",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vicco"
+   ],
+   "code": "8901288020501",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals"
+   ],
+   "name": "Vajradanti Tooth Powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "mCaffeine"
+   ],
+   "code": "8906129572317",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals",
+    "without-mineral-oil",
+    "without-paraben",
+    "without-silicon",
+    "without-sls-sles"
+   ],
+   "name": "Naked & Raw Coffee Body Scrub",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "Bare Anatomy"
+   ],
+   "code": "8906157900762",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals",
+    "without-paraben",
+    "without-phthalates"
+   ],
+   "name": "Anti-Dandruff Shampoo",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "mCaffeine"
+   ],
+   "code": "8906129572201",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals"
+   ],
+   "name": "Green Tea Body Wash",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "mCaffeine"
+   ],
+   "code": "8906129573888",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals",
+    "without-mineral-oil",
+    "without-silicon",
+    "without-sls-sles"
+   ],
+   "name": "mCaffeine Pumpkin Spice Latte Body Wash:",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Love beauty and planet"
+   ],
+   "code": "8901030868702",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals",
+    "plant-based",
+    "without-paraben"
+   ],
+   "name": "Argan Oil & Lavender",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "hul"
+   ],
+   "code": "8901030868689",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Love beauty and planet shampoo",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Vicco Laboratories Pvt. Ltd"
+   ],
+   "code": "8901288011004",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals"
+   ],
+   "name": "Vicco Vajradanti Paste",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "mamaearth"
+   ],
+   "code": "8906087770671",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "with-vitamin-e"
+   ],
+   "name": "mamaearth ubtan face wash",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Tac"
+   ],
+   "code": "8904422901773",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Haldi chandan soap",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Schwarzkopf"
+   ],
+   "code": "4045787725353",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "no-colorings",
+    "vegan",
+    "made-in-germany"
+   ],
+   "name": "Bonacure Frizz Away Shampoo",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Plum"
+   ],
+   "code": "8906118412495",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Plum Alcohol Free and fragrance free green tea  toner",
+   "owner": "",
+   "quantity": "200ml or 6.76 fl oz"
+  }
+ ]
+}

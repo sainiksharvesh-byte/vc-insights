@@ -1,0 +1,117 @@
+{
+ "failed": [
+  "food:cake-mixes"
+ ],
+ "fetched_at": "2026-12-06T21:19:30+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Betty Crocker"
+   ],
+   "code": "8906000212813",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Betty Crocker Complete Pancake Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Betty Crocker"
+   ],
+   "code": "8904150501504",
+   "db": "food",
+   "labels": [],
+   "name": "Complete Pancake mix",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pillsbury"
+   ],
+   "code": "8904150503843",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pancake Mix",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pillsbury"
+   ],
+   "code": "8904150503836",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pancake Mix Chocolate Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "American Pancake Co"
+   ],
+   "code": "8020099006266",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pancake Mix",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Slurrp Farm"
+   ],
+   "code": "8906131684817",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet pancake mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Slurrp farm"
+   ],
+   "code": "8906131680383",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet Pancake Mix Classic",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Pillsbury"
+   ],
+   "code": "8904150503874",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "pancake mix",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

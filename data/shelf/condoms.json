@@ -1,0 +1,83 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:32:21+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Skore"
+   ],
+   "code": "8906007130936",
+   "db": "products",
+   "labels": [],
+   "name": "Not Out",
+   "owner": "",
+   "quantity": "10"
+  },
+  {
+   "brands": [
+    "Man force"
+   ],
+   "code": "8904103330717",
+   "db": "beauty",
+   "labels": [],
+   "name": "EPIC pleasure condoms",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Epic"
+   ],
+   "code": "8904103330755",
+   "db": "beauty",
+   "labels": [],
+   "name": "Manforce extra dotted",
+   "owner": "",
+   "quantity": "10 pcs"
+  },
+  {
+   "brands": [
+    "Skore"
+   ],
+   "code": "01311240",
+   "db": "beauty",
+   "labels": [],
+   "name": "Skin Thin",
+   "owner": "",
+   "quantity": "10 pcs"
+  },
+  {
+   "brands": [
+    "Skore"
+   ],
+   "code": "8906007130820",
+   "db": "beauty",
+   "labels": [],
+   "name": "Skore strawberry",
+   "owner": "",
+   "quantity": "10 N"
+  },
+  {
+   "brands": [
+    "Skore"
+   ],
+   "code": "8906007130967",
+   "db": "beauty",
+   "labels": [],
+   "name": "Skore shades",
+   "owner": "",
+   "quantity": "10 N"
+  },
+  {
+   "brands": [
+    "Skore"
+   ],
+   "code": "8906007130882",
+   "db": "beauty",
+   "labels": [],
+   "name": "Skore  chocolate",
+   "owner": "",
+   "quantity": "10 N"
+  }
+ ]
+}

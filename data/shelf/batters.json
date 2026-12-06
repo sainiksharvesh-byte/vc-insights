@@ -1,0 +1,48 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:08:56+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117360452",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Country Delight Idli Dosa Batter",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177022858",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Good Idly And Dosa Batter",
+   "owner": "",
+   "quantity": "2kg"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156483495",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sprouted Moong Chilla",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

@@ -1,0 +1,2876 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T20:55:31+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262200196",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Amul Masti Spiced Buttermilk 200ml",
+   "owner": "",
+   "quantity": "200mL"
+  },
+  {
+   "brands": [
+    "Amul",
+    "Amul taaza"
+   ],
+   "code": "8901262260121",
+   "db": "food",
+   "labels": [
+    "no-antibiotics",
+    "without-hormones",
+    "without-antibiotics-or-hormones"
+   ],
+   "name": "Amul Taaza Milky Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Gokul"
+   ],
+   "code": "8908000794023",
+   "db": "food",
+   "labels": [
+    "Gokul pasteurised full cream milk"
+   ],
+   "name": "Pasteurised full cream milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8906009501031",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Cow Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151863",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Amul Fresh Cream",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262150088",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Milk",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262260107",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Gold Milky Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mestla"
+   ],
+   "code": "0020357122682",
+   "db": "food",
+   "labels": [],
+   "name": "Milk",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262150064",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Amul Taaza 1ltr",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732413",
+   "db": "food",
+   "labels": [],
+   "name": "Milk shake chocolate flavour 180ml",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8906009501017",
+   "db": "food",
+   "labels": [],
+   "name": "Full cream milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151368",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moti",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262260947",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Buffalo Milk A2",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117360353",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Country Delight Buffalo Milk",
+   "owner": "",
+   "quantity": "450ml"
+  },
+  {
+   "brands": [
+    "Katraj Dairy"
+   ],
+   "code": "8906041150501",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Buttermilk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "parley Agro"
+   ],
+   "code": "8902579002329",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Smoodh toffee caramel",
+   "owner": "",
+   "quantity": "80ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262260374",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Cow Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262260954",
+   "db": "food",
+   "labels": [],
+   "name": "Buffalo Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262153331",
+   "db": "food",
+   "labels": [
+    "low-or-no-fat",
+    "low-fat",
+    "no-added-sugar"
+   ],
+   "name": "Amul Protein Blueberry Shake",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Boost energy"
+   ],
+   "code": "8901030975530",
+   "db": "food",
+   "labels": [],
+   "name": "Boost milk shake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670212",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262260091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Taaza",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151337",
+   "db": "food",
+   "labels": [],
+   "name": "Kool Strawberry Flavoured Milk",
+   "owner": "",
+   "quantity": "200 mL"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151726",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-lactose",
+    "green-dot-india"
+   ],
+   "name": "Amul Lactose Free250ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262200233",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Masti Spiced Buttermilk",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036673602",
+   "db": "food",
+   "labels": [],
+   "name": "Nandini GoodLife Toned Milk",
+   "owner": "",
+   "quantity": "1litre"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089915137",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Health Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151344",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Badam Shakers",
+   "owner": "",
+   "quantity": "200 mL"
+  },
+  {
+   "brands": [
+    "Rajhans"
+   ],
+   "code": "8908000716018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajhans Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Mahanand"
+   ],
+   "code": "8906011771842",
+   "db": "food",
+   "labels": [],
+   "name": "cow milk",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262150989",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Gold 1ltr",
+   "owner": "",
+   "quantity": "1 litre"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648920120",
+   "db": "food",
+   "labels": [],
+   "name": "Cow Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "DODLA"
+   ],
+   "code": "8906024484142",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "badam flavored milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732451",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hershey's milk shake almond flavor",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "heritage"
+   ],
+   "code": "8904089915168",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Special Long Life Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117360360",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Country Delight Cow Milk",
+   "owner": "",
+   "quantity": "450ml"
+  },
+  {
+   "brands": [
+    "Arokya",
+    "Hatsun Agro Product Ltd"
+   ],
+   "code": "8904057396166",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Arokya Toned Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089974844",
+   "db": "food",
+   "labels": [],
+   "name": "Heritage Milk Shake",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262260152",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Slim 'n' Trim",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670090",
+   "db": "food",
+   "labels": [],
+   "name": "Shubham",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262150118",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Fresh Cream 1ltr",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059639890",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Milk Shake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262261234",
+   "db": "food",
+   "labels": [],
+   "name": "Taaza Pasteurised Homogenised Toned Milk",
+   "owner": "",
+   "quantity": "170 mL"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024480380",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089918138",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Happy Full Cream Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262201001",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Spiced Buttermilk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Nutricia"
+   ],
+   "code": "8906048501511",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dexolac 1",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151313",
+   "db": "food",
+   "labels": [],
+   "name": "Kool Koko Chocolate Flavoured Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8904011302837",
+   "db": "food",
+   "labels": [
+    "Homogenized and Pasteurized"
+   ],
+   "name": "Delite",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "4906409501031",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Cow Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016415253",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jersey Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sid’s Farm"
+   ],
+   "code": "0726684792160",
+   "db": "food",
+   "labels": [
+    "low-or-no-fat",
+    "vegetarian",
+    "no-lactose",
+    "no-preservatives",
+    "green-dot-india",
+    "no-fat"
+   ],
+   "name": "High Protein Milk",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Vijaya Telangana"
+   ],
+   "code": "8907848001799",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vijaya Style Plus Arogya Lakshmi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Koyna"
+   ],
+   "code": "8906028690518",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Full Cream Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8906177761084",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives",
+    "no-lactose"
+   ],
+   "name": "High Protein Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071732444",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hershey's cookies 'n' creme flavor milk shake",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089923705",
+   "db": "food",
+   "labels": [],
+   "name": "Family Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137050036",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milma Pride",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301455",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262080118",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amulspray Infant Milk Food",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036673947",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "fsc-mix"
+   ],
+   "name": "Nandini Good Life",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "warana"
+   ],
+   "code": "8906016100814",
+   "db": "food",
+   "labels": [],
+   "name": "warana long life milk",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8907848000013",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vijaya Telangana Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826601209",
+   "db": "food",
+   "labels": [],
+   "name": "Verka Shakti Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Aroma"
+   ],
+   "code": "8908001631020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Standardised Milk",
+   "owner": "",
+   "quantity": "230 ml"
+  },
+  {
+   "brands": [
+    "Warana"
+   ],
+   "code": "0946416101712",
+   "db": "food",
+   "labels": [],
+   "name": "Warana Full Cream Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gokul"
+   ],
+   "code": "8908015845352",
+   "db": "food",
+   "labels": [],
+   "name": "Gokul Shakti",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vikas"
+   ],
+   "code": "8906105371132",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Homogenised Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Arokya"
+   ],
+   "code": "8904057397651",
+   "db": "food",
+   "labels": [],
+   "name": "Standardized Milk",
+   "owner": "",
+   "quantity": "140ml"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001021087",
+   "db": "food",
+   "labels": [],
+   "name": "Cow Milk - Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Prabhat"
+   ],
+   "code": "8906019731596",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dahi",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648921325",
+   "db": "food",
+   "labels": [],
+   "name": "Mother Dairy Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Masqati"
+   ],
+   "code": "8904002500624",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8906025503088",
+   "db": "food",
+   "labels": [],
+   "name": "Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301547",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sweetend Condensed Milk",
+   "owner": "",
+   "quantity": "200GM"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036673596",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "fsc",
+    "fsc-mix",
+    "green-dot-india"
+   ],
+   "name": "Nandini GoodLife Toned Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8904011301601",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Full Cream Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670014",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Toned Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "nandini"
+   ],
+   "code": "8906036670441",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "goodlife slim",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262080033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amulspray Infant Milk Food",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262150378",
+   "db": "food",
+   "labels": [],
+   "name": "slim 'n' trim Skimmed Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262150217",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Taaza milk 500ml",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262151269",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Amul Moti125ml",
+   "owner": "",
+   "quantity": "140ml"
+  },
+  {
+   "brands": [
+    "Visakha Dairy"
+   ],
+   "code": "8902286041239",
+   "db": "food",
+   "labels": [],
+   "name": "Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058869262",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toned Milk a+",
+   "owner": "",
+   "quantity": "1000 ml"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016410029",
+   "db": "food",
+   "labels": [],
+   "name": "Godrej Jersey Full Cream Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137050029",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Homogenised Toned Milk",
+   "owner": "",
+   "quantity": "515 ml"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117360995",
+   "db": "food",
+   "labels": [],
+   "name": "Country Delight Low Malai Milk",
+   "owner": "",
+   "quantity": "450ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262261425",
+   "db": "food",
+   "labels": [],
+   "name": "Amul A2 Gir Cow Fresh Milk",
+   "owner": "",
+   "quantity": "1 L"
+  },
+  {
+   "brands": [
+    "Pure Burst"
+   ],
+   "code": "8905507000961",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pure Burst Dairy Whitener",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089919135",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "cow milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024480175",
+   "db": "food",
+   "labels": [],
+   "name": "Dodla milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249728",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Cow Milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Organic Cow Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Srinivasa"
+   ],
+   "code": "8908011774670",
+   "db": "food",
+   "labels": [],
+   "name": "Srinivasa Full Cream Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sid's Farm"
+   ],
+   "code": "0787099803988",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sid's Farm Skim Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089994361",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heritage Buffalo milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Provilac"
+   ],
+   "code": "8908024361393",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-lactose"
+   ],
+   "name": "High Protein Milk",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8949965715135",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heritage Cow Milk",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089994293",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heritage Toned UHT Milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Sanskruti Doodh"
+   ],
+   "code": "8908005611011",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mukunda"
+   ],
+   "code": "8906061711195",
+   "db": "food",
+   "labels": [],
+   "name": "Mukunda Family Gold Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Godavari Doodh"
+   ],
+   "code": "8908021337070",
+   "db": "food",
+   "labels": [],
+   "name": "Godavari Doodh",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Humpy Farms"
+   ],
+   "code": "8906159980007",
+   "db": "food",
+   "labels": [
+    "fair-trade",
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Humpy Farms A2 Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262150811",
+   "db": "food",
+   "labels": [],
+   "name": "Calci+ milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906153561875",
+   "db": "food",
+   "labels": [],
+   "name": "Nandini Healthy Life Lite Double Toned Milk",
+   "owner": "",
+   "quantity": "135ml"
+  },
+  {
+   "brands": [
+    "Visakha Dairy"
+   ],
+   "code": "8902286051160",
+   "db": "food",
+   "labels": [],
+   "name": "Visakha Dairy Ganga Special",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083309178",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "LACTOSE FREE MILK",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Red Cow"
+   ],
+   "code": "8908002753226",
+   "db": "food",
+   "labels": [],
+   "name": "Red Cow Gold Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036674081",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089916134",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Goodness Standardised Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648920236",
+   "db": "food",
+   "labels": [],
+   "name": "Mother Dairy Full Cream Milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Namaste India"
+   ],
+   "code": "8908001700184",
+   "db": "food",
+   "labels": [],
+   "name": "Namaste India",
+   "owner": "",
+   "quantity": "230 ml"
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826301574",
+   "db": "food",
+   "labels": [],
+   "name": "Verka toned homogenized milk",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024480311",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "toned milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262261197",
+   "db": "food",
+   "labels": [],
+   "name": "Slim 'n' Trim",
+   "owner": "",
+   "quantity": "190mL"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249391",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Cow Milk Pasteurized",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262152303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Camel Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016414058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024480328",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PDDP"
+   ],
+   "code": "8906077560022",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurized Toned Milk",
+   "owner": "",
+   "quantity": "475 ml"
+  },
+  {
+   "brands": [
+    "Sudha"
+   ],
+   "code": "8906049972433",
+   "db": "food",
+   "labels": [],
+   "name": "Sudha Shakti Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058842142",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "a+ slim",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036676665",
+   "db": "food",
+   "labels": [],
+   "name": "GoodLife Pista Flavoured Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "nandini"
+   ],
+   "code": "8906036674739",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Special Toned Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8901622072012",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Vijaya Vajra",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Mother Diary"
+   ],
+   "code": "8901648920229",
+   "db": "food",
+   "labels": [],
+   "name": "Full cream Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Vijaya Telangana"
+   ],
+   "code": "8907848000129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suprabhatam UHT Processed Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Godrej Jersey"
+   ],
+   "code": "8906016410081",
+   "db": "food",
+   "labels": [],
+   "name": "Standardized Milk",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Godrej Jersey"
+   ],
+   "code": "8906016410241",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "0941402151368",
+   "db": "food",
+   "labels": [],
+   "name": "Moti UHT Treated Homogenized Toned Milk",
+   "owner": "",
+   "quantity": "450ml"
+  },
+  {
+   "brands": [
+    "Godrej"
+   ],
+   "code": "5909449414056",
+   "db": "food",
+   "labels": [],
+   "name": "Ghee",
+   "owner": "",
+   "quantity": "1 lit"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036672995",
+   "db": "food",
+   "labels": [],
+   "name": "Slim UHT Sterilised Skimmed Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036675248",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Double Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Omfed"
+   ],
+   "code": "8906043701435",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036674265",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Cow Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826601100",
+   "db": "food",
+   "labels": [],
+   "name": "Verka Gold",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Madhusudan"
+   ],
+   "code": "8906017810132",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Glass Full Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Go"
+   ],
+   "code": "8906001028444",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "fsc-mix"
+   ],
+   "name": "Go Supremo Cow's Milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117361008",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Country Delight Cow Milk",
+   "owner": "",
+   "quantity": "450ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036675750",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nandini GoodLife Plus Toned Milk 1ltr",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Nilgiri's"
+   ],
+   "code": "8901018000889",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Rich",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016410128",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Godrej Jersey Rich Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Godrej My Farm"
+   ],
+   "code": "8906016415178",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Godrej My Farm Cow Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Sid's Farm"
+   ],
+   "code": "8905694508240",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Sid's Farm Cow Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Family Milk"
+   ],
+   "code": "8904124107442",
+   "db": "food",
+   "labels": [],
+   "name": "Family Milk Pasteurised Homogenised Standarised Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262150095",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Gold Milk 200ml",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648922827",
+   "db": "food",
+   "labels": [],
+   "name": "Mother Dairy Super-T Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648923138",
+   "db": "food",
+   "labels": [],
+   "name": "Mother Dairy Super-T Milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "MilkyMist"
+   ],
+   "code": "8904083301394",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MilkyMist Double Toned Milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249063",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Organic Farm Fresh Cow Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Milchy Milk"
+   ],
+   "code": "8908015184017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milchy Milk Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Srichakra"
+   ],
+   "code": "8908011093627",
+   "db": "food",
+   "labels": [],
+   "name": "Srichakra Buffalo Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Sudha"
+   ],
+   "code": "8906049971894",
+   "db": "food",
+   "labels": [],
+   "name": "Sudha milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Keventer"
+   ],
+   "code": "8901553111040",
+   "db": "food",
+   "labels": [],
+   "name": "Metro Rich Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262110068",
+   "db": "food",
+   "labels": [],
+   "name": "Sagar Skimmed Milk Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Farmer Fresh"
+   ],
+   "code": "8906080810237",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Skimmed Milk Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648027638",
+   "db": "food",
+   "labels": [],
+   "name": "Dailycious",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Madushudan"
+   ],
+   "code": "8906017810125",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Madhusudan Homogenized Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Go"
+   ],
+   "code": "8906001028222",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Daily Milk 1ltr",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Dodla"
+   ],
+   "code": "8906024480878",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cow Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "15486196",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8906025503095",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Pasturesized And Homogenized Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063402089",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy whitener",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826903105",
+   "db": "food",
+   "labels": [
+    "no-trans-fat"
+   ],
+   "name": "Pio' -  Badam",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036676290",
+   "db": "food",
+   "labels": [],
+   "name": "Santhrupthi Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8907848000006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648095163",
+   "db": "food",
+   "labels": [],
+   "name": "Mother Dairy UHT Toned Milk 1ltr",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648000860",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Flavoured Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826601506",
+   "db": "food",
+   "labels": [],
+   "name": "Milk (low Fat)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Verka"
+   ],
+   "code": "8901826601308",
+   "db": "food",
+   "labels": [],
+   "name": "Milk (6% Fat)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670243",
+   "db": "food",
+   "labels": [],
+   "name": "Nandini Toned milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Vikas"
+   ],
+   "code": "8906105370364",
+   "db": "food",
+   "labels": [],
+   "name": "Full Cream Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648920434",
+   "db": "food",
+   "labels": [],
+   "name": "Live lite low fat milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "sangam"
+   ],
+   "code": "8902133051374",
+   "db": "food",
+   "labels": [],
+   "name": "Milk",
+   "owner": "",
+   "quantity": "150ml"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117361275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Natural Cow Milk 2x Protein",
+   "owner": "",
+   "quantity": "425ml"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648001904",
+   "db": "food",
+   "labels": [],
+   "name": "Super T Milk",
+   "owner": "",
+   "quantity": "140ml"
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124107497",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurized Double Toned Milk",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "Sid’s Farm"
+   ],
+   "code": "8905694508257",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "A2 Buffalo Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Akshayakalpa"
+   ],
+   "code": "8908003249759",
+   "db": "food",
+   "labels": [],
+   "name": "Organic Slim Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Arokya"
+   ],
+   "code": "8904057395107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Standardized Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Garant"
+   ],
+   "code": "7311043002245",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "no-lactose",
+    "se-eko-01",
+    "krav",
+    "fran-sverige"
+   ],
+   "name": "Laktosfri ekologisk mellanmjölkdryck, 1,5% fett",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Pran"
+   ],
+   "code": "0831730007300",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Sid’s Farm"
+   ],
+   "code": "0726684792221",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Pampa"
+   ],
+   "code": "0810036563031",
+   "db": "food",
+   "labels": [],
+   "name": "Condensed Milk",
+   "owner": "",
+   "quantity": "14 oz"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262153416",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Calci+ Milk",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089994354",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "fsc",
+    "fsc-mix",
+    "green-dot-india"
+   ],
+   "name": "Lite Fit Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Purabi"
+   ],
+   "code": "8908012365785",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Purabi milk 1ltr",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8904011316001",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Skimmed Milk Powder Spray Dried",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089995481",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nourish+ Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "MilkyMist"
+   ],
+   "code": "8904083300403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Milk Shake",
+   "owner": "",
+   "quantity": "170 ml"
+  },
+  {
+   "brands": [
+    "Vijaya Telangana"
+   ],
+   "code": "8907848000075",
+   "db": "food",
+   "labels": [],
+   "name": "Standardized Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089915144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Sudha"
+   ],
+   "code": "8906049970026",
+   "db": "food",
+   "labels": [],
+   "name": "Sudha Pasteurised Double Toned Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023644028",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Pragati"
+   ],
+   "code": "8906060690941",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8906177761329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-lactose",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Organic High Protein Cow Milk Elaichi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8904011302844",
+   "db": "food",
+   "labels": [],
+   "name": "Gold Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059637605",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turbo Protein Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "3948262153423",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-lactose",
+    "green-dot-india"
+   ],
+   "name": "High Protein Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parlé Agro"
+   ],
+   "code": "8902579004279",
+   "db": "food",
+   "labels": [],
+   "name": "Smoodh Kesar Badam",
+   "owner": "",
+   "quantity": "150 ml"
+  },
+  {
+   "brands": [
+    "Milma"
+   ],
+   "code": "8906137050012",
+   "db": "food",
+   "labels": [],
+   "name": "Milma Prime",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Keventer"
+   ],
+   "code": "8901553000092",
+   "db": "food",
+   "labels": [],
+   "name": "Keventer Toned milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Red Cow"
+   ],
+   "code": "8908002753264",
+   "db": "food",
+   "labels": [],
+   "name": "Double Toned Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "provilac"
+   ],
+   "code": "8908024361553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-lactose"
+   ],
+   "name": "provilac high protein milk",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8904011302868",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea Mate",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906153564050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "n-pro milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262153737",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Double Toned Milk 1.5% Fat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089995535",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Cow Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262152860",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Buffalo milk A2 milk",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Milking"
+   ],
+   "code": "8908023259479",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Cow Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8004011301561",
+   "db": "food",
+   "labels": [],
+   "name": "Aavin Blue Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648004424",
+   "db": "food",
+   "labels": [],
+   "name": "Fit Life Low Fat Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sudha"
+   ],
+   "code": "8906049970033",
+   "db": "food",
+   "labels": [],
+   "name": "Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036673749",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036673732",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Mazoon"
+   ],
+   "code": "6073000050836",
+   "db": "food",
+   "labels": [],
+   "name": "Long Life Full Fat Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036679741",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Standardized milk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "3948262151726",
+   "db": "food",
+   "labels": [
+    "no-lactose"
+   ],
+   "name": "Lactose Free Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262100014",
+   "db": "food",
+   "labels": [],
+   "name": "Whole Milk Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Watania"
+   ],
+   "code": "6281062510537",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Full Fat Fresh Camel Milk",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083323297",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-lactose",
+    "green-dot-india"
+   ],
+   "name": "Milky Mist Lactose Free High Protein Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648920328",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670342",
+   "db": "food",
+   "labels": [],
+   "name": "Toned milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089917131",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Double Toned milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dodla Dairy"
+   ],
+   "code": "8906024480366",
+   "db": "food",
+   "labels": [],
+   "name": "Toned Milk",
+   "owner": "",
+   "quantity": "500ml"
+  }
+ ]
+}

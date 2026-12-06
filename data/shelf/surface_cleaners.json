@@ -1,0 +1,39 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:33:04+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Home Ninja"
+   ],
+   "code": "8905507156453",
+   "db": "products",
+   "labels": [],
+   "name": "Disinfectant Surface Cleaner(Floral)",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "hul"
+   ],
+   "code": "8909106024014",
+   "db": "products",
+   "labels": [],
+   "name": "vim floor cleaner",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vim"
+   ],
+   "code": "8909106020504",
+   "db": "products",
+   "labels": [],
+   "name": "Vim Ultrapro Floor Cleaner",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

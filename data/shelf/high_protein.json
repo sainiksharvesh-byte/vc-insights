@@ -1,0 +1,401 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:22:19+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Protinex"
+   ],
+   "code": "8906048501450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins"
+   ],
+   "name": "Protinex creamy vanilla",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "epigama"
+   ],
+   "code": "8906059635090",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "Greek yogurt",
+   "owner": "",
+   "quantity": "85g"
+  },
+  {
+   "brands": [
+    "MYFITNESS"
+   ],
+   "code": "8904327601914",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "MYFITNESS Peanut Butter Smooth - Dark Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daadi's"
+   ],
+   "code": "8906000920046",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "high-proteins",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Crisp Wheat Khakhra - Masala",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089929110",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Total Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "8904335603429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins",
+    "6.3-Breakfast Cereal"
+   ],
+   "name": "26g High Protein Oats Dark Chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004400212",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins",
+    "rich-in-vegetable-protein"
+   ],
+   "name": "Soya Chips",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335603412",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Super Muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Hollicks"
+   ],
+   "code": "8901030927690",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins",
+    "no-added-sugar"
+   ],
+   "name": "Holics",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bagrry's"
+   ],
+   "code": "8902710100600",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059635014",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins",
+    "no-preservatives"
+   ],
+   "name": "Greek Yogurt Mango Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Epigamia"
+   ],
+   "code": "8906059636004",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "Greek yogurt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081122421",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "source-of-proteins",
+    "high-proteins",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres"
+   ],
+   "name": "Happilo chia seeds",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906010070267",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins",
+    "no-additives"
+   ],
+   "name": "Maida",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Molsi's"
+   ],
+   "code": "8906021061209",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "cashews blissfully salted",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144625",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "Muesli+ Almond+Quinoa Crunch",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "yogabar"
+   ],
+   "code": "8908005144052",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "multigrain energy bar",
+   "owner": "",
+   "quantity": "228g"
+  },
+  {
+   "brands": [
+    "KDK"
+   ],
+   "code": "8908002787023",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins",
+    "no-cholesterol"
+   ],
+   "name": "Tofu",
+   "owner": "",
+   "quantity": "110g"
+  },
+  {
+   "brands": [
+    "Pankaj's"
+   ],
+   "code": "8904097150445",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Eggless Cake Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ultrapop"
+   ],
+   "code": "8906098670076",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres"
+   ],
+   "name": "PERI PERI THRILLER POPCORN",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "Daadi's"
+   ],
+   "code": "8906000921555",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-fibre",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-fibres",
+    "high-proteins"
+   ],
+   "name": "Daadi's Peri Peri Khakhra",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "British Mushroom"
+   ],
+   "code": "8908004722008",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "high-proteins"
+   ],
+   "name": "White Buttons",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Sundrop"
+   ],
+   "code": "8901512939302",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Snacko Honey Roasted Peanuts",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Super Gram"
+   ],
+   "code": "8908029375012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-fibre",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-fibres",
+    "high-proteins"
+   ],
+   "name": "Super Gram Protein Nacho Chips Italian Cheese",
+   "owner": "",
+   "quantity": "50g"
+  }
+ ]
+}

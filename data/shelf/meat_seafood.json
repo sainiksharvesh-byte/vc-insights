@@ -1,0 +1,396 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T21:21:10+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Bourn vita"
+   ],
+   "code": "7622202026683",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Bournvita Shakti 75g pp",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Cup Noodles"
+   ],
+   "code": "8901014004935",
+   "db": "food",
+   "labels": [],
+   "name": "spiced chunky chicken",
+   "owner": "",
+   "quantity": "1 70g"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8906065169824",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Nuggets ITC",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Sadia"
+   ],
+   "code": "7893000558915",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Griller",
+   "owner": "",
+   "quantity": "1500 g"
+  },
+  {
+   "brands": [
+    "7985"
+   ],
+   "code": "8903285074280",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "zw-bio-149"
+   ],
+   "name": "zaid",
+   "owner": "",
+   "quantity": "khan"
+  },
+  {
+   "brands": [
+    "Zorabian"
+   ],
+   "code": "8906038230223",
+   "db": "food",
+   "labels": [
+    "iso-22000"
+   ],
+   "name": "Chicken Salami",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Prasuma"
+   ],
+   "code": "8906107170054",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Sausage",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cipla"
+   ],
+   "code": "8901117255258",
+   "db": "food",
+   "labels": [],
+   "name": "Cipla Levolin Inhaler",
+   "owner": "",
+   "quantity": "12 g"
+  },
+  {
+   "brands": [
+    "ITC Master Chef"
+   ],
+   "code": "8906065169671",
+   "db": "food",
+   "labels": [],
+   "name": "ITC Master Chef Desi Style Chicken Patty",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Une histoire de goût"
+   ],
+   "code": "3389090011088",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Le Père Eugène"
+   ],
+   "code": "3394610000404",
+   "db": "food",
+   "labels": [],
+   "name": "Rillettes de saumon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Noel"
+   ],
+   "code": "8410783122813",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "products-for-professional-use",
+    "Environment friendly"
+   ],
+   "name": "Chorizo Barbecue",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014002566",
+   "db": "food",
+   "labels": [],
+   "name": "Top Ramen",
+   "owner": "",
+   "quantity": "500 grams"
+  },
+  {
+   "brands": [
+    "Sumeru"
+   ],
+   "code": "8901688121013",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken pops Piri Piri",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "FTH"
+   ],
+   "code": "8904305600649",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken curry cut",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Meatzza"
+   ],
+   "code": "8904055900679",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Chicken jumbo hotdog",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Alteña's Nopales",
+    "Laugar"
+   ],
+   "code": "0012345678905",
+   "db": "food",
+   "labels": [
+    "nutriscore",
+    "green-dot",
+    "nutriscore-grade-a"
+   ],
+   "name": "Whole Leaves Cactus",
+   "owner": "GOOD & GATHER",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Prasuma"
+   ],
+   "code": "8906107174915",
+   "db": "food",
+   "labels": [],
+   "name": "Everyday Chicken Breast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Meatigo"
+   ],
+   "code": "8906107175066",
+   "db": "food",
+   "labels": [],
+   "name": "Pulled Smoked Chicken",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Master Chef"
+   ],
+   "code": "8906065169930",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Spicy Chicken Grill Patty",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Prasuma"
+   ],
+   "code": "8908000791077",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Chicken Seekh Kebab",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Venky's"
+   ],
+   "code": "8904043603971",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Spicy and Crispy Chicken Wings",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Godrej Yummiez"
+   ],
+   "code": "8902756800236",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Crispy Chicken Bites",
+   "owner": "",
+   "quantity": "225g (175g + 50g atomic sauce)"
+  },
+  {
+   "brands": [
+    "Osoul"
+   ],
+   "code": "6287005150549",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Liver",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Woolworths"
+   ],
+   "code": "9300633929169",
+   "db": "food",
+   "labels": [
+    "australian-made"
+   ],
+   "name": "Chunk Light Tuna",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "John West"
+   ],
+   "code": "5000171010025",
+   "db": "food",
+   "labels": [
+    "sustainable",
+    "sustainable-fishery",
+    "green-dot",
+    "sustainable-seafood-msc"
+   ],
+   "name": "Wild Pacific Red Salmon",
+   "owner": "",
+   "quantity": "210 g"
+  },
+  {
+   "brands": [
+    "Princes"
+   ],
+   "code": "5000232192202",
+   "db": "food",
+   "labels": [
+    "sustainable",
+    "sustainable-fishery",
+    "sustainable-seafood-msc"
+   ],
+   "name": "FOOD",
+   "owner": "",
+   "quantity": "125 g"
+  },
+  {
+   "brands": [
+    "IFB"
+   ],
+   "code": "0813210000001",
+   "db": "food",
+   "labels": [],
+   "name": "Fresh Catch Basa Fish Fillets",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Golden Prize"
+   ],
+   "code": "8852111021274",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Tuna",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Better Fish"
+   ],
+   "code": "0890150002678",
+   "db": "food",
+   "labels": [
+    "fair-trade"
+   ],
+   "name": "Barramundi",
+   "owner": "",
+   "quantity": "113g"
+  },
+  {
+   "brands": [
+    "Meatigo"
+   ],
+   "code": "8906107175356",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Atlantic Smoked Salmon Slices",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}
