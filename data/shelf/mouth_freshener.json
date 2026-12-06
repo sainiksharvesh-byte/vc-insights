@@ -1,0 +1,63 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:43:42+00:00",
+ "packs": [
+  {
+   "brands": [
+    "WRIGLEYS"
+   ],
+   "code": "8906002488551",
+   "db": "food",
+   "labels": [],
+   "name": "Doublemint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PERFETTI"
+   ],
+   "code": "8901393017953",
+   "db": "food",
+   "labels": [],
+   "name": "Mentos - Mint Flavour, Chewy Toffee",
+   "owner": "",
+   "quantity": "36.4g"
+  },
+  {
+   "brands": [
+    "Double mint"
+   ],
+   "code": "0940310088490",
+   "db": "food",
+   "labels": [],
+   "name": "Double mint chewy mint",
+   "owner": "",
+   "quantity": "30.4g"
+  },
+  {
+   "brands": [
+    "The Green Ritual"
+   ],
+   "code": "8909900155136",
+   "db": "food",
+   "labels": [
+    "FSSAI"
+   ],
+   "name": "Rooted Mints",
+   "owner": "",
+   "quantity": "10 tea bags"
+  },
+  {
+   "brands": [
+    "Center Fresh"
+   ],
+   "code": "8901393024814",
+   "db": "food",
+   "labels": [],
+   "name": "Center Fresh Mints",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

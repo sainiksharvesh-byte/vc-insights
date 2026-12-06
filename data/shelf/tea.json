@@ -1,0 +1,3348 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:15:09+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030779282",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea honey lemon 25 Tea Bags",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030779640",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton GREEN TEA LEMON ZEST",
+   "owner": "",
+   "quantity": "25 × 1.3g"
+  },
+  {
+   "brands": [
+    "Lipton",
+    "Unilever"
+   ],
+   "code": "8901030783241",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lipton Green Tea honey lemon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico",
+    "Unilever",
+    "Lipton"
+   ],
+   "code": "8901030779312",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton Green Tea",
+   "owner": "",
+   "quantity": "25N"
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095000031",
+   "db": "food",
+   "labels": [],
+   "name": "Tea Powder",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030962226",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton",
+   "owner": "",
+   "quantity": "25 N"
+  },
+  {
+   "brands": [
+    "brooke bond"
+   ],
+   "code": "8901030456381",
+   "db": "food",
+   "labels": [
+    "ethical-tea-partnership"
+   ],
+   "name": "Taaza tea",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "SOCIETY"
+   ],
+   "code": "8901095001496",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Flavour Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vikram"
+   ],
+   "code": "8906007780056",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vikram Kadak Dust Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Girnar"
+   ],
+   "code": "8901037010920",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desi Kahwa Green Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030985812",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "3 Roses Tea",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052005062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Tea Agni",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747001553",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wagh bakri tea",
+   "owner": "",
+   "quantity": "250gm"
+  },
+  {
+   "brands": [
+    "Sapat"
+   ],
+   "code": "8906008630046",
+   "db": "food",
+   "labels": [],
+   "name": "Parivar Tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "GS TEA"
+   ],
+   "code": "8906014611589",
+   "db": "food",
+   "labels": [],
+   "name": "Assam Golden",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Brooke Bond",
+    "Unilever"
+   ],
+   "code": "8901030882548",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brooke Bond Red Label NaturalCare",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095003018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Society tea 500 g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095004022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SOCIETY TEA",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pritam's Mast"
+   ],
+   "code": "8906123570036",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pritam's Mast Cha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vikram"
+   ],
+   "code": "8906007780018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vikram Kadak Dust Tea",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Lamsa"
+   ],
+   "code": "8908002584103",
+   "db": "food",
+   "labels": [],
+   "name": "Export Quality flavoured tea",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030987397",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton green tea  clear and  light",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030781063",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea Honey Lemon",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030877124",
+   "db": "food",
+   "labels": [],
+   "name": "Brooke Bond Red Label",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747001546",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wagh Bakri tea",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Teacountry"
+   ],
+   "code": "8903363006608",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Honey lemon green tea",
+   "owner": "",
+   "quantity": "37.5g"
+  },
+  {
+   "brands": [
+    "Teacountry"
+   ],
+   "code": "8903363007278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tulsi green tea",
+   "owner": "",
+   "quantity": "37.5g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030962219",
+   "db": "food",
+   "labels": [],
+   "name": "LIPTON GREEN TEA 10 PIC",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "HOTEL KING"
+   ],
+   "code": "8908000173033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "HOTEL KING CTC TEA",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8901052008193",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Tea Agni",
+   "owner": "",
+   "quantity": "1.5kg"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030624230",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brooke Bond  taj mahal tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030807602",
+   "db": "food",
+   "labels": [],
+   "name": "Taj Mahal",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030987403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lipton GREEN TEA CLEAR & LIGHT 250 g",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747002529",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Loose green tea",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052010615",
+   "db": "food",
+   "labels": [],
+   "name": "Premium",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052000906",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata tea Gold",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030918810",
+   "db": "food",
+   "labels": [],
+   "name": "Brooke Bond Taaza tea",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052006359",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea",
+   "owner": "",
+   "quantity": "25u"
+  },
+  {
+   "brands": [
+    "The Pahadi Story"
+   ],
+   "code": "8908015703492",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot",
+    "green-dot-india",
+    "Fssai"
+   ],
+   "name": "Masala Chai",
+   "owner": "",
+   "quantity": "175g"
+  },
+  {
+   "brands": [
+    "Girnar"
+   ],
+   "code": "8901037221517",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Girnar Royal Cup Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PR Golden Tea"
+   ],
+   "code": "8939217882562",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PR Golden Tea",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "Blue Tokai"
+   ],
+   "code": "8904384814005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Coffee",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "TATA Tea"
+   ],
+   "code": "8901052020706",
+   "db": "food",
+   "labels": [],
+   "name": "Chakra Gold",
+   "owner": "",
+   "quantity": "6g"
+  },
+  {
+   "brands": [
+    "Brooke Bond",
+    "Taaza",
+    "Unilever"
+   ],
+   "code": "8909106024434",
+   "db": "food",
+   "labels": [],
+   "name": "Taaza",
+   "owner": "",
+   "quantity": "33 g"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747000440",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Assam Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Teabox"
+   ],
+   "code": "0723172769604",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Organic Chamomile Green Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic India"
+   ],
+   "code": "0801541070435",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "organic",
+    "halal",
+    "usda-organic",
+    "non-gmo-project"
+   ],
+   "name": "TULSI GREEN TEA CLASSIC",
+   "owner": "",
+   "quantity": "43.75 g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052005161",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Tea Gold Care",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "3 Roses"
+   ],
+   "code": "8901030987342",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "3 Roses Natural Care Tea",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Brooke bond",
+    "Taj Mahal"
+   ],
+   "code": "8901030631009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea Bags",
+   "owner": "",
+   "quantity": "47.5"
+  },
+  {
+   "brands": [
+    "Daily",
+    "Society"
+   ],
+   "code": "8901095001465",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Flavour Instant Tea Premix",
+   "owner": "",
+   "quantity": "14 g"
+  },
+  {
+   "brands": [
+    "Daily Pour"
+   ],
+   "code": "8904293731189",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Pour Gold Tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Tata tea"
+   ],
+   "code": "8901052006052",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Tea Agni Elaichi Chai",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747003854",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shudh kahwa green tea",
+   "owner": "",
+   "quantity": "25u"
+  },
+  {
+   "brands": [
+    "Blue Tea"
+   ],
+   "code": "8906153090467",
+   "db": "food",
+   "labels": [],
+   "name": "Blue Tea Chamomile Flower Herbal Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917071",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic  dust tea",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917064",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aarambh Danedar Assam Tea",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Ripple Tea"
+   ],
+   "code": "8906033261444",
+   "db": "food",
+   "labels": [],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052000913",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold Tata tea 1kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "City gold"
+   ],
+   "code": "8908000275225",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "City  gold premium",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "TATA"
+   ],
+   "code": "8901052006243",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "TATA TEA Gold care",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "4901034779312",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea Tulsi natura",
+   "owner": "",
+   "quantity": "25N"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747001164",
+   "db": "food",
+   "labels": [],
+   "name": "Strong dust tea",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747000341",
+   "db": "food",
+   "labels": [],
+   "name": "Mili strong leaf tea",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747000426",
+   "db": "food",
+   "labels": [],
+   "name": "Navchetan",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Red Label"
+   ],
+   "code": "8901030877179",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Label tea",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030439537",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "taaza dust",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "8903023281024",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Choice CTC Leaf Tea",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Ripple"
+   ],
+   "code": "8906033261215",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ripple Tea",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Vahdam"
+   ],
+   "code": "8901205039357",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vahdam Matcha Green Tea",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Sanjivani"
+   ],
+   "code": "8908009247001",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sanjivani Tea",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "The Smooth Swing"
+   ],
+   "code": "8906177610016",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Caramel Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8909106010062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brooke Bond Red Label Masala Tea Premix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052034598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Tea Agni",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023012017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Extra Strong Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Girnar"
+   ],
+   "code": "8901037009986",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Royal Cup Tea Premium CTC Leaf",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TE-A-ME"
+   ],
+   "code": "8901035054513",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Assam Tea",
+   "owner": "",
+   "quantity": "100 tea bags"
+  },
+  {
+   "brands": [
+    "Taaza"
+   ],
+   "code": "8909106026186",
+   "db": "food",
+   "labels": [],
+   "name": "Tea",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030987359",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "3 Roses Natural Care",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "The Green Ritual"
+   ],
+   "code": "8909900155112",
+   "db": "food",
+   "labels": [],
+   "name": "Heaven's Velvet",
+   "owner": "",
+   "quantity": "10 pieces"
+  },
+  {
+   "brands": [
+    "The Green Ritual"
+   ],
+   "code": "8909900155136",
+   "db": "food",
+   "labels": [
+    "FSSAI"
+   ],
+   "name": "Rooted Mints",
+   "owner": "",
+   "quantity": "10 tea bags"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030684777",
+   "db": "food",
+   "labels": [],
+   "name": "Green Tea (honey lemon flavour)",
+   "owner": "",
+   "quantity": "25 tea bags"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207021718",
+   "db": "food",
+   "labels": [],
+   "name": "Hot Sip Ayurvedic Kaadha15120g",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030658761",
+   "db": "food",
+   "labels": [],
+   "name": "Taj Mahal tea leaves 500 g",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Taj Mahal"
+   ],
+   "code": "8901030681530",
+   "db": "food",
+   "labels": [],
+   "name": "Tea bags",
+   "owner": "",
+   "quantity": "25"
+  },
+  {
+   "brands": [
+    "Red label tea"
+   ],
+   "code": "8901030406256",
+   "db": "food",
+   "labels": [],
+   "name": "tea",
+   "owner": "",
+   "quantity": "500 gram"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207043802",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedic Tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "AVT"
+   ],
+   "code": "8902042302123",
+   "db": "food",
+   "labels": [],
+   "name": "Tea Premix",
+   "owner": "",
+   "quantity": "216g"
+  },
+  {
+   "brands": [
+    "Honest Tea"
+   ],
+   "code": "8901764952029",
+   "db": "food",
+   "labels": [],
+   "name": "Honest Tea with organic green tea Mango flavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030987328",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brooke Bond 3 Roses Natural Care",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052005604",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Tea Chakra Gold",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052003839",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Tea Agni",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Brook Bond"
+   ],
+   "code": "8901030406249",
+   "db": "food",
+   "labels": [],
+   "name": "Red Lable Tea",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "04621831",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052087808",
+   "db": "food",
+   "labels": [],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "G Happy Day"
+   ],
+   "code": "8904308401977",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "roshi"
+   ],
+   "code": "8908015856068",
+   "db": "food",
+   "labels": [],
+   "name": "Assorted Tea Collection",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke bond",
+    "Taj Mahal"
+   ],
+   "code": "8901030681547",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taj Mahal tea bags",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052087600",
+   "db": "food",
+   "labels": [],
+   "name": "Tetley tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030752902",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052005154",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold Care",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052087594",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GREEN TEA Classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Goodricke"
+   ],
+   "code": "8904013451229",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Symphony GREEN TEA HONEY & LEMON",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chai Point"
+   ],
+   "code": "8908002579413",
+   "db": "food",
+   "labels": [],
+   "name": "Cardamom Chai",
+   "owner": "",
+   "quantity": "14 g"
+  },
+  {
+   "brands": [
+    "NutrOVally"
+   ],
+   "code": "8906151000406",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Green Tea Tea Bags",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Goodricke"
+   ],
+   "code": "8904013460207",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Goodricke roasted Darjeeling tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052007219",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tetley Immuno Chai",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Chamraj"
+   ],
+   "code": "8906009340401",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Chai",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Flipkart"
+   ],
+   "code": "8904293731165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Pour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030937576",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lipton Green Tea Honey Lemon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maison & Co"
+   ],
+   "code": "0783942606690",
+   "db": "food",
+   "labels": [],
+   "name": "chocolate herbal tea",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Duncans"
+   ],
+   "code": "08774440",
+   "db": "food",
+   "labels": [],
+   "name": "Darjeeling Tea",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030515293",
+   "db": "food",
+   "labels": [],
+   "name": "Green Tea- Honey Lemon",
+   "owner": "",
+   "quantity": "10 tea bags x 1.6g each"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030553134",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton Green tea",
+   "owner": "",
+   "quantity": "13g"
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052087426",
+   "db": "food",
+   "labels": [],
+   "name": "Green tea",
+   "owner": "",
+   "quantity": "30 unit"
+  },
+  {
+   "brands": [
+    "Golden Victoria"
+   ],
+   "code": "8901035056876",
+   "db": "food",
+   "labels": [],
+   "name": "Thé",
+   "owner": "",
+   "quantity": "37g"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030577697",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton green tea honey lemon",
+   "owner": "",
+   "quantity": "25 N * 1.6 g"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030674570",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brooke Bond Red Label Natural Care Flavoured Tea",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Tea"
+   ],
+   "code": "8908000339361",
+   "db": "food",
+   "labels": [],
+   "name": "Karak tea Instant Premix",
+   "owner": "",
+   "quantity": "Beverage Preparation"
+  },
+  {
+   "brands": [
+    "Shahi Pradhan"
+   ],
+   "code": "0769807241992",
+   "db": "food",
+   "labels": [
+    "gost",
+    "iso-9001",
+    "iso-9001-2015",
+    "FSSAI- 22719712000135"
+   ],
+   "name": "Shahi Pradhan Gold Special Mix Tea",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "Hi-Tea"
+   ],
+   "code": "8901357000472",
+   "db": "food",
+   "labels": [],
+   "name": "Hi-Tea",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052030330",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Tea",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052004034",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold",
+   "owner": "",
+   "quantity": "750 g"
+  },
+  {
+   "brands": [
+    "vagh Bakari"
+   ],
+   "code": "8901747003861",
+   "db": "food",
+   "labels": [
+    "100-natural"
+   ],
+   "name": "premium spiced tea",
+   "owner": "",
+   "quantity": "500g."
+  },
+  {
+   "brands": [
+    "Tata tea"
+   ],
+   "code": "8901052034574",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Agni 1kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Full Bloom"
+   ],
+   "code": "48013623",
+   "db": "food",
+   "labels": [],
+   "name": "Fb tea 500 (11)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata tea"
+   ],
+   "code": "8901052004652",
+   "db": "food",
+   "labels": [],
+   "name": "Tata tea premium",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Tata tea"
+   ],
+   "code": "8901052000098",
+   "db": "food",
+   "labels": [],
+   "name": "Tata tea gold",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Goodricke"
+   ],
+   "code": "8904013460023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thurbo DARJEELING TEA WHOLE LEAF",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030722059",
+   "db": "food",
+   "labels": [],
+   "name": "Taj Mahal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Brook Bond"
+   ],
+   "code": "8901030658778",
+   "db": "food",
+   "labels": [],
+   "name": "Taj Mahal 1kg",
+   "owner": "",
+   "quantity": "1 KG"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030781087",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton GREEN TEA PURE & LIGHT 250 g",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Goodricke"
+   ],
+   "code": "8904013460016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Goodricke Thurbo DARJEELING TEA WHOLE LEAF",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Goodricke"
+   ],
+   "code": "8904013460191",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Goodricke  ROASTED DARJEELING TEA",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747000631",
+   "db": "food",
+   "labels": [],
+   "name": "Tea levaves",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "AVT"
+   ],
+   "code": "8902042113439",
+   "db": "food",
+   "labels": [],
+   "name": "AVT premium tea bage",
+   "owner": "",
+   "quantity": "100 bags"
+  },
+  {
+   "brands": [
+    "AVT"
+   ],
+   "code": "8902042300501",
+   "db": "food",
+   "labels": [],
+   "name": "AVT premium leaf tea",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8901052010318",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea  premium 250gm",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Organic india"
+   ],
+   "code": "0801541100507",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "organic",
+    "usda-organic",
+    "non-gmo-project"
+   ],
+   "name": "Tulsi Original",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Tea Honey and Lemon",
+   "owner": "",
+   "quantity": "25N"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917651",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea bags 100% Assam Tea",
+   "owner": "",
+   "quantity": "25 bags"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917675",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Tea",
+   "owner": "",
+   "quantity": "25 N"
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052004669",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tetley GREEN TEA NATURAL MANGO FLAVOUR",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917057",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "danedar  assam tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "City Gold"
+   ],
+   "code": "8908000275089",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "premium tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917095",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kadak  tea",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030921407",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brooke Bond Taaza tea 1kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ginni"
+   ],
+   "code": "8906036741080",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "haccp"
+   ],
+   "name": "Masala Tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Marvel"
+   ],
+   "code": "8906102210595",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "1"
+   ],
+   "code": "8901030520198",
+   "db": "food",
+   "labels": [],
+   "name": "Taj mahal tee bag",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brew House"
+   ],
+   "code": "8904132973541",
+   "db": "food",
+   "labels": [],
+   "name": "Brew House Brewed Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917101",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kadak tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Waghbakri"
+   ],
+   "code": "8901747001515",
+   "db": "food",
+   "labels": [],
+   "name": "Waghbakri Premium leaf tea jar",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Tata tea"
+   ],
+   "code": "8901052003846",
+   "db": "food",
+   "labels": [],
+   "name": "Strong leaf tea",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Waghbakri"
+   ],
+   "code": "8901747003410",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Waghbakri Navchetn tea",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8901052005109",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Agni Strong leaf tea",
+   "owner": "",
+   "quantity": "250gm"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "3948747000259",
+   "db": "food",
+   "labels": [],
+   "name": "Mili premium tea",
+   "owner": "",
+   "quantity": "250gm"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747001140",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Strong dust tea",
+   "owner": "",
+   "quantity": "250gm"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8909106014565",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red label natural care",
+   "owner": "",
+   "quantity": "575gm"
+  },
+  {
+   "brands": [
+    "Mohan lal chay"
+   ],
+   "code": "8906017790090",
+   "db": "food",
+   "labels": [],
+   "name": "Mohan lal tea",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Brooke bond"
+   ],
+   "code": "8909106014572",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red label natural care",
+   "owner": "",
+   "quantity": "575g"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "3948747000938",
+   "db": "food",
+   "labels": [],
+   "name": "Strong dust tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Girnar"
+   ],
+   "code": "4901062255055",
+   "db": "food",
+   "labels": [],
+   "name": "Ginger chai",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747002246",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant elaichi tea",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "1947445003809",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green tea honey lemon",
+   "owner": "",
+   "quantity": "25u"
+  },
+  {
+   "brands": [
+    "Mohanlal Chai"
+   ],
+   "code": "8906017790106",
+   "db": "food",
+   "labels": [],
+   "name": "Mohanlal Chai Supreme Dana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MOHANI"
+   ],
+   "code": "8906001367253",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MOHANI Red Tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "TATA Tea"
+   ],
+   "code": "8901052000722",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "TATA Tea Premium",
+   "owner": "",
+   "quantity": "100 tea bags"
+  },
+  {
+   "brands": [
+    "Brooke bond"
+   ],
+   "code": "8901030540882",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red label",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "tata"
+   ],
+   "code": "8901052000920",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Tea Gold 1 kg (10 pack*100 gm)",
+   "owner": "",
+   "quantity": "10 pack*100 gm"
+  },
+  {
+   "brands": [
+    "aaramabh"
+   ],
+   "code": "8904132918849",
+   "db": "food",
+   "labels": [],
+   "name": "aaramabh",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Swad"
+   ],
+   "code": "8908000658042",
+   "db": "food",
+   "labels": [],
+   "name": "Swad chai 100 g",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Swastik"
+   ],
+   "code": "8909876543210",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swastik 20 MRP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogi Tea"
+   ],
+   "code": "4012824401075",
+   "db": "food",
+   "labels": [
+    "organic",
+    "soil-association-organic"
+   ],
+   "name": "Yogi Tea Teabags",
+   "owner": "",
+   "quantity": "30.6g"
+  },
+  {
+   "brands": [
+    "teabox"
+   ],
+   "code": "0723172770655",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "green tea",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Blue Tea"
+   ],
+   "code": "8906153091662",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Blue Tea Butterfly Pea Ginger Herbal Tea",
+   "owner": "",
+   "quantity": "49.5g"
+  },
+  {
+   "brands": [
+    "City gold"
+   ],
+   "code": "8908000275034",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "tea premium",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "City gold"
+   ],
+   "code": "8908000275775",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "City gold pyari chai 1kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052007332",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tetley Black LEAF TEA",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hyvita"
+   ],
+   "code": "8908001540025",
+   "db": "food",
+   "labels": [],
+   "name": "Flavoured tea mix",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "VEMICA"
+   ],
+   "code": "8908019567311",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kadak chai",
+   "owner": "",
+   "quantity": "17gm"
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095004015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Society tea",
+   "owner": "",
+   "quantity": "250 GM"
+  },
+  {
+   "brands": [
+    "Organic india"
+   ],
+   "code": "0801541520404",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic india Tulsi Detox Kahwa",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Blue Tea"
+   ],
+   "code": "00001062",
+   "db": "food",
+   "labels": [],
+   "name": "Blue Tea Chamomile Flower Herbal Tea",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030916182",
+   "db": "food",
+   "labels": [],
+   "name": "Taaza",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747001539",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wagh Bakri premium leaf tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maharashtra Chai"
+   ],
+   "code": "8908001783774",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maharashtra Chai",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "eco valley"
+   ],
+   "code": "8901808004240",
+   "db": "food",
+   "labels": [],
+   "name": "Eco Valley Organic Green Tea Sunny Lemony",
+   "owner": "",
+   "quantity": "25 n*1.7 gm"
+  },
+  {
+   "brands": [
+    "Red Label"
+   ],
+   "code": "8901030992087",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "PR Golden Tea"
+   ],
+   "code": "8908022803024",
+   "db": "food",
+   "labels": [],
+   "name": "PR Golden Tea",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030893599",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Label",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "City Gold"
+   ],
+   "code": "9030171600908",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "tea",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "City gold"
+   ],
+   "code": "8908000275652",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "City gold Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "KADAK"
+   ],
+   "code": "8917581305009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KLM BADSHA ASSAM TEA",
+   "owner": "",
+   "quantity": "500 GM"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747003823",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "WAGH BAKRI Spiced Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sanjivani"
+   ],
+   "code": "8908009247148",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sanjivani tea",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "Blue Tea"
+   ],
+   "code": "8906153091105",
+   "db": "food",
+   "labels": [],
+   "name": "Butterfly Pea Flower Herbal Tea",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052011643",
+   "db": "food",
+   "labels": [],
+   "name": "Kannan Devan Strong Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "VRM"
+   ],
+   "code": "0633690009093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "tea powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052008780",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Care Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052005628",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold care tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030882562",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Label Natural care",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "brooke bond"
+   ],
+   "code": "8901030893582",
+   "db": "food",
+   "labels": [],
+   "name": "Brooke Bond Red Label Tea 250g",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "Teabox"
+   ],
+   "code": "0723172769406",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bombay Cutting Chai",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Lasa Lamsa"
+   ],
+   "code": "8908002584165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8909106041783",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brooke bond taaza",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095000017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Society tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030962233",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton green tea clear and light",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wagh Bakri",
+    "Mili"
+   ],
+   "code": "8901747002086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mili premium Strong Leaf Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052030460",
+   "db": "food",
+   "labels": [],
+   "name": "premium desh ki chai",
+   "owner": "",
+   "quantity": "500 gram"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052034260",
+   "db": "food",
+   "labels": [],
+   "name": "Agni strong Dust Tea",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "Brooke Bond",
+    "Taj Mahal"
+   ],
+   "code": "8909106043671",
+   "db": "food",
+   "labels": [],
+   "name": "Taj Mahal",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030876998",
+   "db": "food",
+   "labels": [],
+   "name": "Red Label",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030823886",
+   "db": "food",
+   "labels": [],
+   "name": "Brooke Bond taaza masala Chaska Elaichi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8909106051966",
+   "db": "food",
+   "labels": [],
+   "name": "Taj Mahal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wagh Bakri",
+    "Mili"
+   ],
+   "code": "8901747006459",
+   "db": "food",
+   "labels": [],
+   "name": "Mili elaichiti Tea",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "Navchetan"
+   ],
+   "code": "8901747005124",
+   "db": "food",
+   "labels": [],
+   "name": "elaichi chai",
+   "owner": "",
+   "quantity": "250 GM"
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095001168",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Society masala flavour tea",
+   "owner": "",
+   "quantity": "250 GM"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "19091068",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton green tea lemon Ginger",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8909106001688",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton green tea Raspberry mint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tetley"
+   ],
+   "code": "8901052087792",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tetley green tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052030361",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Tea premium Desh Ki Chai",
+   "owner": "",
+   "quantity": "250 GM"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "4901034823879",
+   "db": "food",
+   "labels": [],
+   "name": "Taaza Masala chaska Elaichi",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "3 roses"
+   ],
+   "code": "8901030985577",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea",
+   "owner": "",
+   "quantity": "6g"
+  },
+  {
+   "brands": [
+    "Aarambh"
+   ],
+   "code": "8904132917118",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tantea"
+   ],
+   "code": "8908003974255",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Tea bags",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095900041",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Flavour Tea",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Yaseen"
+   ],
+   "code": "8965544478500",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "COTHAS"
+   ],
+   "code": "8906002770854",
+   "db": "food",
+   "labels": [],
+   "name": "Dust Tea",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052020294",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chakra gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095700054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant Tea Premix",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Brooke Bond",
+    "Red Label"
+   ],
+   "code": "8901030992056",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Label Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052008735",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gold All in 1",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Twinings"
+   ],
+   "code": "8906177080598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Assortment Gift Box",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Coffee Day",
+    "Roosh"
+   ],
+   "code": "8906001140184",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Marvel Tea"
+   ],
+   "code": "8906102210588",
+   "db": "food",
+   "labels": [],
+   "name": "Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Agni",
+    "Tata Tea"
+   ],
+   "code": "8901052034161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata tea Strong Dust",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aroma Fresh"
+   ],
+   "code": "6290360094038",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Indian Loose Tea",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Aroma Fresh"
+   ],
+   "code": "6290360094045",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Indian Loose Tea",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Aroma Fresh"
+   ],
+   "code": "6290360094052",
+   "db": "food",
+   "labels": [],
+   "name": "Premium Indian Loose Tea",
+   "owner": "",
+   "quantity": "900g"
+  },
+  {
+   "brands": [
+    "Aroma Fresh"
+   ],
+   "code": "6290360096841",
+   "db": "food",
+   "labels": [],
+   "name": "Black Tea Loose (Bag)",
+   "owner": "",
+   "quantity": "2Kg"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030752834",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton Darjeeling Tea 100g",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "today"
+   ],
+   "code": "8906001500261",
+   "db": "food",
+   "labels": [],
+   "name": "Today Haryali Tea 1 kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747003809",
+   "db": "food",
+   "labels": [],
+   "name": "Wagh Bakri Green Tea Honey Lemon",
+   "owner": "",
+   "quantity": "25 teabags 'number'*1.3 gm"
+  },
+  {
+   "brands": [
+    "eco valley"
+   ],
+   "code": "8901808004066",
+   "db": "food",
+   "labels": [],
+   "name": "Eco Valley Organic Green Tea Divine Tulsi",
+   "owner": "",
+   "quantity": "25 n*1.7 gm"
+  },
+  {
+   "brands": [
+    "eco valley"
+   ],
+   "code": "8901808004035",
+   "db": "food",
+   "labels": [],
+   "name": "Eco Valley Organic Green Tea Classic 25 x 1.7g",
+   "owner": "",
+   "quantity": "25 n*1.7 gm"
+  },
+  {
+   "brands": [
+    "tata"
+   ],
+   "code": "8901052010219",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Tea Premium 1 kg (10 pack*100 gm) - Rich & Aromatic",
+   "owner": "",
+   "quantity": "10 pack*100 gm"
+  },
+  {
+   "brands": [
+    "eco valley"
+   ],
+   "code": "8901808004073",
+   "db": "food",
+   "labels": [],
+   "name": "Eco Valley Organic Green Tea Dandelion Mint",
+   "owner": "",
+   "quantity": "25 n*1.7 gm"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058020649",
+   "db": "food",
+   "labels": [],
+   "name": "Nestea Lemon Flavour Iced Tea Premix",
+   "owner": "",
+   "quantity": "400 gm"
+  },
+  {
+   "brands": [
+    "brooke bond"
+   ],
+   "code": "8901030893568",
+   "db": "food",
+   "labels": [],
+   "name": "Brooke Bond Red Label Tea 1kg",
+   "owner": "",
+   "quantity": "10 pack*100 gm"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030779794",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton Green Tea Mint Burst",
+   "owner": "",
+   "quantity": "25 tea bags*1.3 gm"
+  },
+  {
+   "brands": [
+    "brooke bond"
+   ],
+   "code": "8901030724473",
+   "db": "food",
+   "labels": [],
+   "name": "Brooke Bond Taj Mahal Tea 200 Bags (1.9 gm)",
+   "owner": "",
+   "quantity": "200 tea bags*1.9 gm"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8901030780028",
+   "db": "food",
+   "labels": [],
+   "name": "Lipton Green Tea Pure & Light",
+   "owner": "",
+   "quantity": "100 tea bags*1.3 gm"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058901894",
+   "db": "food",
+   "labels": [],
+   "name": "Nestea Lemon Flavour Iced Tea Premix",
+   "owner": "",
+   "quantity": "750 gm"
+  },
+  {
+   "brands": [
+    "Wagh Bakri"
+   ],
+   "code": "8901747002949",
+   "db": "food",
+   "labels": [],
+   "name": "Wagh Bakri Green Tea - Natural Rejuvenation",
+   "owner": "",
+   "quantity": "25 tea bags 'n'*1.5 gm"
+  },
+  {
+   "brands": [
+    "aap ka bazar"
+   ],
+   "code": "8908004915387",
+   "db": "food",
+   "labels": [],
+   "name": "A.K.B. Premium Tea - 1 kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030985607",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "3 Roses",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Tea"
+   ],
+   "code": "8901052010493",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Tea Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eastea Harmony"
+   ],
+   "code": "8908013621460",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Leaf Tea",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Tata tea"
+   ],
+   "code": "8901052021260",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata tea gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brooke Bond"
+   ],
+   "code": "8901030734977",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Label",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Alokozay"
+   ],
+   "code": "6291101130008",
+   "db": "food",
+   "labels": [],
+   "name": "Black Tea",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

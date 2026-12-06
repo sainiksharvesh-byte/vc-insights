@@ -1,0 +1,52 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:28:10+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Sensodyne"
+   ],
+   "code": "8901571013272",
+   "db": "beauty",
+   "labels": [],
+   "name": "Mouthwash",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "colgate"
+   ],
+   "code": "8901314077509",
+   "db": "beauty",
+   "labels": [
+    "no-alcohol"
+   ],
+   "name": "Max fresh",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Colgate"
+   ],
+   "code": "8901314077998",
+   "db": "beauty",
+   "labels": [],
+   "name": "MaxFresh Plax Mouthwash",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138847920",
+   "db": "beauty",
+   "labels": [],
+   "name": "Saunf Mouthwash",
+   "owner": "",
+   "quantity": "215ml"
+  }
+ ]
+}

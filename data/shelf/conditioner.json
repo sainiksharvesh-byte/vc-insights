@@ -1,0 +1,82 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:25:39+00:00",
+ "packs": [
+  {
+   "brands": [
+    "beauty & planet"
+   ],
+   "code": "8901030868719",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "plant-based",
+    "Plant",
+    "not-tested-on-animals",
+    "without-paraben"
+   ],
+   "name": "Conditioner",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Bare anatomy"
+   ],
+   "code": "8906157900533",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "dermatologically-tested",
+    "not-tested-on-animals",
+    "Cruelty Free and vegan",
+    "Fda",
+    "GMP"
+   ],
+   "name": "Curly intensifying leave-in conditioner",
+   "owner": "",
+   "quantity": "140 ml"
+  },
+  {
+   "brands": [
+    "Forest Essentials"
+   ],
+   "code": "8904153397371",
+   "db": "beauty",
+   "labels": [],
+   "name": "Restorative Hair Cobditioner Amla, Honey and Mulethi",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Biotique Advanced Ayurveda"
+   ],
+   "code": "8904352004414",
+   "db": "beauty",
+   "labels": [
+    "no-preservatives",
+    "dermatologically-tested",
+    "neutral-ph-for-the-skin",
+    "not-tested-on-animals",
+    "sulfate-free"
+   ],
+   "name": "Green Apple Shine & Gloss Shampoo & Conditioner",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Dove"
+   ],
+   "code": "8901030996528",
+   "db": "beauty",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

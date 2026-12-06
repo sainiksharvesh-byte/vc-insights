@@ -1,0 +1,3440 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:12:56+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058017687",
+   "db": "food",
+   "labels": [],
+   "name": "maggi",
+   "owner": "",
+   "quantity": "75"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058000290",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "maggi",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058000306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggie Masala Noodles 560G",
+   "owner": "",
+   "quantity": "560 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058023787",
+   "db": "food",
+   "labels": [],
+   "name": "2-minute noodles masala taste",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058023800",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2-minute noodles Masala",
+   "owner": "",
+   "quantity": "8 x 70g (560g)"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081005251",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yippee Noodles",
+   "owner": "",
+   "quantity": "72.6 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058009729",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Veg Atta Noodles",
+   "owner": "",
+   "quantity": "72.5g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058000269",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058003000",
+   "db": "food",
+   "labels": [],
+   "name": "Pazzta Cheese Macaroni",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058017670",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 280g",
+   "owner": "",
+   "quantity": "280"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010501822",
+   "db": "food",
+   "labels": [
+    "Q"
+   ],
+   "name": "GIPPI",
+   "owner": "",
+   "quantity": "gippi"
+  },
+  {
+   "brands": [
+    "Sunfeast",
+    "Yippee!"
+   ],
+   "code": "8901725005986",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Yippee! masala magic",
+   "owner": "",
+   "quantity": "560g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725018016",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Yippee noodles (snack pack)",
+   "owner": "",
+   "quantity": "48"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058851298",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Noodles Masala 70Grm Pc",
+   "owner": "",
+   "quantity": "1 unit"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "19010588",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken noodles",
+   "owner": "",
+   "quantity": "71 G"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595851218",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Hakka Noodles",
+   "owner": "",
+   "quantity": "140 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058022193",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggi Noodles",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "0941458000290",
+   "db": "food",
+   "labels": [],
+   "name": "2-minute Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725005924",
+   "db": "food",
+   "labels": [],
+   "name": "sunfeast yippee",
+   "owner": "",
+   "quantity": "280"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058003017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Pazzta Masala Penne",
+   "owner": "",
+   "quantity": "69.5 g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595862801",
+   "db": "food",
+   "labels": [],
+   "name": "Green Chilli Sauce",
+   "owner": "",
+   "quantity": "90 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058005639",
+   "db": "food",
+   "labels": [],
+   "name": "2-Minute Noodles Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058003079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Maggi cheesy Tomato",
+   "owner": "",
+   "quantity": "68.5"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030976735",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "green-dot",
+    "limited-edition"
+   ],
+   "name": "Korean Ramen",
+   "owner": "",
+   "quantity": "96 g"
+  },
+  {
+   "brands": [
+    "1 to 3 noodles"
+   ],
+   "code": "8906019633029",
+   "db": "food",
+   "labels": [],
+   "name": "1 to 3 noodles chatpat masala",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058000276",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2 Mins Noodles 30 MRP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000159",
+   "db": "food",
+   "labels": [],
+   "name": "nissin",
+   "owner": "",
+   "quantity": "80"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725005887",
+   "db": "food",
+   "labels": [],
+   "name": "Yippee Noodles",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000371",
+   "db": "food",
+   "labels": [],
+   "name": "Geki Hot & Spicy Korean Cheese",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058008999",
+   "db": "food",
+   "labels": [],
+   "name": "2-Minutes Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058008050",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058022872",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Veg Atta Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000166",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Geki - Hot & Spicy",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Wai Wai"
+   ],
+   "code": "8906013030022",
+   "db": "food",
+   "labels": [
+    "bdhbh"
+   ],
+   "name": "Wai wai",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000425",
+   "db": "food",
+   "labels": [],
+   "name": "nissin noodels",
+   "owner": "",
+   "quantity": "80"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030865855",
+   "db": "food",
+   "labels": [],
+   "name": "Knorr soupy noodles mast masala",
+   "owner": "",
+   "quantity": "79g"
+  },
+  {
+   "brands": [
+    "Maggie"
+   ],
+   "code": "8901058019339",
+   "db": "food",
+   "labels": [],
+   "name": "2 Minutes Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058018219",
+   "db": "food",
+   "labels": [],
+   "name": "8901058018219",
+   "owner": "",
+   "quantity": "32g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058005608",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi",
+   "owner": "",
+   "quantity": "may/24/jan/25-D"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058851335",
+   "db": "food",
+   "labels": [],
+   "name": "maggi",
+   "owner": "",
+   "quantity": "560g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058005783",
+   "db": "food",
+   "labels": [],
+   "name": "Special Masala Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019794",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nongshim"
+   ],
+   "code": "8801043054768",
+   "db": "food",
+   "labels": [],
+   "name": "Shin Kimchi",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Gopal Namkeeen"
+   ],
+   "code": "8906078721965",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gopal Namkeeen Shot Go Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014004737",
+   "db": "food",
+   "labels": [],
+   "name": "cup noodles masala",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058009705",
+   "db": "food",
+   "labels": [],
+   "name": "Veg atta noodles",
+   "owner": "",
+   "quantity": "290 gm"
+  },
+  {
+   "brands": [
+    "Maggie"
+   ],
+   "code": "8901058009699",
+   "db": "food",
+   "labels": [],
+   "name": "Atta Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Too Yum"
+   ],
+   "code": "8906090572149",
+   "db": "food",
+   "labels": [],
+   "name": "Karare Noodle Masala",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058017793",
+   "db": "food",
+   "labels": [],
+   "name": "2-Minute noodles",
+   "owner": "",
+   "quantity": "420"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058000191",
+   "db": "food",
+   "labels": [
+    "contains-milk"
+   ],
+   "name": "Family Fun Pack",
+   "owner": "",
+   "quantity": "560g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014004836",
+   "db": "food",
+   "labels": [],
+   "name": "cup noodles",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Wai Wai"
+   ],
+   "code": "8901741000927",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wai Wai instant noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Borges"
+   ],
+   "code": "8410179007496",
+   "db": "food",
+   "labels": [],
+   "name": "Spaghetti",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Too Yum"
+   ],
+   "code": "8906090575546",
+   "db": "food",
+   "labels": [],
+   "name": "K-Bomv Ramen",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058006025",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Masala CUPPA Noodles",
+   "owner": "",
+   "quantity": "70.5g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058851328",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2 Minutes Noodles Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chings"
+   ],
+   "code": "8901595963348",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Instant noodles",
+   "owner": "",
+   "quantity": "240"
+  },
+  {
+   "brands": [
+    "Cup Noodles"
+   ],
+   "code": "8901014004935",
+   "db": "food",
+   "labels": [],
+   "name": "spiced chunky chicken",
+   "owner": "",
+   "quantity": "1 70g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725111663",
+   "db": "food",
+   "labels": [],
+   "name": "Yippee Creamy Corn Pasta",
+   "owner": "",
+   "quantity": "65g"
+  },
+  {
+   "brands": [
+    "Nissin",
+    "Top Ramen"
+   ],
+   "code": "8901014003181",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "top ramn",
+   "owner": "",
+   "quantity": "280 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725006006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast  yeppi  noodles",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058003734",
+   "db": "food",
+   "labels": [],
+   "name": "Maggie korean noodles",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014004744",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cup Noodles Mazedaar Masala",
+   "owner": "",
+   "quantity": "1 Qty & Weight 45g"
+  },
+  {
+   "brands": [
+    "Too Yumm"
+   ],
+   "code": "8906090575539",
+   "db": "food",
+   "labels": [],
+   "name": "Too Yumm! K-Bomb Ramen",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hindustan Unilever limited"
+   ],
+   "code": "8901030865862",
+   "db": "food",
+   "labels": [],
+   "name": "Knorr mast masal",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Cup Noodles"
+   ],
+   "code": "8901014012114",
+   "db": "food",
+   "labels": [],
+   "name": "Cup noodles Rogan  josh",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058006148",
+   "db": "food",
+   "labels": [],
+   "name": "maggie chicken noodles",
+   "owner": "",
+   "quantity": "71g"
+  },
+  {
+   "brands": [
+    "Chef's basket"
+   ],
+   "code": "8906057021840",
+   "db": "food",
+   "labels": [],
+   "name": "Durum wheat fusili pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast",
+    "Yippee!"
+   ],
+   "code": "8901725019754",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yippee! Korean Fiery Hot",
+   "owner": "",
+   "quantity": "75"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000609",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pokeman Ramen Fun Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000012",
+   "db": "food",
+   "labels": [],
+   "name": "Top Ramen Masala Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Slurp Farm"
+   ],
+   "code": "8906131682417",
+   "db": "food",
+   "labels": [],
+   "name": "Slurp Farm Millet Noodles",
+   "owner": "",
+   "quantity": "57g"
+  },
+  {
+   "brands": [
+    "Waiwai"
+   ],
+   "code": "8906013032651",
+   "db": "food",
+   "labels": [],
+   "name": "Wai wai  ready  to  eat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Master Chow"
+   ],
+   "code": "8908016793089",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Master chow",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014004942",
+   "db": "food",
+   "labels": [],
+   "name": "Cup Noodles Spiced Chicken",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042971483",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vemicelli",
+   "owner": "",
+   "quantity": "850g"
+  },
+  {
+   "brands": [
+    "geki"
+   ],
+   "code": "8901014000456",
+   "db": "food",
+   "labels": [],
+   "name": "koren veg noodles",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058002683",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Spicy Garlic 2 Minute Noodles",
+   "owner": "",
+   "quantity": "248 g"
+  },
+  {
+   "brands": [
+    "Wicked Gud"
+   ],
+   "code": "8908017962248",
+   "db": "food",
+   "labels": [],
+   "name": "Instant Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725135201",
+   "db": "food",
+   "labels": [],
+   "name": "yippeei pasta cheese",
+   "owner": "",
+   "quantity": "3"
+  },
+  {
+   "brands": [
+    "Snapin"
+   ],
+   "code": "8906033533626",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snapin Pasta Masala Cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8906090640992",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Weikfield"
+   ],
+   "code": "8901808006640",
+   "db": "food",
+   "labels": [],
+   "name": "Chef’s basket Macaroni Pasta",
+   "owner": "",
+   "quantity": "850g"
+  },
+  {
+   "brands": [
+    "Narasu's"
+   ],
+   "code": "8906005666826",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Vermicelli",
+   "owner": "",
+   "quantity": "180 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058901511",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2-minute Noodles Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063240248",
+   "db": "food",
+   "labels": [],
+   "name": "Haldiram Bhujia 1kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014002054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Top Ramen Masala Noodles",
+   "owner": "",
+   "quantity": "360 g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast",
+    "Yippee"
+   ],
+   "code": "8901725005214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Power up Atta Noodles",
+   "owner": "",
+   "quantity": "298.8g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058901542",
+   "db": "food",
+   "labels": [],
+   "name": "Maggie",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042150074",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Finger Millet Vermicelli",
+   "owner": "",
+   "quantity": "180 g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058006292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2 - Minute Noodles",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Wai Wai"
+   ],
+   "code": "8901741000910",
+   "db": "food",
+   "labels": [],
+   "name": "wai wai noodles",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058002270",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi spicy Garltc",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nissin",
+    "Top Ramen"
+   ],
+   "code": "8901014000395",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Top Ramen Curry",
+   "owner": "",
+   "quantity": "420"
+  },
+  {
+   "brands": [
+    "Di sano"
+   ],
+   "code": "8904320018245",
+   "db": "food",
+   "labels": [],
+   "name": "Pasta",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Wai Wai"
+   ],
+   "code": "8906013030312",
+   "db": "food",
+   "labels": [],
+   "name": "X press noodles",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "wok tok"
+   ],
+   "code": "8906069406178",
+   "db": "food",
+   "labels": [],
+   "name": "wok tok instant noodles masala",
+   "owner": "",
+   "quantity": "92.5 g"
+  },
+  {
+   "brands": [
+    "indomie"
+   ],
+   "code": "8994963003128",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indomie Instant Noodles",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296900872",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Masala Mazza",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wicked Gud"
+   ],
+   "code": "8908017962088",
+   "db": "food",
+   "labels": [],
+   "name": "Wicked Gud Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "yippee"
+   ],
+   "code": "8901725005900",
+   "db": "food",
+   "labels": [],
+   "name": "noodles",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058006032",
+   "db": "food",
+   "labels": [],
+   "name": "maggi cup",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Chef’s Basket"
+   ],
+   "code": "8901808006619",
+   "db": "food",
+   "labels": [],
+   "name": "Elbow Pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058006100",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Veg Atta Noodles with Spinach",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sloopy"
+   ],
+   "code": "8908006936007",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sloopy Masala Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wow!"
+   ],
+   "code": "8947014692154",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Wow! Thupka Chicken",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066205019",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Spaghetti Pasta",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Bambino"
+   ],
+   "code": "8904287001281",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pasta Macaroni",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081006388",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yippee noodles",
+   "owner": "",
+   "quantity": "48g"
+  },
+  {
+   "brands": [
+    "Miliet Bank"
+   ],
+   "code": "8908017693265",
+   "db": "food",
+   "labels": [],
+   "name": "Miliet noodles",
+   "owner": "",
+   "quantity": "130GMS"
+  },
+  {
+   "brands": [
+    "Narasu's"
+   ],
+   "code": "8906005666581",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Narasu's Besh Besh Vermicelli",
+   "owner": "",
+   "quantity": "180 g"
+  },
+  {
+   "brands": [
+    "C-TOP"
+   ],
+   "code": "8906107930214",
+   "db": "food",
+   "labels": [],
+   "name": "chat-patt fry noodles",
+   "owner": "",
+   "quantity": "20g+2g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "6001068587209",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2 Minute Noodles Beef 1 x 73G (Single)",
+   "owner": "",
+   "quantity": "1 x 73 g"
+  },
+  {
+   "brands": [
+    "Nestle nutrition"
+   ],
+   "code": "8901058891430",
+   "db": "food",
+   "labels": [],
+   "name": "2-minutes masala noodles",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058851304",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Maggi Noodles Masala 140Grm Pc",
+   "owner": "",
+   "quantity": "1 unit"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058890709",
+   "db": "food",
+   "labels": [],
+   "name": "maggie masala chuppa noodles",
+   "owner": "",
+   "quantity": "70.5g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058902839",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Atta Masala Noodles",
+   "owner": "",
+   "quantity": "290 g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014004843",
+   "db": "food",
+   "labels": [],
+   "name": "cup noodles veggi manchow",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088205221",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oodles Yummy masala ring noodles",
+   "owner": "",
+   "quantity": "53g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595963331",
+   "db": "food",
+   "labels": [],
+   "name": "hot garlic",
+   "owner": "",
+   "quantity": "60gm"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058844757",
+   "db": "food",
+   "labels": [
+    "pure-juice"
+   ],
+   "name": "Maggi Masala Cuppa Noodles",
+   "owner": "",
+   "quantity": "1 unit"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058901832",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Veg Atta Noodles",
+   "owner": "",
+   "quantity": "72.5g"
+  },
+  {
+   "brands": [
+    "mom"
+   ],
+   "code": "8906084413021",
+   "db": "food",
+   "labels": [],
+   "name": "mom 3 cheese pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725005979",
+   "db": "food",
+   "labels": [],
+   "name": "Yippee",
+   "owner": "",
+   "quantity": "480g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058006285",
+   "db": "food",
+   "labels": [],
+   "name": "Instant noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PRAN"
+   ],
+   "code": "8906065794613",
+   "db": "food",
+   "labels": [],
+   "name": "Mr.Noodles",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Nongshim"
+   ],
+   "code": "8801043053181",
+   "db": "food",
+   "labels": [],
+   "name": "Nouilles instantanées, Super Piquant et épicé",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "William Saurin"
+   ],
+   "code": "8904005452043",
+   "db": "food",
+   "labels": [
+    "without-hormones"
+   ],
+   "name": "sankalp",
+   "owner": "",
+   "quantity": "1000"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507001616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "First Crop Instant Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058009712",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggi Masala Veg Atta noodles",
+   "owner": "",
+   "quantity": "51g"
+  },
+  {
+   "brands": [
+    "TRDP Mario"
+   ],
+   "code": "8904300200622",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Date of Expiry:",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wicked Gud"
+   ],
+   "code": "8908017962224",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "wicked noodle",
+   "owner": "",
+   "quantity": "69 g"
+  },
+  {
+   "brands": [
+    "Nissin",
+    "Top Ramen"
+   ],
+   "code": "8901014011124",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Top Ramen Atta Masala Noodles",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004408164",
+   "db": "food",
+   "labels": [],
+   "name": "Haldiram's Pasta",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Snactac"
+   ],
+   "code": "8904132925670",
+   "db": "food",
+   "labels": [],
+   "name": "Hakka noodles",
+   "owner": "",
+   "quantity": "1(150g)"
+  },
+  {
+   "brands": [
+    "Wicked Gud"
+   ],
+   "code": "8908017962095",
+   "db": "food",
+   "labels": [],
+   "name": "Wicked Gud Noodles Schezwan",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wicked Gud"
+   ],
+   "code": "8908017962484",
+   "db": "food",
+   "labels": [],
+   "name": "Wicked Gud Desi Manchow Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "0011458003055",
+   "db": "food",
+   "labels": [],
+   "name": "Pazzta",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Master Chow"
+   ],
+   "code": "8908016793768",
+   "db": "food",
+   "labels": [],
+   "name": "Master Chow Instant Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "SWAGINI"
+   ],
+   "code": "8931563819551",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "450 gm"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058891416",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Maggie Masala Noodles 70G",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725116729",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Yippee! noodles Magic Masala",
+   "owner": "",
+   "quantity": "405 g"
+  },
+  {
+   "brands": [
+    "WAIWAI"
+   ],
+   "code": "8906013032187",
+   "db": "food",
+   "labels": [],
+   "name": "WAI WAI",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058005851",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Atta Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi(Nestlé)"
+   ],
+   "code": "8901058000450",
+   "db": "food",
+   "labels": [],
+   "name": "2-minute Noodles Veggie Masala",
+   "owner": "",
+   "quantity": "62g"
+  },
+  {
+   "brands": [
+    "Nissin",
+    "Top Ramen"
+   ],
+   "code": "8901014011117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Top Ramen Atta Masala Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058008234",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Noodles",
+   "owner": "",
+   "quantity": "71g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010503581",
+   "db": "food",
+   "labels": [],
+   "name": "GIPPI masala noodles",
+   "owner": "",
+   "quantity": "420g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007751",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kabuto"
+   ],
+   "code": "5060250610058",
+   "db": "food",
+   "labels": [],
+   "name": "Kabuto Noodles Chicken Ramen",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058900194",
+   "db": "food",
+   "labels": [],
+   "name": "2 minute noodle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058901559",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2-Minute Noodles",
+   "owner": "",
+   "quantity": "280 g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "4987176108630",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2-Minute Noodles",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Adyar Annapoorna"
+   ],
+   "code": "2200000801494",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "iso-9001",
+    "no-preservatives",
+    "iso-22000-2005"
+   ],
+   "name": "Idiyappam",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058890020",
+   "db": "food",
+   "labels": [],
+   "name": "Pazzta Masala Penne",
+   "owner": "",
+   "quantity": "65 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725000523",
+   "db": "food",
+   "labels": [],
+   "name": "yippee noodles",
+   "owner": "",
+   "quantity": "60"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725119256",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Yippee noodles",
+   "owner": "",
+   "quantity": "67.5 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058904000",
+   "db": "food",
+   "labels": [],
+   "name": "Instant noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "comfort cravings"
+   ],
+   "code": "8906087777229",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Chicken Fettuccine",
+   "owner": "",
+   "quantity": "262 g"
+  },
+  {
+   "brands": [
+    "Slurrp Farm"
+   ],
+   "code": "8906131680581",
+   "db": "food",
+   "labels": [],
+   "name": "millet noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058000221",
+   "db": "food",
+   "labels": [],
+   "name": "2 minute noodles",
+   "owner": "",
+   "quantity": "56g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000364",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042151101",
+   "db": "food",
+   "labels": [],
+   "name": "Rice Vermicelli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nourish"
+   ],
+   "code": "8906015015249",
+   "db": "food",
+   "labels": [],
+   "name": "Macaroni",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Yu"
+   ],
+   "code": "8906143040243",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Manchurian Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wai Wai"
+   ],
+   "code": "8906013030367",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Xpress Instant Noodles Masala Delight",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725018917",
+   "db": "food",
+   "labels": [],
+   "name": "Yippee noodles magic masala goat",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058897838",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058858860",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Atta noodle - Masala",
+   "owner": "",
+   "quantity": "4 pack - 300g"
+  },
+  {
+   "brands": [
+    "Pran"
+   ],
+   "code": "0841165115549",
+   "db": "food",
+   "labels": [],
+   "name": "Mr Noodles",
+   "owner": "",
+   "quantity": "40gm"
+  },
+  {
+   "brands": [
+    "Current"
+   ],
+   "code": "8906088860258",
+   "db": "food",
+   "labels": [],
+   "name": "Current hot ´n’ spicy chilli+ pepper noodles",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "pink harvest farms"
+   ],
+   "code": "8908012945055",
+   "db": "food",
+   "labels": [
+    "fair-trade",
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "100% Moong and Edmame spaghetti",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042150029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Short Vermicelli",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058891409",
+   "db": "food",
+   "labels": [],
+   "name": "2 Minute Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Borges"
+   ],
+   "code": "8410179008059",
+   "db": "food",
+   "labels": [],
+   "name": "Mini Penne Rigate",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063208101",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "no-colorings",
+    "no-preservatives",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "Delista macaroni",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Samyang"
+   ],
+   "code": "8801073115118",
+   "db": "food",
+   "labels": [],
+   "name": "Samyang Ramen",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058905441",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2-minute noodles Special Masala",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Samyang"
+   ],
+   "code": "8801073115378",
+   "db": "food",
+   "labels": [
+    "halal",
+    "haccp"
+   ],
+   "name": "Buldak Hot Chicken Rose",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Nissin",
+    "Top Ramen"
+   ],
+   "code": "8901014000449",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Schezwan Spicy Chilli Sauce Flavour",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Top Ramen"
+   ],
+   "code": "8901014000432",
+   "db": "food",
+   "labels": [],
+   "name": "Manchurian",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000357",
+   "db": "food",
+   "labels": [],
+   "name": "Top Ramen Chettinad Chicken Curry",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Samyang"
+   ],
+   "code": "8801073142978",
+   "db": "food",
+   "labels": [
+    "halal",
+    "haccp"
+   ],
+   "name": "3x spicy noddles",
+   "owner": "",
+   "quantity": "700 g"
+  },
+  {
+   "brands": [
+    "Samyang"
+   ],
+   "code": "8801073114005",
+   "db": "food",
+   "labels": [],
+   "name": "Buldak Hot Chicken Flavour Ramen",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "4901410891836",
+   "db": "food",
+   "labels": [],
+   "name": "Maggie Veggie Masala",
+   "owner": "",
+   "quantity": "62 Gram"
+  },
+  {
+   "brands": [
+    "VEEBA"
+   ],
+   "code": "8906069406154",
+   "db": "food",
+   "labels": [],
+   "name": "8906069406154",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058004144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MAGGI MASALA NOODLES",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246007711",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Del Monte Spaghetti",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014000500",
+   "db": "food",
+   "labels": [],
+   "name": "cup noodles chilli chilli chilli super hot",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "colavita"
+   ],
+   "code": "8004323130378",
+   "db": "food",
+   "labels": [
+    "made-in-italy"
+   ],
+   "name": "pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Capital Foods"
+   ],
+   "code": "8901595963461",
+   "db": "food",
+   "labels": [],
+   "name": "Manchow Instant Noodles",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Golden Grain"
+   ],
+   "code": "8908004280003",
+   "db": "food",
+   "labels": [],
+   "name": "Egg Noodles",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Topvalu"
+   ],
+   "code": "4549741159241",
+   "db": "food",
+   "labels": [],
+   "name": "Bestprice Udon",
+   "owner": "",
+   "quantity": "71g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058851656",
+   "db": "food",
+   "labels": [],
+   "name": "2-Minute Noodles Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058845617",
+   "db": "food",
+   "labels": [
+    "pure-juice"
+   ],
+   "name": "Chilly Chow Cuppa Noodles",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Ghotti"
+   ],
+   "code": "9421007140468",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "Ghiotti Fusilli",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058823844",
+   "db": "food",
+   "labels": [],
+   "name": "Maggie 8pk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wai Wai"
+   ],
+   "code": "8901741003027",
+   "db": "food",
+   "labels": [],
+   "name": "Quick Chicken Pizza Instant Noodles",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Wai Wai"
+   ],
+   "code": "8906013030947",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal"
+   ],
+   "name": "X-press Instant Noodles Vegetable Flavour 70g",
+   "owner": "",
+   "quantity": "70g packet"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014002566",
+   "db": "food",
+   "labels": [],
+   "name": "Top Ramen",
+   "owner": "",
+   "quantity": "500 grams"
+  },
+  {
+   "brands": [
+    "Indofood"
+   ],
+   "code": "0089686018011",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Mi Instant Sarimi Isi 2 baso sapi",
+   "owner": "",
+   "quantity": "115 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058872880",
+   "db": "food",
+   "labels": [
+    "Noodles"
+   ],
+   "name": "Masala vag atta noodles",
+   "owner": "",
+   "quantity": "72.5 g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004408034",
+   "db": "food",
+   "labels": [],
+   "name": "Mo'plleez Vermicelli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Wheafree"
+   ],
+   "code": "8906019711604",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Gluten Free Rice Maize Penne Pasta",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725119195",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yippee! noodles mood masala",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066202124",
+   "db": "food",
+   "labels": [],
+   "name": "Italiano Tradizionale",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Snactac"
+   ],
+   "code": "8904132912847",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala noodles",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Yu"
+   ],
+   "code": "8906143040335",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india",
+    "Red triangle India"
+   ],
+   "name": "Chilli Chicken Noodles",
+   "owner": "",
+   "quantity": "net weight 70g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058007213",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Veg Atta noodles",
+   "owner": "",
+   "quantity": "72.5g"
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042150036",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Roasted Short Vermicelli",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Inchi"
+   ],
+   "code": "8906108530000",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Hakka Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725012830",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yippee Noodles Magic Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Samyang"
+   ],
+   "code": "8801073142428",
+   "db": "food",
+   "labels": [],
+   "name": "Buldak 2x spicy chicken noodles",
+   "owner": "",
+   "quantity": "5 x 140g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058011067",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Maggi veg atta noodles",
+   "owner": "",
+   "quantity": "290g"
+  },
+  {
+   "brands": [
+    "Disano"
+   ],
+   "code": "8904320007768",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Elbow Pasta",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058850680",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MAGGI MASALA NOODLES",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246003140",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Penne Rigate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Yu"
+   ],
+   "code": "8906143041448",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yu High Protein Whole Wheat Noodles",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "weikfield"
+   ],
+   "code": "8901808006800",
+   "db": "food",
+   "labels": [],
+   "name": "weikfield fusilli pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wicked gud"
+   ],
+   "code": "8908017962149",
+   "db": "food",
+   "labels": [],
+   "name": "Macaroni Pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "wicked gud"
+   ],
+   "code": "8908017962231",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "instant noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "wicked gud"
+   ],
+   "code": "8908017962354",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "wicked gud masala noodles",
+   "owner": "",
+   "quantity": "67g"
+  },
+  {
+   "brands": [
+    "2pm"
+   ],
+   "code": "9506000024172",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2pm noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "2pm"
+   ],
+   "code": "9506000023854",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2pm noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "2pm"
+   ],
+   "code": "9506000024981",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2pm Noodles Italia Napolitana Pasta Instant Noodles",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058006643",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggi 2 Minutes Noodles Masala",
+   "owner": "",
+   "quantity": "1.68kg"
+  },
+  {
+   "brands": [
+    "Nongshim",
+    "Shin Ramyun"
+   ],
+   "code": "8801043018470",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Toomba spicy & creamy stir fry",
+   "owner": "",
+   "quantity": "137g"
+  },
+  {
+   "brands": [
+    "panda treats"
+   ],
+   "code": "8908004316207",
+   "db": "food",
+   "labels": [],
+   "name": "panda treats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "3948246006660",
+   "db": "food",
+   "labels": [],
+   "name": "Foodcraft Fusilli",
+   "owner": "",
+   "quantity": "450"
+  },
+  {
+   "brands": [
+    "JVAPA"
+   ],
+   "code": "8906161220009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "RICE NOODLES",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Prolicious"
+   ],
+   "code": "8906143620445",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Penne - Durum Wheat Pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Neslé"
+   ],
+   "code": "8901058014235",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sheetal Foods"
+   ],
+   "code": "8906085762487",
+   "db": "food",
+   "labels": [],
+   "name": "Sheetal Foods Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wai Wai"
+   ],
+   "code": "8906013032194",
+   "db": "food",
+   "labels": [],
+   "name": "Wai Wai Ready to eat noodles",
+   "owner": "",
+   "quantity": "420g"
+  },
+  {
+   "brands": [
+    "Wicked Gud"
+   ],
+   "code": "8908017962507",
+   "db": "food",
+   "labels": [
+    "no-palm-oil"
+   ],
+   "name": "Korean Cup Noodles",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901054005329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggi chicken noodles",
+   "owner": "",
+   "quantity": "71g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "0028000223021",
+   "db": "food",
+   "labels": [],
+   "name": "Indian Classic Masala Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pink Harvest Farms"
+   ],
+   "code": "8908012945505",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Red Lentil Penne",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Urban Platter"
+   ],
+   "code": "5430446640587",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shirataki Noodles Korean BBQ Chilli",
+   "owner": "",
+   "quantity": "282 g"
+  },
+  {
+   "brands": [
+    "Cup Noodles",
+    "Nissin"
+   ],
+   "code": "8901014000203",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Cup Noodles CHILI CHILI CHILLI",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Ching's"
+   ],
+   "code": "8901595854127",
+   "db": "food",
+   "labels": [],
+   "name": "Whole Wheat Noodles",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058029130",
+   "db": "food",
+   "labels": [],
+   "name": "Pazzta cheese macaroni",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320007775",
+   "db": "food",
+   "labels": [],
+   "name": "Fuzilli pasta",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058010619",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi cheese noodles",
+   "owner": "",
+   "quantity": "304g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "4901472017793",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2-minute noodles",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058027129",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2-minute noodles with limited edition bowl",
+   "owner": "",
+   "quantity": "2 x 450g"
+  },
+  {
+   "brands": [
+    "Savorit"
+   ],
+   "code": "8703510010522",
+   "db": "food",
+   "labels": [],
+   "name": "shell Pasta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggie",
+    "Nestle India"
+   ],
+   "code": "8901058024425",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggie Double Masala Instant Noodles",
+   "owner": "",
+   "quantity": "95g"
+  },
+  {
+   "brands": [
+    "Vatsa's"
+   ],
+   "code": "8906161220306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Oppa Rice Hakka Noodles",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Pink Harvest Farms"
+   ],
+   "code": "8908012945598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Red Lentil Spaghetti / Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "wicked gud"
+   ],
+   "code": "6909027979303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "wicked gud noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yu Pasta"
+   ],
+   "code": "8906143041769",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Penne Rigate",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246007377",
+   "db": "food",
+   "labels": [],
+   "name": "Spirali",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bambino"
+   ],
+   "code": "8904287001199",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutraawell Spirali",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8909106058828",
+   "db": "food",
+   "labels": [],
+   "name": "Nark korean Ramen",
+   "owner": "",
+   "quantity": "98g"
+  },
+  {
+   "brands": [
+    "Wicked Gud"
+   ],
+   "code": "8908017962569",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "kosher",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres",
+    "organized-kashrut-kosher"
+   ],
+   "name": "Nourishing Instant Noodles Masala",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Naturally Yours"
+   ],
+   "code": "8906083303576",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Naturally Yours Amaranth instant Ramen Noodles",
+   "owner": "",
+   "quantity": "175 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058022223",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Atta Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Conscious Food"
+   ],
+   "code": "8904039704750",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jowar Millet Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mom's Mie"
+   ],
+   "code": "8904168980125",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "green-dot-india"
+   ],
+   "name": "KHAS CINA Five Spices Noodle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Master Chow"
+   ],
+   "code": "8906182620369",
+   "db": "food",
+   "labels": [],
+   "name": "Zero Maida Noodles",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058029772",
+   "db": "food",
+   "labels": [],
+   "name": "maggi green chilli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058030792",
+   "db": "food",
+   "labels": [],
+   "name": "Veg Atta Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058010565",
+   "db": "food",
+   "labels": [],
+   "name": "Noodles Masala Spicy Authentic Indian Flavours",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality Noodles"
+   ],
+   "code": "8907892000540",
+   "db": "food",
+   "labels": [],
+   "name": "Kab's Jackpot Korean Ramyun",
+   "owner": "",
+   "quantity": "105g"
+  },
+  {
+   "brands": [
+    "Kwality Noodles"
+   ],
+   "code": "8907892000823",
+   "db": "food",
+   "labels": [],
+   "name": "Kab's Jackpot Korean Style Instant Noodles",
+   "owner": "",
+   "quantity": "105g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081007903",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yippee Noodles",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Fillimie"
+   ],
+   "code": "6290360692999",
+   "db": "food",
+   "labels": [],
+   "name": "Instant Noodles-Curry Flavour",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Fillimie"
+   ],
+   "code": "6290360091204",
+   "db": "food",
+   "labels": [],
+   "name": "Instant Noodles-Chicken Flavour",
+   "owner": "",
+   "quantity": "375g"
+  },
+  {
+   "brands": [
+    "Fillimie"
+   ],
+   "code": "6290360091228",
+   "db": "food",
+   "labels": [],
+   "name": "Instant Noodles-Fried Noodles Flavour",
+   "owner": "",
+   "quantity": "425g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058007299",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2-Minute Masala Noodles 4 Pack",
+   "owner": "",
+   "quantity": "4 pack"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058128819",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Masala Cuppa Noodles 70.5g",
+   "owner": "",
+   "quantity": "70.5 g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058842746",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2-Minute Masala Noodles 280g",
+   "owner": "",
+   "quantity": "280 g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058892765",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi 2-Minute Masala Noodles 140g",
+   "owner": "",
+   "quantity": "140 g"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8901571003914",
+   "db": "food",
+   "labels": [],
+   "name": "Horlicks Foodles Ala Masala 80g",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8901571003976",
+   "db": "food",
+   "labels": [],
+   "name": "Horlicks Foodles Mast Masala 80g",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8901571004003",
+   "db": "food",
+   "labels": [],
+   "name": "Horlicks Foodles Mast Masala 320g",
+   "owner": "",
+   "quantity": "320 g"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8901571004027",
+   "db": "food",
+   "labels": [],
+   "name": "Horlicks Foodles Ala Masala 320g",
+   "owner": "",
+   "quantity": "320 g"
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320018269",
+   "db": "food",
+   "labels": [],
+   "name": "Elbow pasta",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

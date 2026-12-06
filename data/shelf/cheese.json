@@ -1,0 +1,1730 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:31:13+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180115",
+   "db": "food",
+   "labels": [],
+   "name": "malai paneer fresh",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020039",
+   "db": "food",
+   "labels": [],
+   "name": "Amul cheese",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese slices",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020046",
+   "db": "food",
+   "labels": [],
+   "name": "Pure Milk Cheese Slices",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262010023",
+   "db": "food",
+   "labels": [],
+   "name": "Amul pasteurised butter",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020244",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Cheese",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020558",
+   "db": "food",
+   "labels": [],
+   "name": "Diced Cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262060011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese Spread",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Dlecta"
+   ],
+   "code": "8906010090869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100 % mozzarella cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180016",
+   "db": "food",
+   "labels": [],
+   "name": "Malai Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8901030976063",
+   "db": "food",
+   "labels": [],
+   "name": "horlicks",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020580572",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Go"
+   ],
+   "code": "8906001020196",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Go Cheese Slices",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020381",
+   "db": "food",
+   "labels": [],
+   "name": "Amul cheese",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063401136",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese Slices",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063410282",
+   "db": "food",
+   "labels": [],
+   "name": "The Laughing Cow Cheese Slices",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020091",
+   "db": "food",
+   "labels": [],
+   "name": "Cheese Cube",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "D'lecta"
+   ],
+   "code": "8906010090739",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "D'lecta Mozzarella Cheese",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083307037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Processed Cheese Cubes",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063401082",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia cheese cube",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "D'lecta"
+   ],
+   "code": "8906010090296",
+   "db": "food",
+   "labels": [],
+   "name": "Feta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089929110",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Total Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020299",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pure Milk Cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "D'lecta"
+   ],
+   "code": "8906010090777",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese slices",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "D'lecta"
+   ],
+   "code": "8906010090005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "D'lecta Cheese Cubes",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001021278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gowardhan paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648092612",
+   "db": "food",
+   "labels": [],
+   "name": "cheese slices",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pepsico"
+   ],
+   "code": "8902080365043",
+   "db": "food",
+   "labels": [],
+   "name": "Dew Mountain",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020541",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul diced cheese blend (mozzarella and cheddar cheese blend)",
+   "owner": "",
+   "quantity": "1000g"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016411453",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Super Soft Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Act 2"
+   ],
+   "code": "8901512929303",
+   "db": "food",
+   "labels": [],
+   "name": "Sour cream & cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083310136",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milky Mist Cheese Slices 100 g (5 Slices)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milkymist"
+   ],
+   "code": "8904083306962",
+   "db": "food",
+   "labels": [],
+   "name": "Pizza chesse",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "d lecta"
+   ],
+   "code": "8906010090906",
+   "db": "food",
+   "labels": [],
+   "name": "Dlacta cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020343",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Pizza Cheese",
+   "owner": "",
+   "quantity": "1000g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020367",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "A+ Cheese Slices",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084522129",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Desi Farms Buffalo Malai Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083310112",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese Slice",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "3948262020091",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020404",
+   "db": "food",
+   "labels": [],
+   "name": "Amul cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670977",
+   "db": "food",
+   "labels": [],
+   "name": "Nandini Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Hatsun Agro Product Limited"
+   ],
+   "code": "8904057396395",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "no-artificial-flavors",
+    "no-preservatives",
+    "green-dot-india",
+    "iso-22000-2018",
+    "no-artificial-colors",
+    "no-artificial-colours-or-flavours"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "D’lecta"
+   ],
+   "code": "8906010090289",
+   "db": "food",
+   "labels": [],
+   "name": "Cream Cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083304036",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Natural Cheddar Cheese",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262060028",
+   "db": "food",
+   "labels": [],
+   "name": "Spicy Garlic Cheese Spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124108098",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "D'lecta"
+   ],
+   "code": "8906010090593",
+   "db": "food",
+   "labels": [
+    "no-flavors",
+    "No added colour",
+    "Surface treated with natamycin"
+   ],
+   "name": "Natural Cheddar slices",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Dlecta"
+   ],
+   "code": "8906010090197",
+   "db": "food",
+   "labels": [],
+   "name": "Dlecta Natural Cheddar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180146",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Malai Paneer",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Aroma"
+   ],
+   "code": "8908001631211",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india"
+   ],
+   "name": "Fresh paneer",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648092667",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese Cubes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Paneer",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084521597",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Low Fat Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Organic MANDYA"
+   ],
+   "code": "8906083037037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001020202",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Go Cheese Slices",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083301097",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pizza Cheese Mozzarella Diced",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117360346",
+   "db": "food",
+   "labels": [],
+   "name": "Country Delight Paneer",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180108",
+   "db": "food",
+   "labels": [],
+   "name": "Malai Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "D'lecta"
+   ],
+   "code": "8906010090982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli Cheese",
+   "owner": "",
+   "quantity": "10 x 20g"
+  },
+  {
+   "brands": [
+    "Govind"
+   ],
+   "code": "8906027714154",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904093300028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083311010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shredded Mozzarella Cheese",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pragati"
+   ],
+   "code": "8906060691177",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124108074",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Wingreens Farms"
+   ],
+   "code": "8906064651474",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheesy Sauce",
+   "owner": "",
+   "quantity": "180 g"
+  },
+  {
+   "brands": [
+    "Flanders Dairy Products"
+   ],
+   "code": "8908000407008",
+   "db": "food",
+   "labels": [],
+   "name": "Goat Cheese",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Philadelphia Original"
+   ],
+   "code": "7622210624918",
+   "db": "food",
+   "labels": [
+    "made-in-germany"
+   ],
+   "name": "Cheese Spread",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262060080",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "dgsggfdhmv"
+   ],
+   "code": "6281106341554",
+   "db": "food",
+   "labels": [
+    "national-standard-for-bulgarian-yoghurt"
+   ],
+   "name": "hadeebl",
+   "owner": "",
+   "quantity": "dgdgsgg"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "svasti"
+   ],
+   "code": "8901725013318",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad svasti Paneer Slices",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063401198",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese Block",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063410312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The Laughing Cow",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "0944607300005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Sid's Farm"
+   ],
+   "code": "0707959790173",
+   "db": "food",
+   "labels": [],
+   "name": "Sid's Farm Malai Paneer",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249070",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Akshayakalpa Malai Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Healthy India"
+   ],
+   "code": "8908021743000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fresh paneer",
+   "owner": "",
+   "quantity": "200 gram"
+  },
+  {
+   "brands": [
+    "Passendale",
+    "Savencia"
+   ],
+   "code": "5410942104158",
+   "db": "food",
+   "labels": [
+    "green-dot",
+    "made-in-belgium",
+    "no-lactose"
+   ],
+   "name": "Passendale classic",
+   "owner": "",
+   "quantity": "190g (5*38g)"
+  },
+  {
+   "brands": [
+    "Tsdt"
+   ],
+   "code": "5018374320094",
+   "db": "food",
+   "labels": [],
+   "name": "Qwert",
+   "owner": "",
+   "quantity": "10 g"
+  },
+  {
+   "brands": [
+    "Picon"
+   ],
+   "code": "3073781051872",
+   "db": "food",
+   "labels": [],
+   "name": "Queso",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Soft spot"
+   ],
+   "code": "8908014047023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-milk",
+    "vegan",
+    "green-dot",
+    "no-lactose"
+   ],
+   "name": "Soft spot plant based smoked cheese",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "2000000136641",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-palm-oil"
+   ],
+   "name": "Amul Cheese Slices",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Indiska Farms"
+   ],
+   "code": "8908011832004",
+   "db": "food",
+   "labels": [],
+   "name": "Malai Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023642048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Vallhabha"
+   ],
+   "code": "8908010643625",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Milky mist"
+   ],
+   "code": "8904083310037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garlic Cheese Spread",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Milken"
+   ],
+   "code": "9825306676367",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mozzarella Cheese",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Choudhary cheese bazar"
+   ],
+   "code": "8908000231016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mozzarella",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Kraft"
+   ],
+   "code": "0020412090475",
+   "db": "food",
+   "labels": [],
+   "name": "Cheddar cheese",
+   "owner": "",
+   "quantity": "190gm"
+  },
+  {
+   "brands": [
+    "Dairy craft"
+   ],
+   "code": "8906023920382",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mozzarella",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Go"
+   ],
+   "code": "8906001024798",
+   "db": "food",
+   "labels": [],
+   "name": "Four Cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer indian cottage cheese",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Dairy Tales"
+   ],
+   "code": "8904192205392",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "A2 Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "FRU BON"
+   ],
+   "code": "8906129282742",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "LOW FAT PANEER",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fidelo"
+   ],
+   "code": "8908020493395",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Low Fat Cheezy Spread Peri Peri",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648000716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Malai paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8906177760971",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "High Protein Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020581876",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "High Protein Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Pride Of Cows"
+   ],
+   "code": "8906041570200",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648092636",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother dairy cheese spread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083322856",
+   "db": "food",
+   "labels": [],
+   "name": "High Protein Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089995498",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nourish+ High Protein Paneer",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083322870",
+   "db": "food",
+   "labels": [],
+   "name": "High Protein Cheddar Cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023648637",
+   "db": "food",
+   "labels": [],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "0360869060011",
+   "db": "food",
+   "labels": [],
+   "name": "Amul Cheese Spread Yummy Plain",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Milky Moo"
+   ],
+   "code": "8908002036213",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Sid's Farm"
+   ],
+   "code": "0072668479229",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Low fat Panner",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063410503",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese Slices",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Epigamia Turbo"
+   ],
+   "code": "8906059639784",
+   "db": "food",
+   "labels": [],
+   "name": "50g Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063410015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The Laughing Cow Cheese Cubes",
+   "owner": "",
+   "quantity": "600g"
+  },
+  {
+   "brands": [
+    "The Spotted Cow Fromagerie"
+   ],
+   "code": "8908014841119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mozzarella Di Bufala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8908020238057",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sudha"
+   ],
+   "code": "8906049970439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Panner",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "SPS"
+   ],
+   "code": "8908016018045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Adya"
+   ],
+   "code": "8908006572144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Adya Malai Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "D'lecta"
+   ],
+   "code": "0008670000047",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "cheddar Block",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036674524",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "18901262020265",
+   "db": "food",
+   "labels": [],
+   "name": "Processed cheese",
+   "owner": "",
+   "quantity": "12kg"
+  },
+  {
+   "brands": [
+    "Red Cow"
+   ],
+   "code": "8908002753073",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Cow Dairy Paneer 200 gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Adya"
+   ],
+   "code": "8908006572526",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Adya Malai Paneer 1 kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117361428",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taaza Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "89016481092667",
+   "db": "food",
+   "labels": [],
+   "name": "Cheese",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036674869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nandini Paneer",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036674005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "D'lecta"
+   ],
+   "code": "8903010090158",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "D'lecta Cheddar Block 200gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262000000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Feta Traditional Greek Cheese",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Meatigo"
+   ],
+   "code": "8906107171549",
+   "db": "food",
+   "labels": [],
+   "name": "Parmesan cheese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262020411",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul processed Gouda Cheese Cubes",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:26:29+00:00",
+ "packs": [
+  {
+   "brands": [
+    "mamaearth"
+   ],
+   "code": "01133479",
+   "db": "beauty",
+   "labels": [],
+   "name": "moisturizer",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Glow & Lovely",
+    "Hindustan Unilever Limited (HUL)"
+   ],
+   "code": "8909106030534",
+   "db": "beauty",
+   "labels": [],
+   "name": "Glow & Lovely Re-New Bright Advanced Multi Vitamin Serum in Cream",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Dot and key"
+   ],
+   "code": "8906147702383",
+   "db": "beauty",
+   "labels": [],
+   "name": "Dot and key Watermelon cooling sunscreen",
+   "owner": "",
+   "quantity": "30g"
+  }
+ ]
+}

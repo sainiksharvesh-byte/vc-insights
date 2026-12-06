@@ -1,0 +1,250 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:22:48+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071211307",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's syrup",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071706834",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "HERSHEY'S SYRUP 623g",
+   "owner": "",
+   "quantity": "623 g"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080601774",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swing Juicier Drink",
+   "owner": "",
+   "quantity": "125ml"
+  },
+  {
+   "brands": [
+    "Thums Up"
+   ],
+   "code": "8901764972065",
+   "db": "food",
+   "labels": [],
+   "name": "Thums Up",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071731126",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey strawberry syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "KOKANRAJ"
+   ],
+   "code": "8908001551007",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KOKANRAJ KOKUM SYRUP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044652090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mapro Toppings Chocolate Syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Shree Guruji"
+   ],
+   "code": "8904073601022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sharbat Khus",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138100629",
+   "db": "food",
+   "labels": [],
+   "name": "Koflet syrup",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Vistevia"
+   ],
+   "code": "9909078735467",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gulabo sugar free rose syrup",
+   "owner": "",
+   "quantity": "470ml"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071731072",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kimia"
+   ],
+   "code": "8906105470071",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Dates Syrup",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8904234100470",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Syrup",
+   "owner": "",
+   "quantity": "625 g"
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "0946446320244",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Dates Syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "6942836715182",
+   "db": "food",
+   "labels": [],
+   "name": "Hersheys syrup indulgent caramel flavor",
+   "owner": "",
+   "quantity": "623 g"
+  },
+  {
+   "brands": [
+    "Hershey"
+   ],
+   "code": "94127737",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hershey's chocolate flavored syrup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689703737",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mint mojito",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705448",
+   "db": "food",
+   "labels": [],
+   "name": "Hershey's Genuine Syrup Chocolate Flavor",
+   "owner": "",
+   "quantity": "600gm"
+  },
+  {
+   "brands": [
+    "Janatha"
+   ],
+   "code": "8908022793011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rose Syrup",
+   "owner": "",
+   "quantity": "750 ml"
+  }
+ ]
+}

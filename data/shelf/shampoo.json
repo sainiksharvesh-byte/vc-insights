@@ -1,0 +1,459 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:25:25+00:00",
+ "packs": [
+  {
+   "brands": [
+    "L'Oréal Paris"
+   ],
+   "code": "8901526603442",
+   "db": "beauty",
+   "labels": [],
+   "name": "Hyaluron Moisture Filling Shampoo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "L'Oréal Paris"
+   ],
+   "code": "8901526102334",
+   "db": "beauty",
+   "labels": [],
+   "name": "Shampoo Anti-Hairfall",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Habibs Orgamatics"
+   ],
+   "code": "8906007150743",
+   "db": "beauty",
+   "labels": [],
+   "name": "Shampoo",
+   "owner": "",
+   "quantity": "400ml"
+  },
+  {
+   "brands": [
+    "Bare anatomy"
+   ],
+   "code": "8906157900557",
+   "db": "beauty",
+   "labels": [],
+   "name": "Curl defining shampoo",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Schwarzkopf Professional"
+   ],
+   "code": "4045787726671",
+   "db": "beauty",
+   "labels": [],
+   "name": "Bonacure Time Restore Shampoo Q10+",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138002428",
+   "db": "beauty",
+   "labels": [],
+   "name": "Anti-Hair Fall Bhringaraja Shampp",
+   "owner": "",
+   "quantity": "340 ml"
+  },
+  {
+   "brands": [
+    "Biotique"
+   ],
+   "code": "8904352004520",
+   "db": "beauty",
+   "labels": [],
+   "name": "biotique advanced ayurveda",
+   "owner": "",
+   "quantity": "650 ml"
+  },
+  {
+   "brands": [
+    "HUL"
+   ],
+   "code": "8909106076419",
+   "db": "beauty",
+   "labels": [],
+   "name": "Clinic Plus+",
+   "owner": "",
+   "quantity": "55ml"
+  },
+  {
+   "brands": [
+    "Head & Shoulders",
+    "P&G"
+   ],
+   "code": "4902430345927",
+   "db": "beauty",
+   "labels": [],
+   "name": "Anti-dandruff Shampoo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Mom's Co"
+   ],
+   "code": "0736140999149",
+   "db": "beauty",
+   "labels": [],
+   "name": "NATURAL PROTEIN SHAMPOO",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Derm ease"
+   ],
+   "code": "8906190533279",
+   "db": "beauty",
+   "labels": [],
+   "name": "hibiscus shampoo",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Head & shoulder"
+   ],
+   "code": "4987176073440",
+   "db": "beauty",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturali"
+   ],
+   "code": "8906090575645",
+   "db": "beauty",
+   "labels": [],
+   "name": "Hairfall Arrest Shampoo",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "joy"
+   ],
+   "code": "8904035421583",
+   "db": "beauty",
+   "labels": [],
+   "name": "LONG&SILKY",
+   "owner": "",
+   "quantity": "340ml"
+  },
+  {
+   "brands": [
+    "Bare Anatomy"
+   ],
+   "code": "8906157900762",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals",
+    "without-paraben",
+    "without-phthalates"
+   ],
+   "name": "Anti-Dandruff Shampoo",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "Love beauty and planet"
+   ],
+   "code": "8901030868702",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals",
+    "plant-based",
+    "without-paraben"
+   ],
+   "name": "Argan Oil & Lavender",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Biotique Advanced Ayurveda"
+   ],
+   "code": "8904352004414",
+   "db": "beauty",
+   "labels": [
+    "no-preservatives",
+    "dermatologically-tested",
+    "neutral-ph-for-the-skin",
+    "not-tested-on-animals",
+    "sulfate-free"
+   ],
+   "name": "Green Apple Shine & Gloss Shampoo & Conditioner",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Glenmark"
+   ],
+   "code": "8904092136956",
+   "db": "beauty",
+   "labels": [],
+   "name": "Scalpe pro",
+   "owner": "",
+   "quantity": "200 mL"
+  },
+  {
+   "brands": [
+    "Meera"
+   ],
+   "code": "8902979029025",
+   "db": "beauty",
+   "labels": [],
+   "name": "Meera Anti-Dandruff Shampoo with Small Onion & Fenugreek",
+   "owner": "",
+   "quantity": "5.5ml"
+  },
+  {
+   "brands": [
+    "The Dermaco"
+   ],
+   "code": "8904417317282",
+   "db": "beauty",
+   "labels": [],
+   "name": "Peptide-Stem Cell Hair Fall Control Shampoo",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "bareanqtomy"
+   ],
+   "code": "0060390900762",
+   "db": "beauty",
+   "labels": [],
+   "name": "dantruff shampoo",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Biotic"
+   ],
+   "code": "8904352005718",
+   "db": "beauty",
+   "labels": [],
+   "name": "Shampoo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Indulekha"
+   ],
+   "code": "8901030928741",
+   "db": "beauty",
+   "labels": [],
+   "name": "Dandruff Treatment Shampoo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Indulekha"
+   ],
+   "code": "8901030929656",
+   "db": "beauty",
+   "labels": [],
+   "name": "Indulekha Bringha shampoo",
+   "owner": "",
+   "quantity": "340 ml"
+  },
+  {
+   "brands": [
+    "Nyle"
+   ],
+   "code": "8902979053990",
+   "db": "beauty",
+   "labels": [],
+   "name": "Anti-Hairfall shampoo",
+   "owner": "",
+   "quantity": "400 ml"
+  },
+  {
+   "brands": [
+    "Indulekha"
+   ],
+   "code": "8901030928734",
+   "db": "beauty",
+   "labels": [],
+   "name": "Dandruff Treatment Shampoo",
+   "owner": "",
+   "quantity": "340 ml"
+  },
+  {
+   "brands": [
+    "Mamaearth"
+   ],
+   "code": "8906087775829",
+   "db": "beauty",
+   "labels": [],
+   "name": "Mamaearth Onion Shampoo",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Shampoo"
+   ],
+   "code": "8901088038799",
+   "db": "beauty",
+   "labels": [],
+   "name": "Mediker",
+   "owner": "",
+   "quantity": "5ml"
+  },
+  {
+   "brands": [
+    "Wow"
+   ],
+   "code": "8906105613157",
+   "db": "beauty",
+   "labels": [],
+   "name": "WOW red onion black seed oil shampoo",
+   "owner": "",
+   "quantity": "300ml"
+  },
+  {
+   "brands": [
+    "Shikakai"
+   ],
+   "code": "8908006722419",
+   "db": "beauty",
+   "labels": [],
+   "name": "Shampoo",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Indulekha"
+   ],
+   "code": "8901030929663",
+   "db": "beauty",
+   "labels": [],
+   "name": "Indulekha Bringha shampoo",
+   "owner": "",
+   "quantity": "580ml"
+  },
+  {
+   "brands": [
+    "Clinic Plus"
+   ],
+   "code": "8901030984709",
+   "db": "beauty",
+   "labels": [],
+   "name": "Clinic Plus+ Shampoo",
+   "owner": "",
+   "quantity": "50ml"
+  },
+  {
+   "brands": [
+    "Glenmark"
+   ],
+   "code": "8904091128419",
+   "db": "beauty",
+   "labels": [],
+   "name": "Scalpe Pro",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Schwarzkopf"
+   ],
+   "code": "4045787725353",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "no-colorings",
+    "vegan",
+    "made-in-germany"
+   ],
+   "name": "Bonacure Frizz Away Shampoo",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Dove"
+   ],
+   "code": "8901030899768",
+   "db": "beauty",
+   "labels": [],
+   "name": "8901030899768&gt;",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dove"
+   ],
+   "code": "8901030945427",
+   "db": "beauty",
+   "labels": [],
+   "name": "Dove Daily Shine Shampoo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Loreal"
+   ],
+   "code": "8901526603473",
+   "db": "beauty",
+   "labels": [],
+   "name": "Loreal Hyaluron Moisture Shampoo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207025563",
+   "db": "beauty",
+   "labels": [],
+   "name": "Dabur Almond Shampoo",
+   "owner": "",
+   "quantity": "650ml"
+  },
+  {
+   "brands": [
+    "CavinKare"
+   ],
+   "code": "8902979022781",
+   "db": "beauty",
+   "labels": [],
+   "name": "Meera Shampoo",
+   "owner": "",
+   "quantity": "180ml"
+  }
+ ]
+}

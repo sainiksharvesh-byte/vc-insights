@@ -1,0 +1,88 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:42:13+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "89080146",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe classic",
+   "owner": "",
+   "quantity": "90 g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "89006740",
+   "db": "food",
+   "labels": [],
+   "name": "NESCAFE",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Nescafé",
+    "Nestlé"
+   ],
+   "code": "89006733",
+   "db": "food",
+   "labels": [],
+   "name": "Nescafe Classic Pure Coffee",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Nescafé"
+   ],
+   "code": "8901058012149",
+   "db": "food",
+   "labels": [],
+   "name": "sunrise coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Roger Vidal"
+   ],
+   "code": "3265490008012",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "continental"
+   ],
+   "code": "2000000133525",
+   "db": "food",
+   "labels": [],
+   "name": "Continental Strong",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "L'Or"
+   ],
+   "code": "3228470052177",
+   "db": "food",
+   "labels": [
+    "triman"
+   ],
+   "name": "Intense Arabica",
+   "owner": "",
+   "quantity": "750g (3 x 250 g)"
+  }
+ ]
+}

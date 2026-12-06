@@ -1,0 +1,141 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:26:44+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Hyphen"
+   ],
+   "code": "8906171510039",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "no-alcohol",
+    "without-paraben",
+    "without-sls-sles"
+   ],
+   "name": "All I Need Sunscreen SPF 50 PA++++",
+   "owner": "",
+   "quantity": "50 ml"
+  },
+  {
+   "brands": [
+    "Lakmé"
+   ],
+   "code": "8901030978784",
+   "db": "beauty",
+   "labels": [
+    "hecho-en-india"
+   ],
+   "name": "Sunscreen",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "DR.RASHEL"
+   ],
+   "code": "8906117254881",
+   "db": "beauty",
+   "labels": [],
+   "name": "Sunscreen (vitamin C)",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "Aqualogica"
+   ],
+   "code": "8906087778462",
+   "db": "beauty",
+   "labels": [],
+   "name": "Aqualogica Glow+ Dewy Gel Sunscreen",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Biotique"
+   ],
+   "code": "8904352003974",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Cruelty-free Testing"
+   ],
+   "name": "Sun Shield Sandalwood",
+   "owner": "",
+   "quantity": "190ml"
+  },
+  {
+   "brands": [
+    "Dot and key"
+   ],
+   "code": "8906147702383",
+   "db": "beauty",
+   "labels": [],
+   "name": "Dot and key Watermelon cooling sunscreen",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Earth Rythm"
+   ],
+   "code": "8904391103970",
+   "db": "beauty",
+   "labels": [],
+   "name": "Sunscreen Spray",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Plum"
+   ],
+   "code": "8904430201070",
+   "db": "beauty",
+   "labels": [],
+   "name": "Rice water & Niacinamide Hybrid Sunscreen",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Biotique"
+   ],
+   "code": "8904352003905",
+   "db": "beauty",
+   "labels": [],
+   "name": "Sun Shield Carrot Sunscreen",
+   "owner": "",
+   "quantity": "120 ml x1"
+  },
+  {
+   "brands": [
+    "La Shield Glenmark"
+   ],
+   "code": "8904091145669",
+   "db": "beauty",
+   "labels": [],
+   "name": "La Shield Fisico Matte Sunscreen Gel",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "SUN Pharma"
+   ],
+   "code": "8901296049464",
+   "db": "beauty",
+   "labels": [
+    "SPF 55"
+   ],
+   "name": "Photostable Gold",
+   "owner": "",
+   "quantity": "50 g"
+  }
+ ]
+}

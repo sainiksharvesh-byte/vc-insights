@@ -1,0 +1,205 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:34:29+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058003802",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nestle Everyday Dairy Whitener 15g",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Abbott",
+    "PediaSure"
+   ],
+   "code": "8904145912377",
+   "db": "food",
+   "labels": [],
+   "name": "Pedia Sure Vanilla Delight Flavour",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262090414",
+   "db": "food",
+   "labels": [],
+   "name": "amulya dairy whitener",
+   "owner": "",
+   "quantity": "9g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262080118",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amulspray Infant Milk Food",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amulya"
+   ],
+   "code": "8901262090353",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amulya dairy whitener",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262080033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amulspray Infant Milk Food",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Suruchi Dairy"
+   ],
+   "code": "8908003190839",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Skimmed Milk Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058869460",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nestle Everyday Dairy Whitener",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262110068",
+   "db": "food",
+   "labels": [],
+   "name": "Sagar Skimmed Milk Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Farmer Fresh"
+   ],
+   "code": "8906080810237",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Skimmed Milk Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063402089",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dairy whitener",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262080101",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amulspray Infant Milk Food",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aavin"
+   ],
+   "code": "8904011316001",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Skimmed Milk Powder Spray Dried",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262100014",
+   "db": "food",
+   "labels": [],
+   "name": "Whole Milk Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058903959",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "milkmaid 100+ recipes",
+   "owner": "",
+   "quantity": "380 g"
+  }
+ ]
+}

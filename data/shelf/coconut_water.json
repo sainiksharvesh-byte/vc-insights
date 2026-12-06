@@ -1,0 +1,427 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:14:07+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Storia Foods & Beverages"
+   ],
+   "code": "8904272600291",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar",
+    "no-flavors",
+    "Packed With Electrolytes"
+   ],
+   "name": "Storia 100% Tender Coconut Water 1L",
+   "owner": "",
+   "quantity": "10"
+  },
+  {
+   "brands": [
+    "RAW Pressery"
+   ],
+   "code": "8904258701707",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": "5"
+  },
+  {
+   "brands": [
+    "Storia"
+   ],
+   "code": "8904272600154",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Storia Tender Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901207037795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "activ 100% Coconut water",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "storia"
+   ],
+   "code": "8904272601311",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080604751",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Swing Coconut Water Drink",
+   "owner": "",
+   "quantity": "1.2 l"
+  },
+  {
+   "brands": [
+    "Yu"
+   ],
+   "code": "8906143040496",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yu 100% coconut water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Real"
+   ],
+   "code": "8901207014321",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Shree Jal"
+   ],
+   "code": "8906103970047",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Shree Jal Coconut Water",
+   "owner": "",
+   "quantity": "220ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080603266",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Water Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080601248",
+   "db": "food",
+   "labels": [],
+   "name": "Paper boat coconut water 200ml pet",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "B Natural"
+   ],
+   "code": "8901725008307",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "B Natural Select Tender Coconut Water",
+   "owner": "",
+   "quantity": "750ml"
+  },
+  {
+   "brands": [
+    "B Natural",
+    "ITC"
+   ],
+   "code": "8909081006197",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Coconut Water with Litchi",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "Coco Charge"
+   ],
+   "code": "8908015692147",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207032677",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "fsc",
+    "fsc-mix",
+    "green-dot-india"
+   ],
+   "name": "Dabur Real Activ Coconut Water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Raskik"
+   ],
+   "code": "8904132974753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Raskik Coconut water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Bodyarmor Superblend"
+   ],
+   "code": "8901764985027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon Coconut Water Lyte",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Richyum"
+   ],
+   "code": "8938555026263",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "no-preservatives",
+    "haccp",
+    "no-added-sugar",
+    "Concentrate Free",
+    "GMP Quality"
+   ],
+   "name": "Tender Coconut Water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Raw Pressery"
+   ],
+   "code": "8904258703848",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Lyfe"
+   ],
+   "code": "8903754000994",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Lyfe+ Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Raw Pressary"
+   ],
+   "code": "8904258702414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "B Natural Select"
+   ],
+   "code": "8901725006594",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "B Natural select coconut water 200ml pet",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Raw Pressery",
+    "Swig"
+   ],
+   "code": "8904258703640",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mojoco"
+   ],
+   "code": "8908003457338",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Jus Coco"
+   ],
+   "code": "8904314500046",
+   "db": "food",
+   "labels": [],
+   "name": "Jus Coco Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur",
+    "Real"
+   ],
+   "code": "8901207043772",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Love coco"
+   ],
+   "code": "8935048614013",
+   "db": "food",
+   "labels": [],
+   "name": "Love coco coconut water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Paper Boat",
+    "Swing"
+   ],
+   "code": "8906080605024",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut Water Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Storia"
+   ],
+   "code": "8904272602677",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "coconut water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Only Earth"
+   ],
+   "code": "8906134530791",
+   "db": "food",
+   "labels": [],
+   "name": "Tender Coconut Water",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Innocent Sweets"
+   ],
+   "code": "8935330246731",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut Water",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

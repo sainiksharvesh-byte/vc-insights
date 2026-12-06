@@ -1,0 +1,63 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:30:56+00:00",
+ "packs": [
+  {
+   "brands": [
+    "P&G",
+    "Pampers"
+   ],
+   "code": "4987176218322",
+   "db": "products",
+   "labels": [],
+   "name": "Happy DKIN Pants  L",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "P&G",
+    "Pampers"
+   ],
+   "code": "4987176181022",
+   "db": "products",
+   "labels": [],
+   "name": "All-round protection",
+   "owner": "",
+   "quantity": "36 pcs"
+  },
+  {
+   "brands": [
+    "Pampers"
+   ],
+   "code": "4987176056337",
+   "db": "products",
+   "labels": [],
+   "name": "Premium Care Pants XL",
+   "owner": "",
+   "quantity": "26 pcs"
+  },
+  {
+   "brands": [
+    "Pampers"
+   ],
+   "code": "4987176164155",
+   "db": "products",
+   "labels": [],
+   "name": "Baby Diaper XL",
+   "owner": "",
+   "quantity": "2 pcs"
+  },
+  {
+   "brands": [
+    "Pampers"
+   ],
+   "code": "4987176303721",
+   "db": "products",
+   "labels": [],
+   "name": "Premium Care Pants",
+   "owner": "",
+   "quantity": "14 pcs"
+  }
+ ]
+}

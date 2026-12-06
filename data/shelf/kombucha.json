@@ -1,0 +1,45 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:23:40+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Noice"
+   ],
+   "code": "00727442",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Noice Lime Kombucha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Borecha"
+   ],
+   "code": "8908013194193",
+   "db": "food",
+   "labels": [],
+   "name": "Kombucha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Toyo"
+   ],
+   "code": "8906164010843",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kombucha Štrawberry Cream",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

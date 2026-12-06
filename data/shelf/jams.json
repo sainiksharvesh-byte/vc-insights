@@ -1,0 +1,563 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:34:14+00:00",
+ "packs": [
+  {
+   "brands": [
+    "kissan"
+   ],
+   "code": "8901030831690",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "kissan mixed fruit jam",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030922787",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Hindustan Unilever Limited",
+    "Kissan"
+   ],
+   "code": "8901030831706",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030922770",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "11 g"
+  },
+  {
+   "brands": [
+    "Meal Time"
+   ],
+   "code": "8906029450548",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "mapro"
+   ],
+   "code": "8901044200284",
+   "db": "food",
+   "labels": [],
+   "name": "mapro mixed fruit jam",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "kissan"
+   ],
+   "code": "8901030686726",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed fruit jam",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044210856",
+   "db": "food",
+   "labels": [],
+   "name": "Mix Fruit Jam",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "8901030851070",
+   "db": "food",
+   "labels": [],
+   "name": "Kissan Jam",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Nature's Nectar"
+   ],
+   "code": "8906022070347",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic honey",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044476160",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mapro Pink Guava Fruit Crush",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689100376",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mala's Mixberry Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kisaan"
+   ],
+   "code": "8901030535048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kissan Mix Fruit Jam",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "kissan"
+   ],
+   "code": "8901030930355",
+   "db": "food",
+   "labels": [],
+   "name": "kissan mango jam",
+   "owner": "",
+   "quantity": "188"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8904025401113",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mix Fruit Jam",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021123266",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689702099",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mala's Strawberry Jam",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Jambo"
+   ],
+   "code": "8001389702341",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jambo Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006721708",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "VIStevia"
+   ],
+   "code": "8906672744810",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Kala Jamun Jam",
+   "owner": "",
+   "quantity": "220g"
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "4901034831706",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Snac tac"
+   ],
+   "code": "8904132913264",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "hecho-en-india"
+   ],
+   "name": "Snac tac Mango Jam",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288626070",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422701434",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109445309",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali Pineapple Jam",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021128414",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aachi Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Minute Maid",
+    "The Coca-Cola Company"
+   ],
+   "code": "8901764239809",
+   "db": "food",
+   "labels": [],
+   "name": "PROTEIN TOTAL FAT pany",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Buongiorno Natura",
+    "Menz & Gasser"
+   ],
+   "code": "8008660163648",
+   "db": "food",
+   "labels": [],
+   "name": "Frutti di Bosco Confettura extra 50%",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Apis"
+   ],
+   "code": "8906021924344",
+   "db": "food",
+   "labels": [],
+   "name": "Fruitilicious Fruit Blast Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "Bonne Mamas"
+   ],
+   "code": "3045320524147",
+   "db": "food",
+   "labels": [],
+   "name": "Raspberry Preserve",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kitchens Of India"
+   ],
+   "code": "8901725118341",
+   "db": "food",
+   "labels": [],
+   "name": "Kitchens Of India Strawberry & Mint Fruit & Spice Conserve",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044250197",
+   "db": "food",
+   "labels": [],
+   "name": "Mapro Mix Fruit Jam",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689010033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pineapple Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "apis"
+   ],
+   "code": "8906135091109",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lion"
+   ],
+   "code": "8906006721555",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "haccp",
+    "iso-22000-2018"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288626322",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Strawberry Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Marks"
+   ],
+   "code": "8906031490860",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Furit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kissan"
+   ],
+   "code": "4901034851070",
+   "db": "food",
+   "labels": [],
+   "name": "fruit jam",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "SURABHI",
+    "Surabhi"
+   ],
+   "code": "8906006784079",
+   "db": "food",
+   "labels": [],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Eatopia"
+   ],
+   "code": "8906134790126",
+   "db": "food",
+   "labels": [],
+   "name": "Honey jam Mulberry",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Swad"
+   ],
+   "code": "8904304500308",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Top's"
+   ],
+   "code": "8904288626339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Strawberry Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mala's"
+   ],
+   "code": "8901689702082",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jamun Jam",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "PÛRE BERRY'S"
+   ],
+   "code": "8906016390086",
+   "db": "food",
+   "labels": [],
+   "name": "Three Berries Jam",
+   "owner": "",
+   "quantity": "400g"
+  }
+ ]
+}

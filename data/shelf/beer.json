@@ -1,0 +1,220 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:20:54+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Cloud9"
+   ],
+   "code": "8906098120601",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cloud9 Classic Energy Drink",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202326172",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cadbury Dairy Milk Silk Roast Almond",
+   "owner": "",
+   "quantity": "52g"
+  },
+  {
+   "brands": [
+    "Kingfisher"
+   ],
+   "code": "8905002180007",
+   "db": "food",
+   "labels": [
+    "not-advised-for-specific-people",
+    "not-advised-for-pregnant-women"
+   ],
+   "name": "Kingfisher Beer",
+   "owner": "",
+   "quantity": "650ml"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044608134",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mapro Lounge Mojito",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tuborg"
+   ],
+   "code": "8906018940104",
+   "db": "food",
+   "labels": [],
+   "name": "Tuborg Strong Beer",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Budweiser"
+   ],
+   "code": "8902246004984",
+   "db": "food",
+   "labels": [],
+   "name": "P",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bira 91"
+   ],
+   "code": "8908005126324",
+   "db": "food",
+   "labels": [],
+   "name": "Boom",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "the originl"
+   ],
+   "code": "8902246004656",
+   "db": "food",
+   "labels": [
+    "9004712564"
+   ],
+   "name": "haywards",
+   "owner": "",
+   "quantity": "5000"
+  },
+  {
+   "brands": [
+    "Kimaya Himalayan Beverages"
+   ],
+   "code": "8906113870139",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "yavira",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Abbaye de Crespin"
+   ],
+   "code": "26003955",
+   "db": "food",
+   "labels": [],
+   "name": "Bière d'Abbaye",
+   "owner": "",
+   "quantity": "6*33cl"
+  },
+  {
+   "brands": [
+    "Britt"
+   ],
+   "code": "3760010130667",
+   "db": "food",
+   "labels": [
+    "not-advised-for-specific-people",
+    "green-dot",
+    "not-advised-for-pregnant-women",
+    "produced-in-brittany",
+    "triman"
+   ],
+   "name": "Biere abbaye St Erwann 7°",
+   "owner": "",
+   "quantity": "12*25 cl"
+  },
+  {
+   "brands": [
+    "Cannabia"
+   ],
+   "code": "4021912006023",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic",
+    "not-advised-for-specific-people",
+    "eg-öko-verordnung",
+    "de-oko-012",
+    "green-dot",
+    "not-advised-for-pregnant-women",
+    "Mehrwegflasche"
+   ],
+   "name": "Hemp beer",
+   "owner": "",
+   "quantity": "33 cl"
+  },
+  {
+   "brands": [
+    "Brasserie Koningshoeven"
+   ],
+   "code": "8711406031766",
+   "db": "food",
+   "labels": [
+    "not-advised-for-specific-people",
+    "green-dot",
+    "not-advised-for-pregnant-women"
+   ],
+   "name": "La Trappe Isidor",
+   "owner": "",
+   "quantity": "33 cl"
+  },
+  {
+   "brands": [
+    "Anchor"
+   ],
+   "code": "8848017111102",
+   "db": "food",
+   "labels": [
+    "Kh"
+   ],
+   "name": "Anchor White",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "tuborg"
+   ],
+   "code": "8906018944348",
+   "db": "food",
+   "labels": [],
+   "name": "beer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Budweiser"
+   ],
+   "code": "8902246019902",
+   "db": "food",
+   "labels": [],
+   "name": "Magnum",
+   "owner": "",
+   "quantity": "650 ml"
+  }
+ ]
+}

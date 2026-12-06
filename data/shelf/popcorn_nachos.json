@@ -1,0 +1,889 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:34:45+00:00",
+ "packs": [
+  {
+   "brands": [
+    "ACT II"
+   ],
+   "code": "8901512540102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Act II Classic Salted",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "ACT II"
+   ],
+   "code": "8901512540201",
+   "db": "food",
+   "labels": [],
+   "name": "ACT TT GOlDEN SIZZLE",
+   "owner": "",
+   "quantity": "35"
+  },
+  {
+   "brands": [
+    "ACT 2"
+   ],
+   "code": "8901512562807",
+   "db": "food",
+   "labels": [],
+   "name": "Butter flavour popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Act II"
+   ],
+   "code": "8901512562609",
+   "db": "food",
+   "labels": [],
+   "name": "Act II Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Act 2"
+   ],
+   "code": "8901512921604",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sour Cream & Cheese Flavor Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ACT II"
+   ],
+   "code": "8901512540409",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "chilli surprise",
+   "owner": "",
+   "quantity": "35"
+  },
+  {
+   "brands": [
+    "1100"
+   ],
+   "code": "8906125980208",
+   "db": "food",
+   "labels": [],
+   "name": "Cjeese Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ACT II"
+   ],
+   "code": "8901512541901",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BUTTER DELITE",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "4700 BC"
+   ],
+   "code": "8908005312635",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Himalayan Salt Caramel Popcorn",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "4700bc"
+   ],
+   "code": "8906125982103",
+   "db": "food",
+   "labels": [],
+   "name": "Butter popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "4700BC"
+   ],
+   "code": "8906125980178",
+   "db": "food",
+   "labels": [],
+   "name": "Barbeque Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Evita"
+   ],
+   "code": "8906008970111",
+   "db": "food",
+   "labels": [],
+   "name": "Evita Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tge Theatre Project"
+   ],
+   "code": "8908014658069",
+   "db": "food",
+   "labels": [],
+   "name": "The theatre project",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PVR"
+   ],
+   "code": "8908005312321",
+   "db": "food",
+   "labels": [],
+   "name": "Caramel Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "4700BC"
+   ],
+   "code": "8906125980239",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter Popcorn",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "ACT II"
+   ],
+   "code": "8901512507709",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ACT II Original",
+   "owner": "",
+   "quantity": "33g"
+  },
+  {
+   "brands": [
+    "Act II",
+    "ConAgra"
+   ],
+   "code": "8901512562906",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Act II Caramel Bliss",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "ACT II"
+   ],
+   "code": "8901512500601",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ACT II Original",
+   "owner": "",
+   "quantity": "99g"
+  },
+  {
+   "brands": [
+    "Modi naturals"
+   ],
+   "code": "8908000863057",
+   "db": "food",
+   "labels": [],
+   "name": "Pipo diet popcorn",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "The Theatre Project"
+   ],
+   "code": "8908014658007",
+   "db": "food",
+   "labels": [],
+   "name": "The Theatre Project Gourmet Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "4700BC"
+   ],
+   "code": "4906426980222",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "instant popcorn",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Ultrapop"
+   ],
+   "code": "8906098670076",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres"
+   ],
+   "name": "PERI PERI THRILLER POPCORN",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "4700BC"
+   ],
+   "code": "8906125981403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "4700BC Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "SKS Foods"
+   ],
+   "code": "9557152600295",
+   "db": "food",
+   "labels": [],
+   "name": "Ultimate Baked Cheese Flavour Popcorn",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Act II"
+   ],
+   "code": "8901512917805",
+   "db": "food",
+   "labels": [],
+   "name": "Act II Caramel Bliss",
+   "owner": "",
+   "quantity": "168"
+  },
+  {
+   "brands": [
+    "ACT II"
+   ],
+   "code": "8901512558206",
+   "db": "food",
+   "labels": [],
+   "name": "ACT II Butter Delight flavour popcorn",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "ultra pop"
+   ],
+   "code": "8906098670458",
+   "db": "food",
+   "labels": [],
+   "name": "Ultra pop cheese popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PVR 4700BC"
+   ],
+   "code": "8908005312345",
+   "db": "food",
+   "labels": [],
+   "name": "Nutty Tuxedo Chocolate Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "urban platter"
+   ],
+   "code": "5430446640792",
+   "db": "food",
+   "labels": [],
+   "name": "Popcorn Kernels",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Act II"
+   ],
+   "code": "8901512546104",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Act II popcorn extreme butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brown Bear"
+   ],
+   "code": "8908007499648",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate chip cookies",
+   "owner": "",
+   "quantity": "225 g"
+  },
+  {
+   "brands": [
+    "4700BC"
+   ],
+   "code": "8906125980192",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "4700BC popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Non Stop"
+   ],
+   "code": "8906003926588",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491366052",
+   "db": "food",
+   "labels": [],
+   "name": "Puffcorn",
+   "owner": "",
+   "quantity": "58 g"
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491365703",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Puffcorn",
+   "owner": "",
+   "quantity": "31.2 g"
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491365666",
+   "db": "food",
+   "labels": [],
+   "name": "Kurkure Puffcorn",
+   "owner": "",
+   "quantity": "16g"
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491990219",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos",
+   "owner": "",
+   "quantity": "10rs"
+  },
+  {
+   "brands": [
+    "PepisCo India"
+   ],
+   "code": "8901491103282",
+   "db": "food",
+   "labels": [],
+   "name": "Cheetos",
+   "owner": "",
+   "quantity": "32 grams"
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725118914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tedhe Medhe",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bingo"
+   ],
+   "code": "8901725013769",
+   "db": "food",
+   "labels": [],
+   "name": "Mad Angles Tomato Madness",
+   "owner": "",
+   "quantity": "66gm"
+  },
+  {
+   "brands": [
+    "ITC Limited"
+   ],
+   "code": "8901725013660",
+   "db": "food",
+   "labels": [],
+   "name": "bingo mad angles",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491001113",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos Nacho Cheese 142g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491000208",
+   "db": "food",
+   "labels": [],
+   "name": "Sweet chilli Doritos",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Doritos",
+    "PepsiCo"
+   ],
+   "code": "8901491990080",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos Nacho Cheese Flavours",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491990097",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos Sweet Chilli",
+   "owner": "",
+   "quantity": "110g"
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532837",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Max protein (7 grain protein snack)",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "8908001017237",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Nacho Crisps Sizzling Jalapeno",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "8906082572072",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Cornitos cheese herbs 73g 50",
+   "owner": "",
+   "quantity": "73g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009072449",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snappers Cream n'Onion",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "10rs"
+   ],
+   "code": "8901491002349",
+   "db": "food",
+   "labels": [],
+   "name": "NACHO Dorites CHEESE",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "8908001017053",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Sizzlin Jalapeno Nacho Crisps",
+   "owner": "",
+   "quantity": "33g"
+  },
+  {
+   "brands": [
+    "Act 2"
+   ],
+   "code": "8901512557001",
+   "db": "food",
+   "labels": [],
+   "name": "Nachos Cripsy & Crunchy",
+   "owner": "",
+   "quantity": "139 g"
+  },
+  {
+   "brands": [
+    "Charlie"
+   ],
+   "code": "8906005671646",
+   "db": "food",
+   "labels": [],
+   "name": "CORN CHips",
+   "owner": "",
+   "quantity": "170"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8901725198336",
+   "db": "food",
+   "labels": [],
+   "name": "MAD ANGLES",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Orion"
+   ],
+   "code": "8906130900574",
+   "db": "food",
+   "labels": [],
+   "name": "Turtle  chips  spicy devil",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Tex Mex"
+   ],
+   "code": "8906007701013",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Nacho Chips Creamy Cheese",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "PepsiCo"
+   ],
+   "code": "8901491000871",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos Masala Mayhem Flavour",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "pepsico india"
+   ],
+   "code": "8901491000659",
+   "db": "food",
+   "labels": [],
+   "name": "cheetos",
+   "owner": "",
+   "quantity": "18 g"
+  },
+  {
+   "brands": [
+    "Cornitos nacho chips"
+   ],
+   "code": "8908001017558",
+   "db": "food",
+   "labels": [],
+   "name": "Nacho chips sweet chilli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "94247848",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "cornitos Nacho Crisps",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "8901491001083",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos Sweet Chilli",
+   "owner": "",
+   "quantity": "56g"
+  },
+  {
+   "brands": [
+    "Doritos",
+    "PepsiCo"
+   ],
+   "code": "8901491990028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Doritos Sweet Chilli Flavour",
+   "owner": "",
+   "quantity": "39 g"
+  },
+  {
+   "brands": [
+    "Cofresh"
+   ],
+   "code": "5026489484761",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "the-vegan-society"
+   ],
+   "name": "Quinoa chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doritos"
+   ],
+   "code": "0028400679473",
+   "db": "food",
+   "labels": [],
+   "name": "Doritos & Cheetos Mix",
+   "owner": "",
+   "quantity": "18 bags"
+  },
+  {
+   "brands": [
+    "Act II"
+   ],
+   "code": "8901512890702",
+   "db": "food",
+   "labels": [],
+   "name": "Tortilla Chips",
+   "owner": "",
+   "quantity": "150 gram"
+  },
+  {
+   "brands": [
+    "1"
+   ],
+   "code": "8908010213088",
+   "db": "food",
+   "labels": [],
+   "name": "Nacho chips",
+   "owner": "",
+   "quantity": "60"
+  },
+  {
+   "brands": [
+    "4700 BC"
+   ],
+   "code": "8906125981717",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Corn Chips, Salt And truffle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "makino"
+   ],
+   "code": "8908010213699",
+   "db": "food",
+   "labels": [],
+   "name": "MAKINO NACHO CHIPS ROASTED MASALA",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MAKINO"
+   ],
+   "code": "8908010213231",
+   "db": "food",
+   "labels": [],
+   "name": "SUPER Nachos - INDIAN CHAAT-",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063226570",
+   "db": "food",
+   "labels": [],
+   "name": "Whoopies Cheese Puffcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "8908001017855",
+   "db": "food",
+   "labels": [
+    "no-gmos"
+   ],
+   "name": "Peri Peri Nacho Crisps",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Super Gram"
+   ],
+   "code": "8908029375005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Nacho Chips",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

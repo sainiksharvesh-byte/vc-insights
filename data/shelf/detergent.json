@@ -1,0 +1,32 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:30:13+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Hindustan Unilever Limited (HUL)",
+    "Surf Excel"
+   ],
+   "code": "8909106026346",
+   "db": "products",
+   "labels": [
+    "iso-9001",
+    "iso-9001-2008"
+   ],
+   "name": "Surf Excel Easy Wash Blue",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Surf Excel"
+   ],
+   "code": "8909106006478",
+   "db": "products",
+   "labels": [],
+   "name": "Surf Excel Quick Wash Detergent Powder",
+   "owner": "",
+   "quantity": "1kg"
+  }
+ ]
+}

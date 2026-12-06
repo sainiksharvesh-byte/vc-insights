@@ -1,0 +1,514 @@
+{
+ "failed": [
+  "food:lassi"
+ ],
+ "fetched_at": "2026-12-06T08:08:51+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262200196",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Amul Masti Spiced Buttermilk 200ml",
+   "owner": "",
+   "quantity": "200mL"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262200004",
+   "db": "food",
+   "labels": [],
+   "name": "Butter milk amul",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262202244",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tadka Chhach Probiotic Buttermilk",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Smoodh"
+   ],
+   "code": "8902579003470",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Smoodh Masala Flavoured Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle Agro",
+    "Smoodh"
+   ],
+   "code": "8902579003456",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Smoodh Chaas",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Cavin's"
+   ],
+   "code": "8902979001724",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cavins Masala Chaasa 180 ml",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Katraj Dairy"
+   ],
+   "code": "8906041150501",
+   "db": "food",
+   "labels": [],
+   "name": "Pasteurised Buttermilk",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089993807",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heritage A-One Spiced Buttermilk",
+   "owner": "",
+   "quantity": "180 ml"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8906009503714",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chitale Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262201001",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Spiced Buttermilk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Hatsun"
+   ],
+   "code": "8904057397705",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Hatsun Chassis Butter Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089975377",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heritage Spiced Buttermilk",
+   "owner": "",
+   "quantity": "450ml"
+  },
+  {
+   "brands": [
+    "Sangam"
+   ],
+   "code": "8902133058144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sangam Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gokul"
+   ],
+   "code": "8908015845147",
+   "db": "food",
+   "labels": [],
+   "name": "Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249469",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "spiced buttermilk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262202015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Masala Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saras"
+   ],
+   "code": "8906009440569",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saras Chhach",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249834",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "green-dot-india"
+   ],
+   "name": "Organic Plain Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124111272",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ananda Chach",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Urja"
+   ],
+   "code": "8906019580224",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Urja Lassi",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Hatsun"
+   ],
+   "code": "8904057396784",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Spiced Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016415734",
+   "db": "food",
+   "labels": [],
+   "name": "Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "sumul"
+   ],
+   "code": "8906023721309",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sumul Dairy Chhas",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249490",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Probiotic Buttermilk",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262201995",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Buttermilk",
+   "owner": "",
+   "quantity": "310ml"
+  },
+  {
+   "brands": [
+    "Akshayakalpa"
+   ],
+   "code": "8908003249827",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Akshayakalpa Spiced Buttermilk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Patanwala"
+   ],
+   "code": "0948418023047",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanwala Chaas",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648003885",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Probiotic Premium Chach",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670632",
+   "db": "food",
+   "labels": [],
+   "name": "Buttermilk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016414454",
+   "db": "food",
+   "labels": [],
+   "name": "Spicy Buttermilk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "8443009503714",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Buttermilk",
+   "owner": "",
+   "quantity": "500ml"
+  },
+  {
+   "brands": [
+    "Sid’s Farm"
+   ],
+   "code": "0746935596392",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Butter Milk",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Madhusudan"
+   ],
+   "code": "8906017815649",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Chaach",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mahanand"
+   ],
+   "code": "8906011772351",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Chaas",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262201100",
+   "db": "food",
+   "labels": [],
+   "name": "Probiotic Buttermilk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089996129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spiced buttermilk",
+   "owner": "",
+   "quantity": "175ml"
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084521276",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Chaas",
+   "owner": "",
+   "quantity": "500ml"
+  }
+ ]
+}

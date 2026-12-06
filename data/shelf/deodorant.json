@@ -1,0 +1,142 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:27:13+00:00",
+ "packs": [
+  {
+   "brands": [
+    "old spice"
+   ],
+   "code": "4987176177773",
+   "db": "beauty",
+   "labels": [],
+   "name": "old spice original deo",
+   "owner": "",
+   "quantity": "140ml"
+  },
+  {
+   "brands": [
+    "Godrej Consumer Products Ltd",
+    "Park Avenue"
+   ],
+   "code": "8901277013095",
+   "db": "beauty",
+   "labels": [],
+   "name": "Park Avenue",
+   "owner": "",
+   "quantity": "147 g / 220 ml"
+  },
+  {
+   "brands": [
+    "Wild Stone"
+   ],
+   "code": "8904006307267",
+   "db": "beauty",
+   "labels": [],
+   "name": "Wild Stone Red Body Deodorant",
+   "owner": "",
+   "quantity": "225 ml / 150 g"
+  },
+  {
+   "brands": [
+    "Nivea",
+    "Nivea Men"
+   ],
+   "code": "4005808828869",
+   "db": "beauty",
+   "labels": [],
+   "name": "Cool Kick",
+   "owner": "",
+   "quantity": "50ml"
+  },
+  {
+   "brands": [
+    "Enchanteur"
+   ],
+   "code": "8888202027283",
+   "db": "beauty",
+   "labels": [
+    "iso-14001"
+   ],
+   "name": "Charming",
+   "owner": "",
+   "quantity": "75 ml"
+  },
+  {
+   "brands": [
+    "Eva"
+   ],
+   "code": "8902618008572",
+   "db": "beauty",
+   "labels": [],
+   "name": "Wild Deodorant Spray",
+   "owner": "",
+   "quantity": "25 g / 40 ml"
+  },
+  {
+   "brands": [
+    "HAMILTON"
+   ],
+   "code": "8901450001246",
+   "db": "beauty",
+   "labels": [],
+   "name": "DENVER",
+   "owner": "",
+   "quantity": "165g"
+  },
+  {
+   "brands": [
+    "Wild Stone"
+   ],
+   "code": "8904006307151",
+   "db": "beauty",
+   "labels": [],
+   "name": "Wild Stone Ultra Sensual Deodorant for Men",
+   "owner": "",
+   "quantity": "150 g (225 ml)"
+  },
+  {
+   "brands": [
+    "NIVEA MEN"
+   ],
+   "code": "4005900354242",
+   "db": "beauty",
+   "labels": [],
+   "name": "NIVEA MEN Silver Protect Deodorant Roll-on",
+   "owner": "",
+   "quantity": "50 ml"
+  },
+  {
+   "brands": [
+    "Nivea"
+   ],
+   "code": "4005900294456",
+   "db": "beauty",
+   "labels": [],
+   "name": "Nivea Men Fresh Active Deodorant Roll-on",
+   "owner": "",
+   "quantity": "50ml"
+  },
+  {
+   "brands": [
+    "Nivea"
+   ],
+   "code": "4005900491879",
+   "db": "beauty",
+   "labels": [],
+   "name": "Deep Impact Roll On",
+   "owner": "",
+   "quantity": "50ml"
+  },
+  {
+   "brands": [
+    "Nivea"
+   ],
+   "code": "8904256002820",
+   "db": "beauty",
+   "labels": [],
+   "name": "Men Fresh Active",
+   "owner": "",
+   "quantity": "150 ml"
+  }
+ ]
+}

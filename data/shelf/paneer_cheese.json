@@ -1,0 +1,765 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:07:29+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180115",
+   "db": "food",
+   "labels": [],
+   "name": "malai paneer fresh",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180016",
+   "db": "food",
+   "labels": [],
+   "name": "Malai Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-proteins",
+    "green-dot-india",
+    "high-proteins"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020580572",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089929110",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Total Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Gowardhan"
+   ],
+   "code": "8906001021278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gowardhan paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083300045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Godrej",
+    "Jersey"
+   ],
+   "code": "8906016411453",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Super Soft Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084522129",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Desi Farms Buffalo Malai Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036670977",
+   "db": "food",
+   "labels": [],
+   "name": "Nandini Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Hatsun Agro Product Limited"
+   ],
+   "code": "8904057396395",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "no-artificial-flavors",
+    "no-preservatives",
+    "green-dot-india",
+    "iso-22000-2018",
+    "no-artificial-colors",
+    "no-artificial-colours-or-flavours"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124108098",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180146",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amul Malai Paneer",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Aroma"
+   ],
+   "code": "8908001631211",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india"
+   ],
+   "name": "Fresh paneer",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Paneer",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Desi Farms"
+   ],
+   "code": "8906084521597",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Low Fat Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Organic MANDYA"
+   ],
+   "code": "8906083037037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117360346",
+   "db": "food",
+   "labels": [],
+   "name": "Country Delight Paneer",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180108",
+   "db": "food",
+   "labels": [],
+   "name": "Malai Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Govind"
+   ],
+   "code": "8906027714154",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904093300028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Pragati"
+   ],
+   "code": "8906060691177",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Ananda"
+   ],
+   "code": "8904124108074",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Aashirvaad",
+    "svasti"
+   ],
+   "code": "8901725013318",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad svasti Paneer Slices",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "0944607300005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Sid's Farm"
+   ],
+   "code": "0707959790173",
+   "db": "food",
+   "labels": [],
+   "name": "Sid's Farm Malai Paneer",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8908003249070",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Akshayakalpa Malai Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Healthy India"
+   ],
+   "code": "8908021743000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fresh paneer",
+   "owner": "",
+   "quantity": "200 gram"
+  },
+  {
+   "brands": [
+    "Indiska Farms"
+   ],
+   "code": "8908011832004",
+   "db": "food",
+   "labels": [],
+   "name": "Malai Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023642048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Vallhabha"
+   ],
+   "code": "8908010643625",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262180023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer indian cottage cheese",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Dairy Tales"
+   ],
+   "code": "8904192205392",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "A2 Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "FRU BON"
+   ],
+   "code": "8906129282742",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "LOW FAT PANEER",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother Dairy"
+   ],
+   "code": "8901648000716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Malai paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Akshayakalpa Organic"
+   ],
+   "code": "8906177760971",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "High Protein Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020581876",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "High Protein Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Pride Of Cows"
+   ],
+   "code": "8906041570200",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Milky Mist"
+   ],
+   "code": "8904083322856",
+   "db": "food",
+   "labels": [],
+   "name": "High Protein Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Heritage"
+   ],
+   "code": "8904089995498",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nourish+ High Protein Paneer",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Thirumala"
+   ],
+   "code": "8906023648637",
+   "db": "food",
+   "labels": [],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Milky Moo"
+   ],
+   "code": "8908002036213",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Sid's Farm"
+   ],
+   "code": "0072668479229",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Low fat Panner",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Epigamia Turbo"
+   ],
+   "code": "8906059639784",
+   "db": "food",
+   "labels": [],
+   "name": "50g Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vijaya"
+   ],
+   "code": "8908020238057",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sudha"
+   ],
+   "code": "8906049970439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Panner",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "SPS"
+   ],
+   "code": "8908016018045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Adya"
+   ],
+   "code": "8908006572144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Adya Malai Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036674524",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Red Cow"
+   ],
+   "code": "8908002753073",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Cow Dairy Paneer 200 gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Adya"
+   ],
+   "code": "8908006572526",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Adya Malai Paneer 1 kg",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117361428",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Taaza Paneer",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036674869",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nandini Paneer",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036674005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

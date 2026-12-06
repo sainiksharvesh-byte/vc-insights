@@ -1,0 +1,155 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:27:20+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Godrej Consumer Products Ltd",
+    "Park Avenue"
+   ],
+   "code": "8901277013095",
+   "db": "beauty",
+   "labels": [],
+   "name": "Park Avenue",
+   "owner": "",
+   "quantity": "147 g / 220 ml"
+  },
+  {
+   "brands": [
+    "John Phillips",
+    "WhatsApp"
+   ],
+   "code": "8906023892085",
+   "db": "beauty",
+   "labels": [],
+   "name": "WhatsApp Perfume",
+   "owner": "",
+   "quantity": "60ml"
+  },
+  {
+   "brands": [
+    "Gucci"
+   ],
+   "code": "3616305266743",
+   "db": "beauty",
+   "labels": [],
+   "name": "Gucci Guilty Pour Homme Eau de Toilette",
+   "owner": "",
+   "quantity": "100 ml"
+  },
+  {
+   "brands": [
+    "Enchanteur"
+   ],
+   "code": "8888202027290",
+   "db": "beauty",
+   "labels": [
+    "iso-14001"
+   ],
+   "name": "Enchanteur Romantic",
+   "owner": "",
+   "quantity": "75ml"
+  },
+  {
+   "brands": [
+    "Enchanteur"
+   ],
+   "code": "8888202054685",
+   "db": "beauty",
+   "labels": [
+    "iso-14001"
+   ],
+   "name": "Romantic Eau de Toilette",
+   "owner": "",
+   "quantity": "50ml"
+  },
+  {
+   "brands": [
+    "Dashing"
+   ],
+   "code": "8888202018052",
+   "db": "beauty",
+   "labels": [],
+   "name": "Dashing Cool Aqua Eau de Toilette",
+   "owner": "",
+   "quantity": "100ml"
+  },
+  {
+   "brands": [
+    "Ulric de Varens (UDV)"
+   ],
+   "code": "3326240002473",
+   "db": "beauty",
+   "labels": [],
+   "name": "Chic-Issime Pour Elle Eau de Parfum",
+   "owner": "",
+   "quantity": "75ml"
+  },
+  {
+   "brands": [
+    "SFP Sons (India) Private Limited"
+   ],
+   "code": "8901360703018",
+   "db": "beauty",
+   "labels": [],
+   "name": "Ahsan Attar Full",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "SFP Sons (India) Private Limited"
+   ],
+   "code": "2600006272418",
+   "db": "beauty",
+   "labels": [],
+   "name": "Ahsan Attar Full",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fogg"
+   ],
+   "code": "8908001158480",
+   "db": "beauty",
+   "labels": [],
+   "name": "Fogg Imperial Fragrance Body Spray",
+   "owner": "",
+   "quantity": "120ml"
+  },
+  {
+   "brands": [
+    "Revlon"
+   ],
+   "code": "8902656500625",
+   "db": "beauty",
+   "labels": [],
+   "name": "Revlon Charlie Blue Perfumed Body Spray",
+   "owner": "",
+   "quantity": "107.6g/150ml"
+  },
+  {
+   "brands": [
+    "Royal Mirage Parfums"
+   ],
+   "code": "0752590041450",
+   "db": "beauty",
+   "labels": [],
+   "name": "Royal Mirage Original Refreshing Body Spray",
+   "owner": "",
+   "quantity": "200ml"
+  },
+  {
+   "brands": [
+    "Royal Mirage Parfums"
+   ],
+   "code": "0752590081456",
+   "db": "beauty",
+   "labels": [],
+   "name": "Royal Mirage Night Refreshing Perfumed Body Spray",
+   "owner": "",
+   "quantity": "200ml"
+  }
+ ]
+}

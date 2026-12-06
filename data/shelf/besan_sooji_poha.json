@@ -1,0 +1,117 @@
+{
+ "failed": [
+  "food:semolinas",
+  "food:flattened-rice"
+ ],
+ "fetched_at": "2026-12-06T08:40:44+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007285018",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043926728",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Sampann Besan 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901001600",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "besan",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "8903023003497",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "eroski"
+   ],
+   "code": "8480010092622",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "eroski pipas/piptak pipes gigantes",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506232",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "in-bio-149"
+   ],
+   "name": "Organic Sattu-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "AgroPure"
+   ],
+   "code": "8906139071756",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "AgroPure Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132926820",
+   "db": "food",
+   "labels": [],
+   "name": "Besan (Coarse)",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

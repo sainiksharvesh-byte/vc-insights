@@ -1,0 +1,39 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:27:41+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Minimalist"
+   ],
+   "code": "8906128100818",
+   "db": "beauty",
+   "labels": [],
+   "name": "Body wash",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "Fiama"
+   ],
+   "code": "8901725928377",
+   "db": "beauty",
+   "labels": [],
+   "name": "Fiama Shower Gel",
+   "owner": "",
+   "quantity": "250ml"
+  },
+  {
+   "brands": [
+    "K & K SIGNATURE BEAUTY"
+   ],
+   "code": "9554100394756",
+   "db": "beauty",
+   "labels": [],
+   "name": "Breathe Deep Ayurveda Shower Gel Stress Relief - Peppermint Oil & Pink Salt",
+   "owner": "",
+   "quantity": "400 ml"
+  }
+ ]
+}

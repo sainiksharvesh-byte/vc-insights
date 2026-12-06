@@ -1,0 +1,236 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:43:50+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Happydent"
+   ],
+   "code": "8901393019452",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Happydent Gum",
+   "owner": "",
+   "quantity": "30.6"
+  },
+  {
+   "brands": [
+    "Wrigley's"
+   ],
+   "code": "89006610",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit Chewing Gum",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Happydent"
+   ],
+   "code": "89000816",
+   "db": "food",
+   "labels": [],
+   "name": "Happydent",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Orbit"
+   ],
+   "code": "89006627",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit mixed fruit chewing gum",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "WRIGLEYS"
+   ],
+   "code": "8906002488551",
+   "db": "food",
+   "labels": [],
+   "name": "Doublemint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Perfetti"
+   ],
+   "code": "8901393004007",
+   "db": "food",
+   "labels": [],
+   "name": "HappyDent Wave",
+   "owner": "",
+   "quantity": "14.7 g"
+  },
+  {
+   "brands": [
+    "Orbit"
+   ],
+   "code": "89007716",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit sweet mint sugar free gum",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Centerfruit"
+   ],
+   "code": "8901393024289",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Centerfruit Watermelon Flavour",
+   "owner": "",
+   "quantity": "588g"
+  },
+  {
+   "brands": [
+    "Mentos"
+   ],
+   "code": "8901393016192",
+   "db": "food",
+   "labels": [],
+   "name": "Mentos pure and fresh gum",
+   "owner": "",
+   "quantity": "54.6g"
+  },
+  {
+   "brands": [
+    "fssai"
+   ],
+   "code": "8901393017908",
+   "db": "food",
+   "labels": [],
+   "name": "mentos",
+   "owner": "",
+   "quantity": "28.6g"
+  },
+  {
+   "brands": [
+    "Orbit"
+   ],
+   "code": "8902433003196",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Neuro"
+   ],
+   "code": "8906114851540",
+   "db": "food",
+   "labels": [],
+   "name": "Energy and focus",
+   "owner": "",
+   "quantity": "9 gums"
+  },
+  {
+   "brands": [
+    "Ciplahealth"
+   ],
+   "code": "8904455003253",
+   "db": "food",
+   "labels": [],
+   "name": "Nicotex",
+   "owner": "",
+   "quantity": "9 gums"
+  },
+  {
+   "brands": [
+    "WRIGLEYS"
+   ],
+   "code": "8902433007385",
+   "db": "food",
+   "labels": [],
+   "name": "Orbit",
+   "owner": "",
+   "quantity": "3 piece, 3.3g"
+  },
+  {
+   "brands": [
+    "CENTER FRESH"
+   ],
+   "code": "8901393019049",
+   "db": "food",
+   "labels": [],
+   "name": "Center Fresh GUM",
+   "owner": "",
+   "quantity": "7.2g"
+  },
+  {
+   "brands": [
+    "Orbit"
+   ],
+   "code": "89007600",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happydent"
+   ],
+   "code": "4796001651513",
+   "db": "food",
+   "labels": [],
+   "name": "Happydent white",
+   "owner": "",
+   "quantity": "10.2g"
+  },
+  {
+   "brands": [
+    "Impact Minis"
+   ],
+   "code": "4005292008792",
+   "db": "food",
+   "labels": [],
+   "name": "Xylitol Gum Lime & Mint Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Excel",
+    "Wrigley's"
+   ],
+   "code": "06494437",
+   "db": "food",
+   "labels": [],
+   "name": "Polar Ice Gum",
+   "owner": "",
+   "quantity": "16.8 g"
+  },
+  {
+   "brands": [
+    "Impact mints"
+   ],
+   "code": "4005292008761",
+   "db": "food",
+   "labels": [],
+   "name": "XYLITOL GUM LEMON FLAVOUR",
+   "owner": "",
+   "quantity": "30gm"
+  }
+ ]
+}

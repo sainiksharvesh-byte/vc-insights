@@ -1,0 +1,1523 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:17:25+00:00",
+ "packs": [
+  {
+   "brands": [
+    "RAM BANDHU"
+   ],
+   "code": "8903553601613",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Chheda's"
+   ],
+   "code": "8904071700031",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Banana Chips",
+   "owner": "",
+   "quantity": "170gm"
+  },
+  {
+   "brands": [
+    "Pravin"
+   ],
+   "code": "8903241110038",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pravin"
+   ],
+   "code": "8903241110076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pravin Mango Pickle",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553601460",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Ram bandhu"
+   ],
+   "code": "8903553601491",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ram Bandhu Mango pickle",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Ram bandhu"
+   ],
+   "code": "8903553601439",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ram Bandhu Mango pickle",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Surabhi"
+   ],
+   "code": "8906006787988",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Surabhi Mango Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pravin"
+   ],
+   "code": "8903241110557",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pravin Mango Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246910173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Priya ginger pickle",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Suruchi"
+   ],
+   "code": "8906033590001",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Society"
+   ],
+   "code": "8901095000451",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Society Mango Pickle",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Yojak"
+   ],
+   "code": "8906190331516",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yojak Konkani Thecha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nilon's"
+   ],
+   "code": "8901560000146",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nilon's Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246003614",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sliced Black Olives",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001050742",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Mixed pickle",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001052784",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother's Recipe Mixed pickle",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246910333",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Priya mango pickle",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Pravin"
+   ],
+   "code": "8903241110090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Pickle",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "aachi"
+   ],
+   "code": "8904209303806",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "pickle",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Delish"
+   ],
+   "code": "8904293721708",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suruchi"
+   ],
+   "code": "8906033592074",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kalyani"
+   ],
+   "code": "8906078890036",
+   "db": "food",
+   "labels": [],
+   "name": "Kalyani pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553645464",
+   "db": "food",
+   "labels": [],
+   "name": "mixed pickle",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Shree Siddhivinayak"
+   ],
+   "code": "8906067210258",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shree Siddhivinayak",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Swastiks"
+   ],
+   "code": "8904103030396",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mix Vegetable Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "crackery"
+   ],
+   "code": "4032764856759",
+   "db": "food",
+   "labels": [],
+   "name": "LEMON PICKLE",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "tops"
+   ],
+   "code": "8904288612806",
+   "db": "food",
+   "labels": [],
+   "name": "mixed pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001050865",
+   "db": "food",
+   "labels": [],
+   "name": "green chilli pickle",
+   "owner": "",
+   "quantity": "400gm"
+  },
+  {
+   "brands": [
+    "Goldiee"
+   ],
+   "code": "8904053502493",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Goldiee Mixed Pickle",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "Sparsh"
+   ],
+   "code": "8904264000627",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sparsh Lime Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pravin"
+   ],
+   "code": "8903241110984",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pravin Mixed Pickle",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Nilon's"
+   ],
+   "code": "8901560141436",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nilon's Green Chilli Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "swastiks"
+   ],
+   "code": "8904103033014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "swastiks tomato pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Panda"
+   ],
+   "code": "8904038410416",
+   "db": "food",
+   "labels": [],
+   "name": "Panda Garlic Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Teju"
+   ],
+   "code": "8906147170700",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Teju Mixed Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nilon's"
+   ],
+   "code": "8901560000436",
+   "db": "food",
+   "labels": [
+    "Nilon's"
+   ],
+   "name": "Green chilli pickle",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "VSR"
+   ],
+   "code": "8908007978273",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Chilli Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Imli Tree"
+   ],
+   "code": "8905507003146",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Pickle",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246910012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amla pickle",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "aachi"
+   ],
+   "code": "8906021129961",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "lemon pickle",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Delish"
+   ],
+   "code": "8904293721692",
+   "db": "food",
+   "labels": [],
+   "name": "Lime Pickle",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Tify"
+   ],
+   "code": "8901483002395",
+   "db": "food",
+   "labels": [],
+   "name": "Jalapeno Slices",
+   "owner": "",
+   "quantity": "190g"
+  },
+  {
+   "brands": [
+    "Swastiks"
+   ],
+   "code": "8904103030709",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tomato Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ram bandhu"
+   ],
+   "code": "8903553649431",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ram Bandhu Lime pickle",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Double Horse"
+   ],
+   "code": "8904011503517",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cut Mango Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001050711",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed pickle",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042955094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango Sliced Pickles",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021129992",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aachi Mixed Vegetable Pickle",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Darling"
+   ],
+   "code": "8906132640591",
+   "db": "food",
+   "labels": [],
+   "name": "Darling Garlic Pickle",
+   "owner": "",
+   "quantity": "1 bottle, 200g"
+  },
+  {
+   "brands": [
+    "Meal Time"
+   ],
+   "code": "8906029450784",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Meal Time Lime Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pachranga's"
+   ],
+   "code": "8906068351639",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pachranga's Garlic Pickle",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Imli Tree"
+   ],
+   "code": "8905507001050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Imli Tree Red Stuffed Chilli Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "8904288612868",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tops Gold Stuffed Red Chilli Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Three Mango"
+   ],
+   "code": "8906003656423",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Three Mango Ginger Pickle",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Three Mango"
+   ],
+   "code": "8906003656089",
+   "db": "food",
+   "labels": [],
+   "name": "Three Mango Tomato Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tops"
+   ],
+   "code": "0846597026029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "shakthi masala"
+   ],
+   "code": "8906002085286",
+   "db": "food",
+   "labels": [],
+   "name": "pickles",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Swastiks"
+   ],
+   "code": "8904103032017",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Engine"
+   ],
+   "code": "8906020932159",
+   "db": "food",
+   "labels": [],
+   "name": "Green Chilli Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pravin"
+   ],
+   "code": "8903241110045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "500g"
+   ],
+   "code": "8906001050650",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Manngo pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lovely"
+   ],
+   "code": "8906132960828",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango pickle",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Lovely"
+   ],
+   "code": "8906132960835",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lime Pickle",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Double Horse"
+   ],
+   "code": "8904011506716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garlic Pickle",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Double Horse"
+   ],
+   "code": "8904011503258",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Fish Pickle",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Grandma's"
+   ],
+   "code": "8902082000669",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Hot & Sweet Lime Pickle",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Grandma's"
+   ],
+   "code": "8902082000430",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garlic Pickle",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Double Horse"
+   ],
+   "code": "8904011506693",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dates Pickle",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Romera"
+   ],
+   "code": "8906030061535",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sliced Black Olives",
+   "owner": "",
+   "quantity": "440 g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001051343",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mother's Red chilli",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001050117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother's Recipe Karnataka Cut Mango Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aamra"
+   ],
+   "code": "8906121300079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Heeng nimbu pickle",
+   "owner": "",
+   "quantity": "190g"
+  },
+  {
+   "brands": [
+    "Royal Bourbon"
+   ],
+   "code": "3297387000137",
+   "db": "food",
+   "labels": [],
+   "name": "Achard legumes",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021128735",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "halal"
+   ],
+   "name": "Mango Ginger Pickle",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Ram bandhu"
+   ],
+   "code": "8903553000409",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ram Bandhu Lime pickle",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001005278",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother's Recipe Mixed pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "dnv"
+   ],
+   "code": "8906078180649",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "dnv mango pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Borges"
+   ],
+   "code": "8410179020716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "black sliced olives",
+   "owner": "",
+   "quantity": "430g"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246003621",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sliced green olives",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "G. Pulla Reddy"
+   ],
+   "code": "8906033951369",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "fssc-iso-22000",
+    "green-dot-india",
+    "Fssai"
+   ],
+   "name": "Gongura Red Chilli Pickle",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Deccan Achar"
+   ],
+   "code": "8908005754022",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "fssai"
+   ],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "hampa"
+   ],
+   "code": "8902049000008",
+   "db": "food",
+   "labels": [],
+   "name": "methiya mango pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MN Pickles"
+   ],
+   "code": "8906095480920",
+   "db": "food",
+   "labels": [],
+   "name": "Appe Midi Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kouzina"
+   ],
+   "code": "8906081949936",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Halkidiki Olives Greek Stuffed With Jalapenos",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tops gold"
+   ],
+   "code": "8904288612028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed pickles",
+   "owner": "",
+   "quantity": "900g,"
+  },
+  {
+   "brands": [
+    "Swetha",
+    "Telugu Foods"
+   ],
+   "code": "8906081380159",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "lime pickle with garlic",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Safal"
+   ],
+   "code": "8901722001219",
+   "db": "food",
+   "labels": [],
+   "name": "Safal lime pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "K-Pra Foods"
+   ],
+   "code": "8904041500920",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mirchi lonche",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553661433",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ram Bandhu Mixed Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pravin"
+   ],
+   "code": "8903241110199",
+   "db": "food",
+   "labels": [],
+   "name": "Pravin Green Chilli Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553645495",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ram Bandhu Mixed Pickle",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "Tify"
+   ],
+   "code": "8901483011960",
+   "db": "food",
+   "labels": [],
+   "name": "Gherkins, Premium Canadian Style Baby Dill",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246910760",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mango ginger pickle without garlic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aswins Sweets & Snacks"
+   ],
+   "code": "8906074081988",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chettinad Kara Kuzhambu",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Aswins Sweets & Snacks"
+   ],
+   "code": "8906074087959",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milagu Kuzhambu",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Chandraraj"
+   ],
+   "code": "8906078890159",
+   "db": "food",
+   "labels": [],
+   "name": "Lemon Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hop's"
+   ],
+   "code": "8906090400923",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KERDA PICKLE",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Foodza"
+   ],
+   "code": "8939117991388",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garlic Pickle",
+   "owner": "",
+   "quantity": "176.4"
+  },
+  {
+   "brands": [
+    "Zaika"
+   ],
+   "code": "8906108640631",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lakshmi Namanand"
+   ],
+   "code": "8906053161038",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Swetha Telugu Foods"
+   ],
+   "code": "8906081380210",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Garlic Pickle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360093055",
+   "db": "food",
+   "labels": [],
+   "name": "Rava Idli Mix (Box)",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360093062",
+   "db": "food",
+   "labels": [],
+   "name": "Upma Mix (Box)",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360093079",
+   "db": "food",
+   "labels": [],
+   "name": "Rava Dosa Mix (Box)",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092997",
+   "db": "food",
+   "labels": [],
+   "name": "Green Chilli Pickle (Nis)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092935",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle (Nis)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092942",
+   "db": "food",
+   "labels": [],
+   "name": "Mango Pickle (Sis)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360093000",
+   "db": "food",
+   "labels": [],
+   "name": "Tender Mango Pickle (Sis)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092966",
+   "db": "food",
+   "labels": [],
+   "name": "Mix Veg Pickle (Sis)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092959",
+   "db": "food",
+   "labels": [],
+   "name": "Mix Veg Pickle (Nis)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092980",
+   "db": "food",
+   "labels": [],
+   "name": "Lime Pickle (Sis)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092973",
+   "db": "food",
+   "labels": [],
+   "name": "Lime Pickle (Nis)",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360093031",
+   "db": "food",
+   "labels": [],
+   "name": "Garlic Paste",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360093048",
+   "db": "food",
+   "labels": [],
+   "name": "Ginger Paste",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360093024",
+   "db": "food",
+   "labels": [],
+   "name": "Ginger Garlic Paste",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246910111",
+   "db": "food",
+   "labels": [],
+   "name": "Priya Cut Mango Pickle Without Garlic",
+   "owner": "",
+   "quantity": "300 gm"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:21:17+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Kellogg's"
+   ],
+   "code": "8901499009500",
+   "db": "food",
+   "labels": [],
+   "name": "8901499009500",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Nutricia"
+   ],
+   "code": "8906048501511",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dexolac 1",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058015799",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "vegetarian",
+    "halal",
+    "no-preservatives",
+    "green-dot-india",
+    "no-sugar"
+   ],
+   "name": "Nestle Cerelac Wheat Apple Carrot",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "British Life Sciences",
+    "mum's care"
+   ],
+   "code": "8906011141447",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fortified Baby Cereal",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Aptamil"
+   ],
+   "code": "8906048501238",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "green-dot-india"
+   ],
+   "name": "Aptamil Gold Stage 3 Follow-up Formula Powder (From 12 Months Onwards)",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "8904145912629",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Similac",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058015805",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cerelac Wheat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "bebe burp"
+   ],
+   "code": "8939997430236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "bebe burp Ragi Cookies",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042957968",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MTR DOSA",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058905526",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nestle NAN Excellapro",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "8904145912650",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Similac Advance",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058901689",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lactogen 1",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "0941038897487",
+   "db": "food",
+   "labels": [],
+   "name": "nan pro formula milk nestle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "8886451008619",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Similac Plus",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058905656",
+   "db": "food",
+   "labels": [],
+   "name": "Cerelac",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "manna"
+   ],
+   "code": "8906008350630",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ragi rich baby cereal",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Gangwal"
+   ],
+   "code": "8906021510035",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gangwal Dosa / Uttapam Instant Mix/Premix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008351248",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "dates rich",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Jeeni Infants"
+   ],
+   "code": "8908020208081",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeeni Infants",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "British Life Sciences"
+   ],
+   "code": "8906011141829",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "MMS Infant Formula",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé",
+    "Nestum"
+   ],
+   "code": "8901058023848",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baby Cereal Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058901627",
+   "db": "food",
+   "labels": [],
+   "name": "Lactogen pro 3",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Danone",
+    "Nutricia"
+   ],
+   "code": "8906048502075",
+   "db": "food",
+   "labels": [],
+   "name": "Aptamil Gold 2",
+   "owner": "",
+   "quantity": "1.2kg"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058018424",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cerelac",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058022001",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lactogen Pro 1",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058031638",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Cerelac Wheat Apple Carrot",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Danone"
+   ],
+   "code": "8906048502174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aptamil Gold",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

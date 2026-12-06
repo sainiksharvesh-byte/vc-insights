@@ -1,0 +1,306 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:28:03+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207027253",
+   "db": "beauty",
+   "labels": [],
+   "name": "Red Toothpaste",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "ON&ON"
+   ],
+   "code": "8908008742088",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toothpaste",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207044069",
+   "db": "beauty",
+   "labels": [],
+   "name": "Toothpaste",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Colgate"
+   ],
+   "code": "8850006962480",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Gel Anticavity Toothpaste",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Colgate",
+    "colgate palmolive",
+    "colgate palmolive India"
+   ],
+   "code": "8901314857583",
+   "db": "beauty",
+   "labels": [],
+   "name": "Colgate Total Active Prevention",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Perfero"
+   ],
+   "code": "8906204450387",
+   "db": "beauty",
+   "labels": [],
+   "name": "Purple magic whitening toothpaste",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Vicco Vajradanti"
+   ],
+   "code": "8901288310206",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vicco Vajradanti Toothpaste Saunf Flavour",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207027420",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toothpaste",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138836306",
+   "db": "beauty",
+   "labels": [
+    "not-tested-on-animals"
+   ],
+   "name": "Complete Care Toothpaste",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "HUL"
+   ],
+   "code": "8909106071612",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Closeup Toothpaste",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138836108",
+   "db": "beauty",
+   "labels": [],
+   "name": "Complete Care Toothpaste",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "ICPA"
+   ],
+   "code": "8906007200493",
+   "db": "beauty",
+   "labels": [],
+   "name": "RA Thermoseal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109450327",
+   "db": "beauty",
+   "labels": [],
+   "name": "Dant Kanti Natural Toothpaste",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Colgate"
+   ],
+   "code": "8901314009081",
+   "db": "beauty",
+   "labels": [],
+   "name": "ACTIVE SALT",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Unilever",
+    "Hindustan"
+   ],
+   "code": "8901030970351",
+   "db": "beauty",
+   "labels": [],
+   "name": "Pepsodent",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Vicco Laboratories Pvt. Ltd"
+   ],
+   "code": "8901288011004",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "not-tested-on-animals"
+   ],
+   "name": "Vicco Vajradanti Paste",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Sensodyne"
+   ],
+   "code": "8901571010844",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sensodyne Repair & Protect",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Pepsodent"
+   ],
+   "code": "8901030970368",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pepsodent Germi Check Toothpaste",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Dabur India Ltd"
+   ],
+   "code": "8901207049644",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "India"
+   ],
+   "name": "Dabur RED",
+   "owner": "",
+   "quantity": "36g"
+  },
+  {
+   "brands": [
+    "Perfora"
+   ],
+   "code": "6706303904840",
+   "db": "beauty",
+   "labels": [
+    "with-vitamin-e"
+   ],
+   "name": "Dream white toothpaste",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Warren remedies pvt.ltd"
+   ],
+   "code": "8908024408029",
+   "db": "beauty",
+   "labels": [],
+   "name": "Kidodent cavity shield toothpaste",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138836092",
+   "db": "beauty",
+   "labels": [],
+   "name": "Himalaya complete care toothpaste",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vicco"
+   ],
+   "code": "8901288012001",
+   "db": "beauty",
+   "labels": [],
+   "name": "Vajradanti Paste",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Dabur"
+   ],
+   "code": "8901207052804",
+   "db": "beauty",
+   "labels": [],
+   "name": "RED",
+   "owner": "",
+   "quantity": "200g"
+  }
+ ]
+}

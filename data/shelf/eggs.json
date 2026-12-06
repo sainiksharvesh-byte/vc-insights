@@ -1,0 +1,525 @@
+{
+ "failed": [
+  "food:chicken-eggs"
+ ],
+ "fetched_at": "2026-12-06T08:20:02+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Sneha Select"
+   ],
+   "code": "8906064511297",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "White Eggs",
+   "owner": "",
+   "quantity": "30 eggs"
+  },
+  {
+   "brands": [
+    "S.N.Marketing"
+   ],
+   "code": "8906108680453",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india",
+    "no-eggs"
+   ],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eggon Eggs"
+   ],
+   "code": "5060204123672",
+   "db": "food",
+   "labels": [
+    "gost",
+    "iso-9001",
+    "iso-9001-2015"
+   ],
+   "name": "Eggon White Grade A White Eggs",
+   "owner": "",
+   "quantity": "6 units, 300 gm"
+  },
+  {
+   "brands": [
+    "Henfruit"
+   ],
+   "code": "8906082580084",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Max Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yojana Poultry's"
+   ],
+   "code": "8908009193063",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Yojana Poultry's Omega Brown Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662042198",
+   "db": "food",
+   "labels": [],
+   "name": "Egg Curry Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906082580794",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Country Delight Protein White Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kiranakart",
+    "Relish"
+   ],
+   "code": "8909177001693",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "White Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Henfruit"
+   ],
+   "code": "8906082580138",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": "30 units"
+  },
+  {
+   "brands": [
+    "TANUJ ROSHI POULTRY FARM"
+   ],
+   "code": "8906082580497",
+   "db": "food",
+   "labels": [],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Siddipet"
+   ],
+   "code": "8908020170029",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Siddipet Poultry"
+   ],
+   "code": "8908020170012",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Siddipet Poultry Eggs",
+   "owner": "",
+   "quantity": "12units"
+  },
+  {
+   "brands": [
+    "Siddipet Poultry"
+   ],
+   "code": "8908020170005",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Siddipet Poultry Eggs",
+   "owner": "",
+   "quantity": "30"
+  },
+  {
+   "brands": [
+    "Fresho"
+   ],
+   "code": "0053176113036",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Abhi Eggs"
+   ],
+   "code": "8908015078033",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri+ Eggs",
+   "owner": "",
+   "quantity": "6 eggs"
+  },
+  {
+   "brands": [
+    "Best"
+   ],
+   "code": "8901958001069",
+   "db": "food",
+   "labels": [],
+   "name": "Brown Eggs",
+   "owner": "",
+   "quantity": "6"
+  },
+  {
+   "brands": [
+    "Eggee",
+    "Natural Farms"
+   ],
+   "code": "8908011154007",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": "5 pcs"
+  },
+  {
+   "brands": [
+    "Mae’s Eggs"
+   ],
+   "code": "0890969002005",
+   "db": "food",
+   "labels": [],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suguna"
+   ],
+   "code": "8906027149116",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": "30"
+  },
+  {
+   "brands": [
+    "GVR"
+   ],
+   "code": "8409992123322",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "White Eggs",
+   "owner": "",
+   "quantity": "30"
+  },
+  {
+   "brands": [
+    "Farm Made"
+   ],
+   "code": "8908010150017",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Farm Made Foods Free Range Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farm Made Eggs"
+   ],
+   "code": "8908010150000",
+   "db": "food",
+   "labels": [],
+   "name": "Free Range Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bigbasket"
+   ],
+   "code": "01281204",
+   "db": "food",
+   "labels": [],
+   "name": "Fresho egg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Natural Eggs"
+   ],
+   "code": "0121234415146",
+   "db": "food",
+   "labels": [
+    "cocoa-life"
+   ],
+   "name": "The Natural Eggs",
+   "owner": "",
+   "quantity": "10 N"
+  },
+  {
+   "brands": [
+    "nandu's"
+   ],
+   "code": "8906088541423",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "White eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sneha Select"
+   ],
+   "code": "8906064511273",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Sneha Select Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Henfruit"
+   ],
+   "code": "8906082580046",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Max Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Total Ten"
+   ],
+   "code": "8906115810454",
+   "db": "food",
+   "labels": [],
+   "name": "Total Ten eggs",
+   "owner": "",
+   "quantity": "550 g"
+  },
+  {
+   "brands": [
+    "VILLAGE FARMER"
+   ],
+   "code": "8915907675003",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "VILLAGE FARMER - EGGS - 6 PIECES",
+   "owner": "",
+   "quantity": "VILLAGE FARMER - EGGS - 6 PIEC"
+  },
+  {
+   "brands": [
+    "VILLAGE FARMER"
+   ],
+   "code": "8915907675010",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "VILLAGE FARMER - EGGS - 12 PIECES",
+   "owner": "",
+   "quantity": "12 PIECES"
+  },
+  {
+   "brands": [
+    "VILLAGE FARMER"
+   ],
+   "code": "8915907675027",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "VILLAGE FARMER - EGGS - 30 PIECES",
+   "owner": "",
+   "quantity": "30 PIECES"
+  },
+  {
+   "brands": [
+    "Good eggs"
+   ],
+   "code": "8908015089015",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "EGGS",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "EGGOZ"
+   ],
+   "code": "8906124370505",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "High Protein Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abhi Eggs"
+   ],
+   "code": "8908015078026",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Abhi Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Henfruit Eggs"
+   ],
+   "code": "8906082580008",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Henfruit White",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eggoz"
+   ],
+   "code": "8906124370246",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "White Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bigbasket",
+    "Fresho"
+   ],
+   "code": "00150502",
+   "db": "food",
+   "labels": [],
+   "name": "Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Fresh Eggs"
+   ],
+   "code": "8906108680446",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Chicken Eggs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Delish"
+   ],
+   "code": "8904293776425",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "white eggs",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}

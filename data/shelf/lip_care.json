@@ -1,0 +1,46 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:29:00+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Himalaya"
+   ],
+   "code": "8901138509231",
+   "db": "beauty",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "not-tested-on-animals"
+   ],
+   "name": "Lip Balm",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Eva",
+    "Pritam International Pvt. Ltd",
+    "TTK Healthcare Limited"
+   ],
+   "code": "8902618000453",
+   "db": "beauty",
+   "labels": [],
+   "name": "Eva Mosturizing Lip Balm Orange",
+   "owner": "",
+   "quantity": "9 g"
+  },
+  {
+   "brands": [
+    "Nivea"
+   ],
+   "code": "8904256020572",
+   "db": "beauty",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "4.8 g"
+  }
+ ]
+}

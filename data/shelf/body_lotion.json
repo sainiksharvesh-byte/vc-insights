@@ -1,0 +1,41 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:26:58+00:00",
+ "packs": [
+  {
+   "brands": [
+    "NIVEA"
+   ],
+   "code": "8904256023375",
+   "db": "beauty",
+   "labels": [],
+   "name": "Aloe Hydration Body Lotion",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nivea"
+   ],
+   "code": "4005808319725",
+   "db": "beauty",
+   "labels": [],
+   "name": "Nivea Intensive Moisture Body Milk 5-in-1 Complete Care (or Nivea Nourishing Body Milk)",
+   "owner": "",
+   "quantity": "380 ml"
+  },
+  {
+   "brands": [
+    "JOY"
+   ],
+   "code": "8904035413168",
+   "db": "beauty",
+   "labels": [
+    "Honey & Almonds"
+   ],
+   "name": "Advanced Nourishing Body Lotion",
+   "owner": "",
+   "quantity": "500 ml"
+  }
+ ]
+}

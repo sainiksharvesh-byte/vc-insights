@@ -1,0 +1,39 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:28:39+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Gillette"
+   ],
+   "code": "4987176278586",
+   "db": "beauty",
+   "labels": [],
+   "name": "Shave Foam",
+   "owner": "",
+   "quantity": "418 g"
+  },
+  {
+   "brands": [
+    "Gillette"
+   ],
+   "code": "4987176177674",
+   "db": "beauty",
+   "labels": [],
+   "name": "Gillette Classic Lemon Lime Pre Shave Foam",
+   "owner": "",
+   "quantity": "196 g"
+  },
+  {
+   "brands": [
+    "Laser"
+   ],
+   "code": "8901106111220",
+   "db": "beauty",
+   "labels": [],
+   "name": "Laser Sport 3 Shaving Foam",
+   "owner": "",
+   "quantity": "400 g"
+  }
+ ]
+}

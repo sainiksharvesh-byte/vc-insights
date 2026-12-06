@@ -1,0 +1,86 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-06T08:25:17+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Pedigree"
+   ],
+   "code": "8906002482832",
+   "db": "petfood",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "370 g"
+  },
+  {
+   "brands": [
+    "Pedigree"
+   ],
+   "code": "8906002482986",
+   "db": "petfood",
+   "labels": [],
+   "name": "Puppy Chicken & Milk",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Pedigree"
+   ],
+   "code": "8906002483006",
+   "db": "petfood",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Pedigree puppy pink 2.8 kg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "BEST IN SHOW"
+   ],
+   "code": "8994571081099",
+   "db": "petfood",
+   "labels": [],
+   "name": "CAT FOOD SUPERCAT TUNA",
+   "owner": "",
+   "quantity": "85"
+  },
+  {
+   "brands": [
+    "drools"
+   ],
+   "code": "8906125484430",
+   "db": "petfood",
+   "labels": [],
+   "name": "Kitten nutrition",
+   "owner": "",
+   "quantity": "1.2 kg"
+  },
+  {
+   "brands": [
+    "Whiskas"
+   ],
+   "code": "8853301400084",
+   "db": "petfood",
+   "labels": [],
+   "name": "Whiskas Tuna Flavour",
+   "owner": "",
+   "quantity": "3kg"
+  },
+  {
+   "brands": [
+    "Whiskas"
+   ],
+   "code": "8853301400107",
+   "db": "petfood",
+   "labels": [],
+   "name": "Whiskas 1+ 3Kg",
+   "owner": "",
+   "quantity": "3kg"
+  }
+ ]
+}
