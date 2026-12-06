@@ -244,7 +244,7 @@ def page(title: str, body: str, root: str = "", active: str = "", updated: str =
 <title>{E(title)} · India Consumer & Fintech Insights</title>
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="{root}assets/style.css?v={V}"></head>
 <body><header class="top"><div class="wrap"><a class="brand" href="{root}index.html"><span class="mark"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.2">
 <path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span>India Consumer &amp; Fintech Insights<small>Research database for investors</small></span></a>

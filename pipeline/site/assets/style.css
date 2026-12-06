@@ -1,7 +1,6 @@
-/* Look: a light research report. Warm paper page, white panels framed by thin rules (no shadows),
-   serif headings for an analyst-note feel (Source Serif 4), Inter for text, tables and numbers
-   (tabular figures). One quiet accent (ink blue) for links; colour is kept for data and state.
-   Chart colours (--series-*) are the validated palette and are left unchanged. */
+/* Look: a bright, friendly product site. Inter throughout with heavy headlines, pill labels, buttons and
+   tabs, soft pastel panels and bold bento cards for key figures. The theme block at the end sets the look
+   on top of the base layout rules. Chart colours (--series-*) are the validated palette, unchanged. */
 :root {
   color-scheme: light;
   --page: #f7f6f2; --surface: #ffffff; --surface-2: #fbfaf7; --wash: #f1efe9;
@@ -376,3 +375,154 @@ form.screen .pair { display: flex; gap: 6px; } form.screen .pair input { width: 
 .screen-bar details[open] .cols { position: absolute; z-index: 6; background: #fff; border: 1px solid var(--rule); padding: 10px 14px;
   display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; min-width: 340px; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
 .screen-bar .cols label { font-size: 13px; white-space: nowrap; }
+
+/* =====================================================================================================
+   Theme: playful product look. White page, Inter throughout with heavy (800) tight headlines, pill
+   labels and buttons, soft pastel panels with 20px corners and a light shadow, and bold "bento" cards
+   (saturated fill, 2px border, solid 4px bottom shadow) for key figures and highlights. Chart colours
+   (--series-*) are unchanged.
+   ===================================================================================================== */
+:root {
+  --page: #ffffff; --surface: #ffffff; --surface-2: #fafafa; --wash: #f4f4f5;
+  --ink: #0a0a0a; --ink-2: #3f3f46; --ink-3: #6f6f76;
+  --rule: #ececef; --rule-2: #dcdce0; --grid: #f0f0f2; --axis: #d4d4d8; --ring: #ececef;
+  --brand: #5261eb; --brand-2: #3f4ed6; --link: #4352e0; --accent: #5261eb; --accent-wash: #eef0fe; --mark: #b91c1c;
+  --serif: var(--sans);
+  --r: 20px;
+  /* pastel panels */
+  --p-blue: #eff6ff; --p-blue-b: rgba(59,130,246,.2); --p-peach: #fff7ed; --p-peach-b: rgba(249,115,22,.2);
+  --p-pink: #fff1f2; --p-pink-b: rgba(244,63,94,.2); --p-yellow: #fefce8; --p-yellow-b: rgba(234,179,8,.25);
+  --p-mint: #f0fdf4; --p-mint-b: rgba(16,185,129,.2); --p-lav: #f5f3ff; --p-lav-b: rgba(139,92,246,.2);
+  /* bento cards: fill, edge */
+  --b-mint: #7ee0b5; --b-mint-e: #55c493; --b-yellow: #ffc900; --b-yellow-e: #dba800;
+  --b-lav: #c4b5fd; --b-lav-e: #a593ef; --b-blue: #90a8ed; --b-blue-e: #6f89d6;
+  --soft: 0 4px 14px -2px rgba(0,0,0,.05), 0 2px 4px -1px rgba(0,0,0,.02);
+}
+body { background: var(--page); font-size: 15.5px; }
+h1, h2, h3, .story, .hero h1, .tv.serif, .pt, ul.insights, .brand { font-family: var(--sans); }
+h1 { font-weight: 800; letter-spacing: -0.035em; line-height: 1.08; }
+h2 { font-weight: 800; letter-spacing: -0.025em; font-size: 24px; }
+h2.group { font-size: 28px; }
+h3 { color: var(--ink-3); font-weight: 700; letter-spacing: .07em; }
+.hero { max-width: 900px; margin: 0 auto; text-align: center; padding: 34px 0 10px; }
+.hero h1 { font-size: 54px; margin: 14px 0 14px; }
+.hero .lede { margin: 0 auto 26px; }
+.hero .search { margin: 10px auto 18px; }
+@media (max-width: 700px) { .hero h1 { font-size: 36px; } }
+.lede { color: var(--ink-2); }
+
+/* pill labels */
+.eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--brand-2);
+  background: var(--accent-wash); border: 1px solid color-mix(in srgb, var(--brand) 35%, #fff); padding: 4px 12px; border-radius: 999px; }
+.hero .eyebrow { color: #b91c1c; background: #fee2e2; border-color: #f87171; }
+.crumb { font-size: 12px; font-weight: 700; color: var(--ink-3); }
+.tag, .badge, .heat { border-radius: 999px; }
+.badge { padding: 2px 10px; }
+
+/* masthead */
+header.top { background: rgba(255,255,255,.96); border-bottom: 0; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+header.top .wrap { min-height: 68px; gap: 18px; flex-wrap: nowrap; }
+.brand { flex: none; white-space: nowrap; }
+header.top nav { flex-wrap: nowrap; overflow-x: auto; min-width: 0; scrollbar-width: none; }
+nav a { white-space: nowrap; }
+@media (max-width: 900px) { header.top .wrap { flex-wrap: wrap; } }
+.brand { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+.brand .mark { width: 34px; height: 34px; border-radius: 999px; background: var(--brand); box-shadow: 0 3px 0 var(--brand-2); }
+.brand small { font-weight: 600; }
+nav { gap: 2px; }
+nav a { padding: 7px 10px; font-size: 13.5px; border: 0; border-radius: 999px; font-weight: 600; color: var(--ink-3); }
+nav a:hover { background: var(--wash); color: var(--ink); }
+nav a.on { background: var(--ink); color: #fff; border: 0; }
+@media (max-width: 900px) { header.top .wrap { padding-bottom: 10px; } nav a { padding: 7px 12px; } }
+
+/* buttons */
+.cta { background: var(--brand); color: #fff; border: 1px solid rgba(255,255,255,.16); border-radius: 999px; padding: 12px 22px;
+  font-weight: 700; letter-spacing: -0.01em; box-shadow: 0 4px 0 var(--brand-2); transition: transform .1s, box-shadow .1s; }
+.cta:hover { background: var(--brand); transform: translateY(2px); box-shadow: 0 2px 0 var(--brand-2); }
+.cta.ghost { background: #fff; color: var(--ink); border: 2px solid var(--rule-2); box-shadow: 0 4px 0 var(--rule-2); }
+.cta.ghost:hover { background: #fff; border-color: var(--rule-2); }
+
+/* panels: soft pastel cards, cycling through the palette */
+section { border-radius: var(--r); border: 1px solid var(--rule); box-shadow: var(--soft); padding: 26px 28px; margin: 22px 0; }
+section > h2 .ic { width: 36px; height: 36px; border-radius: 999px; background: #fff; border: 1px solid var(--rule); }
+main > section:nth-of-type(6n+1), .report > div > section:nth-of-type(6n+1) { background: var(--p-blue); border-color: var(--p-blue-b); }
+main > section:nth-of-type(6n+2), .report > div > section:nth-of-type(6n+2) { background: var(--p-peach); border-color: var(--p-peach-b); }
+main > section:nth-of-type(6n+3), .report > div > section:nth-of-type(6n+3) { background: var(--p-mint); border-color: var(--p-mint-b); }
+main > section:nth-of-type(6n+4), .report > div > section:nth-of-type(6n+4) { background: var(--p-lav); border-color: var(--p-lav-b); }
+main > section:nth-of-type(6n+5), .report > div > section:nth-of-type(6n+5) { background: var(--p-yellow); border-color: var(--p-yellow-b); }
+main > section:nth-of-type(6n+6), .report > div > section:nth-of-type(6n+6) { background: var(--p-pink); border-color: var(--p-pink-b); }
+/* data-heavy panels stay white so tables and charts read cleanly */
+section:has(table.data), section:has(figure.chart), section:has(form.screen), .tabpanel > section { background: #fff !important; border-color: var(--rule) !important; }
+details.review { border-radius: var(--r); box-shadow: var(--soft); }
+
+/* key figures: bento cards */
+.tiles { background: none; border: 0; border-radius: 0; overflow: visible; gap: 14px; margin: 26px 0; }
+.tile { border: 2px solid var(--b-mint-e); border-radius: 24px; margin: 0; padding: 18px 20px; background: var(--b-mint); box-shadow: 0 4px 0 var(--b-mint-e); }
+.tile:nth-child(4n+2) { background: var(--b-yellow); border-color: var(--b-yellow-e); box-shadow: 0 4px 0 var(--b-yellow-e); }
+.tile:nth-child(4n+3) { background: var(--b-lav); border-color: var(--b-lav-e); box-shadow: 0 4px 0 var(--b-lav-e); }
+.tile:nth-child(4n+4) { background: var(--b-blue); border-color: var(--b-blue-e); box-shadow: 0 4px 0 var(--b-blue-e); }
+.tv { font-weight: 800; letter-spacing: -0.03em; font-size: 30px; }
+.tl { color: #18181b; opacity: .78; font-weight: 500; }
+.signals { border: 0; gap: 12px; overflow: visible; }
+.sig { border: 1px solid var(--rule); border-radius: 18px; margin: 0; background: #fff; box-shadow: var(--soft); }
+.sv { font-weight: 800; }
+
+/* cards */
+.cards { gap: 16px; }
+.card { border-radius: var(--r); border: 2px solid var(--rule); box-shadow: 0 4px 0 var(--rule); padding: 20px 22px; transition: transform .12s, box-shadow .12s, border-color .12s; }
+section .card { background: #fff; }
+a.card:hover, .card:has(> a.ct:hover) { border-color: var(--ink); box-shadow: 0 4px 0 var(--ink); transform: translateY(-2px); }
+.card .ic { width: 42px; height: 42px; border-radius: 999px; background: var(--wash); }
+.ct { font-weight: 800; letter-spacing: -0.015em; font-size: 17px; }
+.cn b { font-weight: 800; }
+
+/* industry index: pill chips with a round icon */
+.itiles { border: 0; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.itile { border: 1px solid var(--rule); border-radius: 999px; padding: 8px 18px 8px 8px; background: #fff; box-shadow: var(--soft); font-weight: 700; }
+.itile .ic { width: 40px; height: 40px; border-radius: 999px; background: color-mix(in srgb, var(--c) 12%, #fff);
+  border: 1px solid color-mix(in srgb, var(--c) 35%, #fff); }
+.itile:hover { background: #fff; border-color: var(--ink); }
+.ic.lg, .ic.xl { border-radius: 999px; background: var(--wash); border-color: var(--rule); }
+
+/* inputs, chips, pickers */
+.search input { border-radius: 999px; border: 2px solid var(--rule-2); box-shadow: 0 4px 0 var(--rule); padding: 15px 22px 15px 50px; }
+.search input:focus { border-color: var(--brand); box-shadow: 0 4px 0 var(--brand-2); }
+ul.results { border-radius: 18px; padding: 6px; }
+ul.results li a { border-radius: 12px; }
+.chip { border-radius: 999px; padding: 6px 14px; font-weight: 600; }
+.chip.on { background: var(--brand); border-color: var(--brand); }
+.picker select, .picker input, .filters input, input.lf { border-radius: 12px; }
+.siblings a { border-radius: 999px; padding: 4px 12px; }
+
+/* tables */
+table.data th { color: var(--ink-3); font-weight: 700; }
+table.data tbody tr:hover td { background: var(--accent-wash); }
+
+/* report contents */
+nav.toc { border-left: 0; gap: 2px; }
+nav.toc a { border-left: 0; border-radius: 999px; padding: 7px 12px; }
+nav.toc a:hover, nav.toc a.on { background: var(--wash); }
+.report > aside { top: 84px; }
+@media (max-width: 960px) { .report > aside { background: #fff; top: 110px; } }
+
+/* company profile */
+dl.kstrip { gap: 12px; background: none; border: 0; }
+dl.kstrip > div { background: #fff; border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--soft); padding: 12px 16px; }
+dl.kstrip dd { font-weight: 800; letter-spacing: -0.02em; }
+nav.tabs { top: 68px; background: #fff; border-bottom: 0; gap: 6px; padding: 8px 0; }
+nav.tabs a { border: 1px solid var(--rule); border-radius: 999px; margin: 0; padding: 8px 16px; color: var(--ink-2); }
+nav.tabs a.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+ul.insights { font-size: 16px; }
+a.cite { border-radius: 999px; }
+
+/* screener */
+form.screen { border-radius: var(--r); border: 1px solid var(--rule); box-shadow: var(--soft); padding: 18px; }
+form.screen input[type=number], form.screen select, form.screen input[type=search] { border-radius: 10px; padding: 8px 10px; }
+.screen-bar button, .screen-bar details summary { border-radius: 999px; padding: 6px 14px; font-weight: 600; }
+.screen-bar details[open] .cols { border-radius: 16px; }
+
+footer { border-top: 1px solid var(--rule); }
+#tip { border-radius: 10px; }
+form.screen button { font: inherit; font-size: 13px; font-weight: 600; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--rule-2);
+  background: #fff; cursor: pointer; justify-self: start; }
+form.screen button:hover { border-color: var(--ink); }
