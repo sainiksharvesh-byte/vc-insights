@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-06T15:39:49+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Euryale ferox': 88,975 in the last 12 months, -41% vs the 12 months before; the median product changed -27%, so Makhana and fox nuts did 14 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Agri univ (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qYzRyM3NSa2lSVXRheFNCSUVhZjFuRjhZVXBybmxOa0xOZGNoMzFJNGF6WHFOS0xDQlJfMEoxT2lIRFZnZ2hvb01RZEhndlBlQkdqeW1vaGMtbzFzVG5qN1Y0ZVBGR2JQcE9wVHJKdTlCWHhBMGc5U3loV3o4Tkk?oc=5",
+   "n": 3,
+   "text": "Funding headline, Oct 2026: \"Mr. Makhana Startup Deep Dive: Funding, Model, Risks\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ01YZENfc0ZrV25McDZHc3o0cGQ4c2ExX20zVzdncVc2UkRxdW0zRFpGenBhSm0zcUU5Y3Jqb0M4dE1TOFNpVHhmLTRxanUybEZpNjZXMEk0Z2RjSmNqWnN5cEdVMkpjMFBxZlZHb2NWQmQ4Wk5oRVlhTkhOR1R1WHEtRUJyWEV2MmNaWms2dmt2bnUzTzN0TnVfLUpEYkVpLXZEc0NuX2hhU29LbENxeUNQX09fRmZVZFYxYkNTbTc5aWdhcVhHa3ROQ3h4Vm1FcW1Rd05B0gHjAUFVX3lxTFBmeGFNQkx2SVFKWWk1RU1FUnpxVzd5dE95MkMzVjFMeE1VSk5xd3pQanlCcEVmWVBDSlRQVXByYUtJQ3JEX1owUEdQNlhwZnlTOUVWd3hwaFl1VDdwMHN5ZHVYVGg0Z3hPMGYtWnRLVmhqb2FXSzg1SGdmcmtleHpZUV8wbjU4dnludl9yUHhZbEQ2WW1Ea2ZYWVhtU1dFQmp3LTFTWXpSM0RuemVfTVp4TUdnUjNQeERnZXJMdVVqOTdZY056akJnYkVkVTM4emdtSlJpWU0wam5kaE5sS3hsZldv?oc=5",
+   "n": 4,
+   "text": "Launch headline, Nov 2026: \"Assam Government Launches Pilot Project for Makhana Cultivation in Fisheries\" (The Sentinel - of this Land, for its People)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZnQ0WU04dzl0UHZ3NUxDX09mcWpUS2pNNFZmQkR5ZVYzajAxSGYzTFZWdnpjSVh0em16YkRld1RERGpjaU5GeGZLX0JhY21yN1NOdXdDV3dJYlZBZUs4LWdObTRENnFEbjdxVGYwajRSN0tZT1o0QkVMWkdnOGVON19UbFN6amhySEJxVTcxOVFmempqc21Kc2dMZF9wcTg4bVZ4dXktMGxsOFduNi1aUnhaTWtNUmVyMzU5cDdacUNTb1k2OExoRzQya2xINjFGa3pwTV8wc1dzRmRVenRlcGVIdVpwSzVxZElR0gH4AUFVX3lxTE5hbU5RUVlvT0ozR3FJUjRQbG9JVmNKcktwWTZXdlpWbE00ZGR2N0VpdFdFemhJM3ltaVlCSnNLTTV3aTAwZEY0WXdQbGVKQWw5dE9fanU1ejRJREs1MHg4a04tZGIzbGJwdHRzVjRxMGNYU1gxWXVSRU56MjZFMW5FQ2c0VWlDeVVxejlxYmlYSTE0M1k1X1BsTGtCLW9wYjZ4dzBSN3oybnR1Mi1rSGtyZ2p3czNHNHI2SXFtWEJZYVlJWmNqRlNyZmVFV2hSXzYwd1lzYV82OFpVM2dCdy00NHQ2VmVSZ2ladDNpbkVDOXZ5cDFQYlVX?oc=5",
+   "n": 5,
+   "text": "Launch headline, Nov 2026: \"AAU and NABARD Form Strategic Alliance to Launch Makhana Cultivation in Nine Assam Districts\" (The Sentinel - of this Land, for its People)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Makhana and fox nuts."
+  }
+ ],
+ "facts_hash": "fa8a9470e9c1",
+ "id": "makhana",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Euryale ferox' dropped by -41% to 88,975, placing Makhana and fox nuts 14 points worse than a typical product."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for Makhana and fox nuts in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A funding headline from Oct 2026 titled 'Mr. Makhana Startup Deep Dive: Funding, Model, Risks' appeared in Indian Startup Times."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Launch headlines from Nov 2026 include the Assam Government launching a pilot project for Makhana Cultivation in Fisheries and AAU and NABARD forming a strategic alliance to launch Makhana Cultivation in Nine Assam Districts."
+  }
+ ]
+}

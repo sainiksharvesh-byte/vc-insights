@@ -1,0 +1,54 @@
+{
+ "at": "2026-12-06T15:41:49+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Kurta': 83,604 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Kurtas, kurtis and co-ord sets did 2 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Ivory-Blue Saree (1), Jio IPO (1), Reliance Centro (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjJwVHowVHgxZUtncnpCeG4tQkFyYUNIQnhmMHpnNEVTMHB5Rk9Pd0tMSUlOSjBZX3BRY1Ffb1BIQjVGbXI1djFoYmwwU2RWazlDbnRqWVBBTDI4YVlPNzBES1pmMUQwNldveThMbS1IdmItNWFVVHZ6UXkzLWs4MmNKMTVxVGhFYXhLVXE1OGU4RGRaanYxbE1MYmFHUnN0WjQ4ZXZPMHhYQmJkMk94M3V6ZjFCbDN4VGd5QUFyeVFaZnBrYml2ZmlRSjdNeGdYalZmUDZoMk15NGxGMEtYck10U2pGMVF1cXBLSFJyaFdBd9IB9wFBVV95cUxNbWIxNE9RM1ZWNWYzMnc2cExIWjMzQ0dCUG9kaXZMMW1GTF9Pb1MxOFB0blFSM01VTzJvTXF3WTJWYnBjX0dNR0RpRGFJSWVXZXY3T3QyVFQ0RG5CajNPUXhieXZJZmVoR2tHT3MtQ3dzQ1JUQjd3VnVrQkRmbEgwdXcwcHJiTHlpbFdDWl81Umwza0NBOUdoUUNJQ3laR1BhZGlwSVdMWGRNR2JvN0daY0QwWDQ5ZlByS25MSXhNdnRwd3dZRnRiX1ZOZy1ib3M3TGJUaHduZFJwalk2ZDlfOW41SmpCR2VxWlY4WF9WWWlFck5PWUNZ?oc=5",
+   "n": 3,
+   "text": "IPO headline, Oct 2026: \"Nita Ambani's Ivory-Blue Saree To Isha Ambani's Red Kurta Set: Ambani Women Keep It Elegant At Jio IPO Even\" (News18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVUtc0g2RmZVeEF1S2NlSzFFLXdPZVlFRkxPOG92blk1ellUSVFPZ1BEa3dsUF90MmQ2VlBfUVR2N1NZYk9xaUtWTkhvY0tPWTBUM1BIRGFPVngwMzJhMFB3eUNmTDBqQXNHUF9mLWlSZVRLbG1HVEIteEdWYVFGNXNJU0RmTGRBSXlMVXhWU3BFTVZFUV9XVS1HS1l1M3E1d1lzbVpKQ0hMSU5UTmw2Sks5RlVJMFFmelYxRQ?oc=5",
+   "n": 4,
+   "text": "Launch headline, Oct 2026: \"Rooted in Jaipur, Growing Across India: Brand ‘Jaipur Kurti’ Enters Its Next Growth Chapter\" (PNN Digital)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Kurtas, kurtis and co-ord sets."
+  }
+ ],
+ "facts_hash": "ae10a9d7b79e",
+ "id": "modest_wear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Kurtas, kurtis and co-ord sets."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Kurta' were 83,604 in the last 12 months, -30% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Kurtas, kurtis and co-ord sets did 2 points worse than a typical product."
+  }
+ ]
+}

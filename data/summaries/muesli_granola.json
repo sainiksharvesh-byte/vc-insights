@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-06T15:43:19+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Muesli': 217,969 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Muesli and granola did 1 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Tata Soulfull (1), Doctor's Choice (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWmRiZ3BSRWswOXIySmcxeHRyWkRoTzJiZldCRDduQkd5bEpWNzl4emUwYWg2TlRQZG5yUW9PMi1aZEZlLVU5WHdQRDVSNWZJMFBlRXBFa0hNY2lFVFVRM1JIZTItQ3Fka0ZNQ3JPT0NDdWpzMHhvaTFpVDE3cDF0TW9la3lRWGVOUTlmbUJ2MDV0aFFYUzFwVldwWmNYMkY3SUFlUnhLSGRBcG5QYm5zVTBpSTBlSE5EYUIxanpta09mRTlZRVNTWTgxWnRBZ9IB0wFBVV95cUxQMml1czE3NlVoUXhLMTJUZHliZ3hzR3FVazZEYk9uZk5rdUNCMEUtNFk2eDAzVFFRM0Z6RjZQc3BSNE5RdExqR3psMGRIbDBfSVVfNnJ0R3I2MlRsOVNnWGljZlBPczU2VGdyejl4YmhCOUJZbGx2cF9jbl9YQkRhb3pQVUZ3Zk51c2lIdWRBb0xZOF81dGJ6eXppV2wwYTdJZlZzc3JBMERoTmlzQ1RBUzNzZTN2U2d0UU83bGc2YXdJRm42Z2MwTnk3Vy1jdC0zbU1B?oc=5",
+   "n": 3,
+   "text": "Funding headline, Mar 2026: \"AI notetaker Granola hits $1.5 billion value in $125 million funding\" (The Economic Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Muesli and granola."
+  }
+ ],
+ "facts_hash": "0503d5be218e",
+ "id": "muesli_granola",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Muesli' was 217,969 in the last 12 months, which is -26% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Muesli and granola did 1 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Tata Soulfull (1) and Doctor's Choice (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A funding headline from Mar 2026 states 'AI notetaker Granola hits $1.5 billion value in $125 million funding'."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Muesli and granola."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-06T15:42:49+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Sock': 79,900 in the last 12 months, -16% vs the 12 months before; the median product changed -27%, so Socks did 12 points better than a typical product."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQMFN5azBuR2dvUDBGS0Z1THhlUGhtMXV3Z3E5YlNObXB6TXZjZWhfdm50bmY3d0kzb0ZUQy1IOFdzWGRieUZienh6THdYMlhaX2UzRUtYZGg3ci1IRG9rQms5ZkhzNDA5blRvemE2d1hORXZ6OEhzR19Vbms1THQxalU4dThSc2xRY25TXzR5RE8teGdyUVNObFJiTGhLN2k0QzZEbGRHamFlbDNoY3czRmN5ZTN6LWlSUzlydTZFY200eExlcXVqdGk0M3lmNzlUbUNVaVl3SkNZdXB4dEZzQVlOY1NvcXItTVlnSDd3UURxdkczNmV2eXdYdVV3dVV0VnRSMGFQRmhsUTNvQng2UFQxWHY0UHJGM3c3a0pJanUyeHVZcTR5XzZTTl9vQ0NXbEc4dE9Cc09wUdIBvwJBVV95cUxNVVhqclYtemdpZXVjbjJXd2xJMDhYUG9vNVVGVjc5dE9ONHZoRlhpc0U0S1Vzc2lnTi1VR1hkMFNIcnVTdTc3VWNISkxBYTBhb2Q2cjZnTjl3WEZHWVdDSUl0dE1pVTZ5Zk91bFpfeV9NRHR6bjl4X3NSdjdUMUc0ZGNvZ0FvN0tOYWlBUDFMelZjb2plSkx3RzR2SGc4dzgzbTE0MF80UWtpVmhNU1gtV2FsS25taWM1cGl4UkZkYzR0bmNfVnV2ZmRFZ19tWGxmVWE0SS1ZNkxiWDhMMTQyYnRvekI5Rmt0YVdXbG54clFEdnNrZmhhckNJS3V2dWtvalpUczRLdFRDRi03bkZvc1UzYXFGZlhjVm1uUDBzV2x3MWoxZkFfOUJsc1lRTWsyTkgxUjlwYVBITXJJX2g4?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Oct 2026: \"Pull up socks, instil fear among goons so every woman feels safe even at 11pm: Supreme Court tells Delhi\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUJCT1RtaUI5Z1owLUdWMVhVeldmX25ENkVrbFd2X1lMbXpuRkVSYWNmX0VERmgtMjdFRXY3c3RrcEMwZURUQmxzSFNZa3c4ZEREWlhtRU9vV2k0bENEN2dnWVdMRXVzVVRTcFBKVng3aTEtdEs1cElSZ29wYWlSU2tueWF1QmdSNFZ4emZKNG1NVFRpcktUbWxvRW9IR3RrSnhqeHZiYi1Kd9IBtwFBVV95cUxQNjE4WnNyY3NhdFpEWVM0c25pZWxTZEthS2Rzblpna2RMQ1FyWVI5WE81SHROWVhrM0VsaWdvR0picmFfYWUzLUplVTVkS0h1NUx0UTFGbmtLX2xwSjdjczBBeENrNXhSQUdTNzctaVMtUDZ4bDhwYVE1RFRTcjd1Skd5cFA4VUhZamFuMHZwdW1HQzVFdmcwVUdCUzdHdC0tcExxNXBrc2k0OURIc3paRmQ2OEdxSG8?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Jun 2026: \"5 Homegrown Labels That Are Turning Socks Into Statement Pieces\" (Homegrown)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Socks."
+  }
+ ],
+ "facts_hash": "918ebed6650a",
+ "id": "socks",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Sock' was 79,900 in the last 12 months, which is -16% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "In that same period, the median product changed -27%, so Socks did 12 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "A regulation headline from Oct 2026 states: \"Pull up socks, instil fear among goons so every woman feels safe even at 11pm: Supreme Court tells Delhi\" (The Times of India)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Another headline from Jun 2026 reads: \"5 Homegrown Labels That Are Turning Socks Into Statement Pieces\" (Homegrown)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Socks."
+  }
+ ]
+}

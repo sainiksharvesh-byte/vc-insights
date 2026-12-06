@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-06T15:15:46+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: MTR Foods (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM3UyU0pyeEFVU3hxTlZuMUR6T1gyeWt6TUgwQzNzaXVabUI1ekpxUjYzYm5wMVpoVDBUay0zeV9oZlRoLXRhTDhuUndKS2UtLVJRZUxLTjIzdG5XUExVX3p5SGVDblVIRG11b2xkTzlmWWl6TlN5V1BUWXYwNDUtTnl3dmtrZmJaZlFhWnVUcXNIaXc1MmtCZTJjci13ZWZjcVNRTlhjNUQzR2piRHNKZWR1Zm9qWTV0dDNIWWNOY2RDQ3JDaExic04zcUR4OThpejI3cjVOQThnbVQ1b0M0eA?oc=5",
+   "n": 2,
+   "text": "Launch headline, Dec 2026: \"No adjustments at breakfast: MTR Foods launches micro-drama series celebrating separate Idli and Dosa Batters\" (Passionate In Marketing)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Idli and dosa batter."
+  }
+ ],
+ "facts_hash": "f06b70375d6f",
+ "id": "batters",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "MTR Foods is the company most often named in business headlines regarding idli and dosa batter."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "In December 2026, MTR Foods launched a micro-drama series celebrating separate idli and dosa batters."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for idli and dosa batter in the last 12 months."
+  }
+ ]
+}

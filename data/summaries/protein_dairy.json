@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-06T15:47:31+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of High-protein dairy are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Heritage Foods (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for High-protein dairy."
+  }
+ ],
+ "facts_hash": "dd4ee8d46723",
+ "id": "protein_dairy",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Heritage Foods is the company most often named in business headlines regarding high-protein dairy in India over the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database contains one research paper on Indian consumers of high-protein dairy, with one published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "There are zero funding, M&A or IPO headlines and zero new brands named for high-protein dairy in the last 12 months."
+  }
+ ]
+}

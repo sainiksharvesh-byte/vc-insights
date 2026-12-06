@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-06T15:34:31+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Menopause': 176,145 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Menopause care did 10 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Sirona (1), Ruthu Thare (1), Justhuman (1), Riitara Wellness (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Ruthu Thare (Aug 2026), Riitara Wellness (Apr 2026)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Menopause care."
+  }
+ ],
+ "facts_hash": "3701e01f1c1a",
+ "id": "menopause",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "In the last 12 months, companies named most often in business headlines include Sirona, Ruthu Thare, Justhuman, and Riitara Wellness."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The news calls Ruthu Thare new in Aug 2026 and Riitara Wellness new in Apr 2026."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Menopause care."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Menopause' numbered 176,145 in the last 12 months, which is -37% vs the 12 months before."
+  }
+ ]
+}

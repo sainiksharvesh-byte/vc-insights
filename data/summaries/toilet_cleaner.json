@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-06T15:43:52+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Toilet cleaner': 5,436 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Toilet and bathroom cleaners did 4 points worse than a typical product."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFZYdGtJOGU4OU5CVVhlcGtXZExZYlVQWUY0ZTZ4eDJNYzBxNU5reTQ1M3BtU0thNFJFb1RKZWo3bW5fai1JVktkOUZaWVJrenJwSHo0Z3pQalB0ZDZwT3E2OTlVcV9vcXQxdENRR3pSSHhOTlZ3cW0zdUxrRHBvYzFUTXNWTVhFSVVfQllVRzctV2Z3Znk4cFhWRmFRTmswOHFReVAxSWlya3BJRFN6YnJKV1FWUG1pMTdVamJvdDZ2YmVGYVVWYngyZkludnRNOHpfS2Y2dDBtek53VVow0gHkAUFVX3lxTE9GR3ZWX244TU0wR3BMbGp0bmozX2Rmcjk1S3Nwa0lkbVhXYmM0T2c0TWFCY1B4bmhZVVpoZ2VGbUpPQVlxMU1WRGdCUnhHSWtGRlBXd0doMEIyM2VDLTlQci1RSkxTaW1EVExuZG5XYWVHQ3QyeGM4YVhYWDRKU3B5NGVWNDVuTlFRY0xvRFBxZ0NnVVlsTm1UUTVJQmJjSU1JOWp4UnRFNjAtTHBCMWN0TVNDV0lhOEhZYUp2dHVfd2hqUUp1TlpBQldXY1FGTlZ3NlJWSWZaaFhBVFo3M01XZjNVcQ?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Sep 2026: \"'Rarest Of Rare': Man Used Toilet Cleaner To Destroy Evidence After Raping 6-Year-Old, Gets Death Penalty\" (News18)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Toilet and bathroom cleaners."
+  }
+ ],
+ "facts_hash": "d92749e9f8ab",
+ "id": "toilet_cleaner",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Toilet cleaner' was 5,436 in the last 12 months, -32% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Toilet and bathroom cleaners did 4 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Toilet and bathroom cleaners."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "A regulation headline from Sep 2026 states: \"'Rarest Of Rare': Man Used Toilet Cleaner To Destroy Evidence After Raping 6-Year-Old, Gets Death Penalty\" (News18)."
+  }
+ ]
+}

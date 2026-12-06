@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-06T15:24:44+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: XECH (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQms1STd0YmtWVFBiSlNCSFViZXN4dnVLY0c4Zk8wN2gtOXpGWWwza2FtYUhoZGNsOG5OQ29RT0ltT0ZpUHNGWF9qN0RBbXhYUmw2aVJEMWxIVWpmWG5mQlRBVWMzMEtfMVd2WE9iNWJ1QTdnbEhnc2NrNnZlNU5NaC1VME0zRGZQbjl2YU5XWktnX0JUWWd2VkVoaFFOeGVidnZfYkI4dC1VUjVSMGc3QVlB?oc=5",
+   "n": 2,
+   "text": "Launch headline, Oct 2026: \"XECH Launches Hydroboil Mini Digital Portable Electric Kettle in India for Rs 1899\" (pc-tablet.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPenRteGtNb0VQRlNDSnJmZWhxOWJLZEJVd2x5cGNYN2NwVjdKdXp5QWM3MjBHNVNBN3IxYldITjBaLVpSWVRvbWk3WE9jVDhWYnpjUGFObjZidnJYTmZCbUlaaERsWjNDOGxYYkRmWkdrTmYzc1JiU1hvWkd0ZExVNkV2T0NXVUl6NjRRb0NsT2RDVHVBLV94bXFQeEJQRGhlamxDc28xUjlOTDVJN1F1cDRkOEd3dWdYWEZ4VDVTMlFIS3I3aHcxZ29qUW5kbUtt?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Apr 2024: \"Delhi Court Directs Tihar Jail Authorities To Provide Electric Kettle, Table, Chair To Kejriwal\" (NDTV Profit)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric kettles."
+  }
+ ],
+ "facts_hash": "2ab629804e7f",
+ "id": "electric_kettle",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "XECH is the company most often named in business headlines regarding electric kettles in India over the last 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "In October 2026, XECH launched the Hydroboil Mini Digital Portable Electric Kettle in India for Rs 1899."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for electric kettles in the last 12 months."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-06T15:15:04+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Backpack': 65,087 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Backpacks and bags did 11 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: KRAFTON India (2), BGMI (1), Snitch (1), Escape Plan (1), Boon & Boon (1), STIHL India (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Escape Plan (Aug 2026), Snitch (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSU8zeE1lSHd5OXdpTUdjV3NWdU1GQ0ZhT1Q1eE1pV196ekpqYlkzMUl4RXdjOWZBdDUyQVIzMFpBUl9nOWVVSTdDSnpvcHNrWk9kaW5GNWJyQ1o2NDVkcHVxSmFFd2NiQ2dqNVFRa2FfRFJyOHVaUHJDZUZkaU45azRJYnQwN0F5RFJ4ckVmZFZ2U2dqajJ2QVdKMlRqN203MXZWTVlNanNZY2g3UTlyVUxmQ1ZPcnFUUGNla2NOZXlFbkt3RC1nbWdENU9UZnFOczJYYVp1bXXSAd4BQVVfeXFMTVBQNW1reVIxNWhrbXdCMk5aQi1hc1dXT01YWEY1T25iMHU2VWpSaFNCTFV4UXF6N2ptV3B5TUdEVDgzdnhtZU1jSUZRVkNKcjd2Q0x6TG1PWWV2QmNYZ1J0LXd0b1VvcHEyeFhZYTZzSVlLOXplY3lZWWJXa3d1NzBkVGU3cjFCcDhTSnVHMnRKRU5uRXcxVjdIR0tvSmZ4VzZxSzZhdzA4VTZ2bUlpeUo2QVFfTWFrOEhUX0RNM29mNVQ0Wm9OSnVnRE92SG9pN3hlYzFHYVlUSWN4UEZB?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Jun 2026: \"New rules fix school bag weight: 1.5kg for primary, 5kg for Class X\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Backpacks and bags."
+  }
+ ],
+ "facts_hash": "c184452cac71",
+ "id": "backpacks",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Backpacks and bags."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The news calls Escape Plan (Aug 2026) and Snitch (Aug 2026) as new brands."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A regulation headline from Jun 2026 states: 'New rules fix school bag weight: 1.5kg for primary, 5kg for Class X' (The Times of India)."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Backpack' was 65,087 in the last 12 months, which is -17% vs the 12 months before."
+  }
+ ]
+}

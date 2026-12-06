@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-06T15:44:56+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Oat': 372,282 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Oats did 5 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Oats are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Alpino (3), Parle G (1), Doctor's Choice (1), pitcher (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1JuTXFXTldJb0VfQ1JDNUF2a1RkaUJvcHFoMEhKZzlTWXpxZnJrejJhZnRpRVluaFJmeFRhOTZOQ0RiaGhrcmlDcXBXV01GaEVLVHFTN3F4VzNBU2h0b0xTSmJET2x4U0FTQzdtUGlrQUtpRXliRDY5SG1BOWlQRUJwOGE1TzBqTGVfbEUtaC1FeFpkbXdVckRFRlVpSVNFNjF6Vi15OFk1UWJxa3kzV1hGU21XNmxOWHRxOFEtZDZreXVHWEtyYjE4VHEwUVgtdHVDSk14OVVjWk1uWmEw0gHkAUFVX3lxTE5ud3Bza2dLUUpzc2tFV285SzVmZ05VN1RZbm91Xzcza2lZVzh1OFpqWnNFLURVbFAwUG5ydXZyUVFWLUNDeVVha2ZIWEkycG1aSVpDTmJrSDUyZnFGRHNaX2VpbTFKWlZwd1ZteVJEWGtjVFdJNXFlRTBWb1VVal9Fa3g3bzdIMUs5bUg0bG42bzgtNFZlbWpMYW1JcmNqN2hzOUdKTl9RbmN5Y2s0QzRKUVk5bzlibFYwSDljS294WVl3MlJLejk5V3Y5YlU1M1lGWEtrUDFwbFZiNjh6UG5wVlIzUw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Dec 2026: \"Saffola Masala Oats launches micro-drama series ‘Kuch Light Sa’\" (ET BrandEquity)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Oats."
+  }
+ ],
+ "facts_hash": "7297a573da3b",
+ "id": "oats",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "Alpino appeared most often in business headlines with three mentions, while Parle G, Doctor's Choice, and pitcher each had one mention."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Saffola Masala Oats launched a micro-drama series titled 'Kuch Light Sa' in December 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for Oats in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Oat' was 372,282 in the last 12 months, which is -22% versus the previous 12 months."
+  }
+ ]
+}

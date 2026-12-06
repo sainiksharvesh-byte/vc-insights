@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-06T15:35:46+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Herbal tea': 100,538 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Herbal tea and infusions did 4 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Samiran Tea (1), Tea1888 (1), The 7 AM Ritual (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd0ZJSk5reGxjSS1MLVBuNXpUcVlQb1hjUlRsV2FORmU3bEpnRXFXZDhiUEQ2QTRDejlKMUxkdmg3M3JESFlFOWc3bnN4azRCNVpGenNxU1dHTzhNam0zSTdjcnNUS0xZekF0X1NaWWE4RUtScHNVbmU0dUFqUGd2S0w5c0NMQmtueDFYRDgyeG5qQ0ItR0hMSmdWV0MtUXhrX0M1T0pRd0UyUzdXNVk4VjhpaUVKVURNbUFDYVV4XzB0UEgtc3FNWTFodjJ5M3M?oc=5",
+   "n": 3,
+   "text": "Launch headline, Nov 2026: \"Samiran Tea Unveils New Product Portfolio, Including 10 Herbal Tea Blends, at Noida Office Inauguration\" (PNN Digital)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMU5DX0Y3dWdGTjVsNlpadlNXNWFITWxWclRXTWx2LWQxSGNQRXdqa1Q4Z2c3aFFCVHFPdnRNSTMyQWFwYjBKYXlIMG96N2R4Z0RXR1NHcUktV21zZ3pMTC0tVS1OT0NGMVdPWWl5dFRZbk5hNEFqaHNTVHdNVjFhM2UtTTUyeUhyRjY0djNoQ2xfY01kZGxlOWdKb1JzVE5CMERJeWNvVTdSSDVqTEltZ3AxenVtWDViVUVTa2RnbDR5ZE5DWXpEV0M3R0pheFdubE9leUJxSDhLOTB4a1JfOTQ2U0lGZHNDZWfSAe8BQVVfeXFMTm5keUJKdWk3bUZ1V2llbjVSQ05zMVpZRzN0R1VDZlFScWNGSkJjM1J5QzhXTE5zWUJ3Yk9oWWFKeG12bFRWTlFrU00xTmJFUGF1Nk5wTHlPUTA5Zm9NR2VlbXhSUkZrMFI4bGVTWFQyR2hKVnVsbDFtYl91V01aSUNhWmNzOW5FaXZHOWN6bGNWQ0U5bmFCb3ZkcEU4ZlIwWHMzd0pYWUZZbXdYb2tXY0s3MndSdGd5ZU9tN3NYMlBQZ2Z1WHBvV3dfNjdsdkl3bFlObTRBYnlXNE4zOVhWREFjbHBPOWR0cktudHFwY1k?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Dec 2025: \"No more ‘herbal tea’: FSSAI restricts use of ‘tea’ to Camellia sinensis leaves; herbal blends must rename\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYkgzVW5hVm8yRHNwcFcxQ2JyNWQzNVRGbkIweFhJZ01KZGx5azJPbkhfYjltSUxHWnZMRU5VUkItcVR5S29YX2pSRFBqZ2FxN29sRzJyaUlfSFdwOTFQZFNzVWs3ckY0X2p6MzhaRXdnU2w1N2NMVHJmeEM0ZlBoaHNPeWFTUWF2NHdEaEN3d0RaWnBnd3BBYThXMEZKUG1ZaVBheGtGTmtiQ1ppSExlX09nOHBOaExmSzY0VkpFOWViX3E2Z3BhS3RCQUN1clljclHSAdcBQVVfeXFMUGpQUzMyUm4wd21nZnpmWnBadXhlbzZYUDljWGVsQzktMy1Tci1ZR24wbkpqZDF6MXE4d2hXeVk2T1dEbTJ5LUI1cXVzSXd3Zm5SdmpLNWJlbkpIWnFPdDZhVFFNTTFFekRqam1Sa21Kc1RsSEZrR1d3LUpuLXNFN0ZRV3NYdXM0bFpta0IxUHM3OUFZNWVHMGxVRjlOSlYxR2Y2WEt6cUxWY21hX0dtdXd1bzNaeURHMHFVLXN4d1d5YmFzU0xHaF95d1l2U2xJdENqM3p3a28?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Dec 2025: \"Omnicom–IPG face 2026 pitch test | CTV leads video shift | FSSAI Warns on ‘Herbal Tea’\" (Storyboard18)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Herbal tea and infusions."
+  }
+ ],
+ "facts_hash": "4c61389553a3",
+ "id": "herbal_tea",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "In the last 12 months, Samiran Tea, Tea1888, and The 7 AM Ritual are the companies most often named in business headlines."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A launch headline from Nov 2026 reports that Samiran Tea unveiled a new product portfolio including 10 herbal tea blends at its Noida office inauguration."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Regulation headlines from Dec 2025 state that FSSAI restricts the use of 'tea' to Camellia sinensis leaves and warns on 'Herbal Tea', while Omnicom–IPG face a 2026 pitch test."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Herbal tea and infusions in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Herbal tea' was 100,538 in the last 12 months, which is -32% vs the 12 months before."
+  }
+ ]
+}

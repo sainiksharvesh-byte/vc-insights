@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-06T15:13:59+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Stroller': 11,602 in the last 12 months, +57% vs the 12 months before; the median product changed -27%, so Strollers, car seats and baby gear did 85 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: AutoForm India (1), Loopie (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Loopie (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVk0yQWZtWHp2QVZPVVFyQjJFVGZqQUFkcHBBQTNEUElKeTNyeWhzZFFRc3d1V3N2SHVPWTkxWmtiSmp0aGV4dGMyTDBsQUc3eFJ2Y1BjMVQ5cFJaMmhMYkx5dS1zVExYQ2w4ZFhyYVI4X2cxaFVUTmgyNzVuWjUxNlNvSUFlanlqUW1icUJzYUFjRDlnY0g1S3oxdW1wakNDYWN2TU9rNUI3Mm1RSVZqMThwRkFlb0hfTFFKQ3N3YVl3OXlabEtKd2FnUjItMk05UkE4WXFIZXdFTi1IMHk5Uk1XV09uamdlQUs5VGJ4cWoybEFsQXJEQ1JOMUVNcGx0dWhV0gGIAkFVX3lxTE85VXVYRDRDZjRzM1dmcWZpX1M5QTRIMVdYTFg3NTFzTndWS29RcTNFVExJelllMk9oeEJHUE1Hc25OMkNlV0VwbjFqTGprMUtLNjZkclpaai1lNVRsNEV5dWV3Z0s4cnh1a2tzRm1ldmxkdERnMldkcjhjWFBYdDJHZjJBejY0UVJLaUtVSDJPUGszUnNFMEpKWXBtTTZoajRELUdLQjVmeGxWYUFQWDVvaVBlQVFRdzZIbklta3FTeS1xSkxhdmFQYkpIdEt2VkdxZFY5aUxSZnZyX3dJaDU0cXM5N3E0ZDdTT2I3QXBiZEZ4VVpiWlZHSTFFMWZoWGFzdktTdGtyYQ?oc=5",
+   "n": 4,
+   "text": "Funding headline, Dec 2025: \"Premium baby gear startup Loopie raises Rs 7.2 crore led by Sauce VC, Hyperscale Ventures, Patni Family...\" (Moneycontrol.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Strollers, car seats and baby gear."
+  }
+ ],
+ "facts_hash": "a9c81d7fec9f",
+ "id": "baby_gear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Stroller' increased by +57% in the last 12 months, performing 85 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "AutoForm India and Loopie are the companies named most often in business headlines in the last 12 months."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "Loopie was called new by the news in Dec 2025 and raised Rs 7.2 crore led by Sauce VC, Hyperscale Ventures, Patni Family..."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 1 new brand named for Strollers, car seats and baby gear in the last 12 months."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "at": "2026-12-06T15:27:39+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'E-bike': 11,437 in the last 12 months, +64% vs the 12 months before; the median product changed -27%, so Electric cycles did 91 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: EMotorad (6), Yulu (2), Viper (2), Fit India Initiative (1), Mercedes-AMG PETRONAS (1), Mercedes-Benz India (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: EMotorad (Sep 2026), Yulu (Aug 2026), Arcus (Apr 2026), Airborne (Apr 2026), Reliance (Jan 2026), Dirt.E K3 (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUpRckkwY0ozRjV1SnFYY3lRWlVuTXhBNjdzZW1UVXdyTTVHQ014REh0VVdwOE9udUlQbmI5S25DRUw0eF9pc3o2RGVMMHB3VDhfS1pFSnRycDNqZDdPMFRfd1dIVXJRYmZYTXFjczFGU09FODN4N3ZERUhKRVZMeXUxcXpJOU1tcENzbnpZYzAwVlF1SGdTWFc3T1JwN29ib2h2bElKVDUtNEx2TjNTSnJxZ18wUQ?oc=5",
+   "n": 4,
+   "text": "Funding headline, Aug 2026: \"Indian e-bike rental startup Yulu raises $93 mln to help fund expansion\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2JLN3kyb3hveks0aWVTUXJTM2ZBLS1MMV9GTGZuanUxUTdiamRNSWxvS1piVEdFbkFYZG1sRUZEM2tITmlEY3RiVm1yejVVNEplWTlWcHp0N1NfbWdTWVE5Rl8wc2pNZ0s1a2dyTm9UUkM4TVN6d1BnS3lCbklteU1BX1dUQktvVTFJOEJ0MW5KMG42X1U2bkdZNVVJaXEwRmc?oc=5",
+   "n": 5,
+   "text": "Funding headline, Aug 2026: \"India’s Yulu raises $93M as quick-commerce boom fuels e-bike demand\" (TechCrunch)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnRzZ2xsdWRZQ0hjODBOWTZxb29IYmYwVEhzR0QwSlVmVndzdER0RUVHbWIyVWFkQ1haejZDR0Q0dDYyeGkzRmtxeUVvakFGczNMb1dabkV4TVptNU9KSVNFNDJrV1BaWThhbE5KcnViTUo5cy05WE1OWkNTdkFEMlU2dk5mU05odDdGMEU3N1MxNXd1MmNfa1MzLUFsZWRza2FVdWFOY3JSOUFmRm5PYno3aHlwbHJQZy1RcnZMd3JTQQ?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"EMotorad Launches Heritage Electric Cycle: India’s Iconic Cycle Returns in a Modern EV Avatar\" (iamabiker.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEtPRU16Qk9YX0JkQ3VHRG9VSDJnNTJnNmFzcXcxdmoxTkM3TnNhSHROVEpQNTJlcEdGX1VmSEJGc2prTXlSNHFUckRNVUpGRUJyanRlVmZmUHlPNUltN3B5cWFCaXFaYzh5TVhBR2taYkFxSEZpd2RRR2xfQktEZWhCb2FjbWJ4b3E5V05tamZKeXlHeURjS3JOVGxzTk5xVkJxdS03Q2EyRXBwTkJaWTRIUGE?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"EMotorad Launches Heritage Electric Cycle With 350W Motor, Up To 35 Km Range\" (BW Auto World)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekRvRnlDNkU4YXE1S3hPVzR2WTdRclVkNkpPTHhfaVFVS0wtc2h5UEhEYjk3WlVpNUp3dkNIZ01NclpYQWk4SDd3QTBaVk8zNVBBQXZxbHRVc2FFNERRYk5KUTgzeHhLcU5tWXhaNnNMbEtZWlZmMU9PYzk4M2p5aEpEOHdHbFE?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"Varanasi Launches E-Bike Sharing Service Under Fit India Initiative\" (Sarkaritel.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 6 new brands named for Electric cycles."
+  }
+ ],
+ "facts_hash": "ac03d8291900",
+ "id": "e_cycles",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "In the last 12 months, EMotorad (6), Yulu (2), Viper (2), Fit India Initiative (1), Mercedes-AMG PETRONAS (1), and Mercedes-Benz India (1) are the companies named most often in business headlines."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "New brands include EMotorad (Sep 2026), Yulu (Aug 2026), Arcus (Apr 2026), Airborne (Apr 2026), Reliance (Jan 2026), and Dirt.E K3 (Dec 2025)."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Funding headlines from Aug 2026 state that Indian e-bike rental startup Yulu raises $93 mln to help fund expansion."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8
+   ],
+   "text": "Launch headlines from Nov 2026 report EMotorad Launches Heritage Electric Cycle: India's Iconic Cycle Returns in a Modern EV Avatar and Varanasi Launches E-Bike Sharing Service Under Fit India Initiative."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 6 new brands named for Electric cycles."
+  }
+ ]
+}

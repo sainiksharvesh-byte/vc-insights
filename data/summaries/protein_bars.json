@@ -1,0 +1,76 @@
+{
+ "at": "2026-12-06T15:40:19+00:00",
+ "dropped": 1,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Protein bar': 34,819 in the last 12 months, -35% vs the 12 months before; the median product changed -27%, so Protein and energy bars did 8 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Protein and energy bars are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Twiddles (2), RiteBite Max Protein (2), Happy Cultures (1), MyBodyBox (1), Cutis Consumer (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Twiddles (Nov 2026), MyBodyBox (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYkFpQzI1OERBd0JUeW9uRnJEZkZ6Y2VZTVJfZEtNUkd6ZTJhZXgwVnRtbEVmeEI1eGY1Ml93a2NDZG5WYWlKdlVfNW05dXo3OWJaYi1oQmlmQkRoWU5QUDRBdUYwWU5kR3M2NU5FWnp3cG1JQ1ktZ3YyNGVxeXJITjBjc2MyWm03SDF6UGFpMUpYSS02S19SUWRYUHFlVGFESWVJejkyZEZiOGJhY0gtV2tFTHBxY0MwTV9SSHZ2MFExa1kzVElNRnJsMTRJemR4RGltU1Y1VjFOV0VfY3lWY0hmONIB4wFBVV95cUxQYkFpQzI1OERBd0JUeW9uRnJEZkZ6Y2VZTVJfZEtNUkd6ZTJhZXgwVnRtbEVmeEI1eGY1Ml93a2NDZG5WYWlKdlVfNW05dXo3OWJaYi1oQmlmQkRoWU5QUDRBdUYwWU5kR3M2NU5FWnp3cG1JQ1ktZ3YyNGVxeXJITjBjc2MyWm03SDF6UGFpMUpYSS02S19SUWRYUHFlVGFESWVJejkyZEZiOGJhY0gtV2tFTHBxY0MwTV9SSHZ2MFExa1kzVElNRnJsMTRJemR4RGltU1Y1VjFOV0VfY3lWY0hmOA?oc=5",
+   "n": 5,
+   "text": "Launch headline, Dec 2026: \"Former Indian cricketer Yuvraj Singh's Twiddles launches first range of protein bars\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYi1wTzh2XzlaUzhUSFRjeXVwZ2xZdFRoLURKSHVXcjJrYjhUNTVEOGd2RE9aT3hoaFEyR2h3aFN5ZG5MSzZFTEVBY29DMUw4OFRRdDBId3NkakZSZUNSSklVUy02Q0JZcWtVanFYTndRSlJFS092LTFfeVBXRTZFYVNHUmdIdUtwRF81bS0ydF9UaFNTUmNsUHZzSlFUeklwazFyaQ?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Yuvraj Singh’s Twiddles Launches its First Range of Protein Bars\" (Passionate In Marketing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNekJuWVBDUk15OXhmVWk5cW1OMFpGQmhJRng4aVBNZ1EyRnlPS0RLdXZnSGdfUFBQWVlfUnBGVVdfak5KNzhJelUzcHlzRlZkZmNOV2tQVkdTODVIcDd4d0tNS1VKTVNZcnBPVmE4TlhaZXNZR1VFaDFDUkkzd3RfNFpMQXc4SDFuSkRsVE5TNl91WmFlZm5Vd0U0cWJZTVEzY2pvNjFHY0ZsSV9SMkplSUp5Qnc0ZzVNTHZBQ2ZMM1dVbU15cXJLeGFB?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"Happy Cultures Crosses ₹50 Crore Annualised Revenue Run-Rate Launches Yeast Protein Bars\" (Machine Maker)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Protein and energy bars."
+  }
+ ],
+ "facts_hash": "7749bdc23a60",
+ "id": "protein_bars",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "Twiddles and MyBodyBox are the most active companies with two mentions each in business headlines, while Happy Cultures, Cutis Consumer, and RiteBite Max Protein appear once."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "Happy Cultures crossed a ₹50 Crore annualised revenue run-rate by launching yeast protein bars in October 2026."
+  },
+  {
+   "facts": [
+    2,
+    8
+   ],
+   "text": "Research on Indian consumers is limited to one paper published since 2024, and the database holds zero funding, M&A, or IPO headlines for this category."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Interest appears falling as Wikipedia readership dropped 35% in the last 12 months, performing 8 points worse than a typical product."
+  }
+ ]
+}

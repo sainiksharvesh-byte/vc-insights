@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-06T15:21:37+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Condensed milk': 166,076 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Dairy whitener and condensed milk did 6 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: FMF Foods (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHVfUExIa0U5YnRJWXlCeE9Ddm9wMnJhOTBzUGJxWDBUa1ZKNktNWWw1Zjh2Sm5KWVJRRTZyajZpQ0RkRW55NUtFckljNG1zN0liNng2bDFhZmVjZjVpVlNUaXdQN0NsVUhid1lORV8ySzNtaHhDcUhlbnR4S0FER2hHRzAxTEhFMFdz?oc=5",
+   "n": 3,
+   "text": "Launch headline, Oct 2026: \"FMF Foods launches Amul Condensed Milk\" (Fijivillage)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQUlTdjBVR0gzM1JwSkNpR0pHWlZ2ZGYzNkM2cmZmd1FqOFVXZklzQWU1eUh4RGE0TzlvN3ZEQWlsVVAzZk0tX29YNnZ5aE5HcGZFYU42dGZxUC1vVmJkVm9XS01VVnZ0WUI4NWJ2MXFRQ2lhdExPdnowTUlyTHpGVFlDU3d1R3lsa3Y1ODBBUEhreWI3bTJTT0JvTjRsVTFHTTVHem1ORm90ekhBcGpROTZ5NEozRjDSAb4BQVVfeXFMTUFxT3kxYTRneWhGOG5WcUtlNUhaTjFoX05faVladlg0MUNMVEpxbjY1aVlqOEZKZk1ITy10Sm5xYmdYaTZFQ0tUOWtYTy1jYnR0YVpjMHdFNndOZDlkTjZXeDVKR2VpUUJrZUg0YjZiQS1YOUl0VHRHMWtiTUpmd0Ezc0JFODhlQ3p0ekhvU0lBalFJaFRvTVRGb3RPQ2VFeXdqdURlci1NeEtlMzN0dFJQb1hkTm9YSk9nc29yQQ?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Oct 2026: \"FSSAI declares ‘low-fat dairy whitener’ unsafe at top Delhi hotel — note the risks\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVmVHeG1uMlFnN0ZUMnkxc3F5eXV5b3BBV2hkV05mN096S1F5YmFwRFhuRXd4bV8za3hEYmdkNW9NRVltbzV5b1U2TDc0UGFXdGV2a0NTaEtGcmZhUnZHTkFsSVVFS0xhbzVhZlZtZHdPSFVqMUZ5WEtmYTJLUnBWM204LTU0aDI3UHh0M0lNRkdncUpWOTEyd1hNb25WSHgzU28ySC1ybjBmMWl3dkZKQ1VyUk9MTWxWUHRhS0VNc1EwVFRLclJfQXA3YlBSZnNkVTBZQkZicHJ4THZqMzhnNHFPRUs3d03SAewBQVVfeXFMTW9xZEd0cEVJbV82bzlmdVk5U1BBeUw2U2JGakpsNkJVUm9YM2cyQU93cEtDNmNsc3NURHhONjQxdURELWRHNEt1clNWWGZjcThtZ2xpQVNwRjhVMm44TDlxT2dvWUh6Zi04NHRoUjU2SGNWXzdta3lvLU5ZeHJ0bXRqQzJpSmozOGJnTkFYWmt0ZUhZTU1aV0FoZ24yNkFTTl9kWW00XzJtNUFsMjl3Yi1hWmtHekQ1dDB3cG9ieTB5OFV5dEgwSnA5QW9wVWd0dFRXaUVJOS00aUcxNUFsQVlqc3l3Y2pSRjN4WG0?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Oct 2026: \"FSSAI Lab Finds Nestle Dairy Whitener 'Substandard', Company Says It Complies With Norms After Notice\" (Republic World)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dairy whitener and condensed milk."
+  }
+ ],
+ "facts_hash": "ad04a461f86c",
+ "id": "dairy_whitener",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "FMF Foods is the only company named in business headlines regarding this category."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In October 2026, FMF Foods launched Amul Condensed Milk."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Regulatory headlines from October 2026 report that FSSAI declared 'low-fat dairy whitener' unsafe at a top Delhi hotel and found Nestle Dairy Whitener substandard."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The category saw no funding, M&A, IPO headlines or new brands in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Wikipedia readership for this product dropped by 33% over the last 12 months, performing six points worse than a typical product."
+  }
+ ]
+}

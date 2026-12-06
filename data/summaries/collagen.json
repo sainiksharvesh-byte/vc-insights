@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-06T15:22:11+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Collagen': 209,623 in the last 12 months, -44% vs the 12 months before; the median product changed -27%, so Collagen and beauty supplements did 16 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: HK Vitals (1), RESET (1), Wellbeing Nutrition (1), Entod Pharma (1), Amway India (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: HK Vitals (Aug 2026), RESET (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTlkOFIteVo0YmotMnM4ZmxRRXNyNE5rcWM4T3N3TFI5RGlTVlBhU3pLSWdyblNKTkhaazFZUUJVZjJrS19xUHAwajFyLTE1d3VRTHBkS0hpczh1TmFRY1NmbmFOTHBvQl9KSUhZMVJpd29tUG1rRndNMmNJWWVZRzFkUEhtNzhZbEhyNFJHbDN2QXZVU2lz?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Nov 2026: \"FSSAI flags collagen claims, FDA seizes Patanjali ghee\" (Newsband)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFhGNDRPN3hKakotSnpBQi1Pa2xBdmFXcWYzbDR0b2hRUjdHZkVQZU5yRVY4aTFGMmN1VVZKaEtxbW9FeGJSSW40NlNMNDBJOTVMU3NnaHVqRklYWkgxTEVqbVEtVWhTRWVCeUYtQVBPUjFsdUtZUUlMR0tpNFNRTkY0VXY0OWlINi1IUmlBNFlLb08xQ3l0d29sblBtNGFqNHVfZG9YdlN1SzdSOVlVcjlfbUNQR0dTRlA5Y2UzUjYxeDlIY1HSAcwBQVVfeXFMTW1hVGx6bGdmOFRkcjhzX29XRktVMFZDXzU0aUZZcDZGbGxYQnVGaktNUE83OU9zRzRnSFFfeDFzU3FLel9nX2oxRC1Pd1M4dUVWUGZGd2NpVXZ2Vy1GOVRBcVJNNmF2LTNONDBpUFlWLS1CQ25tTEYxV0ZEZU1UbURrOHplQU9BRkJWX1RwdXZabUtrSVZQTmxweXhiUDY5eVd3NVhCbHRFb295TGhVQV9wcDNHSkJzZ0tGWXlqaHdXS1Nwb1BMUXhvMERk?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Sep 2026: \"FSSAI moves against Nestlé over baby formula claims and biotin test\" (The Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Collagen and beauty supplements."
+  }
+ ],
+ "facts_hash": "6f40e0f97802",
+ "id": "collagen",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Collagen' fell to 209,623 in the last 12 months, which is -44% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Collagen and beauty supplements did 16 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include HK Vitals (1), RESET (1), Wellbeing Nutrition (1), Entod Pharma (1), and Amway India (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Brands the news calls new in the last 12 months are HK Vitals (Aug 2026) and RESET (May 2026)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Collagen and beauty supplements."
+  }
+ ]
+}

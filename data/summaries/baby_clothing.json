@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-06T15:12:26+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Infant clothing': 5,256 in the last 12 months, -48% vs the 12 months before; the median product changed -27%, so Baby clothing did 20 points worse than a typical product."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR05qSnU2X1A5X0Z5aFA4Nk5hQ1g1cXNZcTZlTVp4WExheXNiZWFpZkxpVVNHaGVValBfRVdsMm1DMm9PektMMkJmTHBWQS1mOVk2SVZQNFBxa29uT1NvTVdpM2hOU2NzX0ZNTFZjWkdyYlIwWFQyYnNsMTBEejNuVWVTS2ltVVdNZGI5SzREVVA3c3FBcWE4UUdrbWdWMWxqYmQ3bXVIR05Td9IBsAFBVV95cUxQVXdDb1lYMXZpeXEwMXRuZzdEbGZ6NThhSEtmbUE0VFdlWnhoZGthZkVKLU5hSFp3aHlhS3RVYXFJWUk4b0xsR2s2LWZMWHdzNDFiVEQzTl93YVFrdEx6eXRTWWdPUjBJVkhGWUxqZzQ0VlE1dlAzcXdjd2xxX1lYQzN2WEJVamEzSVRZeXBBaEtrd1FxNzBvTTVMT3l6eXlIalE2eGFzYlpPdVhZcWwyNA?oc=5",
+   "n": 2,
+   "text": "M&A headline, Aug 2026: \"‘They even asked us to buy baby clothes’: How Delhi’s online adoption racket trapped families\" (The Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Baby clothing."
+  }
+ ],
+ "facts_hash": "7e3ce97737fb",
+ "id": "baby_clothing",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Infant clothing' was 5,256 in the last 12 months, which is -48% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Baby clothing did 20 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Baby clothing."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "An Aug 2026 headline from The Indian Express notes: 'They even asked us to buy baby clothes': How Delhi's online adoption racket trapped families."
+  }
+ ]
+}

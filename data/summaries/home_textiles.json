@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-06T15:30:15+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Bed sheet': 24,516 in the last 12 months, -9% vs the 12 months before; the median product changed -27%, so Bedsheets, curtains and home textiles did 18 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Welspun Living (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlRsWGRSZDJycEdJNlQxN1k0S3NqSGJfNEFWSkdzRC01QUkwMENVbjZnZ05CSnZjdFgxUEdIRC1YaHd4ZXZNaHBCazJ5VVRjZ3MxS1lNcGNPS3ktWFNiak0wM05VZHJ2SnZnTGJ4WFRubjJmUjRRMkYyZmhWNmV1NU9ZaHNzZDR4RFZyR3RoMDZKMEZ2QnlIN1N6TDhMZi1BbGppVm5PSEN1OVk?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Nov 2026: \"Delhi High Court Quashes Reassessment Proceedings Against Home Textiles India Limited Over Rs. 28,975 Transaction\" (TaxCorp AI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbXhhYi1BRlZMcGo2Sndhd1pNV1psaGZFWnVuUTAyMTdhYmVNYzU3cHZLc3Q0Q0Z0N3hNRHFia0xSa2lfbUdHRGwwUDlYb2dFUkVQQ0NYSjlIZXo1S3JrSnlTYVFkakgzWENZa01UNG9UTWQyX0dBTHVabU5XdHdkTHhqb0JWMjZuM0xya0E3NnBsZjRYYmZkaTdxNmgwZGRPM0JLakxwUWxRckJIb0RtYkRaQ2I4aE1YTmtSUE1KYU5ucmpNZ010NHdoekM1YUXSAdQBQVVfeXFMT3Awb0h2cHFVVnFtMThlRVdvMUlXNEFJMFVGMjFmaGNUZGZacTVCbjVWUy1zcXE4VmZlcFJLaW9xMUMwMHdEdjJQMmhsUV9mSWJueGRhX0pOYXZuMGZHWU0xMTQ5NkE0UFMwNno3SjJMOVlOQlNXZWd5NE5fVmFrT3JZUFJsNDNFdUFxbWxzam9kbTFkMnVpS19DZU1UZk5HdldQeVBUbXpKb2ZFWFQ1NE1NWFpyN2g5djFZVkZGRVpnTGU2Sk4zTThvVTM2LVVVT1FPSU4?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Jul 2026: \"Curtains down on co-location, dark fibre: Sebi agrees to NSE's ₹1,491 crore settlement\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bedsheets, curtains and home textiles."
+  }
+ ],
+ "facts_hash": "ce9628653380",
+ "id": "home_textiles",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Welspun Living is the only company named in business headlines regarding bedsheets, curtains and home textiles in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A regulation headline from Nov 2026 mentions Delhi High Court Quashes Reassessment Proceedings Against Home Textiles India Limited Over Rs. 28,975 Transaction."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Another regulation headline from Jul 2026 states Curtains down on co-location, dark fibre: Sebi agrees to NSE's ₹1,491 crore settlement."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for bedsheets, curtains and home textiles in the last 12 months."
+  }
+ ]
+}

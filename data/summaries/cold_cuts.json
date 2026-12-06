@@ -1,0 +1,78 @@
+{
+ "at": "2026-12-06T15:21:51+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Sausage': 231,047 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Sausages and cold cuts did 2 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Godrej Yummiez (2)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Godrej Yummiez (Dec 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWE1kSzA3UTBhZXZKTWRSTUZWQ0g1d2xJc3hWVkdNaHRJWnJCYVotN2VmN3hHSlVwNFhUU21VNDQ0dVpoSW9wTHIzcGlEbUxvaFZGaHdwNm5TVmdxRzNvZHJKUFRIREhydTZ6NUF5WV92YzFLSzN1Zk1iODJNdGo4Z3U2Q0hQaTA4WHdRQTRUc1pkRTVIOEFfTi1jcnp1MWRoUXRJQzB1dlM0OHFvTFN4QUNNZEljY1lfbzdBYWh4OHoyeXY1c2VGWlFXdGpLOUN2TFRUWTVCelZVelVzMHBqWHc5LXNEMGlm?oc=5",
+   "n": 4,
+   "text": "Launch headline, Dec 2026: \"Godrej Yummiez Introduces Peri Peri Chicken Nuggets with a Double-Flavour Twist, Packed with a Special Shaker Bag\" (Passionate In Marketing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVZfNVFxdjRRQXJHRWFYQVhXbGdMY0pEOVoxa2M3X0hSZEdVSEctd2pBOVNCNlhlTzRpRnlYcXBBM05nNUFYQ0lXNnlyN3Z2MFF5VWlKTkFYOEdNbzYwS3hGT0pnWXVqVHY0VTJhWWVZOHZfREp0cXJrZ21ld0NjQjQybVJBV0k4M1R0NDgyYmFKOFFmWFZ3Mg?oc=5",
+   "n": 5,
+   "text": "Launch headline, Dec 2026: \"Godrej Yummiez launches Peri Peri Chicken Nuggets at Rs 175\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzd2RGV1a295TlY4YXdMdnU2VFYxdmotYTZoeF9zd09yYWxsanFUR3J1UUFPTWZRdUNELXczRndpelhhY29TZkZBa3RmM3V2a0JmOGo1ZmxTU25vdnctZFhfTWRFSzJOOGNiVnZVWlBvWWpKendZa1p3YzZNS1dWV01MaXlmUWw0U3JKWGtpNEc1YjJ2elpYcGF0WVMtYngwa2ZWbmVuQmF6dy11d1dpR0hJRktxcUVkWGlBcGRuVWdXRmNzVXFGUWJ3RDdxZXlYY0tvbWJDcHR3cW_SAeABQVVfeXFMTi16UGtvM3RZbDY1T0NhV2NFWXRnWkp5S21IU2dXSUh0OFRscnd0cy1WNzNFUi1ab3JGVzVhWEttYjJSeVpqb1JlWTlDaGZvNHNwdDZkd2FoZnRIb0R3NnhvcXZaSlQ5WTh4R0pIVGI1MVpTUk1OLUNYMFNiUzlTMENFTmdWTW1Ja2dqQnJXUnBzUnVMa1JTdDJKdWxxako4T19uUXNmUEVhMW8tejM0QjNycGVzNmFiMV9HVjhfeGFWdlRUVlVaOFhOYWlvWTZnS053eEh0aFBGdTV0b2xKNVc?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Jul 2025: \"FSSAI notifies amendment to Food Product Standards, tightens norms for oils, sausages, colours\" (Storyboard18)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sausages and cold cuts."
+  }
+ ],
+ "facts_hash": "296c3acec9bd",
+ "id": "cold_cuts",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "In the last 12 months, Godrej Yummiez is the company most often named in business headlines with two mentions."
+  },
+  {
+   "facts": [
+    3,
+    4,
+    5
+   ],
+   "text": "Godrej Yummiez introduced new brands including Peri Peri Chicken Nuggets in Dec 2026 at Rs 175."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "FSSAI notified an amendment to Food Product Standards tightening norms for oils, sausages, colours in Jul 2025."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sausages and cold cuts in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Sausage' was 231,047 in the last 12 months, which is -30% vs the 12 months before."
+  }
+ ]
+}

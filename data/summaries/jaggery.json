@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-06T15:37:26+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Jaggery': 202,876 in the last 12 months, -20% vs the 12 months before; the median product changed -27%, so Jaggery did 7 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Jaggery are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Sikh-Pro (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXJsaDF1dGtqN2pUaWtfREk0LWhZaG5jcU1nMUE1V3RMZ3VhVHFkWk5EU1NrZThXZ0kwZnBYaEdYWXFDWkFnclNlbWdWZkZyZ0tTS1RVUGpWaGVKNmtwdExHWm1uMG1INkhCbTV3UllmdzR5LWxvZTRkY19EYmJ6U19lRXRyR2JsbmpHblN0UmowcFltYjlTelpjbk02RlJXVzE1blBLY2hURHFnRVNZVFhBbHdKSXY2RGFVR2dVNWQ1ajdUYmViNHMxWmlod3pSa3V6bWc2TzZWVXI5WWNRMXBJZURUZ9IB6wFBVV95cUxOTW0xbENrR1FaTnhhS3Q0Y1Z0WU9YWmMwdWRmc0VQYk5qd0tYeWlKU2JPZGR4MFN3dFNMWThYekxxaUpwR2ExNGVSa1ExbG13UjJHTnhqOEkwMC0ya0ZISXFOdDBsdHkyQjF1UDVldDhpQUZMZmhYWEpoZ2FubjJ4SUV3amh4TUNWakdiWGxMb3plalRMVzFFYWpxMzVvWHdEaDBWeVNiTGYtX25ZRkxEaWRBSWZ2WmhldjRBbGlCZDRTT216NlkwaGdzNWlZTDktY1FySUJrTm1KeVRaRjFwY0VuWjVEVUsxWXFn?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Aug 2026: \"Buying jaggery? This simple FSSAI approved home test can help check its purity easily\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONjhNcWg0YmMwTEZjQkpuOURacEsxUFM3VFY5QWsxY3hDZC1wY1IxZF8ybFZCWTNGNnVqMGM1SGZYSGtaQkpTM1E3SWw5YTJ5Y2lseTRMVUFEZ2FVTnBvZmNheGxNT0RwRmtHUTVCWUFOUVVNM1pTT2JUbkM0aFJWYTlzZmNpWnRMNmxRQzJBekhQcTFNZUJKYWE4QUlxeWRiZEowcExIMkxOT2MxWTdGYVRDRkwtZ3F5VXNsbTRB0gHDAUFVX3lxTE9LZ3EyajNtUkI2dTctZ0JfenoyMlpEUUhDNWVUVUsyalh6U05vekxvOWY1aW1rVTd1QTdnYkc4U2JtbmcxSm81VnR3LUZCekNOZ1NGOXI4MG1wNEJFM0YzS3Q0UzJzU2VpNEVVRzYyQXc3YXdNYnk5Z1pqMUFFcTF3ODhSXzZ1Vlg1aVN2cWdaN0RoODVWYkRXdzBuSEl0bVNmVmYycjhOamJEWE1KM2pJal9taXJrUVlxMkFjTXp3Rzk5VQ?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Mar 2026: \"How to check jaggery purity at home: FSSAI shares easy test\" (India Today)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Jaggery."
+  }
+ ],
+ "facts_hash": "47927019bb6b",
+ "id": "jaggery",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Jaggery' was 202,876 in the last 12 months, showing a -20% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Jaggery did 7 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Sikh-Pro (1)."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Regulation headlines from Aug 2026 and Mar 2026 mention FSSAI approved home tests for checking jaggery purity."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Jaggery."
+  }
+ ]
+}

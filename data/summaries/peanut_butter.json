@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-06T15:46:08+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Peanut butter': 232,780 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Peanut and nut butters did 5 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Nutrica (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Peanut and nut butters."
+  }
+ ],
+ "facts_hash": "0f21c3703f34",
+ "id": "peanut_butter",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Peanut butter' was 232,780 in the last 12 months, representing -22% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Peanut and nut butters did 5 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Nutrica (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Peanut and nut butters."
+  }
+ ]
+}

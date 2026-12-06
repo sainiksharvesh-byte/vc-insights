@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-06T15:12:44+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Ayurveda': 368,711 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Ayurvedic medicines and chyawanprash did 5 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Newz Daddy (1), Dabur India (1), McCann India (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWi1aek1EZlA4U2Z4TGY2dGFIelhGaXU4VlEwQkR3RVBaVnd5djc0bF9wSkZrcWpHSm9FWVVOVXIySndCUlliY1NkbUYxN2xuUmJNMWx6Tk03dWFKd3hsRElJSFNKOERPWVE3Tk03TVVYLXlSa19XU3JLaUI1LWU3MHY0Mk54T043VWxFSlpJLU5jT0gtamFPdlpkTE40bEQ2TVJwM3BJcmo2enJiNy1YZFhtbzFvMEM0QWI4QmczcWQxeldiRnRDbtIBzwFBVV95cUxNVUh6SWZxS3JUZVBsRVFwWThNSFhGSjVwSVRHcGI0STZvMUJTM0s5eFdrV1c2RVZRU3dyVjFPQzV1UUZzZy1QZWRfNE1leWh2ZlRObmxBaV9CeF80X0RLdkRyU1ZsRGpEZkR5RDU5Vk9EZGZJaHU5dENIdEs2aUVwUFFJXzcydlRFWXRDeVdNS1NvbHdkZ1lXUHYtZ01CVTdxR3ZLM3VLM0RQMk13M2pDTEsyWkM4bjBNa3Nmc056MjQ2a0ZMTEM5RXE5VXVwNnc?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Jun 2026: \"No raids against Patanjali Ayurvedic products till further orders: Maharashtra to Bombay High Court\" (The Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic medicines and chyawanprash."
+  }
+ ],
+ "facts_hash": "44816683575b",
+ "id": "ayurvedic_medicine",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic medicines and chyawanprash."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Newz Daddy (1), Dabur India (1), and McCann India (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A regulation headline from Jun 2026 states: 'No raids against Patanjali Ayurvedic products till further orders: Maharashtra to Bombay High Court' (The Indian Express)."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Ayurveda' was 368,711 in the last 12 months, which is -32% vs the 12 months before."
+  }
+ ]
+}

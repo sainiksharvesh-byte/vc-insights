@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-06T15:20:31+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Clog': 79,364 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Comfort and orthopaedic footwear did 3 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Knya (1), Walkaroo (1), Crocs (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Knya (Oct 2026), Crocs (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2xDWlZyQ0JRWmVqRnY2bW9PamRreUdlWW80QUtmTTNER3V3Tkw5cmlxQ3Uyby1xZ0Z3RENvYU1uQl9TdzYyYnphV2dsM25HWU4wWjdPc1k4SmRfdjVSUDgzV0tQXzlSQVUtR0lHQUhtTDlIcEdQU3NIb1lyWkRJRUs1RE5uc3Y5UVpNWVlxMkU1TGRqb29OcnpONlJCZ09GeUtCSHBBWUlnQ2cxdXRWSUlxVnBTaEpMcEhOTE92VExndw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Oct 2026: \"Knya Launches Specialised Clogs for Healthcare Professionals\" (Passionate In Marketing)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Comfort and orthopaedic footwear."
+  }
+ ],
+ "facts_hash": "8b13f98ddeab",
+ "id": "comfort_footwear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "In the last 12 months, companies named most often in business headlines include Knya (1), Walkaroo (1), and Crocs (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "New brands identified by news sources are Knya (Oct 2026) and Crocs (Feb 2026)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A launch headline from Oct 2026 states 'Knya Launches Specialised Clogs for Healthcare Professionals' (Passionate In Marketing)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 2 new brands named for Comfort and orthopaedic footwear in the last 12 months."
+  }
+ ]
+}

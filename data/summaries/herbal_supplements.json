@@ -1,0 +1,83 @@
+{
+ "at": "2026-12-06T15:33:33+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Herbal medicine': 80,751 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Herbal supplements (ashwagandha, shilajit …) did 3 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Aayush Wellness (1), Greenspace Herbs (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Greenspace Herbs (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXy1iMTlselg1MUhTR2hQN0dZMExCQTh0Z0Z4akJzbHI3YkVfbXh6bm9DWDJLNnI2RDR0cGJiME5vRlBxLWlKRDVaT1ljcXVKc3NVUE9ZR3lQNGljVllIcFNHeVJRbGpFOTNnV1N6SXZMYjk0NUtfeUsteUZuTHRGbVIzTG5FNWZ6eEZ0SVV2SmhqcmhIbHdTSGJISzBJRE4weERidGxHWHdoNE5OeDBJR0xRRTFxZnNZdFdNcmlhRjM?oc=5",
+   "n": 4,
+   "text": "Launch headline, Nov 2026: \"Aayush Wellness launches Himalayan Shilajit Drops for global expansion\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFBrc3pjTGpSaFoyVWxRYnZmVzJJRWNHTDJlcXk5VW9FSGhjUHF6YklkQkg2bnRmWTJzYVN5SndjNWg0ZnpKbjF6UjNVa2IzRDU4ZVpkU0xvQ2Q1X1BqeERocFM3YmV6S1JKb0VoLTQ1QnhMUEhJQVhicTFzWHdvcnRJTl91SmI1QlJNcmJDMUd4Vkk1a2sweGJ2U3BWN1JtLUpkTXJjNDVFUDRPY1lNSXJn?oc=5",
+   "n": 5,
+   "text": "Launch headline, Oct 2026: \"Greenspace Herbs Launches Morimin Moringa Blend in India and the United States\" (Machine Maker)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSTJJMXVWcnBhQmVLYW9XRkY4RTNHRmNkYVJBTTRCZEsxRXlxRkFsREJldmx3NVZCTi10eE8yd2ZYOWpaUjR5LUVoVWhLanJpVW15aF95ZFhERHQwbmxNTGRQc3loNi1OR3hVTER0S1NWdWtvTDUzQm9zbXFSX0tVZ2tqelUyZEh5aEU4Sw?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Jun 2026: \"Ashwagandha Standards Alliance opens global membership amid India regulatory scrutiny\" (Nutrition Insight)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeDhJbUNjdW5OYjF6SlRGa3lVbnRXRFZnMHpRUGEzZml1NTVabDU1cVFUYW54Ni0yNGlMdHVKSXB5UEZhb0hFWGNiVTFyVFNsRElSbjVBOWRNd1lubVNTWU0yNGlQQ0pnSU5qVlplZklaTHd3YThENWtfMVV4M0NHZkhkaFlHcUQxVnZraHBqMU1POFdINVhGRDlQakJfVkdvbFE4NnRLbHBOT202Q3YtTGZDeUN6LVR1NFlQUUhBMVctYmVOUnBRSNIBzwFBVV95cUxPZ1RraTlaQWh0alRYMlpTZ2V1V2VYNTdHN01yZzQ3N29DY282R0phQ2ZtV1FSSU14eGE0dWJZbzBiaVF0VnlJaElhMVh0SWF2eGI1ZlA3cUdtaUllOFZRbEpmVlFKSE1EU0pFZWJxaXVhSl9SZnJVcElva1RpcWpKWEJJaHpUcTBkUVk4WldmU25DZ2dZU1FnQnZPa3lMcml6OHpIaG5JbEU4WDJDTEw1UmM3T3BMYXN2NXJxZlVFM0VzT21sSXVSd3ZDSnVjVW8?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Jun 2026: \"FSSAI bans Ashwagandha leaves: Safety of herbal supplement under scrutiny\" (The Financial Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Herbal supplements (ashwagandha, shilajit …)."
+  }
+ ],
+ "facts_hash": "447ec0a90250",
+ "id": "herbal_supplements",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "In the last 12 months, Aayush Wellness and Greenspace Herbs are the companies most often named in business headlines."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "Greenspace Herbs launched a new brand in Oct 2026, while Aayush Wellness launched Himalayan Shilajit Drops for global expansion in Nov 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Greenspace Herbs also launched Morimin Moringa Blend in India and the United States in Oct 2026."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Regulatory headlines from Jun 2026 note that the Ashwagandha Standards Alliance opened global membership amid India regulatory scrutiny and that FSSAI banned Ashwagandha leaves with safety of herbal supplement under scrutiny."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Herbal supplements (ashwagandha, shilajit …) in the last 12 months."
+  }
+ ]
+}

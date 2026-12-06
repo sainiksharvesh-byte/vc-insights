@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-06T15:50:53+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Highlighter': 23,398 in the last 12 months, -2% vs the 12 months before; the median product changed -27%, so Blush, highlighter and setting did 25 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Staze Beauty (1), Vestige (1), Vellino (1), UNFLTRD (1), almost blended™ (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOHVnT2otUlp3VlM3TFNQcTB0UkI5RVo5VTlYVXFTTTFvbE9xVVVsX2dSazRoS2w4Sk1Fb3RJV0w1ZkNwN2o1aVN1OWVxM3U3ZUJMTGtoRFdrcjM0QzR5SjJHRmVVa2dHSFJEN0FoR1pGeVVYdUhvcG1iTUNBLTZEU1BTdTVfZ1F6TlBKLXJiRlBXWExaYUs0aUxSajRhRk8yRmF3TkVOeEs5WjBYQmhROEFMOGNXQU1DUFBMV1JnTHdIbHJwWGk4bzBFbXNtdw?oc=5",
+   "n": 3,
+   "text": "Launch headline, Oct 2026: \"Staze Beauty and Rhea Chakraborty launch blush inspired by viral look\" (Campaign India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFRyQXFRaV9ZckRKYUdEZzRqaS1HbXVwd0VzR3NMdjRnU1hIN0ZBMlRvOTBQSS1lRVRLYU5RQ1pKQnRMM2tiV2owZ2MxMEtLOHJpY3BEWDM4aVBEZi1QcDBCQXgyNmp6cEpFMF9zVjhMMmU5MjFrSVZVYi1GcGZxb0ZHbS1xbkplcXJzckZaQk9POWlNR2ZsQlJQcXItdEJ2a2tNV3BfbUZRYjVfRVkxV3ZRWDNBVlVHYy05aE9zMVlrWHVDZzZ0ZURtM3Z4enlaTmUwVE1R0gHcAUFVX3lxTE1lUEo4M3BmSEhJcWdWV3BlSDRJM2pSLTJXcTVSTTRpZ1p0WjVXUDByRUg3X1Z0eFhwWE1WdjRHY0luVWxzQUpUZ0xicF9jenlURmlQWmZBU3RxVS1zRmk0Rno3NlkxaXI1M1FSR3A1Mnc1OWE0OWhGZmxfMFhzZkV0M01ESUZjQ2JSelBzM2hBN0VtX1gwdjdNWXd3YXBhRWtNYWYzSlVDN2d6NlgteDdwOUZqQkNIMU9TMlBwR2NOdjFrNFhVMEN2LWNBTWU1TmpGX1N2cHVmUEViRmI?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Feb 2025: \"Sassy Shark Tank India founder makes Aman Gupta blush, convinces Kunal Bahl to bend personal rules: ‘I love what I do yaar’\" (The Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Blush, highlighter and setting."
+  }
+ ],
+ "facts_hash": "0028218f91dd",
+ "id": "setting_highlight",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Staze Beauty, Vestige, Vellino, UNFLTRD, and almost blended™ are the companies most often named in business headlines regarding this category."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In October 2026, Staze Beauty and Rhea Chakraborty launched a blush inspired by a viral look."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Aman Gupta made a blush for Sassy Shark Tank India founder Kunal Bahl in February 2025."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Highlighter' was 23,398 in the last 12 months, which is -2% versus the previous year."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Blush, highlighter and setting in the last 12 months."
+  }
+ ]
+}

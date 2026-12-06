@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-06T15:32:46+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Facial mask': 9,848 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Face masks and packs did 2 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "11 research papers on Indian consumers of Face masks and packs are in the database; 1 were published since 2024. Research output on the topic changed -64% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (6 papers); income, age and demographics (3 papers); convenience and availability (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Spinz (2), Robert Wun (1), Subodh Gupta (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Spinz (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFgtb2FteWRoSkd5dElvTDkxVk1vLWZ2VkN5RFU5d1AzRGYwYlA1ekE1eUo3TUNycTU5U09UNldiTm1SNGFDSzRkSXBNNWJWR0l4THpzZDhPNWJ1TlZDMGRuTUdwZEhrX0dBbVNtaGhYdEl5Ny16TTR6THVTaUJLS2VDb01FVUtfOGJVUzZjaEpIVTlVWjRuTW9ldnI2Umpfc2RtQW91NGJmMGljYTFwcnFLbmRHbmdkMVYzYlo3UnEwM21OcUtTeTVhcUF5Zw?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Spinz launches new TVC for De-Tan Face Pack, names ‘Tan hatega toh glow dikhega’\" (IMPACT Magazine)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Face masks and packs."
+  }
+ ],
+ "facts_hash": "c32db7ccbcd3",
+ "id": "face_mask",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Spinz is the most active company with two business headlines and one new brand launch in December 2025."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "A November 2026 headline reports that Spinz launched a new TVC for De-Tan Face Pack named 'Tan hatega toh glow dikhega'."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies health and safety as the most frequent driver of buying, cited in six papers."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Interest is relatively stable compared to other products, as Face masks and packs performed two points better than a typical product despite a 25% drop in Wikipedia readership."
+  }
+ ]
+}

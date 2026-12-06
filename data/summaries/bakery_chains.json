@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-06T15:15:21+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Pâtisserie': 54,559 in the last 12 months, -18% vs the 12 months before; the median product changed -27%, so Bakery chains and patisseries did 9 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Aditya Birla New Age Hospitality (1), Julien (1), Theobroma (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bakery chains and patisseries."
+  }
+ ],
+ "facts_hash": "f58417ba4f29",
+ "id": "bakery_chains",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Pâtisserie' was 54,559 in the last 12 months, which is -18% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Bakery chains and patisseries did 9 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Aditya Birla New Age Hospitality (1), Julien (1), and Theobroma (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bakery chains and patisseries."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-06T15:12:56+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Evaporative cooler': 117,718 in the last 12 months, -9% vs the 12 months before; the median product changed -27%, so Air coolers did 19 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Symphony (1), Surya Roshni (1), Breezo (1), Chill (1), V-Guard (1), RR Kabel (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air coolers."
+  }
+ ],
+ "facts_hash": "80b88de25950",
+ "id": "air_coolers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Evaporative cooler' was 117,718 in the last 12 months, showing a -9% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Air coolers did 19 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Symphony (1), Surya Roshni (1), Breezo (1), Chill (1), V-Guard (1), and RR Kabel (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air coolers."
+  }
+ ]
+}

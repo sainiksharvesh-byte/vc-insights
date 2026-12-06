@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-06T15:25:58+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Curry paste': 10,590 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Cooking pastes and gravy mixes did 3 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: DS Groups Catch (1), Squeezy Bottle (1), Squeezy Hai (1), Catch (1), Smith & Jones (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Catch (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUDlXQS13NHlGZGVNSHU0SnA2MFNkaEZiQ1F2UVNNODNPdHJrejE2VURnMU13S3dDa2pfRm5xMmZzOEFWWkJYYkJMeTBHVjF5aWs4SnhWUDRWbEpESl9mRnJEdHNubUdIVFhpQjN5RGpaUXRHZ1pqY0lsU1dZaDQxS2NsMzBIZ05yajhyQVFremU2UmltenQ1bXpwTDNucXU4bFBoOWtoSnoyWGhxSE5lbUN0N2xqWUxrWTg2ZzVwVDBTcDkwdml5U05FUUg2SC1Lb1FZamt4WV9GM0tJQjZ0M3ZiNnLSAeoBQVVfeXFMUDFxTjNaa0VxaXd6Y1BRTkowVVQtcU5JazdCS1B2Q2g2ZjFWbEtyVHZ1cElmNldoY1dFZndHVmRFbFpNWDBXY1hfa3gxWTNTQU5tSzUwRHFtc3Azc2lNSEI5bWdCQlQ5R1BRMFFkeURyV2sxUjg0c25MMTcwdnVMeHJhZ2tCMzNXVWEzcWxWMnlFcVc0WWtYVDMwWmNra2UtYllnMzQ3TXR0LV9qR3hlUHc0N2djR2htX3JzTjdaQ3BncHJZQmZUUloyVG5yYUY5TmNtUkJtWF80cHh0N3hseHF5amJoYVVvR1pR?oc=5",
+   "n": 4,
+   "text": "Launch headline, Nov 2026: \"DS Groups Catch Introduces Indias First Ginger Garlic Paste Squeezy Bottle, Unveils New TVC Squeezy Hai, Easy Hai\" (TheWire.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0tOQkZXTU1tNmNka1VCQVdObVZ1T0M4eWVYQUc3aDdvSGVWajZSQmcycUVXX2tBS0NxWmh1eXhPTWQtVUxfWXZtV1ZwM2dPZTFOWGdrY21IdHE0cUlyRW43b0x4TVBGbWtRN2E2X3g5VHhlWWx3SWVsNlJ2NDRRRDRhQ2xLakdYU2tUVm9VcHBtSndPU3N4eTB5R01OWEdq?oc=5",
+   "n": 5,
+   "text": "Launch headline, Oct 2026: \"Catch introduces India’s first Ginger Garlic Paste squeezy bottle\" (Adgully)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Cooking pastes and gravy mixes."
+  }
+ ],
+ "facts_hash": "8f27ae365ed8",
+ "id": "dry_masala_pastes",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Cooking pastes and gravy mixes."
+  },
+  {
+   "facts": [
+    3,
+    4,
+    5
+   ],
+   "text": "The only new brand activity involves Catch, which introduced India's first Ginger Garlic Paste squeezy bottle in Oct 2026 and unveiled a new TVC Squeezy Hai, Easy Hai in Nov 2026."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Curry paste' totaled 10,590 in the last 12 months, a -30% drop compared to the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Cooking pastes and gravy mixes performed 3 points worse than a typical product, with the median product changing -27%."
+  }
+ ]
+}

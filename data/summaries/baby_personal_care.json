@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-06T15:14:04+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Baby oil': 51,141 in the last 12 months, -38% vs the 12 months before; the median product changed -27%, so Baby skin and hair care did 11 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Aveeno Baby (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnc4RTFIbzVmazQ0ekFwV3VlN0FHdTU0b1NkVUN1LWNPVURyWGVSaGRaY0JYQ0E5aFB6Q2c1WnBfXzNKREFXanBuR01XNTJUR1J3Znk1VmwzLXZNNHVQZ2VWcE55UXRieWxaOGR2ajd3T20xN004YTdsUFhsTHZzRi1Lc3RpcV8ydm1ZSjAyVkxPcXN6eXRucGpzUWJaRnl0V3huaC1UVWtkYUQ3LWxJNDFqaFRQUWxlSVBsVmd30gHDAUFVX3lxTE1xMGVZQzRod0V3SlRGcU1weFFHZjBXajY1cFV2djBOLTFnMkMwck9JOTZQQ0h1NzdSc09jNUIzeWh1T2l5MDRZSWJOUkpTbGp1NGNtdkR4d3MycGVGSm9KT0hOZHJnaXltUGFJR2lPN1RhSUxSSTNnQ0I5bXZsbEFkTDZvYndCMVNhU2VUZDlaT2RoblV2YVZnakN5TDBQcnpxalJNaWtWcEhLOS1jR0pvcGs1M2huWFdTUnFjVVlQWTJEMA?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Feb 2013: \"J&J in talks with FDA over baby oil label changes\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Baby skin and hair care."
+  }
+ ],
+ "facts_hash": "6f80da782861",
+ "id": "baby_personal_care",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Baby oil' was 51,141 in the last 12 months, representing a -38% decline versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Baby skin and hair care did 11 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Aveeno Baby was the company named most often in business headlines in the last 12 months."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Baby skin and hair care."
+  }
+ ]
+}

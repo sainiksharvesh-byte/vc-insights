@@ -1,0 +1,78 @@
+{
+ "at": "2026-12-06T15:25:34+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Diaper': 91,667 in the last 12 months, -18% vs the 12 months before; the median product changed -27%, so Baby diapers did 9 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Nobel Hygiene (2), Swara Baby Products (1), Quadria Capital (1), CJP (1), Gucci (1), AGEasy (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Swara Baby Products (Oct 2026), Nobel Hygiene (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGxVNm42SmxIY2pMQkh2a0h4ZjNsWGdOelBEVUJjQzRtYkkwUnJhaW54em5CZ2pnamFZVDJ1X0tiX251WVZXSWhpa1E2QmpsYmFWVV9pVTlwLUY3VVNLc1d3bFp5QV9weEtkQmRuU2VQU2lURjloSmFrcm5SSkJkdGYxZlpKemtyblltdkJTb1JmZ2VpdDFzblY4YlNLTG5ycW1yY2M0blFPV05BTFN3UG11TGrSAboBQVVfeXFMT2VHWnZHUWtaRUl4bThHbVU1RktYSjBYYmpCdnNDem51dHktSktRamtUZlZLNFZjTFBYeDFWMEMwdHNaTzFINzFNU3drU0p3ZzIyX0NEVGJkX05UdVFtcUs0cThvUlI0MC1vUGlWRzl5dzhrNnpiZFV2X2RtN0hNbHVFZHFaYktIVVJBNHBBMkw4RU1TVUF0MlB4amF2b21ERHNJVGgyMWhnMkpsTTYtajZOeGdkcU5DekpB?oc=5",
+   "n": 4,
+   "text": "IPO headline, Nov 2026: \"Diaper maker Nobel Hygiene gets SEBI nod for proposed IPO\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTGxXRVBuSzlBZDdpZEJqZDZsN29LcjRXb2prbEE4c2R3WDNxOGVULUVtNEtVUjN3V2EyM1Uwam1JT1BQdDV4VXVaMWliZHpfQ0ZMbnJlcG45RXZXSFNsMkJ4VXVLT1FfTTlpRmxfSmVYOW1tSnVMMzdDekQ2WmxnajZ2UlFtNjh2RDJyUXVGX2pjVXJIVVJVTHlocEQtRDducDBV?oc=5",
+   "n": 5,
+   "text": "IPO headline, Oct 2026: \"FirstCry-backed Swara Baby Products gets Sebi nod for Rs 1,000 Cr IPO\" (YourStory.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRUhSWnJTUUhzb0k2Z1BWRlVhS0NUODQ3QXp1NXZSZklFYThNOHFNRVIyeUVTaGNXRElVRWpDN1Z0NmtuanhJMS1aWG1uZGFUY280ZWR5MGpWZHFVeDNLNWhQLTFHM0dONE5mVmxGcFhlSEo4ZzZCOTBpX0doVzJ5SUFjSEFfdkVSQXJRcTQxVExVU3lMbVJJTTBFUTZIRWpiaGJrYnM3c283eXV3MVhSdGt6UDNwQUFIUC1OLW82eDhLNmRVUVVlNlJucXdvbFNUQ3c0V0MzSjYtRDZLR3hkLXpSZmVmX09QaWNmMVlXT0bSAfYBQVVfeXFMT2dfMWs3aFJXYzhSN0t5ZFpXUUtuTmtvNk9MUlQtaUYtZHhPaUpFTGVycjNReHYxTzhIVDlpZzVWMm5ldHo0clc5YnBlb2t0RTR4TVZCY0RHcmVQejM5Z3pyN1BId190ekpJNkhDZEVRYzZRUVZFQzVUU0xNbHlLUVFfN1dCMEpzOUY2cWdySFMwNWVHM2FOZFBPWnpzR0t5Z2xIWDZvR0VzTUNOWk9NZXhxUXZUVWNwaDloSzVfTTkzMTRsU3RSNzNibXE4U3dUdmVHWmpVbEJqaURPT1ZxMHZHc3pGR0g4LU9fdlFOMTVmM0hNOUNn?oc=5",
+   "n": 6,
+   "text": "IPO headline, Aug 2026: \"Quadria Capital-backed diapers maker Nobel Hygiene files IPO papers for Rs 150 crore fresh capital\" (Moneycontrol.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Baby diapers."
+  }
+ ],
+ "facts_hash": "4086e02586ca",
+ "id": "diapers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2
+   ],
+   "text": "Nobel Hygiene and Swara Baby Products are the companies most often named in business headlines regarding baby diapers."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "New brand activity includes Swara Baby Products launching in Oct 2026 and Nobel Hygiene launching in Aug 2026."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "IPO headlines from Nov 2026 mention a Diaper maker Nobel Hygiene getting SEBI nod, while an Oct 2026 headline notes FirstCry-backed Swara Baby Products gets Sebi nod for Rs 1,000 Cr IPO."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "An Aug 2026 headline states Quadria Capital-backed diapers maker Nobel Hygiene files IPO papers for Rs 150 crore fresh capital."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Baby diapers."
+  }
+ ]
+}

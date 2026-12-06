@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-06T15:18:12+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Chewing gum': 168,905 in the last 12 months, -21% vs the 12 months before; the median product changed -27%, so Chewing gum did 6 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Chupa Chups (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSjdEd0lLYTZGbUNISHJMRXR5MHRNTHdtbFJsaVJ2NjJOdmdqY3VISzNhRVZCd0MtekRtaVV4QVZSdTZidkJPMW5EWXFLSWxHbDIwZ1Q1ZHlReVA1RF94cTJHLTZGaXNsek9OcEI3M2Q1dkh5MmxxSjBxVVZReDcxZlQwN29SSHdST1Z6MUJrTl83SEZ3aEdfTThfUVFQeHdGNTJlZXhSZjh5WWtiT0tNckg1cWFuUHVhQ0dfWjJmWXpNMDDSAcMBQVVfeXFMT0o3RHdJS2E2Rm1DSEhyTEV0eTB0TUx3bWxSbGlSdjYyTnZnamN1SEszYUVWQndDLXpEbWlVeEFWUnU2YnZCTzFuRFlxS0lsR2wyMGdUNWR5UXlQNURfeHEyRy02RmlzbHpPTnBCNzNkNXZIeTJscUowcVVWUXg3MWZUMDdvUkh3Uk9WejFCa05fN0hGd2hHX004X1FRUHh3RjUyZWV4UmY4eVlrYk9LTXJINXFhblB1YUNHX1oyZll6TTAw?oc=5",
+   "n": 3,
+   "text": "Launch headline, Nov 2026: \"Chupa Chups enters bubble gum market with Rs 10 stick format\" (BMI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPX1pyVGdpVkhTX1Q0U0xtdWpvdHlUVUdDRWRza3RXZUpHUmFWR3ZNVWktdjBabGxtcXBXaWtuYzc2c3l4OWd3RU8xOWMtblg5T2NTVDlDMlVUamdKNUJHbEtkTmdYZHhQWU03SkgwRDVoQ1ZsdXBDTkxtdXl0Ml9jVDRwSlhuSmtGODFtcDQyekt1Y25obVdFNnp5QlZfQmVPSWY4WUNmQkNYWVViY0ZjeUVBTmZwQkd1LUpHV01fMnZ6b25GekNZX0tTWWF4WXdxVldRZ0o1RFhPUTQxanM4QnJWMzh0M2VnTFI0WHlxaWl5aEYxX2d0cDFwVlJ0OXVZUVE3VHdxSldGMWloQkw5NUcwRGZBVlR5UEhpX2tzNWQxSDZlVVNDVUYtSkJKaTdpWFV4Mjh1MFN1QjNoWTZ5LWVRZ3BpRzlScnNiTnlSVHp0OEh4UWdLSUhQZjNqalJXZkNCSVRPSHpGZEVR0gHyAkFVX3lxTE12OEhsZGdIWFpLNGZiSUhycXA5ZDVWaVB4ZUphbFRPZ3NDWGFWRnc1YS1rZm5OWi13NzNJdVpxQnFhbWxsUmczUTl1N0t0dWhnVE9JemFVVGhCN2RKcHVSTENBTEpNLWFKZmdSZVhjR0JqS0NDTEZTRTVnMm1sVGJ0SDctVUtaV3FaRjJzaE9jTFJTRzNlbDEteG5ITmNkMWdfVWIxOGEzc013Zkk5T0dCdzVrMnpGdjJhMDBwdDcwa1dTY20wbi1PS2c4aGJXVEpHaEdaZVhvZDBKb2hBV0s4M2NyTElLYVg1QXp6VmExQVdlcDhYMlg4RmRvbFJnOXhfNkdTZ0FSblEwdjNGLTRaLTZLbVJ0Nm1kV0FMc1dFbW1CTmJyclM4eTM5eDB4X2Y3T0xnZVhTb3VhOEozSEktbVJURUF1ZzNiaGp5QU5Yd0o4QzNfbGpsUDZuLWhXUEp1Yl9meWVCSGN1MEtabmtNSWc?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Jul 2026: \"Singapore banned chewing gum in 1992 after discarded gum repeatedly jammed train doors, and officials say\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Chewing gum."
+  }
+ ],
+ "facts_hash": "2ef027b8b4d9",
+ "id": "chewing_gum",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Chupa Chups is the only company named in business headlines regarding chewing gum in India over the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A launch headline from November 2026 reports that Chupa Chups enters the bubble gum market with a Rs 10 stick format."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for chewing gum in the last 12 months."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A regulation headline from July 2026 notes that Singapore banned chewing gum in 1992 after discarded gum repeatedly jammed train doors, and officials say."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-06T15:20:23+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Coconut water': 109,535 in the last 12 months, -41% vs the 12 months before; the median product changed -27%, so Coconut water did 14 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Kothari Industrial (1), ITC (1), B Natural (1), Coconut Cola (1), Safal (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVnpIYVM1cjk4cWJ2WXVwN1FaRUZqT3l6cVB5VlBUcU0zdXZNeXJodlUxa0Y2eGhYc2FsRWxGb0VtNnUyOFZTb195cEp5SUNWcTExbF95TE9DSnN3WktJSWlsWWRrS3NGMS1ETzhYTXRxQWNtODZOOTFDVmN4VXF0SDJuaVhqazZmUmpxUm1hT3dlV016RlpJbzY3STZEd0YzbnJ0UTFCQzB6blA20gGyAUFVX3lxTFB5bG1lTjZJRlc0RFFJSnFBckNkbUVsTEFaQzFZT2ZWaVJlNWFGZzVBcUpwZERabW05S3FzWTJzbk0xU3hLejBiYmstYjI4ejRBMnRUN2JRU3Vwc21BMG9jcm9iSEFUY2FUZGltaFJ3RDNkcG9hX2VWLU4tSldGLTd3a21CeUkwNS0xMWpSb0RQWjcyWWFzekJvdE1IVUZ5a0VhS1lOUWk5bW5BVkFHcUtkRkE?oc=5",
+   "n": 3,
+   "text": "Launch headline, Sep 2026: \"Kothari Industrial Enters FMCG with CHUSIP Coconut Water\" (Rediff Money)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNlNZQmFOYndwQ3B6cDVQSlhIMVh5c05tUms2WGpxWm5sRmZ6V0VPYlZ0Yk9vRkJtVmtjTHRoRmttaUJkaF9vcTVJVVZZaTk0M1dyWUFmanRFUUozYzVuaEEtMUoydTY3cy1Dd29TZEYzNTdrcmtCdjRIZlY2SV9HbHFQc0ZCa00zNFNLSk1kMTFQeGF3N0Jsb2tpLVM4eUpDM3NVLTRYTWppQjdod1JtZ0llejZrQTZJNmJKaWJ2QXZQZnloSGZac0d5R1VkU0ZUbU5hd0xabkNiU3JXVllXa3NpWWpqQdIB6wFBVV95cUxQRzA5RUhuWU45MG1YRG5LMUVadXNfcy01ZXVxTXlpbjVIajNRT09wamNaTzc3TEN2ZjFOU1BaZ293b1hSdklHdGREeDBrMjNUY0JyaERXbWltdWVNdTVpT1NpRjN5ankwNjNsQmtkaXZVUmtZSEVxcjFBNWhSeWJkVXBHWFNSUmwtOWR6c3RnVE5qV1o2NHpVaGZpb3VzTW1EcXpOZW1WYU5NZTQwTzctYUxaSUJTMkdITkdESDhYTzl2X2FHSk5UbE1RdUduVVV0SmpObTEzYklJQmk4bHBCdHFUWGJPQjlJVFBJ?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Aug 2026: \"Honey, ghee, coconut water and more: FSSAI cracks down on Dabur's '100% pure' claims; Is your product on list\" (India.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZDVra0FzVDNFU1JLUk5rMW5wUVFTUm9nTEpCa2RYcU5HTkRTSEFIWF9mUHZoSE1pVFZsVFNPZWsyVlg3SlU4RjJxTzAwYUhJWmdGS2RLbl84dmNjbDZ1ZnBVVERFNUx4bFRLeTJJbHlGSU4xVWZlUXB2aFZsazMwdmtkOHdJajdVd3NSN0kyS3JidXhHaHlFWFM5bjVKTHJDRUctbzZkRTNTQkJSRUFuREN0M3Nocllub0ZyRzhmdVFVZ1JtWmVMSkVaYkVSd015ZjFHNmZESXpNLTQ?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Aug 2026: \"FSSAI Directs Dabur to Halt Sale of Honey, Ghee, Coconut Water and Other Products Carrying Misleading '100%' Claims\" (StudyCafe)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Coconut water."
+  }
+ ],
+ "facts_hash": "8de64569546d",
+ "id": "coconut_water",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3
+   ],
+   "text": "Kothari Industrial entered the FMCG sector with CHUSIP Coconut Water in September 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "FSSAI directed Dabur to halt sales of coconut water products carrying misleading '100%' claims in August 2026."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Headlines also noted that FSSAI cracked down on Dabur's '100% pure' claims for honey, ghee, and coconut water in August 2026."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Coconut water."
+  }
+ ]
+}

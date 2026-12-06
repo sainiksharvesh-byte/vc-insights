@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-06T15:34:01+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Gummy candy': 68,383 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Gummies and new-format supplements did 2 points better than a typical product."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeEotVjYxNVE3dlFtM3dkVlRaWmhpQVIzZDdFZHFueHlRUEg0b1ZxS1pyUGFVLTJkTGxaYzJRb19uUkFya3hydmVwQ2FvNFVvdFNhMkdRX1l2eEVLZ3lNWE50SUlRbURIaVhTSVhLbHJHeDY3ckJTOE85aDR4ZXdTZXphMkFET1dpWkwwZXlUaElIMGltOHRoakcxQWE2eWk2SG9teVBHQ29KVTRNRG1jVzJEaXU0TzRWOExjbUhEWHdqYWR5UU1rUEE3NVNUX0F0SXU0NlRlYkNOUlc5MHVadWw0WTMzZ9IB6wFBVV95cUxNSk1GYmVtWkpXVi1UT080RVNRdXFxWkU5bUZNNzZ1alUxbmtiUERnSVQyYW5FMlJmMW5UQVI1X1FWQUpKNXFSUWdTd1JXSGhUTjB3NHItZzlnbEdYbUJycU5iamJJUEtJNThMUjRVMWRFRnd2cF9rSkM2Z2xGUDAybUlWQTQ5TEhISTFnTXpMdVBSS2gwWjZRV094Mk1WVU1lQ0p4UlA4LTRsTFNmR1hMcDZVXzFRa1FxTUdnVzkxR1EyeGlRZ1pMY0loVkNsOXpqbkotc3FYN2hxaldOcGphZGdwdlZIRWxiYlg4?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Jul 2024: \"Doping-Sprinter Asinga sues Gatorade over 'recovery gummies' after ban\" (ET BrandEquity)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gummies and new-format supplements."
+  }
+ ],
+ "facts_hash": "d98397d86fd0",
+ "id": "gummies",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Gummy candy' was 68,383 in the last 12 months, which is -25% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Gummies and new-format supplements did 2 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "A regulation headline from Jul 2024 states: 'Doping-Sprinter Asinga sues Gatorade over 'recovery gummies' after ban'."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gummies and new-format supplements."
+  }
+ ]
+}

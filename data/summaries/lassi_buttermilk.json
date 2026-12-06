@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-06T15:38:44+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Lassi': 100,461 in the last 12 months, -40% vs the 12 months before; the median product changed -27%, so Lassi and buttermilk did 12 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Mille (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQekxQZHpJempZamVOMlVGR1lJS3ppWlRVaUhnU3hzdlpJX2xRcVVZUkFLU3lYSUpFTWxUV0VKMlVGOVNXUEhESmNtUTFidnJhaWZiR2llZTFBNVVGYldHdmR4T1JKdXJvemxxQmQxOWF1V3l0N3NWRW1IWHBKbVBfbl9pbE5kZTFRWmM3c1JWdkNDenF2ODctbWZHc0ppNEwwY201UWQtZkJpUDVsSVczVHp1aUZuWFAwYURMd0xENEhsNG41MHZrcFIwVG9BWC1XR3VycmxR0gHbAUFVX3lxTE40eGd5N29ROWJxMC1pSlVSMmRrdTl5dDFscGptYWVzUlFpcldobVpIRWQzMlljNkQxejByOGZFV0RRbWtOYkFBbGZDSmtENXRqUU12Wkl2QmJyNmNPZmtNQmRjUnJOVzVwbDlqSV9McXdLUUNMdTNzRUVXSFFkeklVYXR5QURHdUF4LUJwLUtHTi0ybF9zdklSbVhaZ0YwanlLZHNxOEF6eENoMmpheUNyOEJ4ZnJMMGYyZlFfQjg0YkNPWTJOU2ZqbS1aYS1oN1ZOV2ZZekhRN3Bubw?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Mar 2026: \"Holi 2026: Why Thandai, Lassi And Milk-Based Drinks Still Rule India’s Festive Celebrations\" (News18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMXlCVk9XRWJBbkdNRUpwS2RWb3FWNjc0ZWhOcDhHbUFsVDRJbkl0QmUweEUwd25JMWY1anVaR3VZWnZYZFIwWG16aVhLYms0bVk5cmVaR3ZEamFMN051dmFCNlpKYW9RNm1kM0NORnAxcnVpalBqakFLUUVabjl6QXd2QmZSNEpyT0k0eFZWOXZnUDR6aGlmeUF2dWk1WmpPRGRwTmZBQnl4aVlyNDVCV2lDSWI2R0Y0TTBzT0twRUM1LW1JcFHSAcsBQVVfeXFMT3VVSnVfVDZlUV9lS0NrR1MxazRzTGpmNWdydDlmQ09uZzI1R1FkQlVaTTFWQkRXeVE0dU1aVjdZQVR4LXJGX1NrblBtb0QxM21jLTQtUHZZWk5sTUZrOEpxT3JsX1Jfb3VlcUJEY1JDbzRNc0pXMWxIUE9menBCWi1PUm14eGJPZEkwYnhDR2RpcE92ZG95SHozdm9oR2w2MU9pbUp5VkpIRXVXVEhFYkRQYWdSZnFTc2ZwRUdEVnhldmY2TWxvbkVHVFk?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Jul 2022: \"Amul curd, lassi to cost more from Tuesday due to 5% GST\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Lassi and buttermilk."
+  }
+ ],
+ "facts_hash": "642e58f73070",
+ "id": "lassi_buttermilk",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Lassi and buttermilk."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Lassi' were 100,461 in the last 12 months, -40% vs the 12 months before; the median product changed -27%, so Lassi and buttermilk did 12 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months: Mille (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Regulation headline, Mar 2026: \"Holi 2026: Why Thandai, Lassi And Milk-Based Drinks Still Rule India's Festive Celebrations\" (News18)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Regulation headline, Jul 2022: \"Amul curd, lassi to cost more from Tuesday due to 5% GST\" (The Times of India)."
+  }
+ ]
+}

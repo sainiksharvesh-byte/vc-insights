@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-06T15:35:47+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Tonic water': 228,974 in the last 12 months, -36% vs the 12 months before; the median product changed -27%, so Tonic water and mixers did 9 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Ochre Spirits (2)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcFExNGc4UklKMWprMkZTSjJEdGNRMS1NeDZqaUlNVFZralllWWt1ZktYYjA2ZGZXajVRRzNvbmYyYnJGTzdSOEo2RDVhLXlJQV9zbEswbG1FdXRSOUxvVzRaVGNkc1hINTAydTRtNU5TTVBlVW5LSHM2MFgxVFdsbV8zbWpNTm5XU0dVaGxsTldUNDEwcno1WUpqSUFBRnpHUzBaSEdibWh2VzZZNDB6RGh1ZGhqcjBTT1d2SHBBU1Q0UWVIZk1n?oc=5",
+   "n": 3,
+   "text": "Launch headline, Sep 2026: \"Ochre Spirits forays into D2C business with cocktail mixers, taps India’s high-growth USD 621M market\" (Asia Food Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRFJGMmVJLW8xWFB0NG1Ocy1vWE9TR3JzWFZrRHJ6OXRELXpIa2hqVlI3MVZ2NTRueWV2LWQ1bEFfeEFMSGlvU2w1R0JHcG1IR0hzbFI3Q1BIMkFkT0JMQVJsWWtEc3A0U2hBT0ljaHRQY0dpSmREOTlXOHExTzZyNE5JdTFaYmhLSTRoR1BhQmJaa3J2RUxVakJYZVlGemZkZUhNYzZiWFBEWl9NZ2VYZjcxMGpFdEJZQ29EcktnUC1tY2RuNWRYbG91UkNyckw2YzdLR25icmhvSWl4UEo4Zmd4UkFlNDNEbmV1SWxhUjdXbFI1a1JsU2VMTGZFdEnSAYQCQVVfeXFMUGlSalBkVEtLT0FSUUFHRFhTQlZiRGNFcHJBQk9fdUdnV3RlVl9iNWNNeTBjQjFSMS0yQWRVQW5NV0RuRXJkQ3hJd0lLVGhmM1VnSVNWcUhEZTItU29TV1hidURlYmtTQm4wSGxRUkVRb2tMTWktcEJ6bm44M08yRHdFeWdyZWVmczM2cFFjbUt4bzVQa3hXdzVNZHhSRmxnNkxLNzcxTnliRVlhRUtjbVFpZGM1LVhsaWJ3d0Mzb1drNklTOE9xQmFFTk5YSFlhQmhCejNfem5UeFdQRjg3bjZ3UEdnZXNuZ096NUZJbmdaZUlFNFRjc0QxQ2gzb0J5c0tVRmw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Sep 2026: \"Ochre Spirits enters cocktail mixer market with D2C launch, targets 300 towns by FY28\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVzNRS1B0N3BfNlM2WnZZYURvek5xLTFaMy13U3dnWTVvVnAwYl9SUWZ3eHl0MGxxTF94YmJBZjVqVEZZUERvUzI0dFBtcG05ZXpoQWhjbFhIM1BKOEh4OVlkOHp4aXB1Um8wSDRGTGJldS11ZmpodFA5UVcxVVZWZ3V4VVJnVmVBX05hVVJ4cjludFZXak9ONVhvYU5hSGtNcGFzTjNrcDlYOVhUNjU0UUFsejgyU0EybFZNZEVOMFV1bjFaWFFYTtIByAFBVV95cUxNVzNRS1B0N3BfNlM2WnZZYURvek5xLTFaMy13U3dnWTVvVnAwYl9SUWZ3eHl0MGxxTF94YmJBZjVqVEZZUERvUzI0dFBtcG05ZXpoQWhjbFhIM1BKOEh4OVlkOHp4aXB1Um8wSDRGTGJldS11ZmpodFA5UVcxVVZWZ3V4VVJnVmVBX05hVVJ4cjludFZXak9ONVhvYU5hSGtNcGFzTjNrcDlYOVhUNjU0UUFsejgyU0EybFZNZEVOMFV1bjFaWFFYTg?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Feb 2022: \"Lowest calorie tonic water brand in India with max fizz, crafted to be had with any fine spirit or by itself!\" (HospiBuz)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tonic water and mixers."
+  }
+ ],
+ "facts_hash": "2d00931254b7",
+ "id": "mixers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Ochre Spirits is the only company named in business headlines regarding tonic water and mixers in the last 12 months."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "In September 2026, Ochre Spirits launched D2C cocktail mixers targeting India's USD 621M market and plans to reach 300 towns by FY28."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A February 2022 headline described a lowest calorie tonic water brand crafted for fine spirits or consumption by itself."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for tonic water and mixers in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Wikipedia readership for tonic water fell -36% in the last 12 months, which is 9 points worse than a typical product that changed -27%."
+  }
+ ]
+}

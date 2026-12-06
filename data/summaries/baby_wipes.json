@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-06T15:13:54+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Wet wipe': 27,336 in the last 12 months, -20% vs the 12 months before; the median product changed -27%, so Baby wipes did 7 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Piramal Pharma Limited (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92Q1dQajRDYTdrZElaX1FEaE1zOEl0ZWNFOThMNjZtSTNRcGMyZm91NkJWUVVqQUlycTZIREhPbTM3ejBzaEh0X2lmdndwNWR6Qi1WOThISm9DNnFVOTlUWnJlOE9GRjI5aXRmekVZSkZQMFZJbXNB?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Dec 2021: \"Karnataka AAR Rules 18% GST Rate Applicable on Baby Wipes (Read Order)\" (SAG Infotech Official Tax Blog)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeEFTTGtSMEZGQ21XZlNLRTE2ZXdkQ0hRTENaTGI5Z0JCWllMWnEzTGpUSUpTaTRJa1ByQU5wNGNiSGFQR3ZzYmE5eXFLRVVaZzN2YkxhUzY4X0dYMTROVGF0dENfTkQyQm9wQ2Z6aWZWVUlDdV9MM2FkblBoenpxeHZRMjVueDB1eFNrQkFHdXpieEVUMUtpTmtKZ3JLSTZoSmh3NGRnSURFY0Y2eWRjdjZWWEJIU3NINjlReHNXRmNmQ21kVm04YVBEb3BZSDQ4TGMzONIB2gFBVV95cUxPZG85aTExVGlzVVBLbTRFQk9VSEhGMFROM2lfeW00U2FYc1U0YTlFUXNHVkxRbFlFeGhSMXBzQmdwUDdhWWJScGRjTzYxbTRiWGwzQzQwMWtoMWxYN1FaWTA3WDZFb3ZZU1FLd1VabFg4cmxxQ0hGS2xfdjBEaGJBYV93VEY0TzFqQ0YwTDdRMlM2WnZrcDNBVGw3Nk1jSF91TkNIeG8xNTgzbFhOQlg3d3RpQVJXQUJDV1V0RkVOYTJabGxEcE1OT3Jya01GWXpsY1N3Zko5NjZRUQ?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Aug 2018: \"Companies need to pay higher 18% GST on wet baby wipes\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Baby wipes."
+  }
+ ],
+ "facts_hash": "a5c4a85a1d70",
+ "id": "baby_wipes",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Baby wipes."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Piramal Pharma Limited is the only company named most often in business headlines regarding this category in the last 12 months."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "Regulation headlines from Dec 2021 and Aug 2018 note that an 18% GST rate applies to baby wipes."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Wet wipe' was 27,336 in the last 12 months, which is -20% vs the 12 months before."
+  }
+ ]
+}

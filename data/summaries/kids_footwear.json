@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-06T15:38:16+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: State of Joy (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaXU0UGRSR2tmazE3RG1HZGYwVXA5X3FXbmpYV3o5clRMdmpOdlJEUmpiZ3RUT3VuWGdFZm1PdFZrZGZCNzJWVnZKZWRJYXFJUTR1QXEtNDdtcTc0WmFwcU5GRnY2NU9HdFJTV2hkS1llWmpLejdCeE4xMzRIZGUtdVhjWXhJeXpwQTd3cV9ONTc2LW9VX3hRdnc3bFBRYm5sMU5WWDFXR2NaR1B6bXV6S2pHcC1pNzNwQk1DcTZXcVRXVGZwdjBGNV8zTVFJZkRjUFhDcW5LcTc?oc=5",
+   "n": 2,
+   "text": "Launch headline, Oct 2026: \"State of Joy Launches Anatom Footwear Collection and Enters School Shoes Segment\" (Indian Retailer)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kids' footwear."
+  }
+ ],
+ "facts_hash": "b895934289b3",
+ "id": "kids_footwear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "State of Joy is the company most often named in business headlines regarding kids' footwear."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "In October 2026, State of Joy launched its Anatom Footwear Collection and entered the school shoes segment."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for kids' footwear in the last 12 months."
+  }
+ ]
+}

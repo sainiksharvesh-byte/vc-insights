@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-06T15:37:06+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Low-carbohydrate diet': 47,388 in the last 12 months, -44% vs the 12 months before; the median product changed -27%, so Keto and low-carb food did 16 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Urbanova KE9 (1), Taaza International Limited (1), Taza (1), Tron Energy (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSzBaOGV3Vnp5bjJPMEhGT2JjUUNrcEN2X0tjUWVFanJxU2ZvUWN0a0JfSVlKelF6SUNJVWFwTDFwdDJWdV9VSWhsNTFWM1ZGdGpGWVdKQVMwX2MtenpjcGRVNUJqdzFGZzFJWUw1aUU3MzN2R210LVptSXhRYl93cXdLZU9ZLXNYQWp5RXczX2tYSW10WDFOdGdvSS1tTkZwVDVNazZMczIzVTJIQktvSnRpcGZ3cWRPdFdXUEdqMGRjN1VEdGJuUVFjNXF6elN4TVlrRWhaTnlkUQ?oc=5",
+   "n": 3,
+   "text": "M&A headline, May 2026: \"Keto Motors Makes BSE Debut Following Reverse Merger with Taaza International Limited\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYVdVdW50dk5kVTZPSm9hS21aZWJFRUVYT0VyNk4xSmdrcEdvTEhvZEdVd0ZJNVhpWjBFQlpaX09oSjl4MTJSSE15QVZqcDNfcXZHTlNhRmN0aWdPUjViQXVxQ0JkUGNBaDNhcW5tdElGUElMR0ljVEFMaWlSdDBBUkRMMmdMcXhmLXY2NWhSZFdSa1o0UUtBVUw0RGk3SWJ3NmRsaUpFOENiRnJXU1Q0OUk0dmVwendBTFJya0xZamNhNzd5SllaNmp5MEN5ZWdSTjU5cjZhbUgzUdIB4AFBVV95cUxPbF9wcnN1WDFGMGlKbnhYZmZ0Ullsc3JNVk4xN1kwQVRTNUxuREVCcVBOS3Zxc0x2MWQ4Nl9wWUVuUmxST1ZoVG11TnlPNll6bHZhaWNKLWpGT0JJNm5YOXBjN2xMZ2VpNkhOYk1yY25kbXljdEl3N3FaUHEwN21vbXZ0U1J0YndSN3hEZVNiLU9kNDdBQVRwU0QwTEZncS1PS3pacTBtN05pdFRFNzRab3lIbF8wb2tEWHo0SDR0R0d3a2VYU3hYMGJDQ0dZcmc3SU15MUNrLXhsdWNib0l2dA?oc=5",
+   "n": 4,
+   "text": "M&A headline, Mar 2026: \"Keto Motors to list via Taza reverse merger, Tron Energy invests to drive electric bus expansion\" (BusinessLine)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Keto and low-carb food."
+  }
+ ],
+ "facts_hash": "143a2fd47bfd",
+ "id": "keto_food",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months, the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Keto and low-carb food."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Urbanova KE9 (1), Taaza International Limited (1), Taza (1), and Tron Energy (1)."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "M&A headlines from May 2026 mention 'Keto Motors Makes BSE Debut Following Reverse Merger with Taaza International Limited' and Mar 2026 mentions 'Keto Motors to list via Taza reverse merger, Tron Energy invests to drive electric bus expansion'."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Low-carbohydrate diet' were 47,388 in the last 12 months, which is -44% vs the 12 months before."
+  }
+ ]
+}

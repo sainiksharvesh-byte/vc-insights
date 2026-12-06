@@ -1,0 +1,78 @@
+{
+ "at": "2026-12-06T15:23:57+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Creatine': 500,149 in the last 12 months, -35% vs the 12 months before; the median product changed -27%, so Creatine and sports nutrition did 8 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Creatine and sports nutrition are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: SuperYou (2), The Func. Lab (1), Clear Supps (1), Beast Life (1), MyBodyBox (1), India's First Advanced Protein Bars (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Clear Supps (Sep 2026), Beast Life (Apr 2026), MyBodyBox (Apr 2026), SuperYou India (Mar 2026), SuperYou (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTGZpWDh2cF96S09pblNQSDFKMWtVTUcyU2lOLUczVTVkOW1aelRvdEZrRTFZQ0x0VVRHNmpmOTRJRmRmOVVYUDdDMV9MZzZXWXBhMGp6Y25wdXh3b1ZjUk04OXpuOUlsQTJ0VzZXMGJORlh0SVpDR3dTUVNMX0JBUm9ONkR0V0pyUFNSck9za0lUUWlXc01VclUyTWJMRUE2eS0tc21faXhTc3dVQWUtV19GaDFxM0FlbEREY3JPckIyQmVTZmVjRUREZ1E?oc=5",
+   "n": 5,
+   "text": "Launch headline, Oct 2026: \"The Func. Lab Enters Creatine Market With Hydration and Protein-Based Products\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWUdpUktmT2tIZ1dIeWJDZWp1Y0Z2NERYWmlxZG91OUhheGQtcFRSUUpCRUwzOWJKNmdXLUZzYl8wRlM3aF9RVGVYVUFJMXFHbldBbmdfeVR0cl9MaDZjQ243YjlwakhxSEUtWk8wUi0xVkhSSG9ZWVlNR0pCTTJSWFlrNWpNZzV1ZXY4Z1lLQTE4NDczQWpsSFlucUpNeUdRVjIyVGJHQlZvUkExSExJaU5BTGRacDd3c295bmhhLVppUFY2amlBZ29yUEQ0LTd6cXE2NQ?oc=5",
+   "n": 6,
+   "text": "Launch headline, Sep 2026: \"The Making of Scarface: How Clear Supps' Debut Pre-Workout Sold Out 10,000 Units in a Week\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORXNqMGtoQ2NhZ194UEcwUWdiUHdNc1ozUW41bGRXdDZXSWwzb1lKaWh4QXpIX0N3RGIzUDFpODVQREtyeE1Nd2xMS1lkZ1I3SHpUUGpiN25hV19ySjRBRnJ2RWtYaEFrWXFLME92bUJIUTV1ajNFc1ZHQU50Z0FsOFdYeVVSMl83cEJUTG5pSTZvZWd6cHI0S0xTNUZ0MUhFNTRLRTM2QnNvbG9lODF0TjFFa1p6d3locVU4ajZ1OXJ3SXRlbFFoSTV5N3ZMbWVkeE9XOVNsRXI1TkljS25HTUlrWG5BU0U?oc=5",
+   "n": 7,
+   "text": "Regulation headline, May 2026: \"Across the Nutraverse: India’s ashwagandha leaf ban, prebiotics in Canada, sports nutrition opportunity\" (NutraIngredients.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 5 new brands named for Creatine and sports nutrition."
+  }
+ ],
+ "facts_hash": "087150b7904b",
+ "id": "creatine",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    3,
+    4,
+    8
+   ],
+   "text": "In the last 12 months, five new brands named for Creatine and sports nutrition are SuperYou India, SuperYou, The Func. Lab, Clear Supps, Beast Life, MyBodyBox, and India's First Advanced Protein Bars."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Recent launch headlines include The Func. Lab entering the market with hydration and protein-based products in Oct 2026 and Clear Supps' debut pre-workout selling out 10,000 units in a week in Sep 2026."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research activity is minimal with only 1 research papers on Indian consumers of Creatine and sports nutrition in the database, where 1 were published since 2024."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Interest appears to be falling as readership for the English Wikipedia article 'Creatine' dropped -35% vs the 12 months before, performing 8 points worse than a typical product."
+  }
+ ]
+}

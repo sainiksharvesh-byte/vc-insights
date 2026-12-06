@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-06T15:52:29+00:00",
+ "dropped": 1,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Nightwear': 27,495 in the last 12 months, -12% vs the 12 months before; the median product changed -27%, so Sleepwear and loungewear did 16 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Etihad (1), McLaren (1), Air India (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RYW1qQkphVWZvNkJDQVVoWGlZMnRxbFRGYnVDa1poZFdsSzR1U1g5R2UyTTRURVpjSFQ1MzlqRF96LURtSkQyYkxFOC1CZ2RiYWhrUnlVQUlSXzF4cXU3SUx4bmxYSjBMcHkxUTZ4VC0yRHlpTUhtXw?oc=5",
+   "n": 3,
+   "text": "Launch headline, Nov 2026: \"Etihad’s McLaren Dreamliner Debuts Limited-Edition Loungewear\" (https://safariindia.com/)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYzktM0VjNTZYV1VabE1QeHJYRFczOHhhYVllOFZaMzJMQzlLQmEwZjlTaDlVQlhnSGdnYWRwRURwcDRsYTVXTi1DU3lwVUNuQktkRmpHWUUwTXdHa2ZtZjB0Sm1FSm1KMktHb3ZFM0JpNHgwMXVQYVVScm16aGhHdnM0aERxZw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Oct 2026: \"Air India Unveils New Guest Amenity Kits and Loungewear Inspired by Indian Heritage\" (Hotelier Buzz)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGs1dFdzZExrdHJ0VVQ5Yk82QS1UbWQ3SzJnVEdDY285NXZIMktPdHloUHhYel9Kd3ZFSXljQU8zZC1aSFk4QXJoT2tFUnRBUWpsTG9MWDZsMkNjVVNsSktTekNpS2VuV1REeERnZG1HYUxtaUhidWFIeklBcEtvZGJadzBmanctbTZYZ2M1OW1zQkxnMk1mczdn?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Sep 2024: \"These 12 homegrown labels are changing the sleepwear game\" (Vogue India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUndQRmxicWFRbHFVa2ZieXUyLTBDWHdWemdkTUdGM3ZtY3VydFUyM1l0UDBiRXZNRHhCeXVPWkFMeEpBSUpmSV9HbkZQb0l3VWVOOXNiVTlGdDJBcDZ3R0c5TmNqSVAwb0RBWUJTSWprMlV4QWJCSjM5cm1BNFNneFFJVzNlUTVPNC1CSk9FZ1dwV3dBWU1seGJJWEh0Z18wVU1zRnZRVG9tV1RiMjR1MzQtU1V4VW9EZnhoZmRiTVEwQ0Zlc2NvY2dEaVVtTE5XSXBMNERhZkp2Rjg4aFllUk5B0gHnAUFVX3lxTE02Rl8tRENjREZ2VGFpUlJRdGRXMEhtMHBUWEltcXRwT0FIOE9tX0w1VFNPcTVLdmV3RVhROTdQUlZMWnpqVmxrWGlaWlQxbGdtSTRGYnljUGc1WjQ2YzVGd2FRTVduZzdtcmhoRnptNy1ZQkRDOEFVTk9fa3FmdlZMd1FwREpWN3VMVWxSSTNmSmdhdkR5WE1BWjhVcDJEY3cxc0Z3eGhxU3FRUmRaVHYzekh2SGZjU3A2ZHhHbXpNZjYtOXY5S3JFdHRqYllhVy1aNndoeGJjdERxcjh2RG5tc3UzRnhzcw?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Mar 2023: \"Label Kuhoo by Priya Bansal champions nightwear and aims at further expansion\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sleepwear and loungewear."
+  }
+ ],
+ "facts_hash": "3b8aef24bf70",
+ "id": "sleepwear",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Sleepwear and loungewear performed 16 points better than a typical product while readership of related articles declined by 12%."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Etihad, McLaren, and Air India are the companies most often named in business headlines regarding this category."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Regulatory headlines mention Vogue India noting 12 homegrown labels changing the sleepwear game in Sep 2024 and Kuhoo by Priya Bansal championing nightwear in Mar 2023."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sleepwear and loungewear in the last 12 months."
+  }
+ ]
+}

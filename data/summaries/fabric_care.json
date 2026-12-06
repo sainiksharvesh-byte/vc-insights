@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-06T15:30:44+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Fabric softener': 25,593 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Fabric conditioners and stain removers did 6 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: BECO (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0hBY05yUFdpUE8xUjVPaUVTVzJLTC1YaDJmVEpYSmVkSHZ6cUM5eFRlbFoyS01aYnhtNi04LXdTMUVHWHhhQS1qY3dtLWRiSzBqejZhWThYV2gydzJCQkZMWnhmUFpXQTBDV3UzeXhVdmtzSnJrMnNuREtUNnVvT0JENUpHSENUS1hjOXRlN0xfYlJZY0FsV01OZHlIdDdQd3F3YklPTWxjVng1QWh6RVJqVTM2U0F0cVZHQzhZRXBjNVRF?oc=5",
+   "n": 3,
+   "text": "Launch headline, Oct 2026: \"BECO Launches Fabric Conditioner, Expanding its Natural Ingredient Fabric Care Portfolio\" (Passionate In Marketing)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fabric conditioners and stain removers."
+  }
+ ],
+ "facts_hash": "a75f07d2142c",
+ "id": "fabric_care",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Fabric softener' was 25,593 in the last 12 months, representing a -33% decline versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Fabric conditioners and stain removers did 6 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "BECO is the company named most often in business headlines in the last 12 months with 1 mention."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A launch headline from Oct 2026 states 'BECO Launches Fabric Conditioner, Expanding its Natural Ingredient Fabric Care Portfolio'."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fabric conditioners and stain removers."
+  }
+ ]
+}
