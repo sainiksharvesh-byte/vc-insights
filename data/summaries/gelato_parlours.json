@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-07T18:22:17+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Ice cream parlor': 30,127 in the last 12 months, +4% vs the 12 months before; the median product changed -27%, so Ice-cream parlours and dessert chains did 31 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: mooMark (1), Akiba Farm Holdings (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ice-cream parlours and dessert chains."
+  }
+ ],
+ "facts_hash": "3f687b20270f",
+ "id": "gelato_parlours",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Ice cream parlor' reached 30,127 in the last 12 months, showing a +4% increase versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Ice-cream parlours and dessert chains did 31 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include mooMark (1) and Akiba Farm Holdings (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ice-cream parlours and dessert chains."
+  }
+ ]
+}

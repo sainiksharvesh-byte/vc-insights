@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-07T18:28:30+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Insect repellent': 32,000 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Mosquito repellents did 4 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Godrej (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Godrej (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09MR2djM3N0amh2amIyb1RDN2ZRaWJWRFdicEs3blh3SEc0aFMwUENwdGItMzBuRDl3SzNpNks1dlE1RWxNczIwN3dtZ1JIUzhlTDVVaFdTdHkwUVFqV3c3TFZyS2x1M2tyQ0ZDbGpUTlhmeTdBU002QUpuMVBDNTlUSFFiT25nWkxBR0wyVXdlNDhXejIzNGNWVk8tMlVLelZwZzU4ZE9EZnk1MnpiSUJjNm4yUlJyM0hBRUQxbm1ielhkbzJmZWhmWTVmZng2ems0UjIwSQ?oc=5",
+   "n": 4,
+   "text": "Launch headline, Sep 2026: \"Maharashtra: Panvel Municipal Corporation launches special anti-mosquito drive amid dengue, malaria risk\" (Mid-Day)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTN4X2FrNTRndlczWTQ3SzdjdVpMVmJmd0oxbFFXVk5mUU1LcmtabTQyeDFSZkNlT1JZVFkySE1IRV9zOEpKblI5b3ZXYkx6TlAyck1Fd0hrMktxQ3Fpa25QQ1NEbjZ4R2c4OGZ4LWdrVlVqOHdMMkhWVjJYU3dlV2k5WG9xaFN2U3VhTXBBNU1XeG1hNHhLeTN3cFBfZ2dsbnBqUnhuSW9jQQ?oc=5",
+   "n": 5,
+   "text": "Regulation headline, May 2026: \"Supreme Court Backs GST Classification of Odomos as Mosquito Repellent Using Common Parlance Test\" (TaxCorp AI)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Mosquito repellents."
+  }
+ ],
+ "facts_hash": "c03bf7576eb5",
+ "id": "mosquito_repellent",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, readers of the English Wikipedia article 'Insect repellent' numbered 32,000 with a -31% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    2,
+    3
+   ],
+   "text": "Godrej was the company named most often in business headlines and launched a new brand in Jan 2026."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A launch headline from Sep 2026 noted that the Panvel Municipal Corporation launched a special anti-mosquito drive amid dengue, malaria risk."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In May 2026, a regulation headline stated that the Supreme Court Backs GST Classification of Odomos as Mosquito Repellent Using Common Parlance Test."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Mosquito repellents in the last 12 months."
+  }
+ ]
+}

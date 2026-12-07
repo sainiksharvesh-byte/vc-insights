@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-07T18:21:44+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "3 research papers on Indian consumers of Formal and leather shoes are in the database; 1 were published since 2024. Research output on the topic changed -80% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Formal and leather shoes."
+  }
+ ],
+ "facts_hash": "915217ab9f1f",
+ "id": "formal_shoes",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Research output on formal and leather shoes in India changed -80% in the last 3 years versus the 3 before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for formal and leather shoes."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Factors research findings name most often as drivers of buying are sustainability and ethics (1 papers)."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "There are 3 research papers on Indian consumers of formal and leather shoes in the database; 1 were published since 2024."
+  }
+ ]
+}

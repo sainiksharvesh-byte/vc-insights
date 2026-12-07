@@ -1,0 +1,71 @@
+{
+ "at": "2026-12-07T18:24:39+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Backup battery': 6,171 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Inverters and home batteries did 3 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Ola (2)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Ola Electric (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN1h5bHBrZU0tT3J5WDFkVnpNZWFrQjVKeUNyYjNSYzhPOWxpeTBPYklqTHhVbURrMDVWODQ3NkhLc0ZXZnVhdEtjdm1raExaTUpBZXdxU1hzSW03akZHV0lXUzg4ZDFZSHFISWg1d1pvaE1pY1dNTFQ2UDYtRUZmY3dMTGNwUGs1SHljdUhXWXRBQzNwQkxIcS13OXZoa3Y4Y2tjYllhZFM4SmtfbnBxRUhNQmhraGhpV2hmUm4yRE9LeDRLVGJDRTFFbXYteF91SEdGdEtQSk55TmhyVkdGSTVn0gHnAUFVX3lxTFBFc2ZOZm8xRERQYlBpbFNfSkhBSEExaUpoUkNackpaTWt2ZVl3eXNaRTlzZ0NHTEN2RFBXdGwxenoxWER1OHBXQmVFenBRa3daZXdYZndSV0lLUFBmaDJBMjFaRFRwRk0wclBkeXhkWmhNTHhKMlp0OXY1cmlsZUhZb20yRV9jUUc2Q0QwYmZIajNWaEdVQ0NmMzRKLXZhWmJNNW01M254am9PdWl2VjNxbXhiZC1SYU56bEdqbFhNLTFkN2FnT1k2SC02M3FpdEx5MzJRajRKSXFBS2FkZ2xZYTdHampwRQ?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Feb 2026: \"Ola Electric begins deliveries of ‘Ola Shakti’ home battery storage system, secures BIS certification fo..\" (ET Auto)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmdwQnZXa1pHa0o4M2NkcUktQTY1bHA2aE9JZ3hvNzlscnNESkNDT2FGanc4YnBxZUhpY0lkYWNCUVFnd3NueXhoTjVlYmxLbkhpMkZMQnhnYTQ5N3dLY1FJYmVIT3NXcF9lTEJUV3ZXdXhqMDM4Rjh1NnppOVlTdGZNWXdHRllNU3V6ZWZNc2FhVVhsYnFLblV5d1JaeEJPUUlxbHphb05nNDd0X3A1ZE9STmlEeUVUbFdTTk5QVlN5T0xRUFdjc2RQbGV5S05Q0gHWAUFVX3lxTE5DdmhRTzJaSzl4WjJQREw3NExnck0ySlVPN0VvQ005NkVFbTdtcG8wYllsMU9FdUttbEJsYWF6cXQ0cUQ4TlI2SUNHYkMzVGxMSmhQZk14cnViaWQ3TWNrSU54NDZXTXY2RGFyRjByQlJpaGhRZEhYRk5jWVN4TzkzdGwxamp2WE9qeUpVYUltU0VLUnBodUppUmpQenZYQTdPbWw0cGYyWlVvcks0bWhLS2ppSUFyUnd5aXJOeFFkazFLWjdIX0hvdjg1NFZqaXRtbXNoUHc?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Jan 2026: \"Ola Electric secures BIS nod for India's first home battery system\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Inverters and home batteries."
+  }
+ ],
+ "facts_hash": "839ccf9f1ffe",
+ "id": "inverters_batteries",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Inverters and home batteries."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Brands the news calls new in the last 12 months: Ola Electric (Jan 2026)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Regulation headline, Feb 2026: \"Ola Electric begins deliveries of 'Ola Shakti' home battery storage system, secures BIS certification fo..\" (ET Auto)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Regulation headline, Jan 2026: \"Ola Electric secures BIS nod for India's first home battery system\" (Business Standard)."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Backup battery': 6,171 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Inverters and home batteries did 3 points better than a typical product."
+  }
+ ]
+}

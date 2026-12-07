@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-07T18:25:10+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: As You Asked (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 2,
+   "text": "Brands the news calls new in the last 12 months: As You Asked (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNWRZcGgyb2dXS184TG1PbmI3TWFqQ1ZjOHJ2Vi1rNFlFWnhVYTJjZnNiMk1Uckt3ZVF0U1BkRWd5ckw0QlljMVlHS2VYRGxBZFpOSERtVjd6VnhwZ19XT2hrajRFZ2VtalMycWpTRnpHWHdxdV9QMnZOSGZuQ1o0aUFfUjNDTE1FTzBzcW5vbzUzLVRYLXd0SjJtbGxTQ2NJN2pvdTUxSWNQd0pnNkZWTElmNVlQV01QemRZXw?oc=5",
+   "n": 3,
+   "text": "Funding headline, Oct 2026: \"{Funding Alert} Children's Nutrition Startup As You Asked Raises Rs 45 Lakh in Pre-Seed Round\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVU82T2haYm5LQ2hPZ3ZTRDVTOGhveW1KQjdvYVJDSUY5dkc0bVZNYnBjenVlQzFlUXJSNjk4Z0lxeElobDRLMzVtRmhXV1FvREVPbEhmUHgyM1NZdmNiWHdfOWNtUzN4X3hGVkd3eUpvR0J1U0wzZGEyMnhkZk1UcEZjN2Uya25jQXdQc3RTa2hDWEQ5Qkp5cDhQVVpDM0pOakhWUXVEYXpqS2ZrcENRZ2hjMkFvYW0zamtfWUUyX21DX3M?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Dec 2025: \"Best 5 Kids Nutrition Brands in India Growing With Clean Label Claims\" (Indian Retailer)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Kids' nutrition."
+  }
+ ],
+ "facts_hash": "af4ee6a2f3b2",
+ "id": "kids_nutrition",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1,
+    2
+   ],
+   "text": "As You Asked is the company most often named in business headlines and launched a new brand in October 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In October 2026, As You Asked raised Rs 45 Lakh in a pre-seed round according to Indian Retailer."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Indian Retailer also noted that five kids nutrition brands are growing with clean label claims in December 2025."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds one funding, M&A or IPO headline and one new brand named for kids' nutrition in the last 12 months."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "at": "2026-12-07T18:34:37+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Smartglasses': 67,376 in the last 12 months, -18% vs the 12 months before; the median product changed -27%, so Smart glasses did 9 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Meta (18), Apple (8), Lenskart (8), Google (7), Ray-Ban (6), Oakley (4)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Google (Apr 2026), Ray Ban (Mar 2026), Meta (Mar 2026), Kaze (Feb 2026), Sarvam AI (Feb 2026), Sarvam Kaze (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlo1UHBCVk5tTGVjanV1SEs3dkw5ZWlCNUR1ZG1wTy02VFRyZ0l3OWZqWk10VUR0MzlUaC1TcnU5TUx6ZzVKRUxpaWRQM1V5cHl1dGxCNWJyVV91LUlmSFE1UVRFY2ZwX1dpTldrWUctamhTc2tQSTg1YlUwTVlXbzhDRjVRenN0SmJicVhMX2syRUg2Y1c4MWljTEwzaE9PQmFtbW1FNm5uVktpVll4X0pMdnXSAboBQVVfeXFMTWhVcldLcUt6dG80WDNYRmVFTnpNX1dpNkVnbXBER1gydHQ1TWVRcUFIVHJOOVFDM0djNmNpNk80RUxkbVotXzdUUXJQVjBHd1lqUDVXNWpWeXdPb3JJcEhYZHMxY1pxTDNYRGRQUnFUN0FGVlE3eVY0S0JWd1VnRThEOUxMRk1xMzdjWExrYzVZY3VEc3FNY2J2NWhmUXdEU19oTGQ2UlNZRWt3b2xhdEtmSFNUSzBPR3NR?oc=5",
+   "n": 4,
+   "text": "M&A headline, Jul 2026: \"Pebble Seeq AI Smart Glasses Launched in India at Rs 9,999: Specs, Features and Where to Buy\" (Gogi Tech)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOEVsTmwxX3BJMWJwdTlZRmYyYzMyTkgwZnZLLVJrMy1GM05GelNXTjNidmdTb1JPeDkyZkpqSFVhcjFRY1FEMGlCZXJNcV9qem95RnYyVkl6OXRUNVd5ZWpjajRYWmcxZ2QtQ1h4RGNFN1AxdWpVQWlycG80V1pCRVpuQUh4S0Y4OVVHU09FRVNTVHNyQnNuWGxaY0NzNjJFMXBKZVg3eFk0bGpnOGthRHFfdnFmX1BwcHpFRXpHTEVhTVJwbHRzT2FB0gHPAUFVX3lxTE1DSXBxWHhSWnZxMTFRQ0lMaXIwT2JsajZ0YmJIOF9xSXhEZ1dIWVRyamRkZTVhTHM0bHJ3NkN4dDhXRUVkbkxfMTc5dU04MUtXV1hmTzJNaG11a1ZDVWhiZ0pFRGUyT2ZZVzhrbzhURGMtU0FETUVkZW9pZzNuS18tN2diUG5XVFF3ZVhnNU04U3NlZFhPWnY2RmYteTlTX2dxWFBmenJBQ2lwYVdKUVhpUEtBUzF0eU9ZZkw1Z0p4b1BUWFdpZmItRmZPM095MA?oc=5",
+   "n": 5,
+   "text": "Launch headline, Nov 2026: \"Apple set to take on Meta with smart glasses, may launch in 2027\" (India Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWRvdHVhN3FhM3daLW9wXzBublhMNjRlT1p0SmVtZ3JuTUlUYngzUmRGQktOQk16ajlHNzFlSjE0WWxNck1qaDJ0SFplTng3US1mUkJkUjRIOXRwNkVzdGxHdmhsMmNDbTFLY05TTHdlQV9fa25wWTZGSW5QOXVKbdIBhgFBVV95cUxOTzBrNlZ1WFVROVU0dWt0REFCbkdBVlpHQndmTmlqTVlnT18xS0haRVRENTktd19rUmR4VTdXWGFNM0Y4NGxwTmtjdWVHSEduUXp0a0JZS1J2bWNkNzBsMGhESDkwR3Qza0VTUEttbUJKYkZUdTl5SzZzUXVGWXk1dVVOMVZ6UQ?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Samsung’s smart glasses to launch in select markets this December, pre-orders go live\" (91Mobiles)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOWNTbE1FbHpNRThYbURURGx1dTJMNXZ6ekVBbC1QUEU2SThCaml0ekF2aXNSeUtpZm4yWXpvVUV0WlBqMTJNc0QyeldsaF9QX3dUa3lmNG9EeE9yRTNybDFYMTg4MXUxa2MwUjVNQUl5cTZtQmZ4VGdLcm90VFJRQktMOGJyT3dyRjVDXzlIMVBCcHNUSzFXS3hER0RqVWlkR3ZoRnlENVhUbDFfbXdoTWNIOG1kZkFhUWpsbXhFVlRYVGVUYzNvSElTTDZSRElsX09jR3BNcl9WOURuM1FJ0gHkAUFVX3lxTE5XN1NHSzJYeFUwUm5NS0ZHcjE0MU9CenZwZUxSNnJ0cC10d2ZQZklGV2pvWXVnMzRuejhPY1F4SzcwWE8zaE9PU3RaczdPTDF2QmhqQUMzOVI2dFhsa01OYjAySi1ZeXdrOERldnBJQWFEYUxpUGtjMXZyNGxpbGlyMjhHa29lazdRWmVxbTVYVXJBS3Z5a3JIVkpNVXJ1ZFk2M3JXelNzNml3S05iaU96WmtmeUNGNDVDb04wd2NyazV0LWJHeVBvS3MxM2lSQWdyVmlYZ0VKRS1IWlhjOUptV25BWg?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Samsung and Google team up to launch AI smart glasses in 30 designs, check price\" (India Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWmlzLTJyeE51UndMd1l6aXFRekRtRlJVNzV0RldxZFJKQkwySHJxRFRmckhCeXNVU3o5SzQxaDZVZzZrdDVxN3VnSG1iMzZfN2lEeFIya0hUbF9GcVRfemNldTRqd2hxdUdta0tvR2xhOEw5c0dTUjBDbFk5enBaU2V6ZndBem81dFhrNEotb1NNODNpdEFVMjVQZ2FfVTRUT2dvN09SbEUyMW5WcHJWQ3pNSi00dW9yZ1BLUUZuTW9UOUthczRzbUlJN2ZVemh5OWdaNGQwcVBDcjVpRHhEZ202QVZ3YnRzZ3Rrd3VKYVZCT0V4X3c?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"India's First Open-SDK Live AI Glasses: Oculosense Launches Drishti Vision Live for Visually Impaired and Industry\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBObE9HVXdqWTJiUTZjeWtvMENRazU4ZGwtXzczejh0R2dHbE8tWWZ4SkxlSlRibDBURlFQS0tPNG5TaFdzcWthNHc1MzNrVnFPMzk0UnZTUEVnOF9VVG5lUC1NNy04Y0htdXQ2Y25SS3I4N0FYcWZRZnBFZU9PVEk?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Oct 2026: \"Meta AI Glasses Now on Sale in Malaysia: Which Ray-Ban or Oakley Model Should You Buy?\" (TechRepublic)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcUFkSUt6VzJMa0RfdkxfZ3A0c1gyb095MkppcGhYQ2NFTS1PVWY3N1dUX0pCMVNBZ3NEM1hWcko3SnhFdVZzRmhIMzJic3l5Tk1DcklmMDZkLS1BZ2lsTGUtRld0NHdCOFBFM3VDMndCdTMxcjY4eFBqT0RlbldDV05NZkptbndLU0UzZjVkNVdVME4xTVFCRExyS0JXcENTLXFsSjFIUnlNSU5xMExwRmZaZk9ZV0xfRUphMDMzeEZKd2FyNGZzNEVmWlBNZTh0UzhWeUZkUnNZRlM2MGt4dTh5WmdkZEJ50gHuAUFVX3lxTE9mTnd2TFNkbGJVZWo5al9IU1FGcVJaLW5PcjRpbTNuZGt4UFpQR3NFckhuYXJnNWtWQkJGaFhyN2dQUEdMVy1Vb3FWck9xVGNILTZGNmtRYXBiM0FMbmU0ZzVOaU0zS1NmMlByM3hkdF8zUG9YVGRub3dWY1dfWFhZcGRmenl2WVRna09DZHZFNFJrZmw2cFJfdWJHZFpfZkdkQklyODhvTjR6eW9iOW1GcjN6QTcxZnhpUzVPbEw5RDRQQXpEVG5ucTVqV3RJRnJRZW9xZS14c3FDYUt5RVRtSlhaa3NVV0l3UTRCbkE?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Oct 2026: \"Norway mulling temporary ban on smart AI glasses. Here's all we know\" (The Economic Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 11 new brands named for Smart glasses."
+  }
+ ],
+ "facts_hash": "158a9b6135e6",
+ "id": "smart_glasses",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "In India, Meta, Apple, Lenskart, Google, Ray-Ban, and Oakley are the companies most often named in business headlines regarding smart glasses."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "New brands launched or announced include Google, Ray Ban, Meta, Kaze, Sarvam AI, and Sarvam Kaze, alongside Pebble Seeq AI which launched at Rs 9,999."
+  },
+  {
+   "facts": [
+    5,
+    6,
+    7
+   ],
+   "text": "Future launches are expected from Apple in 2027 and Samsung in December, with a partnership between Samsung and Google for AI smart glasses in 30 designs."
+  },
+  {
+   "facts": [
+    8,
+    9
+   ],
+   "text": "Oculosense launched Drishti Vision Live for visually impaired users and industry applications, while Meta AI glasses are noted as being on sale in Malaysia."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "The database holds one funding or M&A headline and eleven new brands named for smart glasses over the last twelve months."
+  }
+ ]
+}

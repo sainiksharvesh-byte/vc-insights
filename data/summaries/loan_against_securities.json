@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-07T18:25:58+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Mirae Asset (1), CDSL (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 2,
+   "text": "Brands the news calls new in the last 12 months: Mirae Asset (Aug 2026)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Loans against mutual funds and shares."
+  }
+ ],
+ "facts_hash": "5c82f4af3cd6",
+ "id": "loan_against_securities",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Mirae Asset is the company most often named in business headlines regarding loans against mutual funds and shares."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Mirae Asset launched a new brand for this product category in August 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and only one new brand named for loans against mutual funds and shares in the last 12 months."
+  }
+ ]
+}

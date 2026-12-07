@@ -1,0 +1,30 @@
+{
+ "at": "2026-12-07T18:36:12+00:00",
+ "dropped": 3,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Global Talent Square (1), EdNex Global (1), Eruditus (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVRDUzc0X2VXSzBqSlY2OEVObzZWNFlfZHN0dFhFRkdYNDhiOHVjYnJ2TFBRdDFHQ19jOUdWd1AxcUJUOEk1cFVpZlFvV1VIS0hoc0ttNThmWUk3V0F4SDhhYWxScHZTNVI4WHBUWHNCQzVJQnBTai01MWlHMFhJbGZWVE9YaFVxUU01RWxjcU1yZVozelk1LWU1Y2ZJdExoOFVWVUV3UzFSamxoQkl0NEJwZ0ZoQmF1aDA3aExRQ21GZ1hEcXl3MUFoMXVCdk0?oc=5",
+   "n": 2,
+   "text": "Launch headline, Oct 2026: \"Global Talent Square Launches Study Abroad Offering to Simplify Overseas Education for Indian Students\" (India Education Diary)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOR3k2RDN5cDJYN2tRb2Y2eTZBZ1BDS3p4dG4tbGhydGlJZjJ1ZkM2eGVjSWpNMlN4aUJGOEI4ZERhbzAxS1hfN3N5ZnFvNkhJM2xnQ0ZFNklRWmR0MjV1YnAySklsU1paQTFMMVdreTR1RUFUSjNjTjk5TGs2cjkwWlhYcy14c1hsNlJvRFg3SGJMOXhrUXNLNVBRMHU3ZDBCUlU2bkhZaE1BWjVlNUVLOFhZQ3kxR29UbUxIOVBTb0FGZ2lZbHVrSlhaZnZIek9Dem15aFRqeDhKTVY4dnpDUWpkRl9YREFzLTRlOVZadXdrM2PSAfgBQVVfeXFMT01IUjl1OUpad3ZsSVNHeGh5WGFoNHlzbGUwVDNKN2JfZG1wYXhBVnNlMy1uSWZoUXlCZmJ1cVprVUxmeGU0Wm15V1d5NVM0OWJ4d3JuV2hqR2drY2J6NUQ1OHlDZVpHTnZxOG9DNFZwbFdGRXdGa3NRNnk0UjhYVFVxdzJoZ3J5eFliUjJUdFdKWWtkSFlLZkNDQXdHckFvUFVyNERmMUFsSU1BWm0wNktfNkM4U2ZSRU9qNVpOdFJ3LTBXbC1weUFtc3V6ZHVUb2laVUtJemF4eEQ2d2t0Y1ptRDAtZmVhRFV1MjczNDVKLW9fSVFteXQ?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Mar 2026: \"The ‘campus-within-campus’ model: A regulatory sandbox for foreign universities\" (ET Education)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Study abroad."
+  }
+ ],
+ "facts_hash": "8d213e3e2588",
+ "id": "study_abroad",
+ "model": "qwen3.5:9b",
+ "sentences": []
+}

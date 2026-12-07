@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-07T18:29:07+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Online degree': 3,836 in the last 12 months, +26% vs the 12 months before; the median product changed -27%, so Online degrees did 53 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Manipal Academy of Higher Education (1), D.Y. Patil University Online (1), eCampus Edu (1), Jaro Education (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online degrees."
+  }
+ ],
+ "facts_hash": "948f98541f95",
+ "id": "online_degrees",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Online degree' reached 3,836 in the last 12 months, which is +26% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Online degrees did 53 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Manipal Academy of Higher Education (1), D.Y. Patil University Online (1), eCampus Edu (1), and Jaro Education (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online degrees."
+  }
+ ]
+}
