@@ -1,1 +1,2 @@
 {"at": "2026-12-05T12:18:48+00:00", "id": "496da7835e221e2a", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Seagram", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Nine Hills wines", "new": true, "parent": "", "role": "subject"}], "published": "2013-01-19T08:00:00+00:00", "v": 2}
+{"at": "2026-12-07T14:39:59+00:00", "id": "d02ddca105fca637", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "V-Guard", "new": false, "parent": "", "role": "subject"}], "published": "2013-01-28T08:00:00+00:00", "v": 2}

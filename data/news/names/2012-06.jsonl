@@ -1,1 +1,2 @@
 {"at": "2026-12-05T09:44:17+00:00", "id": "0aa073dc7c770b47", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Enamor", "new": false, "parent": "Gokaldas", "role": "subject"}, {"kind": "company", "name": "India Alternatives", "new": false, "parent": "", "role": "other"}], "published": "2012-06-15T07:00:00+00:00", "v": 2}
+{"at": "2026-12-07T14:52:03+00:00", "id": "d349f9588198c91b", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Airbnb", "new": false, "parent": "", "role": "subject"}], "published": "2012-06-07T07:00:00+00:00", "v": 2}
