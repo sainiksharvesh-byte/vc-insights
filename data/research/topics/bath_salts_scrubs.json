@@ -1,0 +1,13 @@
+{
+ "fetched_at": "2026-12-07T10:24:53+00:00",
+ "found": 2,
+ "full_at": "2026-12-07T10:24:53+00:00",
+ "id": "bath_salts_scrubs",
+ "papers": [],
+ "query": "(\"body scrub\" OR \"bath salt\" OR \"bath bomb\" OR \"coffee scrub\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2022": 1,
+  "2023": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "fetched_at": "2026-12-07T10:27:05+00:00",
+ "found": 15,
+ "full_at": "2026-12-07T10:27:05+00:00",
+ "id": "kids_wear",
+ "papers": [
+  "W2912668077",
+  "W2527417055"
+ ],
+ "query": "(kidswear OR \"kids wear\" OR \"children's clothing\" OR \"children's wear\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2527417055": 1.3716,
+  "W2912668077": 1.3904
+ },
+ "years": {
+  "2010": 1,
+  "2012": 1,
+  "2014": 1,
+  "2015": 2,
+  "2016": 2,
+  "2020": 1,
+  "2021": 1,
+  "2022": 1,
+  "2024": 1,
+  "2025": 2,
+  "2026": 2
+ }
+}

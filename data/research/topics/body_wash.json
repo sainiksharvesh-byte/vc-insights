@@ -1,0 +1,17 @@
+{
+ "fetched_at": "2026-12-07T10:24:06+00:00",
+ "found": 6,
+ "full_at": "2026-12-07T10:24:06+00:00",
+ "id": "body_wash",
+ "papers": [],
+ "query": "(\"body wash\" OR \"shower gel\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2013": 1,
+  "2014": 1,
+  "2018": 1,
+  "2020": 1,
+  "2022": 1,
+  "2023": 1
+ }
+}

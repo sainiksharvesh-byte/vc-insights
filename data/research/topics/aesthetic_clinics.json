@@ -1,0 +1,38 @@
+{
+ "fetched_at": "2026-12-07T10:26:12+00:00",
+ "found": 63,
+ "full_at": "2026-12-07T10:26:12+00:00",
+ "id": "aesthetic_clinics",
+ "papers": [
+  "W7242649479",
+  "W4408157021"
+ ],
+ "query": "(\"aesthetic clinic\" OR \"cosmetic dermatology\" OR \"laser hair removal\" OR \"hair transplant\" OR \"cosmetic surgery\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4408157021": 0.8757,
+  "W7242649479": 1.0186
+ },
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2008": 3,
+  "2009": 1,
+  "2010": 5,
+  "2011": 1,
+  "2012": 2,
+  "2013": 4,
+  "2014": 1,
+  "2015": 2,
+  "2016": 2,
+  "2017": 2,
+  "2018": 3,
+  "2019": 3,
+  "2020": 3,
+  "2021": 3,
+  "2022": 6,
+  "2023": 5,
+  "2024": 3,
+  "2025": 5,
+  "2026": 7
+ }
+}

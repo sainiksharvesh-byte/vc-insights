@@ -1,0 +1,41 @@
+{
+ "fetched_at": "2026-12-07T10:25:05+00:00",
+ "found": 70,
+ "full_at": "2026-12-07T10:25:05+00:00",
+ "id": "toothbrush",
+ "papers": [
+  "W2777664479",
+  "W4413250293",
+  "W1969447563",
+  "W4399449618",
+  "W2914421678"
+ ],
+ "query": "(toothbrush OR \"electric toothbrush\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1969447563": 1.1538,
+  "W2777664479": 1.5119,
+  "W2914421678": 0.4163,
+  "W4399449618": 0.9144,
+  "W4413250293": 1.2024
+ },
+ "years": {
+  "2005": 1,
+  "2007": 1,
+  "2008": 1,
+  "2012": 4,
+  "2013": 2,
+  "2014": 6,
+  "2015": 1,
+  "2016": 3,
+  "2017": 2,
+  "2018": 1,
+  "2019": 5,
+  "2020": 3,
+  "2021": 3,
+  "2022": 3,
+  "2023": 2,
+  "2024": 10,
+  "2025": 10,
+  "2026": 12
+ }
+}

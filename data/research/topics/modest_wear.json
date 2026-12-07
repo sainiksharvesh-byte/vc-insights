@@ -1,0 +1,29 @@
+{
+ "fetched_at": "2026-12-07T10:28:15+00:00",
+ "found": 24,
+ "full_at": "2026-12-07T10:28:15+00:00",
+ "id": "modest_wear",
+ "papers": [
+  "W4410323866",
+  "W4411297909",
+  "W7218257540"
+ ],
+ "query": "(kurti OR kurtis OR kurta OR kurtas OR \"co-ord set\" OR \"co-ord sets\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4410323866": 0.8557,
+  "W4411297909": 0.8293,
+  "W7218257540": 0.5396
+ },
+ "years": {
+  "2011": 2,
+  "2012": 1,
+  "2013": 2,
+  "2016": 1,
+  "2018": 3,
+  "2021": 2,
+  "2023": 1,
+  "2024": 4,
+  "2025": 4,
+  "2026": 4
+ }
+}

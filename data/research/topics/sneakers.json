@@ -1,0 +1,25 @@
+{
+ "fetched_at": "2026-12-07T10:28:27+00:00",
+ "found": 9,
+ "full_at": "2026-12-07T10:28:27+00:00",
+ "id": "sneakers",
+ "papers": [
+  "W7155373635",
+  "W7217553998"
+ ],
+ "query": "(sneakers OR sneaker OR \"sneaker culture\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7155373635": 1.6,
+  "W7217553998": 0.8098
+ },
+ "years": {
+  "2008": 1,
+  "2013": 1,
+  "2014": 1,
+  "2021": 1,
+  "2022": 1,
+  "2023": 2,
+  "2025": 1,
+  "2026": 1
+ }
+}

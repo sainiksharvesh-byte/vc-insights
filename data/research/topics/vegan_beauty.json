@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-07T10:25:59+00:00",
+ "found": 17,
+ "full_at": "2026-12-07T10:25:59+00:00",
+ "id": "vegan_beauty",
+ "papers": [
+  "W4386748248",
+  "W7217194401",
+  "W7212114710",
+  "W7220871208"
+ ],
+ "query": "(\"vegan cosmetics\" OR \"cruelty-free\" OR \"vegan beauty\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4386748248": 1.4393,
+  "W7212114710": 0.8436,
+  "W7217194401": 1.3,
+  "W7220871208": 0.457
+ },
+ "years": {
+  "2016": 1,
+  "2023": 2,
+  "2024": 3,
+  "2025": 6,
+  "2026": 5
+ }
+}

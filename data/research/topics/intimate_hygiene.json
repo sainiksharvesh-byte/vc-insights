@@ -1,0 +1,17 @@
+{
+ "fetched_at": "2026-12-07T10:24:41+00:00",
+ "found": 2,
+ "full_at": "2026-12-07T10:24:41+00:00",
+ "id": "intimate_hygiene",
+ "papers": [
+  "W7105890869"
+ ],
+ "query": "(\"intimate wash\" OR \"intimate hygiene\" OR \"vaginal wash\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7105890869": 0.5869
+ },
+ "years": {
+  "2024": 1,
+  "2025": 1
+ }
+}

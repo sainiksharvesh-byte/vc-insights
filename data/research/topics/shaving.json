@@ -1,0 +1,47 @@
+{
+ "fetched_at": "2026-12-07T10:23:18+00:00",
+ "found": 83,
+ "full_at": "2026-12-07T10:23:18+00:00",
+ "id": "shaving",
+ "papers": [
+  "W4410038890",
+  "W3037144319",
+  "W7151504791",
+  "W2288418741",
+  "W7105890869",
+  "W4250162137",
+  "W2319977423"
+ ],
+ "query": "(razor OR razors OR \"shaving cream\" OR shaving) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2288418741": 0.4234,
+  "W2319977423": 0.0904,
+  "W3037144319": 0.4712,
+  "W4250162137": 0.1356,
+  "W4410038890": 0.508,
+  "W7105890869": 0.2818,
+  "W7151504791": 0.4472
+ },
+ "years": {
+  "2005": 1,
+  "2006": 3,
+  "2009": 1,
+  "2010": 3,
+  "2011": 3,
+  "2012": 1,
+  "2013": 7,
+  "2014": 2,
+  "2015": 1,
+  "2016": 2,
+  "2017": 2,
+  "2018": 4,
+  "2019": 4,
+  "2020": 5,
+  "2021": 4,
+  "2022": 5,
+  "2023": 6,
+  "2024": 9,
+  "2025": 9,
+  "2026": 11
+ }
+}

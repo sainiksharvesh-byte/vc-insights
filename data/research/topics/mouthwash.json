@@ -1,0 +1,32 @@
+{
+ "fetched_at": "2026-12-07T10:25:13+00:00",
+ "found": 32,
+ "full_at": "2026-12-07T10:25:13+00:00",
+ "id": "mouthwash",
+ "papers": [
+  "W2158865771",
+  "W3118692564",
+  "W2572319764"
+ ],
+ "query": "(mouthwash OR \"mouth wash\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2158865771": 1.2138,
+  "W2572319764": 0.6426,
+  "W3118692564": 1.0742
+ },
+ "years": {
+  "2012": 2,
+  "2015": 4,
+  "2016": 2,
+  "2017": 3,
+  "2018": 1,
+  "2019": 1,
+  "2020": 1,
+  "2021": 3,
+  "2022": 3,
+  "2023": 3,
+  "2024": 2,
+  "2025": 2,
+  "2026": 5
+ }
+}

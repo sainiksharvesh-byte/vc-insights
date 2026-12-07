@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-07T10:22:36+00:00",
+ "found": 24,
+ "full_at": "2026-12-07T10:22:36+00:00",
+ "id": "deodorant",
+ "papers": [
+  "W2272881559",
+  "W4411696818",
+  "W2806331253",
+  "W4413093440"
+ ],
+ "query": "(deodorant OR deodorants OR \"body spray\" OR antiperspirant) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2272881559": 1.0,
+  "W2806331253": 0.4271,
+  "W4411696818": 0.9593,
+  "W4413093440": 0.3453
+ },
+ "years": {
+  "2007": 1,
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2014": 1,
+  "2015": 2,
+  "2016": 3,
+  "2017": 1,
+  "2018": 1,
+  "2019": 1,
+  "2020": 1,
+  "2021": 1,
+  "2024": 1,
+  "2025": 6,
+  "2026": 2
+ }
+}

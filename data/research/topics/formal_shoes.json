@@ -1,0 +1,29 @@
+{
+ "fetched_at": "2026-12-07T10:28:56+00:00",
+ "found": 15,
+ "full_at": "2026-12-07T10:28:56+00:00",
+ "id": "formal_shoes",
+ "papers": [
+  "W4417421962",
+  "W2229992260",
+  "W2620445950"
+ ],
+ "query": "(\"formal shoes\" OR \"leather shoes\" OR \"leather footwear\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2229992260": 1.1789,
+  "W2620445950": 0.6381,
+  "W4417421962": 1.6
+ },
+ "years": {
+  "2005": 1,
+  "2014": 2,
+  "2015": 1,
+  "2017": 2,
+  "2018": 2,
+  "2020": 2,
+  "2021": 1,
+  "2022": 2,
+  "2024": 1,
+  "2026": 1
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "fetched_at": "2026-12-07T10:26:41+00:00",
+ "found": 557,
+ "full_at": "2026-12-07T10:26:41+00:00",
+ "id": "womens_western",
+ "papers": [
+  "W3215861524",
+  "W2794109051",
+  "W2591041992"
+ ],
+ "query": "(\"women's western wear\" OR womenswear OR \"women's clothing\" OR dresses) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2591041992": 0.6941,
+  "W2794109051": 0.8171,
+  "W3215861524": 0.9265
+ },
+ "years": {
+  "2005": 8,
+  "2006": 7,
+  "2007": 13,
+  "2008": 14,
+  "2009": 16,
+  "2010": 20,
+  "2011": 26,
+  "2012": 24,
+  "2013": 28,
+  "2014": 21,
+  "2015": 22,
+  "2016": 19,
+  "2017": 23,
+  "2018": 43,
+  "2019": 28,
+  "2020": 30,
+  "2021": 33,
+  "2022": 39,
+  "2023": 46,
+  "2024": 21,
+  "2025": 23,
+  "2026": 53
+ }
+}

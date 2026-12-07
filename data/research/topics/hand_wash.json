@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-07T10:24:23+00:00",
+ "found": 202,
+ "full_at": "2026-12-07T10:24:23+00:00",
+ "id": "hand_wash",
+ "papers": [
+  "W4312614866",
+  "W7218893887",
+  "W3168590546",
+  "W3131803597",
+  "W4410602119"
+ ],
+ "query": "(\"hand wash\" OR handwash OR \"hand sanitiser\" OR \"hand sanitizer\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3131803597": 1.0842,
+  "W3168590546": 1.1864,
+  "W4312614866": 1.6,
+  "W4410602119": 0.5903,
+  "W7218893887": 1.26
+ },
+ "years": {
+  "2007": 1,
+  "2009": 4,
+  "2011": 2,
+  "2013": 1,
+  "2014": 3,
+  "2015": 1,
+  "2016": 5,
+  "2017": 4,
+  "2018": 5,
+  "2019": 5,
+  "2020": 38,
+  "2021": 29,
+  "2022": 22,
+  "2023": 20,
+  "2024": 16,
+  "2025": 19,
+  "2026": 27
+ }
+}

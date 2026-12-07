@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-07T10:28:34+00:00",
+ "found": 13,
+ "full_at": "2026-12-07T10:28:34+00:00",
+ "id": "sports_shoes",
+ "papers": [
+  "W7134120876",
+  "W3172006227"
+ ],
+ "query": "(\"sports shoes\" OR \"running shoes\" OR \"athletic shoes\" OR \"sports footwear\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3172006227": 0.9103,
+  "W7134120876": 1.6
+ },
+ "years": {
+  "2011": 1,
+  "2013": 1,
+  "2018": 1,
+  "2020": 1,
+  "2021": 3,
+  "2023": 1,
+  "2024": 2,
+  "2025": 1,
+  "2026": 2
+ }
+}
