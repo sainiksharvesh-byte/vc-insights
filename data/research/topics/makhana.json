@@ -1,0 +1,32 @@
+{
+ "fetched_at": "2026-12-08T12:20:20+00:00",
+ "found": 33,
+ "full_at": "2026-12-08T12:20:20+00:00",
+ "id": "makhana",
+ "papers": [
+  "W3203334137",
+  "W3122143186",
+  "W7151451543",
+  "W7163333722"
+ ],
+ "query": "(makhana OR \"fox nuts\" OR \"fox nut\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3122143186": 1.3385,
+  "W3203334137": 1.3771,
+  "W7151451543": 1.2027,
+  "W7163333722": 0.9406
+ },
+ "years": {
+  "2010": 1,
+  "2011": 1,
+  "2016": 1,
+  "2018": 1,
+  "2020": 2,
+  "2021": 2,
+  "2022": 2,
+  "2023": 4,
+  "2024": 3,
+  "2025": 5,
+  "2026": 11
+ }
+}

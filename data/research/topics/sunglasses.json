@@ -1,0 +1,37 @@
+{
+ "fetched_at": "2026-12-08T12:18:54+00:00",
+ "found": 29,
+ "full_at": "2026-12-08T12:18:54+00:00",
+ "id": "sunglasses",
+ "papers": [
+  "W2268383719",
+  "W4282920019",
+  "W2533050075",
+  "W2024984930"
+ ],
+ "query": "(sunglasses OR sunglass) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2024984930": 0.0946,
+  "W2268383719": 1.3452,
+  "W2533050075": 0.191,
+  "W4282920019": 1.2568
+ },
+ "years": {
+  "2008": 1,
+  "2009": 3,
+  "2010": 1,
+  "2011": 1,
+  "2012": 3,
+  "2013": 1,
+  "2015": 1,
+  "2017": 3,
+  "2018": 1,
+  "2019": 1,
+  "2021": 2,
+  "2022": 1,
+  "2023": 2,
+  "2024": 2,
+  "2025": 4,
+  "2026": 2
+ }
+}

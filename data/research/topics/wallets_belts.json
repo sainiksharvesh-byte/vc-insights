@@ -1,0 +1,14 @@
+{
+ "fetched_at": "2026-12-08T12:18:18+00:00",
+ "found": 4,
+ "full_at": "2026-12-08T12:18:18+00:00",
+ "id": "wallets_belts",
+ "papers": [],
+ "query": "(\"leather wallet\" OR \"men's wallet\" OR \"leather belt\" OR \"belts and wallets\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2017": 1,
+  "2018": 1,
+  "2021": 2
+ }
+}

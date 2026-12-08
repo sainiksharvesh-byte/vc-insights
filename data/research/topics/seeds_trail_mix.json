@@ -1,0 +1,24 @@
+{
+ "fetched_at": "2026-12-08T12:21:19+00:00",
+ "found": 23,
+ "full_at": "2026-12-08T12:21:19+00:00",
+ "id": "seeds_trail_mix",
+ "papers": [
+  "W4405541548"
+ ],
+ "query": "(\"trail mix\" OR \"chia seeds\" OR \"flax seeds\" OR \"pumpkin seeds\" OR \"seed mix\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4405541548": 1.1268
+ },
+ "years": {
+  "2013": 1,
+  "2014": 1,
+  "2015": 1,
+  "2020": 1,
+  "2022": 1,
+  "2023": 6,
+  "2024": 2,
+  "2025": 5,
+  "2026": 5
+ }
+}

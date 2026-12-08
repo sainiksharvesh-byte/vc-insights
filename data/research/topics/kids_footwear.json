@@ -1,0 +1,14 @@
+{
+ "fetched_at": "2026-12-08T12:16:21+00:00",
+ "found": 3,
+ "full_at": "2026-12-08T12:16:21+00:00",
+ "id": "kids_footwear",
+ "papers": [],
+ "query": "(\"kids footwear\" OR \"kids shoes\" OR \"school shoes\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2006": 1,
+  "2014": 1,
+  "2022": 1
+ }
+}

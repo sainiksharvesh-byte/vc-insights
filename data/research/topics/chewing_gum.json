@@ -1,0 +1,32 @@
+{
+ "fetched_at": "2026-12-08T12:21:08+00:00",
+ "found": 16,
+ "full_at": "2026-12-08T12:21:08+00:00",
+ "id": "chewing_gum",
+ "papers": [
+  "W4391332515",
+  "W7220886896",
+  "W3021453211",
+  "W4365447407"
+ ],
+ "query": "(\"chewing gum\" OR \"bubble gum\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3021453211": 0.5821,
+  "W4365447407": 0.3338,
+  "W4391332515": 1.3,
+  "W7220886896": 0.9058
+ },
+ "years": {
+  "2008": 1,
+  "2010": 1,
+  "2011": 1,
+  "2013": 1,
+  "2014": 1,
+  "2015": 1,
+  "2020": 1,
+  "2022": 5,
+  "2023": 2,
+  "2025": 1,
+  "2026": 1
+ }
+}

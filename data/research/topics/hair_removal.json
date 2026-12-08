@@ -1,0 +1,37 @@
+{
+ "fetched_at": "2026-12-08T12:15:45+00:00",
+ "found": 192,
+ "full_at": "2026-12-08T12:15:45+00:00",
+ "id": "hair_removal",
+ "papers": [
+  "W7105890869"
+ ],
+ "query": "(\"hair removal\" OR waxing OR \"wax strips\" OR \"hair removal cream\" OR epilator) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7105890869": 0.2909
+ },
+ "years": {
+  "2005": 5,
+  "2006": 3,
+  "2007": 5,
+  "2008": 8,
+  "2009": 3,
+  "2010": 3,
+  "2011": 3,
+  "2012": 9,
+  "2013": 5,
+  "2014": 7,
+  "2015": 4,
+  "2016": 6,
+  "2017": 10,
+  "2018": 8,
+  "2019": 10,
+  "2020": 14,
+  "2021": 12,
+  "2022": 12,
+  "2023": 10,
+  "2024": 16,
+  "2025": 16,
+  "2026": 23
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "fetched_at": "2026-12-08T12:20:56+00:00",
+ "found": 159,
+ "full_at": "2026-12-08T12:20:56+00:00",
+ "id": "mouth_freshener",
+ "papers": [
+  "W2573115792"
+ ],
+ "query": "(\"mouth freshener\" OR mukhwas OR mints OR \"breath mints\" OR supari) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2573115792": 0.8094
+ },
+ "years": {
+  "2007": 1,
+  "2008": 4,
+  "2009": 1,
+  "2010": 3,
+  "2011": 2,
+  "2012": 4,
+  "2013": 6,
+  "2014": 7,
+  "2015": 3,
+  "2016": 6,
+  "2017": 10,
+  "2018": 6,
+  "2019": 7,
+  "2020": 11,
+  "2021": 17,
+  "2022": 12,
+  "2023": 18,
+  "2024": 16,
+  "2025": 9,
+  "2026": 16
+ }
+}

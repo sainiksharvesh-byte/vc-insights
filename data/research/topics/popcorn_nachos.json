@@ -1,0 +1,28 @@
+{
+ "fetched_at": "2026-12-08T12:20:45+00:00",
+ "found": 62,
+ "full_at": "2026-12-08T12:20:45+00:00",
+ "id": "popcorn_nachos",
+ "papers": [],
+ "query": "(popcorn OR nachos OR puffs OR \"corn puffs\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2009": 2,
+  "2011": 1,
+  "2012": 5,
+  "2013": 3,
+  "2014": 1,
+  "2015": 6,
+  "2016": 3,
+  "2017": 3,
+  "2018": 3,
+  "2019": 6,
+  "2020": 2,
+  "2021": 2,
+  "2022": 7,
+  "2023": 5,
+  "2024": 3,
+  "2025": 6,
+  "2026": 4
+ }
+}

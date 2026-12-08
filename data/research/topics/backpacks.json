@@ -1,0 +1,30 @@
+{
+ "fetched_at": "2026-12-08T12:18:26+00:00",
+ "found": 32,
+ "full_at": "2026-12-08T12:18:26+00:00",
+ "id": "backpacks",
+ "papers": [
+  "W7220539874"
+ ],
+ "query": "(backpack OR backpacks OR \"laptop bag\" OR \"school bag\" OR \"school bags\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7220539874": 1.3903
+ },
+ "years": {
+  "2005": 2,
+  "2006": 1,
+  "2010": 1,
+  "2011": 2,
+  "2012": 1,
+  "2015": 2,
+  "2016": 1,
+  "2017": 2,
+  "2018": 1,
+  "2019": 3,
+  "2020": 4,
+  "2021": 2,
+  "2024": 4,
+  "2025": 3,
+  "2026": 3
+ }
+}

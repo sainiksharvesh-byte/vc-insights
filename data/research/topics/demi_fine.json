@@ -1,0 +1,16 @@
+{
+ "fetched_at": "2026-12-08T12:17:22+00:00",
+ "found": 2,
+ "full_at": "2026-12-08T12:17:22+00:00",
+ "id": "demi_fine",
+ "papers": [
+  "W7134036130"
+ ],
+ "query": "(\"demi-fine\" OR \"demi fine jewellery\" OR \"demi-fine jewellery\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7134036130": 1.3
+ },
+ "years": {
+  "2026": 2
+ }
+}

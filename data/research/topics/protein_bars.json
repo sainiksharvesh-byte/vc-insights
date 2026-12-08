@@ -1,0 +1,21 @@
+{
+ "fetched_at": "2026-12-08T12:20:31+00:00",
+ "found": 11,
+ "full_at": "2026-12-08T12:20:31+00:00",
+ "id": "protein_bars",
+ "papers": [
+  "W7105831049"
+ ],
+ "query": "(\"protein bar\" OR \"protein bars\" OR \"energy bar\" OR \"granola bar\" OR \"nutrition bar\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7105831049": 0.4031
+ },
+ "years": {
+  "2018": 1,
+  "2022": 4,
+  "2023": 2,
+  "2024": 1,
+  "2025": 2,
+  "2026": 1
+ }
+}

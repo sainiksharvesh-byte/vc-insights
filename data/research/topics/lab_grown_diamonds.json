@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-08T12:16:53+00:00",
+ "found": 11,
+ "full_at": "2026-12-08T12:16:53+00:00",
+ "id": "lab_grown_diamonds",
+ "papers": [
+  "W4403423711",
+  "W7156277424",
+  "W7151672516",
+  "W7141441442"
+ ],
+ "query": "(\"lab-grown diamond\" OR \"lab grown diamond\" OR \"lab-grown diamonds\" OR \"synthetic diamond\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4403423711": 1.7048,
+  "W7141441442": 1.1824,
+  "W7151672516": 1.2721,
+  "W7156277424": 1.4491
+ },
+ "years": {
+  "2009": 1,
+  "2019": 1,
+  "2024": 1,
+  "2025": 2,
+  "2026": 6
+ }
+}

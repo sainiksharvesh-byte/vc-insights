@@ -1,0 +1,25 @@
+{
+ "fetched_at": "2026-12-08T12:19:01+00:00",
+ "found": 35,
+ "full_at": "2026-12-08T12:19:01+00:00",
+ "id": "namkeen",
+ "papers": [],
+ "query": "(namkeen OR bhujia OR \"ethnic snacks\" OR \"traditional snacks\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2011": 1,
+  "2012": 1,
+  "2015": 4,
+  "2016": 2,
+  "2017": 2,
+  "2018": 1,
+  "2019": 1,
+  "2020": 2,
+  "2021": 2,
+  "2022": 2,
+  "2023": 3,
+  "2024": 1,
+  "2025": 5,
+  "2026": 8
+ }
+}
