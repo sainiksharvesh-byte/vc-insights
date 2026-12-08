@@ -631,10 +631,20 @@ wiki = "Pet"
 products = [
   { id = "pet_food", name = "Pet food (dog and cat)", terms = ["pet food", "dog food", "cat food", "pet treats"], alt = ["home_cooked_pet_food"] },
   { id = "home_cooked_pet_food", name = "Fresh and home-cooked pet food", terms = ["fresh pet food", "home-cooked pet food", "home cooked food for dogs"], alt = ["pet_food"] },
-  { id = "pet_services", name = "Pet grooming, vets and services", terms = ["pet grooming", "veterinary", "vet clinic", "pet boarding", "pet insurance"], alt = [] },
+  { id = "pet_services", name = "Pet grooming, vets and services", terms = ["pet grooming", "veterinary", "vet clinic", "pet salon", "dog grooming"], alt = ["pet_boarding", "pet_insurance"] },
   { id = "pet_accessories", name = "Pet accessories", terms = ["pet accessories", "pet toys", "dog collar"], alt = [] },
-  { id = "pet_health", name = "Pet health and vet care", terms = ["vet clinic", "veterinary clinic", "pet pharmacy", "pet supplements", "pet health"], alt = ["pet_services", "pet_insurance"] },
+  { id = "pet_health", name = "Pet health and vet care", terms = ["vet clinic", "veterinary clinic", "pet health", "pet hospital", "veterinary hospital"], alt = ["pet_services", "pet_pharmacy", "pet_insurance"] },
   { id = "pet_treats", name = "Pet treats and chews", terms = ["dog treats", "cat treats", "pet treats", "dog chews"], alt = ["pet_food"] },
+  { id = "cat_litter", name = "Cat litter", terms = ["cat litter", "kitty litter", "litter box", "litter boxes", "clumping litter"], alt = ["pet_accessories", "pet_food"] },
+  { id = "aquarium_fish", name = "Aquarium and fish supplies", terms = ["home aquarium", "aquarium fish", "fish tank", "aquarium supplies", "ornamental fish", "aquarium filter"], alt = ["pet_accessories", "birds_small_pets"] },
+  { id = "birds_small_pets", name = "Birds and small pets", terms = ["pet birds", "bird seed", "birdseed", "bird cage", "hamster", "guinea pig", "pet rabbit", "small pets"], alt = ["aquarium_fish", "pet_food"] },
+  { id = "pet_grooming_products", name = "Pet grooming and hygiene products", terms = ["dog shampoo", "pet shampoo", "cat shampoo", "flea and tick", "tick and flea", "anti-tick", "pet wipes", "pet deodoriser", "pet deodorizer"], alt = ["pet_services", "pet_health"] },
+  { id = "pet_beds_apparel", name = "Pet beds, clothing and carriers", terms = ["dog bed", "pet bed", "cat bed", "dog clothes", "pet apparel", "dog harness", "pet carrier", "dog leash"], alt = ["pet_accessories"] },
+  { id = "pet_boarding", name = "Pet boarding, daycare and walking", terms = ["pet boarding", "dog boarding", "pet daycare", "dog daycare", "pet sitting", "pet sitter", "dog walking", "dog walker", "pet hostel"], alt = ["pet_services", "dog_training"] },
+  { id = "dog_training", name = "Pet training and behaviour", terms = ["dog training", "dog trainer", "pet training", "puppy training", "pet behaviourist", "pet behaviorist", "obedience training"], alt = ["pet_boarding", "pet_services"] },
+  { id = "pet_tech", name = "Pet tech: trackers, smart feeders and cameras", terms = ["pet tech", "pettech", "GPS collar", "pet tracker", "smart pet feeder", "automatic pet feeder", "pet camera", "smart collar"], alt = ["pet_accessories", "smartwatch"] },
+  { id = "pet_adoption", name = "Pet adoption, shelters and breeders", terms = ["pet adoption", "adopt a dog", "adopt a pet", "animal shelter", "dog breeder", "dog breeders", "pet breeding", "puppy mill", "pet shop", "pet shops"], alt = ["pet_food", "pet_services"] },
+  { id = "pet_pharmacy", name = "Pet medicines and supplements", terms = ["pet pharmacy", "pet medicines", "pet supplements", "dog supplements", "dog deworming", "pet dewormer", "pet vaccine", "rabies vaccine for dogs"], alt = ["pet_health", "pet_grooming_products"] },
 ]
 
 # ======================================================================= RESTAURANTS & FOOD SERVICE
