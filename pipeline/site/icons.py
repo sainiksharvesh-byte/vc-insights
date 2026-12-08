@@ -81,6 +81,9 @@ SECTION = {
     "all": ("grid", "gray"), "coverage": ("layers", "teal"), "hot": ("trend", "orange"), "deals": ("coins", "green"),
     "industries": ("grid", "gray"), "companies": ("building", "blue"), "profile": ("building", "blue"),
     "investments": ("coins", "green"), "competitors": ("swap", "purple"),
+    "evidence": ("search", "teal"), "gaps": ("search", "purple"), "thesis": ("bulb", "pink"), "investors": ("coins", "green"),
+    "opps": ("rocket", "orange"), "radar": ("trend", "orange"), "watch": ("sparkle", "yellow"), "crowded": ("people", "red"),
+    "cooling": ("chart", "gray"), "space": ("sparkle", "green"), "untested": ("doc", "indigo"), "method": ("gear", "gray"),
 }
 
 

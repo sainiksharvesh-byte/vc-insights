@@ -43,7 +43,9 @@ def about_page(b, data, updated) -> str:
         ("explore.html", "Explore", "Pick an industry, then a product, and open its page. Every product page is a full research "
          "note, laid out the same way: the story so far, what is happening, leading players, all companies operating, new "
          "entrants and deals, what drives buying (from research), trends, market size, alternatives, research papers, IPO "
-         "filings, regulation and an investor checklist."),
+         "filings, regulation and an investor checklist. Each also shows how its research was done (methods, sample "
+         "sizes, places and people studied, and what is missing) and offers downloads: references for Zotero, Mendeley or "
+         "EndNote (BibTeX, RIS) and a research memo starter (Markdown) assembled from the page."),
         ("companies.html", "Companies", "The screener: every company and brand in the database in one sortable table. Filter by "
          "industry, status, founding year, revenue, profit or loss, valuation, money raised, employees, news attention, and by "
          "whether it has financials, recent funding, a Shark Tank pitch, packs on shelves or an NSE listing. Choose columns and "
@@ -53,6 +55,13 @@ def about_page(b, data, updated) -> str:
          "the figures, profile facts, charts), Financials (revenue, profit, loss, EBITDA by fiscal year, each linked to its "
          "headline), Funding & deals (rounds, amounts, investors, Shark Tank asks and deals, investments it made), Products "
          "(packs on shelves), Peers (revenue ranking and every competitor in its main product), News and Research."),
+        ("investors.html", "Investors", "Every investor named in a funding headline: deals, companies backed, industries, rounds "
+         "and the funds they invest alongside. Find who is active in a space or build a list of funds to pitch."),
+        ("opportunities.html", "Opportunity radar", "Every product placed by stated rules into white space (demand rising, little "
+         "capital), emerging, hot and funded, crowded, cooling or steady, with the signals behind each placement."),
+        ("gaps.html", "Research gaps", "For students and researchers: products where business activity outruns research, "
+         "thesis questions assembled from what existing studies leave out, and how Indian consumer research is done."),
+        ("watchlist.html", "Watchlist", "Star any product or company; the list stays in your browser and can be exported."),
         ("industries.html", "Industries", "Each industry with its products, companies table, deals, filings and research."),
         ("deals.html", "Deals", "Every funding, M&A and IPO headline, with round, amount, valuation and investors read from it."),
         ("theories.html", "Theories", "125 consumer-behaviour theories, each with its origin, founding paper, the Indian studies "
@@ -103,6 +112,10 @@ valuation marks, Shark Tank ask, packs on shelves, news momentum, peers ranked b
 consumer-behaviour theories explain it, with the papers.</li>
 <li><b>Sourcing</b>: screen thousands of companies by industry, size, profitability, funding and attention; download
 the list as CSV.</li>
+<li><b>Finding white space</b>: the opportunity radar shows where demand is rising before capital arrives, and where the
+field is already crowded.</li>
+<li><b>Writing a thesis or paper</b>: the research-gaps page shows under-studied products, untested theories and missing
+methods, places and people, with references ready to import.</li>
 </ul></section>
 <section id="pages"><h2>How the site is organised</h2>
 <div class="scroll"><table class="data left"><tbody>{pages_html}</tbody></table></div></section>

@@ -166,7 +166,7 @@
         tr.style.display = ok ? "" : "none";
         if (ok) n++;
       });
-      if (count) count.textContent = n.toLocaleString() + " of " + rows.length.toLocaleString() + " companies";
+      if (count) count.textContent = n.toLocaleString() + " of " + rows.length.toLocaleString() + " " + (form.getAttribute("data-noun") || "companies");
     }
     form.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(apply, 120); });
     form.addEventListener("change", apply);
@@ -208,8 +208,70 @@
       rows.forEach(function (tr) { if (tr.style.display !== "none") out.push(Array.prototype.map.call(tr.cells, cell).join(",")); });
       var a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([out.join("\n")], { type: "text/csv" }));
-      a.download = "companies.csv";
+      a.download = (id === "ct" ? "companies" : id) + ".csv";
       a.click();
     });
   });
+
+  // Watchlist: starred products and companies, kept in this browser (localStorage) only.
+  var WL = "vci-watchlist";
+  function wlGet() { try { return JSON.parse(localStorage.getItem(WL) || "[]"); } catch (e) { return []; } }
+  function wlSet(v) { try { localStorage.setItem(WL, JSON.stringify(v)); } catch (e) {} }
+  var rootHref = (document.querySelector("a.brand") || {}).getAttribute ? document.querySelector("a.brand").getAttribute("href").replace("index.html", "") : "";
+  document.querySelectorAll("button.watch[data-watch]").forEach(function (btn) {
+    var key = btn.getAttribute("data-watch");
+    function paint() {
+      var on = wlGet().some(function (x) { return x.key === key; });
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.textContent = on ? "★ Watching" : "☆ Watch";
+    }
+    btn.addEventListener("click", function () {
+      var list = wlGet(), i = list.findIndex(function (x) { return x.key === key; });
+      if (i >= 0) list.splice(i, 1);
+      else list.unshift({ key: key, name: btn.getAttribute("data-name"), href: btn.getAttribute("data-href"), at: new Date().toISOString().slice(0, 10) });
+      wlSet(list); paint();
+    });
+    paint();
+  });
+  var box = document.getElementById("watchlist");
+  function wlRender() {
+    if (!box) return;
+    var list = wlGet();
+    if (!list.length) { box.innerHTML = '<p class="muted">Nothing starred yet. Open any product or company and press ☆ Watch.</p>'; return; }
+    var groups = { p: "Products", c: "Companies" }, html = "";
+    ["p", "c"].forEach(function (g) {
+      var items = list.filter(function (x) { return x.key.charAt(0) === g; });
+      if (!items.length) return;
+      html += "<h3>" + groups[g] + " (" + items.length + ")</h3><ul class=\"plain wl\">";
+      items.forEach(function (x) {
+        var a = document.createElement("a"); a.href = rootHref + x.href; a.textContent = x.name;
+        html += "<li>" + a.outerHTML + ' <span class="muted small">added ' + (x.at || "") + '</span> <button type="button" class="wl-rm" data-k="' +
+                x.key.replace(/"/g, "") + '">Remove</button></li>';
+      });
+      html += "</ul>";
+    });
+    box.innerHTML = html;
+    box.querySelectorAll(".wl-rm").forEach(function (b) {
+      b.addEventListener("click", function () { wlSet(wlGet().filter(function (x) { return x.key !== b.getAttribute("data-k"); })); wlRender(); });
+    });
+  }
+  wlRender();
+  var ex = document.getElementById("wl-export"), im = document.getElementById("wl-import"), cl = document.getElementById("wl-clear");
+  if (ex) ex.addEventListener("click", function () {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(wlGet(), null, 1)], { type: "application/json" }));
+    a.download = "watchlist.json"; a.click();
+  });
+  if (im) im.addEventListener("change", function () {
+    var f = im.files[0]; if (!f) return;
+    f.text().then(function (t) {
+      try {
+        var add = JSON.parse(t).filter(function (x) { return x && typeof x.key === "string" && typeof x.href === "string" && !/^[a-z]+:/i.test(x.href); });
+        var list = wlGet(), keys = list.map(function (x) { return x.key; });
+        add.forEach(function (x) { if (keys.indexOf(x.key) < 0) list.push({ key: x.key, name: String(x.name || x.key), href: x.href, at: x.at || "" }); });
+        wlSet(list); wlRender();
+      } catch (e) { alert("That file is not a watchlist export."); }
+    });
+  });
+  if (cl) cl.addEventListener("click", function () { if (confirm("Remove everything from your watchlist?")) { wlSet([]); wlRender(); } });
 })();

@@ -46,15 +46,41 @@ def _index() -> tuple[dict[str, str], dict[str, list[tuple[str, ...]]]]:
     return {pid: p["industry"] for pid, p in prods.items()}, need
 
 
+@lru_cache(maxsize=None)
+def _word_index() -> tuple[dict[str, list[tuple[str, int]]], dict[str, int]]:
+    """word -> (product, term number) for terms whose first word, or first words run together ("ecommerce"
+    for "e-commerce", "momand" for "mom-and-pop"), is that word; and each product's position, for the usual order."""
+    _, need = _index()
+    idx: dict[str, list[tuple[str, int]]] = {}
+    for pid, terms in need.items():
+        for ti, pieces in enumerate(terms):
+            if not pieces:
+                continue
+            for key in {"".join(pieces[:k]) for k in range(1, len(pieces) + 1)}:     # "mom", "momand", "momandpop"…
+                idx.setdefault(key, []).append((pid, ti))
+    return idx, {pid: i for i, pid in enumerate(need)}
+
+
 def products_in(text: str, industry: str | None = None) -> list[str]:
-    """Products named in `text`; limited to one industry if given."""
+    """Products named in `text`; limited to one industry if given. Words of the text are looked up in an
+    index of term words, and only those candidates are checked with the term's regular expression."""
     if not text:
         return []
     ind, need = _index()
+    idx, order = _word_index()
     low = text.lower()
+    words = set(re.findall(r"[a-z0-9]+", low))
+    words |= {w[:-1] for w in words if w.endswith("s")}          # plurals: "shampoos" can match "shampoo"
     pats = product_patterns()
-    return [pid for pid in pats if (industry is None or ind[pid] == industry)
-            and any(all(x in low for x in pieces) and pat.search(text) for pieces, pat in zip(need[pid], pats[pid]))]
+    found = set()
+    for w in words:
+        for pid, ti in idx.get(w, ()):
+            if pid in found or (industry is not None and ind[pid] != industry):
+                continue
+            pieces = need[pid][ti]
+            if all(x in low for x in pieces) and pats[pid][ti].search(text):
+                found.add(pid)
+    return sorted(found, key=order.get)
 
 
 @lru_cache(maxsize=None)

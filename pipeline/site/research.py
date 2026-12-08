@@ -36,7 +36,8 @@ DEAL_EVENTS = {"funding", "acquisition", "ipo"}
 
 
 def norm_name(s: str) -> str:
-    return re.sub(r"[^a-z0-9&]+", " ", s.lower().replace("’", "'")).strip()
+    """Comparable form of a company name; "Kwality Wall's" and "Kwality Walls" give the same."""
+    return re.sub(r"[^a-z0-9&]+", " ", s.lower().replace("’", "").replace("'", "")).strip()
 
 
 # ----------------------------------------------------------------- linking
@@ -59,12 +60,19 @@ class Links:
         linked = {i for ids in own.values() for i in ids}
         self.theory_found = {th: [i for i in f.get("papers", []) if i in data.papers]
                              for th, f in getattr(data, "theory_files", {}).items()}
-        for i in {i for ids in self.theory_found.values() for i in ids} - linked:
-            p = data.papers[i]
+        # every paper in the database (found for any product or theory) joins each other product it is
+        # about, when it passes that product's relevance rule: a paper on snacks and ice cream counts for both
+        owned = {t: set(ids) for t, ids in own.items()}
+        for i, p in data.papers.items():
             text = p["title"] + " " + (p.get("abstract") or "")
             for t in products_in(text):
-                if T[t]["kind"] == "product" and paper_relevant(p["title"], p.get("abstract") or "", t):
+                if T[t]["kind"] == "product" and i not in owned[t] and paper_relevant(p["title"], p.get("abstract") or "", t):
                     own[t].append(i)
+                    owned[t].add(i)
+        # how each study was done (method, sample, place, population), read by fixed rules
+        from ..evidence import profile
+        for p in data.papers.values():
+            p["_ev"] = profile(p)
         self.papers = {}
         for t, v in T.items():
             ids = list(own[t])
@@ -196,6 +204,19 @@ class Links:
 
     def deals(self, t, since=YEAR_AGO):
         return [a for a in self.articles.get(t, []) if a["event"] in DEAL_EVENTS and a["published"] >= since]
+
+    def untested_theories(self, t) -> list[tuple[str, int]]:
+        """Theories found in papers on sibling products of the same category but in none on this product."""
+        T = self.data.products
+        if T[t]["kind"] != "product":
+            return []
+        mine = self.theories_for(t)
+        cat = T[t]["category"]
+        other = Counter()
+        for s in T[cat]["products"]:
+            if s != t:
+                other.update(self.theories_for(s))
+        return [(th, n) for th, n in other.most_common() if th not in mine and n >= 2 and th in self.data.theories]
 
     def theories_for(self, t) -> Counter:
         return Counter(th for p in self.papers[t] for th in p["theories"])
@@ -355,6 +376,54 @@ def summary_html(t, data) -> str:
 
 # ----------------------------------------------------------------- topic dossier
 
+def watch_button(key: str, name: str, href: str) -> str:
+    """Star button that saves an item to the reader's watchlist (kept in their browser only)."""
+    return (f'<button class="watch" type="button" data-watch="{E(key)}" data-name="{E(name)}" data-href="{E(href)}" '
+            f'aria-pressed="false" title="Add to your watchlist (saved in this browser)">☆ Watch</button>')
+
+
+def _bar_rows(counter, names, total, limit=8) -> str:
+    rows = ""
+    for k, n in counter.most_common(limit):
+        pct = round(100 * n / max(total, 1))
+        rows += (f'<tr><td>{E(names.get(k, k))}</td><td class="num">{n:,}</td>'
+                 f'<td class="barcell"><span class="minibar" style="width:{pct}%"></span><small>{pct}%</small></td></tr>')
+    return rows
+
+
+def evidence_html(t, papers, L, data) -> str:
+    from ..evidence import GROUP_NAMES, METHOD_NAMES, REGION, gaps, summarise
+    ev = summarise(papers)
+    if not papers:
+        return (f'<ul class="insights">{"".join(f"<li>{E(g)}</li>" for g in gaps(ev))}</ul>'
+                '<p class="muted">Research gaps across all products: <a href="../gaps.html">Research gaps and thesis ideas</a>.</p>')
+    tiles = [(f"{ev['papers']:,}", "studies", ""),
+             (f"{ev['quant']:,}", "quantitative (survey, SEM, regression)", ""),
+             (f"{ev['causal']:,}", "experiments or choice studies", ""),
+             (f"{ev['median_n']:,}" if ev["median_n"] else "–", "typical sample (median)", ""),
+             (f"{ev['total_n']:,}" if ev["total_n"] else "–", "people surveyed in all", "")]
+    tbl = lambda title, rows: (f'<div><h3>{title}</h3><table class="data plain ev"><tbody>{rows}</tbody></table></div>' if rows else "")
+    regions = {r: r for r in REGION}
+    body = ('<div class="tiles">' + "".join(f'<div class="tile"><div class="tv">{v}</div><div class="tl">{E(l)}</div></div>'
+                                           for v, l, _ in tiles) + '</div>')
+    body += ('<div class="grid2">' + tbl("Methods", _bar_rows(ev["methods"], METHOD_NAMES, ev["papers"]))
+             + tbl("Who was studied", _bar_rows(ev["groups"], GROUP_NAMES, ev["papers"]))
+             + tbl("Where in India (region)", _bar_rows(ev["regions"], regions, ev["papers"]))
+             + tbl("Where in India (state)", _bar_rows(ev["states"], {}, ev["papers"], 10)) + '</div>')
+    g = gaps(ev)
+    if g:
+        body += '<h3>Not covered yet</h3><ul class="insights">' + "".join(f"<li>{E(x)}</li>" for x in g) + '</ul>'
+    untested = L.untested_theories(t) if hasattr(L, "untested_theories") else []
+    if untested:
+        body += ('<p class="small">Theories used in other studies of this category but not yet tested on this product: '
+                 + ", ".join(f'<a href="../theory/{E(th)}.html">{E(data.theories[th]["name"])}</a> ({n})' for th, n in untested[:6])
+                 + '.</p>')
+    body += (f'<p class="small"><b>Cite these studies:</b> <a href="{E(t)}.bib" download>BibTeX</a> · '
+             f'<a href="{E(t)}.ris" download>RIS (Zotero, Mendeley, EndNote)</a> · '
+             f'<a href="../gaps.html">Research gaps across all products</a></p>')
+    return body
+
+
 def topic_page(b, data, L: Links, t, updated) -> str:
     T = data.products
     v = T[t]
@@ -380,11 +449,13 @@ def topic_page(b, data, L: Links, t, updated) -> str:
     siblings = [p for p in cat["products"] if p != t] if not is_cat else v["products"]
     toc = [("now", "What's happening"), ("players", "Leading players"), ("companies", "All companies"), ("entrants", "New entrants and deals"),
            ("buying", "What drives buying"), ("trends", "Trends"), ("market", "Market size"),
-           ("alternatives", "Alternatives"), ("research", "Research"), ("filings", "From IPO filings"),
+           ("alternatives", "Alternatives"), ("evidence", "How it's been studied"), ("research", "Research"),
+           ("filings", "From IPO filings"),
            ("regulation", "Regulation"), ("checklist", "Investor checklist")]
     s = L.mom[t]
     toc.insert(0, ("summary", "The story"))
-    parts = [crumb, f'<div class="page-head">{industry_icon(v["industry"], "xl")}<div><h1>{E(v["name"])}</h1>{badge(s)}</div></div>',
+    parts = [crumb, f'<div class="page-head">{industry_icon(v["industry"], "xl")}<div><h1>{E(v["name"])}</h1>{badge(s)}</div>'
+                    f'{watch_button("p:" + t, v["name"], "product/" + t + ".html")}</div>',
              f'<p class="lede">{"Category" if is_cat else "Product"} in {E(ind["name"])}. Updated daily from '
              f'research papers, news and IPO filings; every item links to its source.</p>',
              ]
@@ -522,6 +593,9 @@ def topic_page(b, data, L: Links, t, updated) -> str:
              + "".join(f'<button class="chip" data-k="{k}">{E(TYPE_NAMES.get(k, k))} ({n})</button>' for k, n in kinds.most_common())
              + '</div>') if len(kinds) > 1 else ""
     tf = data.topic_files.get(t) or {}
+    parts.append(section("evidence", "How it has been studied", evidence_html(t, papers, L, data),
+                         "The evidence behind the buying drivers: methods, sample sizes, places and people in the Indian "
+                         "studies above, read from each abstract by fixed rules; and what the research has not covered yet."))
     parts.append(section("research", f"Research papers and theses ({len(papers)})",
                          ('<div class="filters"><input class="lf" data-for="plist" type="search" placeholder="Filter papers, e.g. trust, rural, Gen Z"></div>'
                           + chips + f'<ul class="papers" id="plist">{"".join(paper_item(p, data.theories) for p in papers)}</ul>')

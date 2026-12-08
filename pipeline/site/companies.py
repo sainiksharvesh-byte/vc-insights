@@ -24,6 +24,7 @@ from ..collectors.companies_wd import load_all as load_wd, norm
 from ..collectors.news import EVENT_NAMES
 from ..deals import INR_PER_USD, money, parse
 from ..finparse import parse as fin_parse
+from .research import watch_button
 from ..extract.news_names import GENERIC, KEEP_KINDS, _norm
 from ..filestore import read_json
 from ..newsclean import wrong_topic
@@ -61,10 +62,26 @@ NOT_COMPANY_DESC = re.compile(r"^(branch|non[- ]?profit|ngo|charit|university|co
                               r"government (department|ministry|agency)|ministry)", re.I)
 
 
+# a Wikidata match that is a work, place, person or dish ("Indian supernatural multilingual television series")
+NOT_COMPANY_KIND = re.compile(r"\b(television series|tv series|web series|soap opera|film|movie|album|song|single|novel|"
+                              r"book|video game|village|town|city|district|river|lake|mountain|temple|deity|goddess|god|"
+                              r"festival|dish|cuisine|species|genus|plant|actor|actress|singer|politician|cricketer|"
+                              r"character|award|stadium|railway station|airport)$", re.I)
+INVESTOR_NAME = re.compile(r"\b(capital|ventures?|vc|venture partners|partners|fund|funds|investments?|investors|angels?|"
+                           r"angel network|equity|asset management|family office|holdings)\b", re.I)
+
+
 def not_company(r: dict) -> bool:
     """Wikidata items that came in through a business-like statement but are not companies:
-    branches, non-profits, universities, government departments."""
-    return bool(set(r.get("type", [])) & NOT_COMPANY_TYPES) or bool(NOT_COMPANY_DESC.search(r.get("description", "")))
+    branches, non-profits, universities, government departments, and works, places and people."""
+    desc = (r.get("description") or "").strip()
+    return (bool(set(r.get("type", [])) & NOT_COMPANY_TYPES) or bool(NOT_COMPANY_DESC.search(desc))
+            or bool(NOT_COMPANY_KIND.search(desc)))
+
+
+def possessive(k: str) -> str:
+    """'kwality wall s' (from Kwality Wall's) -> 'kwality walls', so both spellings are one company."""
+    return re.sub(r"\b(\w+) s\b", r"\1s", k)
 
 
 SHELF_SUFFIX = re.compile(r"\s+(?:ice ?creams?|foods?|food products|products|beverages|cosmetics|naturals|pvt|private)$")
@@ -238,7 +255,7 @@ class Registry:
             deal = parse(a["title"]) if a["event"] in DEAL else None
             subjects = [n for n in seen.values() if n["role"] == "subject"]
             for k, n in seen.items():
-                key = lookup.get(k) or by_norm.get(k) or "n:" + k
+                key = lookup.get(k) or by_norm.get(k) or by_norm.get(possessive(k)) or "n:" + possessive(k)
                 c = get(key, n["name"])
                 c["articles"].append(a)
                 c["segments"].update(topics)
@@ -315,6 +332,7 @@ class Registry:
             c = get(key, p["company"])
             c["fin"].append({**p, "a": it})
             c["segments"].update(t for t in topics if not wrong_topic(it["title"], T[t]))
+        self._merge_variants()
         # names, slugs, primary segment
         used = set()
         for key, c in self.cos.items():
@@ -339,8 +357,15 @@ class Registry:
             cats = [t for t, _ in c["segments"].most_common() if T[t]["kind"] == "category"]
             c["primary"] = (prods or cats or [None])[0]
             c["industry"] = (T[c["primary"]]["industry"] if c["primary"] else c.get("filing_industry") or c.get("industry_hint")) or None
+            # investors are listed in the investor index, not as companies of a segment
+            c["investor"] = bool(not c["shelf"] and not c["fin"] and not c["sharktank"] and not c["filing"]
+                                 and (c["invested"] and not c["deals"] or INVESTOR_NAME.search(c["name"]) and not c["wd"]))
+            if c["investor"]:
+                c["industry"] = None
         self.by_segment = defaultdict(list)
         for c in self.cos.values():
+            if c["investor"]:
+                continue
             for t in c["segments"]:
                 self.by_segment[t].append(c)
                 cat = T[t]["category"]
@@ -351,6 +376,33 @@ class Registry:
             if c["industry"]:
                 self.by_industry[c["industry"]].append(c)
         self._papers()
+
+    def _merge_variants(self):
+        """One company per spelling family: "n:" entries whose spacing-free key equals another entry's
+        (Kwality Wall's / Kwality Walls, Milky Mist / Milkymist) join it; a Wikidata record wins."""
+        groups = defaultdict(list)
+        for key in self.cos:
+            base = key[2:] if key.startswith("n:") else norm(self.cos[key]["wd"]["name"]) if self.cos[key]["wd"] else key
+            groups[compact(possessive(base))].append(key)
+        for keys in groups.values():
+            if len(keys) < 2:
+                continue
+            keys.sort(key=lambda k: (k.startswith("n:"), -sum(self.cos[k]["names"].values())))
+            head = self.cos[keys[0]]
+            for k in keys[1:]:
+                if not k.startswith("n:"):
+                    continue                                    # two Wikidata records stay apart
+                c = self.cos.pop(k)
+                for f in ("names", "segments", "owners"):
+                    head[f].update(c[f])
+                for f in ("articles", "deals", "invested", "fin", "sharktank", "st_updates"):
+                    head[f] += [x for x in c[f] if x not in head[f]]
+                for pid, packs in c["shelf"].items():
+                    head["shelf"][pid] += packs
+                head["filing"] = head["filing"] or c["filing"]
+                for f in ("filing_industry", "industry_hint"):
+                    if c.get(f) and not head.get(f):
+                        head[f] = c[f]
 
     def _papers(self):
         """Research papers that name a company (multi-word names anywhere; one-word names only in papers
@@ -717,7 +769,7 @@ def insights(R, c, s, year_ago) -> list[str]:
     if p:
         ranked = R.cached(("news", p), lambda: {id(o): i for i, o in enumerate(
             sorted(R.by_segment.get(p, []), key=lambda o: -n12(o, year_ago)), 1)})
-        if n12(c, year_ago) and len(ranked) >= 3:
+        if n12(c, year_ago) and len(ranked) >= 3 and id(c) in ranked:
             out.append(f'#{ranked[id(c)]} of {len(ranked)} companies in {E(T[p]["name"])} by news attention over 12 months.')
     bits = [x for x in (f'founded {E(s["founded"])}' if s["founded"] else "", f'based in {E(s["hq"])}' if s["hq"] else "",
                         E(s["status"].lower()) if s["status"] else "") if x]
@@ -782,7 +834,7 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
             f'<div class="badges">{"".join(f"<span class=tag>{E(x)}</span>" for x in [s["status"], *(["Defunct"] if w.get("dissolved") else [])] if x)}'
             f'{"".join(f"<span class=tag>{E(t)}</span>" for t in w.get("tickers", [])[:2])}'
             + (f'<span class="tag">NSE{" SME" if c["nse"]["board"] == "sme" else ""}: {E(c["nse"]["symbol"])}</span>' if c.get("nse") else "")
-            + '</div></div></div>'
+            + '</div></div>' + watch_button("c:" + c["slug"], c["name"], "co/" + c["slug"] + ".html") + '</div>'
             + (f'<p class="lede">{E(w["description"][:1].upper() + w["description"][1:])}.</p>' if w.get("description") else ""))
     figs = key_strip(c, s, w)
     facts = [("What it is", L("type", 4)), ("Industry", L("industry")), ("Products", L("products", 10)),

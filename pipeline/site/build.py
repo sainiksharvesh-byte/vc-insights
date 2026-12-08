@@ -231,10 +231,10 @@ class Data:
 
 # ----------------------------------------------------------------- page shell
 
-NAV = [("index.html", "Overview"), ("explore.html", "Explore"), ("deals.html", "Deals"),
-       ("industries.html", "Industries"), ("theories.html", "Theories"), ("companies.html", "Companies"),
-       ("insights.html", "Filing insights"), ("pipeline.html", "IPO pipeline"), ("method.html", "Method"),
-       ("about.html", "About")]
+NAV = [("index.html", "Overview"), ("explore.html", "Explore"), ("industries.html", "Industries"),
+       ("companies.html", "Companies"), ("investors.html", "Investors"), ("deals.html", "Deals"),
+       ("opportunities.html", "Radar"), ("gaps.html", "Research gaps"), ("theories.html", "Theories"),
+       ("about.html", "About"), ("watchlist.html", "★ Watchlist")]
 
 
 def page(title: str, body: str, root: str = "", active: str = "", updated: str = "") -> str:
@@ -252,7 +252,9 @@ def page(title: str, body: str, root: str = "", active: str = "", updated: str =
 <main class="wrap">{body}</main>
 <footer class="wrap"><p>Every item links to its source: research papers (OpenAlex), news headlines (Google News), IPO filings
 (SEBI) and government data. Numbers from filings are checked against the page they came from. Updated {E(updated)} ·
-<a href="{root}method.html">How this works</a> · <a href="{root}about.html">About this tool</a></p></footer>
+<a href="{root}method.html">How this works</a> · <a href="{root}about.html">About this tool</a> ·
+<a href="{root}insights.html">Filing insights</a> · <a href="{root}pipeline.html">IPO pipeline</a> ·
+<a href="{root}watchlist.html">Your watchlist</a></p></footer>
 <div id="tip" role="tooltip"></div><script src="{root}assets/site.js?v={V}"></script></body></html>"""
 
 
@@ -817,6 +819,8 @@ def build(db_path: Path = DB_PATH, out: Path = OUT) -> dict:
         write(f"industry/{iid}.html", industry_page(data, iid, data.industries.get(iid, {"name": "Other", "sector": "other"}),
                                                     by_ind.get(iid, []), updated))
     write("index.html", home(data, updated))
+    from . import workbench
+    print(workbench.write_all(sys.modules[__name__], data, out, updated))
     from .about import about_page
     write("about.html", about_page(sys.modules[__name__], data, updated))
     write("industries.html", industries_page(data, by_ind, updated))
