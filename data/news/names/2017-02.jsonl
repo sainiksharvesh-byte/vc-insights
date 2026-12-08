@@ -1,3 +1,5 @@
+{"at": "2026-12-08T15:51:44+00:00", "id": "3cc0435dbc522354", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "TJSB", "new": false, "parent": "", "role": "subject"}], "published": "2017-02-07T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:42:09+00:00", "id": "69576d5904e52fcd", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Steelbird", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Ignyte", "new": true, "parent": "", "role": "other"}], "published": "2017-02-20T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T12:17:09+00:00", "id": "840c5031a2989fd6", "model": "qwen3.5:9b", "names": [], "published": "2017-02-16T08:00:00+00:00", "v": 2}
+{"at": "2026-12-08T14:59:07+00:00", "id": "e26221eb7d0601ff", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Rasna", "new": false, "parent": "", "role": "subject"}], "published": "2017-02-23T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:51:25+00:00", "id": "f66b66007b7484b2", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Samsung India", "new": false, "parent": "", "role": "subject"}], "published": "2017-02-15T08:00:00+00:00", "v": 2}

@@ -1,3 +1,4 @@
+{"at": "2026-12-08T15:02:48+00:00", "id": "03e5ae42e96a584c", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Spotify", "new": false, "parent": "", "role": "subject"}], "published": "2019-12-18T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:06:55+00:00", "id": "08494b7cf5963d87", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "White Owl", "new": true, "parent": "", "role": "subject"}], "published": "2019-12-05T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:02:08+00:00", "id": "1c8387ac3164262c", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Maggi", "new": true, "parent": "", "role": "subject"}], "published": "2019-12-29T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T13:25:49+00:00", "id": "2d3c6a74d00df6bc", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Mankind Pharma", "new": true, "parent": "", "role": "subject"}], "published": "2019-12-05T08:00:00+00:00", "v": 2}

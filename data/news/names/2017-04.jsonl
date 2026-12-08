@@ -7,5 +7,6 @@
 {"at": "2026-12-07T14:40:58+00:00", "id": "a6dbd4ef347787ae", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Beurer", "new": false, "parent": "", "role": "subject"}], "published": "2017-04-07T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:52:12+00:00", "id": "bb1f5328abd9be9d", "model": "qwen3.5:9b", "names": [], "published": "2017-04-27T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:06:44+00:00", "id": "cca4a7b0446a1560", "model": "qwen3.5:9b", "names": [], "published": "2017-04-27T07:00:00+00:00", "v": 2}
+{"at": "2026-12-08T15:10:00+00:00", "id": "df13a7e27160c265", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "MyChoize", "new": true, "parent": "", "role": "subject"}], "published": "2017-04-26T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:37:57+00:00", "id": "e0fcf329809c2107", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Be U Salons", "new": true, "parent": "", "role": "subject"}], "published": "2017-04-18T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:38:12+00:00", "id": "eca576ba50bde037", "model": "qwen3.5:9b", "names": [], "published": "2017-04-20T07:00:00+00:00", "v": 2}

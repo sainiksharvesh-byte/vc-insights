@@ -1,5 +1,6 @@
 {"at": "2026-12-05T07:43:32+00:00", "id": "55497b04ea5e1445", "model": "qwen3.5:9b", "names": [], "published": "2015-07-02T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:54:14+00:00", "id": "63d039c37abd5026", "model": "qwen3.5:9b", "names": [], "published": "2015-07-10T07:00:00+00:00", "v": 2}
+{"at": "2026-12-08T15:51:44+00:00", "id": "65b416b472d1d8b7", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "HDFC Bank", "new": false, "parent": "", "role": "subject"}], "published": "2015-07-03T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:12:19+00:00", "id": "9f898049ee84e1d5", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Myra Vineyards", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Misfit", "new": false, "parent": "", "role": "other"}], "published": "2015-07-29T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:55:31+00:00", "id": "c452f06128cf2ccb", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "JoybyNature", "new": true, "parent": "", "role": "subject"}], "published": "2015-07-21T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:02:32+00:00", "id": "cc37c261029b654a", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "freedom", "new": true, "parent": "", "role": "subject"}], "published": "2015-07-16T07:00:00+00:00", "v": 2}

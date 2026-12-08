@@ -1,2 +1,3 @@
+{"at": "2026-12-08T15:51:44+00:00", "id": "4a0b53187dcdd458", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Mondelez", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Cadbury Glow", "new": true, "parent": "Mondelez", "role": "other"}], "published": "2014-08-27T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:40:58+00:00", "id": "94564ce55a8d8225", "model": "qwen3.5:9b", "names": [], "published": "2014-08-28T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:02:32+00:00", "id": "d02fec75a1ba4fcc", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "ABT", "new": false, "parent": "", "role": "subject"}], "published": "2014-08-26T07:00:00+00:00", "v": 2}
