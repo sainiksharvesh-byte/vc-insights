@@ -44,6 +44,12 @@
  "apparel": [
   "biz:2026-09"
  ],
+ "aquarium_fish": [
+  "biz:2026-09"
+ ],
+ "art_craft": [
+  "biz:2026-09"
+ ],
  "athleisure": [
   "biz:2026-09"
  ],
@@ -98,6 +104,9 @@
  "bakery_fresh": [
   "biz:2026-09"
  ],
+ "baking_supplies": [
+  "biz:2026-09"
+ ],
  "banking": [
   "biz:2026-09"
  ],
@@ -134,7 +143,13 @@
  "besan_sooji_poha": [
   "biz:2026-09"
  ],
+ "bicycles": [
+  "biz:2026-09"
+ ],
  "bike_taxis": [
+  "biz:2026-09"
+ ],
+ "birds_small_pets": [
   "biz:2026-09"
  ],
  "biscuits": [
@@ -158,6 +173,69 @@
  "bonds": [
   "biz:2026-09"
  ],
+ "books_publishing": [
+  "biz:2026-09"
+ ],
+ "brand:airtel payments bank": [
+  "1y"
+ ],
+ "brand:amazon pay": [
+  "1y"
+ ],
+ "brand:american express india": [
+  "1y"
+ ],
+ "brand:axis bank cards": [
+  "1y"
+ ],
+ "brand:bharatpe": [
+  "1y"
+ ],
+ "brand:bhim": [
+  "1y"
+ ],
+ "brand:cred": [
+  "1y"
+ ],
+ "brand:fampay": [
+  "1y"
+ ],
+ "brand:freecharge": [
+  "1y"
+ ],
+ "brand:google pay": [
+  "1y"
+ ],
+ "brand:hdfc bank cards": [
+  "1y"
+ ],
+ "brand:icici bank cards": [
+  "1y"
+ ],
+ "brand:jiopay": [
+  "1y"
+ ],
+ "brand:kiwi": [
+  "1y"
+ ],
+ "brand:mobikwik": [
+  "1y"
+ ],
+ "brand:paytm": [
+  "1y"
+ ],
+ "brand:phonepe": [
+  "1y"
+ ],
+ "brand:sbi card": [
+  "1y"
+ ],
+ "brand:slice": [
+  "1y"
+ ],
+ "brand:super.money": [
+  "1y"
+ ],
  "brandy": [
   "biz:2026-09"
  ],
@@ -174,6 +252,12 @@
   "biz:2026-09"
  ],
  "cakes_bakery": [
+  "biz:2026-09"
+ ],
+ "cameras": [
+  "biz:2026-09"
+ ],
+ "canned_food": [
   "biz:2026-09"
  ],
  "car_care": [
