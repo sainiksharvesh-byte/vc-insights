@@ -1,0 +1,42 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-08T02:37:31+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058867855",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nestea Iced Tea Lemon flavour",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "GuppyMoms"
+   ],
+   "code": "8908019267198",
+   "db": "food",
+   "labels": [],
+   "name": "Lemon Iced Tea",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Lipton"
+   ],
+   "code": "8902080000586",
+   "db": "food",
+   "labels": [],
+   "name": "Ice Tea Lemon Flavour",
+   "owner": "",
+   "quantity": "250 ml"
+  }
+ ]
+}

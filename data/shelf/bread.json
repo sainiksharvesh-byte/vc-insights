@@ -1,0 +1,5141 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-08T02:37:23+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043551548",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Modern 100% Whole Wheat Bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043552644",
+   "db": "food",
+   "labels": [],
+   "name": "Modern Sandwich Supreme Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063338593",
+   "db": "food",
+   "labels": [],
+   "name": "100% Whole Wheat Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059185",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Clean Label Promise"
+   ],
+   "name": "Zero Maida Whole Wheat Bread",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Toastea Premium Bake Rusk with Real Elaichi",
+   "owner": "",
+   "quantity": "183gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325920",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Toastea Premium Bake Rusk with Real Elaichi",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "8906031251140",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chakote Milk Toast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wibs"
+   ],
+   "code": "8906029110022",
+   "db": "food",
+   "labels": [],
+   "name": "Sliced Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Modern"
+   ],
+   "code": "8904043554716",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crem Treat Vanilla Crem bun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325036",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia toastea 250gm",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "modern"
+   ],
+   "code": "8904043551579",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "multgrain bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "8906001387114",
+   "db": "food",
+   "labels": [],
+   "name": "Multi Grain High Fibre Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063341500",
+   "db": "food",
+   "labels": [],
+   "name": "White bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia",
+    "Toastea"
+   ],
+   "code": "8901063325760",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Bake Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "8906001388609",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Sliced Brown Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906007610124",
+   "db": "food",
+   "labels": [
+    "Veg brown bread"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059178",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Multi Grain Bread - Zero Maida Bread",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "8906031251720",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Masti Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ajit",
+    "Diwadakar's"
+   ],
+   "code": "8906049252481",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Diwadakar's Ajit Sandwich bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059154",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043551555",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Atta Shakti",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043551586",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Britania"
+   ],
+   "code": "8901063343450",
+   "db": "food",
+   "labels": [],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004411003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rusky",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "WIBS"
+   ],
+   "code": "8906029110015",
+   "db": "food",
+   "labels": [],
+   "name": "WIBS BREAD",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719122910",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle real elaichi rusk 182gm",
+   "owner": "",
+   "quantity": "182g"
+  },
+  {
+   "brands": [
+    "The Baker’s Dozen"
+   ],
+   "code": "8906076132640",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Whole Wheat Loaf",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553002458",
+   "db": "food",
+   "labels": [],
+   "name": "udad papad",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063338555",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Whole Wheat Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "8906001381143",
+   "db": "food",
+   "labels": [],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "English recipe"
+   ],
+   "code": "8906023811147",
+   "db": "food",
+   "labels": [],
+   "name": "8906023811147",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Everyday"
+   ],
+   "code": "8908001032049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everyday Milk Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020460676",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Atta Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020460027",
+   "db": "food",
+   "labels": [],
+   "name": "White Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063344129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Sandwich Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043551494",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Modern Fruity Bread",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063342354",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sandwich white bread",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Jabsons"
+   ],
+   "code": "8904067700755",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jabsons methi papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Royal Toast"
+   ],
+   "code": "8903363006837",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real Elaichi Toasted Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "modern"
+   ],
+   "code": "8904043551524",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "modern family special bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059307",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004411119",
+   "db": "food",
+   "labels": [],
+   "name": "rusky classic toast 10 MRP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kairali"
+   ],
+   "code": "0795152983935",
+   "db": "food",
+   "labels": [],
+   "name": "Millet Bread",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "8906031251225",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chakote Milk Toast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Modern"
+   ],
+   "code": "8904043551531",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906007612913",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kwality Kreamy Magic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kitty"
+   ],
+   "code": "8902027006169",
+   "db": "food",
+   "labels": [],
+   "name": "Kitty Brown Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063338623",
+   "db": "food",
+   "labels": [],
+   "name": "Multi Grain Bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063342934",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Whole Wheat Sandwich Bread",
+   "owner": "",
+   "quantity": "450 g"
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020580138",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Whole Wheat Chapati",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059246",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zero Maida Protein Bread",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719125638",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle Rusk Real Elaichi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553535208",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Udad papad",
+   "owner": "",
+   "quantity": "56g"
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "8906031251980",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chakote Rusk King",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063341852",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325784",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toastea Rusk",
+   "owner": "",
+   "quantity": "275 g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020460010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Harvest Gold White Bread",
+   "owner": "",
+   "quantity": "700 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063342910",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "bonn"
+   ],
+   "code": "8904474000530",
+   "db": "food",
+   "labels": [],
+   "name": "BONN Prime Time Brown Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "8906001387039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "English Oven Milk Sliced White Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063343276",
+   "db": "food",
+   "labels": [],
+   "name": "Multi Grain Bread",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "La Americana"
+   ],
+   "code": "8904474000189",
+   "db": "food",
+   "labels": [],
+   "name": "La Americana Wholewheat Brown Bread",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059208",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zero Maida Bombay Pav",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461116",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rolez Danish Bun",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Bakers dozen"
+   ],
+   "code": "8906076131698",
+   "db": "food",
+   "labels": [],
+   "name": "Sourdough. Pav",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Baker's Dozen"
+   ],
+   "code": "8906076131223",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Lavash",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Golden Bite"
+   ],
+   "code": "8908002735321",
+   "db": "food",
+   "labels": [],
+   "name": "High Protein Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117360032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Country Delight Brown Bread",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Vasaya Foods"
+   ],
+   "code": "8906069852043",
+   "db": "food",
+   "labels": [],
+   "name": "Cups Papad",
+   "owner": "",
+   "quantity": "12+5g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063301177",
+   "db": "food",
+   "labels": [],
+   "name": "Atta Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "8906031251317",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chakote Super Sandwich Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Palekar"
+   ],
+   "code": "8908002507409",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ghee brown rusk",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Golden bite"
+   ],
+   "code": "8908002735055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mik bread",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Golden Majestic Bakery"
+   ],
+   "code": "8906149280650",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Golden Majestic Bakery  Bread Roll",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904474000332",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multigrain high fibre bread",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063338838",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Brown Bread 200 g",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059260",
+   "db": "food",
+   "labels": [],
+   "name": "Burger Bun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nasta"
+   ],
+   "code": "8906018380443",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "ammamma's"
+   ],
+   "code": "8906029605344",
+   "db": "food",
+   "labels": [],
+   "name": "Whole Wheat Chapati",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020460683",
+   "db": "food",
+   "labels": [],
+   "name": "Harvest Gold 100% Whole Wheat Bread",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043553054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Plus Bread",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Asal"
+   ],
+   "code": "8908001588560",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wheat Chapati",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063338494",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Pav",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Everyday"
+   ],
+   "code": "8908001032117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everyday 100% whole wheat bread",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "EveryDay"
+   ],
+   "code": "8908001032124",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multi Grain Bread",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "BakesFresh"
+   ],
+   "code": "8908002105117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Miraj"
+   ],
+   "code": "8904244300341",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baked toast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "modern"
+   ],
+   "code": "8904043551609",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "modern milk plus bread",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904474000431",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bonn Multi Grain Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906009993997",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Elite Sweet Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Super"
+   ],
+   "code": "8904117510044",
+   "db": "food",
+   "labels": [],
+   "name": "Super White Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325609",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Toastea premium rusk",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Salsalito"
+   ],
+   "code": "8906007702263",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Wrap tortilla",
+   "owner": "",
+   "quantity": "348 g"
+  },
+  {
+   "brands": [
+    "Milkmade"
+   ],
+   "code": "8906003071264",
+   "db": "food",
+   "labels": [],
+   "name": "Milkmade 100% Whole Wheat Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "ammamma's"
+   ],
+   "code": "8906029605412",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ammamma's Methi Chapati",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Maruti"
+   ],
+   "code": "8908010525051",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maruti Whole Wheat Brown Bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063342033",
+   "db": "food",
+   "labels": [],
+   "name": "britannia bread",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "8903023270752",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Atta Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113491662",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Soulfull Rusk Elaichi",
+   "owner": "",
+   "quantity": "183g"
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906009991061",
+   "db": "food",
+   "labels": [],
+   "name": "Family Wonder Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001051503",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother's Recipe moong papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Moreish"
+   ],
+   "code": "8906030460239",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042150579",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Anil happala",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042150616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Anil Happala",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001054306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother's Recipe Chana Masala papad",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8906017861769",
+   "db": "food",
+   "labels": [],
+   "name": "Ruskit",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719132025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PARLE PREMIUM RUSK 291.2 gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lijjat"
+   ],
+   "code": "8901441014019",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong papad",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059031",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "no-cholesterol"
+   ],
+   "name": "Protein Bread",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "The Baker's Dozen"
+   ],
+   "code": "8906076132886",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ragi Loaf Bread",
+   "owner": "",
+   "quantity": "240g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719133701",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle Rusk 1kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Protein Chef"
+   ],
+   "code": "8906112993723",
+   "db": "food",
+   "labels": [],
+   "name": "Double Protein Brown Bread",
+   "owner": "",
+   "quantity": "270 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325708",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Toastea Butter Rusk",
+   "owner": "",
+   "quantity": "183g"
+  },
+  {
+   "brands": [
+    "EveryDay"
+   ],
+   "code": "8908001032087",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sandwich Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019855",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali atta doodh rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Harvest Gold Nashta Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059383",
+   "db": "food",
+   "labels": [],
+   "name": "Focaccia Sourdough Bread",
+   "owner": "",
+   "quantity": "160g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059345",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zero Maida Kulcha Bread",
+   "owner": "",
+   "quantity": "210 g"
+  },
+  {
+   "brands": [
+    "Protein Chef"
+   ],
+   "code": "8906112995963",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Brown Bread",
+   "owner": "",
+   "quantity": "270 g"
+  },
+  {
+   "brands": [
+    "English oven"
+   ],
+   "code": "8906001388319",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Popular's Maruti"
+   ],
+   "code": "8908010525037",
+   "db": "food",
+   "labels": [],
+   "name": "Popular's Maruti curstless sandwich bread",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059321",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zero Maida Multi Grain Bread",
+   "owner": "",
+   "quantity": "375g"
+  },
+  {
+   "brands": [
+    "Gajraj"
+   ],
+   "code": "8906027042059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gajraj Papad Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lal"
+   ],
+   "code": "8906020492400",
+   "db": "food",
+   "labels": [],
+   "name": "Kau katli",
+   "owner": "",
+   "quantity": "200 gr"
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "1940438251263",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chakote Suji Toast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906007610094",
+   "db": "food",
+   "labels": [],
+   "name": "Special Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji Bakers"
+   ],
+   "code": "8904297801529",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Bakers Pavbhaji Pav",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Deluxe"
+   ],
+   "code": "8906060311181",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Deluxe Elaichi Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Baker's World"
+   ],
+   "code": "8906059373015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baker's World Milk Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Riddhi Siddhi"
+   ],
+   "code": "0000582369754",
+   "db": "food",
+   "labels": [],
+   "name": "Riddhi Siddhi Bakery",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Golden Bakery",
+    "Majestic"
+   ],
+   "code": "8906149280797",
+   "db": "food",
+   "labels": [],
+   "name": "Golden Bakery Majestic Bread Roll",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PunjabSind"
+   ],
+   "code": "8906140971458",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PunjabSind Gujarati Papad",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Callerio"
+   ],
+   "code": "8908019314144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "My name is brown bread",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059390",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar",
+    "no-cholesterol"
+   ],
+   "name": "Sourdough Classic Bread",
+   "owner": "",
+   "quantity": "330g"
+  },
+  {
+   "brands": [
+    "Nice"
+   ],
+   "code": "5900671800600",
+   "db": "food",
+   "labels": [],
+   "name": "Special Toast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "M F Foods"
+   ],
+   "code": "8906055400661",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "M F Foods Cream Bun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Oven Classics"
+   ],
+   "code": "8908007337094",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "The Oven Classics Pav Bun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bimbo"
+   ],
+   "code": "8902027006619",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bunjoy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Buldhana Urban"
+   ],
+   "code": "8908021745363",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chana Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nanda's"
+   ],
+   "code": "8906023810386",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "cream bun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nanda's"
+   ],
+   "code": "8906023810362",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cream Bun",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Golden Bite",
+    "Vita's"
+   ],
+   "code": "8908002735680",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suji Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bangladesh",
+    "Dhaka",
+    "IFAD Multi Products Limited"
+   ],
+   "code": "8906005713520",
+   "db": "food",
+   "labels": [],
+   "name": "Lite Bite Mini Toast Classic",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Kitty"
+   ],
+   "code": "8902027006121",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real Bake White Sliced Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Navya"
+   ],
+   "code": "8906060630299",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "La Americana"
+   ],
+   "code": "8904474000165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wholewheat Bran Bread",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Lite Bite"
+   ],
+   "code": "8906005610317",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mini Toast Classic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063338685",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown bread",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8906078183206",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Sabudana Papad",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325357",
+   "db": "food",
+   "labels": [],
+   "name": "Toastea Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "iD"
+   ],
+   "code": "8906020589032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "source-of-fibre",
+    "green-dot-india"
+   ],
+   "name": "Digestive Wheat Bread",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063342026",
+   "db": "food",
+   "labels": [],
+   "name": "Vitarich Sandwich Premium White Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "RC"
+   ],
+   "code": "8939108804864",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Chapati",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8902901013177",
+   "db": "food",
+   "labels": [],
+   "name": "Multi Grain Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043553085",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wow Pav",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043551326",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Chapathi (Indian Bread)",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Fresh Choice"
+   ],
+   "code": "8906018080428",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suchali's"
+   ],
+   "code": "8908018729017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "vegan"
+   ],
+   "name": "Suchali's Artisan Sourdough Multigrain",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904474000462",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Prime Time White Slice Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TRDP Mario"
+   ],
+   "code": "8904300201643",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "TRDP Mario Milk Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Baker's Dozen"
+   ],
+   "code": "8906076131490",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Banana Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "8906078265926",
+   "db": "food",
+   "labels": [],
+   "name": "Daily White Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063343528",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vitarich Sandwich Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "0000111111231",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Fresh 100% whole wheat bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Fresho"
+   ],
+   "code": "8904256700863",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "fresh choice"
+   ],
+   "code": "8906018080282",
+   "db": "food",
+   "labels": [],
+   "name": "Southern Classic Bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Homa"
+   ],
+   "code": "8908009450029",
+   "db": "food",
+   "labels": [],
+   "name": "Homa Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nilgiris"
+   ],
+   "code": "8901018018259",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Sandwich Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Nilgiris"
+   ],
+   "code": "8901018018242",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sandwich Bread",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "premium brown bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Fruit Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bakes Fresh"
+   ],
+   "code": "8908002105087",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk White Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814069",
+   "db": "food",
+   "labels": [],
+   "name": "garlic bread",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814120",
+   "db": "food",
+   "labels": [],
+   "name": "Hotdog bun",
+   "owner": "",
+   "quantity": "160g"
+  },
+  {
+   "brands": [
+    "nanda's"
+   ],
+   "code": "8908007129019",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mr. Bready Premium Sandwich Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Ammamma's easy2cook"
+   ],
+   "code": "8906029605368",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parota",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001051602",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mother's",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mother Diary"
+   ],
+   "code": "8901648001119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Moreish"
+   ],
+   "code": "8906030460055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Sliced Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814038",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Family"
+   ],
+   "code": "8908012456155",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "haccp"
+   ],
+   "name": "Premium Bake Bread",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pav",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Perfect"
+   ],
+   "code": "8906012160423",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Slice Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pankaj's"
+   ],
+   "code": "8904097150445",
+   "db": "food",
+   "labels": [
+    "source-of-proteins",
+    "vegetarian",
+    "high-proteins",
+    "green-dot-india"
+   ],
+   "name": "Eggless Cake Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suchali's"
+   ],
+   "code": "8908018729079",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Suchali's Artisan Multigrain Sandwich bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904474000257",
+   "db": "food",
+   "labels": [],
+   "name": "Sandwich Bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Bell"
+   ],
+   "code": "8906106620062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bell Whole Wheat Chapati",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Modern"
+   ],
+   "code": "8904043551876",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Modern Wow Pav (Bun)",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719117251",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rusk Real Premium Elaichi",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Kalory"
+   ],
+   "code": "8904092400057",
+   "db": "food",
+   "labels": [],
+   "name": "Kalory Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325364",
+   "db": "food",
+   "labels": [],
+   "name": "Toastea Rusk",
+   "owner": "",
+   "quantity": "273 g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "0908449459154",
+   "db": "food",
+   "labels": [
+    "no-cholesterol"
+   ],
+   "name": "Zero Maida Bread",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904022920648",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Atta Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "kwality"
+   ],
+   "code": "8901984912940",
+   "db": "food",
+   "labels": [],
+   "name": "brown bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Vaishali"
+   ],
+   "code": "8906086920510",
+   "db": "food",
+   "labels": [],
+   "name": "White Bread",
+   "owner": "",
+   "quantity": "175 g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461055",
+   "db": "food",
+   "labels": [],
+   "name": "Harvest Gold White Bread",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043551920",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Modern Sunbake Rusk",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Harvest Gold"
+   ],
+   "code": "8906020461185",
+   "db": "food",
+   "labels": [],
+   "name": "Suji Rusk",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Nilgiris"
+   ],
+   "code": "8901018013162",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nilgiris Whole Wheat Brown Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904474000004",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bonn Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904474000882",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bonn Royal Bake White Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Deluxe"
+   ],
+   "code": "8906060310023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Deluxe Sliced White Sandwich Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kanha"
+   ],
+   "code": "8906033421916",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rusk Elaichi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mrs Bectors"
+   ],
+   "code": "8906001387978",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mrs Bectors Fruit Bun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mannat"
+   ],
+   "code": "8908003761091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mannat Suji Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Softy"
+   ],
+   "code": "8906032090137",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Softy Pav",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "0111111111231",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Fresh 100% whole wheat bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043500065",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Modern Foods"
+   ],
+   "code": "8904043552347",
+   "db": "food",
+   "labels": [],
+   "name": "Modern Sandwich Supreme",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "Диетмарка"
+   ],
+   "code": "4605810000088",
+   "db": "food",
+   "labels": [],
+   "name": "Отруби хрустящие",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "0685450116831",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "0922421029104",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sandwich bread",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Ambika Appalam Depot"
+   ],
+   "code": "8904085900090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ambika Appam papad",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Switz"
+   ],
+   "code": "8906018140429",
+   "db": "food",
+   "labels": [],
+   "name": "Puff Dough Paratha",
+   "owner": "",
+   "quantity": "400 grams"
+  },
+  {
+   "brands": [
+    "parliament"
+   ],
+   "code": "0857339005509",
+   "db": "food",
+   "labels": [
+    "no-trans-fat"
+   ],
+   "name": "rusk",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262221245",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Elaichi rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "homa"
+   ],
+   "code": "8908009450104",
+   "db": "food",
+   "labels": [],
+   "name": "fruit bun",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Iyer's"
+   ],
+   "code": "8908000233225",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Iyer's Punjabi masala papad 200g",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Iyer's"
+   ],
+   "code": "8908000233034",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilly Papad",
+   "owner": "",
+   "quantity": "160 g"
+  },
+  {
+   "brands": [
+    "Lijjat"
+   ],
+   "code": "0041001017024",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "punjabi masala papad",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507001845",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "First Crop urad masala Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ol'tymes"
+   ],
+   "code": "8904359402091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-colors",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Punjabi Masala Traditional Urad Crisps",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Iyer's"
+   ],
+   "code": "8908000233249",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Iyer's papad long chips",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700734",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali kali mirch papad",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042150715",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Happala No. 4",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "MR BAKEWELL"
+   ],
+   "code": "8908014814083",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Burger Buns",
+   "owner": "",
+   "quantity": "160 g"
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "8908007029081",
+   "db": "food",
+   "labels": [],
+   "name": "JUMBO SANDWICH BREAD",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020460959",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814151",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Pav Bun",
+   "owner": "",
+   "quantity": "160 g"
+  },
+  {
+   "brands": [
+    "Bakeman's Soft bread"
+   ],
+   "code": "8908007728113",
+   "db": "food",
+   "labels": [],
+   "name": "white bread",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Burger Buns",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Rachana"
+   ],
+   "code": "8908007653422",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pani Puri Papad",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Kelson Breadman"
+   ],
+   "code": "8908020646456",
+   "db": "food",
+   "labels": [],
+   "name": "White Bread",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Kanchana"
+   ],
+   "code": "0738759759947",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Guruvayoor Special Pappadam",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Ambika Appalam Depot"
+   ],
+   "code": "8904085900137",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Appalam Papad",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Guruvayoor"
+   ],
+   "code": "8908004896013",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pepper pappadam",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Rohini"
+   ],
+   "code": "8908004896419",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mulak pappadam",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Rohini"
+   ],
+   "code": "8908004896204",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rohini pappads",
+   "owner": "",
+   "quantity": "80 g"
+  },
+  {
+   "brands": [
+    "Kanchana"
+   ],
+   "code": "8906142950956",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rice pappad",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Iyer's"
+   ],
+   "code": "8908000233300",
+   "db": "food",
+   "labels": [],
+   "name": "Plain Papad",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8908003623955",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV Masala Papad",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063341241",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Atta Kulcha Bread",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059024",
+   "db": "food",
+   "labels": [],
+   "name": "Protein Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ID"
+   ],
+   "code": "8906020580145",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wheat Lachha Parantha",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8906078180823",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sabundana Papad cumin flavour",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "Krishna"
+   ],
+   "code": "8906037210103",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sindhi Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8908003623382",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dnv papad  180 g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8906078180885",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sabundana Papad Garlic flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lijjat"
+   ],
+   "code": "0941001014019",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "moong papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Leinens Love Bakery"
+   ],
+   "code": "00712392",
+   "db": "food",
+   "labels": [],
+   "name": "Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yash"
+   ],
+   "code": "8906085460192",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeera papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8906078180458",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV SABUDANA PAPAD KASURI METHI FLAVOUR",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "Smart Choice",
+    "Spencer"
+   ],
+   "code": "8902580616676",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Smart Choice Moong Punjabi Papad 200gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Spencer"
+   ],
+   "code": "8902570812958",
+   "db": "food",
+   "labels": [],
+   "name": "Smart Choice Chana Garlic Papad",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Spencer"
+   ],
+   "code": "8902570812965",
+   "db": "food",
+   "labels": [],
+   "name": "Smart Choice Moong Garlic Papad",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Spencer"
+   ],
+   "code": "8902570812941",
+   "db": "food",
+   "labels": [],
+   "name": "Smart Choice Chana Masala Papad",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Lijjat"
+   ],
+   "code": "4907748011014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kanchana"
+   ],
+   "code": "0743724576535",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Guruvayoor Special Pappadam",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Guruvayoor"
+   ],
+   "code": "8908004896068",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aanamark Pappadam",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Guruvayoor"
+   ],
+   "code": "8908004896129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aanamark pappadam",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Kanchana"
+   ],
+   "code": "0738759759862",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Guruvayoor Kutty Pappadam",
+   "owner": "",
+   "quantity": "50"
+  },
+  {
+   "brands": [
+    "Aditi marvel"
+   ],
+   "code": "8908000770881",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium milk rusk",
+   "owner": "",
+   "quantity": "175g"
+  },
+  {
+   "brands": [
+    "anil"
+   ],
+   "code": "0946602150616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Happala",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Ambika"
+   ],
+   "code": "8904085900076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Papad",
+   "owner": "",
+   "quantity": "285g"
+  },
+  {
+   "brands": [
+    "First crop"
+   ],
+   "code": "8905507001852",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amritsari papad",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Dev Snacks"
+   ],
+   "code": "8908000385139",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Kuzhalappam",
+   "owner": "",
+   "quantity": "175 g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814007",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multigrain Bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814243",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Whole Wheat Chapati",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Metro"
+   ],
+   "code": "8908002332551",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906011410079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "pdo",
+    "green-dot-india"
+   ],
+   "name": "Jeera udad papad",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Baba Sai Bakery"
+   ],
+   "code": "8906059371875",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lijjat"
+   ],
+   "code": "3379140002890",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lijjat Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mount Blue"
+   ],
+   "code": "8906046850697",
+   "db": "food",
+   "labels": [],
+   "name": "Mount Blue Bread Sticks",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mount Blue"
+   ],
+   "code": "8906046850703",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mount Blue Bread Sticks Whole Wheat Sesame",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Smart Choice"
+   ],
+   "code": "8902570813887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Rusk",
+   "owner": "",
+   "quantity": "275 gm"
+  },
+  {
+   "brands": [
+    "Aditi"
+   ],
+   "code": "8908023653079",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aditi Elaichi rusk",
+   "owner": "",
+   "quantity": "175"
+  },
+  {
+   "brands": [
+    "Golden Crown"
+   ],
+   "code": "8903071005290",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "PANKO",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553537431",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8908003623962",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV Special Masala Papad",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "protein chef"
+   ],
+   "code": "8906112995390",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "high protein pav bun",
+   "owner": "",
+   "quantity": "140g"
+  },
+  {
+   "brands": [
+    "Royal Toast"
+   ],
+   "code": "8903363008428",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Royal Toast Toasted Bread",
+   "owner": "",
+   "quantity": "700 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063344983",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8908003623429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV masala papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8908003623597",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV punjabi masala papad",
+   "owner": "",
+   "quantity": "180"
+  },
+  {
+   "brands": [
+    "Protein Chef"
+   ],
+   "code": "8906112995413",
+   "db": "food",
+   "labels": [],
+   "name": "5 Super Foods Bread",
+   "owner": "",
+   "quantity": "270g"
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8908003115481",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rusk elaichi",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "8906082571525",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Tortilla Wraps",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8906078180465",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV GREEN CHILLI FLAVOUR",
+   "owner": "",
+   "quantity": "70"
+  },
+  {
+   "brands": [
+    "Harry"
+   ],
+   "code": "2197328001494",
+   "db": "food",
+   "labels": [],
+   "name": "Pane Rustico Baguette",
+   "owner": "",
+   "quantity": "360 g"
+  },
+  {
+   "brands": [
+    "elite"
+   ],
+   "code": "8906016492223",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ELAICHI RUSK",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325906",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Toastea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "HF Super"
+   ],
+   "code": "8906083700290",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "HF Super Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "VISHAL"
+   ],
+   "code": "8908005103141",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "VISHAL PAPAD MOONG SPECIAL",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Nari udyog"
+   ],
+   "code": "8908002103113",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nari udyog special masala papad",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Rozana Papad"
+   ],
+   "code": "8908005103226",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rozana Papad Chana Chatpata papad",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001058151",
+   "db": "food",
+   "labels": [],
+   "name": "Panjabi m p",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Nari udyog"
+   ],
+   "code": "8908002103106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nari udyog special masala papad",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "LO Foods",
+    "Protein Chef"
+   ],
+   "code": "8906112995857",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Lijjat"
+   ],
+   "code": "8901441010059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Udad Mini Papad",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "dolceindora"
+   ],
+   "code": "8005221304045",
+   "db": "food",
+   "labels": [],
+   "name": "pan brioche",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr. Bready",
+    "Nanda's"
+   ],
+   "code": "8906023810096",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suchali's"
+   ],
+   "code": "8908018729086",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": "470g"
+  },
+  {
+   "brands": [
+    "Shresth"
+   ],
+   "code": "8906072540074",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shresth Papad (250Gm)",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Desi Andaz"
+   ],
+   "code": "8906014018012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Sada Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Desi Andaz"
+   ],
+   "code": "8906014018050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chana Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Harvest Gold"
+   ],
+   "code": "8906020460942",
+   "db": "food",
+   "labels": [],
+   "name": "Atta Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MARUTI"
+   ],
+   "code": "0002440525303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "WHITE BREAD",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Baker's Dozen"
+   ],
+   "code": "8906076133111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": "230g"
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Modern"
+   ],
+   "code": "8904043551715",
+   "db": "food",
+   "labels": [],
+   "name": "Bread",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Protein Chef"
+   ],
+   "code": "8906112995994",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Wheat Rusk Elaichi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814984",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Millet Bread",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Mr Bakewell"
+   ],
+   "code": "8908014814953",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059574",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Protein Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Homa"
+   ],
+   "code": "8908009450005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063344617",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Atta Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Baker's Loaf",
+    "Bimbo",
+    "Modern"
+   ],
+   "code": "8904043501017",
+   "db": "food",
+   "labels": [],
+   "name": "Baker's Loaf High Protein Bread",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Baker’s Dozen"
+   ],
+   "code": "8906076133166",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904474001827",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Asal",
+    "Milky Mist"
+   ],
+   "code": "8908001588355",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Half Cooked Whole Wheat Parota",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "English Oven",
+    "Mrs Bector's"
+   ],
+   "code": "8906078269900",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pav Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Super"
+   ],
+   "code": "8904117500076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bell Fresh"
+   ],
+   "code": "8908021982072",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bell Fresh Wheat Parota",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Baker’s Loaf"
+   ],
+   "code": "8906020462076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zero Maida Pav",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Baker's Loaf"
+   ],
+   "code": "8904043501314",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oatmeal Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Modern"
+   ],
+   "code": "8904043500263",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Baker's Loaf High Protein Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kabhi b"
+   ],
+   "code": "8904092400118",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kulcha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kitty"
+   ],
+   "code": "8902027000686",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Protein Chef"
+   ],
+   "code": "8906112996212",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "High Protein Bread",
+   "owner": "",
+   "quantity": "270 g"
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117365631",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Kabhib"
+   ],
+   "code": "8904092498023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pizza bread",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Baker's Loaf"
+   ],
+   "code": "8904043501031",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Bread",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Naturbaked"
+   ],
+   "code": "8904494110066",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat  Bread",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Renusa"
+   ],
+   "code": "8908014080204",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aloo Papad",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Kitty"
+   ],
+   "code": "8902027006282",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "420 Papad"
+   ],
+   "code": "8906014011020",
+   "db": "food",
+   "labels": [],
+   "name": "Khatta Meetha Chana Papad",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Utsav"
+   ],
+   "code": "8906048239759",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Punjabi Papad",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Utsav"
+   ],
+   "code": "8906048239773",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Sada",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Utsav"
+   ],
+   "code": "8906048239735",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Khatta Meetha Chana Papad",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Parag"
+   ],
+   "code": "8906082000254",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Moong Punjabi Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parag"
+   ],
+   "code": "8906082000292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten"
+   ],
+   "name": "Chana Papad",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Parag"
+   ],
+   "code": "8906082000216",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Utsav"
+   ],
+   "code": "8906048239780",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Moong Bada Papad",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "The Health Factory"
+   ],
+   "code": "8908009059437",
+   "db": "food",
+   "labels": [],
+   "name": "Zero Maida Rusk Classic Milk",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Punjab Bakers"
+   ],
+   "code": "8908022576003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Punjab toast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177022865",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daily Good Bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "L'Exclusif"
+   ],
+   "code": "0000650040239",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Olive Focaccia Bread",
+   "owner": "",
+   "quantity": "290g"
+  },
+  {
+   "brands": [
+    "Shrestha"
+   ],
+   "code": "8906072540081",
+   "db": "food",
+   "labels": [],
+   "name": "Shrestha Papad",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Precia"
+   ],
+   "code": "8904256730679",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Tortilla",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8901052011742",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Keventer"
+   ],
+   "code": "8906015500844",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lachha Paratha",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Baker's Loaf"
+   ],
+   "code": "8906020461765",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "No Maida Burger Bun",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Lite Bite"
+   ],
+   "code": "8906005611352",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mini Toast",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mesto Bakery"
+   ],
+   "code": "1100447005008",
+   "db": "food",
+   "labels": [],
+   "name": "Iranian Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "iD Fresh"
+   ],
+   "code": "8906020588608",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Homestyle Whole Wheat Paratha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "iD Fresh"
+   ],
+   "code": "8906020582804",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Ajwain Whole Wheat Paratha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461482",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crem Treat Strawberry Crem Bun",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Breadberry"
+   ],
+   "code": "0724022281413",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wheat Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Bimbo",
+    "Harvest Gold"
+   ],
+   "code": "8906020462106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crem Treat",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063342408",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fruit Bread",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Sunder"
+   ],
+   "code": "8908016314383",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suji rusk",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063345225",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "100% Atta Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country delight"
+   ],
+   "code": "8906117360049",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Modern"
+   ],
+   "code": "8904043501376",
+   "db": "food",
+   "labels": [],
+   "name": "Bakers loaf",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Pista House"
+   ],
+   "code": "8906176791228",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ganesh"
+   ],
+   "code": "8906011410505",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GANESH Jeera Masala Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kalory"
+   ],
+   "code": "8906198740167",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown bread",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Super"
+   ],
+   "code": "8904117510440",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Brown Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "8904494110196",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pav Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jain's Trupti"
+   ],
+   "code": "8906150210424",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suji Rusk (Roasted Bread)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RK Quality"
+   ],
+   "code": "8939119177308",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "English Oven"
+   ],
+   "code": "8904494110059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Superseed Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063325647",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nami"
+   ],
+   "code": "0780627903730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pappadam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wonder"
+   ],
+   "code": "8908000399525",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sweet 'N' Milk Loaf",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lusine"
+   ],
+   "code": "9881840081036",
+   "db": "food",
+   "labels": [],
+   "name": "Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "moreish"
+   ],
+   "code": "8904101601147",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Wheat Sandwich Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Raja veer"
+   ],
+   "code": "8906059370250",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Bonn"
+   ],
+   "code": "8904474000059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020462342",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein Bread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zeppoli Bakers"
+   ],
+   "code": "8906202920929",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Sliced Bread",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "Anil"
+   ],
+   "code": "8906042150586",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "anil happal",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Bakers World"
+   ],
+   "code": "8906059372056",
+   "db": "food",
+   "labels": [],
+   "name": "Brown Bread",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}
