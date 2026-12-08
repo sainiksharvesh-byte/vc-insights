@@ -23,6 +23,7 @@ from datetime import datetime, timedelta, timezone
 from ..collectors.companies_wd import load_all as load_wd, norm
 from ..collectors.news import EVENT_NAMES
 from ..deals import INR_PER_USD, money, parse
+from ..directory import load as load_directory, variants
 from ..finparse import parse as fin_parse
 from .research import watch_button
 from ..extract.news_names import GENERIC, KEEP_KINDS, _norm
@@ -236,6 +237,32 @@ class Registry:
                 c["nse"] = x
                 c["segments"].update({t: 1 for t in segs})
                 c["industry_hint"] = c.get("industry_hint") or hint
+        fit_cache = {}
+
+        def fits(key, inds, k=None) -> bool:
+            """A Wikidata record found by name only joins evidence from one of its industries: Garnier packs are not
+            the French publisher Garnier Frères, Real juice is not the TV channel, Red Bull cans are not the football
+            club. Records placed in step 1 count by their own placement. A record whose industry is unknown passes
+            only when its own name (not an alias) is the name found."""
+            inds = {i for i in inds if i}
+            if not inds or key not in wd:
+                return True
+            c = self.cos.get(key)
+            if c is not None and ("wd_segments" in c or c.get("industry_hint")):
+                own = {T[t]["industry"] for t in c.get("wd_segments", [])} | {c.get("industry_hint")}
+                if own & inds:
+                    return True
+            if key not in fit_cache:
+                r = wd[key]
+                lab = r.get("labels", {})
+                text = " ".join([r.get("description", "")] + [lab.get(x, "") for k_ in ("type", "industry", "products") for x in r.get(k_, [])])
+                own = {T[t]["industry"] for t in products_in(text)}
+                own.add(industry_of([lab.get(x, "") for x in r.get("industry", [])] + [r.get("description", "")]))
+                fit_cache[key] = own - {"", None}
+            if not fit_cache[key]:                  # a record that says nothing: its own name passes, an alias does not
+                return k is None or norm(wd[key]["name"]) in (k, possessive(k))
+            return bool(fit_cache[key] & inds)
+
         # 2. names in Indian business headlines (one per story, copies' names included)
         for a in L.reps:
             if a["event"] not in DEAL | {"launch", "financials", "partnership", "marketing"}:
@@ -256,6 +283,8 @@ class Registry:
             subjects = [n for n in seen.values() if n["role"] == "subject"]
             for k, n in seen.items():
                 key = lookup.get(k) or by_norm.get(k) or by_norm.get(possessive(k)) or "n:" + possessive(k)
+                if not fits(key, {T[t]["industry"] for t in topics}, k):
+                    key = "n:" + possessive(k)
                 c = get(key, n["name"])
                 c["articles"].append(a)
                 c["segments"].update(topics)
@@ -292,7 +321,10 @@ class Registry:
                     k = brand_norm(brand)
                     if not k or k in GENERIC or len(compact(k)) < 3:
                         continue
-                    c = get(shelf_key(k), brand)
+                    key = shelf_key(k)
+                    if not fits(key, {T[pid]["industry"]}, k):
+                        key = "n:" + k
+                    c = get(key, brand)
                     c["shelf"][pid].append(pack)
                     c["segments"][pid] += 1
                     if pack.get("owner"):
@@ -332,7 +364,35 @@ class Registry:
             c = get(key, p["company"])
             c["fin"].append({**p, "a": it})
             c["segments"].update(t for t in topics if not wrong_topic(it["title"], T[t]))
-        self._merge_variants()
+        # 7. brand directory (compiled list): every brand listed gets a page; owner, offering, type, origin,
+        #    channels and the roles it is listed in; its industry is the directory's
+        self.directory = load_directory()
+
+        for b in self.directory.get("brands", []) + self.directory.get("mentions", []):
+            key = None
+            for v in variants(b["name"]):              # join the company the database already has, if any
+                k = possessive(norm(v))
+                if k and k not in GENERIC and len(compact(k)) >= 3:
+                    cands = [lookup.get(k), by_norm.get(k), by_compact.get(compact(k)), "n:" + k if "n:" + k in self.cos else None]
+                    key = next((q for q in cands if q and fits(q, {b["industry"]}, k)), None)
+                    if key:
+                        break
+            base = re.sub(r"\s*\([^)]*\)", "", b["name"]).strip()
+            k = possessive(norm(base))
+            if not key and (not k or k in GENERIC or len(compact(k)) < 3):
+                continue
+            c = get(key or "n:" + k, base)          # no fitting match: the brand's own entry
+            if "role" in b:
+                if (b["industry"], b["role"]) not in c.setdefault("dir_roles", []):
+                    c["dir_roles"].append((b["industry"], b["role"]))
+                c["dir_hint"] = c.get("dir_hint") or b["industry"]
+            else:
+                c["directory"] = b
+            ind = b["industry"]
+            text = f'{b["name"]} {b.get("offering", "")} {b["role"].replace("Leading brand in ", "") if "role" in b else ""}'
+            segs = [t for t in products_in(text) if T[t]["industry"] == ind and not wrong_topic(text, T[t])]
+            c["segments"].update({t: 1 for t in segs if t not in c["segments"]})
+        self._merge_variants(fits)
         # names, slugs, primary segment
         used = set()
         for key, c in self.cos.items():
@@ -356,9 +416,12 @@ class Registry:
             prods = [t for t, _ in c["segments"].most_common() if T[t]["kind"] == "product"]
             cats = [t for t, _ in c["segments"].most_common() if T[t]["kind"] == "category"]
             c["primary"] = (prods or cats or [None])[0]
-            c["industry"] = (T[c["primary"]]["industry"] if c["primary"] else c.get("filing_industry") or c.get("industry_hint")) or None
+            c["industry"] = ((c.get("directory") or {}).get("industry")
+                             or (T[c["primary"]]["industry"] if c["primary"] else c.get("filing_industry") or c.get("industry_hint"))
+                             or c.get("dir_hint")) or None
             # investors are listed in the investor index, not as companies of a segment
             c["investor"] = bool(not c["shelf"] and not c["fin"] and not c["sharktank"] and not c["filing"]
+                                 and not c.get("directory") and not c.get("dir_roles")
                                  and (c["invested"] and not c["deals"] or INVESTOR_NAME.search(c["name"]) and not c["wd"]))
             if c["investor"]:
                 c["industry"] = None
@@ -377,9 +440,10 @@ class Registry:
                 self.by_industry[c["industry"]].append(c)
         self._papers()
 
-    def _merge_variants(self):
+    def _merge_variants(self, fits=lambda key, inds, k=None: True):
         """One company per spelling family: "n:" entries whose spacing-free key equals another entry's
         (Kwality Wall's / Kwality Walls, Milky Mist / Milkymist) join it; a Wikidata record wins."""
+        T = self.data.products
         groups = defaultdict(list)
         for key in self.cos:
             base = key[2:] if key.startswith("n:") else norm(self.cos[key]["wd"]["name"]) if self.cos[key]["wd"] else key
@@ -392,7 +456,10 @@ class Registry:
             for k in keys[1:]:
                 if not k.startswith("n:"):
                     continue                                    # two Wikidata records stay apart
-                c = self.cos.pop(k)
+                c = self.cos[k]
+                if not fits(keys[0], {T[t]["industry"] for t in c["segments"]} | {(c.get("directory") or {}).get("industry")}):
+                    continue                                    # Real juice stays apart from the Real TV channel
+                self.cos.pop(k)
                 for f in ("names", "segments", "owners"):
                     head[f].update(c[f])
                 for f in ("articles", "deals", "invested", "fin", "sharktank", "st_updates"):
@@ -400,7 +467,8 @@ class Registry:
                 for pid, packs in c["shelf"].items():
                     head["shelf"][pid] += packs
                 head["filing"] = head["filing"] or c["filing"]
-                for f in ("filing_industry", "industry_hint"):
+                head["dir_roles"] = head.get("dir_roles", []) + [x for x in c.get("dir_roles", []) if x not in head.get("dir_roles", [])]
+                for f in ("filing_industry", "industry_hint", "directory", "dir_hint"):
                     if c.get(f) and not head.get(f):
                         head[f] = c[f]
 
@@ -567,7 +635,8 @@ def table(b, R: Registry, cos, root="../", year_ago="", limit=None, tid="ct", in
                  f'data-val="{s["val_cr"] or ""}" data-raised="{s["raised"] or ""}" data-rall="{s["raised_all"] or ""}" '
                  f'data-shark="{1 if c["sharktank"] else ""}" data-packs="{s["packs"] or ""}" data-fin="{1 if c.get("years") else ""}" '
                  f'data-news="{s["stories"] or ""}" data-wd="{1 if c["wd"] else ""}" data-nse="{E(s["nse"])}" '
-                 f'data-emp="{s["employees"] or ""}" data-hq="{E(s["hq"])}"')
+                 f'data-emp="{s["employees"] or ""}" data-hq="{E(s["hq"])}" '
+                 f'data-dir="{1 if c.get("directory") or c.get("dir_roles") else ""}"')
         rows.append(
             f'<tr {attrs}><td><a href="{root}co/{c["slug"]}.html"><b>{E(c["name"])}</b></a>'
             f'<div class="pm">{E(desc[:90])}</div></td>'
@@ -801,9 +870,24 @@ def key_strip(c, s, w) -> str:
     return '<dl class="kstrip">' + "".join(f'<div><dt>{E(k)}</dt><dd>{E(v)}</dd><span>{E(n)}</span></div>' for k, v, n in cells) + '</dl>'
 
 
-TABS = [("overview", "Overview", ("summary", "profile", "data")), ("financials", "Financials", ("financials",)),
+TABS = [("overview", "Overview", ("summary", "profile", "directory", "data")), ("financials", "Financials", ("financials",)),
         ("funding", "Funding & deals", ("deals", "investments", "sharktank")), ("products", "Products", ("shelf",)),
         ("peers", "Peers", ("data_peers", "competitors")), ("news", "News", ("now",)), ("research", "Research", ("research",))]
+
+
+def directory_html(c, data) -> str:
+    """Owner, offering, type, origin and channels from the brand directory, and the lists it appears in."""
+    d = c.get("directory") or {}
+    ind = lambda i: data.industries.get(i, {}).get("name", "")
+    rows = [("Owner / group", d.get("parent", "")), ("Industry", ind(d.get("industry", ""))),
+            ("What it offers", d.get("offering", "")), ("Type", d.get("type", "")), ("Origin", d.get("origin", "")),
+            ("Sales channels", d.get("channels", ""))]
+    html_ = "".join(f'<tr><th>{E(k)}</th><td>{E(v)}</td></tr>' for k, v in rows if v)
+    roles = c.get("dir_roles", [])
+    if roles:
+        html_ += ('<tr><th>Listed as</th><td><ul class="plain">'
+                  + "".join(f'<li>{E(r)}{" · " + E(ind(i)) if ind(i) else ""}</li>' for i, r in roles[:12]) + '</ul></td></tr>')
+    return f'<div class="scroll"><table class="data facts">{html_}</table></div>' if html_ else ""
 
 
 def tabbed(parts: list[str]) -> str:
@@ -868,10 +952,16 @@ def company_page(b, R: Registry, c, updated, year_ago) -> str:
         parts.append(section("financials", "Financials", fin_table(b, c), FIN_NOTE))
     parts += [section("profile", "Profile",
                      (f'<div class="scroll"><table class="data facts">{rows}</table></div>' if rows else
-                      '<p class="muted">No structured record in Wikidata yet; this company is known from the news, results headlines or shelf listings.</p>')
+                      '<p class="muted">No structured record in Wikidata yet; this company is known from the news, results headlines, '
+                      'shelf listings or the brand directory.</p>')
                      + (f'<h3>Segments</h3><p>{segs}</p>' if segs else "")
                      + (f'<p class="small">{" · ".join(links)}</p>' if links else ""),
                      "From Wikidata (open data, figures with the year they refer to) and the database's own news and filings.")]
+    dsec = directory_html(c, data)
+    if dsec:
+        parts.append(section("directory", "In the brand directory", dsec,
+                             "From a compiled directory of Indian companies and brands by industry (owner, offering, type, "
+                             "origin, sales channels). Descriptive only: check ownership against filings before relying on it."))
     # charts
     charts = []
     months = Counter(a["published"][:7] for a in c["articles"])
@@ -951,6 +1041,7 @@ def screen_form(opts: str, tid: str = "ct") -> str:
             + num("Raised 12m, US$ M", "raised") + num("Employees", "emp") + num("News stories, 12m", "news")
             + chk("Has reported financials", "fin") + chk("Raised in last 12 months", "raised") + chk("On Shark Tank India", "shark")
             + chk("Packs on Indian shelves", "packs") + chk("Listed on NSE", "nse") + chk("Has a Wikidata record", "wd")
+            + chk("In the brand directory", "dir")
             + '<label class="chk"><button type="reset">Clear filters</button></label></form>'
             f'<div class="screen-bar"><span class="count" data-count-for="{tid}"></span>'
             f'<details><summary>Columns</summary><div class="cols" data-cols-for="{tid}"></div></details>'

@@ -52,5 +52,22 @@ class Registry(unittest.TestCase):
         self.assertEqual(inv_key("Peak XV Partners"), "peak xv")
 
 
+class Directory(unittest.TestCase):
+    def test_split_keeps_brackets_whole(self):
+        from pipeline.directory import split_names
+        self.assertEqual(split_names("Diageo (McDowell's, Black Dog), Pernod Ricard, Mohan Meakin (Old Monk)"),
+                         ["Diageo (McDowell's, Black Dog)", "Pernod Ricard", "Mohan Meakin (Old Monk)"])
+        self.assertEqual(split_names("Marks & Spencer, H&M, etc"), ["Marks & Spencer", "H&M"])
+        self.assertEqual(split_names("Amazon Basics Car Care (Softspun"), ["Amazon Basics Car Care"])
+
+    def test_variants_owner_before_bracket_brand(self):
+        from pipeline.directory import variants
+        v = variants("Adani Wilmar (Fortune)")
+        self.assertLess(v.index("Adani Wilmar"), v.index("Fortune"))
+        self.assertNotIn("Fortune India", v)
+        self.assertIn("AU Small Finance Bank", variants("AU SFB"))
+        self.assertIn("Britannia Industries", variants("Britannia"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -3,7 +3,7 @@
 Two ways in:
 1. Discovery: Indian companies and brands, found with Wikidata's search (statement filters such as
    "country = India and has an industry"), a few hundred results per page.
-2. Names from the news: every company or brand the news-naming step found is looked up by name and
+2. Names from the news, the shelves and the brand directory: every company or brand found there is looked up by name and
    linked only when a Wikidata label or alias equals the name exactly and the item is a business
    (it has an industry, headquarters, products, listing, founders, parent, revenue or employees, or is
    an instance of a business type). People and places are never linked.
@@ -247,6 +247,14 @@ def shelf_brands(min_packs: int = 2) -> set[str]:
     return {b for b, k in n.items() if k >= min_packs}
 
 
+def directory_names() -> set[str]:
+    """Every brand in the compiled brand directory, and its owner group, for the name lookup."""
+    from ..directory import load
+    d = load()
+    return ({b["name"] for b in d.get("brands", [])} | {b["parent"] for b in d.get("brands", []) if b.get("parent")}
+            | {m["name"] for m in d.get("mentions", [])})
+
+
 class OutOfTime(Exception):
     pass
 
@@ -273,7 +281,8 @@ def lookup_names(s, names: list[str], known: dict[str, dict], deadline: float = 
         if k in by_norm:
             have[k] = {"id": by_norm[k], "at": now}
             continue
-        hits = _get(s, action="query", list="search", srsearch=f'"{name}"', srlimit=6, srprop="")["query"]["search"]
+        res = _get(s, action="query", list="search", srsearch=f'"{name.replace("|", " ")}"', srlimit=6, srprop="")
+        hits = (res.get("query") or {}).get("search", [])          # a query Wikidata rejects counts as a miss
         qids = [h["title"] for h in hits if h["title"].startswith("Q")]
         found = ""
         if qids:
@@ -324,7 +333,7 @@ def run(conn=None, client=None, args=None) -> list[dict]:
         n += fetch_save(s, due(ids), deadline, wiki)
         known = load_all()
         news_names = sorted({n_["name"] for r in filestore.load_names().values() for n_ in r["names"]
-                             if n_.get("kind", "company") in ("company", "brand")} | shelf_brands())
+                             if n_.get("kind", "company") in ("company", "brand")} | shelf_brands() | directory_names())
         found = lookup_names(s, news_names, known, deadline)
         n += fetch_save(s, due({q for q in found.values() if q}), deadline)
     except requests.HTTPError as e:

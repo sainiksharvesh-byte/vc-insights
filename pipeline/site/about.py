@@ -91,6 +91,10 @@ def about_page(b, data, updated) -> str:
         ("SEBI", "IPO filings (DRHPs): market sizes, unit economics and peer tables, read and checked page by page.",
          "Daily", "Only companies that have filed."),
         ("data.gov.in", "UPI volumes.", "Run locally", "Refuses connections from GitHub's servers."),
+        ("Brand directory", "A compiled list of about 1,050 Indian companies, brands and platform private labels across the "
+         "25 industries: owner group, offering, type, origin, sales channels and the lists each appears in. Every brand in it "
+         "has a page, and each is looked up on Wikidata and searched by name in the news.",
+         "When the list is updated", "Descriptive only; its market-size figures are not shown because they carry no source links."),
     ]
     src_html = "".join(f'<tr><td><b>{E(a)}</b></td><td>{E(b_)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>' for a, b_, c, d in sources)
 
