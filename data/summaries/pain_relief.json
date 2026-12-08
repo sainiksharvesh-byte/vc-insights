@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-08T18:06:06+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Pain management': 25,512 in the last 12 months, -47% vs the 12 months before; the median product changed -27%, so Pain relief balms and sprays did 20 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Pain relief balms and sprays are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); convenience and availability (1 papers); health and safety (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Curapod (2), Zandu Balm (1), Flexiora Solutions Private Limited (1), Arthagone™ (1), Neurobion (1), Dhurandhar (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Arthagone™ (Jun 2026), Curapod (Dec 2025)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Pain relief balms and sprays."
+  }
+ ],
+ "facts_hash": "e72cfb89cdf6",
+ "id": "pain_relief",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, news headlines mention Curapod (2), Zandu Balm (1), Flexiora Solutions Private Limited (1), Arthagone™ (1), Neurobion (1), and Dhurandhar (1) as active companies."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The news identifies Arthagone™ (Jun 2026) and Curapod (Dec 2025) as new brands launched in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research papers name quality and performance (1 papers), convenience and availability (1 papers), and health and safety (1 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 2 new brands named for Pain relief balms and sprays in the last 12 months."
+  }
+ ]
+}

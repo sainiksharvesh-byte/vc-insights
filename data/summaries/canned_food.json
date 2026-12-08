@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-08T17:44:01+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Canning': 89,609 in the last 12 months, -19% vs the 12 months before; the median product changed -27%, so Canned and tinned food did 9 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Canned and tinned food are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (1 papers); convenience and availability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Canned and tinned food."
+  }
+ ],
+ "facts_hash": "2117d89e7d07",
+ "id": "canned_food",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Canning' was 89,609 in the last 12 months, which is -19% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Canned and tinned food did 9 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are family, friends and social influence (1 papers) and convenience and availability (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Canned and tinned food."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-08T18:11:31+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Umbrella': 115,834 in the last 12 months, -14% vs the 12 months before; the median product changed -27%, so Umbrellas and rainwear did 14 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Aigle (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUmoxdW1yb0hiNGJBX0tPbUZTTjFjTHNlcDY1cnFRank1aC1kVzR3a2lOQ2VjNTlIYkhJbkQ3U1RJOW1IY3lHX2VkOFZZdlhNNnhNSm1rcFJ2OTJhOVdZT3cwVnNHYWxrY1VRNzNfOUQ3MkNvZHNwSUM4WDZlWHRheDlLSXhYb24xTzNFZ3BpMWhGOVJ4cUVtOWU0SWg4aTJDaDFlanZKY2JXdVFIdE40cFdjaUZ2UG5SVE10blZlZGFucW5qRmZRbUFRNExmbjZqRHZhQdIB2gFBVV95cUxNbkJ4aWlnU1N1LU84Vy12eTJ6bmozUmpMMlRZSXh5RHV0Z3BZUy10S3dQTVUyM2JVUEt3Q2pMejNtcmI5VzRyWktPd1N5YUg0RlRsRkNURGJGV3NyQVFyREozVzhhN0lWZHNtNDFlaVJoUUdxd2lzOXlUSmp1ZzdrSnFHdnFrUms5dngzRzlMR2UtU1huNnJOWjFxek9PVTY0MzR6NnNJYWFyUk0ySUtDR1Z0cFZoMUt0d1VCbGJJY1pSbzljdXV3RDZzLUNrdkdmR2lYdDU1ZXJudw?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Oct 2026: \"Raincoats, no selfies: New guidelines for puja pandals after Kolkata stampede | India News\" (Hindustan Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1NVaVhkaS1adU1RdmZ1dkxUTzg5eUhGbTZTanRyRjZCZmRfNTJXZDdyNUVVSVlTcVpJZUVwM2dldzcya1R5MjI1bnhWazBpRTRxY2tqZER3cGV2VzY1Z25UbGZIX0Y2ZFBmSl9KazVhclBqc2trenFkb0hrRmdRUlVmMVBXaGhhcDNHZkc3V2ZBUU1ERmxjQnFpS3NGWFFfM0dDM3dUV0Y0clFzXzNoQUItTFpTZXhlRHI4TFJZWUdzVlc1VmdqQ2Jn0gHXAUFVX3lxTE1nZHF0WGs4UmlhUzFEcHd6Q0tqNDZ6a2FkSUZkQmREUUJRUXJsc1BfY1IzMkZvNndUeUVVRUVYQnJKckd1b3RjbmVZMjRXV0tRMEZEZXNnNERoc1RvVHZ1dmR1ejZLUDJaMkJhd1FXcWJ0NkNZTUNnVTVvX2lKYVl1bFhxUlVnX0drOGhsVWdHRDZTVGRELUJYWUlpNlZvYldBc3JPZFByQ3FBQjNCeG9OTTBuRF9fWTZzaVhXaVpHM0RPSnF6RlVScmU1cHE2NDNBYjNMek13?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Oct 2026: \"Raincoats, Ambulances & No VIP Queues: Kolkata Revises Puja Pandal Rules After Stampede Kills 19\" (Outlook India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Umbrellas and rainwear."
+  }
+ ],
+ "facts_hash": "5728efb04d33",
+ "id": "rainwear_umbrellas",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Umbrella' was 115,834 in the last 12 months, which is -14% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Umbrellas and rainwear did 14 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Aigle (1)."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "Regulation headlines from Oct 2026 mention 'Raincoats, no selfies: New guidelines for puja pandals after Kolkata stampede | India News' and 'Raincoats, Ambulances & No VIP Queues: Kolkata Revises Puja Pandal Rules After Stampede Kills 19'."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Umbrellas and rainwear."
+  }
+ ]
+}

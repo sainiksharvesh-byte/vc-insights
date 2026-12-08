@@ -1,0 +1,77 @@
+{
+ "at": "2026-12-08T18:00:08+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Hydroponics': 146,925 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Hydroponic produce and microgreens did 1 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Hydroponic produce and microgreens are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); health and safety (1 papers); sustainability and ethics (1 papers); quality and performance (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: NeoGreens (1), Daily Greens (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMlVaOHZkODB6S2ZLSFl2aUp0M0QxQXBMR3VnRi1Ramp5ZUgzTHRJZXJEYmkxUUkweV9UcjQwVXlQTUktQVA4ZDBVV3FteVo1MEZic2lsT1lRcTV5d1A0RkE5OFFFa1VEaS04R2wxUlZweUU1UExfUDR0Nm5BSEFxQ2p5V1otTHB3QWNuQVFDU1dWUjVkMmtWRWk5OVZZSGxGTTlPRDhsdEZNOC1KNmtWMzZ4NkhXRzk1eWhnYnZtV2NfREhXa3JUcW9fb3hZNGh6czYyN3BiMXdsaV9UM1JrYjR6MmpURXM?oc=5",
+   "n": 5,
+   "text": "Launch headline, Sep 2026: \"Brio Hydroponics redefines agri-investment with launch of high-yield FOCO model for large-scale farming\" (AgroSpectrum India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNam9lOWZqa0NkUmNaX0FRYXBjeFBCR0ZwM0ZTNDFEZFB4UnpRVldvQXZpOTVlS0F5SktvVjFWZjBIM2FHLTdPdWdDenMwWjBaOGw1YlEzZWFjRFZiMEtubGc0emw5WFhBRGlQejFNNFVmalZHU3l2UHUzWFJTcjB2UWQ3enJ3YWx4VGdMOXF1b0RwQ3FRTzdaYlFTeGpZWHVZX1NHMUgyR3JNTkxMN2xWVEpmR2dVXzdsT0Z0SzJRMDJjeW00OFHSAcsBQVVfeXFMT241NlFIVnhiS0MzN3djQ2NzZlBKN3ZCV2Q3OVdWUFJDQURHMTV3Sk9fdHBQM1VIN3VQX2RsdEpTSTRsc08yT1ItZGE3VEZWV2pHbmh5MGt6M3FuQ0MtbG9UU3Vsb0hFMFZFeU9Jakl1b3R5bTJ4R3U3SHhmQXVYcFhhZjNQVW1aTFQ0d1NWQ0JSOXp6QUJ0cGwzcTZKYXVDRFl3OS1ES1RLNWZPVVNOQjhXdEFPNzdTUjZFU0xabGJCU19YamhmZTlzbTA?oc=5",
+   "n": 6,
+   "text": "Launch headline, Sep 2026: \"NeoGreens Unveils Daily Greens: Worlds First Microgreens Blend™ Redefining Daily Nutrition\" (TheWire.in)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hydroponic produce and microgreens."
+  }
+ ],
+ "facts_hash": "d143239b9d0e",
+ "id": "hydroponic",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4
+   ],
+   "text": "NeoGreens and Daily Greens are the companies most often named in business headlines regarding Hydroponic produce and microgreens."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "In September 2026, Brio Hydroponics launched a high-yield FOCO model for large-scale farming while NeoGreens unveiled its Daily Greens blend."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies price and affordability, health and safety, sustainability and ethics, and quality and performance as the factors most often named as drivers of buying."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Interest is falling compared with other products because readership dropped -28% and the category performed 1 points worse than a typical product."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hydroponic produce and microgreens in the last 12 months."
+  }
+ ]
+}

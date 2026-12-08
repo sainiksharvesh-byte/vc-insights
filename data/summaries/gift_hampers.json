@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-08T17:53:22+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "4 research papers on Indian consumers of Gift hampers and corporate gifting are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); brand image, trust and loyalty (1 papers); social media and influencers (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Surya Roshni (1), Blaupunkt (1), Audio India (1), Super Gifts (1), Swageazy (1), InfoEdge Ventures (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNlJMcXZhLWd1czFTcF8yR1NWV0wzUG1fTHRwMzM3MHdFUGNOQlFCbm5pUU1RdlFkTTNvNXVYbVFSd293cE01ZGR2LXg3RFJyT1hla19lcTNsYUlhbmwwWEFfb3dRM1l4YVNBMC1ONXRoOUw1bS04SnljZmRmb0FKNWxGOXg3NzJTa3JiZFJHYTU5cmxoWS1PVEhRZUNVYlVXQkxtOFdEZXpKSmItVWlHX2NMdGswUTlJeUdCS1RTUkpWVV9ram9SUXFkME1EU1E?oc=5",
+   "n": 4,
+   "text": "Funding headline, Apr 2026: \"Swageazy Raises ₹5.4 Crore from InfoEdge Ventures to Scale Corporate Gifting Platform\" (Indian Startup Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Gift hampers and corporate gifting."
+  }
+ ],
+ "facts_hash": "fe8b67314e37",
+ "id": "gift_hampers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Four research papers on Indian consumers of Gift hampers and corporate gifting are in the database, with four published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name quality and performance as drivers in two papers, while brand image, trust and loyalty appear in one paper and social media and influencers in another."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Surya Roshni, Blaupunkt, Audio India, Super Gifts, Swageazy, and InfoEdge Ventures."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A funding headline from Apr 2026 states that Swageazy Raises ₹5.4 Crore from InfoEdge Ventures to Scale Corporate Gifting Platform."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Gift hampers and corporate gifting."
+  }
+ ]
+}

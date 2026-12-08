@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-08T17:42:39+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Publishing': 81,757 in the last 12 months, -14% vs the 12 months before; the median product changed -27%, so Books and publishing did 13 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "8 research papers on Indian consumers of Books and publishing are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: social media and influencers (2 papers); family, friends and social influence (1 papers); perceived risk, privacy and security (1 papers); quality and performance (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Books and publishing."
+  }
+ ],
+ "facts_hash": "a9c11d96ee48",
+ "id": "books_publishing",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Publishing' was 81,757 in the last 12 months, a -14% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "This category performed 13 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name social media and influencers (2 papers), family, friends and social influence (1 papers), perceived risk, privacy and security (1 papers), and quality and performance (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database holds 8 research papers on Indian consumers of Books and publishing, with 3 published since 2024."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Books and publishing."
+  }
+ ]
+}

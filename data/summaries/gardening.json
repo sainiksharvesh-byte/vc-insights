@@ -1,0 +1,83 @@
+{
+ "at": "2026-12-08T17:52:06+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Gardening': 90,808 in the last 12 months, +39% vs the 12 months before; the median product changed -27%, so Plants and gardening did 67 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Plants and gardening are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (3 papers); income, age and demographics (2 papers); quality and performance (2 papers); ingredients, natural and chemical-free (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: LG Electronics (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNXh2U0dBalZ5UEZsYmxxV3NlZ21GbGJrdDhRbkRKMFdLTHFjbkVEVF9RU0xUSnMybXlWSXJyM3lYeDEtQWs5RWFzN3FWaVk5M2NhUENBS1ZldENjdmlLT241MWpCTnF1X3NXbUhFaFNkSHRhMC1sb3hPdzlSaTlFWjl2aHRZcV9LRWFBcjBhY0JWUjlCN3pnX093X0RCZlh6VzJJd3prTlJ6QUlwbklyVg?oc=5",
+   "n": 5,
+   "text": "Launch headline, Dec 2026: \"LG Electronics Expands Indoor Gardening Range with Bonsai\" (siliconindiahomes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdjBZX3lkcGFCc0JRLWhCMFRxVFhIbkF5b1FDb0lDaDRMMXd4bjFaTDVidXU5SnByd3dmc0Jub3FvVnBKTHBRemxydHdGQ0F6ZS1BZDBsQVA5c2hpc1VNODVFYXBEV00tY1hwakpHWVFLUXQzSFgtc0hERHNCdzRWMUUwMjRlVkpxY0Z1S29wczA2SzNBU3FubTJQWS1ScU9PUDF0cmR1Z2s4aXpsWWZLdUpfSjlYQVJGLUwxQ003by0wM1N4UWfSAcwBQVVfeXFMTWRmdjZ6bVJDY0M1YUJOOURtZXBNaXp3WE1ueDFtSGs2bzhJZHNoLVFRRU9BWGVOSFFGWG1sajlUb2o1SThMUmpiQzk3M3RoSGh3empGTE53Uk1DZ0hSbFhBcUFXZ2VTaEFYTzRQdUpURnY1VElsTTd4Ti1NSVlNNWhCbU8tWDFrc0E3S3d1Q0dQQjZzVmZ1d2hFRDBOVkoySE9HazhEWVRCWVFvdEpQRUhmaDlvelNZa1VPVzEzWnVwSjRzc1F4dnNaMThf?oc=5",
+   "n": 6,
+   "text": "Launch headline, Sep 2026: \"Rubber Board to launch digital platform for rubber planters\" (The Hindu)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plants and gardening."
+  }
+ ],
+ "facts_hash": "2d1d1f7ac72e",
+ "id": "gardening",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Gardening' reached 90,808 in the last 12 months, representing a +39% increase versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "This category performed 67 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name price and affordability (3 papers), income, age and demographics (2 papers), quality and performance (2 papers), and ingredients, natural and chemical-free (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include LG Electronics (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Launch headlines from Dec 2026 mention 'LG Electronics Expands Indoor Gardening Range with Bonsai' (siliconindiahomes.com) and Sep 2026 mentions 'Rubber Board to launch digital platform for rubber planters' (The Hindu)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plants and gardening."
+  }
+ ]
+}

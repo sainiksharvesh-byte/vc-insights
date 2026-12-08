@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-08T18:09:38+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Pet adoption': 16,615 in the last 12 months, -42% vs the 12 months before; the median product changed -27%, so Pet adoption, shelters and breeders did 15 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Pet adoption, shelters and breeders are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (1 papers); advertising and promotion (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet adoption, shelters and breeders."
+  }
+ ],
+ "facts_hash": "e42d41300534",
+ "id": "pet_adoption",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Pet adoption' was 16,615 in the last 12 months, representing a -42% decline versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Pet adoption, shelters and breeders did 15 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet adoption, shelters and breeders."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include income, age and demographics, advertising and promotion, and sustainability and ethics."
+  }
+ ]
+}

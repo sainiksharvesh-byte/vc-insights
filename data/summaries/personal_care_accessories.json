@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-08T18:07:30+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Cotton swab': 58,162 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Cotton, loofahs and bath accessories did 2 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Cotton, loofahs and bath accessories are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cotton, loofahs and bath accessories."
+  }
+ ],
+ "facts_hash": "16d9927bab5d",
+ "id": "personal_care_accessories",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Cotton swab' was 58,162 in the last 12 months, showing a -26% change versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "This category performed 2 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings from 1 paper name perceived risk, privacy and security as the most often cited drivers of buying for Indian consumers."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cotton, loofahs and bath accessories in the last 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Only 1 research paper on Indian consumers of this category is in the database, with 1 published since 2024."
+  }
+ ]
+}

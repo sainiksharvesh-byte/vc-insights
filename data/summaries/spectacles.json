@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-08T18:11:46+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Glasses': 174,831 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Spectacles and frames did 10 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "10 research papers on Indian consumers of Spectacles and frames are in the database; 1 were published since 2024. Research output on the topic changed -8% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); health and safety (3 papers); appearance, self-image and status (2 papers); perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Spectacles and frames."
+  }
+ ],
+ "facts_hash": "92be94549301",
+ "id": "spectacles",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on glasses fell by 17% in the last 12 months, yet Spectacles and frames performed 10 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on Indian consumers of Spectacles and frames changed -8% in the last 3 years versus the 3 before, with only 1 paper published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Drivers of buying identified in research include income, age and demographics; health and safety; appearance, self-image and status; and perceived risk, privacy and security."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Spectacles and frames."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-08T17:53:25+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Hair removal': 122,468 in the last 12 months, -13% vs the 12 months before; the median product changed -27%, so Hair removal did 14 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Hair removal are in the database; 1 were published since 2024. Research output on the topic changed +11% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); health and safety (1 papers); convenience and availability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair removal."
+  }
+ ],
+ "facts_hash": "e263fe9f1754",
+ "id": "hair_removal",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Hair removal' was 122,468 in the last 12 months, which is -13% vs the 12 months before."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on the topic changed +11% in the last 3 years vs the 3 before, with 1 research papers published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (1 papers), health and safety (1 papers), and convenience and availability (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair removal."
+  }
+ ]
+}

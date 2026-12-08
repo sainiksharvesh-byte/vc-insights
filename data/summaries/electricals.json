@@ -1,0 +1,84 @@
+{
+ "at": "2026-12-08T17:49:10+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'LED lamp': 62,715 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Bulbs, batteries and electricals did 9 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "2 research papers on Indian consumers of Bulbs, batteries and electricals are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); convenience and availability (1 papers); sustainability and ethics (1 papers); habit and familiarity (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Uno Minda (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Uno Minda (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdnhrOENqYkhEZEpKbTRQSUhxZWJqSHdBbE9aU1prS1MzZUJONDJEV3FhcHpiZkFCWGdPNmI5TEZjU1h3akx1X0VJamd1eFl2Z1pVc2NHUC0xWEthS2ZoUElRWkNCQk1kN29idEFwWG9uRnVuNVQzck9yUXIzV0tEdXZCVkx2SzdnclVUV3MyZU1tenRCQXBCeEpTWm5VLVhUalpiX3FxLUJER2pCbllBLWZOaENiRDM10gG-AUFVX3lxTE5KSEJCNWU1d0xaNm5WTDU0Y21Nby1yT1lGRWE0eVprVWU1bGRBUHJHTGFHUjU2QzRDX1VIN0NCQU90QnczMHhwYTllOXJ0eXdsRldpemtZdDJRZmRVeUtTNU1EQ3Zhclh4TVJhV2FmT2RpR09qMVdCMTZlc3FVdWtvTzBhSE5XNGltZjZkMktMV2FFOUVxQjBJZTRYcWgzbzVHTmh4VElLekx4UHI0cHZNSERjUkJqaVVMdHJuUFE?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Feb 2026: \"Misleading LED bulb claims: Consumer watchdog hits Jaquar with ₹5 lakh penalty for false advertising\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbmdpbm1ZdXVOVkJUdWUtUFJ6OWF6TjIyNlZDQ1NrTzkyQ2p6dHUydjRZb1RjeGUwbVNxS2JBWWxianMyS1JtcUxEd1c2RWpnWHgwN2ZnMFFNUjROdFAxOTlCV3hnSWR0ZzlLamJKSnI2eXMtT0JLM3RVN2p4eXBkaS1rby1OVzBibzdHUldVRmtKSVVaZ1RGaVoySF9LME5MQ1FhNTNCUGt1bXdJT2ppVWdSekd3M2dFT0kwcDF3SlZUR0ZKTzY3Zkd0VWJQYmRNaFk4dmxTa2bSAd4BQVVfeXFMTzRkd2V5elA0YUNNZGZ6TjdVMllCdGttaVFCWUVTM2hSTHM5ZnV6RDF2Wl9ZNXFMZ19EQ0lVUThYdGlPUy1tZ29YRF92WG90RWlQTEV0elprblRyRXhzSGpiZXlfWTJRbmtyZ1dORW9Ic2gwZ0d2QlFCcXlHT3FHRzhaSk9zU05zZENoUFJDV29jUC15N3YxcXFuMHB0bkowMlplMF9FN0NjWFNvSXhaSXNrT3MwNWxzUWtPNnR6a3JhVnVpblRTcE5KQ3oxd0ZVbEFpUmMzTVlndXJjWGNB?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Jul 2017: \"LED bulb, tubelight at uniform rate across India post GST\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Bulbs, batteries and electricals."
+  }
+ ],
+ "facts_hash": "4137e615fe50",
+ "id": "electricals",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Interest in Bulbs, batteries and electricals is falling relative to other products, as Wikipedia readership dropped 37% and the category performed 9 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "The only new brand activity noted in headlines involves Uno Minda, which was named in news from Aug 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies price and affordability, convenience and availability, sustainability and ethics, and habit and familiarity as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Regulatory headlines include a Feb 2026 penalty for Jaquar regarding misleading LED bulb claims and a Jul 2017 note on uniform GST rates."
+  },
+  {
+   "facts": [
+    2,
+    8
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines in the last 12 months, and only 2 research papers exist with 0 published since 2024."
+  }
+ ]
+}

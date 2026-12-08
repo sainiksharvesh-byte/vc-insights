@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-08T18:13:07+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Trail mix': 94,806 in the last 12 months, +21% vs the 12 months before; the median product changed -27%, so Seeds and trail mixes did 48 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Seeds and trail mixes are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: social media and influencers (1 papers); convenience and availability (1 papers); sustainability and ethics (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Seeds and trail mixes."
+  }
+ ],
+ "facts_hash": "75f9a0bf07fe",
+ "id": "seeds_trail_mix",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Trail mix' reached 94,806 in the last 12 months, representing a +21% increase versus the previous 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name social media and influencers (1 papers), convenience and availability (1 papers), sustainability and ethics (1 papers), and income, age and demographics (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Seeds and trail mixes."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Only 1 research papers on Indian consumers of Seeds and trail mixes are in the database; 1 were published since 2024."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-08T18:08:32+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Pet insurance': 11,883 in the last 12 months, -13% vs the 12 months before; the median product changed -27%, so Pet insurance did 15 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Pet insurance are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet insurance."
+  }
+ ],
+ "facts_hash": "5858e321cb2b",
+ "id": "pet_insurance",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Pet insurance' was 11,883 in the last 12 months, which is -13% vs the 12 months before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet insurance."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "There are 1 research papers on Indian consumers of Pet insurance in the database; 1 were published since 2024."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-08T17:48:34+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Drink mix': 11,496 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Instant drink mixes did 3 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Waterful Zero (1), HSBC (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Waterful Zero (May 2026)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Instant drink mixes."
+  }
+ ],
+ "facts_hash": "0e21abfb08fc",
+ "id": "drink_mixes",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Drink mix' was 11,496 in the last 12 months, -24% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Instant drink mixes did 3 points better than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Instant drink mixes."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Brands the news calls new in the last 12 months include Waterful Zero (May 2026)."
+  }
+ ]
+}

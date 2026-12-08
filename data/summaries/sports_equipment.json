@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-08T18:15:01+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Sports equipment': 37,424 in the last 12 months, -36% vs the 12 months before; the median product changed -27%, so Sports and fitness equipment did 8 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "2 research papers on Indian consumers of Sports and fitness equipment are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); family, friends and social influence (2 papers); usefulness and ease (technology) (2 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR3h1Q0ZxZi1Va1Z5emxFWEFOaFhVNEJhVW5nMGRrYzlEcU9qdXJTcTFwR1FQUlFHUWMyVzFlYVBEeE4wa3dxYlplaGhTZk9XQ1B3Q2loNmQwdVFtOHh3SndoVWpPT2ZuQUtnbGhUN19NTGZBTG9WeFM5YXpYRDFVZTdCVHdrcjVfSFpRLTJxNUxfQ1dkLTlGR0p1dFBlR1EzemdaOGtzaEtKRTYtajkzWmQwUDRGVURibU9FMm13d3p5aUJMVUhZRTRNdzNfczlKalZNRGd6QnFvNVZCWHc0WVhvSk15Tmwya3F1Y1phOWNIR1XSAfgBQVVfeXFMTWlhX0t3Q2tsdjdxamJXN3NBYk0zVDJiMUJmd0tROW5oNWxqWHBwbHBtQ1dZU1pBaDdFVy02SGFpX3FWQ0hoNjhvUWw4NmlVa2VtZ2xmZTBpekdUcmRvV1A2RUZoQXB6am1MYU5hbWl2bDJxQmNNOS10YXI5bVgtUlhvUFg4OElRb1ROM1pFUUtNQXVUWDRxRF9jSlIyMVlYd2pWNnF1eEMwRG1DWERoa3lhLVpRaTZQLW9JOFoxT1dLVG9PU0V1ZmR6NTA4QktLX0dya2pISW5DTnZNTUl5Um4wakU4YUphOHR2d2tpR3MxaEFJeFB0dDM?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Dec 2025: \"Hyderabad shocker: Student hit with cricket bat by woman over daughter’s pregnancy dies; police rule out\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaG43RWd5RElBS1NkTWREbVJtWXY3aVBKNEtpX0NRd29qMTBXOFN3dHBSN1hkN1p4M0p6Mkc1aHB0N0pmM2U3dDJabFNrUi1wNWY4enQ3c21TU04xbGQ2dXh6S0FPRnktLTBrdTdPMWYzNEpEbVNmZmhFOHF2b1Z1SDhZTm1zM1MzdVlORVBHaHNTUkRLLUM0c0Z1Zmg5UjM3VS1Db3RhelFWUmRUVkNBR1JFX0xyMEJ4UnNBWUl5Sy1WNlVkZlNFTUNubHVMLW9kV3lRVGJXb9IB3AFBVV95cUxQaGc4WWlrTW1aWlNmYXlETFZzd3hMRnFpaWphQVIweGJtZk92blFqMVF6VmNqSlp0bjJwNDdOajRhcmt3cmJ3ZVNTd3dsOE1vVXVxQnFhd3BLcXdYNUhWZHl1emV6Wm43WFNYTHFEVlA5c1VLYlNBb3A5RTRxbk9lVVhNQWcxR3BQNzF3Nzc1em9hTVhWaW1IZElkRnc1Yi0yVGg5SEF1WnN5bTlRWXVaaTNlbUZvVE8zajI0WERWbEUzSF9ibFB1MkZJQUJJREdSMTJaUWEzZWVpVTNf?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Aug 2019: \"The Best Badminton Rackets Under Rs 1000 That Will Take Your Court Game To The Next Level!\" (MensXP)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sports and fitness equipment."
+  }
+ ],
+ "facts_hash": "e3c71cf6ce4b",
+ "id": "sports_equipment",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Sports equipment' fell to 37,424 in the last 12 months, representing a -36% decline versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Sports and fitness equipment did 8 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance (2 papers), family, friends and social influence (2 papers), usefulness and ease (technology) (2 papers), and brand image, trust and loyalty (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sports and fitness equipment."
+  }
+ ]
+}

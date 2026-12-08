@@ -1,0 +1,76 @@
+{
+ "at": "2026-12-08T17:47:24+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Khoa': 52,688 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Fresh cream and khoa did 1 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Fresh cream and khoa are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Vantara (2), Guava Chilli (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUhuS0dnNzVrd2ZiNlZqX0lFdXlnWDNfd3ZqMlprQzNJeHRQTXBHSTZQX2lpRFBVOE5SY3ppdjRpSWlzYjFBbjdYN0xSRmdkWTJKTV9MYmVVYW5kNHVpMzdOSEsxeXpmZUlxTjJoY2RLOEVwSFBTNHc5aXU0aEY1V1VPd3hKNDgydVpmeFp4aUxvN1F2RDk5S3lPTFVvUk9YZ0c2ckVBTDZJdG1f?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Oct 2026: \"FSSAI Tightens Norms For Storage, Transport Of Khoa, Paneer, Meat And Fish\" (NDTV)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnktdmJTOF92bDJLejl5R3ZtTnkxLXN4MWgxR2NDREc4aEhRVy1SZnNSakJmWDY0Y2dYTXI0Qjl4eVJRTDl1Skh6ck1KOExEYjRORGJUb1FEMnlva1FZWkxULVlEeDhxYXVfTFBoYm9RNkZnV1VxTHdiMG5BREhzZUFyNkkxUTdSakxhc2NwZ0NabmhwaENUNHZDQllhX0FoYmloMy1aSFlEdHVlcHF4bUhMMjZBZmVi0gHGAUFVX3lxTFBwYkFfeVkyLWwxNk9vRmZYdmQxMDVFa3lqWnZNYVJNMUJKak1KVTgyYUwzcUFFcDRpRklkbnY2c01lYWo5VzJDN0IwajJna2dIWG00OHZOM2VsOEJRWTdvX1lTN1lvdXBDUzBaUmc4THZvdTRGVC1pZEpIcFFaaHpfMklNdTRBSmxXLXJNU0FadUZodDBYLXQzUkFnMFhYZV9EaGUtVXZRRWF5ZXJaczhRMXpxM3VPVHFyYWhTX09iZjE2UkNadw?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Jun 2021: \"‘Malai’ — A Sustainable Fashion Label Using Coconut Waste To Make Vegan Leather\" (Homegrown)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fresh cream and khoa."
+  }
+ ],
+ "facts_hash": "eac9a2a0ecdf",
+ "id": "dairy_cream",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, Vantara appeared in two business headlines while Guava Chilli appeared once regarding Fresh cream and khoa."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies family, friends and social influence as primary drivers of buying, alongside income, age and demographics."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fresh cream and khoa in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Khoa' dropped -29% in the last 12 months, performing 1 points worse than a typical product."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A regulation headline from Oct 2026 notes that FSSAI Tightens Norms For Storage, Transport Of Khoa, Paneer, Meat And Fish."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "at": "2026-12-08T17:45:44+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Cigarette': 387,666 in the last 12 months, -9% vs the 12 months before; the median product changed -27%, so Cigarettes and tobacco did 19 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "473 research papers on Indian consumers of Cigarettes and tobacco are in the database; 124 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (151 papers); health and safety (114 papers); family, friends and social influence (46 papers); perceived risk, privacy and security (45 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: ITC (6), Philip Morris India (2), Godfrey Phillips (1), VST Industries (1), ToFEI App (1), Nomura (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: ToFEI App (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGlfeEVBQXpRNTVfR3o4TUlJcTdwamlidjVpUUFGdmNyYS1oSkVYb18zWE4tb2s5Q3A3ZVU1MFlqSUVKUnBDUld6bjlkMU9XeVpQdjFfM29Fa0NSc0VqNVYxVEI5REVrdGZZek5Nd0V4WG5rOEwtRVBFUUtjLXZtSmRHbkcyc3o5bXFYd0FrMXNhaGt6Vkc4M01xVXlDS0VRYXdIWklkUjR1cUZwUmow?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Nov 2026: \"ITC’s Cigarette Tax Warning Explained: Does Costlier Smoking Fuel Smuggling?\" (Open Magazine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPekFfX08td1JNRFJUUjV2YjRiNVdDU29kdlNrejR1bnE1NWNrMnlUM2htUXQ4XzZaOFVCM0hzal9yc25VQVU5U2RfUGhnenhsN0RiOFlzTjUtbE9ZTmpBc2lweFlvZmtsNmdxYVRiaWlIUDc0M3RmVEhVLU16WjRBS2dsQUpDZjd3WWNkYTZ2WGFVaERwVUFONkluN0s3SG1MQVBKU2Q2eUlsNHozMlcwdk1zVFE5ZWswR1htYXNTYTM2ZmwyeDBZ0gHMAUFVX3lxTE9GQXQzY0g4LXVmTjlhc05mWThvM0hkNlU5eFNQMnAzX2VHalNybklLS2p5NkVnNkRnM0Z4SjQ2eTBRSFhIX3ZydEVOX3YtcHU1VEc2bms4OXA5RkEwUm5aX092cklSZVFpcWhoLWQ5WnJxc2VRT0FlQ3phSzgxcUJ4SlNnMTJrdjlpOWFDZ2t6MV9taTAzV0ZDclBUTzRPLW9uQXg5SndjUHRWaFBTOVVKWUpRY1A0N3dyRG9CYnlnaVhXVEhwcDJHVFA3RQ?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Sep 2026: \"India's Tobacco Crisis: Gutkha, Khaini Ban Fails To Curb Oral Cancer As Survey Reveals Tobacco Use Is Widespread\" (ETV Bharat)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Cigarettes and tobacco."
+  }
+ ],
+ "facts_hash": "071b09bca4fa",
+ "id": "cigarettes_tobacco",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Cigarette' was 387,666 in the last 12 months, which is -9% vs the 12 months before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name income, age and demographics as drivers of buying in 151 papers, while health and safety are cited in 114 papers."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include ITC (6), Philip Morris India (2), Godfrey Phillips (1), VST Industries (1), ToFEI App (1), and Nomura (1)."
+  },
+  {
+   "facts": [
+    5,
+    6,
+    7
+   ],
+   "text": "The news calls ToFEI App a new brand in May 2026, and regulation headlines from Nov 2026 and Sep 2026 discuss ITC's Cigarette Tax Warning and the failure of Gutkha, Khaini Ban."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Cigarettes and tobacco."
+  }
+ ]
+}

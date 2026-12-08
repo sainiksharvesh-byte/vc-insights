@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-08T18:01:56+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Aluminium foil': 54,739 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Disposables, foil and wraps did 2 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: SRF (1), Shyam Metalics (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU2RmYjJPZU5rcmxsOGdXZnRDZzNTSHRMOGdrWlVJQUFteDVRNTRLSWMzNGNzdjdGZ2ZaeTlnZlcxWEVwR0JyN011X3RtYjJPVmloQm1hTGdBMU5uY3l3UFh1TXhQVDh4RkJhaDVTaU1xby0wdEZubUU1R3BBYWpEd2wyVlU2aWE5UmNMVGtMR2gzajBMN21QdE1DbWpVckg3XzZWc3ZMZTNRRHpxSkFpVEVoaFByT3c2eXVXUzdrS1BIaEJQX0VLbVNmUzdvRFh6VUMzdFYxZmx1b3fSAeABQVVfeXFMT1lJZUJOUERONmRMbUhEOFF4RmlFeGxqNldNeWtwMXBiaEd6aHYtQU9lUmZFUlZkdkU4bVdWR20wOUpxX0JYNDVNWm1jLUp0el9leERscEhBVlZDSlY0N0lmb3N6cjlHMThlNElJb0JQYmdWZlcyb2lBVDlxbno3eGdmUDZPUlo0Q0V5YVFuWkIwQTZYdnlrU2J4a29XMklzb3JEOVhXVHI0WU1RQXhDWXJOSXBYVC1wWjk2aUp2SWgyZmVHbkhLQlpCWVRjdkxsVWJrNzV1TkVzTEJzcEQzd1k?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Sep 2026: \"Madikeri municipal corporation bans use of arecanut plates, paper cups\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakw2Z0c3eDBaNWtKZkJzMVJsZDZjeTluaGpiSzhMQjA1VjJwdUJPOWVqUllBUV9xSXdSbFk2T3JXVkNvX1hLNnZTTUtYVk0wZlYzR09QWTZxM1IzaU9yRWpXcnI5QzQ2eldYTUtRY0ZrSTYzbkV3UFYzai03QmJyZWVmRUNLcnAyNFZvczZKS3J0ajVrc1dyclhmV2lLMGZIT3h2ZFJhUEM?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Aug 2026: \"BIS seizes pharmaceutical aluminium foil worth ₹1.4m from Rohtak firm\" (AL Circle)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Disposables, foil and wraps."
+  }
+ ],
+ "facts_hash": "6406e5d0ed02",
+ "id": "kitchen_disposables",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Aluminium foil' was 54,739 in the last 12 months, showing a -25% change versus the previous year."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Disposables, foil and wraps did 2 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are SRF (1) and Shyam Metalics (1)."
+  },
+  {
+   "facts": [
+    3,
+    4
+   ],
+   "text": "Regulation headlines include 'Madikeri municipal corporation bans use of arecanut plates, paper cups' from Sep 2026 and 'BIS seizes pharmaceutical aluminium foil worth ₹1.4m from Rohtak firm' from Aug 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Disposables, foil and wraps."
+  }
+ ]
+}

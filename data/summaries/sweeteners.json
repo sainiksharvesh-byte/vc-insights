@@ -1,0 +1,60 @@
+{
+ "at": "2026-12-08T18:13:14+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Stevia': 294,816 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Sugar substitutes and stevia did 5 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Sugar substitutes and stevia are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSzhPakdSU1BpaGU0ek5uNm0xcDZYNjkwTEd3eUE5YktaY05YdExTM1dXQVBhNkR4LUJlZDBhb05tMERDY1NJanl0M2dGRVpFS2IyOTNsVE9aSEd3cG4wT3JGRDNVZmdGMXFaR1l2d0lhblRfbTlncldseWRkclBPYzNfRURhLWVlQ3MxbkxzLThmemN1QUctRXl6YUsxb1QzbnZYdklCeWlsS2V4UUpqMV9tWTE4dFhDbzZIRDE2RmR1c2t2T3l1X25rQ2FTTEM2dmMtTlZ6N0NWUkI5?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Apr 2026: \"Sucralose in children's drinks: what India's dietary guidelines say versus what the IAP position statement claims\" (The South First)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGlFLTBoazZLX1RKYXBoSGhYWFYyYVlsZVBSbU9mWnFYVUZFY1B1d2FxUVp4Q0dYWV9vOUpOem55Q0pWQzBDSjl6UDZOWEV2cmtQZ2pZa1g1ZlgzOXN2Qk9hdk1EbzUtTFFmOXNNeldubXpPRkxaY1AxY3M4NFJZRFlzUEtIcGc3Wllxb3RLYnVsZTNtMGNFUWVrMGxNS3lJLU8zLTRsTE4tbGto0gGyAUFVX3lxTE1QRzlKYV9Hc1p1elpDdWVzLW4wWlVHQVg5cEpuaFoxc3JjTTVUSHlPTGk5b050bThlU1NEem9WbDM4eE1YRGx6QjBqSGdndE8tbUZwYzVkMEZ5aEJ0VC04M21JbHh6czE4WVpLZE9MeXZPbUoyTGV2ZnZzNzhxamFiXzl5YkstTG5qUU5VOC1oNjU3T2VmWV9sc3M4czhPSHc1dzN3NmFvMlZtTXJGNWE2Nmc?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Nov 2015: \"Sweetener Stevia clears FSSAI hurdle\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sugar substitutes and stevia."
+  }
+ ],
+ "facts_hash": "f311cff8434f",
+ "id": "sweeteners",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Stevia' was 294,816 in the last 12 months, -32% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Sugar substitutes and stevia did 5 points worse than a typical product."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sugar substitutes and stevia."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "1 research papers on Indian consumers of Sugar substitutes and stevia are in the database; 0 were published since 2024."
+  }
+ ]
+}

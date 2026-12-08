@@ -1,0 +1,77 @@
+{
+ "at": "2026-12-08T18:06:36+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Rasgulla': 61,368 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Packaged Indian sweets did 6 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Café Akasa (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWF6WWN1Ylp4cldidDZsVEpkSWt1Sy1TdDFsX05nbjdwbGVNNmp6UFJYTjhhU2phQ1pZOGZacmZRX2JpXzBnU3ZOejczMzZGOHlMM3FRNzdTTXNLSXNkc0NCTG5IZmlNX2Z4VENkc2lBcTZoamhDVDNyR1FzMkJwNmthcmhza3hNcDJnakFYbV9RRWt5cFdwajdTNy00MlExVE5qUC1xczhWd3Rab1HSAbMBQVVfeXFMTlJIMWZUNEZiWjQyWHNuZzZCT1dyblhtR29CREVaU0VYZzliZW92TFJrYW0tX3dSQ3pRS2ZiVVZON2hlS1RsRUw5TFRJWG41dXFnTy0wbjVLSzVBSUMyV25aRzNEQUdCRU9wTGduZkowNEVISlRtZXFEcFJEc08wSVV6XzdWbXFaN1BVSEhCZ2dvWU5GODhqd21zYUFzQ1JtM2FiRjhuOVdVaGdyYmhjbU5tY2M?oc=5",
+   "n": 3,
+   "text": "Launch headline, Nov 2026: \"Café Akasa Launches Diwali Special Meal With Chollar Dal, Luchi & Gulab Jamun; How To Book?\" (Curly Tales)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3MwMzlpX0hvc1VfVXVPUkc0M3VVVEptX1lGeEZZTU9HNHdxZ0FzclNuUV9idDJBR1JDSmU5cjVkcVV0eEtqUE1aMDZCZVVjSnVUaXg1ZWR5RXJ2d2lQcExiSW9XQ04yRW9tcWRndTYzaUhhbmlCTVcwMm93ek1XLUZoTVhGTWxuR09vWnFMbU0zN3Fldkhhcy13TUVRdENVV2t3dFJXcmVqSDNsLXdBTkZheUxyalg1amlwbWF30gHDAUFVX3lxTFBZaDBUOFBBX1p6WXBYQW9fR1FkZUVOekYzcTJ4LWZyYUtMaUdqS0JYM3FnLVB1QURoT0F6YXhxWkRmT3U4SXFWd0ZiWjVJYzVuYWxLbUxuVHl1d05keFJldFRCNjNhOGRyS3A4U05xZE10UDB5aFQ5VUdJeDc3R1lBUi1DcU9zV2VRdXJmNFFXalFkX0xUcE5yYS1HaU1DVWptdEQ0cFlVM2FZbW1pTmU3M255ZGJzNEY3OFdvVkV3WTRDMA?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Nov 2026: \"Kaju Katli Rules Diwali Orders As Swiggy Sees 10.7% Rise In Food Deliveries Across India\" (Curly Tales)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX2MwRi1KOUc4bVZxWEh6TnJtalgxNGNGU3FfY0toMndlWHgxdzlyc3dadWRzNVBXbXMzckFHRWlCd2xsMTJnN0M3RjVVTGxpZTdKX01KaE9Ib2VWTzJvakpGS2dNVUVsT3B3RkFxOVkteVctdEFNdTRBTVF3dkNGTXN0eDkyZzdWdldld0tIZXhndEpFTU1tVkllSWpuYWlHTEdKamZuWnNFcFVfLXpGT1NJV0Z4dmFON2RzTU5YanFpOHVUSFN0eXBscGNaM2xx?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Oct 2026: \"Rasgulla Originated In West Bengal, Rules The Country's GI Authorities\" (Legal 500)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Packaged Indian sweets."
+  }
+ ],
+ "facts_hash": "828d59614301",
+ "id": "packaged_sweets",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Café Akasa is the only company named in business headlines regarding this category."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A launch headline from November 2026 mentions Café Akasa introducing a Diwali Special Meal that includes Gulab Jamun."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Another headline from November 2026 notes that Kaju Katli rules Diwali orders while Swiggy sees a rise in deliveries."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A regulation headline from October 2026 states that Rasgulla originated in West Bengal and rules the country's GI authorities."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months, the database holds zero funding, M&A or IPO headlines and zero new brands named for Packaged Indian sweets."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Rasgulla' fell by 33% in the last 12 months, performing six points worse than a typical product."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-08T17:41:06+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Air freshener': 21,952 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Air fresheners did 5 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Air fresheners are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); social media and influencers (1 papers); advertising and promotion (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air fresheners."
+  }
+ ],
+ "facts_hash": "2f67da31454e",
+ "id": "air_freshener",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Air freshener' was 21,952 in the last 12 months, representing a -22% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Air fresheners did 5 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (1 papers), social media and influencers (1 papers), advertising and promotion (1 papers), and price and affordability (1 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air fresheners."
+  }
+ ]
+}

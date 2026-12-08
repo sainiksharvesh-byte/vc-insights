@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-08T18:08:13+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Balloon': 82,950 in the last 12 months, -18% vs the 12 months before; the median product changed -27%, so Party supplies and decorations did 9 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Amazon India (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS09DVW4tNVI4c0dWbnVEVFVNMmtrb2k5VTJBZnhjQldxR2tMVDF0WWRNbU9wUzF2MWdoN052RWJMenY3QmQzVlhTTzNBUXI3NVhnMzJQODRjU05Oc3VtRWlfUmM2YVB2eUhockowaGFmYzhxV3BlODdxOWZjRGlPUUNLSl9WOTc5V1ZLR0FwWXBPY1RaNjZERHJrOWpsd29aclJyLTlWWndGMVhLUy1OcGZsbXhqQm1PamQyTTdyT0VXcW5ZanpId1laRUd4NjJCVDZsZTVjd3pRM1doOVllOHVncHfSAesBQVVfeXFMTm5TR19mVnk1YUIxQ2xBZXZkanRaQ1diaG00TzhfTG5EZ0ZKRWh0cWVsci10c3dRLXlmVnRHYnJjSzg5QXE1NGlZZzlnUU1XN3k1X2ZqVzJ6a2tycjBXZmRjLVF4SjlnODdiTEVoeFFtTGN1WmZVV3ctWVhYVUh6dGNtYXpJOU51dFN2dFRieG0ydlVUdW1sUTlfTjVIWHJudDVKZ3pwYWhTSU1jQUdCSmFoNzl6SWJldzFpQnQ4VFJzNmNyRHNmRlQ5OWVBSXM5emdUWHJRS0JGdnI3NjRzVnFTRmwyd3RHblBvWQ?oc=5",
+   "n": 3,
+   "text": "Launch headline, Nov 2026: \"Balloons from Lahore college event land on Himachal rooftop, police launch probe\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHh3WWs1d2pjNnNxN1M0S0JHZ240OGlZdnhxRHdaWEloQ3JjRE13Vk13Qy11RnZKdFgxQkpZaV9mcmZJV3kxWl9xbU5aeE4yUnR4eWJCMHlnRDBtZ3cyZUR5V3lkbUh3akh0MC10TVlFN0x3OGJLOFQzV0luU2tSRV9XUDdSMDhIbUlsandTV05Kb2JKeXJFZk5oUVh0UlU2YlVLedIBqgFBVV95cUxQVFQ4TG04SUxmMkRIY3UwZFMzMXBGV2xOM3JpeWpNWjNweE1oVHVoVm9HaklJWGtrMHhvZ2RJYkVuWXB5NDczX1JPMWtiRnoxUk4tOU1JUWFMeHRkNDdQWExkU1AzVVJRaVZObXhMYXpNbjZMX0VuX2tzd3NkUFBNdjJhYWxmWk1sdUI0MGI1eDltN3g4ck01V2NYeHZVM2t5d2VPVk1FT3FDQQ?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Oct 2026: \"Sebi’s investor protection fund balloons but spending lags amid rising fraud risks\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2tXSTVNUGZ4UDBSWUxlSzl2R0J0Qm03ZWxmc3dNcGFQd1VWRDhmSGtmQXBjNHdqVTBkWGtxOXBKRE5aT0RCZ1hROHh5M1pKcERzMFVXekpaajhnUURReW9iOHNoUl80YW1BdzF4Q3VFcXpkUnFhdGkySmpTWlAweDNidzhoX05xT3A5VDk2QzZ0Z2NVa2ZaeFIwek5SMlBqX2VtUWNfbkxKVTJRZURHNmtRSU55N0p3cVJF0gHCAUFVX3lxTE5GVVZxTmRYVlgydVBiQnpSdlZ6UUlXeldKTVBRM2llNDlEdHBvcHF0bmVtWktXZFVtVzdVMkJBdHR2Zkc1QVZ2QVFaemhCTXNtR0Etb3ZuZGw3RTV0WlVscXFidTdWWEZUOEw2dnQ2cnc5c2o4emhsRjlneFAtbzctZTJJejN6QWtsX1VXVVgtcXViNmd6TjdhSlAzeFNQTDA3OGdsMGtRSzM2ejhxT0ZqbllBZjBNOHQ5dENoaFlVcnFR?oc=5",
+   "n": 5,
+   "text": "Regulation headline, May 2026: \"BIS seizes toys and packs of balloons without ISI mark\" (The Hindu)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Party supplies and decorations."
+  }
+ ],
+ "facts_hash": "afed1275bc03",
+ "id": "party_supplies",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Balloon' was 82,950 in the last 12 months, representing -18% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Party supplies and decorations did 9 points better than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Amazon India is the company named most often in business headlines in the last 12 months."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Party supplies and decorations."
+  }
+ ]
+}
