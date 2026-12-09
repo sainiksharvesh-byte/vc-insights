@@ -1,0 +1,56 @@
+{
+ "at": "2026-12-09T20:09:10+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'GPS animal tracking': 4,305 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Pet tech: trackers, smart feeders and cameras did 1 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Happy Pet (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: Happy Pet (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeGZZVkFPeGktS0syWUl4MVF6MjNaUU4telUwOXU0b3cwQktrZEE5azFyTldtcXpJSllrcWhva3lwQzJIUW9oN05MM1YtQUtIclNYXzhlZWhtRV8taV9VSXJYWV9EdXIyOEp4U3J4Z0gzS0d3OERXLU9KX05KdXpfSktpbzVGMDY0cmlvS2xoWWZCcGgzLXNxTEtVbE1WbUhvSy0wSklyYTFYVmVFNkxBRjVqZU55YUI2bzBNNnc5RnRxUFJET094VlBJQlc0d9IB0wFBVV95cUxOajU1MjJQUkR2U0lJTmpFNmlaZG1MVm9peUFwMy1SY3dKVndtNUVjSGRuUTZfY2p5WjBKdG1TNEY5OFBPYk1KSUpDbUhiLXpJN00yb3o1NDVLZHI0VFhudEtQZlRMTDdKaUJiWkxWWXRkMFZCOEVhajQtZkh0SENkZGMtaFRlSWtrY2R5NnM0LVkzX2szc2djYVNwOGZMeWVCN05TaWsxVWU2c1ExNDFHcWgxNHg1dXZ0eFhLdlF4LTVCZER4dV9IelZaWEtKaXoyeWc4?oc=5",
+   "n": 4,
+   "text": "Funding headline, Feb 2026: \"Happy Pet, India’s First Pet Tech Company, Secures Strategic Funding from Dr. Devi Shetty\" (ThePrint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Pet tech: trackers, smart feeders and cameras."
+  }
+ ],
+ "facts_hash": "bef32437708c",
+ "id": "pet_tech",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2,
+    3,
+    4
+   ],
+   "text": "Happy Pet is the only company named in business headlines and secured strategic funding from Dr. Devi Shetty in February 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database records one funding headline and one new brand for this category in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Wikipedia readership for GPS animal tracking fell by 28% over the last 12 months, with Pet tech: trackers, smart feeders and cameras performing 1 point worse than a typical product."
+  }
+ ]
+}

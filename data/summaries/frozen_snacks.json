@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-09T20:03:38+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#research",
+   "n": 1,
+   "text": "1 research papers on Indian consumers of Frozen snacks and parathas are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); taste, smell and sensory appeal (1 papers); health and safety (1 papers); packaging and labelling (1 papers)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTUVNcVZHQTh0UVdiNWctY3QwYXJ1ZmhVeUZWRzZjTTZ5dHpKOGNlbGt1d3JsbldNYXEwU00xSXZhSFI0YU0tRE9uM25wUDRGNWFJT29sTnNCNXpieFVGVWJtVFpGenNZSWZISUtIbEpFYjJvQ0xOeE1naGpwcmlFbGdKeTZGMnBMSnh2b1U1UkZhdVI0SktSbEdGcHh5c1JJLWZpaXBPMVpWQUc2TERhX0w3eG85ZF90bGhoUlJjWFBEbWNtRVFSekRWbXBkTU5E0gHWAUFVX3lxTE11S2dyZ3c0NXN6aFd6SkNscG51MVdKNTVuYW4wX2tEYTBpeXlxekFEZTI1WU1KTnpBcnYzakNOTTZBeGtjWG9FY2t0dGJma3NacFVkSTl3QllYeFBTVHJLZ1Zaam12SUNGUVhjdlhHemlqWFdQMm5OWlhKaUdQTS04WjBwdkREY0hDaDRKWDNBOXRadGNCUXE4b0NGNEFwWjNoTGlhTHVKQmg0anlhLTJfMWs3WmctUVlnT3pUdUUyOFF1QUhCdG80dnhRNVZzTXl2S3NIY3c?oc=5",
+   "n": 3,
+   "text": "Regulation headline, Oct 2022: \"AAAR: Frozen parathas not rotis, to face 18% GST rate\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Frozen snacks and parathas."
+  }
+ ],
+ "facts_hash": "ba6449ef36eb",
+ "id": "frozen_snacks",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research indicates that Indian consumers are driven by convenience, availability, taste, smell, sensory appeal, health and safety, and packaging and labelling when buying frozen snacks and parathas."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A regulation headline from Oct 2022 states that AAAR: Frozen parathas not rotis, to face 18% GST rate."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Frozen snacks and parathas."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Only 1 research papers on Indian consumers of Frozen snacks and parathas are in the database; 1 were published since 2024."
+  }
+ ]
+}

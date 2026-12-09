@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-09T20:07:17+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Candle': 92,632 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Candles and home fragrance did 5 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: SEVA Home (1), Vedlume (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: SEVA Home (Sep 2026), Vedlume (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVAzVDgtQVRaWkxaODdRWVVOMUprTmJuT2N2VWVQd3lVaG1RWmZxVkZLQ0RGS3FNbGE1SmtWZzBHRHRJV2ZVWFI0ZUs1Q1BtVE4xQmNpNl9NbGJQSl9jNE5MSDBfMlBESVhPSDJyOFRwYVh6enJ2Z2lsMlNoLVpQRFBtSWk4b1JtRkFiVlZzeGdveHdEaDl4SFJ3MVFKTTlkZ01vWUVuVGFOTkVDVUtob0E0XzlkNEZlcG9OUFVHekpFc1l6Y0ZVak13QzJkeW81N0dZ0gHgAUFVX3lxTE5VZEU5X0NNeU9oZ3VZZXM3Umt5YlZiUmdJVnVMall4WnVzLWlwLW80MWttNVhTWEgwWmM5bWxrSWRWb0pqdzJkYVM0a1pueWkzUlNuR3BsX0RYNW1ocVlPMVVaR2RZMFd5WjBpcWJRcXBPVzE4cERsazJ5YzZSSEtYVXczV3c3UVdJSXM3R1libFpDbGJZQzU5ZUFNeEZLdm82dklOWHZrUnNjdF9ZOXh3OWdUNFJyMDg2OGV0UDFGYXl5SlVpU2lhbjM4VU5PWGwtMmxhZ1FSTlpfWVJMRjd4?oc=5",
+   "n": 4,
+   "text": "Launch headline, Sep 2026: \"Payal Singhal and SEVA Home Launch Limited-Edition Luxury Home Fragrance Collection\" (Esquire India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Candles and home fragrance."
+  }
+ ],
+ "facts_hash": "e508753b41fe",
+ "id": "home_fragrance",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Candle' was 92,632 in the last 12 months, showing a -22% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Candles and home fragrance did 5 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are SEVA Home (1) and Vedlume (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Brands the news calls new in the last 12 months include SEVA Home (Sep 2026) and Vedlume (Dec 2025)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A launch headline from Sep 2026 states 'Payal Singhal and SEVA Home Launch Limited-Edition Luxury Home Fragrance Collection'."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Candles and home fragrance."
+  }
+ ]
+}

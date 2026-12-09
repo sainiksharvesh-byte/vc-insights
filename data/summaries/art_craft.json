@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-09T19:59:47+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'List of art media': 83,754 in the last 12 months, +30% vs the 12 months before; the median product changed -27%, so Art and craft supplies did 57 points better than a typical product."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMnl3WC13djZtUEVlLUljb3o0MmZpdU9JajNZTFFDS1dlZm92QVprSU9mWXdIMGJ6UGVvZnNOYTdnMzVLNlRDOVU5bE5OTW80NjZqaHhQbEc2UWw2S0prQmRQSzFHM2dENEtEbVhXRVY2cWY4dG5Qckx1aUpaUUV5bDJBM3B2VWJqX21IbDlsaEhXNmx4UEpSR0JMRGNjdWlnSkQ1T2RYN1FFa3A2SnRxZ0ZMTE9YeXJSOGlXTjlOc09VVVFMdV9DQ0d3?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Sep 2026: \"#e4mExclusive: After Dentsu, IT raids Bioscope and Crayons over alleged tax violations\" (Exchange4Media)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Art and craft supplies."
+  }
+ ],
+ "facts_hash": "d0b2e1bb76f7",
+ "id": "art_craft",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of art media information grew by 30% in the last 12 months, with Art and craft supplies performing 57 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "However, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Art and craft supplies in the last 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Regulation headlines from Sep 2026 mention IT raids on Bioscope and Crayons over alleged tax violations."
+  }
+ ]
+}

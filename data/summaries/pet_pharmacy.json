@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-09T20:08:07+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Fredun Pharma (1), Goodman Vetcare (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdXZ0ZWdMUWg0Q1lyMUhEOERQOV9YNEdRa0o0dnFLcnR1bnBfWWdzT0RzamV3dGJBQzJrRjNoWHlyUzJKVGpja1dsbUY1MHVWdUVLdm1EM2QzY3haRVktUDRTczRwNHZsVTVvUEVIajVmZDgydmx1OE1ZUmxtRWV2TFIwWUFyZFpmS3hNc2NQRW1oYTJOLWRVU2xZekxJc0ZBODRNa1hDRFhPX3ZvX2FKX3FuX1VPSFlzOVpwNktkcGtOT0lYa1FCeU1mMUZuazhGRzZyWlpIR0Rod2s5ODFoZzZLWVNRLTkyc3JETU9WRk9LWmR4cnlN0gH8AUFVX3lxTFBscVB1bDFnZklzSlBubkp0akFUV0FEdEU4SzVUQ3Y3UXN5LWdCUmFfUUlMdnRUaWgzR0lPbHlQWFl0WWZNN1dpTzhhTGhQZzZialJpeFFncWJncWNsMkJucVF5VTZGQy1PaDNMS2dwaUNpVnlpMFM3VU9kdlBfemczeFNfWUstcDhZNzlESWRSSTVJWm0tQ0RqV0JfYWVYZjlZU29yYkUxMFk5MERoTE5JdjRZbTNPUXFtZmJtT3ZtYkxBeGVpcEJrRXNOX0llLTFmVDZlUE9BelBXaXcxajhBSzRjbWdvQ1VLWGwyWFVCbmw1UHAxalZsZ081Ug?oc=5",
+   "n": 2,
+   "text": "M&A headline, Sep 2026: \"Fredun Pharma gains on acquiring 26% stake in pet pharmacy operator Goodman Vetcare\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Pet medicines and supplements."
+  }
+ ],
+ "facts_hash": "130eea553aec",
+ "id": "pet_pharmacy",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Fredun Pharma and Goodman Vetcare are the companies most often named in business headlines over the last 12 months."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "In September 2026, Fredun Pharma gained on acquiring a 26% stake in pet pharmacy operator Goodman Vetcare."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The database holds one funding, M&A or IPO headline and zero new brands named for Pet medicines and supplements in the last 12 months."
+  }
+ ]
+}

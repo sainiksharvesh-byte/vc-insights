@@ -1,0 +1,55 @@
+{
+ "at": "2026-12-09T20:02:27+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Dog training': 27,333 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Pet training and behaviour did 3 points worse than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: National Dog Bite Prevention & Reduction Campaign (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "Brands the news calls new in the last 12 months: National Dog Bite Prevention & Reduction Campaign (Feb 2026)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Pet training and behaviour."
+  }
+ ],
+ "facts_hash": "0706bc26f953",
+ "id": "dog_training",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Dog training' was 27,333 in the last 12 months, representing a -30% decline versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Pet training and behaviour did 3 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Pet training and behaviour."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The only brand the news calls new in the last 12 months is National Dog Bite Prevention & Reduction Campaign (Feb 2026)."
+  }
+ ]
+}

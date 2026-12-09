@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-09T19:58:53+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Lists of aquarium life': 2,662 in the last 12 months, -8% vs the 12 months before; the median product changed -27%, so Aquarium and fish supplies did 20 points better than a typical product."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdGZ3U3htaV9ULWE4djN5QU5CNndFU1dzWXA0MTVuSm9KbXJNQ3JBZ0xCaW4tMXBnSFZHbVBHd0VKNHUzdlVyM2kzMW12anNFZUZyLUZ1U0l6M3lDSE1UWFNuUnJUcEcwT2RNZmFXQ2wxUXNTbUJ4blQ5ODZ1WGVtMmhiVnpNS0tsNlB6MTdYZWV6a3cwbnhOR0tvUTlRNXV2Zkxmemtlc0xDMkFzTUNGb3VoMlR2M2RuX2laMEZ6cXlmSEVqbWRoQmx2bXhnRGx40gHWAUFVX3lxTE52SGVtekFNRUlXV3dKc1pKaW5BSTdkRlNLc20zNFhJbTZLdU8wRXlKN0hDeWJHV1BuSE42UHJmX0dNdkh0V3l1em9BZTg2dVA0OFdESWlKWFlQdUk3Vnp6TUUtVEloaUx1TFcyNXJ3TUl3WUFVdUExeDVWY09jaXNfRTZqbTN6ajk0U245T2dKMTcwRWtVaGhYeU8zZDZMSWJ3c3ZsZ21QM2NkWWh0TkpMNzZEdWhIT2tOUnN6MUNqemdmSGdDRGFQelZ1WXlILXNYLW9tdXc?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Apr 2026: \"Court permits de-sealing of illegal museum to feed aquarium fish\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Aquarium and fish supplies."
+  }
+ ],
+ "facts_hash": "58f2df6dfdf7",
+ "id": "aquarium_fish",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Lists of aquarium life' was 2,662 in the last 12 months, representing a -8% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "While the median product changed -27%, Aquarium and fish supplies did 20 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Aquarium and fish supplies."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "A regulation headline from Apr 2026 in The Times of India stated: 'Court permits de-sealing of illegal museum to feed aquarium fish'."
+  }
+ ]
+}

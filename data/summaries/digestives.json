@@ -1,0 +1,66 @@
+{
+ "at": "2026-12-09T20:01:18+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Antacid': 60,818 in the last 12 months, -46% vs the 12 months before; the median product changed -27%, so Digestives and antacids did 19 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Digestives and antacids are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); convenience and availability (1 papers); perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Bayer (1), Alka-Seltzer (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEhUNEF4STMtZkdCR1pUcVJ3VE9lcnJ6NDhTN3dHaUh0S3p4ZmhRRUR2enFUQU9uRzBWelZOeFVUOUJGMmhZa2JBQjJ2bjdtOHB0NHZOQlZpUWRNb1JELXk2Z0swRXhSMUNDNTNBRVRoSGtlbWpWS2dWaVpsSkgtUkF2NFNtVVdsTE83N25ldGwxY1JOREg5djVKMHNRSHgzRHk0etIBqgFBVV95cUxPM0tkNmV5LU1fYnB1RS0yTWhFWVBSSlFBNTBFTGJoWFI4YzNxQXNXMXNOUE13UENhUFgxaV9MMnREUVpIT1ZkOUlzTDdlYlJ6dTluSFdDUWdvbjF2NnFEMURfVVZmM190al93b0gyZTQ2MVdTd21tN3REZUxBTUo5OGxrY241ckVsMHRBMDZwUzBYY0U4c2RhRVd4MDl1bVMxcVgtWVlLSm00dw?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Apr 2025: \"Dabur India's Hajmola in GST soup: 12% or 18% tax rate?\" (Storyboard18)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digestives and antacids."
+  }
+ ],
+ "facts_hash": "b8b2538e24f3",
+ "id": "digestives",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on antacids fell by 46% in the last 12 months, with Digestives and antacids performing 19 points worse than a typical product."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digestives and antacids in the last 12 months."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Companies named most often in business headlines are Bayer and Alka-Seltzer, while a regulation headline from Apr 2025 mentions Dabur India's Hajmola facing a tax rate question of 12% or 18%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance, convenience and availability, and perceived risk, privacy and security as the most often cited drivers of buying."
+  }
+ ]
+}
