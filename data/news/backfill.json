@@ -176,6 +176,9 @@
  "books_publishing": [
   "biz:2026-09"
  ],
+ "brand:acko general insurance": [
+  "1y"
+ ],
  "brand:airtel payments bank": [
   "1y"
  ],
@@ -191,6 +194,9 @@
  "brand:axis bank cards": [
   "1y"
  ],
+ "brand:bajaj allianz general": [
+  "1y"
+ ],
  "brand:bajaj finance": [
   "1y"
  ],
@@ -200,6 +206,9 @@
  "brand:bhim": [
   "1y"
  ],
+ "brand:care health insurance": [
+  "1y"
+ ],
  "brand:cashe": [
   "1y"
  ],
@@ -207,6 +216,9 @@
   "1y"
  ],
  "brand:cred": [
+  "1y"
+ ],
+ "brand:ditto insurance": [
   "1y"
  ],
  "brand:fampay": [
@@ -224,13 +236,28 @@
  "brand:freecharge": [
   "1y"
  ],
+ "brand:go digit insurance": [
+  "1y"
+ ],
  "brand:google pay": [
   "1y"
  ],
  "brand:hdfc bank cards": [
   "1y"
  ],
+ "brand:hdfc ergo": [
+  "1y"
+ ],
+ "brand:hdfc life": [
+  "1y"
+ ],
  "brand:icici bank cards": [
+  "1y"
+ ],
+ "brand:icici lombard": [
+  "1y"
+ ],
+ "brand:icici prudential life": [
   "1y"
  ],
  "brand:iifl finance": [
@@ -254,7 +281,13 @@
  "brand:lendingkart": [
   "1y"
  ],
+ "brand:lic of india": [
+  "1y"
+ ],
  "brand:manappuram finance": [
+  "1y"
+ ],
+ "brand:max life insurance": [
   "1y"
  ],
  "brand:mobikwik": [
@@ -269,10 +302,25 @@
  "brand:navi": [
   "1y"
  ],
+ "brand:new india assurance": [
+  "1y"
+ ],
+ "brand:niva bupa health": [
+  "1y"
+ ],
+ "brand:onsurity": [
+  "1y"
+ ],
  "brand:paytm": [
   "1y"
  ],
  "brand:phonepe": [
+  "1y"
+ ],
+ "brand:plum": [
+  "1y"
+ ],
+ "brand:policybazaar": [
   "1y"
  ],
  "brand:poonawalla fincorp": [
@@ -284,16 +332,28 @@
  "brand:sbi card": [
   "1y"
  ],
+ "brand:sbi life insurance": [
+  "1y"
+ ],
  "brand:shriram finance": [
   "1y"
  ],
  "brand:slice": [
   "1y"
  ],
+ "brand:star health insurance": [
+  "1y"
+ ],
  "brand:super.money": [
   "1y"
  ],
+ "brand:tata aia life": [
+  "1y"
+ ],
  "brand:tata capital": [
+  "1y"
+ ],
+ "brand:turtlemint": [
   "1y"
  ],
  "brandy": [
@@ -1250,6 +1310,9 @@
  "pet_services": [
   "biz:2026-09"
  ],
+ "pet_tech": [
+  "biz:2026-09"
+ ],
  "pet_treats": [
   "biz:2026-09"
  ],
@@ -1317,6 +1380,9 @@
   "biz:2026-09"
  ],
  "rail_bus": [
+  "biz:2026-09"
+ ],
+ "rainwear_umbrellas": [
   "biz:2026-09"
  ],
  "ready_to_cook": [
@@ -1463,6 +1529,9 @@
  "spices": [
   "biz:2026-09"
  ],
+ "sports_equipment": [
+  "biz:2026-09"
+ ],
  "sports_shoes": [
   "biz:2026-09"
  ],
@@ -1485,6 +1554,117 @@
   "biz:2026-09"
  ],
  "sunglasses": [
+  "biz:2026-09"
+ ],
+ "sunscreen": [
+  "biz:2026-09"
+ ],
+ "superfoods": [
+  "biz:2026-09"
+ ],
+ "supplements": [
+  "biz:2026-09"
+ ],
+ "surface_cleaners": [
+  "biz:2026-09"
+ ],
+ "sustainable_fashion": [
+  "biz:2026-09"
+ ],
+ "sweeteners": [
+  "biz:2026-09"
+ ],
+ "tablets": [
+  "biz:2026-09"
+ ],
+ "talc": [
+  "biz:2026-09"
+ ],
+ "tampons": [
+  "biz:2026-09"
+ ],
+ "tea": [
+  "biz:2026-09"
+ ],
+ "teeth_whitening": [
+  "biz:2026-09"
+ ],
+ "telemedicine": [
+  "biz:2026-09"
+ ],
+ "televisions": [
+  "biz:2026-09"
+ ],
+ "test_prep": [
+  "biz:2026-09"
+ ],
+ "tiffin_services": [
+  "biz:2026-09"
+ ],
+ "tissue_paper": [
+  "biz:2026-09"
+ ],
+ "tofu": [
+  "biz:2026-09"
+ ],
+ "toilet_cleaner": [
+  "biz:2026-09"
+ ],
+ "toner": [
+  "biz:2026-09"
+ ],
+ "toothbrush": [
+  "biz:2026-09"
+ ],
+ "toothpaste": [
+  "biz:2026-09"
+ ],
+ "toys": [
+  "biz:2026-09"
+ ],
+ "travel": [
+  "biz:2026-09"
+ ],
+ "travel_insurance": [
+  "biz:2026-09"
+ ],
+ "trimmers": [
+  "biz:2026-09"
+ ],
+ "two_wheelers": [
+  "biz:2026-09"
+ ],
+ "upi": [
+  "biz:2026-09"
+ ],
+ "upi_credit": [
+  "biz:2026-09"
+ ],
+ "upskilling": [
+  "biz:2026-09"
+ ],
+ "used_cars": [
+  "biz:2026-09"
+ ],
+ "vacuum_cleaners": [
+  "biz:2026-09"
+ ],
+ "vegan_beauty": [
+  "biz:2026-09"
+ ],
+ "vehicle_loans": [
+  "biz:2026-09"
+ ],
+ "vehicle_rental": [
+  "biz:2026-09"
+ ],
+ "vermicelli": [
+  "biz:2026-09"
+ ],
+ "visa_services": [
+  "biz:2026-09"
+ ],
+ "vodka_gin": [
   "biz:2026-09"
  ]
 }
