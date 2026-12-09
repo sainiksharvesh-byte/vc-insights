@@ -1,0 +1,31 @@
+{
+ "fetched_at": "2026-12-09T13:25:06+00:00",
+ "found": 78,
+ "full_at": "2026-12-09T13:25:06+00:00",
+ "id": "pasta",
+ "papers": [],
+ "query": "(pasta OR macaroni OR spaghetti OR penne) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2005": 3,
+  "2006": 1,
+  "2008": 1,
+  "2009": 3,
+  "2010": 1,
+  "2011": 2,
+  "2012": 3,
+  "2014": 2,
+  "2015": 6,
+  "2016": 3,
+  "2017": 1,
+  "2018": 8,
+  "2019": 5,
+  "2020": 8,
+  "2021": 7,
+  "2022": 8,
+  "2023": 5,
+  "2024": 5,
+  "2025": 2,
+  "2026": 4
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-09T13:28:38+00:00",
+ "found": 26,
+ "full_at": "2026-12-09T13:28:38+00:00",
+ "id": "tofu",
+ "papers": [
+  "W2335035719",
+  "W4405974361",
+  "W7197002242",
+  "W3110996695"
+ ],
+ "query": "(tofu OR \"soya chunks\" OR \"soy chunks\" OR tempeh) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2335035719": 1.4061,
+  "W3110996695": 0.3717,
+  "W4405974361": 1.1048,
+  "W7197002242": 0.8834
+ },
+ "years": {
+  "2005": 1,
+  "2006": 1,
+  "2010": 1,
+  "2012": 1,
+  "2014": 2,
+  "2015": 1,
+  "2016": 3,
+  "2018": 1,
+  "2019": 1,
+  "2020": 3,
+  "2022": 1,
+  "2023": 4,
+  "2024": 1,
+  "2025": 2,
+  "2026": 3
+ }
+}

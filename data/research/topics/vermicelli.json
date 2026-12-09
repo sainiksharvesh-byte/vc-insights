@@ -1,0 +1,25 @@
+{
+ "fetched_at": "2026-12-09T13:26:02+00:00",
+ "found": 12,
+ "full_at": "2026-12-09T13:26:02+00:00",
+ "id": "vermicelli",
+ "papers": [
+  "W4407089522"
+ ],
+ "query": "(vermicelli OR seviyan OR semiya) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4407089522": 1.2106
+ },
+ "years": {
+  "2006": 1,
+  "2011": 1,
+  "2012": 1,
+  "2015": 1,
+  "2018": 1,
+  "2019": 1,
+  "2021": 1,
+  "2023": 2,
+  "2024": 2,
+  "2025": 1
+ }
+}

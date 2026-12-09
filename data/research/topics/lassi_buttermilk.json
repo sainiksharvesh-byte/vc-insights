@@ -1,0 +1,38 @@
+{
+ "fetched_at": "2026-12-09T13:27:39+00:00",
+ "found": 43,
+ "full_at": "2026-12-09T13:27:39+00:00",
+ "id": "lassi_buttermilk",
+ "papers": [
+  "W4415301536",
+  "W3185023182",
+  "W4400653851",
+  "W7167348225",
+  "W7223178217",
+  "W7155054941"
+ ],
+ "query": "(lassi OR buttermilk OR chaas OR chhaas) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3185023182": 1.3459,
+  "W4400653851": 1.0166,
+  "W4415301536": 1.6716,
+  "W7155054941": 0.0867,
+  "W7167348225": 0.9136,
+  "W7223178217": 0.5261
+ },
+ "years": {
+  "2009": 2,
+  "2015": 1,
+  "2016": 1,
+  "2017": 1,
+  "2018": 2,
+  "2019": 3,
+  "2020": 4,
+  "2021": 2,
+  "2022": 2,
+  "2023": 4,
+  "2024": 5,
+  "2025": 4,
+  "2026": 12
+ }
+}

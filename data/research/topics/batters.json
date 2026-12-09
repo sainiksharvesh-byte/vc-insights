@@ -1,0 +1,23 @@
+{
+ "fetched_at": "2026-12-09T13:25:28+00:00",
+ "found": 11,
+ "full_at": "2026-12-09T13:25:28+00:00",
+ "id": "batters",
+ "papers": [
+  "W3043159110",
+  "W3016958294"
+ ],
+ "query": "(\"idli batter\" OR \"dosa batter\" OR \"idli dosa batter\" OR \"ready batter\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3016958294": 0.4226,
+  "W3043159110": 1.3452
+ },
+ "years": {
+  "2007": 1,
+  "2017": 1,
+  "2019": 3,
+  "2020": 2,
+  "2023": 2,
+  "2024": 2
+ }
+}

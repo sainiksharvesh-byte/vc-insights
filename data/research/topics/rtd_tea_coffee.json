@@ -1,0 +1,17 @@
+{
+ "fetched_at": "2026-12-09T13:29:09+00:00",
+ "found": 7,
+ "full_at": "2026-12-09T13:29:09+00:00",
+ "id": "rtd_tea_coffee",
+ "papers": [],
+ "query": "(\"ready-to-drink tea\" OR \"iced tea\" OR \"cold coffee\" OR \"RTD coffee\" OR \"RTD tea\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2015": 1,
+  "2019": 1,
+  "2020": 1,
+  "2022": 2,
+  "2023": 1,
+  "2024": 1
+ }
+}

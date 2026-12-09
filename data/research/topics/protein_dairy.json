@@ -1,0 +1,16 @@
+{
+ "fetched_at": "2026-12-09T13:27:50+00:00",
+ "found": 2,
+ "full_at": "2026-12-09T13:27:50+00:00",
+ "id": "protein_dairy",
+ "papers": [
+  "W7231622333"
+ ],
+ "query": "(\"protein milkshake\" OR \"protein yogurt\" OR \"protein curd\" OR \"high-protein curd\" OR \"protein lassi\" OR \"protein milk\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7231622333": 0.6967
+ },
+ "years": {
+  "2026": 2
+ }
+}

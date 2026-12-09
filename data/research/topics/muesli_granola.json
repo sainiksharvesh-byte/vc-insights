@@ -1,0 +1,16 @@
+{
+ "fetched_at": "2026-12-09T13:24:58+00:00",
+ "found": 8,
+ "full_at": "2026-12-09T13:24:58+00:00",
+ "id": "muesli_granola",
+ "papers": [],
+ "query": "(muesli OR granola) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2016": 1,
+  "2018": 2,
+  "2020": 2,
+  "2023": 1,
+  "2025": 2
+ }
+}

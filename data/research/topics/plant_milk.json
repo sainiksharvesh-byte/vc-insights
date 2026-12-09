@@ -1,0 +1,39 @@
+{
+ "fetched_at": "2026-12-09T13:27:21+00:00",
+ "found": 28,
+ "full_at": "2026-12-09T13:27:21+00:00",
+ "id": "plant_milk",
+ "papers": [
+  "W4293079233",
+  "W7128078264",
+  "W7222314433",
+  "W7204175538",
+  "W4406707042",
+  "W4411757302"
+ ],
+ "query": "(\"plant-based milk\" OR \"plant based milk\" OR \"almond milk\" OR \"oat milk\" OR \"soy milk\" OR \"vegan dairy\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4293079233": 1.4441,
+  "W4406707042": 1.0387,
+  "W4411757302": 0.3624,
+  "W7128078264": 1.332,
+  "W7204175538": 1.1788,
+  "W7222314433": 1.3
+ },
+ "years": {
+  "2008": 1,
+  "2009": 1,
+  "2011": 1,
+  "2014": 1,
+  "2016": 1,
+  "2017": 1,
+  "2018": 2,
+  "2020": 1,
+  "2021": 1,
+  "2022": 2,
+  "2023": 1,
+  "2024": 2,
+  "2025": 7,
+  "2026": 6
+ }
+}

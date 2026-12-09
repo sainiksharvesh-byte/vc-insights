@@ -1,0 +1,30 @@
+{
+ "fetched_at": "2026-12-09T13:29:39+00:00",
+ "found": 27,
+ "full_at": "2026-12-09T13:29:39+00:00",
+ "id": "kombucha",
+ "papers": [
+  "W7217527627",
+  "W7155418568",
+  "W7219924134"
+ ],
+ "query": "(kombucha OR kefir OR \"fermented drink\" OR kanji) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7155418568": 1.1247,
+  "W7217527627": 1.3,
+  "W7219924134": 0.4777
+ },
+ "years": {
+  "2007": 1,
+  "2011": 1,
+  "2012": 1,
+  "2014": 2,
+  "2019": 2,
+  "2020": 1,
+  "2021": 2,
+  "2023": 3,
+  "2024": 2,
+  "2025": 3,
+  "2026": 9
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "fetched_at": "2026-12-09T13:28:13+00:00",
+ "found": 170,
+ "full_at": "2026-12-09T13:28:13+00:00",
+ "id": "cheese",
+ "papers": [
+  "W4404939055",
+  "W4384201112",
+  "W3174724932",
+  "W95395379",
+  "W4291300073",
+  "W2997311965"
+ ],
+ "query": "(cheese OR \"cheese slices\" OR mozzarella OR cheddar OR \"artisanal cheese\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2997311965": 0.0613,
+  "W3174724932": 0.714,
+  "W4291300073": 0.4051,
+  "W4384201112": 0.9668,
+  "W4404939055": 0.9865,
+  "W95395379": 0.5045
+ },
+ "years": {
+  "2005": 5,
+  "2006": 3,
+  "2007": 1,
+  "2009": 4,
+  "2010": 5,
+  "2011": 4,
+  "2012": 11,
+  "2013": 7,
+  "2014": 4,
+  "2015": 11,
+  "2016": 8,
+  "2017": 5,
+  "2018": 9,
+  "2019": 6,
+  "2020": 13,
+  "2021": 11,
+  "2022": 9,
+  "2023": 11,
+  "2024": 12,
+  "2025": 15,
+  "2026": 16
+ }
+}

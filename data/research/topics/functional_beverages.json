@@ -1,0 +1,38 @@
+{
+ "fetched_at": "2026-12-09T13:29:20+00:00",
+ "found": 32,
+ "full_at": "2026-12-09T13:29:20+00:00",
+ "id": "functional_beverages",
+ "papers": [
+  "W3201485470",
+  "W4392370991",
+  "W7118167963",
+  "W4297382708",
+  "W7155418568",
+  "W4414092970",
+  "W7223238708",
+  "W7161296401"
+ ],
+ "query": "(\"functional beverage\" OR \"functional drinks\" OR kombucha OR \"probiotic drink\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3201485470": 1.4444,
+  "W4297382708": 1.1973,
+  "W4392370991": 1.4314,
+  "W4414092970": 1.0793,
+  "W7118167963": 1.2431,
+  "W7155418568": 1.1587,
+  "W7161296401": 0.5362,
+  "W7223238708": 0.8333
+ },
+ "years": {
+  "2015": 1,
+  "2019": 3,
+  "2020": 2,
+  "2021": 2,
+  "2022": 1,
+  "2023": 1,
+  "2024": 2,
+  "2025": 6,
+  "2026": 14
+ }
+}

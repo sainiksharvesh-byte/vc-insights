@@ -1,0 +1,39 @@
+{
+ "fetched_at": "2026-12-09T13:24:39+00:00",
+ "found": 26,
+ "full_at": "2026-12-09T13:24:39+00:00",
+ "id": "frozen_food",
+ "papers": [
+  "W7213331457",
+  "W4412959648",
+  "W7130620135",
+  "W4391777373",
+  "W4376269608",
+  "W4411005603",
+  "W4412187091",
+  "W2992906131"
+ ],
+ "query": "(\"frozen food\" OR \"frozen foods\" OR \"frozen snacks\" OR \"frozen vegetables\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2992906131": 0.0584,
+  "W4376269608": 1.0755,
+  "W4391777373": 1.3124,
+  "W4411005603": 0.6164,
+  "W4412187091": 0.2151,
+  "W4412959648": 1.551,
+  "W7130620135": 1.3242,
+  "W7213331457": 1.6
+ },
+ "years": {
+  "2014": 1,
+  "2018": 2,
+  "2019": 2,
+  "2020": 3,
+  "2021": 2,
+  "2022": 1,
+  "2023": 2,
+  "2024": 3,
+  "2025": 7,
+  "2026": 3
+ }
+}

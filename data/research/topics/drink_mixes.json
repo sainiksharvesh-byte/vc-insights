@@ -1,0 +1,13 @@
+{
+ "fetched_at": "2026-12-09T13:26:13+00:00",
+ "found": 3,
+ "full_at": "2026-12-09T13:26:13+00:00",
+ "id": "drink_mixes",
+ "papers": [],
+ "query": "(\"instant drink mix\" OR \"drink mix\" OR Rasna OR \"powdered drink\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2018": 2,
+  "2021": 1
+ }
+}

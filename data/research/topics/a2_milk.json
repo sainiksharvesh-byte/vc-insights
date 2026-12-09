@@ -1,0 +1,23 @@
+{
+ "fetched_at": "2026-12-09T13:28:01+00:00",
+ "found": 12,
+ "full_at": "2026-12-09T13:28:01+00:00",
+ "id": "a2_milk",
+ "papers": [
+  "W3088539764",
+  "W4401705133"
+ ],
+ "query": "(\"A2 milk\" OR \"A2 ghee\" OR \"farm fresh milk\" OR \"farm-fresh milk\" OR \"desi cow milk\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3088539764": 1.7355,
+  "W4401705133": 1.0422
+ },
+ "years": {
+  "2018": 1,
+  "2020": 1,
+  "2023": 1,
+  "2024": 4,
+  "2025": 3,
+  "2026": 2
+ }
+}

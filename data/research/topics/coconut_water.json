@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-09T13:29:32+00:00",
+ "found": 22,
+ "full_at": "2026-12-09T13:29:32+00:00",
+ "id": "coconut_water",
+ "papers": [
+  "W3165572746"
+ ],
+ "query": "(\"coconut water\" OR \"tender coconut water\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3165572746": 1.6
+ },
+ "years": {
+  "2013": 2,
+  "2014": 1,
+  "2015": 1,
+  "2016": 1,
+  "2018": 3,
+  "2019": 1,
+  "2021": 2,
+  "2022": 1,
+  "2023": 3,
+  "2025": 4,
+  "2026": 3
+ }
+}
