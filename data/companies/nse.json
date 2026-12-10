@@ -3329,6 +3329,12 @@
   "name": "Cool Caps Industries Limited",
   "symbol": "COOLCAPS"
  },
+ "INE0HTK01014": {
+  "board": "sme",
+  "listed": "2026-12-08",
+  "name": "A J Packaging Limited",
+  "symbol": "AJPACK"
+ },
  "INE0HV901016": {
   "board": "main",
   "listed": "2024-06-18",
@@ -5398,12 +5404,6 @@
   "listed": "2024-05-22",
   "name": "Indian Emulsifiers Limited",
   "symbol": "IEML"
- },
- "INE0RRU20024": {
-  "board": "sme",
-  "listed": "2026-11-16",
-  "name": "Indian Emulsifiers Limited-RE",
-  "symbol": "IEML-RE1"
  },
  "INE0RUV01018": {
   "board": "sme",
@@ -8321,6 +8321,12 @@
   "name": "Vedanta Aluminium Metal Limited",
   "symbol": "VAML"
  },
+ "INE1CDT01026": {
+  "board": "main",
+  "listed": "2026-12-09",
+  "name": "Swara Baby Products Limited",
+  "symbol": "SWARA"
+ },
  "INE1CEJ01017": {
   "board": "sme",
   "listed": "2026-01-02",
@@ -8356,6 +8362,12 @@
   "listed": "2026-08-14",
   "name": "Technocraft Ventures Limited",
   "symbol": "TECHNOCRAF"
+ },
+ "INE1DHT01017": {
+  "board": "main",
+  "listed": "2026-12-08",
+  "name": "Matangi Rubber Limited",
+  "symbol": "MATANGI"
  },
  "INE1DLF01018": {
   "board": "sme",
@@ -8717,6 +8729,12 @@
   "name": "Shankesh Jewellers Limited",
   "symbol": "SHANKESH"
  },
+ "INE1WHW01011": {
+  "board": "main",
+  "listed": "2026-12-09",
+  "name": "Monomark Engineering (India) Limited",
+  "symbol": "MONOMARK"
+ },
  "INE1XJ401012": {
   "board": "sme",
   "listed": "2026-09-11",
@@ -8981,7 +8999,7 @@
   "name": "AIA Engineering Limited",
   "symbol": "AIAENG"
  },
- "INE212I01016": {
+ "INE212I01024": {
   "board": "main",
   "listed": "2016-08-12",
   "name": "S. P. Apparels Limited",
@@ -9731,6 +9749,12 @@
   "name": "Olectra Greentech Limited",
   "symbol": "OLECTRA"
  },
+ "INE260E01014": {
+  "board": "main",
+  "listed": "2026-12-11",
+  "name": "Shri Keshav Cements and Infra Limited",
+  "symbol": "SKCIL"
+ },
  "INE260R01016": {
   "board": "main",
   "listed": "2026-08-17",
@@ -10160,8 +10184,8 @@
  "INE288A01013": {
   "board": "main",
   "listed": "1995-02-08",
-  "name": "Maharashtra Scooters Limited",
-  "symbol": "MAHSCOOTER"
+  "name": "Bajaj Nivesh Limited",
+  "symbol": "BAJAJNIV"
  },
  "INE288B01029": {
   "board": "main",
@@ -10265,17 +10289,11 @@
   "name": "SML Mahindra Limited",
   "symbol": "SMLMAH"
  },
- "INE294B20019": {
-  "board": "main",
-  "listed": "2026-12-01",
-  "name": "SML Mahindra Limited-RE",
-  "symbol": "SMLMAH-RE"
- },
  "INE294G01026": {
   "board": "main",
   "listed": "2020-10-06",
-  "name": "Raj Oil Mills Limited",
-  "symbol": "ROML"
+  "name": "Raj Consumer Care Limited",
+  "symbol": "RAJCC"
  },
  "INE294Z01018": {
   "board": "main",
@@ -10504,6 +10522,12 @@
   "listed": "2026-07-16",
   "name": "RIR Power Electronics Limited",
   "symbol": "RIR"
+ },
+ "INE302V01026": {
+  "board": "main",
+  "listed": "2026-12-10",
+  "name": "Encube Ethicals Limited",
+  "symbol": "ENCUBE"
  },
  "INE303A01010": {
   "board": "main",
@@ -11518,6 +11542,12 @@
   "listed": "2024-07-10",
   "name": "Reliable Data Services Limited",
   "symbol": "RELIABLE"
+ },
+ "INE376C01038": {
+  "board": "main",
+  "listed": "2006-12-20",
+  "name": "CLC Industries Limited",
+  "symbol": "CLCIND"
  },
  "INE376G01013": {
   "board": "main",
@@ -13727,7 +13757,7 @@
   "name": "KPI Green Energy Limited",
   "symbol": "KPIGREEN"
  },
- "INE542Z01028": {
+ "INE542Z01036": {
   "board": "main",
   "listed": "2020-05-27",
   "name": "Kapston Services Limited",
