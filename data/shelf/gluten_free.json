@@ -1,0 +1,4940 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-10T03:40:08+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8908005144014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "MULTIGRAIN ENERGY BAR CHOCOLATE CHUNK NUT",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006601",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "8906002006601",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900070",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "vegan",
+    "100-natural",
+    "green-dot",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550850",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives",
+    "no-added-sugar"
+   ],
+   "name": "High protein super oats chocolate",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602392",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Daily 10g Protein Bar",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335601951",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "100% Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hot Tamales",
+    "Hot Tamale"
+   ],
+   "code": "0070970474088",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Chewy spicy candies",
+   "owner": "Just Born, Inc.",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Date Crown"
+   ],
+   "code": "6291100212606",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Date Crown Bumaan",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004430",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "no-trans-fat"
+   ],
+   "name": "Veg mayonnaise",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335602385",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Yoga Bar Protein Bar",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "karia's"
+   ],
+   "code": "8906036300027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "peanut chikki",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Weikfield"
+   ],
+   "code": "8901808000068",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "WeiKFiELD",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "GD NUTS"
+   ],
+   "code": "0811307031716",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "halal"
+   ],
+   "name": "peanuts",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Prohance"
+   ],
+   "code": "8901127034270",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "vegetarian",
+    "no-gluten",
+    "no-lactose",
+    "no-trans-fat",
+    "green-dot-india",
+    "no-sugar"
+   ],
+   "name": "Prohance - HP Vanilla Flavour",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Doctor's Choice"
+   ],
+   "code": "0641837433199",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Protein Oats",
+   "owner": "",
+   "quantity": "750g"
+  },
+  {
+   "brands": [
+    "Beyond snack"
+   ],
+   "code": "0794712831693",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Banana chips",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "High Protein Muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-artificial-preservatives",
+    "no-artificial-sweeteners",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "double cocoa protein bar",
+   "owner": "",
+   "quantity": "52 g"
+  },
+  {
+   "brands": [
+    "Karia’s"
+   ],
+   "code": "8906036300058",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rajgira peanut chikki",
+   "owner": "",
+   "quantity": "90gm"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900049",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "vegan",
+    "100-natural",
+    "green-dot-india",
+    "iso-22000-2018",
+    "No-hydrogenated-oil"
+   ],
+   "name": "Peanut Butter",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Open Secret"
+   ],
+   "code": "8906166360229",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres",
+    "no-added-sugar"
+   ],
+   "name": "Un-junked Dates",
+   "owner": "",
+   "quantity": "400 grams"
+  },
+  {
+   "brands": [
+    "Karia's"
+   ],
+   "code": "8906036302199",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Karia's peanut chikki",
+   "owner": "",
+   "quantity": "18g"
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335600800",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-gmos"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651975",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "whole-grain"
+   ],
+   "name": "High Protein Muesli",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nucgnex"
+   ],
+   "code": "8908023008022",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Celnutra 2.0",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Nutella",
+    "FERRERO FRANCE COMMERCIALE"
+   ],
+   "code": "3017620425035",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-colorings",
+    "no-preservatives",
+    "no-hydrogenated-fats",
+    "triman"
+   ],
+   "name": "Nutella",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Magnum"
+   ],
+   "code": "8909106034921",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "rainforest-alliance"
+   ],
+   "name": "Almond Magnum",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320059668",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Raw Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Beyond Snack"
+   ],
+   "code": "8908023145062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Kerala Banana Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yakult"
+   ],
+   "code": "8906019270019",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Yakult",
+   "owner": "",
+   "quantity": "65ml"
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532813",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Max Protein Snack",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002005284",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "iso-22000",
+    "no-trans-fat",
+    "fssc-iso-22000"
+   ],
+   "name": "Pizza topping sauce",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "British Biologicals"
+   ],
+   "code": "8906011145315",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "British Biologicals D-Protin",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Weikfield"
+   ],
+   "code": "8901808000044",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "weikfield corn starch",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Amal Al Khair"
+   ],
+   "code": "8906077940237",
+   "db": "food",
+   "labels": [
+    "low-or-no-sugar",
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "100-natural",
+    "green-dot-india",
+    "no-sugar"
+   ],
+   "name": "Original Kaima Dates",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Groviva",
+    "Signutra"
+   ],
+   "code": "8901814007174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Groviva Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900964",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten"
+   ],
+   "name": "Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "510g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker",
+    "Funfoods"
+   ],
+   "code": "8906002008544",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Dr. Oetker Funfoods Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yakult"
+   ],
+   "code": "8906019270002",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Yakult",
+   "owner": "",
+   "quantity": "325ml"
+  },
+  {
+   "brands": [
+    "Weikfield"
+   ],
+   "code": "8901808000051",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Cornstarch",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900230",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Pintola peanut butter Dark Chocolate",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Natura"
+   ],
+   "code": "8904008100361",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Fruit Bar",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320059651",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "DiSano Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "British Biologicals"
+   ],
+   "code": "8906011145018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "B-Protin Chocolate Flavour",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001022848",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Protein powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Millets & More"
+   ],
+   "code": "8904057716032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Millets & More Ragi Kurmura",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532837",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Max protein (7 grain protein snack)",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Nutrabay"
+   ],
+   "code": "8906045141680",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Mille"
+   ],
+   "code": "8906131681854",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-artificial-preservatives",
+    "green-dot-india",
+    "no-artificial-colours-and-preservatives",
+    "no-artificial-colours-or-flavours"
+   ],
+   "name": "Fusilli Protein Pasta",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "8906082572072",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Cornitos cheese herbs 73g 50",
+   "owner": "",
+   "quantity": "73g"
+  },
+  {
+   "brands": [
+    "so good india"
+   ],
+   "code": "0841541001206",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india",
+    "no-lactose"
+   ],
+   "name": "almond fresh",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532844",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Max Protien",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "centrum"
+   ],
+   "code": "8901571011759",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "centrum women",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900988",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "High Protein Peanut Butter (Organic Jaggery)",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "24 Mantra"
+   ],
+   "code": "8904083504870",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "24 Mantra Puffed Rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8906160650722",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Mr Makhana (Black Salt)",
+   "owner": "",
+   "quantity": "60 grams"
+  },
+  {
+   "brands": [
+    "137 Degrees",
+    "137 ดีกรี"
+   ],
+   "code": "8854761951413",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "fsc",
+    "no-preservatives",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Almond Milk Unsweetened",
+   "owner": "",
+   "quantity": "1L"
+  },
+  {
+   "brands": [
+    "Sowbhagya Foods"
+   ],
+   "code": "8906087420309",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Bengaluru's Special Mixture",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136651456",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Jumbo Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Avatar"
+   ],
+   "code": "8906001025252",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Whey Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Beyond Snack"
+   ],
+   "code": "0754590964760",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Kerela Banana Chips (Desi Masala)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "BRB"
+   ],
+   "code": "8906117090755",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rice Popped Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8908004114070",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Wonderland Pistachios",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221695873",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Atom Creatine Monohydrate",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Patanjali",
+    "Nutrela"
+   ],
+   "code": "8908017139138",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Nutrela Spirulina",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Oziva"
+   ],
+   "code": "8908009918048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Protein & Herbs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Madhubani"
+   ],
+   "code": "8906148200017",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Raw Makhana",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Cave Man"
+   ],
+   "code": "8906023493312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Organic Caveman bakkit foxtail millet",
+   "owner": "",
+   "quantity": "60g (6 pack ×10g)"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136652521",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "whole-grain"
+   ],
+   "name": "High Protein muesli",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8908013479122",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Peanut Butter Protein Bar",
+   "owner": "",
+   "quantity": "52g"
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "8908001017053",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Sizzlin Jalapeno Nacho Crisps",
+   "owner": "",
+   "quantity": "33g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002004133",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-trans-fat"
+   ],
+   "name": "Fun Foods Chocolate Spread Fudge",
+   "owner": "",
+   "quantity": "350 g"
+  },
+  {
+   "brands": [
+    "Snackible"
+   ],
+   "code": "8906151230155",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Jowar Puffs",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Teabox"
+   ],
+   "code": "0723172769604",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "usda-organic"
+   ],
+   "name": "Organic Chamomile Green Tea",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009532950",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "RiteBite MAXPROTEIN snack",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8908006646265",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "halal",
+    "green-dot-india"
+   ],
+   "name": "Mr Makhana Lime & Chilli Popped Lotus Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006083",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Funfoods Peanut Butter Crunchy",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "4700"
+   ],
+   "code": "8906125981731",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Corn Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081122421",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "source-of-proteins",
+    "high-proteins",
+    "source-of-fibre",
+    "green-dot-india",
+    "high-fibres"
+   ],
+   "name": "Happilo chia seeds",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "what's up wellness"
+   ],
+   "code": "8908016363039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "multivitamin gummies",
+   "owner": "",
+   "quantity": "30"
+  },
+  {
+   "brands": [
+    "Mister Potato"
+   ],
+   "code": "9557062361217",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "halal",
+    "no-artificial-preservatives",
+    "green-dot-india",
+    "no-artificial-colors",
+    "no-artificial-colours-and-preservatives",
+    "no-cholesterol"
+   ],
+   "name": "Mister Potato The Macho Barbecue Flavour Potato Crisps",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "The whole truth"
+   ],
+   "code": "8908013479146",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "The whole truth peanut cocoa",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440278",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "usda-organic",
+    "jaivik bharat"
+   ],
+   "name": "Organic besan",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001024712",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Whey Protein Belgian Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8908006646722",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Pudina Party",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Brb"
+   ],
+   "code": "8906117090052",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Potato Popped Chips - Bhel",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8906160650654",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Makhana Cream & Onion",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Naturo"
+   ],
+   "code": "8904008100415",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Naturo Mango Fruit Bars",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081120434",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "natural-product",
+    "no-added-sugar",
+    "no-trans-fat",
+    "4% Fiber",
+    "High Antioxidant"
+   ],
+   "name": "Premium Afghani Seedless Black Raisins",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Waterful"
+   ],
+   "code": "8908019811063",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-sweeteners",
+    "vegan",
+    "green-dot-india",
+    "plant-based"
+   ],
+   "name": "Waterful",
+   "owner": "",
+   "quantity": "112.5g"
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8908006646128",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yakult"
+   ],
+   "code": "8906019270026",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Yakult Lite Mango",
+   "owner": "",
+   "quantity": "325ml"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "7613039542026",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Peptamen peptide based formula",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001023432",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Muscle gainer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008350890",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "4700BC"
+   ],
+   "code": "8906125980673",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Corn Chips",
+   "owner": "",
+   "quantity": "55"
+  },
+  {
+   "brands": [
+    "Nutrabay"
+   ],
+   "code": "8906045140843",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-added-sugar"
+   ],
+   "name": "Whey protein",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Mapro"
+   ],
+   "code": "8901044059325",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Mapro Mazaana Milk Chocolate",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001026600",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Performance Whey Unflavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8906160650661",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Piri Piri Paradise",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001025283",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Whey protein Chocolate hazelnut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nitsun"
+   ],
+   "code": "8939122041122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Nitsun Vegan Paneer Tofu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "POPULAR ESSENTIALS"
+   ],
+   "code": "8906108304021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Black Raisins [Seedless]",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8908006646715",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Popped Lotus Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TBH"
+   ],
+   "code": "8908015676710",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "TBH Crispy Sweet Potato",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Man Matters"
+   ],
+   "code": "9909133407674",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Man Matters Shilajit Gummies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Entisi"
+   ],
+   "code": "8906116820759",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Macadamia Dragees",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Popular"
+   ],
+   "code": "8906108305134",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Sunflower Seeds",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Yours Freshly"
+   ],
+   "code": "8939118280122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Ragi Dosa & Idli Batter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Floryo"
+   ],
+   "code": "8906152440423",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Whole Chana Besan",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136650251",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Unsweetened Creamy Peanut Butter",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "mibbles"
+   ],
+   "code": "8908014583248",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Jowar Butter Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mindful"
+   ],
+   "code": "8906083020459",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Assorted Nutri Bar",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Alpino"
+   ],
+   "code": "8906127550126",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Peanut Butter Smooth",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Man Matters"
+   ],
+   "code": "8906133407735",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Magnesium Gummy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gladful"
+   ],
+   "code": "0760851638226",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Gladful Banana Pancake",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900346",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "100-natural",
+    "green-dot"
+   ],
+   "name": "Almond Butter",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Open Secret"
+   ],
+   "code": "8908020062676",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Whole Cashew",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Kabi Pro"
+   ],
+   "code": "8906012906205",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Kabi Pro Vanilla Flavour",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "To Be Honest Crunchies"
+   ],
+   "code": "8908015676215",
+   "db": "food",
+   "labels": [
+    "low-or-no-fat",
+    "vegetarian",
+    "low-fat",
+    "no-gluten",
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-preservatives",
+    "vegan"
+   ],
+   "name": "Purple Sweet Potato with Panipuri Masala",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Kepps"
+   ],
+   "code": "8906188370053",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Salt & Pepper Makhana",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "MOM (Meal of the Moment)"
+   ],
+   "code": "8906084414196",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-colors",
+    "no-artificial-preservatives",
+    "no-flavour-enhancer",
+    "no-trans-fat",
+    "green-dot-india",
+    "no-artificial-colours-and-preservatives"
+   ],
+   "name": "MOM Roasted Makhana Cheddar Cheese",
+   "owner": "",
+   "quantity": "64 g"
+  },
+  {
+   "brands": [
+    "LO Foods"
+   ],
+   "code": "8906112995918",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Millet Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Makino"
+   ],
+   "code": "8908010213897",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Tandoori Peanuts",
+   "owner": "",
+   "quantity": "43g"
+  },
+  {
+   "brands": [
+    "Power gummies"
+   ],
+   "code": "8908010907918",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Sleep gummies",
+   "owner": "",
+   "quantity": "3.1 g per gummy"
+  },
+  {
+   "brands": [
+    "Asian Creations"
+   ],
+   "code": "0737628005000",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Peanut Satay Sauce Medium Spicy",
+   "owner": "Simply Asia Foods, Inc.",
+   "quantity": "227 mL"
+  },
+  {
+   "brands": [
+    "Happilo"
+   ],
+   "code": "8906081120236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "iso-22000",
+    "green-dot-india",
+    "iso-22000-2018"
+   ],
+   "name": "Happilo Green Raisins",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "troovy"
+   ],
+   "code": "8908018651189",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "tomato sauce",
+   "owner": "",
+   "quantity": "220g"
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097401176",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "haccp"
+   ],
+   "name": "Kasoori Methi Leaves",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097400032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Turmeric Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "8906002006113",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Veg Mayonnaise",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Vijay Gold"
+   ],
+   "code": "8906012230409",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Ragi Flour",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Pro Plant"
+   ],
+   "code": "8908003398006",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-gmos",
+    "no-cholesterol"
+   ],
+   "name": "Tofu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hello Tempayy"
+   ],
+   "code": "8908016501097",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Tempeh Cubes",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Tex Mex"
+   ],
+   "code": "8906007701013",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Nacho Chips Creamy Cheese",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083511601",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Organic Flax Seeds",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Atom"
+   ],
+   "code": "8904221694814",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Creatine Monohydrate",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "nourish you"
+   ],
+   "code": "8908005459163",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Flaxseeds",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "pink harvest farms"
+   ],
+   "code": "8908012945055",
+   "db": "food",
+   "labels": [
+    "fair-trade",
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "100% Moong and Edmame spaghetti",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Only Earth"
+   ],
+   "code": "8906134530029",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "no-lactose"
+   ],
+   "name": "Coconut Milk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cornitos"
+   ],
+   "code": "94247848",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "cornitos Nacho Crisps",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Hershey's India"
+   ],
+   "code": "8901071306119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "enriched-with-calcium",
+    "no-lactose",
+    "no-preservatives",
+    "source-of-fibre",
+    "vegan",
+    "contains-soy"
+   ],
+   "name": "Sofit Soya Drink (Kesar Pista Flavour) 1ltr",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Heka Bites"
+   ],
+   "code": "6288084624860",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Roasted Chickpeas",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8908006646746",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Makhana piri piri",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Shunya"
+   ],
+   "code": "8908011423042",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Lime and lemon",
+   "owner": "",
+   "quantity": "300 ml"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725000899",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Multi -Millet Mix",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Fast&Up",
+    "goodeatz"
+   ],
+   "code": "8906097592911",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "goodeatz Lentil Soup",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Nutri Binge"
+   ],
+   "code": "8906161500682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Nutri Binge California Almonds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutrabay Pure"
+   ],
+   "code": "8906045140614",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Concentrate Whey Protein Unflavoured",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Organic Roots"
+   ],
+   "code": "7108326644922",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-flavour-enhancer",
+    "no-preservatives",
+    "vegan",
+    "no-msg"
+   ],
+   "name": "Pumpkin & Lentil Soup",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yummiano"
+   ],
+   "code": "8905304000539",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-trans-fat"
+   ],
+   "name": "Corn Dots Cream & Onion",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "NutrOVally"
+   ],
+   "code": "8906151000406",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Green Tea Tea Bags",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cave Man"
+   ],
+   "code": "8906023491455",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Kodo Coco Fun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8906160650708",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Cheezy Peezy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "what's up"
+   ],
+   "code": "8908016363008",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "what's up eye health zeaxanthin & lutein gummies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic India"
+   ],
+   "code": "0801541508556",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-added-sugar"
+   ],
+   "name": "Organic India Triphala Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001025146",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Avvatar Alpha Whey Belgian Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "wayback"
+   ],
+   "code": "8906098831286",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-added-sugar"
+   ],
+   "name": "wayback moong cheese n herbs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8906136650275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Pintola peanut butter unsweetened",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Threptin"
+   ],
+   "code": "0001241000224",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Threptin",
+   "owner": "",
+   "quantity": "275 g"
+  },
+  {
+   "brands": [
+    "Troo Good"
+   ],
+   "code": "8908018906807",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Troo Good Magic Masala Jowar Ribbons",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "9901410900069",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "canada-organic"
+   ],
+   "name": "WholeGrain Brown rice cakes",
+   "owner": "",
+   "quantity": "130g with 16 rice cakes"
+  },
+  {
+   "brands": [
+    "Naturally Yours"
+   ],
+   "code": "8906083301190",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "gluten-free Quinoa Pasta",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Origin"
+   ],
+   "code": "8908004238462",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "100-natural"
+   ],
+   "name": "Vegan Protein Vanilla",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Krishna's Herbal & Ayurveda"
+   ],
+   "code": "8906037150799",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-added-sugar",
+    "no-artificial-colours-or-flavours",
+    "no-bisphenol-a"
+   ],
+   "name": "Papaya Leaf Juice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eatrite"
+   ],
+   "code": "0009999996994",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Seed Cocktail",
+   "owner": "",
+   "quantity": "180 g"
+  },
+  {
+   "brands": [
+    "else nutrition"
+   ],
+   "code": "0850016323637",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "nutrition shake",
+   "owner": "",
+   "quantity": "236ml"
+  },
+  {
+   "brands": [
+    "Wonderland Foods"
+   ],
+   "code": "8906095121434",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Cashew Nuts",
+   "owner": "",
+   "quantity": "1Kg"
+  },
+  {
+   "brands": [
+    "eroski"
+   ],
+   "code": "8480010092622",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "eroski pipas/piptak pipes gigantes",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Fruit Treat"
+   ],
+   "code": "8908007192976",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Kabuli Chana Vacuum Fried",
+   "owner": "",
+   "quantity": "100 gram"
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8906133312329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Karachi Bakery Multi Nutrition Cookies",
+   "owner": "",
+   "quantity": "250gm"
+  },
+  {
+   "brands": [
+    "KEEROS"
+   ],
+   "code": "8908012307174",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "ROASTED SUPERSNACK MULTISEED",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Curry it"
+   ],
+   "code": "0769807238367",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Curry it Hyderabadi Biryani Cooking Paste",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "habenero"
+   ],
+   "code": "8908007022006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "habenero salsa chunky tomato",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bragg"
+   ],
+   "code": "0074305001161",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-gmos",
+    "organic",
+    "usda-organic",
+    "certified-b-corporation",
+    "made-in-usa",
+    "non-gmo-project"
+   ],
+   "name": "Apple Cider Vinegar",
+   "owner": "BRAGG",
+   "quantity": "16 FL OZ (473 ml)"
+  },
+  {
+   "brands": [
+    "Lima"
+   ],
+   "code": "5411788046442",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "organic",
+    "eu-organic",
+    "non-eu-agriculture",
+    "vegan",
+    "nl-bio-01",
+    "ab-agriculture-biologique"
+   ],
+   "name": "Tamari soya sauce",
+   "owner": "",
+   "quantity": "1 l"
+  },
+  {
+   "brands": [
+    "Ashoka"
+   ],
+   "code": "8901552005036",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Dal Makhani",
+   "owner": "",
+   "quantity": "280g"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080600982",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Jus de mangue",
+   "owner": "",
+   "quantity": "180ml"
+  },
+  {
+   "brands": [
+    "Paper Boat"
+   ],
+   "code": "8906080600067",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives",
+    "natural-flavors"
+   ],
+   "name": "Chikki",
+   "owner": "",
+   "quantity": "31 g"
+  },
+  {
+   "brands": [
+    "Tasti"
+   ],
+   "code": "9403110042242",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-gmos",
+    "vegan",
+    "health-star-rating",
+    "health-star-rating-4"
+   ],
+   "name": "Berry Cashew & Cacao Smooshed Wholefood Balls",
+   "owner": "",
+   "quantity": "69g"
+  },
+  {
+   "brands": [
+    "Bob's Red Mill"
+   ],
+   "code": "0039978738158",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "kosher",
+    "kosher-parve"
+   ],
+   "name": "Organic Coconut flour",
+   "owner": "",
+   "quantity": "453 g"
+  },
+  {
+   "brands": [
+    "Ashoka"
+   ],
+   "code": "8901552023450",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "halal",
+    "no-preservatives",
+    "vegan",
+    "with-sunflower-oil",
+    "curry",
+    "vegetalien"
+   ],
+   "name": "Chana Pulao",
+   "owner": "",
+   "quantity": "280g (10oz)"
+  },
+  {
+   "brands": [
+    "nüMorning"
+   ],
+   "code": "3760287220122",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904063204325",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Haldiram's Bhujia",
+   "owner": "",
+   "quantity": "460 g"
+  },
+  {
+   "brands": [
+    "Cofresh"
+   ],
+   "code": "5026489484761",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "the-vegan-society"
+   ],
+   "name": "Quinoa chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Murgerbon"
+   ],
+   "code": "8801133003102",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "haccp"
+   ],
+   "name": "Honey Buttee Almond",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "SnackWise"
+   ],
+   "code": "8904406116735",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "vegan",
+    "100-natural",
+    "no-added-sugar",
+    "Vacuum fried"
+   ],
+   "name": "Garlic 100% Veggie Chips",
+   "owner": "",
+   "quantity": "text"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506232",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "eu-organic",
+    "usda-organic",
+    "in-bio-149"
+   ],
+   "name": "Organic Sattu-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083506393",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "organic",
+    "india-organic",
+    "usda-organic",
+    "green-dot-india",
+    "jaivik-bharat"
+   ],
+   "name": "Organic Rice Flour-500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Green Protein"
+   ],
+   "code": "8908015543050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Black currant flavoured pea protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Soft spot"
+   ],
+   "code": "8908014047023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-milk",
+    "vegan",
+    "green-dot",
+    "no-lactose"
+   ],
+   "name": "Soft spot plant based smoked cheese",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "East Bali Cashews"
+   ],
+   "code": "8997033001529",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "East Bali Cashews Chili lime",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Frubites"
+   ],
+   "code": "8908008615849",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "vegan",
+    "no-added-sugar"
+   ],
+   "name": "Freeze dried pomegranate",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Wheafree"
+   ],
+   "code": "8906019711604",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Gluten Free Rice Maize Penne Pasta",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Bliss of Earth"
+   ],
+   "code": "8904342605409",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Pomegranate peel powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Green Protein"
+   ],
+   "code": "8908015543005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Pineapple flavoured pea protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jiwa"
+   ],
+   "code": "8906062261231",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "White quinoa raw",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Paleo Foods Co"
+   ],
+   "code": "2000000148087",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "Great Taste Award Winner",
+    "Nourish Award Winner"
+   ],
+   "name": "Pecan & almond grain-free granola",
+   "owner": "",
+   "quantity": "285 g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "0890600200494",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Veg Mayonnaise",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Dr. Oetker"
+   ],
+   "code": "0890600200876",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Veg Mayonnaise For Burger",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Step One Foods"
+   ],
+   "code": "0890282001440",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "kosher"
+   ],
+   "name": "Lemon Almond bar",
+   "owner": "",
+   "quantity": "1.45 oz"
+  },
+  {
+   "brands": [
+    "BMXX - BODYMAXX SPORTS NUTRITION"
+   ],
+   "code": "0881314858125",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-gmos",
+    "crossed-grain-trademark",
+    "dzg-gluten-free",
+    "GM",
+    "ISO"
+   ],
+   "name": "ISO WHEY",
+   "owner": "",
+   "quantity": "2000g"
+  },
+  {
+   "brands": [
+    "Taali"
+   ],
+   "code": "0726472031730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Roasted makhana",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Zeeba"
+   ],
+   "code": "8906117001775",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-gmos",
+    "vegan"
+   ],
+   "name": "classic basmati rice",
+   "owner": "",
+   "quantity": "Pack 1 kg"
+  },
+  {
+   "brands": [
+    "Ladobar"
+   ],
+   "code": "8904150195246",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "choco naranja",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sterzing vipiteno"
+   ],
+   "code": "8908735007443",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Yogurt intero cocco",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mille"
+   ],
+   "code": "8906131681663",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Chocolate Millet Flakes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "24 Mantra Organic"
+   ],
+   "code": "8904083505570",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Organic Moong Dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Upsnac"
+   ],
+   "code": "8904355911917",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Upsnac Sweet Cinnoman Peanut Butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Granos"
+   ],
+   "code": "0712179202535",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-trans-fat",
+    "green-dot-india"
+   ],
+   "name": "Roasted Makhana Mint",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Plix"
+   ],
+   "code": "8908009186461",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "SPORT EVOLVE PERFORMANCE PLANT PROTEIN -TROPICAL MANGO",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "The Rooted co"
+   ],
+   "code": "8908009587114",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Roasted muesli super seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Smart Choice"
+   ],
+   "code": "8902570813887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Rusk",
+   "owner": "",
+   "quantity": "275 gm"
+  },
+  {
+   "brands": [
+    "Jiwa"
+   ],
+   "code": "8906062262146",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Cold Milled Low Carb Flour(Keto)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Step One Foods"
+   ],
+   "code": "0890282001433",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "kosher"
+   ],
+   "name": "Lemon Almond Bar",
+   "owner": "",
+   "quantity": "1.45 oz"
+  },
+  {
+   "brands": [
+    "Healthfarm"
+   ],
+   "code": "8906044542631",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Muscle Whey Isolate ( Whey Protein Hydrolysed + Isolate )",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "8908006646739",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Limes and chilli lotus seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pink Harvest"
+   ],
+   "code": "8908012945130",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Green Dal And Edamame Spaghetti",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "healthy hey"
+   ],
+   "code": "8908009477996",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-lactose",
+    "green-dot-india"
+   ],
+   "name": "HealthyHey pea and rice protein powder",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "4700 BC"
+   ],
+   "code": "8906125981717",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Corn Chips, Salt And truffle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic tattva"
+   ],
+   "code": "8906055440858",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "organic",
+    "india-organic",
+    "usda-organic",
+    "green-dot-india",
+    "jaivik bharat"
+   ],
+   "name": "Masoor dal",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "To Be Honest"
+   ],
+   "code": "8908015676017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Mixed Sweet Potato Chips (Rock Salt & Pepper)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sprinng"
+   ],
+   "code": "8908011746363",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Gluten Free Delicious Soft Kulcha",
+   "owner": "",
+   "quantity": "2 x 70 g"
+  },
+  {
+   "brands": [
+    "Desi kitchen"
+   ],
+   "code": "8902901015508",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Makai flour",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Sprinng Gluten Free"
+   ],
+   "code": "8908011746240",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Pav",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "organic tattva"
+   ],
+   "code": "8906055440162",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "organic",
+    "usda-organic"
+   ],
+   "name": "mix dal",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Wonderland Foods"
+   ],
+   "code": "8906095125111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Mamra Badam 200gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Myofusion"
+   ],
+   "code": "0794677509798",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Advanced Protein",
+   "owner": "",
+   "quantity": "2.0 kg"
+  },
+  {
+   "brands": [
+    "organic tattva"
+   ],
+   "code": "8906055440155",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "organic masoor malka split",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "OT"
+   ],
+   "code": "8906055440131",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "organic kala chana",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Hello Tempayy"
+   ],
+   "code": "8908016501004",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-milk",
+    "source-of-fibre",
+    "vegan",
+    "green-dot-india",
+    "high-fibres"
+   ],
+   "name": "Tempayy Cubes",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001025771",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Whey protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Muscletech"
+   ],
+   "code": "0631656259810",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Nitro tech 100% Whey Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001026471",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "100% Performance Whey Cold Coffee",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Snacq"
+   ],
+   "code": "8906159680068",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "omega-3",
+    "green-dot-india"
+   ],
+   "name": "Almond Butter With Pecan Granola",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "4700 BC Gourmet Snacks"
+   ],
+   "code": "8906125982042",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Protein Pops Hawaiian Barbecue",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "JVAPA"
+   ],
+   "code": "8906161220009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "RICE NOODLES",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "CHANDMAL"
+   ],
+   "code": "0820294007178",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "BC COMBI",
+   "owner": "",
+   "quantity": "800 g"
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001026594",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Performance Why",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DiSano"
+   ],
+   "code": "8904320075484",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Creamy Peanut Butter Chocolate",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Solo"
+   ],
+   "code": "0726872048994",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Pork Puffs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Isopure"
+   ],
+   "code": "0089094025809",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Creamy Vanilla Protein Powder",
+   "owner": "",
+   "quantity": "2 kg"
+  },
+  {
+   "brands": [
+    "Doki"
+   ],
+   "code": "0726872049014",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Pork Puffs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "PAM"
+   ],
+   "code": "0006956009999",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "riso e cocco",
+   "owner": "",
+   "quantity": "1l"
+  },
+  {
+   "brands": [
+    "AVOLT"
+   ],
+   "code": "8908020733088",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Avolt Birthday Cake Flavour Protein Wafer Bar",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Isopure"
+   ],
+   "code": "0089094025922",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Dutch Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Popular Essentials"
+   ],
+   "code": "8906108302768",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-cholesterol"
+   ],
+   "name": "Desicated Coconut",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "0076224739408",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "WeFeasto"
+   ],
+   "code": "8908015450075",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Steel Cut Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pink Harvest Farms"
+   ],
+   "code": "8908012945789",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Kunafa Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Man Matters"
+   ],
+   "code": "8906133403904",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Multivitamin Gummies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "4700Bc"
+   ],
+   "code": "8908005312567",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Himalayan Salt Caramel Popcorn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "To Be Honest"
+   ],
+   "code": "8908015676222",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Crispy Beetroot",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Doctor’s Choice"
+   ],
+   "code": "0641837433434",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Whole Truth"
+   ],
+   "code": "8906143890404",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Lemon Cranberry Protein Bar",
+   "owner": "",
+   "quantity": "52g"
+  },
+  {
+   "brands": [
+    "Doki"
+   ],
+   "code": "0726872019369",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Solo Chicken Jerky",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Avvatar"
+   ],
+   "code": "8906001023876",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Isorich Health Supplement",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Origin Nutrition"
+   ],
+   "code": "8908004238332",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-added-sugar"
+   ],
+   "name": "Plant protein Chocolate Fudge",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "JusAmazin"
+   ],
+   "code": "8908009533944",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Glueten Free Atta",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pink Harvest Farms"
+   ],
+   "code": "8908012945505",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Red Lentil Penne",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Serapheena"
+   ],
+   "code": "8906106070263",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Jowar & Sweet Potato Flour - Cocoa Heaven Mug Cake Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Healthy Master"
+   ],
+   "code": "8906165856280",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Quinoa Chips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Adisoy"
+   ],
+   "code": "8906084650013",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-cholesterol",
+    "no-lactose"
+   ],
+   "name": "Tofood Soya Paneer",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nutrabox"
+   ],
+   "code": "8906091300659",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Vegan Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Atom",
+    "asitis"
+   ],
+   "code": "8904221695569",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Creatine Monohydrate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "organic tattva"
+   ],
+   "code": "8906055440032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "organic moong whole",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Abbott"
+   ],
+   "code": "4904443911526",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Ensure plus",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Wonderland"
+   ],
+   "code": "8906095127009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Wonderland Mamra Badam7A 200gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hello Tempayy"
+   ],
+   "code": "8908016501363",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Tempayy Crumbles",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055441503",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Foxtail Millet",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "The Cinnamon Kitchen"
+   ],
+   "code": "0726529044737",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Almond Brownie & Cacao",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Conscious Food"
+   ],
+   "code": "8904039704781",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-artificial-flavors",
+    "no-preservatives"
+   ],
+   "name": "Rajma Chips Indian Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Phabulous"
+   ],
+   "code": "8906191630052",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-added-sugar"
+   ],
+   "name": "Strawberry Wafer Bar",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Nutrabay"
+   ],
+   "code": "8906170520916",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "High Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Habanero"
+   ],
+   "code": "8908007022044",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Hot Sauce",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Groovy"
+   ],
+   "code": "8906122120317",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Groovy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Seapoint Farms"
+   ],
+   "code": "0711575017118",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Dry Roasted Edamame",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Modicare"
+   ],
+   "code": "8906186941422",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Shiftlife Pea based protein powder belgian chocolate flavour",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Nourish Organics"
+   ],
+   "code": "8908001375894",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Almond Buckwheat Cookies",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Kari Kari"
+   ],
+   "code": "8906188400385",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Roasted Rice Crackers Krispy Hopu",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nakpro"
+   ],
+   "code": "8906133024574",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "no-added-sugar"
+   ],
+   "name": "Vegan Platinum Soy Protein Isolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "6900055442111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Organic tattva organic Fenugreek",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yogabar"
+   ],
+   "code": "0988865144612",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hello Tempayy"
+   ],
+   "code": "8908016501530",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Peri Peri Crumbles",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Prohance-D",
+    "Sun Pharma"
+   ],
+   "code": "8901127027760",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "With-rapeseed-oil"
+   ],
+   "name": "Prohance-D Vanilla Flavour",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Grace"
+   ],
+   "code": "8906090831734",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Seeraga samba rice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vatsa's"
+   ],
+   "code": "8906161220306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Oppa Rice Hakka Noodles",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Pink Harvest Farms"
+   ],
+   "code": "8908012945598",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Red Lentil Spaghetti / Noodles",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Popular Fit-Eats"
+   ],
+   "code": "8906108305295",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Pitted Prunes",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Parag"
+   ],
+   "code": "8906082000254",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Moong Punjabi Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parag"
+   ],
+   "code": "8906082000292",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten"
+   ],
+   "name": "Chana Papad",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Parag"
+   ],
+   "code": "8906082000216",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Papad",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Master Chow"
+   ],
+   "code": "8906182620406",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rice Paper Sheets",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khari Foods"
+   ],
+   "code": "8906126393755",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-flavors",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "ZAHIDI DATES",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "The gourmet Jar"
+   ],
+   "code": "0763846998503",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "no-additives"
+   ],
+   "name": "Tomato Salsa",
+   "owner": "",
+   "quantity": "190 g"
+  },
+  {
+   "brands": [
+    "Natible"
+   ],
+   "code": "8908023413178",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Ragi Mini Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Date Crown"
+   ],
+   "code": "6291100195558",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Date Crown Fard",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Wellbeing Nutrition"
+   ],
+   "code": "8908012692522",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Glow Collagen",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Pusht Organic"
+   ],
+   "code": "8906023491165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan"
+   ],
+   "name": "Arhar Daal",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Satyendra sattoo"
+   ],
+   "code": "0544187663356",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Satyendra sattoo",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Mr Makhana"
+   ],
+   "code": "0949403646241",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Makhana Butter tomato",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Superyou Pro"
+   ],
+   "code": "8908024977723",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Fermented Yeast Protein - Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga bar"
+   ],
+   "code": "8904335600879",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Rolled Oats",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Rooted Delights"
+   ],
+   "code": "8939123285808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Bold Cheddar Makhana",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Nutralite Active"
+   ],
+   "code": "8901548101148",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Creamy Natural Peanut Butter",
+   "owner": "",
+   "quantity": "340 Gram"
+  },
+  {
+   "brands": [
+    "Super You"
+   ],
+   "code": "8908024977747",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-added-sugar"
+   ],
+   "name": "Yeast Protien Unflavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Origin Nutrition"
+   ],
+   "code": "8908004238394",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Plant Protein Unflavoured",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "AMAZONAS"
+   ],
+   "code": "7898975729179",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-flavors",
+    "vegan"
+   ],
+   "name": "Açaí Purée with Guaraná",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pintola"
+   ],
+   "code": "8908010900339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "100-natural",
+    "green-dot"
+   ],
+   "name": "Almond Butter",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055440391",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Bajra Flour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Superyou Pro"
+   ],
+   "code": "8908024977730",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Fermented Yeast Protein",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MyFitFuel"
+   ],
+   "code": "8904491200777",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Collagen+",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Prustlr"
+   ],
+   "code": "0784300220770",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Double Chocolate Everyday Protein Oats",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "CHEDDA'S"
+   ],
+   "code": "8904071702417",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Dry fruit Farali mixture",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yuvan Gourmet Snacks"
+   ],
+   "code": "8906011410666",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-colors",
+    "no-palm-oil",
+    "no-trans-fat",
+    "vegan",
+    "no-added-sugar"
+   ],
+   "name": "Amaranth Millet Sour Cream Crisps",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Yuvan Gourmet Snacks"
+   ],
+   "code": "8906011410673",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-colors",
+    "no-palm-oil",
+    "no-trans-fat",
+    "vegan"
+   ],
+   "name": "Madras Lentil Hing Jeera Crisps",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Yuvan Gourmet Snacks"
+   ],
+   "code": "8906011410680",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-artificial-colors",
+    "no-palm-oil",
+    "no-trans-fat",
+    "vegan"
+   ],
+   "name": "Madras Lentil Sriracha Crisps",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "cornitos"
+   ],
+   "code": "8906082572096",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Corniitos",
+   "owner": "",
+   "quantity": "71 gm"
+  },
+  {
+   "brands": [
+    "ActII"
+   ],
+   "code": "8901512951700",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Popcorn kernels",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8904542700300",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Peri Peri Makhana",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "So Good"
+   ],
+   "code": "0841541001107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-lactose",
+    "no-milk",
+    "no-preservatives",
+    "vegan",
+    "free-from-dairy-and-gluten",
+    "green-dot-india"
+   ],
+   "name": "Almond Chocolate",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "NATCH"
+   ],
+   "code": "8908010609447",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Chickpea Popped Chips Garlic & Herb",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156488926",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Quinoa Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156489947",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Natural Quinoa - 950 g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sapient"
+   ],
+   "code": "8906140100568",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Kids Gummy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8904542700218",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Salt & Pepper Roasted Makhana-20g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8904542700263",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Korean Kimchi Makhana - 20 g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Recipe Tailor"
+   ],
+   "code": "6150013794701",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Brownie Crisps Almond Chip",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pink Harvest Farms"
+   ],
+   "code": "8908012945512",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Chickpea penne",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8904542700232",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-preservatives"
+   ],
+   "name": "Makhana",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Centrum"
+   ],
+   "code": "8901571011681",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Multivitamin and Mineral with Grape Seed Extract (Men)",
+   "owner": "",
+   "quantity": ""
+  }
+ ]
+}
