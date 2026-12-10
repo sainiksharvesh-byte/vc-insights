@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-10T15:55:40+00:00",
+ "found": 102,
+ "full_at": "2026-12-10T15:55:40+00:00",
+ "id": "hydroponic",
+ "papers": [
+  "W7210274985",
+  "W7160155383",
+  "W7221786503",
+  "W7213442368"
+ ],
+ "query": "(hydroponic OR microgreens OR \"vertical farming\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7160155383": 1.3,
+  "W7210274985": 1.4337,
+  "W7213442368": 1.0174,
+  "W7221786503": 1.1441
+ },
+ "years": {
+  "2008": 1,
+  "2009": 1,
+  "2010": 1,
+  "2013": 2,
+  "2016": 1,
+  "2017": 2,
+  "2018": 3,
+  "2019": 2,
+  "2020": 6,
+  "2021": 7,
+  "2022": 5,
+  "2023": 10,
+  "2024": 10,
+  "2025": 24,
+  "2026": 27
+ }
+}

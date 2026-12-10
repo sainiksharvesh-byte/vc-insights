@@ -1,0 +1,28 @@
+{
+ "fetched_at": "2026-12-10T15:55:13+00:00",
+ "found": 43,
+ "full_at": "2026-12-10T15:55:13+00:00",
+ "id": "cold_cuts",
+ "papers": [],
+ "query": "(sausages OR salami OR \"cold cuts\" OR \"chicken nuggets\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2009": 1,
+  "2010": 3,
+  "2013": 4,
+  "2014": 1,
+  "2015": 3,
+  "2016": 1,
+  "2017": 3,
+  "2019": 2,
+  "2020": 3,
+  "2021": 2,
+  "2022": 3,
+  "2023": 2,
+  "2024": 5,
+  "2025": 3,
+  "2026": 5
+ }
+}

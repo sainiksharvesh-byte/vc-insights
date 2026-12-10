@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-10T15:55:52+00:00",
+ "found": 34,
+ "full_at": "2026-12-10T15:55:52+00:00",
+ "id": "sugar_free",
+ "papers": [
+  "W2255388167",
+  "W7155418568",
+  "W2583059559",
+  "W7205012535",
+  "W4365447407"
+ ],
+ "query": "(\"sugar-free\" OR \"sugar free\" OR \"diabetic food\" OR \"low sugar\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2255388167": 1.3591,
+  "W2583059559": 0.9252,
+  "W4365447407": 0.3281,
+  "W7155418568": 1.0042,
+  "W7205012535": 0.4688
+ },
+ "years": {
+  "2007": 1,
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2012": 2,
+  "2013": 1,
+  "2014": 2,
+  "2015": 1,
+  "2016": 2,
+  "2017": 3,
+  "2020": 1,
+  "2021": 2,
+  "2022": 1,
+  "2023": 1,
+  "2024": 4,
+  "2025": 5,
+  "2026": 5
+ }
+}

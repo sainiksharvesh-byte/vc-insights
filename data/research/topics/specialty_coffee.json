@@ -1,0 +1,35 @@
+{
+ "fetched_at": "2026-12-10T15:50:34+00:00",
+ "found": 40,
+ "full_at": "2026-12-10T15:50:34+00:00",
+ "id": "specialty_coffee",
+ "papers": [
+  "W7203487911",
+  "W2587908202",
+  "W7219965777"
+ ],
+ "query": "(\"specialty coffee\" OR \"filter coffee\" OR \"coffee beans\" OR \"single origin coffee\" OR \"cold brew\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2587908202": 1.3,
+  "W7203487911": 1.5041,
+  "W7219965777": 0.6203
+ },
+ "years": {
+  "2005": 1,
+  "2008": 1,
+  "2009": 1,
+  "2012": 2,
+  "2014": 2,
+  "2015": 2,
+  "2016": 5,
+  "2017": 1,
+  "2019": 1,
+  "2020": 2,
+  "2021": 4,
+  "2022": 1,
+  "2023": 5,
+  "2024": 4,
+  "2025": 4,
+  "2026": 4
+ }
+}

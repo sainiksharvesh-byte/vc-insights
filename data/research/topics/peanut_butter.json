@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-10T15:53:41+00:00",
+ "found": 18,
+ "full_at": "2026-12-10T15:53:41+00:00",
+ "id": "peanut_butter",
+ "papers": [
+  "W7166738404"
+ ],
+ "query": "(\"peanut butter\" OR \"nut butter\" OR \"almond butter\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7166738404": 1.0
+ },
+ "years": {
+  "2005": 1,
+  "2007": 1,
+  "2008": 2,
+  "2009": 1,
+  "2012": 1,
+  "2013": 2,
+  "2018": 1,
+  "2021": 2,
+  "2022": 1,
+  "2024": 1,
+  "2025": 2,
+  "2026": 3
+ }
+}

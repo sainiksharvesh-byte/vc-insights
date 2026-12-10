@@ -1,0 +1,48 @@
+{
+ "fetched_at": "2026-12-10T15:54:51+00:00",
+ "found": 63,
+ "full_at": "2026-12-10T15:54:51+00:00",
+ "id": "plant_based_meat",
+ "papers": [
+  "W4414753544",
+  "W3028795693",
+  "W4409478224",
+  "W4390646490",
+  "W4411191147",
+  "W3190593380",
+  "W4391896873",
+  "W2913025342",
+  "W4378591214",
+  "W7213237693",
+  "W7117558502",
+  "W7197002242"
+ ],
+ "query": "(\"plant-based meat\" OR \"plant based meat\" OR \"meat alternative\" OR \"mock meat\" OR \"alternative protein\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2913025342": 1.1938,
+  "W3028795693": 1.6072,
+  "W3190593380": 1.3532,
+  "W4378591214": 1.1444,
+  "W4390646490": 1.5368,
+  "W4391896873": 1.3452,
+  "W4409478224": 1.5495,
+  "W4411191147": 1.4718,
+  "W4414753544": 1.6231,
+  "W7117558502": 0.6299,
+  "W7197002242": 0.3436,
+  "W7213237693": 1.0756
+ },
+ "years": {
+  "2016": 3,
+  "2017": 1,
+  "2018": 3,
+  "2019": 1,
+  "2020": 4,
+  "2021": 5,
+  "2022": 6,
+  "2023": 8,
+  "2024": 6,
+  "2025": 12,
+  "2026": 14
+ }
+}

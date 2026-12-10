@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-10T15:52:10+00:00",
+ "found": 33,
+ "full_at": "2026-12-10T15:52:10+00:00",
+ "id": "besan_sooji_poha",
+ "papers": [
+  "W4410922947"
+ ],
+ "query": "(besan OR sooji OR rava OR poha OR \"gram flour\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4410922947": 0.2012
+ },
+ "years": {
+  "2008": 1,
+  "2015": 4,
+  "2017": 2,
+  "2018": 3,
+  "2019": 1,
+  "2020": 1,
+  "2021": 2,
+  "2022": 5,
+  "2023": 3,
+  "2024": 1,
+  "2025": 3,
+  "2026": 7
+ }
+}

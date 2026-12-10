@@ -1,0 +1,39 @@
+{
+ "fetched_at": "2026-12-10T15:53:29+00:00",
+ "found": 102,
+ "full_at": "2026-12-10T15:53:29+00:00",
+ "id": "mayonnaise",
+ "papers": [
+  "W4297516460",
+  "W4286627865",
+  "W2312836983"
+ ],
+ "query": "(mayonnaise OR mayo OR hummus) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2312836983": 0.0441,
+  "W4286627865": 0.8004,
+  "W4297516460": 1.521
+ },
+ "years": {
+  "2005": 1,
+  "2007": 2,
+  "2008": 5,
+  "2009": 4,
+  "2010": 3,
+  "2011": 3,
+  "2012": 1,
+  "2013": 1,
+  "2014": 6,
+  "2015": 7,
+  "2016": 5,
+  "2017": 5,
+  "2019": 4,
+  "2020": 6,
+  "2021": 10,
+  "2022": 9,
+  "2023": 10,
+  "2024": 6,
+  "2025": 10,
+  "2026": 4
+ }
+}

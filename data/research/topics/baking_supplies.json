@@ -1,0 +1,22 @@
+{
+ "fetched_at": "2026-12-10T15:52:44+00:00",
+ "found": 15,
+ "full_at": "2026-12-10T15:52:44+00:00",
+ "id": "baking_supplies",
+ "papers": [],
+ "query": "(\"baking powder\" OR \"baking soda\" OR \"cocoa powder\" OR \"cake premix\" OR \"baking ingredients\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2008": 3,
+  "2009": 1,
+  "2012": 1,
+  "2015": 1,
+  "2017": 1,
+  "2018": 1,
+  "2020": 2,
+  "2021": 1,
+  "2022": 1,
+  "2024": 1,
+  "2025": 2
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "fetched_at": "2026-12-10T15:53:52+00:00",
+ "found": 5,
+ "full_at": "2026-12-10T15:53:52+00:00",
+ "id": "jams",
+ "papers": [
+  "W4241163178"
+ ],
+ "query": "(\"fruit jam\" OR \"jam brand\" OR \"fruit spread\" OR marmalade) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4241163178": 1.4048
+ },
+ "years": {
+  "2015": 1,
+  "2016": 1,
+  "2020": 1,
+  "2021": 1,
+  "2024": 1
+ }
+}

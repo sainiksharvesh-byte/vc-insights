@@ -1,0 +1,37 @@
+{
+ "fetched_at": "2026-12-10T15:55:32+00:00",
+ "found": 153,
+ "full_at": "2026-12-10T15:55:32+00:00",
+ "id": "cut_fruits",
+ "papers": [
+  "W4394973388"
+ ],
+ "query": "(\"cut fruits\" OR \"fresh-cut\" OR \"salad bowl\" OR sprouts) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4394973388": 1.3407
+ },
+ "years": {
+  "2005": 1,
+  "2006": 3,
+  "2007": 5,
+  "2008": 7,
+  "2009": 3,
+  "2010": 7,
+  "2011": 5,
+  "2012": 5,
+  "2013": 6,
+  "2014": 6,
+  "2015": 5,
+  "2016": 7,
+  "2017": 3,
+  "2018": 6,
+  "2019": 12,
+  "2020": 8,
+  "2021": 5,
+  "2022": 8,
+  "2023": 14,
+  "2024": 9,
+  "2025": 13,
+  "2026": 15
+ }
+}

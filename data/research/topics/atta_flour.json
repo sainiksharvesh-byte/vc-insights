@@ -1,0 +1,38 @@
+{
+ "fetched_at": "2026-12-10T15:51:01+00:00",
+ "found": 147,
+ "full_at": "2026-12-10T15:51:01+00:00",
+ "id": "atta_flour",
+ "papers": [
+  "W2413722134",
+  "W3092667654"
+ ],
+ "query": "(atta OR \"wheat flour\" OR \"packaged flour\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2413722134": 0.4609,
+  "W3092667654": 0.3126
+ },
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2008": 6,
+  "2009": 2,
+  "2010": 3,
+  "2011": 3,
+  "2012": 3,
+  "2013": 3,
+  "2014": 1,
+  "2015": 14,
+  "2016": 6,
+  "2017": 7,
+  "2018": 13,
+  "2019": 9,
+  "2020": 11,
+  "2021": 8,
+  "2022": 8,
+  "2023": 7,
+  "2024": 10,
+  "2025": 14,
+  "2026": 17
+ }
+}

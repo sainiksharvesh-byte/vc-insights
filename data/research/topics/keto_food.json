@@ -1,0 +1,17 @@
+{
+ "fetched_at": "2026-12-10T15:56:07+00:00",
+ "found": 10,
+ "full_at": "2026-12-10T15:56:07+00:00",
+ "id": "keto_food",
+ "papers": [],
+ "query": "(keto OR \"low-carb\" OR \"low carb\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2012": 1,
+  "2014": 1,
+  "2020": 1,
+  "2024": 2,
+  "2025": 2,
+  "2026": 3
+ }
+}

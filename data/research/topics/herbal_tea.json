@@ -1,0 +1,29 @@
+{
+ "fetched_at": "2026-12-10T15:50:46+00:00",
+ "found": 31,
+ "full_at": "2026-12-10T15:50:46+00:00",
+ "id": "herbal_tea",
+ "papers": [
+  "W7167335300"
+ ],
+ "query": "(\"herbal tea\" OR chamomile OR kahwa OR tisane OR \"herbal infusion\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7167335300": 0.6584
+ },
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2011": 3,
+  "2012": 1,
+  "2014": 1,
+  "2017": 3,
+  "2018": 1,
+  "2019": 3,
+  "2020": 3,
+  "2022": 1,
+  "2023": 3,
+  "2024": 5,
+  "2025": 2,
+  "2026": 3
+ }
+}

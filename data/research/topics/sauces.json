@@ -1,0 +1,43 @@
+{
+ "fetched_at": "2026-12-10T15:52:59+00:00",
+ "found": 96,
+ "full_at": "2026-12-10T15:52:59+00:00",
+ "id": "sauces",
+ "papers": [
+  "W2027155353",
+  "W3209722592",
+  "W3110996695",
+  "W4365447407"
+ ],
+ "query": "(ketchup OR sauce OR sauces OR mayonnaise) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2027155353": 1.4443,
+  "W3110996695": 0.371,
+  "W3209722592": 0.9906,
+  "W4365447407": 0.3096
+ },
+ "years": {
+  "2005": 4,
+  "2006": 1,
+  "2007": 7,
+  "2008": 2,
+  "2009": 2,
+  "2010": 3,
+  "2011": 1,
+  "2012": 3,
+  "2013": 3,
+  "2014": 7,
+  "2015": 3,
+  "2016": 2,
+  "2017": 2,
+  "2018": 6,
+  "2019": 3,
+  "2020": 9,
+  "2021": 5,
+  "2022": 8,
+  "2023": 6,
+  "2024": 6,
+  "2025": 7,
+  "2026": 6
+ }
+}

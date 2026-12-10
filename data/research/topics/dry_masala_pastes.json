@@ -1,0 +1,15 @@
+{
+ "fetched_at": "2026-12-10T15:52:32+00:00",
+ "found": 4,
+ "full_at": "2026-12-10T15:52:32+00:00",
+ "id": "dry_masala_pastes",
+ "papers": [],
+ "query": "(\"ginger garlic paste\" OR \"cooking paste\" OR \"gravy mix\" OR \"gravy base\" OR \"curry paste\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2009": 1,
+  "2012": 1,
+  "2022": 1,
+  "2023": 1
+ }
+}

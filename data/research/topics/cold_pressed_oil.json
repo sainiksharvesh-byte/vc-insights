@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-10T15:52:21+00:00",
+ "found": 7,
+ "full_at": "2026-12-10T15:52:21+00:00",
+ "id": "cold_pressed_oil",
+ "papers": [
+  "W3195894811",
+  "W4381052837",
+  "W7127106914",
+  "W7152795846"
+ ],
+ "query": "(\"cold-pressed oil\" OR \"cold pressed oil\" OR \"wood-pressed oil\" OR \"kachi ghani\" OR \"wood pressed oil\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3195894811": 1.7048,
+  "W4381052837": 1.5568,
+  "W7127106914": 0.6722,
+  "W7152795846": 0.2318
+ },
+ "years": {
+  "2021": 1,
+  "2022": 1,
+  "2023": 1,
+  "2025": 1,
+  "2026": 3
+ }
+}
