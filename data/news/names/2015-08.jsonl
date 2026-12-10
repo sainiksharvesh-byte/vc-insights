@@ -1,3 +1,4 @@
+{"at": "2026-12-10T18:53:57+00:00", "id": "061524053686e84d", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "India Handloom", "new": false, "parent": "", "role": "subject"}], "published": "2015-08-05T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:28:37+00:00", "id": "167d584c30b0b671", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Symphony", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Keruilai", "new": false, "parent": "", "role": "other"}], "published": "2015-08-14T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:09:43+00:00", "id": "31b4cf96dad72090", "model": "qwen3.5:9b", "names": [], "published": "2015-08-20T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:39:17+00:00", "id": "4f67f3038d1d769c", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "BigBasket", "new": false, "parent": "", "role": "subject"}], "published": "2015-08-31T07:00:00+00:00", "v": 2}

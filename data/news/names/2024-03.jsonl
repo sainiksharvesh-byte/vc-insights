@@ -1,6 +1,7 @@
 {"at": "2026-12-07T14:14:20+00:00", "id": "01767066a5a79457", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Honor Pad 9", "new": true, "parent": "Honor", "role": "other"}], "published": "2024-03-15T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:08:58+00:00", "id": "01d24fc5d0f707a0", "model": "qwen3.5:9b", "names": [], "published": "2024-03-05T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T11:59:29+00:00", "id": "04d543a3492a5e4a", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Apna Dal-K", "new": false, "parent": "", "role": "subject"}, {"kind": "company", "name": "AIMIM", "new": false, "parent": "", "role": "other"}], "published": "2024-03-31T07:00:00+00:00", "v": 2}
+{"at": "2026-12-10T18:40:43+00:00", "id": "05ce1e0a895fa852", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Dove", "new": false, "parent": "", "role": "subject"}], "published": "2024-03-08T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:20:05+00:00", "id": "08f34cb979194ce4", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Whirlpool of India", "new": false, "parent": "", "role": "subject"}], "published": "2024-03-23T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:08:50+00:00", "id": "0f64129437fa5be0", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Appreciate", "new": true, "parent": "", "role": "subject"}], "published": "2024-03-04T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:19:28+00:00", "id": "127c3bbaabb1f65e", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "India's First Doctor-Backed Sexual Wellness Brand", "new": true, "parent": "", "role": "subject"}], "published": "2024-03-12T07:00:00+00:00", "v": 2}
@@ -58,6 +59,7 @@
 {"at": "2026-12-06T12:49:24+00:00", "id": "af76337c65fdf13f", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Epoch Elder Care", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Epoch Picasso House", "new": false, "parent": "Epoch Elder Care", "role": "other"}], "published": "2024-03-06T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:59:16+00:00", "id": "b218425a94328051", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Nestle Maggi", "new": false, "parent": "Nestle", "role": "subject"}], "published": "2024-03-23T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T13:13:26+00:00", "id": "b3ef0a42e3647093", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Sindhuja Microcredit", "new": true, "parent": "", "role": "subject"}], "published": "2024-03-29T07:00:00+00:00", "v": 2}
+{"at": "2026-12-10T18:06:22+00:00", "id": "b975da8203e4185c", "model": "qwen3.5:9b", "names": [], "published": "2024-03-04T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:08:50+00:00", "id": "b9d2dbfa3ca573fe", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Urbn", "new": false, "parent": "", "role": "subject"}], "published": "2024-03-27T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:08:29+00:00", "id": "bc88d974d8e76dd9", "model": "qwen3.5:9b", "names": [], "published": "2024-03-13T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T13:13:26+00:00", "id": "bd895f295e5888da", "model": "qwen3.5:9b", "names": [], "published": "2024-03-05T08:00:00+00:00", "v": 2}
@@ -89,3 +91,4 @@
 {"at": "2026-12-05T07:20:05+00:00", "id": "f70d4005451f3452", "model": "qwen3.5:9b", "names": [], "published": "2024-03-19T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T11:59:29+00:00", "id": "f899671b005be44f", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Rock Paper Rum", "new": true, "parent": "", "role": "subject"}], "published": "2024-03-19T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:08:02+00:00", "id": "f9c9efd518db59dd", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "SBTG", "new": false, "parent": "", "role": "subject"}], "published": "2024-03-03T08:00:00+00:00", "v": 2}
+{"at": "2026-12-10T18:06:22+00:00", "id": "faee7cdd93cbb98f", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Hyphen", "new": false, "parent": "", "role": "subject"}], "published": "2024-03-15T07:00:00+00:00", "v": 2}
