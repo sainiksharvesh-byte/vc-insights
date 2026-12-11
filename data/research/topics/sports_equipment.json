@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-11T17:04:02+00:00",
+ "found": 34,
+ "full_at": "2026-12-11T17:04:02+00:00",
+ "id": "sports_equipment",
+ "papers": [
+  "W4307944173",
+  "W3187587779",
+  "W7151279651",
+  "W7125276243",
+  "W7217446281"
+ ],
+ "query": "(\"sports equipment\" OR \"sporting goods\" OR \"cricket bat\" OR \"badminton racket\" OR dumbbells OR \"yoga mat\" OR \"home gym\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3187587779": 1.2358,
+  "W4307944173": 1.2789,
+  "W7125276243": 0.8674,
+  "W7151279651": 1.1253,
+  "W7217446281": 0.8626
+ },
+ "years": {
+  "2006": 1,
+  "2011": 1,
+  "2013": 4,
+  "2016": 2,
+  "2017": 1,
+  "2018": 1,
+  "2019": 1,
+  "2021": 5,
+  "2022": 2,
+  "2023": 2,
+  "2024": 1,
+  "2025": 3,
+  "2026": 10
+ }
+}

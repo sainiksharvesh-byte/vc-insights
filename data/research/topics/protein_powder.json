@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-11T17:00:36+00:00",
+ "found": 61,
+ "full_at": "2026-12-11T17:00:36+00:00",
+ "id": "protein_powder",
+ "papers": [
+  "W7236587383",
+  "W4408844997",
+  "W4408481780",
+  "W3217580110",
+  "W7159596498",
+  "W4409604096",
+  "W7105831049"
+ ],
+ "query": "(\"protein powder\" OR \"whey protein\" OR \"sports nutrition\" OR \"protein supplements\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3217580110": 1.0918,
+  "W4408481780": 1.2613,
+  "W4408844997": 1.3,
+  "W4409604096": 0.4483,
+  "W7105831049": 0.2651,
+  "W7159596498": 0.8372,
+  "W7236587383": 1.3768
+ },
+ "years": {
+  "2010": 1,
+  "2012": 2,
+  "2015": 2,
+  "2016": 1,
+  "2018": 3,
+  "2019": 2,
+  "2020": 6,
+  "2021": 5,
+  "2022": 3,
+  "2023": 3,
+  "2024": 6,
+  "2025": 16,
+  "2026": 11
+ }
+}

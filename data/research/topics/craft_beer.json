@@ -1,0 +1,24 @@
+{
+ "fetched_at": "2026-12-11T16:59:17+00:00",
+ "found": 11,
+ "full_at": "2026-12-11T16:59:17+00:00",
+ "id": "craft_beer",
+ "papers": [
+  "W2971721477",
+  "W4414173700"
+ ],
+ "query": "(\"craft beer\" OR microbrewery OR microbreweries OR brewpub) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2971721477": 1.7167,
+  "W4414173700": 1.0884
+ },
+ "years": {
+  "2018": 1,
+  "2019": 1,
+  "2021": 1,
+  "2023": 3,
+  "2024": 2,
+  "2025": 2,
+  "2026": 1
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "fetched_at": "2026-12-11T17:02:34+00:00",
+ "found": 89,
+ "full_at": "2026-12-11T17:02:34+00:00",
+ "id": "adult_diapers",
+ "papers": [
+  "W854801260",
+  "W2110017383",
+  "W4405624895",
+  "W4410989831",
+  "W3176770378"
+ ],
+ "query": "(\"adult diaper\" OR \"adult diapers\" OR incontinence) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2110017383": 0.6609,
+  "W3176770378": 0.1201,
+  "W4405624895": 0.6206,
+  "W4410989831": 0.5476,
+  "W854801260": 1.0331
+ },
+ "years": {
+  "2005": 1,
+  "2006": 1,
+  "2007": 3,
+  "2008": 4,
+  "2009": 1,
+  "2010": 2,
+  "2011": 2,
+  "2012": 4,
+  "2013": 6,
+  "2014": 3,
+  "2015": 3,
+  "2016": 2,
+  "2017": 5,
+  "2018": 7,
+  "2019": 4,
+  "2020": 2,
+  "2021": 4,
+  "2022": 4,
+  "2023": 12,
+  "2024": 7,
+  "2025": 8,
+  "2026": 4
+ }
+}

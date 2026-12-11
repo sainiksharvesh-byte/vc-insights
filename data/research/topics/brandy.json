@@ -1,0 +1,24 @@
+{
+ "fetched_at": "2026-12-11T17:00:09+00:00",
+ "found": 20,
+ "full_at": "2026-12-11T17:00:09+00:00",
+ "id": "brandy",
+ "papers": [],
+ "query": "(brandy) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2005": 1,
+  "2006": 2,
+  "2009": 1,
+  "2013": 4,
+  "2014": 1,
+  "2015": 1,
+  "2016": 2,
+  "2018": 1,
+  "2019": 2,
+  "2020": 1,
+  "2021": 2,
+  "2024": 1,
+  "2025": 1
+ }
+}

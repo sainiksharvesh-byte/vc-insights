@@ -1,0 +1,29 @@
+{
+ "fetched_at": "2026-12-11T17:00:49+00:00",
+ "found": 26,
+ "full_at": "2026-12-11T17:00:49+00:00",
+ "id": "gummies",
+ "papers": [
+  "W7225053818",
+  "W7204778031"
+ ],
+ "query": "(gummies OR \"nutrition gummies\" OR \"effervescent tablets\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7204778031": 0.8737,
+  "W7225053818": 0.938
+ },
+ "years": {
+  "2007": 1,
+  "2010": 2,
+  "2011": 1,
+  "2014": 1,
+  "2015": 1,
+  "2018": 2,
+  "2019": 1,
+  "2021": 1,
+  "2023": 3,
+  "2024": 2,
+  "2025": 5,
+  "2026": 6
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-11T17:01:43+00:00",
+ "found": 42,
+ "full_at": "2026-12-11T17:01:43+00:00",
+ "id": "creatine",
+ "papers": [
+  "W4410090423",
+  "W7160060380",
+  "W4409604096",
+  "W7105831049",
+  "W4410507219"
+ ],
+ "query": "(creatine OR \"pre-workout\" OR BCAA OR \"sports nutrition\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4409604096": 0.6005,
+  "W4410090423": 1.6,
+  "W4410507219": 0.2672,
+  "W7105831049": 0.3618,
+  "W7160060380": 1.0481
+ },
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2008": 1,
+  "2014": 1,
+  "2018": 1,
+  "2019": 1,
+  "2020": 3,
+  "2021": 3,
+  "2022": 4,
+  "2023": 5,
+  "2024": 6,
+  "2025": 7,
+  "2026": 8
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "fetched_at": "2026-12-11T17:03:48+00:00",
+ "found": 424,
+ "full_at": "2026-12-11T17:03:48+00:00",
+ "id": "mental_health",
+ "papers": [
+  "W4413809987",
+  "W7153033949",
+  "W3216323116",
+  "W4312112956",
+  "W4401012317",
+  "W4415884934",
+  "W7172317137",
+  "W7250239799",
+  "W3092286899"
+ ],
+ "query": "(\"mental health app\" OR \"online therapy\" OR \"mental wellness\" OR \"counselling app\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3092286899": 0.2068,
+  "W3216323116": 1.3712,
+  "W4312112956": 1.2251,
+  "W4401012317": 1.1667,
+  "W4413809987": 1.6183,
+  "W4415884934": 1.0716,
+  "W7153033949": 1.3773,
+  "W7172317137": 1.0233,
+  "W7250239799": 0.9506
+ },
+ "years": {
+  "2005": 1,
+  "2006": 2,
+  "2008": 1,
+  "2009": 1,
+  "2010": 1,
+  "2012": 1,
+  "2013": 1,
+  "2014": 5,
+  "2016": 3,
+  "2017": 2,
+  "2018": 4,
+  "2019": 5,
+  "2020": 16,
+  "2021": 28,
+  "2022": 20,
+  "2023": 36,
+  "2024": 57,
+  "2025": 116,
+  "2026": 124
+ }
+}

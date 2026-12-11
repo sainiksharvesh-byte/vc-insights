@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-11T16:59:39+00:00",
+ "found": 51,
+ "full_at": "2026-12-11T16:59:39+00:00",
+ "id": "vodka_gin",
+ "papers": [
+  "W7226006810"
+ ],
+ "query": "(vodka OR gin OR \"craft gin\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7226006810": 1.2724
+ },
+ "years": {
+  "2005": 5,
+  "2007": 1,
+  "2008": 3,
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2012": 2,
+  "2013": 1,
+  "2014": 2,
+  "2015": 2,
+  "2016": 3,
+  "2017": 1,
+  "2018": 1,
+  "2019": 1,
+  "2020": 4,
+  "2021": 1,
+  "2022": 4,
+  "2023": 6,
+  "2024": 2,
+  "2025": 4,
+  "2026": 5
+ }
+}

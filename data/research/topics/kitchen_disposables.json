@@ -1,0 +1,22 @@
+{
+ "fetched_at": "2026-12-11T17:04:35+00:00",
+ "found": 15,
+ "full_at": "2026-12-11T17:04:35+00:00",
+ "id": "kitchen_disposables",
+ "papers": [],
+ "query": "(\"aluminium foil\" OR \"cling film\" OR \"paper cups\" OR \"paper plates\" OR \"disposable cutlery\" OR \"butter paper\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2005": 1,
+  "2012": 2,
+  "2015": 1,
+  "2016": 1,
+  "2018": 1,
+  "2020": 1,
+  "2021": 1,
+  "2022": 1,
+  "2024": 1,
+  "2025": 2,
+  "2026": 3
+ }
+}

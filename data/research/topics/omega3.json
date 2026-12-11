@@ -1,0 +1,43 @@
+{
+ "fetched_at": "2026-12-11T17:01:28+00:00",
+ "found": 119,
+ "full_at": "2026-12-11T17:01:28+00:00",
+ "id": "omega3",
+ "papers": [
+  "W2599849784",
+  "W4405541548",
+  "W3157585898",
+  "W4415903094",
+  "W3089573209"
+ ],
+ "query": "(\"omega-3\" OR \"omega 3\" OR \"fish oil\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2599849784": 1.4657,
+  "W3089573209": 0.1603,
+  "W3157585898": 0.7846,
+  "W4405541548": 1.0057,
+  "W4415903094": 0.5019
+ },
+ "years": {
+  "2005": 1,
+  "2008": 2,
+  "2009": 2,
+  "2010": 8,
+  "2011": 5,
+  "2012": 1,
+  "2013": 2,
+  "2014": 2,
+  "2015": 2,
+  "2016": 9,
+  "2017": 9,
+  "2018": 4,
+  "2019": 5,
+  "2020": 5,
+  "2021": 9,
+  "2022": 7,
+  "2023": 9,
+  "2024": 8,
+  "2025": 14,
+  "2026": 15
+ }
+}

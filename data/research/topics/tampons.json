@@ -1,0 +1,25 @@
+{
+ "fetched_at": "2026-12-11T17:02:56+00:00",
+ "found": 9,
+ "full_at": "2026-12-11T17:02:56+00:00",
+ "id": "tampons",
+ "papers": [
+  "W4389237259",
+  "W4409590940",
+  "W4409684391"
+ ],
+ "query": "(tampon OR tampons) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4389237259": 1.0716,
+  "W4409590940": 1.0309,
+  "W4409684391": 0.3831
+ },
+ "years": {
+  "2007": 1,
+  "2021": 1,
+  "2022": 1,
+  "2023": 2,
+  "2025": 3,
+  "2026": 1
+ }
+}
