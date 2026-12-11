@@ -2,5 +2,7 @@
 {"at": "2026-12-05T08:54:14+00:00", "id": "06a621cab56c9052", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "DBS Bank", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Chilli Paneer 2", "new": true, "parent": "", "role": "other"}], "published": "2014-12-19T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:12:19+00:00", "id": "17a5aba94f55897b", "model": "qwen3.5:9b", "names": [], "published": "2014-12-29T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:41:57+00:00", "id": "653ac9a81f8c4593", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Mercedes-Benz", "new": false, "parent": "", "role": "subject"}], "published": "2014-12-05T08:00:00+00:00", "v": 2}
+{"at": "2026-12-11T19:59:06+00:00", "id": "8ca3fca9e437b40c", "model": "qwen3.5:9b", "names": [], "published": "2014-12-02T08:00:00+00:00", "v": 2}
+{"at": "2026-12-11T19:59:06+00:00", "id": "a4fcbfac754f8ab3", "model": "qwen3.5:9b", "names": [], "published": "2014-12-09T08:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:09:41+00:00", "id": "a7aa724d69416978", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Mercedes-Benz India", "new": false, "parent": "", "role": "subject"}], "published": "2014-12-05T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:55:31+00:00", "id": "ec07e3489db9c66e", "model": "qwen3.5:9b", "names": [], "published": "2014-12-05T08:00:00+00:00", "v": 2}

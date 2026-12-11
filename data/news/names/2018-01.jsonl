@@ -5,3 +5,5 @@
 {"at": "2026-12-05T13:12:19+00:00", "id": "79d4ec37e10c217b", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Pawan Hans", "new": false, "parent": "", "role": "subject"}], "published": "2018-01-30T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:23:51+00:00", "id": "b71ca948ffd87c01", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "IQAir", "new": false, "parent": "", "role": "subject"}], "published": "2018-01-09T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:10:11+00:00", "id": "c745976b4c743bcf", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Reliance Jio", "new": false, "parent": "", "role": "subject"}], "published": "2018-01-12T08:00:00+00:00", "v": 2}
+{"at": "2026-12-11T19:59:06+00:00", "id": "cad89e56ec85adca", "model": "qwen3.5:9b", "names": [], "published": "2018-01-19T08:00:00+00:00", "v": 2}
+{"at": "2026-12-11T19:59:06+00:00", "id": "e4e9b6bdd156dc43", "model": "qwen3.5:9b", "names": [], "published": "2018-01-15T08:00:00+00:00", "v": 2}
