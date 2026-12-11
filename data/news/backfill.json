@@ -188,6 +188,9 @@
  "brand:american express india": [
   "1y"
  ],
+ "brand:angel one": [
+  "1y"
+ ],
  "brand:axio (amazon pay later)": [
   "1y"
  ],
@@ -218,6 +221,9 @@
  "brand:cred": [
   "1y"
  ],
+ "brand:dhan": [
+  "1y"
+ ],
  "brand:ditto insurance": [
   "1y"
  ],
@@ -242,6 +248,9 @@
  "brand:google pay": [
   "1y"
  ],
+ "brand:groww": [
+  "1y"
+ ],
  "brand:hdfc bank cards": [
   "1y"
  ],
@@ -251,7 +260,13 @@
  "brand:hdfc life": [
   "1y"
  ],
+ "brand:hdfc securities": [
+  "1y"
+ ],
  "brand:icici bank cards": [
+  "1y"
+ ],
+ "brand:icici direct": [
   "1y"
  ],
  "brand:icici lombard": [
@@ -270,6 +285,9 @@
   "1y"
  ],
  "brand:kiwi": [
+  "1y"
+ ],
+ "brand:kotak securities": [
   "1y"
  ],
  "brand:kreditbee": [
@@ -354,6 +372,9 @@
   "1y"
  ],
  "brand:turtlemint": [
+  "1y"
+ ],
+ "brand:upstox": [
   "1y"
  ],
  "brand:zerodha": [
