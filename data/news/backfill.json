@@ -1,123 +1,163 @@
 {
  "a2_milk": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "accessories": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "account_aggregator": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "acne_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "adult_diapers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "aesthetic_clinics": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "air_conditioners": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "air_coolers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "air_freshener": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "air_fryer": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "air_purifier": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "air_travel": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "alcohol": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "anti_ageing": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "apparel": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "aquarium_fish": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "art_craft": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "athleisure": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "atta_flour": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "attar": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "audio_wearables": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "ayurveda": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "ayurvedic_beauty": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "ayurvedic_medicine": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "b2b_ecommerce": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "baby_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "baby_clothing": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "baby_food": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "baby_formula": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "baby_gear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "baby_personal_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "baby_wipes": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "backpacks": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bakery_chains": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bakery_fresh": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "baking_supplies": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "banking": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "banking_as_a_service": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bar_soap": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bars_pubs": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bath_body": [
   "biz:2026-09"
@@ -194,6 +234,9 @@
  "brand:angel one": [
   "1y"
  ],
+ "brand:au small finance bank": [
+  "1y"
+ ],
  "brand:axio (amazon pay later)": [
   "1y"
  ],
@@ -209,10 +252,16 @@
  "brand:bajaj finance": [
   "1y"
  ],
+ "brand:bank of baroda": [
+  "1y"
+ ],
  "brand:bharatpe": [
   "1y"
  ],
  "brand:bhim": [
+  "1y"
+ ],
+ "brand:canara bank": [
   "1y"
  ],
  "brand:care health insurance": [
@@ -221,10 +270,16 @@
  "brand:cashe": [
   "1y"
  ],
+ "brand:cashfree payments": [
+  "1y"
+ ],
  "brand:cholamandalam finance": [
   "1y"
  ],
  "brand:cred": [
+  "1y"
+ ],
+ "brand:dbs bank india": [
   "1y"
  ],
  "brand:dhan": [
@@ -233,10 +288,16 @@
  "brand:ditto insurance": [
   "1y"
  ],
+ "brand:equitas small finance bank": [
+  "1y"
+ ],
  "brand:et money": [
   "1y"
  ],
  "brand:fampay": [
+  "1y"
+ ],
+ "brand:federal bank": [
   "1y"
  ],
  "brand:fibe (earlysalary)": [
@@ -308,7 +369,13 @@
  "brand:indusind bank": [
   "1y"
  ],
+ "brand:jana small finance bank": [
+  "1y"
+ ],
  "brand:jiopay": [
+  "1y"
+ ],
+ "brand:juspay": [
   "1y"
  ],
  "brand:kissht": [
@@ -333,6 +400,9 @@
   "1y"
  ],
  "brand:lic of india": [
+  "1y"
+ ],
+ "brand:m2p fintech": [
   "1y"
  ],
  "brand:manappuram finance": [
@@ -377,7 +447,16 @@
  "brand:paytm money": [
   "1y"
  ],
+ "brand:payu india": [
+  "1y"
+ ],
+ "brand:perfios": [
+  "1y"
+ ],
  "brand:phonepe": [
+  "1y"
+ ],
+ "brand:pine labs": [
   "1y"
  ],
  "brand:plum": [
@@ -387,6 +466,12 @@
   "1y"
  ],
  "brand:poonawalla fincorp": [
+  "1y"
+ ],
+ "brand:punjab national bank (pnb)": [
+  "1y"
+ ],
+ "brand:razorpay": [
   "1y"
  ],
  "brand:rupeek": [
@@ -419,6 +504,9 @@
  "brand:super.money": [
   "1y"
  ],
+ "brand:suryoday small finance bank": [
+  "1y"
+ ],
  "brand:tata aia life": [
   "1y"
  ],
@@ -428,7 +516,16 @@
  "brand:turtlemint": [
   "1y"
  ],
+ "brand:ujjivan small finance bank": [
+  "1y"
+ ],
+ "brand:union bank of india": [
+  "1y"
+ ],
  "brand:upstox": [
+  "1y"
+ ],
+ "brand:utkarsh small finance bank": [
   "1y"
  ],
  "brand:wint wealth": [
@@ -438,6 +535,9 @@
   "1y"
  ],
  "brand:zerodha": [
+  "1y"
+ ],
+ "brand:zeta": [
   "1y"
  ],
  "brandy": [
