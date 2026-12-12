@@ -1,16 +1,16 @@
 {
- "at": "2026-12-05T15:27:04+00:00",
+ "at": "2026-12-12T22:22:49+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "73 research papers on Indian consumers of Luxury fashion are in the database; 24 were published since 2024."
+   "text": "109 research papers on Indian consumers of Luxury fashion are in the database; 32 were published since 2024. Research output on the topic changed +33% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (39 papers); family, friends and social influence (13 papers); quality and performance (11 papers); appearance, self-image and status (10 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (50 papers); appearance, self-image and status (15 papers); family, friends and social influence (14 papers); quality and performance (14 papers)."
   },
   {
    "link": "#players",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Luxury fashion."
   }
  ],
- "facts_hash": "36bff1f12eda",
+ "facts_hash": "ad93a6cc8406",
  "id": "luxury_fashion",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,35 +56,25 @@
    "facts": [
     1
    ],
-   "text": "Research on Indian luxury fashion consumers includes 73 papers in the database, with 24 published since 2024."
+   "text": "Research output on Indian luxury fashion consumers changed +33% in the last 3 years vs the 3 before, with 32 papers published since 2024 out of a total of 109 research papers."
   },
   {
    "facts": [
     2
    ],
-   "text": "Most cited drivers for buying are brand image, trust and loyalty (39 papers), family, friends and social influence (13 papers), quality and performance (11 papers), and appearance, self-image and status (10 papers)."
+   "text": "According to research findings, brand image, trust and loyalty are the most often named drivers of buying in 50 papers, followed by appearance, self-image and status in 15 papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Jiwya (1), Aarsa (1), Festivogue (1), Hermès (1), BOSS (1), and Timex Group India (1)."
-  },
-  {
-   "facts": [
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "text": "Headlines from Jun 2026, Dec 2026, Nov 2026, Aug 2026, and Feb 2026 cover M&A, launches, new store openings, maximalism rules, and Made in India labels."
+   "text": "Companies named most often in business headlines in the last 12 months include Jiwya (1), Aarsa (1), Festivogue (1), Hermès (1), BOSS (1), and Timex Group India (1)."
   },
   {
    "facts": [
     9
    ],
-   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for Luxury fashion in the last 12 months."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Luxury fashion."
   }
  ]
 }

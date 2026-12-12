@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:25:47+00:00",
+ "at": "2026-12-12T22:11:34+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "72 research papers on Indian consumers of Handbags and wallets are in the database; 46 were published since 2024."
+   "text": "175 research papers on Indian consumers of Handbags and wallets are in the database; 85 were published since 2024. Research output on the topic changed +101% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (23 papers); brand image, trust and loyalty (21 papers); convenience and availability (19 papers); income, age and demographics (17 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (46 papers); convenience and availability (46 papers); perceived risk, privacy and security (43 papers); brand image, trust and loyalty (36 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Carpisa (2), Koosia (1), Judith Leiber Couture (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Carpisa (2), Mokobara (1), Goose Emergency (1), Koosia (1), Judith Leiber Couture (1)."
   },
   {
    "link": "#entrants",
@@ -38,49 +38,67 @@
    "text": "Launch headline, Nov 2026: \"Italian handbag maker Carpisa enters India; targets 25 outlets by 2027-end\" (The Financial Express)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQWN4NGRoU2taMlFVRHZpOTllaGs0cWdHZHZMRE11cTNvcG8zRENubGhjN3ZXcDJvT2pGNWd2eGExVGhMSUxEbTQyVGFZS1BrUXlicjBIRlo4cjg5Wk8tWnpjRkpBLVFCNHlVYTZaY0ZzbGhYTk9RbWQ2a1VIaXlnX2pIZmxXYzZodlNNZkROeEJ6MzJmeXhkaVpvcFhFd0draHAwVTJhSXBtTWpuekpLOVdRNjR6aEdvOHMycHhUeWowdWhRdWJjRVM5UzlldUxnbnBLY2liRmZfOWhTYklTZjBEaUFUMnF2MmcwUFpuSlhFcDlYcXZ6NEtGWXZIb0FPa1ItMnJNM2xFR0ZRQ2pMNzZn0gGXAkFVX3lxTFBlWEJ3UVdiQ1F5WnFqTVBKQkV5Rk1lUldPVGt6Z1pXRnh3cmE3QUVsajN0ZEYteTlOUjBrWEJ4RFNOMDN6dlhCVmN4bm5LMWdFb2tGVXYwWlh3djZ5STJVVUhqN0syaTg5ckNrdG5RNTNlOTNVODc5S05YVVJ5ZUtDZWd4Nm9SZmNQWVZzX0JrRXpWZTBVN01ROTZYbGxyeHNLSUF6V0dkN2VLQkg0UU1RSm1NMGJjT2VZTE9iOHlQWHZwWkZtR3NIZ0d2OXJCaDZ4UE5PNWw3RUdWLUFoQ1FSelAwUV9ReWV6a040UWdkSGZuaVNmQk42YXM4Y3ZmVkwtcGVsaEY3UXpZTHBmR0laTUVoX2lhRQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmZpWW9JYWFZSmZKR1RJTFZUWDZJNWpfNTdJUmVNVEVfa1dJMTJ2LVJ2dUhhcTR5WGpFcFlWT1ZGWkpvaWVXUm91Wm1obEZnZ1lFbzBqS2kwZzhZSTZhS1RTajFUNkxGYmxoWklmYUNzOVJoWXhWeUNNcXdDNl9oZTctRUx2eFBJS2dKaFJzOEVwRE9wbTlwNTJ3?oc=5",
    "n": 8,
+   "text": "Launch headline, Nov 2026: \"Mokobara enters handbag category with new brand Goose Emergency\" (India Retailing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQWN4NGRoU2taMlFVRHZpOTllaGs0cWdHZHZMRE11cTNvcG8zRENubGhjN3ZXcDJvT2pGNWd2eGExVGhMSUxEbTQyVGFZS1BrUXlicjBIRlo4cjg5Wk8tWnpjRkpBLVFCNHlVYTZaY0ZzbGhYTk9RbWQ2a1VIaXlnX2pIZmxXYzZodlNNZkROeEJ6MzJmeXhkaVpvcFhFd0draHAwVTJhSXBtTWpuekpLOVdRNjR6aEdvOHMycHhUeWowdWhRdWJjRVM5UzlldUxnbnBLY2liRmZfOWhTYklTZjBEaUFUMnF2MmcwUFpuSlhFcDlYcXZ6NEtGWXZIb0FPa1ItMnJNM2xFR0ZRQ2pMNzZn0gGXAkFVX3lxTFBlWEJ3UVdiQ1F5WnFqTVBKQkV5Rk1lUldPVGt6Z1pXRnh3cmE3QUVsajN0ZEYteTlOUjBrWEJ4RFNOMDN6dlhCVmN4bm5LMWdFb2tGVXYwWlh3djZ5STJVVUhqN0syaTg5ckNrdG5RNTNlOTNVODc5S05YVVJ5ZUtDZWd4Nm9SZmNQWVZzX0JrRXpWZTBVN01ROTZYbGxyeHNLSUF6V0dkN2VLQkg0UU1RSm1NMGJjT2VZTE9iOHlQWHZwWkZtR3NIZ0d2OXJCaDZ4UE5PNWw3RUdWLUFoQ1FSelAwUV9ReWV6a040UWdkSGZuaVNmQk42YXM4Y3ZmVkwtcGVsaEY3UXpZTHBmR0laTUVoX2lhRQ?oc=5",
+   "n": 9,
    "text": "Regulation headline, Dec 2026: \"Beyond designer handbags and luxury cars: How art, architecture, fine dining and sensory experiences are redefining luxury in India\" (ET Now)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzVpLVVLTnBaZ1ZGTHI5UXU0MzhKWmJpX3FZeEtWczZONVVNc3NIejJRd1phdXE1dnF0ZDVoSjZkNFhDYldFb2dTbTkzaWtzdVFaNGhxT1pLemJjaVlfTF9FQnVhNDA1YzdUUkhOdERsa2JueUM0X3B5WHE2eG1pZjNqNDVvSGtSVVkwMnd2ZzgzQ3RwNlRqajlZRnl5LW1JQW90akNFQWpubUw0cjdSc0Jn0gGwAUFVX3lxTE1zVGpJMkFyM0lfUGhpWWFrOHVFWW9BLTNMZ1pabHdGNEt3ZEhFMV9rZldwWmhiTEZPczZfSmJEZGtYcTBlWEpHeG5UZW4zU3FrZUlCdlpRbmFRSy16QnFTWExlZXlpRG44WXFoUTNPdlp2Q0FrWE9tdzVLWUQyUnFRQTlsMlhBMWJkOG11SW5zTGJ0T1oyUmxhVnN2RlBNT2hxWXdNamJhZ0VVQW9sSFRN?oc=5",
-   "n": 9,
-   "text": "Regulation headline, Sep 2026: \"Label Alert: We're Crushing On Handmade Glass Jewellery & Artsy Handbags | Grazia India\" (Grazia India)."
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1R2X0Y4QllldjNrcXFaWjhGTW9XNF9TcDV2ek10eVFKM1NFbXJqM3BnRElZZ3hadDJVMUpIQ2Z0SmxJR0pjXzV3X3FlWUVTaHV3cHVqakRQYV9BQzlENU9LVkVva1phS3Fxc3U2U3ZnT005LW1KUk1sY0hSNTVsamVLSEs3SjF4SXdQVVRlV3MzSVNZWjZZZTJrckE3ZUFIRUpaUTdvTEFsYlVTMHBMek5BV29hb09uLW1XZg?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Nov 2026: \"Paytm gets RBI in-principle approval to issue prepaid payment instruments, including wallets - CNBC TV18\" (LinkedIn)."
   },
   {
    "link": "#entrants",
-   "n": 10,
+   "n": 11,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Handbags and wallets."
   }
  ],
- "facts_hash": "da77b36b4567",
+ "facts_hash": "36f2d4d841a9",
  "id": "handbags",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "In the last 12 months, readership of English Wikipedia articles on handbags fell by 25%, yet this category performed 3 points better than a typical product which saw a median change of -27%."
+   "text": "Research output on Indian consumers of Handbags and wallets changed +101% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research identifies perceived risk and privacy as the most frequent drivers of buying, cited in 23 papers, followed by brand image and trust in 21 papers."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (46 papers), convenience and availability (46 papers), perceived risk, privacy and security (43 papers), and brand image, trust and loyalty (36 papers)."
   },
   {
    "facts": [
-    4,
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Carpisa (2), Mokobara (1), Goose Emergency (1), Koosia (1), and Judith Leiber Couture (1)."
+  },
+  {
+   "facts": [
     5
    ],
-   "text": "Carpisa is the company named most often in business headlines with 2 mentions, while Koosia was noted for a new brand launch in May 2026."
+   "text": "Brands the news calls new in the last 12 months include Koosia (May 2026)."
   },
   {
    "facts": [
-    10
+    6,
+    7,
+    8
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and only 1 new brands named for Handbags and wallets in the last 12 months."
+   "text": "Launch headlines from Nov 2026 state that Carpisa unveils its 2nd Flagship Store at Pacific Mall, Jaipur and targets 25 outlets by 2027-end, while Mokobara enters the handbag category with new brand Goose Emergency."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Handbags and wallets."
   }
  ]
 }

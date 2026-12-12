@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:50:15+00:00",
+ "at": "2026-12-12T22:43:56+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,91 +10,125 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Ketchup and sauces are in the database; 0 were published since 2024."
+   "text": "5 research papers on Indian consumers of Ketchup and sauces are in the database; 0 were published since 2024. Research output on the topic changed -14% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); family, friends and social influence (1 papers); convenience and availability (1 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: EDT (2), KFC (2), Hyeglo Beauty (1), Popeyes (1), McDonald's India (1), So/Facet (1)."
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: EDT (2), KFC (2), Adani (1), Hyeglo Beauty (1), Popeyes (1), McDonald's India (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 5,
    "text": "Brands the news calls new in the last 12 months: The Stack (Oct 2026), Hocco (Apr 2026), The Whole Truth (Feb 2026), Dunked Range (Jan 2026), Loopie (Dec 2025), EDT (Dec 2025)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVlVBNkhvd2lhenhKR2VvdEUwemdRSlBxejk0VTluM2NNN0VJRV9ZeGFuT2ZCRlpUQXNXZ2FLVGYwN21lOWtDRmFCOE5LVVZnamE5ZEVZaG4yS0o4WGgzd0xINWFJaE1yODZmR016a1NLdmw3UjVOeERiN043Uno1QlhaZEZXMDdWbWRyNmlNdXdVZw?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "Funding headline, Nov 2026: \"Hyeglo Beauty raises ₹7 crore in seed funding led by Sauce\" (India Retailing)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVE5ORDZwV29CTmlzSHhXTUxwZjUwbmJ2V2Z5a1d2ZWYxSE1MRGFSang3bEhuSHhxS0UzdmR5cmRkYVVuV2taTEMxdF9EOVhKM3p3aXpXZkVDOUhqMDZWZi1aa0NxNUowMHFmQUxwWmNTX3M2OTViM0hEdXRTdFk2RFpnMzl3VkEtUDUzVEJlOExrc3kzcmplVG5XSjlqVGdweS1uRWNFMUhSUms5c2l2bWhIdllGNDNsRWFCSlhnQUlYMHdSdnpocEVRSHQ2WkRpckFRYtIB1AFBVV95cUxPVE5ORDZwV29CTmlzSHhXTUxwZjUwbmJ2V2Z5a1d2ZWYxSE1MRGFSang3bEhuSHhxS0UzdmR5cmRkYVVuV2taTEMxdF9EOVhKM3p3aXpXZkVDOUhqMDZWZi1aa0NxNUowMHFmQUxwWmNTX3M2OTViM0hEdXRTdFk2RFpnMzl3VkEtUDUzVEJlOExrc3kzcmplVG5XSjlqVGdweS1uRWNFMUhSUms5c2l2bWhIdllGNDNsRWFCSlhnQUlYMHdSdnpocEVRSHQ2WkRpckFRYg?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "Funding headline, Oct 2026: \"Lab-grown diamond jewellery startup So/Facet raises Rs 10 crore in Seed funding led by Sauce\" (Indian Startup News)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQXdROFBkellFQ281STdrMnJPcHcydTZNVU1SdFo1UmYwNVZXYnBDbnlYN25ORUozTjhWYVBXNVB6MmRpaDRkRVhNLUVYS3I2RVZzRFFpOEw2eUc1TnRTa1NnaEc2VE82ZlBmaG55WWV4QmhKV0lKX0xROHNfTThHc0E0aW01RklzLTYtTGZtajcyNE0yazRrdWhWOXkyazdNemNzbS0wZjE1UWVjVEpMRUdrNUhLc3ZwbTdDTEx0SHcyNUU5dlkwWU1pZXpFZFg5bnF0aA?oc=5",
-   "n": 7,
+   "n": 8,
    "text": "Funding headline, Oct 2026: \"The Stack Raises Rs 21.5 Crore in Seed Funding Led by Sauce and Others\" (Siliconindia)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb1ZjWFVOaklyQktOb0wySG02R3JtcXJsbHJZb1RqMXhOdmdIMjZpM2ZkM0dlVGI1WHZHQ2M5VktWWjRpX0ZUUWRCMzU3SXA2RTVPT25zZEk0V1FDRkE3LWRUNlJlR2RGZnk5SVVOcm42bHozaU9CQmdxYlBydTAzOFZmTUQ0RElIV2o2QTJ5WHBaeVpOeGpyamVTUmNGdFBjOHZTQ3YxLVR1XzdlRDdtZTZBZUFxSzJFZGw1a29lakJWdDVOY1FMSTgxZ2ROc3pCV0loNlN6VV9tSi1zT0w1Sw?oc=5",
-   "n": 8,
+   "n": 9,
    "text": "Funding headline, Oct 2026: \"Lorazzo Raises ₹15 Crore Led by Sauce to Disrupt India’s Kitchen and Bathroom Fittings Market\" (Indian Startup Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWFRWeWpqc29QSkYxalhNS3liSVo0RkFPd1Uwc2RfeFhwTVhVNUE3MU1BV3FXOGtiaVB4TTM4T3dscU93QWc1dkhhR2R5eVEtZllJcnNUZEhmWUV1ejdRNXNHSlhYV0hHQXFUU1JFX0Rjc3pqX245SmRmX1FVVWlzbTlRNnB0SzZHMGpyZE15VGJWbFRpWGhQYmh5WlQyc1dKMDEyc0ZvenYwaDdQVDZkck0wWnZzVkVGMzJ5VUhmSVZtN2cxY3JJN1BRdnBYbUpSLTJKcFd0dFFfT3pvQUdQS1BxYWxaYVFvdHJkQ0N4THlyLUtRTjNncDVKV3ZXSVFCekxIUXV4VlRQbmvSAZACQVVfeXFMTUpFaFpPcDBGWUM2QlhGMXFYUGc0MnNWN0pkT0VEMWEtTTRQUUJ3WVZieFNsal9rZHFITTJIR3o0YlA0SlJaSU1EVGpDOWE0X3JwOUxibzAwUkphZEhTVWhxc0hqcENDSk5ycXpmbWxlSE03Y2JTLS1iUVNBejZkTUY4TXVzZDhvX3NFMk4wZUNkVXBCR2ZQYkpZLURUQkRHdWVPejlINTN2NGVQN2RBMVVzd3dfMkNzb3ZCN2VDTkxFSzJKMmMwSm5mQmtoTHhTR0szY0NadDdjM25TRkVmU1I2dTVubHlHcnI4ZHFIQV95dWZ3b3FYUWZ0ZkJPVF9Vb01TQ0N3LTVjbkpXR0FHLUU?oc=5",
-   "n": 9,
+   "n": 10,
    "text": "Funding headline, Oct 2026: \"EDT raises USD 2.4 million in Pre-Series A round led by Sauce, expands into beauty-tech\" (ET Retail)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOc2dkY2I3RzZWQUQ1eVBtOURHTjdkbnN4b3FnWWpqbVBuWWhUMnhVZkFUNTZqMkhrZWhFQ3pxSTEzNVU2UU5ocTZRQldVSnpILWtvM0xsOGxyNWJQN2Q4OWVpcV9ZNTZ3Z1NhZzRGUmxJSVVBMFV2Z0d3bVBfdlI0bDZxa2FVcGgzXzJaOTlGUzJqR3VJT1VaUGRzNm5HSzdTVWpLTktENWFNakxZTnNnNTNnUTJsTWx6VUd5bUdDQmRvWU5rUUZrMUJRdl9sQ2dMZFc0T21RdW56VmFJZ0Jabm9QdkN1OXBjQ3I4ei13MlNSckU4YTBxLUJGbHVkSHhrYUNCdkNEM3VJTVJMLXU2am81ZHhINnV4dVNkQ1g1X3k4Wm0zbmJZMFNRd09aS3FOSkZkQmdZTFlPZlMyUEVCTGJIVWI2Sk5KZmU4TW4yeXAzd3Q5TmM5NG9pazQ4R0xPTW54N0EyYndVeXFnenRvNkJRdlFfSjTSAfwCQVVfeXFMUFdRSDhac1ktVEUyZmFkbC1HZEZSRl9fcHUxTmFRSUZIMTd2WWZGeEtVNGF4UHBXdmpfTUdNUFFUTVNNRjdSbHdKNVZPOU5lcGNFSS1OYWpYRmJpTUl0aVg3TEtQajhMNF9kc0hDV0hlVHFSNTJ1SHpmem44STUtNkRON1NlcHF4OWh6RjlfdFVyZnItS2xwc3NmZmg2RkFyZnc4VE5UMFBnanJ0Rm5uZ1ZwNHZTaXFpcVYwV0NZd3FZNTk1SmNkejJwWXdDVWtKXzNLQlFNemJpN0Z6cS1GVHlvSGZhWVBrU2xqRXF1NVRJbmNqQ0Z3bmR3cXg4QmtkOVBkQnpSSnh1bnJaYXowNkNpSGxlQ2VEaExmZEhaNmt3MzZMQ2RrOWNVTGJVRXBxdXowSFZqVjF1THVwZllYWS1QSGtBZG5WQU5wS3d1S3ZvVkxZQ1J4b0N1SXhBVGpXZjYySU1Qa3c5Tm44ZEdhZHVsOHQxYVdmWlVxalY?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"What's Adani's secret sauce? It never stops at the business it enters\" (The Economic Times)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZWnZLNzFTX3ZxekRRUzJJUHdGQzdVT25oRENzcU1vN1RXajBfNmQ3bjdkMEFZRU1sdkIzVF85ekV2eGxlcjBDNWRJdVRwWVRxcTIydVk1ZHZXeTlIOHZ4M0VEaGdReVNIa1hKeHhQb213NHlwZ29teVlTTQ?oc=5",
-   "n": 10,
+   "n": 12,
    "text": "Launch headline, Oct 2026: \"Popeyes launches limited-edition Halloween menu with black Haunted Sauce in India\" (MediaBrief)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOWZLMENxOGY2YnZDRmdXdjNyWjZucFpCcHN0RF9nTU9ZNFh3LXQzSUFUaXd5bDBxeVNDaG9IQ0FfZ0taZnd4RDE0V3ZaTnNfeUJPZWo1cEJrcnV0T0RJd2xSSGRKNW5GQ1JmelI1Zm4tSWJjRGZ6UE42dV9xaVMwSHdpVGU3SF9WZkhreG1iOEZhUW00UmNhdVVpdkJuV3gxb2FVMHBBbDBtSUpnUnIwdng0RW03aG1aaXJpTnB3aEpmbFZXZWZlM0ZOLTNiaXpSc2lsS3NhWjVzTlZPdjNaLS02LUtrS05IZFZHSENubG13N2RX0gH6AUFVX3lxTFBKNTFZckVIUDk0My1KbThTQVBzUGhmazhQdXhmZTl5Y2JrODJQdVdVS3prX3l5aEc5U0lTRDM0VHRFWkM1MDVaWC1vUlFvNWxfcFBkbldOTUdCQjN5N3VRbVVrY2VQR3V5VC0zajJnRnpzM2dvb2h0aUZDaDVUNFgtc1RnbWtBUjRBV1pfUUhZUGxIQ2prWUhZMHlqZ0FjUjVxcV8tS3Y3RGpvaXlUZ3AxdmZTV200T0k2YUF6aFFyR3NvWjNxdUhkVi1xejQyTlhpT0FIVUE3Tzc5WW5xT3czNzRRRTJpa1RIaDZtUHVFUjM4MVYyMjhYbkE?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Oct 2026: \"Sauce's Manu Chandra on consumer exits; Physical AI's regulation push\" (The Economic Times)."
+  },
+  {
    "link": "#entrants",
-   "n": 11,
+   "n": 14,
    "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 8 new brands named for Ketchup and sauces."
   }
  ],
- "facts_hash": "b8ca048c2b4f",
+ "facts_hash": "b1b657e12cba",
  "id": "sauces",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    11
+    1
    ],
-   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 8 new brands named for Ketchup and sauces."
+   "text": "In the last 12 months, readers of the English Wikipedia article 'Sauce' numbered 61,667, a -36% drop compared to the previous year."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on Indian consumers of Ketchup and sauces changed -14% in the last 3 years vs the 3 before, with 0 papers published since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include EDT (2), KFC (2), Hyeglo Beauty (1), Popeyes (1), McDonald's India (1), and So/Facet (1)."
+   "text": "Factors research findings name most often as drivers of buying include health and safety (1 papers), family, friends and social influence (1 papers), and convenience and availability (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Brands the news calls new in the last 12 months are The Stack (Oct 2026), Hocco (Apr 2026), The Whole Truth (Feb 2026), Dunked Range (Jan 2026), Loopie (Dec 2025), and EDT (Dec 2025)."
+   "text": "Companies named most often in business headlines in the last 12 months are EDT (2), KFC (2), Adani (1), Hyeglo Beauty (1), Popeyes (1), and McDonald's India (1)."
   },
   {
    "facts": [
-    5,
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months include The Stack (Oct 2026), Hocco (Apr 2026), The Whole Truth (Feb 2026), Dunked Range (Jan 2026), Loopie (Dec 2025), and EDT (Dec 2025)."
+  },
+  {
+   "facts": [
     6,
     7,
     8,
-    9
+    9,
+    10
    ],
-   "text": "Funding headlines from Oct 2026 to Nov 2026 show Hyeglo Beauty raising ₹7 crore, So/Facet raising Rs 10 crore, The Stack raising Rs 21.5 Crore, Lorazzo raising ₹15 Crore, and EDT raising USD 2.4 million, all led by Sauce."
+   "text": "Funding headlines from Oct 2026 to Nov 2026 mention Hyeglo Beauty raising ₹7 crore, So/Facet raising Rs 10 crore, The Stack raising Rs 21.5 Crore, Lorazzo raising ₹15 Crore, and EDT raising USD 2.4 million, all led by Sauce."
   },
   {
    "facts": [
-    10
+    11,
+    12
    ],
-   "text": "Popeyes launches limited-edition Halloween menu with black Haunted Sauce in India in Oct 2026."
+   "text": "A launch headline from Dec 2026 notes Adani's secret sauce, while Oct 2026 saw Popeyes launch a limited-edition Halloween menu with black Haunted Sauce in India."
+  },
+  {
+   "facts": [
+    14
+   ],
+   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 8 new brands named for Ketchup and sauces."
   }
  ]
 }

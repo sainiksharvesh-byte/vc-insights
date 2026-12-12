@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T15:22:30+00:00",
- "dropped": 0,
+ "at": "2026-12-12T21:51:05+00:00",
+ "dropped": 4,
  "facts": [
   {
    "link": "#trends",
@@ -10,46 +10,86 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "22 research papers on Indian consumers of D2C brands (direct-to-consumer) are in the database; 19 were published since 2024."
+   "text": "25 research papers on Indian consumers of D2C brands (direct-to-consumer) are in the database; 22 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (9 papers); sustainability and ethics (8 papers); quality and performance (6 papers); social media and influencers (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (10 papers); sustainability and ethics (8 papers); quality and performance (6 papers); social media and influencers (5 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Ochre Spirits (2), Emami (2), GoKwik (2), Dreame (2), DailyObjects (1), Xponentia (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for D2C brands (direct-to-consumer)."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Anmasa (Jul 2026), Wakefit (May 2026), GoKwik (Apr 2026), Krvvy (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3VnUVN0M0RNaGU3RVFZUWRoUWpKV0V6VW5IOHJtaWxUOHVYV3MwUkRuT3hHbk1taER0TFFQUld4S2pZMUdabHhuVG5JYzEwR0hOaUtCOVkwLXJuSjlqMXQ5OThBSTgzVzZYUldQelh4TmdSaDBGdC1SUDhBbnZfSjZRbmZRajA4aDdTQ0NZcHg0Ti1jaHg1Z2R1VXlXaHJJRllGMG530gGmAUFVX3lxTFBXdWdRU3QzRE1oZTdFUVlRZGhRakpXRXpVbkg4cm1pbFQ4dVhXczBSRG5PeEduTW1oRHRMUVBSV3hLalkxR1pseG5UbkljMTBHSE5pS0I5WTAtcm5KOWoxdDk5OEFJODNXNlhSV1B6WHhOZ1JoMEZ0LVJQOEFudl9KNlFuZlFqMDhoN1NDQ1lweDROLWNoeDVnZHVVeVdocklGWUYwbnc?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"Festive boost: D2C startups bag every third funding deal in October\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT1FZc1dtVnRqSU1KSVYta2hVSnZVdkM1bTFTUGNWZmpnSl92eUFCbHVJRGNZRmlKQXVBYmhOZE41MmlZc19mNHNJTFZMSktydHdodWJiOVptNW9taGY5SEJWdEN0N2VZc1lEWlh2WGdibGptRnRpeHBuR1JrajNSVk5xdkJvYUlhdHcyQUFMMUh1Y2EwSk5Hb2pYWXdwU2JjX3ZvU2RZeFZBZW1jRjJ0b2ZVS044NXFnbzhXRnRFZ2tiM2dFSnBsdTJnNWRHMHR3Vmw4d0Q2VGZ5akczcnlULWU4YkpLcVo2Qms5dlMtOE1BYXpvQ2tvTdIB_gFBVV95cUxPcWFsWW9JeGpDSHZfNS1tUXgyY1pmaGVGelZ1T0FpbEZnVlZLNldzRmpTS2o3amIzYVNOOURNSk1xQi1MdTlDUFJGTGRqaDRVQ0ZKOXZLUHVFTzlpQVVIU2x1VXA1Um9lMm42MTg3VE5oc09vaFRibHNHTmY1Sm03bWRYaWhWeEhvTmw0RUVGRG5WU0JWS1FqVkgyTng1UEVheTlzUjJIYzFzU1JMMXQ2amxNQk5Zbl9DdEsxWmtMa0VHY1drcDhuUlhuWW9OSGhlMGF3MU1neGxSclVoeUR0UC1SMFhlRWNLaWYwVXNRb3JFbVpXcHZleUVOMlc2UQ?oc=5",
+   "n": 7,
+   "text": "M&A headline, Oct 2026: \"D2C brands target 30 pc festive growth as acquisition costs rise 20 pc, baskets shrink\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZWdtbVR5cFN3bUFtMEhIcHA0XzdVRVVSTk1Ob21xV1BIbEllUGlIbmVQYjl2YVNwTXk1MG1ST21tOWViVnp4ZTdEMzNPa0JXWFptcW1zaGJQU0dhcl8zRjJMMEEyQ19SMVlwQU9WOEtRNHNXQ01sdE5SRDdFUjF3VmRmU3JPbktWX3ZzeE5BcHBiRnFTVDBYZ2U3c1hvUFp5ODNLOG83NUdHeDAxLTNoNm1XWDE1RE45VmNhbU9KN2QxUW5IMlZkMWtleGZuWUVUVUJxOFJPbzRJclBDQUlaTjVKZEhaN1ZOc2VFMkMzeVJmNWvSAfoBQVVfeXFMTm82UTNiV0Z2cFo4dmU0dEdpdWI1NGVYSmRpQWZPeEZhSDU0SkZkZzNfeTBTYUQ0OHBITXVJaTh4V1lwc2xZZW5oWXBBTHJlRmhvd1UyaUFiRTBHbHRfdlZUbzJuNEU1N1J6WVdZNnNnejJMQ0VLT0tJR2F6TFRXbEZvRlFxUm43ZHNBLVE2UlBXNkU3eE9XV3hheGxvWHctVmpuQ2lScnRaMk5nbVlySUxIMVN6ZkROUlVBb3NKbUJmRXVkTEtBSi03a2psQWxfbU9RQmxWMmF5ZURJdWdBTzJ2akEwLUlULWxTVUEyR3gtQmFlX0tmQ2xTZw?oc=5",
+   "n": 8,
+   "text": "M&A headline, Oct 2026: \"India’s regional D2C food brands turn to physical tastings as online customer acquisition costs rise\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaC1yMlhBUGlQX0c0OFlKNHFPQ21RNU9SVUdBeFIwdm9PVzU3eGRmbTJOdzVQRlFDQkU1VG5JVU12SnAwMHhNcjJvV3pWZmFGS0lraUxFNnJPcXBoeDFMUmRfejFJTE1VSk8xcUxfaXNpaU1ES2g2WHB1SmRtd3lHZGFTOENualJxZDZHZFFzalJKNGF6aDdhTFNsZ25kNnNVSEVqOEtsZGJXMkcwOTk4eFhUX1d6WHB6SEtGMGtZVk9iQkIzQ19hWDdLOFl1XzJ4U2V6ZHlPcmPSAd4BQVVfeXFMTjJaQ0tHcVMxdm5QSjkwNDd4ME45d2FKeXVTSXBlWGdoZ2dWMTJTY0pQQnhhSnNPWWxacklSekJLSzBoa0JTQzQwZ05yM1FPVWE3R2xXWXlSNlpLSXY4bXhockdoZzd5X2FtR01sSXFIeU8xM3E0UVpsa2E0Q19tMmtrcm1pVURONmVocWhoRWN1bXdEOVNOMm1wTVNDOHA4UmVpUE5ZQUxUSWJ5UUJhd200WWdMWXl2N050Vkk0UTNzeGpmcnozVERGcnJwYW1yVHlnUEJzekJCZWdYc01R?oc=5",
+   "n": 9,
+   "text": "Funding headline, Oct 2026: \"D2C startup DailyObjects raises Rs 332 crore from Xponentia, Anicut and Axiom\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWW1aYWstaUZvSWtTSmdabjNSbUR5WW1EeEZQMks2QzBlOFNyblJYem9HN0Z6bE04NzFxU0xaRHF5ZThYNkQzTnlMbGkyWE9zaUV4bmFxVG5pbF9NdVBQWWJNTzFPOGV3MjZaOEI2OFhFVUpzNGZZVWUwMDVOdzZpX1cwY0lsaTdGVlRSTWs4NEFsRUl5NGNqTWRBN2RhT3JzQTVtZy1SQzdOQmdybTZUNXB2SUFRTUptTlhiZUdhZEM4ZDAzUEFibGR4a3pyUmxfdjFrYWljZDNDbTkzcGZCbVB4WG3SAeoBQVVfeXFMUDVJRTRwZE5zU2NuNXlEdUtmVzZZRV9ObTc4WS1GSlV5YVZVOWJDbzBrM2EzUFhzSjBwQjFBaFZEVzVwVlUzVEdjRUNhODh3b2dncGpKbDU5dkVueUJxTmJBVXdOcmlFWDdJNldTelY0TjJtZXJNcE54dm9MRjBlam9SQ2oxVXNQVW93WjVGNEswdDhidVduNlNJTkE2R0lfWENxMjVRN1dwVm84ZF9Ycjc4cFVkUXFQMXVkRzA2d3B3cE41VzNscVRJN2s4STlEaG83cEVFSU5iWWYycjY2RmxpOEhkM1RSVENB?oc=5",
+   "n": 10,
+   "text": "Funding headline, Aug 2026: \"India’s D2C startups raise $6 billion as IPOs, acquisitions widen exit options: Tracxn\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFZzRmExUHZSQ3A2Y2QxNlY3cW82YXBZR0h4ZlhIM0tQd2RnZVRNQ3F3emlOSnVqZzNYdzZPanpqZUdfdVk0V1ZIS3hMMXUyWUR1S3hLWTFHR2l3Q2pERVByQkFEUW5IbU1Xejg2eWR0b25ZN2JtTzZIenROODRLSncxLXo?oc=5",
+   "n": 11,
+   "text": "Launch headline, Oct 2026: \"Carpediem Healthcare enters India with D2C supplements\" (MediaBrief)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95OVZUNHRDZTNlOUJqYzdhSTllbDlhTFNNRW96ZmJPLWhqRERoRGZoVFlsSndqeTBqa2I2WU9ITmRfeUtvQkZySGpfR29yMlZGZkV0OWxNd05aT0hBbEctRUxR?oc=5",
+   "n": 12,
+   "text": "Launch headline, Sep 2026: \"Svérve Beauty Enters India’s D2C Beauty Market With Skinthesis SPF 50 PA++++\" (IFAB MEDIA)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWNhYnlWVTkzS09GeE1fS2ltY0VVVnk3Z3BBS0lKRDBOdUFvUnpJRVh4c21uU0t5ZmljX21Hci1BVzJUTXhFV2dkVDY1dndSejI0allleEpaQmFIR25Mdlk2MjROR0JRUXdNaHNaSjI5ZFJZNW1KQU9qS0t0bXFYVmdhY0lIWWJqdGlCOVZ4a0FVSGNBc1gxbFpJem1xZXBiLUZIQ0ZMbE5JbWRxcWRiLXBEMG83SXU3RlVhajF1S1c0WTZZWm1hNTVSNDhDVk5iV0dBbHVtd9IB1wFBVV95cUxNcWNhYnlWVTkzS09GeE1fS2ltY0VVVnk3Z3BBS0lKRDBOdUFvUnpJRVh4c21uU0t5ZmljX21Hci1BVzJUTXhFV2dkVDY1dndSejI0allleEpaQmFIR25Mdlk2MjROR0JRUXdNaHNaSjI5ZFJZNW1KQU9qS0t0bXFYVmdhY0lIWWJqdGlCOVZ4a0FVSGNBc1gxbFpJem1xZXBiLUZIQ0ZMbE5JbWRxcWRiLXBEMG83SXU3RlVhajF1S1c0WTZZWm1hNTVSNDhDVk5iV0dBbHVtdw?oc=5",
+   "n": 13,
+   "text": "Launch headline, Sep 2026: \"Seventh Triangle and Shopify India launch invite-only D2C discussion series\" (BMI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcFExNGc4UklKMWprMkZTSjJEdGNRMS1NeDZqaUlNVFZralllWWt1ZktYYjA2ZGZXajVRRzNvbmYyYnJGTzdSOEo2RDVhLXlJQV9zbEswbG1FdXRSOUxvVzRaVGNkc1hINTAydTRtNU5TTVBlVW5LSHM2MFgxVFdsbV8zbWpNTm5XU0dVaGxsTldUNDEwcno1WUpqSUFBRnpHUzBaSEdibWh2VzZZNDB6RGh1ZGhqcjBTT1d2SHBBU1Q0UWVIZk1n?oc=5",
+   "n": 14,
+   "text": "Launch headline, Sep 2026: \"Ochre Spirits forays into D2C business with cocktail mixers, taps India’s high-growth USD 621M market\" (Asia Food Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVDN5d2NoUTNmODY4cHlWOXUxeGJBRFNFNG94TU84VVFSbzhkeFNLd0NydnNVd1BHY21qWEpqQ1Ftc2w4SDRXNGN6NUZrRjRvT2NiZWIyQTZNeW9nSkNkNDgyeG9hcVJjdmdPbURIdkFTdVA5OEhVTUhwbVdQb1VScF84VUdNM2VPS1UxSFVwdzlBZw?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Sep 2026: \"India’s Clean Label D2C Brands Vs FSSAI: Behind The Crackdown\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaXFSVExlQ1o4bU5yMHVwYW9nZ0xoZ05JN3ZKNFloMkpHWWZXalcyTWhmUW9Yb1g1VzFFdW95TU1yUXNLd05JSXFFMmh1WmZPejhPRjlQZWl4ckJaUG9oajE1azk2ZlJyWEJnTFBSS29qQm1HaVN4Q052V21NVHRVRUtuR1VtQUt0MUhVb05CejZPSUxyNzdsTHlDM3NIMHNlQ0ZZay12cWhJZG5HMFFaNDlzZERqWHV6cmMzYmg4VkNzclJndm04UlFBc0xSeUtLQzNNd1VxY05LcS1HN3lfWFk2MXJ2TUQwRXdFMjUwV2FDcS1NcXfSAfsBQVVfeXFMTUs3d1pHVHhsNFAyRjI4andjUUJQZklxU1Y4V3JMNkpyV0RtMjZLLXBfeWg5Yy1odTJYUVNUbG41blBmdG1ydkhLSURCR2EtRlliVHJPQ0RZWnZmMHpDZ2VlbGZsbXBDb2FCM3VRSkxnQm00dF9iZy1JektnN3JoM0cxd1FzVUhBb2g2S1lKOFV5Z1g0V3k4ZllseFJya0JkTkc5RVhjZW1xdWVXT1ZjMmt6ZzJPbjkzbkN4NlJvQ0Q0dEFwTEcwQmpTS2twd2hjX0Rua183dHhKXzk4ekxUa09yc0FyVDNEYW1DN3dySnpleHVJQ1BYRU9jRnM?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Sep 2026: \"Gaming and D2C face Gen Alpha reset | Amazon scales creator commerce | HFSS rules could reshape branding\" (Storyboard18)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 17 funding, M&A or IPO headlines and 4 new brands named for D2C brands (direct-to-consumer)."
   }
  ],
- "facts_hash": "bbf4b885dd45",
+ "facts_hash": "fb8ba88faa91",
  "id": "d2c_brands",
  "model": "qwen3.5:9b",
- "sentences": [
-  {
-   "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Direct-to-consumer' fell to 39,169 in the last 12 months, which is -37% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so D2C brands (direct-to-consumer) did 10 points worse than a typical product."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (9 papers), sustainability and ethics (8 papers), quality and performance (6 papers), and social media and influencers (5 papers)."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for D2C brands (direct-to-consumer)."
-  }
- ]
+ "sentences": []
 }

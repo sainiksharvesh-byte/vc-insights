@@ -1,44 +1,124 @@
 {
- "at": "2026-12-05T15:42:21+00:00",
+ "at": "2026-12-12T22:56:49+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "52 research papers on Indian consumers of Wealth management and advisory are in the database; 45 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Wealth management': 45,791 in the last 12 months, -42% vs the 12 months before; the median product changed -27%, so Wealth management and advisory did 15 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "64 research papers on Indian consumers of Wealth management and advisory are in the database; 51 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (17 papers); perceived risk, privacy and security (16 papers); income, age and demographics (11 papers); usefulness and ease (technology) (10 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (19 papers); perceived risk, privacy and security (17 papers); income, age and demographics (14 papers); quality and performance (13 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Nexedge (3), PowerUp Money (2), Norwest (2), Veriqus (2), Kotak Mahindra Bank (2), WealthNest.AI (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Wealth management and advisory."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Veriqus (Jul 2026), Neo Group (Jul 2026), INDmoney (Jul 2026), ZFunds (May 2026), Novelty Wealth (Mar 2026), AssetPlus (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUTk1WkRBVktBbEg2OXZocHh0YjhnRmdPeXRYazFzTU53TEpla1M2OVZjNEhEcnEzU253a2czVjFKaS1kY0g2RnpYMDExWGdLQU9EUjNrU1lCYzJlWTRBRzJ3cGZ1ODZHSkJKbkNYWDEybi1PR2NEeTZzbmZYMU0ySUczQk5JQU9zZkMwcXJHdVd2elRKMDFweWVXYzJZdXM4SGFBNkZ4ZE5JNVdCeUFmUER1RHRxUGZIaXVGZmpMblpCWkJ6Q1dHOGVMWjZwT2ZyUEVNbnBkZHRxS1NDbTlHNE9GcUV2QjJRc19LVNIB7AFBVV95cUxOUTk1WkRBVktBbEg2OXZocHh0YjhnRmdPeXRYazFzTU53TEpla1M2OVZjNEhEcnEzU253a2czVjFKaS1kY0g2RnpYMDExWGdLQU9EUjNrU1lCYzJlWTRBRzJ3cGZ1ODZHSkJKbkNYWDEybi1PR2NEeTZzbmZYMU0ySUczQk5JQU9zZkMwcXJHdVd2elRKMDFweWVXYzJZdXM4SGFBNkZ4ZE5JNVdCeUFmUER1RHRxUGZIaXVGZmpMblpCWkJ6Q1dHOGVMWjZwT2ZyUEVNbnBkZHRxS1NDbTlHNE9GcUV2QjJRc19LVA?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"WealthNest.AI Raises USD 500,000 to Build Personalised Family Wealth Management Platform for Indian Households\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2Rha0dSYVFrZTJkc1ZNejdiU0VsZkJjb3BaRDdINnhReWpaZHpIT0NoZ1B4QXp1SEY2cEJjVGVjUm10UnRleEJpQ0NNcFpQalM3QnY3V21LZ0l5Y1hPTzVBcUlTZG5kUXpEeWZybDFTZjdZQzRFcUJ2Yjh6UjR4VlM4OFFNNE4zSVlYWXBjNFR3SHZ4WmV6XzAzNmVZeDTSAZ8BQVVfeXFMUGtkYWtHUmFRa2UyZHNWTXo3YlNFbGZCY29wWkQ3SDZ4UXlqWmR6SE9DaGdQeEF6dUhGNnBCY1RlY1JtdFJ0ZXhCaUNDTXBaUGpTN0J2N1dtS2dJeWNYT081QXFJU2RuZFF6RHlmcmwxU2Y3WUM0RXFCdmI4elI0eFZTODhRTTROM0lZWFlwYzRUd0h2eFplel8wMzZlWXg0?oc=5",
+   "n": 7,
+   "text": "Funding headline, Nov 2026: \"Wealthtech startup finny.club raises Rs 5.3 Cr in angel round\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjBfTV9DTXZaWHhndkNiUmRqOHlYZm1BeFNoVjJ0M0dOMFFRUGFpTFJ3NzRxQUFSN3EtNU9xNjVHUDVES3NvVWJkVEF2ZHZabm5VempvS3VPeWtQWVdQT1g0YWRxbzNQcUhEZUlZbkFYWHFlZ2t6RmtZSk9FTnhtS2VZQVd4bzBrc3JUSVpEN2FSdXNsa29lUXlFd19HTmsxT2JZaldMU2JjajRpamUwaThRVExOVzZ0?oc=5",
+   "n": 8,
+   "text": "Funding headline, Nov 2026: \"PowerUp Money Raises USD 10 Mn to Scale AI-Led Wealth Management\" (Entrepreneur India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSW8wWnNzMjhfcUQzYWhJczktT19KdUU2MnVzM2Y3ZmhDWXFrWndFNnpzcEpfbjUtbDdWMF9pcVBUME1Mc3o1VzhyMTJheWk4UExsMFhzNUhzNFh3QjNTOHoyRU9aYWZheDBGQ24zYkdUQ3dWeTFBVm9FSlpTdl9zYUVocw?oc=5",
+   "n": 9,
+   "text": "Funding headline, Nov 2026: \"India: Wealthtech platform PowerUp Money raises $10m led by Flourish Ventures\" (DealStreetAsia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXMxcDRGVTZYRXBUX0RuOEhDU0dVMEdhaGR3dHY0STd3T0prWTJ4Q25BdGc3bHB1UlBpckd6QU4wUnJQUF93V3ZPendKeGt0akhGc2g3NFpiUk0yemM4M09seHBDWEhiTDZuZGtOSjFrQ3N4NzF1eTNqb0M2MlAxTmpTdlN0ZmIzS1JMOV83MTFmNjFzSUFaOWNQczNvR3FTdXNublI3VEdWYVhxTnp4ZzFYSEdndw?oc=5",
+   "n": 10,
+   "text": "IPO headline, Oct 2026: \"IPO Note: Jio Platforms Limited by Motilal Oswal Wealth Management\" (Investment Guru India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN0xyamU4SlJ2YWVQTjUxa1BlWjBvMlJPMlMxS08yWGJIc2tWaHd2cUE4U0M4MEZpWTRtNC02eHFqV1FzX3FRSFRPREF0M1I3S3pzYWMxT25pN1loS3ZZbnhvRjdsSllzMnZvZl9VUGFaU3Q0T0lVTXpTTi13RFVnU0QxSFF0eDE5cWR0RUlKOGo0OVNPNE83bjlJSGRXa1M4aHk5YnBnNFR3ZGJxc0VjYTRGY3pMUVZ0amFzQWVKVGNOTW5LU0NWOG1uS3Z0a05Pcjc3NUdUTGpuTndvdkE?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"Share India Securities Launches New Wealth Management Subsidiary with Rs 120 Crore Investment Plan\" (Kalkine Media)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbVBtR2IwWVVjN2loV2c1SU5oOVFBRjM4cVhRVFIxal9xQ3ZkS0M2NUhJSHdUcFZXaDhCU2JMNTlEUHQ4bXo3SEZQVUVJN0NYRVNMRF9DVGI0azUtVXBMSDdBdko2OGFnUnNJTU9tVWJ5TTdjZXB6WXVPbFFFU1NjRFVVQ3VfSmdmVHdnWWlERy05dmpieEM4S1JGMlppQXNDYjZXdXRTYWk3T2JCUUc3N2JjS2ZrOHR1bXdhazY3RTEyNE1VaW1rNU0wc2dXbVRuNnfSAdcBQVVfeXFMUF9rNi1xT182NVhwRmxkMXRCaGlKQ2lkUjRuNGJkaVliTmpINDZRWkM1T2twNVlyQXhocHExT1lCYlVXc0pvTWFOOWJ0aXV2V3Y4SFlPX3NsRE14NGRSdnRWRmZWTEl4MGFRVm45ZmowcWZMeWpUQ1ZLQkdCS2M5Tk1Vc0w1Qm9KU3R2bkk1NmU5TkpxWXFLZHdXMDVsQTZpS0g0YW9iYUhjdjY5cWlmanJpUXczamRwYUE4dzNrZ1JfZWZjTVdLblhXY3lhbmc2MWdGVTlGMTA?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Centricity WealthTech launches private clients business for NRIs\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQU9Lbk1VVlRkeTl2NlBaQ29mZDdWcWNtQmFneERhTGtaSHBNZ0JNcnBoV1ducktYeDhHcDR3bDBJcXN6NUcycTJObm5hZTVOQjJKbF9jR25CYm5VdVhWY1hvRnJQa1pwTjktNFE5N2VGdUdWUWdqY1Zfc0ZMY3NIbl91UWs5bVFyaGEzTlNMcGlJb3NIUERVdWVaMlVIdUszNzRKREUtMGV4d0NUZW1BV0M0bm4tb0NFZFhqQVlVRUpSTHZRUms0bzdxQzAxSVhxWHVrMnJIdWZ4Mnc?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"IIM Udaipur Launches India's First One-Year Full-Time MBA in Investment and Wealth Management\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQVpWampLSXlySWNlZnoySGEyMVFILVVsM01VWjl5S3NkVmlWYTVSbnNUa25sNVNTLThpV285Uk4xbVFrUHhqcy1TT3JtT3pmNHpPYjdCQWdsSGxROHZNV19lTjV5ZDFkaDBQU016QVFVTVFxa3BsZ2pOMWs2eTQ2clJ5ZXRtbHUzS3AzUUpFeVhPUXNScjFZRU9OenZGSWNsbzk2MWR5WHFRX3ptZTZUTllKZnpXWmFFVjloY1AxWW50dVJIZUdXVV9qNFNrWUxibW5ER0FqX1BjRnRKWEVWa0tn?oc=5",
+   "n": 14,
+   "text": "Launch headline, Oct 2026: \"Nuvama Wealth Management NUVAMA: SEBI Approves SIF Launch\" (Kalkine India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQekdyRFpqZG9LazhIQVo5MTY2d2FYWHpZWjhyWXlTSWdfZGFreEhlNUpBQ2ZZdnpnOWhfQ2stM0hzTEFTSW9Dc3E5TG52Vm1hUy0yU3BRYXc1VkZoZGlFMlZUTWRfUGQxVkhsLUNhUl8zNWw5RXMwSDNRckpFVlRMdU94Qkgtd3U5ekxvaUc5LWNidGFjakEwY0FIdEd3LW5BREZ1SExWa18ybWNOc1JNOWxIVWxITDY5YUlTMjRwczhzUGp5blNwNWJhVTJmdC1CSll5U2t3YnItV3ZMUTNUNUpCaXNsZFdEamRJR1RmMNIB9AFBVV95cUxQbElic2I2QTdldW9icTJRY2YwX19BVUN0YlBKVDNJZDMzRlZ0ekNEdEhHX3piTm9WMktfd0FlYzl1S0RycnBRaFROQkZhbVJXenZMbmx4dEJTY1JNUVB2bnN4VXkyaUgweUhKblFJcFZHNEp6OC1INEZPRHR3NjJQLVk5aHBoTlBGa1VGeGIzMmVVam0zR3Bsc1VIODFsVzIwV2VTUEFaOUdBX1NuSFl2cTU3ODJOY0VEbkJFUGxIc19PbFRPS0kzT0pMaEFiVFRyc2RzYk5RLUVQMjhWUU5xa2xMRGw5LURqMnFNR0tiZEdGMFc5?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Feb 2026: \"India's economic surge to fuel demand for professional wealth management: SEBI Chairman\" (ET Government)."
+  },
+  {
+   "link": "#entrants",
+   "n": 16,
+   "text": "In the last 12 months the database holds 24 funding, M&A or IPO headlines and 14 new brands named for Wealth management and advisory."
   }
  ],
- "facts_hash": "a1672e08e465",
+ "facts_hash": "7d8cd5fc2f64",
  "id": "wealth_management",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    16
    ],
-   "text": "The database contains 52 research papers on Indian consumers of Wealth management and advisory, with 45 published since 2024."
+   "text": "In the last 12 months, the database holds 24 funding, M&A or IPO headlines and 14 new brands named for Wealth management and advisory."
   },
   {
    "facts": [
-    2
+    6,
+    7,
+    8,
+    9
    ],
-   "text": "Research findings name brand image, trust and loyalty as drivers in 17 papers, perceived risk, privacy and security in 16 papers, income, age and demographics in 11 papers, and usefulness and ease of technology in 10 papers."
+   "text": "Funding activity includes WealthNest.AI raising USD 500,000 to Build Personalised Family Wealth Management Platform for Indian Households in Dec 2026, finny.club raising Rs 5.3 Cr in angel round in Nov 2026, and PowerUp Money raising USD 10 Mn led by Flourish Ventures in Nov 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brand launches recorded include Veriqus in Jul 2026, Neo Group in Jul 2026, INDmoney in Jul 2026, ZFunds in May 2026, Novelty Wealth in Mar 2026, and AssetPlus in Jan 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Wealth management and advisory."
+   "text": "Research findings name brand image, trust and loyalty (19 papers), perceived risk, privacy and security (17 papers), income, age and demographics (14 papers), and quality and performance (13 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership for the English Wikipedia article 'Wealth management' was 45,791 in the last 12 months, -42% vs the 12 months before, while the median product changed -27%, so Wealth management and advisory did 15 points worse than a typical product."
   }
  ]
 }

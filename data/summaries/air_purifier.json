@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T15:12:38+00:00",
- "dropped": 0,
+ "at": "2026-12-12T21:35:41+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -20,62 +20,77 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Wozoyo (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: DREO (5), Xiaomi (3), Mijia (2), Wozoyo (2), Boon (1), DNS Technologies (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: STACK HEPA-14 (Dec 2026), Mijia (Aug 2026), AIRCUE (Jun 2026), Alan Scott Vajarashakti (Jun 2026), Wozoyo (Jun 2026), Rhoyu (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUJvT3ktc2tiWTFDaHYyMnlnRGRZVHUtX2RHWFpiNjY3TlVQbUpZbEd0MGJTdWw0cWt2NXVzY3l2QzJUU0NmUlVUS1FkcEY5VkhiTzFGVTJBTWZYNDZKRVNaNEJuRTc3S0JKeW5QVUluU3hYWEh6VUlubF91WUlVa1VCTjZEcVJDNTBzdEFRWGdjQl9qLXJ0U2ZmVnRid1RUMC11SjZqam9XeVNCOEFBQzlyaEdpZ3dUOGJyTGZTY2hGQdIByAFBVV95cUxQcnVTTHBGUjl2cFd5azlQY1hrUTZEUkpGd0NsUWR4Z1J6d0YwcDhYcUNTVEQzMDlKU0djXzhkWmJuYUdNWDV3RkFaMXZ3N21kRWRRZW40a1Boa1Bma2dWMkxpQ1BaVEI4RmxGaXlSY2M2SFlOVUJORm1HNDROcWIxS2lPSldmYnJsMkIxTVNsZW5fWWgyVlJQWXAyVHdtZGpDUHZWMnByOGxZYXo4RUx4X3U4TFhqWWh6ZnJDUjhrWldMZ25YemJVcQ?oc=5",
+   "n": 6,
+   "text": "M&A headline, Nov 2026: \"Top 6 air purifiers to buy under Rs 30,000 to beat winter pollution\" (The Financial Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa0YxUzJmelItTmZrZXdNc0tXM2tiNmQxMk9CeUV2TC1nVUYxMzh0LUhrem1SWmd0bmNWYzhjazFJcnlsRnJDV29MYU9ibzl1ajNZdHAxdDZNYWswOFhpTDR1S2YtV1JTR3ZJa0FlQ3VEQWRLZnZfOWxjcUl2MTU5TzNqQ3ZYZGg0WUpYMWVFdFpFS0lOZjBoazVBUjRKZlVXLWZqSU1rcXNhQkJIMlY4MGlxQjdMVzB2TGVxelhTSFBsUnlWN0dSU0VDWURNLUZqdmxCSDBUN05BZndHdVHSAeMBQVVfeXFMUDRwQ0hJdFlCajZuZmNpaTJINUF3dlNzcjJJNmVPVlVzMHhacnFGLUl3OWdQX0Q5V1BVaWw2NzZtcFNOeXRHbGhDSkRBbFJYLU5pRkRuSkwxaVBiNE9iRVZ4Njk2VC10OXRPcktBWDBMTDRuOXdFNndPR2dpTmN4RTVsZl9zOEp3eVhURGx4QlAtZEsweWQ4XzE0RVJIM2Y5NjlyMFE1SWl4TFdZWlljZzhZQ0VzTDJwNUFtRUxWTTlQVG02Ny1ib3NUNEgzTGxMZzNCU1U5UkFEZ0Y3MHowcm9sZjQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Wellness Tech Brand, Boon Partners With Abhay Deol to Launch Smart Water and Air Purifiers for Indian Homes\" (TheWire.in)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLVozQlNydUhnbktzWVRLQTlZMURRMUVRVDRmaTR5WnVmQ2Z2MkJvWE1oOWtzdGljeVQ0ZXFNN29rbWRqb2YxTkJVMk8yRGl5M0RWUkZIWWFyQ0pBUDBxUVBqdlJNd25GaDd6X1FyZ3EtdUNGdEJnOUx3N25aaWhjdjZmd0tzWEE2QnowbWJuUHl3MUFzdXh5UFV4eTFDTS1EU0g2YTFPUGpxc212Q3QyX0ktcncxaUJEM2hkSS14OVdIcVliS0E?oc=5",
-   "n": 5,
+   "n": 8,
    "text": "Launch headline, Dec 2026: \"DREO Partners with DNS Technologies to Launch Smart Air Purifiers in India\" (Indian Retailer)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNUJBTHJsSllNRDdKVVJ6UlVFSlVidW1ocEplWUkxZC1oUGE0cFYwM3A0WDNpOFdILS1McVJkLTBLWFBkaXRITTlZaDRkeVpGRFVSeGZSMElFRGtQR1c3UnRDdU4yZGNNaTlMTEplWm90NXFjSW9lWks4UFJvTElvUXFJbFg4NjRiRzFXY0lCR25rU0ZrazhjWm1HT01lZ284UzVaWHFVNG5XOTNtdmVXOE54REJfY0VqUEhBdlpkdHZkXzdKVjNVckNKMjBnMThRZE9hWnJ3RndVR245dk45Y0ZJd0RFLWVJLXdzSmFKZE5VVWh6cGtWa3VmNXBxNHfSAYQCQVVfeXFMUGRiWHNkdElLLTJhQld0Wm1zTzRIUzNfN01oSklfbEljOUhwZGV2MHFRYnFOR0hTQ2ZYWk1QR1VpaC04OXRuVm5iaXRhMExfVWt4MG12SXJMNENnS0VPZ1JsR3Z3MUdVYldhRi1tLXY3ZzBfcnZNZ0hKNXR2b3JNbVhZakFJSXI3SmtrU0pOSk9fZXd4MnJ0T1lqaEhieEZEVjVlcDhkS0Vaeng5UlRONWtjRk9zZHNIV1VROXdNdmxCbDFBUmJHSFVKQ3BnUWI5cEpVdXZpYndybjJJd1RxSW1pUHljb2JmU1ViYlhxbGVlcmkxZUZjdVBCYnkyOGdHeHBFVzk?oc=5",
-   "n": 6,
+   "n": 9,
    "text": "Launch headline, Dec 2026: \"Top announcements of the day: DREO enters India with smart air purifiers, SMART Technologies unveils\" (Moneycontrol.com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQREVqd0RXQ0VZa0FsemZkM2FKejVuRzZBWUtaU0lmLXZxSWU1bXVvUDd0T1F3bXJXZlZXYi1Ic0ZqZ1d0TWFaOFBDLTREY3J4VXZRRjRBc2hyNy11YmJZem4xZXpnNkxJMC1abGtjMTlJTjFLS19NT3paTjFzalJMYjlxaEgyYWdzZUJZeHdjZjVlX2Q4RXh3ZmFDMmtKSXRSTDgtSW80VWtFclJXUXFfOVRXdGxXNkRfdFpRREdiMWd1NGJ0ZmNZZWRnSi1fR2MwOFBFZHhsUTNnRlJPdjF3TzRaa2lTYm5Yc1prM3QzQm50ZV8ybVlXdtIB_gFBVV95cUxNT1k1RkNxWHQ5Ti1jUm9MNFR1X1JieXkzRTByakNHY01Gd3JKeVFqaTlCcEE3S0VXcWpWVmZ6TGJBVEtvNmJXeE5wa3FETlhPODV3eWtXdk9yaGozUG10Vy1VWEtLVmxOcG54OXhYeVJ2S3liUTEteXZtUlpuLUZmbFdBVFJWdnQ0dkl2UVc3UFpZZEZsZDM4a01oaFVjVURxdlB1SXprR3hyLWM0OXBETmlSSUp3cXBLcjdVbUJrcjRmMnVwSFhHYVZKQWdEQmlRNFh5MUlSMnFZNHFael9IWmdKNS1qWUhvU0xhQVhaTGNINHAyWDludkd2aFRoUQ?oc=5",
-   "n": 7,
+   "n": 10,
    "text": "Launch headline, Dec 2026: \"DREO Enters India With Smart Air Purifier Lineup, Launches 539S and 338S on Amazon\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeTJvWXpiTXBxZ0dNeWMzbk9WR2J3eW5TVjBENnE4V3VMRjFic2Y2OXhsdFl3VkdMMkxZN1FseG0xZ185SlU2VVdKb2dmZ3BuS1dsNUxMY2JnNjhpVjNtMkZPZXRyV0xvZzAyY2pBT25YQlFWUExlUUk4TFNuLUJuUlJhOUdSWklWYzZpNUVoRGpKWTl3WVNTZG9XcVNrRTBIdXBsUklIQ04wdFM3SEJGbU94b0dPV0JCNHcwbQ?oc=5",
-   "n": 8,
-   "text": "Launch headline, Dec 2026: \"Global Home Comfort Brand DREO Enters India with Two Smart Air Purifiers\" (Technuter)."
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUlpDYWcwZkNtZ3RuS0NkLU0waDV2d0ZRX3gwaDdsLXk4TGROaE5ZSGJLZ01ocnZnR01XRmF2cFdFdjJVd2p3NFB1bFQ3cDZXZ3VWcVFxd3k4MGpYYWdXczkyYUlRMFVGUmJHdGl4VmxRejV5X1VVTDRGZzJsUlRpc3gtUENtR3p0MlphQlN2ci1ueGRidUIyRXZSSHBVR2JxMUxuWkJJQ1N0ZUVjalRzOV9menJMUEFiUnkwSUNlNTFWeHZkU3dEVGp2bWZTd9IB0wFBVV95cUxPcHpNclZFRUtLYURuNmMxUUxyOFlFaGlDVlFKMGpndE16NFcwUlJvX2ROUXd1SHI4RkxTQTNnUlNKazZPVzdhd3liWTNLRmxrYXAwcEI3ZzVvWGlzRmc2YjdwdWI4OEpEMWdHZ2ZNWnF1WG9YM3YtWDNIcC1xLXJ6d3JZek1qREdzYjhCN3lRbC1TZmJKaUxJTVJSLVlsWmNqUDZSX19TRk56RmpuSW5GVTgyamc3U2x0YzRRMENnTlMtVWtoUHI3dDJQakp4aF9qT1k0?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Nov 2026: \"Delhi AQI Crosses 400, Air Purifier Demand Jumps Fivefold As Traders Urge Centre To Slash GST\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3V0V0Ewb3VYaTZaT1AtOV9OMDR1eFhBUHlKS2RaeGVscW9FNXU3UmZhU3cxbFFFWmgzMGlJV2l3ZmxkaXVWYVY1YmRjZ20xR19WR21PdENOZ0NsMHp4dTdGeEkzdDhGZ3V6b1FiT0RjN194TGNIdFFsUGxwcUhaTWVhSEJ0bHBvOEVSUVRWNC15VzhKbDNLbms2blktQTdPbVNCN0xxMTVDRlAwR1YtMnJBZk9Mc2h3SC1aaA?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Nov 2026: \"CTI Writes To FM Sitharaman, Seeks GST Cut On Air Purifiers Amid Demand Surge In Delhi\" (Ommcom News)."
   },
   {
    "link": "#entrants",
-   "n": 9,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air purifiers."
+   "n": 13,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 9 new brands named for Air purifiers."
   }
  ],
- "facts_hash": "d7f1c8c56cf8",
+ "facts_hash": "01a9e7009e9c",
  "id": "air_purifier",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    5,
-    7
+    4,
+    5
    ],
-   "text": "DREO entered India in December 2026 with smart air purifiers, launching models 539S and 338S on Amazon."
+   "text": "In India, DREO is the most active company with five business headlines, followed by Xiaomi with three, while news also highlights new brand launches from STACK HEPA-14, Mijia, AIRCUE, Alan Scott Vajarashakti, Wozoyo, and Rhoyu."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research identifies health and safety, perceived risk, privacy and security, and family, friends and social influence as the most often named drivers of buying."
+   "text": "Research identifies health and safety, perceived risk, privacy and security, and family or social influence as the most often named drivers of buying."
   },
   {
    "facts": [
-    4
+    2,
+    13
    ],
-   "text": "Wozoyo is the company named most often in business headlines in the last 12 months."
-  },
-  {
-   "facts": [
-    9
-   ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air purifiers in the last 12 months."
+   "text": "The database holds one research paper on Indian consumers published since 2024 and records nine new brands named for air purifiers in the last 12 months."
   }
  ]
 }

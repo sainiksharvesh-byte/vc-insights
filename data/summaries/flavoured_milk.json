@@ -1,45 +1,87 @@
 {
- "at": "2026-12-05T15:30:45+00:00",
+ "at": "2026-12-12T22:05:05+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Flavoured milk and milkshakes are in the database; 0 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Flavored milk': 12,323 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Flavoured milk and milkshakes did 11 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Flavoured milk and milkshakes are in the database; 0 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: taste, smell and sensory appeal (1 papers); family, friends and social influence (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Horlicks (4), Reliance (3), Zydus Wellness (2), Complan (2), Joyland (1), Amul (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Flavoured milk and milkshakes."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Horlicks (Jun 2026), The New Secret of Mahi Energy (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDlYQnYtRDk2MjN1QUZIbEJxYzJra3lZUVNta0Fkc2NDRGFwOEtGc0syMWdCZmxqQ1Vydmd4M0RNRHdkWGcwdFhudUU3WV82WUszdXN6ZEdsdldkVmxTSElmNzZXSHhaVjJBX2VFMzRqQVprQjFtb3g1czR1UXFvNnpHT21IOUgxSFRuOW9xWGlob0czNHlVaXdrMjV5a0ZJYXVyek00Q0Q4STBWMnVZ0gG0AUFVX3lxTE52MHhfYmpFbzc2SnpMOERQUkhuelVMQU4xWUR0ZDgzLXpsc0MtSEtfODd4c0JYYW9ZaFdsNVdIMkdXVmJTRlc3a2Rrb0JjOVVzNkNXd3BkZGN0S0o3dEt4T0x4bThvUVFXUnFpb2dOOFBxLVpMOURiUzVJX1JVY0ExNERjNHQ3OHR1aFhLaGpCYlFVN1RJODlwdWlVLUdVYXZYOGdvVXZ4dlpUNXVKdV95TGFqZg?oc=5",
+   "n": 6,
+   "text": "Launch headline, Oct 2026: \"Reliance Consumer Enters Dairy with 'Joyland' Flavoured Milk\" (Rediff MoneyWiz)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWFBXVXNaTTZZV29QTkY5WWtEOURjQXQ2VzJUcHJMY1lYNFQtMFFCSklNdmF5RU5YMmJlYUtJT05Wdm5BMGNWbVNxRU1nUTl2S256X29peWlxZEZnUWxqVnlqOVR4QV9YcGlmQXhpaEM4a3NFN0xnM1R0SG9ZRHNEczVQZFctdnRYNDYwcDYyV0RRdVNNUjNtVnhjN1daZzdCSFHSAa8BQVVfeXFMTjJNZlBWMEl6NlhKTGhKcWpNbFFWVHBlMl9zYnBUZ2JkOU9UT1pvSkVvTThWZzJ5OTVRbTJqZmpjc1Z5YXlKX21jNGtYLW8wZDRxbmxWUlpjVkxsN1JNdnpSeXdVckJsV21sMTVfcUxHbkNtNUlHdWdRVWRzSHdkWWk0MkRHWjI5TXgyTmcxT2REUVVaanI4UjlJM1RhLXRfR0tUb3h1ZzhOQ3RSdEJPYw?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"Reliance launches flavoured milk in Tamil Nadu\" (The New Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLXBTM0FiREh5VncyM21QSGFmTU9sajk3QnR2LUpmSXVTajVVWUZkaHJfR1VJOWh0WHVWX0RUdHBDTHhLYlRKT1FaUFhTdHNLRjF3cUlrV3NYQzNTMDFDZ0lrNkZhbUZ6R0RHeUtNUXVPZXBiTE5mS3ZnYnd5amY0OFVQamY4UW1JQXAwWS0tYVRqaUxaeWhxTDFJS2ctOF9iMk02YXpTQ0pIUFJObjl2WFpzVWV0Smc3UENTdnlYSnhGMV9OUTI4OGhwTmJIWV9RX0I4aklIQkhLY3JIVXZuVmtiMndhQmF3bnRGcl9NZEw0anJFS3F3ZmwzZ9IBgAJBVV95cUxPUWl1NC1mUmkwdnJTc2hnSFJWelQ4c0dacWRibG04b2E4aUtxX2RLTUNzZ1dfd3A3Y0pKWGdId05UMVUxRXBHdkd0LXVlREl4Z2hDNkd4NjRiMm8tQWxGUGdxZGQ3NlVOX003ZVlodndHQTVLMVlpUjRiSU1ONHN3T2ozUk5BaWlhYVVlWTlMbFBxaldxVE5ERkRhSFhrdC1pU0JCdldsOXRKN3JicmFzSjFjYzRNazlZNjRUSllSUmR0Z2g1bTJ5b29kcG1BbWFwb3Vqa1RaY2RERGxDNk5RTDhqVjFDSmxEa0tvODlKbzJlaTBVM0Y4RTg4bEUtc1RG?oc=5",
+   "n": 8,
+   "text": "Launch headline, Oct 2026: \"Reliance enters ready-to-drink dairy category with flavoured Milk at ₹20, to compete with Amul, ITC, Mother Diary\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Flavoured milk and milkshakes."
   }
  ],
- "facts_hash": "0b69665966ad",
+ "facts_hash": "230cfa495107",
  "id": "flavoured_milk",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
-    2
+    4
    ],
-   "text": "Research indicates that family, friends and social influence are the most often named drivers of buying for Flavoured milk and milkshakes."
+   "text": "In the last 12 months, Horlicks (4), Reliance (3), Zydus Wellness (2), Complan (2), Joyland (1), and Amul (1) are the companies named most often in business headlines for Flavoured milk and milkshakes."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "New launches include Horlicks (Jun 2026), The New Secret of Mahi Energy (Apr 2026), and Reliance Consumer Enters Dairy with 'Joyland' Flavoured Milk in Oct 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Flavoured milk and milkshakes."
+   "text": "Research findings name taste, smell and sensory appeal (1 papers) and family, friends and social influence (1 papers) as the most often cited drivers of buying."
   },
   {
    "facts": [
     1
    ],
-   "text": "There are 1 research papers on Indian consumers of Flavoured milk and milkshakes in the database; 0 were published since 2024."
+   "text": "Readership for the English Wikipedia article 'Flavored milk' was 12,323 in the last 12 months, which is -17% vs the 12 months before."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 2 new brands named for Flavoured milk and milkshakes in the last 12 months."
   }
  ]
 }

@@ -1,0 +1,61 @@
+{
+ "at": "2026-12-12T21:48:20+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Flower delivery': 1,992 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Flowers and bouquets did 5 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Flowers and bouquets are in the database; 0 were published since 2024. Research output on the topic changed +118% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: taste, smell and sensory appeal (1 papers)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Flowers and bouquets."
+  }
+ ],
+ "facts_hash": "fe799c2d421a",
+ "id": "flowers",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Flower delivery' was 1,992 in the last 12 months, which is -32% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Flowers and bouquets did 5 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Flowers and bouquets."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are taste, smell and sensory appeal (1 papers)."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "1 research papers on Indian consumers of Flowers and bouquets are in the database; 0 were published since 2024."
+  }
+ ]
+}

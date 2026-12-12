@@ -1,24 +1,89 @@
 {
- "at": "2026-12-05T04:34:45+00:00",
+ "at": "2026-12-12T22:48:47+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Carbonated soft drinks are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Soft drink': 247,327 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Carbonated soft drinks did 3 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "63 research papers on Indian consumers of Carbonated soft drinks are in the database; 22 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (4 papers); income, age and demographics (4 papers); brand image, trust and loyalty (3 papers); advertising and promotion (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (13 papers); health and safety (12 papers); quality and performance (10 papers); income, age and demographics (10 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: HCCH (6), Thums Up (4), Mankind (2), Zero Zero (2), Sula (2), Game On (2)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Carbonated soft drinks."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Nyte Don (Dec 2026), Fuze Tea (Dec 2026), HCCH (Jul 2026), Bombay Banta (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQcGVxaFBlbXVPTGs5ZU9idDBvMTBBWXFpNUhkNTFnd2tCVm11cERrYkF3azBjMTFobnhHWFhOMkdXYWxrcTJPV1hQZDhJcW1mM1FicEdzZXkwWkczTkxUcUhuSnZ5MzFvZTZNVk1wZjJzWUFCd2JKaS1QLTR4cWRnZ0NaU2IxWWZzN0dlRDlYb2Zid3AtdHJrdTZRMVVtUS1nT05CMWcxNnRyVkFXOWlpWjlXRlBSaGt1bHVfbTlscmd3RmY3WU91eS1kWll6dm9HSW1yb3pwTUhXcmFseXZQQ1dsN3F4bmcyNmxlQ1ItZ1cwSjNMNDFzdlp0S2lfXzZNZ09Kdnc5LTlJalQ5MDMzckhhNUJsQjJRbFpJblVGRHA3cDZkbFE4cGFSSUIwQTlybU5EOVN5YkI1c0nSAcACQVVfeXFMUGIyTkdELVJpc1lIemZGVlVWWWZyQ1RUeW14eFFXTWh4ZTFxcFhMZGJFRkd4al9WdTZFQXhXdjFZc0FpZ19tRzJGZnY4dUc3RWtKU1EwVlZkcWpwOXN2V3k5SXBmSmNCeVA4T1ZaTE1Cejl2N2E1VU5tUlFMSU9DQ3dkcVpnb3ZmNUptdm9kRUxKQW5kb3RqNkZncFBHaEFqdGMxOVFKRFYzbzc1eDlKWTNlNmlsZHZMZDlXdURzLWZlcWZObGJ6SGdNX3A3X3hUQ3c2Rk5tUEVtTlJSR2hfX2VrWlE3VEMySVdoZzJRR3J0bDBnVGxBT3MwV0t2WjhKem0tOG5pWEpQWHByTDByZmJLTTZEVWV4TDBuVG9jTk4tVGhmTHpONUxUY3Brcy1CZnpBeklDMnQxVHBpa09iSnA?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Kobe Bryant invested $6 million in a sports drink brand in 2014; Coca-Cola's acquisition later turned his\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVTRQRUM3SXQ0WHNmbUg1bC14dDY0WVROSThnam9yNWFoOFV1dzZ0N2txYUtCTVFKMUQ1MUNkVjAxeDlzRXB1OGhMYzJ6ZE4zTTZsYnE1ZVkzYVFYOWNBNUw0T3hxSnp5MDJZMlZTWEJSQjF2TEdfeXUxYmx2UU9kNS1BOERxendiYmxsaTNPWWhKY1pacW5YTkNBOHU4UXFXcHc2U05xV1hHak95?oc=5",
+   "n": 7,
+   "text": "IPO headline, Nov 2026: \"Carlsberg, Pernod Ricard and Coca-Cola Advance India IPO Plans at Different Stages\" (Aabkari Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc3UwTUlSSzAwV2VOdHYzZ256SFVWOW9tMWRCdFRUOENMRzlKRVRvLU9GZDlXX0N5RE01SlhfN3pwbzRkYks1NUoxemNNSERfRkxoYXgyOUp6dkozWE1sWkxBTEt6dEYyMWpDd0FCbklhWmVOeGVVNUU3NDMzakdBeXdqTzFNSzBrOEI4eWtiLVZEa0ptWDVqVldiRFYwQ2FSdXFZNUEwYkg3Y2RxS2l2RXhyQXJiOXlFT0RQdm55R3ctVWZqZkJhNUhOUmx4ZUVaQnIzcElJTzZUMW5MS1ZSQTFSLWsyaGtkWHM4NXE0bEFWazV2T3lIeEdQRdIBgAJBVV95cUxNa0NPd2hia1VZX1FreGNsUG45ZjVVLWs4QW9ZaGJqeFlvWEQ4OElSM1FVUnVrOHRRQVBHSk5yZEtDMjlNTXZpUE1DbTEzU2pXd1dqSDh6TTkwWEctdmMtR3BncnpSeHNxQ1ktWFA4VUlteUU1YjlMZFR3NkY3OHZZZHVSTDlQclB3djV4R2dGSUNYQlNTdlgzN2ZXQ1h2U1NVWUNhekVSbVpZTzB3blVhZUx4SXVHbFZQTW9yLVQzZWtfdFlHYV9YMXlDazBMR0JlUV96SFBrLVJ0OFFqSzVTQktTNWdTdGlFejNVV0NqYURpalNHRHUydHg4aElOalBs?oc=5",
+   "n": 8,
+   "text": "IPO headline, Nov 2026: \"Coca Cola bottler gears up for India IPO to rival Pepsi’s Varun Beverages. How do they stack up?\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaTJ5R0c2SnR6OVlmVUd6M21kcjZKbHVCYlFSc01Ic1M5Mlgzd1VBcDhIYTFwb19BVVMwcV9uT1pfWnpIby1JbTdlOXRMWXBFM1o0S2hUR3N6SDdwcWlOSUZNR0l4Z2lISnZXMU1lSER3aDkwei15U0FYUlR3MnpRSHBMOUJtM0pLTTFYTHkzdGo5aXpWQTdyMHhQYlRydHpGLThSM0NCSk4xRlpKOGdhX2hmLXU3Q01YeEhOckZLWjFKVHI2Z3hpb3U5d2xqSVQ3ZFg2V1FhcjliaUnSAeIBQVVfeXFMTmliZFpESDJicFFWZTdjOEZsLWtXSjhQdE1pZ2RTdWZjQzh4ZEQ3T2s3RHZDMmZFOVdYVDVDQ1E1c3FGWDVMaWt4b0F5V29JZmlmUFhEWFV0bE15OTB2dUVJYlYybXplOTV5c0RFM0lhd095emJkR2dTcDNNeEx4TUJaRUhhYUd5eXNxdkMzbFhncExGd2lycjNXc0FpTV9XY0k0azZTRDV4SEFmSS02MHJNcW4xUThXZmROcEFXS1FYeEZ4cFRhYnM4Y0c5OXcwVkdCeVlnM0M0TVczZjFia3FOQQ?oc=5",
+   "n": 9,
+   "text": "IPO headline, Nov 2026: \"Thums Up to Kinley: Inside Hindustan Coca-Cola IPO DRHP— 41 Drinks, 1.7M outlets & OFS\" (The Financial Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1NEYk9YM3lvZ0tKUWZKX2NNamhib0NobWZTVGRjOUE4aFZ1WXB6MjRZUEtjVS1QazV2ZmMxTzAyRkpZNHY2WVF6bnA2YkU3M0NVY3BuUVFrcjNqRG43Qy1hUFpfNndKN1hqdndqRl8ySjJPdkVzZDNtMDZFUmpvSDZ2Wk1CS2d1dFZVdDVoMGs3OHRwREN0QXMtUXFoVVROSlpUeldJSUVFZFJtSURfcUlCRnlLSmI2aWl6SGhza0FXZDZiN1BjTjQ2VnBjLVRIem4xbWNqMFo?oc=5",
+   "n": 10,
+   "text": "IPO headline, Nov 2026: \"Hindustan Coca-Cola’s IPO opens a window into bottling risk and brand power\" (food.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMXlrSnF4d0tkT1VjYWs2dmNybmpiSUtCSUQzY1JDVUg0ZlBkM2JyUzBOek8yeWFJMVU1eUt5QW52UVlkWUtYWTh0MkJOYkVnZ25WQ1RHU2ZQYlVWYTR5T1JZaVF5Rlk3V0hXZjN6a25ibTZTUnRORWZlaU5xd3N3STd5eVNjbU5XYmI2YXg2VW9QZ05NZGNSdjZnNXgzRU93YVhySkxxSzJzQXl6dldESjRJbEJodVIwVHBDQ2N2OGpCcUZuZ3ZfRThfRG5ZSDlFaFU4UHJB0gHbAUFVX3lxTE9hLTQtcXg0MEhWRXdQVzNNc1oxaERlakZEQ2ctcElFa3dWaFRjNFZnX29RaU9rTFRKYzdrNk1jY095eVMwQXVLckhVSmhMeGt6elNvZkszZUprSm9JeGVLMzdQTWZiTHRPMXIzTjc0WFhyU1JjcW9lYWRnUzBOVC1qSmhDdFlYUTE5WGpCX2JPT2ZqZmFuZ2tfcHVXbzNqbURtSmQyb0NtcWhtbWt1ODhjN3dieWZoS0RFcHlsb2JJSzB6RHhJYks2NjBEcXljYWN0UHlBSGhGcnJCWQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola India enters wellness segment with Mankind, launches Nyte Don\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX01hXzFYUXNzdTBWYWtlTHBDR1hQZlQyQXNsQlNUYXhyNk5EZFlsVmdhVS1oTzJGS0l1Wmlaam5VYkNJT3NRclNDejgzNTllTGdXMWEwQm1ZRmtrcDhLWlAwNlRyU2x3dUFlRVhkUmd2RWpJWS1rRF9CT2N4Vi1MZGY1S0JwZmlXbW5LZjJubEZHbXd1NnY0SFdiTWRYLTdmcnFpZzZ3dVROdXVTOTZXMHJWZ3hsTlVVcFBteWhaSHVHM2dScVVxdDhJRTFLV3JhWkdPV9IB1AFBVV95cUxQX01hXzFYUXNzdTBWYWtlTHBDR1hQZlQyQXNsQlNUYXhyNk5EZFlsVmdhVS1oTzJGS0l1Wmlaam5VYkNJT3NRclNDejgzNTllTGdXMWEwQm1ZRmtrcDhLWlAwNlRyU2x3dUFlRVhkUmd2RWpJWS1rRF9CT2N4Vi1MZGY1S0JwZmlXbW5LZjJubEZHbXd1NnY0SFdiTWRYLTdmcnFpZzZ3dVROdXVTOTZXMHJWZ3hsTlVVcFBteWhaSHVHM2dScVVxdDhJRTFLV3JhWkdPVw?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola partners with Mankind Pharma to launch wellness beverage\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2xYdmhkOWRKRkNvZFNSemwzb29yQ29DWGNWbm8xRWx2N1FRelZNeWs4ZUtDdlcxTl9zODJlR3dFSXd6Z0dGclRCYmtTTDVPYjc1dk5RUjd5WHZJbXhFbTk3MmpVNnl1UnI5UnNpYWdnbTVKWWF5WEpCZl9rWXRkRi0tZlpTYlJsZWs1dTFNbHVCQnUzdmJaXy1TSWhCZk0xWlRCREVlVF9YQnlEUWJfT9IBtgFBVV95cUxPRmhtMUl4dnV1YlItazdtWXotcEtSUzk1emQwRkttcnBRclJ3TG53V19teTdoakRsUm9vdms4RUtVS1lma0stSzBCeTlMNldHVm5RWWJpZUxxQUZaU2pHU3BfcWNUUTdjS2VTcUxGX0xldDh0ejhjYmxKenFZU2NmRWRQR3VDdlVzN3ZNUXNKdzRra3V5bTNXeHdmWGNTQzFyMnMxaHAyRXJjWHNxYWZlRGZvQ1E3dw?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola Zero Zero India Launch: The Marketing Strategy Behind Its No-Sugar, No-Caffeine Pitch\" (Newsd.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZU1UMWR1Sk1YRnJsNklRX1BLcjNpTlRwN3VBaUVMMFJyc2xJTEE0TjhROFF0a2RTc3h3VjI5dkFiNVdEQlhwVmx3TjJrTWhkSXctNHM3SUd4d0pGeGY4XzM3UmdUUGJwQ1l2YlhuMk9uOUZUY1pMQlRpdng0VzhSSTZmbXlEVTM2TVZMZC1uMTF5d3ltdDgwd2FHX2xuVmdDVWlfenU4a2JMblVXYTBoc0VKNHBVM2pMQkNhNHBLWV9DX3paTHFWbjlRZDR0Z9IBzgFBVV95cUxOZU1UMWR1Sk1YRnJsNklRX1BLcjNpTlRwN3VBaUVMMFJyc2xJTEE0TjhROFF0a2RTc3h3VjI5dkFiNVdEQlhwVmx3TjJrTWhkSXctNHM3SUd4d0pGeGY4XzM3UmdUUGJwQ1l2YlhuMk9uOUZUY1pMQlRpdng0VzhSSTZmbXlEVTM2TVZMZC1uMTF5d3ltdDgwd2FHX2xuVmdDVWlfenU4a2JMblVXYTBoc0VKNHBVM2pMQkNhNHBLWV9DX3paTHFWbjlRZDR0Zw?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola introduces Fuze Tea in India through McDonald’s partnership\" (BMI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRHcwbEF2SVdzLVNCTmtVLXBtMGN2NmJMVjVpaUpTLUlGWHdRd1ZvTFJMX2Y3dmhrd2lGcktBQkRLTHUtbGYxeklIWHpaU25ncFE?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"The Food Safety and Standards Authority of India (FSSAI) has issued a notice to Muthiah Beverage and Confectionery Pvt Ltd (MBCPL), a bottling partner of Mukesh Ambani-led Reliance's Campa soft drink brand, after finding expired flavouring ingredients dur\" (Instagram)."
+  },
+  {
+   "link": "#entrants",
+   "n": 16,
+   "text": "In the last 12 months the database holds 39 funding, M&A or IPO headlines and 4 new brands named for Carbonated soft drinks."
   }
  ],
- "facts_hash": "3ac6f78947bf",
+ "facts_hash": "d3b17abc19c8",
  "id": "soft_drinks",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +91,31 @@
    "facts": [
     1
    ],
-   "text": "The database contains 15 research papers on Indian consumers of Carbonated soft drinks, with 2 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Research findings name price and affordability (4 papers), income, age and demographics (4 papers), brand image, trust and loyalty (3 papers), and advertising and promotion (3 papers) as the most often cited drivers of buying."
+   "text": "In the last 12 months, readership of English Wikipedia articles on soft drinks fell by 24%, yet Carbonated soft drinks performed 3 points better than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Carbonated soft drinks."
+   "text": "Research identifies brand image, trust and loyalty as the most frequent drivers of buying, followed by health and safety, quality and performance, and income, age and demographics."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines include HCCH with 6 mentions, Thums Up with 4, Mankind with 2, Zero Zero with 2, Sula with 2, and Game On with 2."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands launched in the last 12 months are Nyte Don in Dec 2026, Fuze Tea in Dec 2026, HCCH in Jul 2026, and Bombay Banta in May 2026."
+  },
+  {
+   "facts": [
+    16
+   ],
+   "text": "The database holds 39 funding, M&A or IPO headlines and 4 new brands named for Carbonated soft drinks in the last 12 months."
   }
  ]
 }

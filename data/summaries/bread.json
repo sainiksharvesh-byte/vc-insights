@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:15:22+00:00",
+ "at": "2026-12-12T21:43:40+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Bread are in the database; 1 were published since 2024."
+   "text": "12 research papers on Indian consumers of Bread are in the database; 3 were published since 2024. Research output on the topic changed +3% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); habit and familiarity (2 papers); perceived risk, privacy and security (1 papers); brand image, trust and loyalty (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (5 papers); convenience and availability (3 papers); quality and performance (2 papers); brand image, trust and loyalty (2 papers)."
   },
   {
    "link": "#players",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Bread."
   }
  ],
- "facts_hash": "9a2d667ff17c",
+ "facts_hash": "2faf2c2d40d8",
  "id": "bread",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,32 +56,32 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Bread' reached 538,708 in the last 12 months, representing a +30% increase versus the previous 12 months."
-  },
-  {
-   "facts": [
-    9
-   ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Bread."
+   "text": "Readership of the English Wikipedia article 'Bread' reached 538,708 in the last 12 months, showing a +30% increase compared to the previous year."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Bonn (3), Bimbo Bakeries India (1), Kati Patang Lifestyle (1), and ChatGPT (1)."
+   "text": "In the last 12 months, Bonn (3), Bimbo Bakeries India (1), Kati Patang Lifestyle (1), and ChatGPT (1) were the companies named most often in business headlines."
   },
   {
    "facts": [
     5,
     6
    ],
-   "text": "A M&A headline from Oct 2026 states 'Kati Patang Lifestyle To Acquire 10% Stake In Bread Private Limited Via Share Swap' and a launch headline from Oct 2026 notes 'Bonn Group becomes the first bread brand in India to launch on ChatGPT Ads'."
+   "text": "A headline from Oct 2026 states that 'Kati Patang Lifestyle To Acquire 10% Stake In Bread Private Limited Via Share Swap' and another from Oct 2026 notes that 'Bonn Group becomes the first bread brand in India to launch on ChatGPT Ads'."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are health and safety (2 papers), habit and familiarity (2 papers), perceived risk, privacy and security (1 papers), and brand image, trust and loyalty (1 papers)."
+   "text": "Research findings name health and safety (5 papers), convenience and availability (3 papers), quality and performance (2 papers), and brand image, trust and loyalty (2 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for Bread in the last 12 months."
   }
  ]
 }

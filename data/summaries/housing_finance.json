@@ -1,44 +1,113 @@
 {
- "at": "2026-12-05T04:38:10+00:00",
+ "at": "2026-12-12T22:15:48+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Home and vehicle loans are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Mortgage': 112,293 in the last 12 months, -55% vs the 12 months before; the median product changed -27%, so Home and vehicle loans did 27 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "21 research papers on Indian consumers of Home and vehicle loans are in the database; 7 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (4 papers); income, age and demographics (4 papers); innovation and new features (1 papers); price and affordability (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); quality and performance (4 papers); convenience and availability (2 papers); brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Ashok Leyland (1), Union Bank of India (1), Sanmar Group (1), Indriya (1), Akme Fintrade India Limited (1), SMALLCAP World Fund (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home and vehicle loans."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: L&T Finance (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWThIYVcybWJvaXU0ZXVqWHFSZEI0NDZxTWpJY011d21DNjBBSjJINkRsUjJYY1ZuLWtpRlM2OWRVTlJBb3FMaU9qclBWNlFZSEFEWEZNRHJEc3lUMzhrRm1IR0FtalNNWU9JZFBRQnZUUFBmb05IUm5xUV9Na2w5MlY4VWRoODJjaE1mVw?oc=5",
+   "n": 6,
+   "text": "Funding headline, Aug 2026: \"Aptus Value Housing Finance India Share Valuation: Overvalued or Undervalued?\" (Univest)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdjJUMDgtWWdtM2h5WmF0dWZ0UnU3SjZ2VEhrLTZHYXhaNE9QbUs2TTNfVHR3N3R3TzFIV2VRU2xkZ25NeHdwMGxfVFIzdzFDYUxVaHpQQUNIeWFEX0hhYVltMDFzOEtkYTZLS3V5TjJTUjlSMXpaOWEtM2xhdWR0ZFdHeXdxSHRwRWc4dVpGanFCRm5OWEd3RUc2RFhTMEcwS3lCRTJvZUw4eTJpN1BxWUR5V2c4WWNpTWpUVXY1WVZZcEExd1dXdUR1ZE1nQVNEVzRHNTNaS3NGakY2SXVtczZnMllOSzJqVDVJ0gHwAUFVX3lxTE4zd2poRDJBRU1FT2liZkUwQUN2aFQ3THFYY1Ytc09XSTNPcnZtUm1IQmxLa19UcE9va2oybExXTGxta1liRVh0U1dxUEJsbndxdUVYTVNpNTdFYS1xb1BkZlpjdnc0eDFJdHZMNDRvTGFyZmpZYU8zT25UaGxpSlhmWlEyT3lBUnhZM1pOSnk3bHI0bVN0RXpkUGI5cFphOXVSVFdNUi1hTkcxcUtYaE8zRFJFLTZvOWxWUW5WRDJaOUtWeTNpNm11WmFYMm1RT0xxTmdNQTJsSlp5QVB1VDRCMXlmcXZfeEJBVXNqdlJnNw?oc=5",
+   "n": 7,
+   "text": "Funding headline, Aug 2026: \"Bajaj Housing Finance's re-rating scope is 'limited', Jefferies says, citing premium valuations\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PcjdVcEt2OE9jMVFBVS05WGpRZkVibUtVWmF1YVM3alUxVjY5dFJVQjg2RjdYeThCSkFHM1JuMEJqZUlpcjhxMkJxVk55WEUzZXVJUU5RRWNJWGxQLWtBbzlzVll2TXFtTVhFRUg5LUxqT3Ry?oc=5",
+   "n": 8,
+   "text": "Funding headline, Jul 2026: \"Aham Housing Finance Raises Rs 100 Crore in Funding Round Led by Sanmar Group\" (ascendants.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNzEwZk5KWEZCV3k0cUhLSEprSWlZQzhGdXhXWVhfTXRGeEN4UXhWV3dQaUNoQU16MVBUNTJxTnA2ZG1uYVdaTUo4aHBTdFJxQmdjaGNOa2ptbExnQWFHOVVCVmpDakQ2MFkyYkc4c0NHX3kzQUtDVzZXSTg0WGlQZTM5WloxcUtNUTRQdzFmX1JfUHY5VmttenplclVmS3hsV0IzaGE3ZHBKMUxBbDV2a2gwSndZVDF6V1FDLWZuYw?oc=5",
+   "n": 9,
+   "text": "Funding headline, Jul 2026: \"Bajaj Housing Finance Raises ₹2,500 Crore Through Issuance of 2.50 Lakh Secured NCDs\" (Sahi)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUdpZTdSdnZPbXRfRDlYWFFmM2phc19OZFFfdDh6SUU3TXAxeWtGUVNGYlpNQWJRbGdZdUtMN2ZSNzRvanpuZ25UT0EzSVBLWVhrWTAyWDRwY04zZmxRaTgzaXQxWHlUZEZVa1VOMGtCcUJ3dkhXSzVWdEZCTGlkQzd5U3FvbTZGMnZWWEdWZngwZUpRa2VKU0NVWVdNVlFlVGdDeDEtY0dOaGVyRUw1dUZLbFZSaGVoNGN6T2RXWDYwc3RodVl2YUl0YkZhejRKNXBWZDljMDBfVGNMMTc4MmxIQdIB6AFBVV95cUxQSUFJRGlxM0tZcTBpc083WTBGa0J1ZTlKUjBIWXBmVWswNzJTaHlodGRaWWE0blBhQjF2QnBXbXU2YnMyejljd3RfOENncWhQSmI5SFpEWWVCamRBOHBubmlGTmtxVk1yZ0tDTDZKcE1PZ2g0RjZPYVF4Y1RpTEZOYnhUUHFBQ21RNWliZGRJNXowdU9iOHBlQllGX3JZV2RkS0p5TjdZaDFaSzZWQVhKZWVTV1dnaG9LUjBIazlxblR3VDBJRnRfcHltNFR3ZWQtTlpfRXNSWGRkU2R6UHVzN0x6Q1R2ZjRU?oc=5",
+   "n": 10,
+   "text": "M&A headline, Apr 2026: \"CCI clears Indriya's 14.3% stake acquisition in Aditya Birla Housing Finance\" (ET Realty)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNk05dEtWWnRhLVNTWXZEa1Bkc21wQ3c5ZmQ4bHRfSVNZd0hTVWZDR0F0N2RZZE5WRlMtUWFhYzh4aWFMbjJJOTA2QkwwWmJnY1pPbXE2VkNlNmFIOFgza0xadEdMMm9uWV9DcmNadkVjN2JSLXNQTDBUbURaZWx3Y1FkSTRwQkM3aFhYX1dSZmNXS0ktbnFJY1JiVi1PRXBLdU5LdjlWSVRGcFd5MlZJdkhR?oc=5",
+   "n": 11,
+   "text": "Launch headline, Sep 2026: \"Aditya Birla Housing Finance launch New Branch in Vizianagaram\" (https://www.metroindia.net/)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2V4eVpBcUpDSVhHRWNHWEYzR1pZcnpjM2Nxb0hvcGZxd05RUjRKbml1RUttRzR1THYteDVwdHdJcDlyZWVadHdOZmRtZ0RJUkozUlE5RlFCTlQ1bllETzdWN0pKdGVCc0txSXRZMHBXZ2YzUEtWalJ4VkY1MGxsdG1oT2ZZQzlnVWVKeHZRdlZqQjlrRGVxUi13YUlZS2h3dEM0MzNHLWdMa0J0bkUydFhoZ2RyYnRxTGtIbVNn0gG-AUFVX3lxTE03ZXh5WkFxSkNJWEdFY0dYRjNHWllyemMzY3FvSG9wZnF3TlFSNEpuaXVFS21HNHVMdi14NXB0d0lwOXJlZVp0d05mZG1nRElSSjNSUTlGUUJOVDVuWURPN1Y3Skp0ZUJzS3FJdFkwcFdnZjNQS1ZqUnhWRjUwbGx0bWhPZllDOWdVZUp4dlF2VmpCOWtEZXFSLXdhSVlLaHd0QzQzM0ctZ0xrQnRuRTJ0WGhnZHJidHFMa0htU2c?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Dec 2026: \"RBI repo rate hike to 6% to push up NCR home loan EMIs\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUmVzRXpWTFZGZHBBeWItbExNX0xKWlVDVGkxWDZULW1wMFc0YXJKZGdRVHZnOXJrLXIzT2RYZjBIbUt2UWhhc1RjOG1HU0pUeHVsWkdMbXFxWmpjbVZieUxjTnAwSlhIbXNPb3JqTHNrUnl3UHJ6QXhrUG41dkxhMEtEbDNNb1Q1a3UtbUdtaEl6VlZHREl4R29KN1RXcUM1YmtpVE1jTnBnLUFZLW9tUmV1QjhLSGxrM2RTU21Ea0gxOUdRRUY0LWxsblNUWk9aaXNkaTFqUzBPWm1oMkRjNWptRHdtSjROdk1jUXNBWFNMS3ZWNWtFbC1YWXVvTWtoVk80Y1ZuSzN4M3JnSU5SWVJVNlnSAZoCQVVfeXFMTTY1WTJFRHl3RGgwX1gySm9ObkJUeHRfSjBLWnlBN05xY1NGRExST1NSWGc4MGdhdkFCb1doa2ZnWDBMdy1LMHBNVnZOeExpVGhWNjBGc29oR2JpUlVZZXBORS1RMjVLLURxSk1MNzJzNGgwaHc1STRVTDBXS05MQkxsNlFyTk94cDh2SjZpTFVETl9ISC14bWg0WnZTZVdOc0ZRMXUzcTIxcnJ0S2ZtZzVYX3BOMmZ6UEhLRkUzUHp3S3hYb3F0c3B3WUhzOXlZaDhUc3hBWmNwRXE1enlPY3d1QVhMRUc1clVHa2tOdzJwQVBqVzBubmh4Wmg0MndHU3dzWDFkYmY1VU1sZm1BQjF5Umxya1I1bGlB?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Dec 2026: \"RBI MPC Meeting 50 bps decision sparks market rally! Here's how banking, financial and home loan stocks reacted? Details\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 14 funding, M&A or IPO headlines and 1 new brands named for Home and vehicle loans."
   }
  ],
- "facts_hash": "5f02ce16cb96",
+ "facts_hash": "cef6bc0579d2",
  "id": "housing_finance",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    14
    ],
-   "text": "The database contains 15 research papers on Indian consumers of Home and vehicle loans, with 2 published since 2024."
+   "text": "In the last 12 months, the database holds 14 funding, M&A or IPO headlines and 1 new brands named for Home and vehicle loans."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "Research findings most often name quality and performance as drivers of buying, cited in 4 papers, followed by income, age and demographics in 4 papers."
+   "text": "Companies named most often in business headlines include Ashok Leyland, Union Bank of India, Sanmar Group, Indriya, Akme Fintrade India Limited, and SMALLCAP World Fund."
+  },
+  {
+   "facts": [
+    5,
+    11
+   ],
+   "text": "Brands the news calls new in the last 12 months include L&T Finance, which launched a new branch in Vizianagaram in Sep 2026."
+  },
+  {
+   "facts": [
+    8,
+    9
+   ],
+   "text": "Funding activity includes Aham Housing Finance raising Rs 100 Crore led by Sanmar Group and Bajaj Housing Finance raising ₹2,500 Crore through issuance of 2.50 Lakh Secured NCDs."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home and vehicle loans."
+   "text": "Research findings name income, age and demographics as the most often drivers of buying, followed by quality and performance, convenience and availability, and brand image, trust and loyalty."
   }
  ]
 }

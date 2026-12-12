@@ -1,45 +1,66 @@
 {
- "at": "2026-12-05T04:12:57+00:00",
+ "at": "2026-12-12T21:37:07+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWTViNGtMdFlQZmNKQlhjM0JRakJPQkZYeE1yQmJrd3V5bDgxcGNMSzI0aHUwLXhkZElYaUh5aThNVzhmVlp4UUNQTlZfNUtuYnRFd0ZLMmRBVTVLSkJ0RDhwdGlGbG9SWXNPSDVVcFYySzhEYmMwWGNmQm5neC1XcTNyMHAyLXFnWThGci1KZ3NmSmZ1Z3dzZmExNlpGMnFhaVZBc0NaS2pEUHo0V043ZElNYUZ5NnJZelRueS02Mk1NM3p6X1U4bFU2VEt2S1lDaUNPS0l0S0NVX0JBMVBZXzVGWQ?oc=5",
+   "link": "#research",
    "n": 1,
+   "text": "4 research papers on Indian consumers of Ayurvedic beauty are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (2 papers); quality and performance (1 papers); income, age and demographics (1 papers); price and affordability (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Mauli Rituals (1), JungleBerry (1), Estée Lauder Companies (1), Forest Essentials (1), Inde Wild (1), Sephora (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWTViNGtMdFlQZmNKQlhjM0JRakJPQkZYeE1yQmJrd3V5bDgxcGNMSzI0aHUwLXhkZElYaUh5aThNVzhmVlp4UUNQTlZfNUtuYnRFd0ZLMmRBVTVLSkJ0RDhwdGlGbG9SWXNPSDVVcFYySzhEYmMwWGNmQm5neC1XcTNyMHAyLXFnWThGci1KZ3NmSmZ1Z3dzZmExNlpGMnFhaVZBc0NaS2pEUHo0V043ZElNYUZ5NnJZelRueS02Mk1NM3p6X1U4bFU2VEt2S1lDaUNPS0l0S0NVX0JBMVBZXzVGWQ?oc=5",
+   "n": 4,
    "text": "M&A headline, Mar 2026: \"Estée Lauder Companies to acquire the remaining interests in Ayurvedic beauty brand Forest Essentials\" (FashionNetwork - The World's Fashion Business News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTk9aOVdkQ0R6dnhkc1RieTJRT3hOb3l4MHhZYTR6X0R0YnN5RkJTSS0ybEd0bW54YWloVmJiQ19Wd3dnVWhtSzBtOWdLQnhQRVhKQ0ZzcnJscmo4NGh2eXlJY0drV2h5MzRXMmdSaUlVWHVSMUJSOG0xTUtvQTk0VHdRYk1HZWpOUjVwWUFkSjRUN3ZLcE5za01LUWd2enVLdldZOG9fMFZFZnFPWUttRXAwVEh3UXp1RGZITHlLcGk4QlRoYkxfZWVTSnFDLVQyVlFfYXdNRmRFS1FYc2ZtU1FZVkFaZHhla1E?oc=5",
-   "n": 2,
-   "text": "M&A headline, Mar 2026: \"Estée Lauder to buy remaining stake in Forest Essentials, take full control of Ayurvedic beauty brand\" (Moneycontrol.com)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZmQ0R1JiZ2dkb3pTd2hNTnpkRjNCQkF6ODJkSF9lSmloVUczLVFNRHNPWDN3OGpCSWIzQU9JZmU4Y0FDT1JRRlRubXR5djJpTnJkSm1pWTZaSWNwQ1NwcVRSU0xtem5fWVhWeTdaX2hNMWtOdDE0U3h6SDVKY0Y2MTJkcjVUN01uemNKNHdsT096a1AtYVVSQ0stX3dOd1VGeVozb2tyZnlDMGZ1bzYtc2JfVzdGMVdPMmJ3cTB6V1FEa0gxNmxvdDU3NVluajZrTy1HVW9VVnpZWWRLOHFwX3NpUQ?oc=5",
-   "n": 3,
-   "text": "M&A headline, Mar 2026: \"Estée Lauder Companies to acquire the remaining interests in Ayurvedic beauty brand Forest Essentials\" (FashionNetwork France)."
-  },
-  {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic beauty."
+   "n": 5,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic beauty."
   }
  ],
- "facts_hash": "3753833c2549",
+ "facts_hash": "5aa844043b54",
  "id": "ayurvedic_beauty",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
-    2,
+    1
+   ],
+   "text": "Research on Indian consumers of Ayurvedic beauty includes 4 papers in the database, with 2 published since 2024."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Most often named drivers of buying are ingredients, natural and chemical-free (2 papers), quality and performance (1 papers), income, age and demographics (1 papers), and price and affordability (1 papers)."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "In March 2026, Estée Lauder Companies acquired the remaining interests in Ayurvedic beauty brand Forest Essentials."
+   "text": "Companies named most often in business headlines in the last 12 months include Mauli Rituals (1), JungleBerry (1), Estée Lauder Companies (1), Forest Essentials (1), Inde Wild (1), and Sephora (1)."
   },
   {
    "facts": [
     4
    ],
-   "text": "The database holds 3 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic beauty in the last 12 months."
+   "text": "A M&A headline from Mar 2026 states that \"Estée Lauder Companies to acquire the remaining interests in Ayurvedic beauty brand Forest Essentials\"."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic beauty."
   }
  ]
 }

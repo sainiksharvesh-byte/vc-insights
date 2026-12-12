@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T15:40:49+00:00",
- "dropped": 0,
+ "at": "2026-12-12T22:52:02+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -10,20 +10,55 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "35 research papers on Indian consumers of Televisions are in the database; 7 were published since 2024."
+   "text": "69 research papers on Indian consumers of Televisions are in the database; 15 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: advertising and promotion (16 papers); social media and influencers (11 papers); brand image, trust and loyalty (10 papers); quality and performance (7 papers)."
+   "text": "Factors research findings name most often as drivers of buying: advertising and promotion (25 papers); quality and performance (15 papers); brand image, trust and loyalty (13 papers); social media and influencers (11 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Sony (3), LG (3), CloudTV (2), TCL (2), Samsung (2), itel (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Televisions."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Sony India (Nov 2026), NVY (Oct 2026), C8L (Sep 2026), X11L (Sep 2026), Hisense (Jun 2026), Toonz (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMFRVMy1ESUwyekpoelg3cGhuRzREeHZVdGJaRkxRckZFZ1JOdlZ5NWdSV2x3dmc1R1AySDRTanotOWpVX01xbGdjaHk1ZFFkX2JGMzNuV1Y1NEp0QUJGU0FzV2V1cnNaeVBNUm5RSnZkN0lja1l0VkJpVkk4eXJnTmo0T2YxQkVFdFhjbkM5ZTRZTEd4U1ZIeDNTbThWU1M4anVhUFVrS0k2YmhTZTRnZk1OVDYyUFlvRTA5VjNfX3pYdDBPeXB4RjRXRldhUXl2ZHNFcXZ6NmNYVzRCdC1yRnYzNlLSAesBQVVfeXFMTV9udTZyaDlyNnQ3MGNtUGlxWjRzYkk0UlE4Q3d5dlNrZy1GWURJT1I0c2QtNFp3ODFzMWcyMm8tNGhzdzN5S0tOYl9URjlJTl9DQTVMYmlVWk1BZWpFenlsWTZlMXFLVThOd1VvZWJBRW5Lck5hZWdKalpIT2VNamY5Z2Y1TGQxSGxjX3Z2dk5hNzhVWkRSSk94TGlDcDFXa1hPZFpyaTRHSHZHWTl3bkh1S2NkVHJsMG92WVNGdE5VWHd3ZWstcWUxcFBwZGZ0Y0NZblgwdmFLVGVsOUdpZ1Y2b3I4UFBEbmVkdw?oc=5",
+   "n": 6,
+   "text": "M&A headline, Sep 2026: \"Sony Sports Network has acquires exclusive television broadcast rights for India-Afghanistan T20I\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbnJfT2EyWklIQ0d0cEJmLV95SjVmRTgyeURvSk5VYnB5WkU1SUVXZGhjaWRhNDdHU1k1eGxlQTdBaTdON2syTlNLck5kNXNOWUs3cVFTcWFrNm1qVHF5UEVjVzg3aTVNSzB1RGlhcEdZd2ljUV8wLXpOajVBR1dzMUZKT2RyNzJlWXVGX3NPX1pDZFc4QzNYeW5hWDB6Slcya2l1eDFDTHlLRFdVNEVRcE4zTml1amY4WEF2cl9HeXhVVFlKN0YtbmRuTHQtb2hkLW43MGc0bk96VEdGdUt1aXJiV1UxV2xreWc?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Sony India Transforms Cinema Experience for Indian Customers by Launching its 115 (292 cm) True RGB Television\" (Press Trust of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOalprT0Y2bkViRmd4NnBiVWk4RURxSEF4WW1nUkJIOTU1SXlKMGVicENHVU80endTN1lfclJUbWFyT2RfQ01Rcl84LTZURzNlZm5yUFl0b3NMRTVDZWt0ZUEyc3Fqdkd1VnhEZDFjLXFoQkh0Z0NMMmhZbUNKekF6RXlwd216UWs?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"LG launches 115-inch QNED evo AI Mini LED TV in India\" (Telangana Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUtORE5HaDU2OTlhNGdodExlUXotMzZZbUZuSlFOa1JTbWhYWWV3NllnSGYzMDNYWm1MT0VoWDdlV1l4OTdDa29HMy1HOUkxNXhOY1l4UTBQSEJoc0d2NExJb1FtT3FRNExTczRVZGpyeVhyUE85eWozWVp6MFVORUUyWmNheGszRzFXNkloS3hQeWdBNHJmMDR2c19UVTlTaHgtejVpdHVCS3UxTlNsckR1WlBSaWlubDgzaHZfWEJCd2_SAcgBQVVfeXFMUGNVd2gwY1BFd2JMbEdNN3hBc1BWdjVxX3J4MXNsb0V5WXZSYzNQYy1NRTd5SnhmbXlzdHltOTEwTXVfM2o5WHNOc2ozTnhDTzNuQklFM0haZWdyRDNfOVltZ0RrbHFDVE81V1RTdXEtNXJLUWhNNkMxRnJpaURlZ3VLaDdWSGNEci1iVm1MbFNJdG9LbEtaNi1TUC1XNTZEYXpsbFFJWlFfWUltbWl0TmFhUDhvMXB0Z1ZlRFZ5ZGR4OVdVNnZYRzI?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"LG 115-inch QNED evo AI Mini LED TV Launched in India: Check Out Specifications and Pricing\" (Xpertpick)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTzRQNFZ6dWZlVkVfMTdIVXoxT3luSEFMa3RSTDFzS0lsaWNVbHY3N1hHWEtaNHZZMnVFWGl2SXdOZE9FVlBCUTBjVjFoSVlvWm1BbklDaEduQUEzelI5YzFoOEpIVzEtek9ueHliOGJ5dGpyakNUcjc2akpob2I0NWthcDlxTlJpdzJVUExVLXNZTXJQUnlsd2pycmFNSUhwNGFXWHc4RWV6bk9TZ2NCTFBrWW5aZE56RUpzZjFjcHRLU1VqM1JVQmxhdW5tbWRwQmtvUm85VUpxRklYV0U0UWUwQ0lkRXlnUzE00gHwAUFVX3lxTE9QME1UM05jZjRMQTVqaWxNNnlsSklzY2h3RWN4OXhpS3RtSi1feHd1Wk4xYkRmUkYxNVQteW1sRmRDVTNaeHQ1dVBKOF8wSVNFODZteU9TQ3paQWtEbWJaNzE1NHJoQ1FnRHc5RXdJX002ZzVTY2ZFUzVLXzZvUGdKaDR6RjFWUHBtdlZOVGx6ZHhxQ3VCYzQtajJzblVQdkJlSHY2cGwxME5uczJxd2UxY1BNakp3NnNaOGVCM25iVlFDV0lfMmstOEFBeFJPSXM0NjgtX21xTll2OGJyVGVlOGZFZURrRE1BTzJaYnItaQ?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"NVY Launches Power+ LED TV, An India-first Television Designed to Deliver Uninterrupted Viewing Even During Power Cuts\" (TheWire.in)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 6 new brands named for Televisions."
   }
  ],
- "facts_hash": "8f86be8c276b",
+ "facts_hash": "4521b79c71b2",
  "id": "televisions",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,25 +66,19 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Television set' fell to 91,620 in the last 12 months, which is -31% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Televisions did 4 points worse than a typical product."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Factors research findings name most often as drivers of buying include advertising and promotion (16 papers), social media and influencers (11 papers), brand image, trust and loyalty (10 papers), and quality and performance (7 papers)."
+   "text": "Interest in Televisions is falling compared with other products, as readership dropped 31% and the category performed 4 points worse than a typical product."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Televisions."
+   "text": "Sony, LG, CloudTV, TCL, Samsung, and itel are the companies most often named in business headlines over the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies advertising and promotion, quality and performance, brand image, trust and loyalty, and social media and influencers as the primary drivers of buying."
   }
  ]
 }

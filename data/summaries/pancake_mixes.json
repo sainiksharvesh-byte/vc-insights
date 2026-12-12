@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-12T22:19:03+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Pancake': 241,828 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Breakfast and dessert mixes did 3 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Orkla (1), MTR Protein Breakfast Range (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Breakfast and dessert mixes."
+  }
+ ],
+ "facts_hash": "1a1d2b16747e",
+ "id": "pancake_mixes",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Pancake' was 241,828 in the last 12 months, showing a -24% change versus the previous 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Breakfast and dessert mixes did 3 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Orkla (1) and MTR Protein Breakfast Range (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Breakfast and dessert mixes."
+  }
+ ]
+}

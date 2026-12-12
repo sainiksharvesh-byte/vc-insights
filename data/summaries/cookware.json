@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T15:23:25+00:00",
- "dropped": 1,
+ "at": "2026-12-12T21:48:41+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -38,43 +38,62 @@
    "text": "Launch headline, Oct 2026: \"Cumin Co enters India’s Rs 6,600-crore pressure cooker market\" (BMI)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMllVUkk0RG93WnN5MlNkV21ORENJcHh1dVB6YWp5TTVtXzc2cll0Y2NmcTJtTFlxOWJDVjlxSDFnOFFMb3hhckdlMVV2XzJhZENOdHRST1dDNnE1NVkzbElHMHlsYTZOZXAyb0NrLXdlTEhBMzZGR3ZpR3R2eldFYW9fQTRMWVRCWGJlWFYyc0E2MG1xYWtzOW0tTmZZZEVfczVDYTdVdTg4T3pQWlI5Z1kwNjQ1WDkzTUROYUpIVzNjSHlQakhMSkMtRjdhWDBnYUtwTw?oc=5",
-   "n": 8,
-   "text": "Launch headline, Sep 2026: \"Ember Unveils SuperPan, Creating a New Category of Uncoated, Non-Stick Titanium Steel Cookware\" (Press Trust of India)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNldJZzlsM0xOSXIzZWRZVm02QzNQMVhSUkNXSkEtY0pJbU5raVBQdUNiRDJWNnpsWmQwdjFHY0p6eWc2MkFXbHJ1LXNwZGJUc3FmQXkybDhQNWFhRTJXMDVuWGFRaWo1TV9fNWR5dXJLVldNaUdWQTNDRVNwMDZwTklxNVozTGtxMmJwQVREbEJtNXVRT0YwbnlMYy00amZ6amViVTVRZERfelZFVUhxZ2dEaFZkOS1vTjJaaldEcVdRbXBpU1dyOFlzcUJyX1VnZllLcGplSno1M3pOQmNBeGJpMkduejlUaGE1THdR0gHzAUFVX3lxTE0zR011aEtkd3J1cFhRZ2JkNURtYzdlTU9mODFTVFpBb1ZRaExYS1o1S3dhWkNJZEtyZEpkZW13MEFJOXVSNHQwT1NkRjRjcUNXdFh5akxGV0g5YXhiSmpCdTdkc1ZfUnpPZXk1a1dCZWtxQVpqRXdIdHhLTVBFQ3NyN0QyT29kcFVkYnl6bm5VRFZYQm85anV4RXB1c2VMZ2U5eXg2azZrWkM2YXlsdFo5Qk1jUF9hR1ludy1UckoxR2VtMlRxcUFvWmVmRkdweEp5ZlN1SFkwTGZlRUU5Q1VqbFFTaXgtQzM4Q0RVTXIxMnFTbw?oc=5",
-   "n": 9,
+   "n": 8,
    "text": "Regulation headline, Mar 2026: \"ISI certification mandatory for aluminium utensils, beverage cans from October 1\" (The Times of India)."
   },
   {
    "link": "#entrants",
-   "n": 10,
+   "n": 9,
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 3 new brands named for Cookware."
   }
  ],
- "facts_hash": "419e35f6f9b0",
+ "facts_hash": "188080eff0f7",
  "id": "cookware",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
+    1
    ],
-   "text": "Other companies named most often in business headlines include Treble (1), Ember (1), Le Creuset (1), The Indus Valley (1), and Fackelmann (1)."
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Cookware and bakeware' fell by -32% while the median product changed -27%, meaning Cookware did 5 points worse than a typical product."
   },
   {
    "facts": [
-    5,
+    2
+   ],
+   "text": "Companies named most often in business headlines include Cumin Co, Treble, Ember, Le Creuset, The Indus Valley, and Fackelmann."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "The Indus Valley raised $17 Million to expand its premium cookware business, while new brands named by news include Treble (Nov 2026), Ember (Sep 2026), and Triply (Apr 2026)."
+   "text": "New brands identified by the news are Treble (Nov 2026), Ember (Sep 2026), and Triply (Apr 2026)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Funding activity includes The Indus Valley raising $17 Million to expand its premium cookware business in Jun 2026."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Launch headlines note that Cumin Co enters India's ₹6,500-Crore pressure cooker market with a Treble Pressure Cooker launch in Nov 2026 and also entered the Rs 6,600-crore pressure cooker market in Oct 2026."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "Regulation headlines mention that ISI certification became mandatory for aluminium utensils and beverage cans from October in Mar 2026."
   },
   {
    "facts": [
     9
    ],
-   "text": "Regulation headlines note that ISI certification became mandatory for aluminium utensils from October."
+   "text": "The database holds 2 funding, M&A or IPO headlines and 3 new brands named for Cookware in the last 12 months."
   }
  ]
 }

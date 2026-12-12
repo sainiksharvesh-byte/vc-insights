@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:24:02+00:00",
+ "at": "2026-12-12T21:58:46+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,20 +10,70 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "17 research papers on Indian consumers of Electric two-wheelers are in the database; 15 were published since 2024."
+   "text": "29 research papers on Indian consumers of Electric two-wheelers are in the database; 23 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (10 papers); quality and performance (9 papers); brand image, trust and loyalty (7 papers); sustainability and ethics (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (16 papers); quality and performance (10 papers); sustainability and ethics (10 papers); brand image, trust and loyalty (7 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: VinFast (7), e-SPRINTO (4), Honda (4), BGauss (4), Ampere (3), Ather (3)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric two-wheelers."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: E3 Trion (Aug 2026), River (Aug 2026), Ather (Jul 2026), Honda QC3 (Jul 2026), Vinfast Viper (Jun 2026), CollarEV (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUG1WSUFKV0R6QTZtUDdZalZZYXhDVUQ2QXVaNXV5NnV4Tk9rNVM5azljQnEyMXlGblhvd25NcDlKczJVN2diSXZUd1VGYWREOWdLSWU4ZUpIczY2R0p0a1F2MktnUXlJN29jLVdNYnhlWmJNM0NTRVNwcW9mbm5yNHprTHhGbjlTZFp1UDhybWs1NGtKbjc2ZW9xelBJdGtzUkJEZmhwVFpDNkxpVHNsclhSZTRvMGlNZWZoNkN1WUJxWmN1MkJV0gHMAUFVX3lxTE5xRnpJMXVEOVFra0poeXhtbC1oY2tueTctay1LY3NVUHZYMlo0ZHJLcU5Bb2VTS3YwZW5xZWd0VEhOWmNEalBsUzZTUG5qTHlQTWRiX2JPdFEzODFiYXRGM0lmZGVZQU1PNlozaUx1bVFFdmdiVDBBaTduTUx6eVNmQlVZQkY2c1BMdmZVbGQ2ektPVS1sZEJkUS11bGxJUjBCYkVDbTFzeDFyNnJXZlRHNUs2M3lRN0ZrWTI0Y3BQV25GQlJqNk1JVHIyYQ?oc=5",
+   "n": 6,
+   "text": "Funding headline, Sep 2026: \"Simple Energy raises ₹1,750 crore as it targets India’s mass-market electric scooter segment\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOREloaHBtcmtlNkRadU1JRjVTOWU4dTI0M0VMMlBIY1hEY1ZVREduNXJMT0x1Zl94OVdTaVVKaGpoLWFXSERDa2N1a1pWQ3FzbVd5S090Mnp4WENfTDg4QTVMVWU3RGZtdTVIc3VaQXlERDFKNU9kd1FXTGZTaDdTQWZUMlVpeFR5MkJuNnZ2bw?oc=5",
+   "n": 7,
+   "text": "Funding headline, Aug 2026: \"PM E-DRIVE Electric Two-Wheeler Subsidy Extended Till March 2028; Allocation Raised to ₹2,767 Crore\" (Autopunditz)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbWx1d2Q0X3c4cFlDTUhfYms1SEkyMDRBWkhRbGNkN01NOERTS3ZPVkRRVWtWRXlzNnJYVU82WkVCb19kZ1hPN292clN2SmpUQ2NiQzhvVExmRTlJZjQtMWVvYUM0emJQcjVXakc5LUszVi1kenVTZmNTUDJld0d4N3BvNHNjSURXSmxON0FfbkhuTC15blFB?oc=5",
+   "n": 8,
+   "text": "Funding headline, Aug 2026: \"River raises $120 million to scale electric scooter production in India\" (THE PACK – Electric motorcycle news)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV0l4RDZ6eEg2WWRpZER5THg2MjU5ZWtneDBGN0t2dGI4Qm4wMVZFQ0llWUJUbUVuNDczQ1hRdFNiSmllbjNMS3JZNUtOQzl4YlFyMmc2bmJIUlJmb2JVRmxpM2xrRjdVYmZqSzVvN2ZWckNpN1NXQ3RJcm43MElpWDBOQjQtMHlncGZVdXJPN3hHb3NVSF9nU2wxblU0OTlzWjFMVTRCQkVYTGhXcDVxN2NjZGFMTTYyaEdsZW03MWR3aUZneHdCaDFSaGtKQ2s3cU9jRk8yel9xQdIB3wFBVV95cUxQazRXZDFEOUhxV1VhcGc2SVFNMkIxSlFfSTJCbVZPeU9ORktDWFp1cHZlWm1FQWpRaU1kVDhyV2d2TnRfb0ZUNXBRWVA3NDlVaGZQdG93RlJqWjdGSFU4M2pQTGhsMjVfRnFKQlhsWXhkN2c4YUNUeXJ3eU53bU1Gbi0tWmhvS19mZVhMSkZ1RVNyWno0eDg5Ni0xTDQ4ZG1Gczc2MmlSeUdnYlhXRTM5am1Wd2djRTNmVVJ6MVFjZUd0NS1QaEZ1TWFFM01KY1N1cFF0RDlqRy1nMkVUMHJj?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Greaves to launch rare-earth-free electric two-wheeler within four months\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFAwOW94bFhGbEZtMGJDSUFfcjJGRUJ0bjY2Y0hQNWhxUDhSUDItRmd3cHZ4VVRtenNBOHNGUDgyZGR1ckk5enN3WWpHeXhGNF9DaWxxRFFRdWFleUVvSi1yTXJ6eFRaYVBnRzVBZzI1X3h5a1N2b1NqSU5vVVhfS1NYR1E4djh1VjhrUm12NllhcmRTVHlpejBjMNIBowFBVV95cUxQVGtlS3kycndEU3gtLVI0M3ROdzFRQW0wa0lhU1lMLS1BU2UxcVlsR1haMXgtcU9TdnM1bExfX2J4TXdRWHctWlRaVGJFZ01Hc2lzVk1ycENUQ1ZSbC1VUl85b1pBUjNUOVdyc0U0VXJiOHpGQTZQQnM1alFveEZIRF9nOTZqcE9Bakh6LURxTDBxOW4yRkxlUlMtS281ZzRjblhZ?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"VinFast India To Launch Electric Scooters In Early 2027\" (CarAndBike)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbFVOejhqejBNY1ZHMm45SW1KRVYtcnNHLXNmei15bkdhckFiaEhmdVdybXpEcEZ5Uk1yVmktXzMtVDctTHZLZDg1UVpOUHpScEhTNVFQSkNXUThlRHVhWjVVRWRjbE1CQlFuZHdkSWVOdHJSeGdYMzlHb0lCZkk4ZjNNS2JFVVg2dUFxTC1HcmJkU21BU2xrT0UzajFsbkhsS1dmcGlsTDVzSlNjSEpxR0NUUzZHcFFxZzdjUlRfLXUtZGNYaklMZ2VBdHpCc3RjN1FyZVBqMnBjUdIB3wFBVV95cUxQVW16aExUYmhTSzgxQWVlcjdSZ2ZrUWRNU3RWekJjMHpMbXRHZjlXN0MxNFFRRTNPMHFGSkY3d0dlYnBzOTZZU2YtM0JTUk5FUTQxOVpjYkpWd25iZXRHSmFNYW10Y2lWU0ZON29aT3h2Z1ppZTNScXpjNXE4T2FGNm5yOTE3ZUVVc2ZqWHZmaGE5TVBkbmFxa09uUUhpeWV6YlFEd0ZJR3V0clpxbE44NnFPc1ctMUNWU3lNcGdvNkk0UWxZUEJlOXVLMmJnV1pOVUQ3Sk8xVkpZTGV2alM0?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"VinFast to enter India's electric two-wheeler market in first half of 2027\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkhfVlRGZmEzQnlTdzA5MXd6bmNpTVktbUlWRXBPRWUwV2Z6TXl1SUpfYXJZVGtBWW43UGxmMDQwbHJiT1FzZFBvUnVraTFoQTRadU9NQktmYUd6YlFIblJWazZnelZ4MnliSGZRc2s0RlctZV9DS1dpUnY1bnlBMzA5NG82TVctMEpjckNQQjU3YUpHaGJXRU5oeWxBZ0xXZ0HSAacBQVVfeXFMUHlqOEl2NVFRSDNOMG9jV2tkQ3k0V2FlNFJkcUZySzVOdVFqcVk5bFE2a2YtTDFpMzd4b21DSDVXU0lPaWI1THJkcDRraHNnUEY3LXNkWHFrdUNjdXdBZTFOTzMzQ2FSTzcyVnJLSllrSXR4VGg4aWp0d014YThtTG9YRTNwSEU5WkpTM1ZpTnRpVk56ZkhpczFQaFNWREN1c3NWTU1YTVU?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Upcoming River e-scooter spotted testing before launch\" (Autocar India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnlENnU0cUVoT1VTVW9DNTRVSzdZZnJrMlJiTjdGdVMyQVRxTVdYUGlDM1hEckdHQUJrdGlRMGJBTFNaZUNSQXUzU01aSXR5eVZNNy1MdU53UllZMDFPY0duNlQxci1RM0Nwc0t3eDVoR1U5YnVzWjRyYkF3UlY4N05aUXoxbGR4eXc2YkVSekFjT1ZxMzU4bEFvN3MyZW5ON2cta3pZVEM?oc=5",
+   "n": 13,
+   "text": "Regulation headline, May 2026: \"Income Tax Benefits For Electric Two-Wheeler Buyers in 2026\" (CAclubindia)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 16 new brands named for Electric two-wheelers."
   }
  ],
- "facts_hash": "a5060dbaca2c",
+ "facts_hash": "881144c61f1b",
  "id": "electric_two_wheelers",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,25 +81,36 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'E-scooter' was 30,766 in the last 12 months, representing a +21% increase versus the previous 12 months."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Electric two-wheelers did 49 points better than a typical product."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (10 papers), quality and performance (9 papers), brand image, trust and loyalty (7 papers), and sustainability and ethics (5 papers)."
+   "text": "Interest in electric two-wheelers is rising relative to other products, as readership of the English Wikipedia article 'E-scooter' increased by 21% over the last 12 months while the median product changed -27%, meaning Electric two-wheelers did 49 points better than a typical product."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric two-wheelers."
+   "text": "The most active companies named in business headlines are VinFast (7), e-SPRINTO (4), Honda (4), BGauss (4), Ampere (3), and Ather (3)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name price and affordability (16 papers), quality and performance (10 papers), sustainability and ethics (10 papers), and brand image, trust and loyalty (7 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    5,
+    6,
+    8
+   ],
+   "text": "Recent activity includes funding headlines such as Simple Energy raising ₹1,750 crore in Sep 2026 and River raising $120 million in Aug 2026, alongside new brand launches like E3 Trion (Aug 2026), River (Aug 2026), Ather (Jul 2026), Honda QC3 (Jul 2026), Vinfast Viper (Jun 2026), and CollarEV (Mar 2026)."
+  },
+  {
+   "facts": [
+    7,
+    9,
+    10,
+    11
+   ],
+   "text": "Additional developments include the PM E-DRIVE Electric Two-Wheeler Subsidy being extended till March 2028 with an allocation raised to ₹2,767 Crore in Aug 2026, Greaves launching a rare-earth-free electric two-wheeler within four months in Dec 2026, and VinFast India planning to launch electric scooters in early 2027."
   }
  ]
 }

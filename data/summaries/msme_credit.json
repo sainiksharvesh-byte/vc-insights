@@ -1,24 +1,74 @@
 {
- "at": "2026-12-05T04:49:08+00:00",
+ "at": "2026-12-12T22:28:54+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
+   "text": "Readers of the English Wikipedia article 'SME finance': 4,107 in the last 12 months, -57% vs the 12 months before; the median product changed -27%, so MSME and small-business credit did 29 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
    "text": "14 research papers on Indian consumers of MSME and small-business credit are in the database; 9 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
+   "n": 3,
    "text": "Factors research findings name most often as drivers of buying: quality and performance (3 papers); sustainability and ethics (2 papers); price and affordability (2 papers); advertising and promotion (1 papers)."
   },
   {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Nomura (1), SME Growth Fund (1), BNF (1), SEPC (1), Wintality (1), Channel Capital (1)."
+  },
+  {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for MSME and small-business credit."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: BNF (Sep 2026), Intellend Technologies (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ3FDd1ppdGZXSjVrWDdUSjNoeU9MUC14dm11djdRTEFfcER6MkxCVFQ3dXBxSzRJTjFfdnBpSUkwZ2pDN2FKTEFGNGV2VzYwMWwyQzJQbGdCSTFZOU9PSS1HUHRFdWFORXVvV3ZxN3lLTW1yWk0yaEJBNTBZUEdOOGNENl90ajRSVXVid3d2X3hGVk5TZmxoSkNTTE52ck81am84TTQ2RTVpNkJSa1BmZFVVSkdLNEVQWWRvcXdn?oc=5",
+   "n": 6,
+   "text": "Funding headline, Sep 2026: \"Finance Ministry Secures USD 1 Bn IFC Funding To Boost Long-Term MSME Credit\" (KNN India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0RySjJ5LXNzUVlkdEJLd0c4YkRIVUdBN2xSY1pHSjllZ0MwSXByTUVDamhxTzlnd2lpbTVJWXhsY2loTmM4c21XNjl2bUV2UkpKYzI0SWc2ZzZTZmxHUmwwdlFnS0d2S1g3eWw0SEhKbTU4dXF6aG1MTGMwaTlUVmlrUFNUUUx2cG9iX1BXRUJON0dBTkVYRTVOa0hBWkRxNmM5aFBZMlc5YVN4LVZKaVd3?oc=5",
+   "n": 7,
+   "text": "Funding headline, Sep 2026: \"India's BNF raises $22.8M to take small-business lending beyond top 100 markets\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNHV6YS0xc1lPNkZaZVh1QklYdUROMElUWXBIbEdaTVVOTEJKM1Z6RHRLbnY5NzV6RnVjMl9MbVp2a0F4MGhoRGVqQUUtNjVTYWFRUEU1cjVJampIZlB0eWIzMlJWbUN0UFV4T1lzRlhBeXRhSUtsS2RKZW0wbHVmNl9EZW5xM0xEaHc0bS1CUXFoM2tHendFMWdBekFNMGcwbnhQMXh4UGF2cDBhNHFxV1ZwdFlfWGNIVWFlXzU1Wm56OXA3RzNuS0lIdFlkSkYwRnJER2hiNnVrWWtNZnAzdXNaWnl1Z3hBZXFpUHpSMmk0U0VxZ3c?oc=5",
+   "n": 8,
+   "text": "Funding headline, Aug 2026: \"More wheat for Egypt, India’s SEPC to acquire Wintality, Channel Capital backs SME lending platform, and GMNSM raises USD 2 mn\" (EnterpriseAM)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc21JZlpWYUFPajZSeHBkemdMMXptdnZtTURfd1FObHRHUC1xUnlQb0tvVVFwVXMyR25hRW1na2M3M1h2QW9vMUdQUnByWnF5ZmpGMVJwMmVKaUw2cGtiWkszcnpRUDVKQ1NwN0VnZDE0TkJ2ZEYtWDVGTDFCdVhjVkVONmEtbUxwaEp2ZzRpSDZvRTFwUVQydWFGdGRkV0V1dUY1N3hDZTJhX0lHUUdXYlNaTGI1MUk5RXVnMDVuMmhqNFhNNWVTd2UxOGhUUl9tMFp6OUpfOTljWk41RmJqWEpR?oc=5",
+   "n": 9,
+   "text": "Funding headline, Jan 2026: \"Mumbai-Based Intellend Technologies Secures $1.2 Million Seed Funding to Bridge India’s MSME Credit Gap\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNHRiWmJDSWtHeC10YzNZb3lvdTVYanhhZ1dNdlJEYWdiX09ZaklUQWNRNEd2aFB0T1NqVF8yWllCNkhUNms2ZG1yb0FBaHpaSF9Pa1VTbEZScWp6dDRpY3piS0J4RkJMZHpuV2ZuVXYwNTdoaS1EZnB2Z2VFWWIxRlFKTnplTkdmZnZJeS1zVzNnZ0cxUXJhemNDcWNKN1V4ZHhBaV83WHZIWFdWa09mQk5KdGNwNi1uU2dYM0hwcHpSRlcxdW04UVE5MDZnRjJMak1KdU5tQU5MY0dQMFd1cl85bHcxQzg?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"Bridging India’s Rs. 60 Lakh Crore MSME Credit Gap: Why Smaller Enterprises Need Better Access to Formal Finance\" (Mid-Day)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS01ja215VFFETWFYWVE0OHlJMk9PU0hSTVQ2UkQ0d1pYNjE3S25lU1BqRzNuaks4V2xZS19ic0tXeGJ1QmdzWW1rckZ2VnpiNEZRU2RtLUtkMVhudWxHUFRKbFV0bWdLYk9pUGpySG1WVm9aelRmMmQtUlIwcGtmUjhKU0UwU2dRaTJTWXdERDNUb0Npd2FiMWRxSlpsZ2hleXA0U2k5NVFWanByQ2pWanlkMERvbXE1T1ltVk5KVEtzaVRnRXphLVl4NFJtaDhWa1JuWXNYWkd5QdIB5wFBVV95cUxNaUl5SlFjREw3d21QendRNk5xaVJxWTVkUGd5YTFhT2JlYjRjMTdsY0VkSEppeG9JVHNkdHhpN0trLTl2Y1NxVjNSWDhpaUdYQkN1OVRSY2M0c2JWaEFKODhsczhnR0J6VnMyYnhfeXRnaDF1NDkwR1BMX3dZcmNCeFpCc3FoeENLYXRjMGVGU3p1TEJhcVJSVVQtdU9ZMnVMSHdLVTRWY1hYc3R1NWdDNVlMNmg0UWVnU1lsT3UyNU9DSkVENkZmNTFSeVByU3FDUlhNOFpfX0ZCdGtBMzhRYkpCeDNWMnM?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Nov 2026: \"RBI Guv Sanjay Malhotra urges banks to step up small-business lending for greater economic gains\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRWotRWg1UVpvZ19lRUNidXY0RUNoRlhYOHYzRHV0RGI4a01YblpKcWRHSTJwN3RSSEJuWTlzZ3NjOVZmaGNNNFduUU9abmVmU0lCdElpcEhTUHc2UWtWVFNWMG9IT05lbERrUEhKYUtlWHJKUDVyRWh4NUdMY1lqVklfNDlLaWp5M1BhNDdzNEQ4NnJFMnkxUVFhMFNWT0JrMFB4TjhtTFdhRnRNUVHSAbMBQVVfeXFMT2E0MFFOOU9xRncxNEFaMkZlQjNEZmNEakdvYmJVbndVQkE1Vm5vbk54OGRVVHczWmtLaHV0bmdaeUZHeGViaEQ5STRGSmFIaU5LMUhmMXFyYWlCaXN4dk9rZ2JqUDBOd2x4MEN6RTZ6OUlfbmxOdEJyeFdhc3M4UkxBanZJSVdUc0dqZUxpeEtqTWNOcWhPOHJmaElsX1hrdUdMLUw3d3k4LU9BeU9wTmxkQmc?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Nov 2026: \"SME lending startup ftcash gets NBFC licence from RBI\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 2 new brands named for MSME and small-business credit."
   }
  ],
- "facts_hash": "13ec7000150b",
+ "facts_hash": "5f09e8221508",
  "id": "msme_credit",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +76,35 @@
    "facts": [
     1
    ],
-   "text": "Fourteen research papers on Indian consumers of MSME and small-business credit are in the database; 9 were published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Factors research findings name most often as drivers of buying include quality and performance (3 papers), sustainability and ethics (2 papers), price and affordability (2 papers), and advertising and promotion (1 papers)."
+   "text": "Interest in MSME and small-business credit is falling relative to other products, as Wikipedia readership dropped 57% and the product underperformed the median by 29 points."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for MSME and small-business credit."
+   "text": "Research identifies quality and performance, sustainability and ethics, price and affordability, and advertising as the primary drivers of buying decisions."
+  },
+  {
+   "facts": [
+    4,
+    5,
+    12
+   ],
+   "text": "Active companies include Nomura, SME Growth Fund, BNF, SEPC, Wintality, Channel Capital, Intellend Technologies, and ftcash."
+  },
+  {
+   "facts": [
+    7,
+    8,
+    9
+   ],
+   "text": "Recent activity includes new brands BNF in Sep 2026 and Intellend Technologies in Jan 2026, alongside funding for SEPC to acquire Wintality and GMNSM raising USD 2 mn."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database contains 14 research papers on Indian consumers of MSME and small-business credit, with 9 published since 2024."
   }
  ]
 }

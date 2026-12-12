@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:29:35+00:00",
+ "at": "2026-12-12T22:06:40+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "18 research papers on Indian consumers of Fresh fruits and vegetables are in the database; 5 were published since 2024."
+   "text": "162 research papers on Indian consumers of Fresh fruits and vegetables are in the database; 46 were published since 2024. Research output on the topic changed +27% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (5 papers); quality and performance (5 papers); price and affordability (5 papers); income, age and demographics (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (45 papers); health and safety (38 papers); price and affordability (31 papers); quality and performance (27 papers)."
   },
   {
    "link": "#players",
@@ -43,29 +43,36 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Fresh fruits and vegetables."
   }
  ],
- "facts_hash": "de57ee6328b8",
+ "facts_hash": "a298937ea5f9",
  "id": "fruits_vegetables",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4,
-    5,
-    6
+    2
    ],
-   "text": "In the last 12 months, Handpickd launched Science-Less products while Bartronics India acquired a 51% stake in fresh produce brand AYOU."
+   "text": "Research output on Indian consumers of Fresh fruits and vegetables changed +27% in the last 3 years vs the 3 before, with 46 papers published since 2024 out of a total of 162 research papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research papers identify ingredients, natural and chemical-free status, quality and performance, price and affordability, and income, age and demographics as the most often named drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (45 papers), health and safety (38 papers), price and affordability (31 papers), and quality and performance (27 papers)."
   },
   {
    "facts": [
+    4,
+    5,
     8
    ],
-   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for Fresh fruits and vegetables in the last 12 months."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline involving Bartronics India to acquire 51% stake in fresh produce brand AYOU."
+  },
+  {
+   "facts": [
+    4,
+    6
+   ],
+   "text": "Handpickd launched Science-Less Products for Everyday Kitchens in Sep 2026 while Origin Fresh and GSP Crop appeared in business headlines."
   }
  ]
 }

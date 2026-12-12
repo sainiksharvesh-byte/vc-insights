@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:40:01+00:00",
+ "at": "2026-12-12T22:50:08+00:00",
  "dropped": 1,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Sunglasses are in the database; 0 were published since 2024."
+   "text": "4 research papers on Indian consumers of Sunglasses are in the database; 0 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); advertising and promotion (1 papers)."
   },
   {
    "link": "#players",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sunglasses."
   }
  ],
- "facts_hash": "45256b735582",
+ "facts_hash": "a73416aa23e7",
  "id": "sunglasses",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -63,13 +63,13 @@
    "facts": [
     3
    ],
-   "text": "Research identifies brand image, trust and loyalty as the most often named drivers of buying for Indian consumers."
+   "text": "Research identifies brand image, trust and loyalty, advertising, and promotion as the most often named drivers of buying for Indian consumers."
   },
   {
    "facts": [
     9
    ],
-   "text": "Despite these launches, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sunglasses in the last 12 months."
+   "text": "However, the database holds zero funding, M&A or IPO headlines and zero new brands named for Sunglasses in the last 12 months."
   }
  ]
 }

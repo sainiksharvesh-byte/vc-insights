@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T04:21:22+00:00",
- "dropped": 0,
+ "at": "2026-12-12T22:09:31+00:00",
+ "dropped": 2,
  "facts": [
   {
    "link": "#research",
@@ -13,12 +13,72 @@
    "text": "Factors research findings name most often as drivers of buying: convenience and availability (4 papers); quality and performance (3 papers); perceived risk, privacy and security (2 papers); income, age and demographics (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "#players",
    "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gold loans."
+   "text": "Companies named most often in business headlines in the last 12 months: IIFL Finance (3), Muthoot Finance (3), Bajaj Finance (2), Vyapar Mahotsav (2), Aditya Birla Capital (2), L&T Finance (2)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Vyapar Mahotsav (Sep 2026), Muthoot FinCorp (Aug 2026), IFL Finance (Jul 2026), Godrej Capital (Jul 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYWljcno0NWNWekMtWVVNZU5MdVdnMjM5MkxBN1pSb09ra0dfclVQSTNLcWJGUV9kV1NPbzBKNHJVa0hpdXREemc5WGQ4OUgyNGhEZm9zZS03cUZIOFNqTHhfeUxJTi1XNEI3N290cGxlS1dfb2RfVE85WDJSTUFPNF90R2k3NWE1RVdtdjZySHRsWHVVVGg4VU53dV9fUkdIc2ZHemhXVGJGN1RJWmZHQ0drcmpBU3AzbUcxUnVSLWhqLTE1aHJKeHppb0FLNUhhdEUzaTlMZWhBRzIyank3RXpHOGZjbndCUkJNcGphNWZTNFo3NVlXMtIB_gFBVV95cUxNRDNRYzJVZlpWelJWUUJkenlqVDBrU2poRjBIdE1VR1J4QXNVUWFzNFVFeFlGdFowSXA2OWoxV2p4UXdqd3ZaTWN0WjNoR1JuQjZLcnUza2Y3eS1URUxkYXlHT1Zxajh6YVdFMUF2QlEyVV9JRzRsTzIxNHJaMEVrZFlhZThSQjNLdUlsVFhiT09PTnpJUXNzRFZ6SDZnbVVVQWpDV0c2cjdiWWdLQXpXRUExSDQ4SjY3QlZBcnYzb1VYNHFRR2VMZ1o5dXJBSFh4Zmhla3ktNF9KSEdVajJvdjlOU1JCR3FlVGNTWWhPT2Nib3l5V01vLVE0bndUUQ?oc=5",
+   "n": 5,
+   "text": "Funding headline, Dec 2026: \"India's Rs 23 lakh crore gold loan market: Who is funding it and who could bear the biggest risks?\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUnExZUV5ZDVyRTVKZVZodWQwOV84dHJIWGFfYkJPNFF4TGZyRWFMTGM5Um5HcnNKZV90VHQ4bnRaNDA0WnVCLTh6THUyMUFJWFdMM1BySUs0cGJaOGJhWjBYMHg2SWY2VFh1MjFhYTNkSVFhN0R2UjY1dXVUNXhRVmw5WXhqWDZFUG03Z3RrVzh4d2o1dXY0eEI2UmtyU2dmOFZMQ29jajZ6bFFLRS1heGNR?oc=5",
+   "n": 6,
+   "text": "M&A headline, Nov 2026: \"Mahindra Finance Rejects Gold Loan Acquisition Claims\" (Kalkine India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa05jeG84ZGZIX2Y1VFNfTDRYaFIzOEJLZEwwaDJPSUlJTUlTSXNjd3IxSGZyM0hvUk9ScjFuamRxWlVMbmEtSG1QN1Nqc1RLcVZ6dFJKNjFkYU4xYllNaUw0US1XMVg1M2F4WkdmTTZLeGxTektNa1JCZWo4bHRnMjRSd3l0bUNldkU3LVNpTmhNZlFEYlRNcUM0ckllVzI1TjN0cERfanVIeGVMOTlDbTlseHI?oc=5",
+   "n": 7,
+   "text": "M&A headline, Nov 2026: \"Blackstone to Buy 15.5% of IIFL Finance in $532 Million India Bet\" (Bloomberg.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjM2dW1DQk54Ykl1NWYwVG1zbWlUbHhWSWdWUkFFa3ZhUXNKSTVaRkdkelZ4Q2VfTzRMeXNsZmtXSmt5czA2V19lOXZKMFJnb3k4THVUSmpNVWpNSEJRYnpEVVFuRmpETWtyVERXeG9fU1N4bXRsYWN0bkFuc1BCUk1aUUdJZXBiN25TdDNkQzVCWmpZ?oc=5",
+   "n": 8,
+   "text": "IPO headline, Aug 2026: \"Indian gold loan lender Muthoot FinCorp files for $314 million IPO\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JX3p1SndxRHhqbEdNQXVERGRvc19rV3lCWWljcTZxZFE2Z1RDckFVVlNBOG5TREtOTFA0R21IN3FNeUwtV0ZfSS1jWjRBamZ0ZmV4Nm5USGNURlpOYzR5R0RXdWo?oc=5",
+   "n": 9,
+   "text": "M&A headline, Jul 2026: \"Godrej to acquire Kanakadurga Finance’s gold loan business\" (Law.asia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMDNuOEpWci1JWDFmZUZVNVlmMEV4cEZINnRRa1hxN1Ztd21FSUJwZ2poMlJIV19tUWl6eDFSMHM5X2FrNW5oU0ZFR3A0bWJnTjl2dGREbHotNEZmaUplM2JmRkc2X1JhUmJUcmRMTVd1V1VObEpDNWtMaWtsQUM2TUNIY0l0M09DMzQ1eHVXeTVEbGl2OTdNdmtIbE9tT1BSbXRfWXVfcjh1MWlaUExDaFhRZFMtM3pRS21WOG95T3FCRW5BU2ZXc0wzWnFlcW1meTlQX3E1Nk8wWkXSAeABQVVfeXFMT09kWkJpSkRzdnJYZjU3VDJNUHdrLTBFZm9ZOEpKMTJuZ3JnclBuREJTU08zd1ZMM3oxeXdyRG9NSlFfY2cwSldvdkhqLU5ZdTI3Z0ZYWVhqQm1ZZVdRWFdfUjVGa3hMbDVRZ3ZkMzN0VEpmNXQzQTE0QkItTTZ4dDVOWkFfeG4zQXlwYnVGZ2s2bmhRbXViNEVjaVZfZHZkUVVOOXpIT0xVcUNwNU1qeFhvVnI4QktnMnVRLWFXZXdpcW9HVm4yS2VtTFY5SGNoWm9VZkxSYjFoZjlQTGJCTUg?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Sammaan Capital joins gold loan push by large NBFCs, to launch in 16 branches in Q3\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObmRuQTVHRVNuZGpHZ3Y0aE8yU050Q2c1RzVjWkpSNWhHNzB5NHJTRzRBQjVacFpqRDR5UmUyTjJncUV1MzZtTmZDWVoydDRYdXNmZWtQZFdOSWwzU2lQVWNSTTBvNS0zcVl5bGI5UVpLU0NiQkdfM29wOUhhLW5SY1Q5RkhwQmZJT25DSGk5TVM3WkgtTFY2TzBvZ0FCZy1wcFVJTmVjaXZCQnBDUGxrZVI1WGtkU0U2VEQ4dk1vSlZBLXhOSDZNeFQ5ZURiUEt0M1h0Ui1EU2xaQm1RaTJLZ1d6dk9DaXg0Um5xMw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Sep 2026: \"Capri Gold Loans launches 'Vyapar Mahotsav' across India, offers Gold Loans at interest rates starting 11% p.a.\" (Investment Guru India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR3lrRGJsT3FtLU9EZUwzWDNqLWV2dDZfWkUtMG9mQUgydWJXUmVyZ1RVakxsLXZMY3hOdkQyelJ3bk9BaUVzWWNNa3R0aXdHRzlKaGg1SXdfV2pQUUw4d2RMNG5sdmk1R0huMDFjaTFmR0ZEQnFWWHZoX1VNNGxoWUV1RDNBdDVjeHp1dTVKTExfQmR0VEJHd0tCQlEtZW1GYTlubFdnN19vLTkwaG5KbjNudXpwVjN0VTlKSU1VclZFbFlKWUtxNmNTV2JVNTlBU3FuOXUyLUtvS0NrWjVIRE4zQmVvZ1lNVHhj0gHwAUFVX3lxTE95TnhLMkZ4RHNuUUtRUS1sZ2NsQkR2TERZZ2pqM0xwanlOdGNMcjFDQTBnZVZhaUJDMUx1Q0RScEExWmx3SThzNEZHQkpUN3VRU014bkZiYWJUMmQ2UGo0MmV4cWRSdGJ1Yy02aTctdHdvYkdOaC16TGxBVEY5ZTlCQlRINzNoa18xWWx2SHZnUm10alVQOXN3UmphY3JYREpfY2pkX0pqbUpTWTFKdnl2QlJHSnl0MDRMUVZyRlBVZ3ZDbVE2OWR0bHFVakhGWWJCdGdwb2w3bFNBVGRIb1lNUXRjNjl2R1I3ZHFMUDlsQg?oc=5",
+   "n": 12,
+   "text": "Launch headline, Sep 2026: \"Capri Global Capital launches Vyapar Mahotsav - a 4-day gold loan promotion\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0RRVGN5d1Y3RDdSNmVwUVFzNndtS0lpSzdZOWVmb3F2VXJfaklmMW05blRLYmRGcmVELVY5cVVUa2JCaWR4T0t6eURhSjZiOVhTSHNQNHV0UXY5WXhiTVBvSjI3Z01teXdfSnlYVXVfMlNRRFNRN0JuMFpTVHlNTDFTY0VYNnFIbmJBemFNdmhpcVhDSGFkb0JaMUVyb3QtNXFMQllDaVNlSEFVNnp2RjFjdGtNTlNld1lsRlVyN0d6SWVJQWfSAcsBQVVfeXFMTnNFZW5xWlZkMHlOQ3JMakxvdnVlWXZ4VlVrbkxIVmVSeVZlbHFBUnZNN1ctWXNGR2UxTWI2MmFFT3dwRnhFLUhZdGlHRzNoV2VrYUVsWDMtR1p5UnpXVmxvQVVpZ0xnWWRieWViSHNsLXpOQ0xGdkkwdlRvUFMxcVc3Qy1hVXJXUTNsRTNZR09rdGlqOWZxNkRwWHJqTk53bG1CWl9RbE5QbFR3czdQeHN0SzR3NGUzN3BJSmltYm1kN0d2Qk1qZFh0eGs?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Dec 2026: \"Gold loan exposure: Why RBI sees no systemic risk despite price fall\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1dwazdldHRmdnBCTHhmc25oaW10bjdCVDk0RTFyVGhTWGdvOW5PRFo1TVJrWV9fdi1zTXJ0S3hPQmg4TVFBZU82UVJhXzRWNktSVGt0NDNnaUVRalE0aEt4ckF5dmMzWmRtaGV6OEpwYktGTUZIbmRSeWVmLURhcjh4blRkU3FHWE4zYkJOb3dCbTJYenR6NzFPMDRSTzlrTXE5azVFMndiNHliZ045SjBHVGlxT3RudVhoSXRVR1BOeUEyQ2U0WndfVGpDelI5bUNrMjdxSWNmaFXSAeABQVVfeXFMTWxsTFk2ZkM2Z1lnS2VBaThpV2YyNnQwLTduU3kzMDBUX29TWVk0NElmb0pjTnYxaUpuTUlCS1dEeXJsQ1p1TUlLRjh1Tjl0OVEtWnR0MnAyQV9jaTdscGVORXYtM1V4V05ZX080by1LdnRnbXRSUjh1clk4Rkh3X2JhRktaRVlDMDVxaFhEOWx2Y1pLUm5Mck96a1VkcnFvcE0zOXNGdldfS3VmZGlNZlFLYVBROHZLZ1BEczNvZTNhR1B5TVVSTWxVN0Nkb25MWl9PaERUNGhiWVdFNVNyclI?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Nov 2026: \"RBI steps up scrutiny of gold loans as bullion price slump raises collateral risks\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 15,
+   "text": "In the last 12 months the database holds 10 funding, M&A or IPO headlines and 4 new brands named for Gold loans."
   }
  ],
- "facts_hash": "f28593706ba4",
+ "facts_hash": "9ed8b93f166e",
  "id": "gold_loans",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +86,31 @@
    "facts": [
     1
    ],
-   "text": "Nine research papers on Indian consumers of Gold loans are in the database, with six published since 2024."
+   "text": "Research on Indian gold loan consumers includes 9 papers in the database, with 6 published since 2024."
   },
   {
    "facts": [
     2
    ],
-   "text": "Research findings name convenience and availability as drivers of buying in four papers, quality and performance in three papers, perceived risk privacy and security in two papers, and income age and demographics in one paper."
+   "text": "Most cited drivers of buying are convenience and availability (4 papers), quality and performance (3 papers), perceived risk, privacy and security (2 papers), and income, age and demographics (1 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds zero funding M&A or IPO headlines and zero new brands named for Gold loans."
+   "text": "Companies named most often in business headlines in the last 12 months include IIFL Finance (3), Muthoot Finance (3), Bajaj Finance (2), Vyapar Mahotsav (2), Aditya Birla Capital (2), and L&T Finance (2)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "New brands named in the last 12 months are Vyapar Mahotsav (Sep 2026), Muthoot FinCorp (Aug 2026), IFL Finance (Jul 2026), and Godrej Capital (Jul 2026)."
+  },
+  {
+   "facts": [
+    15
+   ],
+   "text": "In the last 12 months the database holds 10 funding, M&A or IPO headlines and 4 new brands named for Gold loans."
   }
  ]
 }

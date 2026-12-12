@@ -1,21 +1,21 @@
 {
- "at": "2026-12-06T15:44:51+00:00",
- "dropped": 0,
+ "at": "2026-12-12T22:32:29+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Pasta': 408,405 in the last 12 months, -15% vs the 12 months before; the median product changed -27%, so Pasta and macaroni did 13 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Pasta': 408,405 in the last 12 months, -15% vs the 12 months before; the median product changed -27%, so Pasta and macaroni did 12 points better than a typical product."
   },
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Olam Agri (1), WickedGud (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Smith & Jones (1), Olam Agri (1), WickedGud (1)."
   },
   {
    "link": "#entrants",
    "n": 3,
-   "text": "Brands the news calls new in the last 12 months: WickedGud (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: Smith & Jones (Sep 2026), WickedGud (Dec 2025)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ2hrREd4VGZtQXhBclM2enNDWnZOWTBmd3Ntb1RvRmowX2hDa0ZFeWt0Q0d5U2ZoeFU0Q0tsNEljZ010cnpmV0t3TC1IYjRZQWp4Rk1kOW1pSnVxQ0pHYmpXT0pUZC01OVVBcHZDUGxXYjhELUV2QXhRZnVydjZabzVKenlHWk5xTy1UM1ZTVzFpUkMxNmNQenVFdXpRTmcyYkQwRlBGVTlrcWlMM3Z1ZXZlT0xVWFZIcE0yR2VFZGFET3JjV0J4TFI0TdIBywFBVV95cUxNZ2hrREd4VGZtQXhBclM2enNDWnZOWTBmd3Ntb1RvRmowX2hDa0ZFeWt0Q0d5U2ZoeFU0Q0tsNEljZ010cnpmV0t3TC1IYjRZQWp4Rk1kOW1pSnVxQ0pHYmpXT0pUZC01OVVBcHZDUGxXYjhELUV2QXhRZnVydjZabzVKenlHWk5xTy1UM1ZTVzFpUkMxNmNQenVFdXpRTmcyYkQwRlBGVTlrcWlMM3Z1ZXZlT0xVWFZIcE0yR2VFZGFET3JjV0J4TFI0TQ?oc=5",
@@ -40,43 +40,48 @@
   {
    "link": "#entrants",
    "n": 8,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Pasta and macaroni."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Pasta and macaroni."
   }
  ],
- "facts_hash": "a2885062893a",
+ "facts_hash": "9963a1179870",
  "id": "pasta",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4,
-    3
+    1
    ],
-   "text": "In the last 12 months, WickedGud raised Rs 20 crore in funding and launched as a new brand in December 2025."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "Scotland's Tony Macaroni is entering India with a launch headline from September 2026."
+   "text": "The median product changed -27%, so Pasta and macaroni did 12 points better than a typical product."
   },
   {
    "facts": [
     2
    ],
-   "text": "Companies named most often in business headlines include Olam Agri and WickedGud."
+   "text": "Companies named most often in business headlines in the last 12 months include Smith & Jones (1), Olam Agri (1), and WickedGud (1)."
   },
   {
    "facts": [
-    1
+    3
    ],
-   "text": "Readership of the English Wikipedia article 'Pasta' was 408,405 in the last 12 months, which is -15% vs the 12 months before."
+   "text": "Brands the news calls new in the last 12 months are Smith & Jones (Sep 2026) and WickedGud (Dec 2025)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A funding headline, Dec 2025 states: 'Shilpa Shetty-backed noodles and pasta brand WickedGud raises Rs 20 crore in funding' (Indian Startup News)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A launch headline, Sep 2026 states: 'Scotland's Tony Macaroni to enter India' (Spiritz)."
   },
   {
    "facts": [
     8
    ],
-   "text": "The database holds 1 funding, M&A or IPO headline and 1 new brands named for Pasta and macaroni in the last 12 months."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Pasta and macaroni."
   }
  ]
 }
