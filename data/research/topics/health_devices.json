@@ -1,0 +1,41 @@
+{
+ "fetched_at": "2026-12-12T15:59:25+00:00",
+ "found": 91,
+ "full_at": "2026-12-12T15:59:25+00:00",
+ "id": "health_devices",
+ "papers": [
+  "W7222276838",
+  "W7117770814",
+  "W2900971842",
+  "W3026545805"
+ ],
+ "query": "(\"BP monitor\" OR \"blood pressure monitor\" OR glucometer OR \"pulse oximeter\" OR \"digital thermometer\" OR nebuliser) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2900971842": 0.32,
+  "W3026545805": 0.3037,
+  "W7117770814": 1.1385,
+  "W7222276838": 1.4805
+ },
+ "years": {
+  "2006": 1,
+  "2007": 2,
+  "2009": 1,
+  "2010": 1,
+  "2011": 2,
+  "2012": 1,
+  "2013": 1,
+  "2014": 1,
+  "2015": 5,
+  "2016": 1,
+  "2017": 4,
+  "2018": 3,
+  "2019": 5,
+  "2020": 10,
+  "2021": 10,
+  "2022": 10,
+  "2023": 4,
+  "2024": 4,
+  "2025": 14,
+  "2026": 11
+ }
+}

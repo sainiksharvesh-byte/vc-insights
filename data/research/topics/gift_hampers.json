@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-12T15:58:34+00:00",
+ "found": 13,
+ "full_at": "2026-12-12T15:58:34+00:00",
+ "id": "gift_hampers",
+ "papers": [
+  "W7163211304",
+  "W7163147558",
+  "W7163173397",
+  "W7163267076"
+ ],
+ "query": "(\"gift hamper\" OR \"gift hampers\" OR \"gift boxes\" OR \"corporate gifting\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7163147558": 1.3605,
+  "W7163173397": 1.1213,
+  "W7163211304": 1.6,
+  "W7163267076": 1.0295
+ },
+ "years": {
+  "2015": 1,
+  "2018": 1,
+  "2023": 1,
+  "2025": 1,
+  "2026": 9
+ }
+}

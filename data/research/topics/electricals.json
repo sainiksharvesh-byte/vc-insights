@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-12T15:57:39+00:00",
+ "found": 13,
+ "full_at": "2026-12-12T15:57:39+00:00",
+ "id": "electricals",
+ "papers": [
+  "W4405865478",
+  "W2896591232",
+  "W2947954591"
+ ],
+ "query": "(\"LED bulb\" OR \"LED bulbs\" OR \"AA batteries\" OR \"extension board\" OR \"electrical switches\" OR \"smart plug\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2896591232": 1.532,
+  "W2947954591": 0.7525,
+  "W4405865478": 1.6
+ },
+ "years": {
+  "2012": 1,
+  "2018": 3,
+  "2019": 1,
+  "2020": 1,
+  "2022": 1,
+  "2023": 1,
+  "2024": 2,
+  "2026": 3
+ }
+}

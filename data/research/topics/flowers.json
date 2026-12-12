@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-12T15:58:42+00:00",
+ "found": 60,
+ "full_at": "2026-12-12T15:58:42+00:00",
+ "id": "flowers",
+ "papers": [
+  "W2992547678"
+ ],
+ "query": "(bouquets OR \"flower delivery\" OR \"fresh flowers\" OR \"online florist\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2992547678": 0.2777
+ },
+ "years": {
+  "2006": 1,
+  "2008": 2,
+  "2010": 1,
+  "2011": 2,
+  "2012": 2,
+  "2013": 1,
+  "2014": 3,
+  "2015": 4,
+  "2016": 1,
+  "2017": 1,
+  "2019": 3,
+  "2020": 5,
+  "2021": 3,
+  "2022": 3,
+  "2023": 10,
+  "2024": 5,
+  "2025": 9,
+  "2026": 4
+ }
+}
