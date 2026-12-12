@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:46:50+00:00",
+ "at": "2026-12-12T00:16:43+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,106 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Weight management are in the database; 2 were published since 2024."
+   "text": "114 research papers on Indian consumers of Weight management are in the database; 44 were published since 2024. Research output on the topic changed +60% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); perceived risk, privacy and security (2 papers); quality and performance (1 papers); convenience and availability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (33 papers); income, age and demographics (32 papers); perceived risk, privacy and security (25 papers); quality and performance (14 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Novo (6), Eli Lilly (5), Dr Reddy's (5), Mounjaro (4), Alkem Laboratories (3), Sun Pharma (3)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Weight management."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Natco (Mar 2026), NATCO Pharma (Mar 2026), Zydus (Feb 2026), Elevate Now (Feb 2026), Win Over Weight (Feb 2026), Sun Pharma (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2JWbEhma2pyTkJRdHdjR2ZYS3Z0MTlxRjIxeE9hWEplMWp5bThBMDBWb1dSSy10c2NfRXZJTUZPSFp0WUdwOHRIOHZjV09qZ2hZWXNoY2NWakd0N3prVk4wUU0xaUdMRkl5bS1qbk5IcU1kNFFsUWRpbzBDd0I1Zi1UN1BFdExnbFUzbUVqRU02bERWMFRXYktzNF9yZw?oc=5",
+   "n": 6,
+   "text": "M&A headline, Jun 2026: \"UK's Voy acquires EarlyFit to enter India's obesity care market\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQU2JqbmN1aHJWQ3RTNkFmVmRDOFJBellHRWxDRFZod01ka0x5TXJMSGVXR1Z6RVFoN184di1vcktJcGNYY0h0MHY2aVMzSXNqMVpmY0VYNnVid0FWZ0VGZjlkRmhZMVBIYmdGdkdrV1QyS3V3WVZPbmpadHA3TDIxOGw2SmVlTnNvS21qSFRFZ0ZaZnF3QmoxbW1xZHJDUUY0UDhuN2huOG5XRDY5eU5RaXdyWkc2M3kzUmROZEZyUTVwa3hyMkVVVzB6NncwUkZWSmdkdGhKZTdMQ1RyVHhFeFRMTnVJOUh0ZTBZNEZ0NEdoa2ZMclg1RGNVMWMwbzZ6UUF4UzI3WmQwUjBPWExkWWl2bmRYYktyMDZpV0ljVHVneGVxNjNsTWN6SXhSaWlFOTRkS0FzTmtocU1Oa0dxTnZYTjJkQjVWZEZXM9IB0gJBVV95cUxPTW5sdTZpZ2lqUGlDQ3FrZGZyaWtOTHZBOWMteWowbm1PdDNQbFFIN1BoZDhsQnlGUThEM00zMmF0cjJhYzRiQXo0VFBXcUZXTFkzMjNFNUtpQTJJZ2tUc2FYcTJfekl4RzduMzVmU1ZtcF83OF8tcGxjeDYzSFlvTC14Z1NsajRLWmJ5ZmVHT2RwMXNTdmdPQll3c3d1VHJwMFNJWHNhQ01CcUY3c2M2dFd1dEJzNGw3OXlxd0I0RndNZkIzcWFXUjE3YTlOaWhBcUpZN3BMTXhacWFIaVFYQXNCN2xwYk52ZkpsWVR0a3c0MHhkLVZVcHMyS3RWZmxTLWtyd016ZjR5STdQTHk4OWxwZ1B0ZGJhVEVfdm9pWXNoSFZ1TDh2VTNiRmFON09wakZNQ2RibFdXZ1g5cEgwTml6UzFyZ0xMeTVGVTRhVFYyUQ?oc=5",
+   "n": 7,
+   "text": "M&A headline, Jun 2026: \"UK Digital Health Leader Voy Enters India Through 100% Acquisition of EarlyFit, Strengthening Presence in the Fast-Growing Indian Obesity Care Market\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWV0OUNXVGFEXzlMVmR0T21SVmxMM0JfanZXOXQxVkpYUDJLaWFMYXk1S2xmOFB6RE5IVDk3U2Qtcl96bFhGTE4wTTJ1aEFzUXpaYmhhQU1KdnFNdXdMV2p0aWdvak8xb21aWHhURmRWR09mUkU5c3MyMVFxOTdkclpxYWpEX1VNTUVKOG41VjdHZy1mU0FCRk9feF9Sb2NETFFCZS0yWFZvMFhrMllDYkxiVElGODRtVXVoNFdLZTJWbzdnY3hqZzgzVHNWaG_SAdwBQVVfeXFMUG1kUEFpdjBPcHJFMTNUUExvMjM2N3hMaGhENUowaHV5RzNfVmZRcmtkSjRhMlBLd3F4Z1B4WjZZUk0zbDJkSElpSjhxWExjOFR2VmRnWExWSlRjQ1MwMkh2a1dnRERIejNLN3pQWFpOaTd5X3dmek1fdGlHbmNIamdOaXhRN3NiY2lrTk10YTVaRFM5MGZtOHBKZzlPbXF5R1hxYVRVR2kyUWNoSW9uUS10c0p5NEd5YmlpbXBkcW1lc205ejFORTJtdnVqN3hNUTlmX3JqWnRLeGN2Tw?oc=5",
+   "n": 8,
+   "text": "Funding headline, Feb 2026: \"Elevate Now Raises ₹18 Cr in Seed Funding to Scale India’s First Clinical Weight Loss Platform\" (Outlook Business)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQjVwWmRJZURqajZOZkRicTBXSFRCZ2VySnFnRE1mS3I5SERXTkptVmN0amlBVFpHZlB6NHdHb3lkc21ZLUtUV1VUUUpqbWwtY2x0WkdQb0RjV211aDg3OUhuck9CS3lBOUZ4SHJpVGE2T3hCU0RqaDZWc285NnhTdDQyVDlnd0JlQ3R2N0hTeXFmWG9PcVMtNlhBRm42eVo3dFdrXzVmeXpJanAtQUdfM2wyQzZqM3ZTVmZjNDB1eV9JZmVnNk1jNzhhONIB0AFBVV95cUxPUkRFTFlabDJvcFZfN2o4TnU3SjVjU2d4bkVpdjJldU5sbDBTS2xUazRzUXd6andWd0l3bDZrUlV2eWpNamZKa2hfeTREektfWG1wMVdTYmxhODBDdk52WEhZY21QLUpCLW1HSTVyU3ZRS3hORmdYZ2dibUR3cTFtakhNMXB4SXYzU0xUQnhkaFU2QV9wLUF4Q0ZnWlRnWmFGX1Z4dktFV1hraWM2S2FnMzgyenZRZjR6UVhkb295VFg4MElJSFY0aUFSaVJRU0ZN?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"Exclusive | Eli Lilly ready to launch oral obesity drug in India, awaits regulatory nod\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV0VOYTZzak1TS29Eb3ZSdXUtUGVHaktzQWw5NnEyMG5rQmUyVjUxWXhpRlNPZGxjaW81dUFhUW5QdGxObkJfajB3WGFIS3ZMNWRlVWpBMXh1bGZDelQ0cnlsVmtMbTZzaGRPeG5Jc2NUclBqN2M0b29NdFBMZ1M3YWlZVV82aENXZk9DZ1ZzV3JTZW9vUm1vdzRZdXVtb3lpbmRnYVM0SXlsT3dTSE9lOV9DTUFSWjIwX045eEpoX1JVbGVZVWhSa3dTRDhuaGVlYzMzWXdB0gHbAUFVX3lxTE5QNnNTTTBFZVVMNUg0cTZxTy1sS2d4b0JPZVY5cDhzalVFLVpnY0xHaHhPRFhGM0lDc0ROZUE3VmhwNV9FRnZGZHVNNW9KVmI3SUxCT3g0dmstWkUzcmgtMFV5ZlcxTkNqek9UZFE1VGN5YmhITjB5ZjFWQWNqVjRtaFNzR3NzSjRPMzZZR2s1ZHd6VnpfN29PQUljbTZqMzcxR3l1Z1RiZ19RN19feExuZWEzTlFTYWF5NTlzWUxaa0Z5SW9paHFqOWE3aVZsSlRCMzd1a29Qb2cwWQ?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"Eli Lilly’s obesity pill could reach India in 2027; CEO says launch awaits approval\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHFsMVJGQXUwd3o2OC1SWXVKQ25HdTRQUXJYakJaOWJ0ZFhWelpwQ2hCTTVaZko2NWNuR3JPWFNpWFZxYmZ3c0dYdHQyWU5PRHZJNW5LQ0dCb2JPRU1CYk5tSWRHX0lIVjlyaE5iQ2doLU9hZm4yaFlXa05DYVpqWjZjQTh6cGkwVnVYbnJDamo2RGc3a3FWUWJoeGllZUU?oc=5",
+   "n": 11,
+   "text": "Launch headline, Sep 2026: \"Dr. Reddy’s launches initiative to train India’s obesity care workforce\" (Express Pharma)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNREE5eFhNWWt6Rkh5R3lNNmRjTEF3YU43b1M5RmRmQVJNY0ZCZEdqc3MtZDhnY1RSX2NnellfYl84VjBmVGtFN2lUbDZ2VTRubkZvazhLZVBYMi1lcmdPX0JlSnp1cjMwMURIUWZ1T2JQMXVFXzkwb2tNU1Ytc2l1OExlbWhyWnBicEJkYndUdGtnWktBaWRNVl94b2VNWmoxS29UQTJSRW1oZEZsOTl4S1lsN2JPc3hURi10bFMya3d4R0R4cGdoellIMHJhRFZxYWVkRjlkdjF2Qy0yM1UxakIyYVVwUDhZWDVPazZ6dXhrMThGNUZsVjJPaUlUcVRONlBrYzY1dzBmU1gwU0HSAZMCQVVfeXFMTW1Wb2RxWEx4dzRiMWJUMG1fN1I3U0RqMzBXRTk1OEFNVDZUQ29uVUY5NTNGS2dpai1qQWM4d2l2LTFOR0pmRWxwUW05NVFFd25CN2xsTzBZdUFTM05Kem1IRjlvT1Z2LVBtVUl2Z2t6dmNSLXd5QUdlSWNJTzc2WkhmbmZ0QmN3QmplTjBuQTNmVUt5cDNoaVFqcHdTU0RZVEJkOENEbVZrbmt3OFRyTFBjLXE5MWM1YjNOWmR0a2RTTGNzR3lzMFY3RVVCeXNBellleGMzcWdHLUFDb0J6LUF1RW04UjFET1JuczNKUmhmdmhkaGExQThKUnZTVmZHYktlZ09OQjVLLTlGWE1BV1Q5QUE?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Oct 2026: \"India’s food regulator acts against GLP-1 supplement for misleading claims\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3g1NGtUOG9Xa2RDMkxoVVYyYnVIOWhGeXhoXzQ5VWY0YnRmeFlHLW9ZeGRZWXVPcVJlSUxmUWt5QWhxSk11Z3U1TkkxSVRHT2JlblBRbndKRkVpTGJtQXY5MV9Fbno4VmpHVGhPMG8wOUw0VFlhUWd3SDRSNk0xSjl1cWwyTEdNTmRLdWduNmt3blNVTFpCV3dvYlJvSHU4b0NocnR6bUxvYUFBMmYxQmRBbVNkNnhlS2fSAcABQVVfeXFMTUQ3NzR2ZEU0d3VscmdNa2ZMb2FsQy1HVUNrdWpmdDV4OHdWcndOeF9ZTU1qM3lXSDlmU0Y5Q292TnZ4NmtPS3pqRFFnUTJCVENDYTI4ZWRodndCTTV6aUc3T0hCRjR1dWY2SHd4TU45TnR1UzFRQXZQOXZWRm9ObWp5OGkzLVJVcUtnaVNlUFdpZ1Rlc2drbFVQOXhNMkNac0JsS3gtREppQU5CY29hUkx6X0lJcjlNeHMtVnllN241?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Jul 2026: \"Maharashtra school junk food ban won’t curb childhood obesity alone: Doctors tell you what to do alongside\" (The Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 9 new brands named for Weight management."
   }
  ],
- "facts_hash": "f089b67a2e3c",
+ "facts_hash": "07849d62d9a6",
  "id": "weight_management",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Weight management' fell by 50% in the last 12 months, performing 23 points worse than a typical product which saw a median change of -27%."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "The database holds 4 research papers on Indian consumers of Weight management, with 2 published since 2024."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Research findings name health and safety (2 papers), perceived risk, privacy and security (2 papers), quality and performance (1 papers), and convenience and availability (1 papers) as the most often cited drivers of buying."
+   "text": "Research output on Weight management in India increased by 60% over the last three years compared to the previous three."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Weight management."
+   "text": "The most active companies in business headlines include Novo, Eli Lilly, Dr Reddy's, Mounjaro, Alkem Laboratories, and Sun Pharma."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands named in news from the last 12 months are Natco, NATCO Pharma, Zydus, Elevate Now, Win Over Weight, and Sun Pharma."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "Recent headlines mention a UK's Voy acquisition of EarlyFit, Elevate Now raising ₹18 Cr in seed funding, and Eli Lilly preparing to launch an oral obesity drug."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "According to research findings, the most often named drivers of buying are health and safety, income, age and demographics, perceived risk, privacy and security, and quality and performance."
   }
  ]
 }

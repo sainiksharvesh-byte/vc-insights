@@ -1,61 +1,87 @@
 {
- "at": "2026-12-05T15:20:09+00:00",
+ "at": "2026-12-11T23:10:15+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Condom': 440,579 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Condoms and contraception did 9 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Condom': 440,579 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Condoms and contraception did 10 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Condoms and contraception are in the database; 1 were published since 2024."
+   "text": "185 research papers on Indian consumers of Condoms and contraception are in the database; 34 were published since 2024. Research output on the topic changed +29% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: advertising and promotion (2 papers); income, age and demographics (2 papers); health and safety (1 papers); family, friends and social influence (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (67 papers); family, friends and social influence (36 papers); health and safety (33 papers); perceived risk, privacy and security (15 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Durex (2), Smooth Glide (2), Bonne Sai Santé Healthcare (1), LOVE LIGHT (1), SUGANT SAS (1), BroCode (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Condoms and contraception."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Beast Life Brand (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNbHBoSHFxUXpzWEJFVDZwbnFRbExjd21zYmJtcDhZQ2gzRllvbHBCTkNPN3FkSHNyR3I4S2UxbXBFdzVKdDl0bTFZNS1EV1ZqWW1tMXdyNFlZSXNzYWlncFdObUY2eTJ3WGd3OHp6WUtfTEQ4eTJzY1BkUi1VbnFJYVJlNVFpeEtZWVg2U0pNSlZJX2ZJdkkxVEczZU9zTjdCOHRLVVlsRjlDQmpJbVhlZHpFajBncGZzM1FSdkRSbk8zT1ZVTTFSdXhFVWcwaFFWeFFXR2pmNjFuOUJGYUhiM1VkQVNmODZZZ3Y1VzNndWRTRlpJY2h2aUpObHJpMFVNbHo0cmtWZlJhVzFoOEZoUXk5cFJJbkRaRmk2LTlrS3dCUdIBogJBVV95cUxNbHBoSHFxUXpzWEJFVDZwbnFRbExjd21zYmJtcDhZQ2gzRllvbHBCTkNPN3FkSHNyR3I4S2UxbXBFdzVKdDl0bTFZNS1EV1ZqWW1tMXdyNFlZSXNzYWlncFdObUY2eTJ3WGd3OHp6WUtfTEQ4eTJzY1BkUi1VbnFJYVJlNVFpeEtZWVg2U0pNSlZJX2ZJdkkxVEczZU9zTjdCOHRLVVlsRjlDQmpJbVhlZHpFajBncGZzM1FSdkRSbk8zT1ZVTTFSdXhFVWcwaFFWeFFXR2pmNjFuOUJGYUhiM1VkQVNmODZZZ3Y1VzNndWRTRlpJY2h2aUpObHJpMFVNbHo0cmtWZlJhVzFoOEZoUXk5cFJJbkRaRmk2LTlrS3dCUQ?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"Bonne Sai Santé Healthcare Launches LOVE LIGHT Condoms in India, Including a Glow in the Dark Variant, With SUGANT SAS Indo-French Healthcare Collaboration\" (TheWire.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRVpSVUxYeEFVVzhBWFlKbkVvYm5KbGYycVF3bENkUVdvWWdYZzJ0Wk5pUHkxNTM4Q3FLUkVhallkTERCd3lPTmJZeHc0NGdka1VueHk4TDUwS0ZKcVhlS3IwS0h2VTlrVDFEelFUdTU5WklFZGRfbk5udmR1N0NQWjM5NjV0eFY4bE5iZC1UR1A0cDFTM3M0WXc1NEFWOFlqUS1ZeHROb2RDSU9Lc09IaFh5OU9SaGdqZ0JEbEZZdnNXdXNvNEgzWFkwbUQ?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Jul 2026: \"Condom commercial during T20 match raises questions over broadcast norms\" (Exchange4Media)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcDVqNXl2TXVBbFZqMTBsdUxpTW1UM0FiR2lTLUVxUWU4cjZrWWxvenNoZUpfRU4walU3bzdTOEpBSGxReFZ4UTU1Z0FMeVZhaXpObURtQ3N1TDYxaG9FeVpjR055WmRVcWU3WXdsYnB3UVlBQXltbzlheHNXdC1heHhLenRpMFhrMF8tbmtRa01iTzlodDVtcmhEdXR2c0xUdWhxZVgzaVZSR0VZcDQwTXZMZlZmU0U3bURONVZRQ3EzQdIBwgFBVV95cUxPcDVqNXl2TXVBbFZqMTBsdUxpTW1UM0FiR2lTLUVxUWU4cjZrWWxvenNoZUpfRU4walU3bzdTOEpBSGxReFZ4UTU1Z0FMeVZhaXpObURtQ3N1TDYxaG9FeVpjR055WmRVcWU3WXdsYnB3UVlBQXltbzlheHNXdC1heHhLenRpMFhrMF8tbmtRa01iTzlodDVtcmhEdXR2c0xUdWhxZVgzaVZSR0VZcDQwTXZMZlZmU0U3bURONVZRQ3EzQQ?oc=5",
+   "n": 8,
+   "text": "Regulation headline, May 2024: \"Manforce Condoms and Dolly Singh play with brand recall in #CondomNahiManforceBolo\" (BMI)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Condoms and contraception."
   }
  ],
- "facts_hash": "50144450a991",
+ "facts_hash": "9c3dd8f65145",
  "id": "condoms",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Condom' fell to 440,579 in the last 12 months, representing -37% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Condoms and contraception did 9 points worse than a typical product."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Condoms and contraception."
+   "text": "Research output on Indian consumers of Condoms and contraception changed +29% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include advertising and promotion (2 papers), income, age and demographics (2 papers), health and safety (1 papers), and family, friends and social influence (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (67 papers), family, friends and social influence (36 papers), health and safety (33 papers), and perceived risk, privacy and security (15 papers)."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "There are 3 research papers on Indian consumers of Condoms and contraception in the database; 1 were published since 2024."
+   "text": "Companies named most often in business headlines in the last 12 months are Durex (2), Smooth Glide (2), Bonne Sai Santé Healthcare (1), LOVE LIGHT (1), SUGANT SAS (1), and BroCode (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Brands the news calls new in the last 12 months include Beast Life Brand (Mar 2026) and LOVE LIGHT Condoms launched by Bonne Sai Santé Healthcare with SUGANT SAS Indo-French Healthcare Collaboration in Dec 2026."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Condoms and contraception."
   }
  ]
 }

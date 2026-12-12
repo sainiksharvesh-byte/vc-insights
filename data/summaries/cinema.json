@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:16:02+00:00",
+ "at": "2026-12-11T23:08:13+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,20 +10,55 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "6 research papers on Indian consumers of Cinema and live events are in the database; 3 were published since 2024."
+   "text": "11 research papers on Indian consumers of Cinema and live events are in the database; 5 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); taste, smell and sensory appeal (1 papers); quality and performance (1 papers); perceived risk, privacy and security (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (2 papers); quality and performance (1 papers); perceived risk, privacy and security (1 papers); habit and familiarity (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Spider-Man (4), Sony India (1), FX5 (1), Ramayana (1), Nielsen (1), KKR (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cinema and live events."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Spider-Man (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHZyX3ZuQlpaV2RjaUhzUkNXMUhUVjVQWUwxSEVHUkdNTnRPNE9CS3hsQk16d29iZkRUZHJaU3JJUHduSkVsc0hrakJIZmhWZ1l0eHdxeDZwUDZzNkF5N0xOSFZOdUppcnFIMi1oY0FUUzdhQ1lweEU1N0Izd0h2YTlDNEZ2bHI0anJLN2U5blktMnJDYjZwMw?oc=5",
+   "n": 6,
+   "text": "IPO headline, Sep 2026: \"NSE IPO gets green light, West Asia changes India's energy map and regional cinema shines -- Editor’s Picks from Moneycontrol\" (LinkedIn)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SaE5MQklMMlRCUTdtWlBJT3d6cFZla2FqNHg0SkIyNkc2SmRZSkF5WWtDZE04UjZGUS1iTUtxWTJWMDFQQzFjNWpvb0hCSmUyazRoMVFUTl81S1cxVG9aU0UzbVRyTGFja1lTSHpTWUVuWGpYRGc?oc=5",
+   "n": 7,
+   "text": "M&A headline, Aug 2026: \"KKR Takes Minority Stake in India's BookMyShow to Fuel Live Events Expansion\" (finance.biggo.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JdmJ5QS1ZX1dIbWoxWU1rOVBnVkh6R3pINjVjUndYaXVJVnNubmNuT3lwTTRJbVRjaU1ZWXNadWxmVEN3RjJZNnZ1TnppcXpIaW1FVWVtTWdYdGNlekJNbnY4bUJhMHM5UDJ5T2JIRVhiTjl6bW5aN21XRGE?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Cinnamon Box Office Launches Colombo’s New Event Calendar\" (safariindia.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWd0QUhaZS13OXluN3Fma05WWlE2aWtqQ1oyblgtLVdJTG9CX2w5NEtsSTlzSzg1bWs2TEVXbjY4ZWlLXzFLTUV0ZDNFZC1XR3o2b3JmYURJU0NjWktaT1piNFA1cHpBNG1WQ25YUzIyMFVTZjF0SlZQclY1VVNEWnR3?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Sony India Launches FX5 Cinema Line Camera\" (Machine Maker)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkFjbDV5bU5tMlhlZVkwR0NYTVkwZVpNLXNvanZJRnFlb0tPVG5sdEo2YzVJRVYyZktOT1YyanE1OVNTR3ZyVVpSZDN2RjhIdmd3TTJIbGlEZ3lDOUUtLW1CTjdBWVoyNm9Wd2tQZ3BieTB2Ri04eUZ5Zkx5WktpeFdPeGRZVnBwaG1vbmp4c2tIUFhVcngyVHVUNkc0QllGZ2NpdFNmZ1lBUUIxTGNpWkdLNlRNMDdQZmw0UQ?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"Dolby Cinema Expands Its India Footprint with Keralam Debut at EVM Cinemas in Kochi\" (Dolby)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 1 new brands named for Cinema and live events."
   }
  ],
- "facts_hash": "223464cce1a7",
+ "facts_hash": "67ec911900db",
  "id": "cinema",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,31 +66,31 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Box office' was 127,485 in the last 12 months, representing a -24% change versus the previous year."
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Box office' was 127,485, which is -24% vs the 12 months before."
   },
   {
    "facts": [
     1
    ],
-   "text": "This category performed 4 points better than a typical product while the median product changed -27%."
+   "text": "Cinema and live events did 4 points better than a typical product while the median product changed -27%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research identifies convenience and availability (1 papers), taste, smell and sensory appeal (1 papers), quality and performance (1 papers), and perceived risk, privacy and security (1 papers) as drivers of buying."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "The database holds 6 research papers on Indian consumers of Cinema and live events, with 3 published since 2024."
+   "text": "Factors research findings name most often as drivers of buying include family, friends and social influence (2 papers), quality and performance (1 papers), perceived risk, privacy and security (1 papers), and habit and familiarity (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cinema and live events."
+   "text": "Companies named most often in business headlines in the last 12 months are Spider-Man (4), Sony India (1), FX5 (1), Ramayana (1), Nielsen (1), and KKR (1)."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "The database holds 2 funding, M&A or IPO headlines and 1 new brands named for Cinema and live events in the last 12 months."
   }
  ]
 }

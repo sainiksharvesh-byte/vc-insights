@@ -1,59 +1,86 @@
 {
- "at": "2026-12-05T04:22:35+00:00",
- "dropped": 1,
+ "at": "2026-12-11T23:31:56+00:00",
+ "dropped": 0,
  "facts": [
   {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakItTUdreTVqZDNtQmhOc2FHd0h0eTNGdUdMTXRjT3VxMmVya1pwVXdULVJidHphM1VvY1JDd0hFVXczRlZ0a2FXdGFjb0ZRcV94d096NFlxd3A3amtGVUZPczFVRUdJNXU4X3NSc2lTWlducHlkRlNkTm9oRU0yeXpMVGVCc1Bkc3FfdkVtREhQOU1VN0pnSjBZNHloVTd5VE8zYUxxTXN4aWc0RVg2ZGt30gG3AUFVX3lxTE5HWURFQ0x4Q3l1U1I2Tjl0MjRiQmNnQlZhM2ZmUGVsRWtQYy1sZ21QMlhyanh6T0I1ZTZSbkJxX2IyVUVXM1hDby1aM1hIRUhOa3NKSGhSczdUb2I3aVQtVE9wZ2lUa0tWVC0xa2dKQW1HZGtsR2ZSU1QxQXlHMTFxbzBDU25BRzR6VWZySHRHNHNFTERaaWIyVVdZRjZvSVlzWEhpdmdWYkhxVVBycVRtdk5IQ3VVQQ?oc=5",
+   "link": "#trends",
    "n": 1,
-   "text": "M&A headline, Aug 2026: \"PM Modi urges Indians to buy handloom, join GRWM trend on National Handloom Day\" (Mathrubhumi English)."
+   "text": "Readers of the English Wikipedia article 'Khadi': 31,768 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Handloom and handicraft textiles did 4 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "72 research papers on Indian consumers of Handloom and handicraft textiles are in the database; 37 were published since 2024. Research output on the topic changed +80% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (13 papers); quality and performance (9 papers); income, age and demographics (9 papers); price and affordability (6 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Weaves of India (1), Tulo (1), Swadha (1), Femina Miss India (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Tulo (Jun 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrZmZtR29qYnItNFNlancwWU9RRzIzZVRlZjd3MmhzWEQzZTR1ODVjR01lYl9LUjFvM0kyRmlabDhIS3Z5dko5TjhCYnVFU3E0YUpKdldNck96WkQ0SlhzZlhYT3g3MUU1?oc=5",
-   "n": 2,
+   "n": 6,
    "text": "Launch headline, Oct 2026: \"Khadi & Village Industries: From Tradition to Enterprise\" (www.pib.gov.in)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbkZkeHRGb0NkRHpWSVlSSVYyRzl1MVQwMDFJeERLZUpydkZrUXJFbk5xWEk5QnJlTmtFRlRwMzFDMGdCalJDZHpvTlNpRm5MNm1vX2hCbDAtZ2dvWjl6RDRBdVZXdVJ5Vy15LVBrUnprODRoNEl1WlE3aVRzc0I4cm9KUDlUQjZ5U3ZFQmpJbEFqMHNHaGpic1g4ekxiS0x0U2tBYkN6NGdwMENaQjltYk1XLTgwTXh1SWxnME5Bck1ObVRXYkxlUWZWcHFKYUFwakZpOWxpdWtvMmhXUUNvOUVPYTBFOERxRDFTM1JvOG15enRPc3ROdWo4ZHE?oc=5",
-   "n": 3,
+   "n": 7,
    "text": "Launch headline, Oct 2026: \"KVIC Chairman Manoj Goyal launches nationwide special discount sale on Khadi products for Gandhi Jayanti\" (ANI News)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmdpNU93czhiMTJKdDNnUjhoeGw5cUVVSHhmM2hjclNzaE93S1NBcEtiZy1KWnlfZzg1REpEZElGemZ5R3BjN2IxYTdnRVB4aE1SV0cyOWhxa0k2VWUzUVczVjIwMEM4RDlEM1BrN3FXenRsQVd2OVdKbV9wRXNpdE5zcXFDR3YyRVZnZ3lQMWF3SXVGLXJtZ01IT1hXd0tIUmJnZDdJcmpyZmpCczdRTXNkY2RuQdIBwwFBVV95cUxPYjQzaWE4aUVXNGNZN2lyWV9pVFp4QVByMFR5STVfZGJXT1lDUHg1Qkg5MmF0Y2Z3N215Mnk4X3g0QWk0djdkUGdkbElQR21BZHUtSnQwbDZVS2VZeEd3a2pFWkdMQkdwbDB3SDlnYVo5Y044RzdSUk9qOVlhSGRla1B2cWpZQ29USHdlVzFoS2hOTzkwUjFkUFNsNEItcHVBTnlkWlQtdDhKYzhheW1NSlBVbjBuM3dOWTBJd0J4RENXM2c?oc=5",
-   "n": 4,
+   "n": 8,
    "text": "Regulation headline, Mar 2025: \"Delhi Label Hindostan Archive’s Distinctive Menswear Is Handwoven & Homegrown\" (Homegrown)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM2RDVGROMXBZLTBaZC1EREpxS0Jod2FJaHFoU0xILVRuVEJIbjBxTzFqajNKcDNQTDVOckh4dDlVZllhRnlaUkZJbVRpdU9TSFF3SENoazBfN1hWaEhLeFVxWHVDZVdCQV8ydzlBYU1SNGJZcFlCZWtsR0lGUTV1M3RQWFFxU3daNVdiS09CemRta3BoOVZGa0dPTE5NVnZldWp3NkdMMktSX3JBbGt6WmRpRHR0blA4X1pZTFZQZHBVcmtQNW1MNEFHNXpuOERBOFRIaNIB2wFBVV95cUxPZ0ZfdUpaY0Z2Y2QyNnlJRFlPVko5UWJ6b3Vmbkd2TndIQlEybGdaaUsyenplTVlVbXd5QnBmdk12TEUwR1hKU0JCNGhHS2U3eDFqV2JMRkNGQUJEZmRWdWNRdmJWTXlFRGZTbHV6S0l6TGUtc1RCeFhhbkZ5R0xha1FfYXBIX1g0c0hWLXVlMm4yV0JEMktGOU84YjFBU1dSN2JQeHRLWnBad3c2M0N2NHJNVzVkbFBVMnVzSmtJbXRxRDJXV2dXdmw2UnA3d2NtLWRGTGdiek16X2s?oc=5",
-   "n": 5,
+   "n": 9,
    "text": "Regulation headline, Jan 2024: \"Delhi HC bans website illegally selling ‘Ram Mandir Prasad’ under ‘Khadi’ brand\" (The Hindu)."
   },
   {
    "link": "#entrants",
-   "n": 6,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Handloom and handicraft textiles."
+   "n": 10,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Handloom and handicraft textiles."
   }
  ],
- "facts_hash": "618fae442168",
+ "facts_hash": "eaeffbdf5d64",
  "id": "handloom",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "In August 2026, PM Modi urged Indians to buy handloom and join GRWM trend on National Handloom Day."
+   "text": "Research output on Indian consumers of Handloom and handicraft textiles changed +80% in the last 3 years vs the 3 before, with 37 papers published since 2024 out of a total of 72 research papers."
   },
   {
    "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are sustainability and ethics (13 papers), quality and performance (9 papers), income, age and demographics (9 papers), and price and affordability (6 papers)."
+  },
+  {
+   "facts": [
+    4,
     5
    ],
-   "text": "In January 2024, Delhi HC banned website illegally selling 'Ram Mandir Prasad' under 'Khadi' brand."
+   "text": "Brands the news calls new in the last 12 months include Tulo (Jun 2026), while companies named most often in business headlines are Weaves of India (1), Tulo (1), Swadha (1), and Femina Miss India (1)."
   },
   {
    "facts": [
-    6
+    10
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Handloom and handicraft textiles."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Handloom and handicraft textiles."
   }
  ]
 }

@@ -1,24 +1,49 @@
 {
- "at": "2026-12-05T04:31:43+00:00",
+ "at": "2026-12-11T23:28:15+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Furniture are in the database; 6 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Furniture': 98,793 in the last 12 months, -6% vs the 12 months before; the median product changed -27%, so Furniture did 22 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "25 research papers on Indian consumers of Furniture are in the database; 11 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (6 papers); price and affordability (5 papers); quality and performance (3 papers); brand image, trust and loyalty (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (6 papers); sustainability and ethics (6 papers); quality and performance (4 papers); brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Carlton London (2), EBG Group (2), IKEA (1), Qualis Assurance (1), Clear To Load (1), Rentomojo (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Furniture."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Rentomojo (Sep 2026), Carlton London (May 2026), Loomcraft (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDVxMHRGd2hlNGVkVlI4QW40VlBVOXc0c3o5c19HclBOTEpBbzgyRi1wQVV3ZVRVWTVmb0Q0X3RhaXZLTFhmS05ZMDZ5bXZSdkNZNkJpWXdra2N5UlhkMHNTVjNnWncwMk4wcTB0eWM0VXNQNmg2NEJjYjFuQzRBbThDNWRtQXEyN3FkWmVjN0l2bkdCTktPcDNSM3dOeUg0a1FQTnFaOEpiRkdFRmlUYkpNTXNuUjkwSF9kam5Db0dTOW8?oc=5",
+   "n": 6,
+   "text": "IPO headline, Sep 2026: \"Furniture rental firm Rentomojo's $133 million India IPO fully subscribed on first day\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWi1wLVBsWU54d21CLVRpZHlUNnY0U0U3WGhyZFNNT3JTWnVmcE0zaUdKWUl3Wk9nUE9HYUY0U3p5WUVVMVB1NFBKeVB5N2RCV3dQVnplSUU0eklvV3FNaGVvZmhsQXBRUHpBc2FwRVUwa0wwbG1mV3hxMjlScG5mcTd4Q0Vydld6WUhUTy1NemZBUFZSaXhYRjczTVU4VTVidUxPN3lWWGRYV0kwOHY4VFI5eThsR1JnOVh6cHl0ZFo3MXA3bHRjQWk0dmUtYzZ1R0VkNHlveHg4ektTazJCTElXRGJzdVpXeHhFZ21SQVdDb3FKMlI2Ri1KSWxCdw?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Furniture quality inspection firm Qualis Assurance launches Clear To Load for textile, tile and toy inspection in India\" (ANI News)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Furniture."
   }
  ],
- "facts_hash": "8cd3178c67ac",
+ "facts_hash": "4a806b9b5276",
  "id": "furniture",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +51,31 @@
    "facts": [
     1
    ],
-   "text": "The database contains 15 research papers on Indian consumers of Furniture, with 6 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Research findings name sustainability and ethics (6 papers), price and affordability (5 papers), quality and performance (3 papers), and brand image, trust and loyalty (2 papers) as the most often cited drivers of buying."
+   "text": "Readership of the English Wikipedia article 'Furniture' was 98,793 in the last 12 months, representing a -6% change versus the previous 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Furniture."
+   "text": "Research findings name price and affordability (6 papers), sustainability and ethics (6 papers), quality and performance (4 papers), and brand image, trust and loyalty (2 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Carlton London (2), EBG Group (2), IKEA (1), Qualis Assurance (1), Clear To Load (1), and Rentomojo (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are Rentomojo (Sep 2026), Carlton London (May 2026), and Loomcraft (Apr 2026)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Furniture."
   }
  ]
 }

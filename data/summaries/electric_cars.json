@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T15:20:01+00:00",
- "dropped": 0,
+ "at": "2026-12-11T23:17:33+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -10,46 +10,114 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "126 research papers on Indian consumers of Electric cars are in the database; 102 were published since 2024."
+   "text": "228 research papers on Indian consumers of Electric cars are in the database; 175 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (60 papers); price and affordability (48 papers); quality and performance (37 papers); family, friends and social influence (32 papers)."
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (114 papers); price and affordability (82 papers); quality and performance (55 papers); family, friends and social influence (37 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Honda (12), Tata (4), Kia (4), DHL (3), Alpha (3), VinFast (3)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric cars."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: iCar-V23 (Aug 2026), Jetour T2 PHEV (Aug 2026), River Mobility (Aug 2026), Denza (Aug 2026), Hyundai (Jun 2026), Skoda Epiq (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd01YRUYtbzBvM2xsVVEySVZxd1JDUjZKTGloMHgwM2hKRDBISUxfNHFRQmVTU0hBMzBQS3NBT3VLZXIwTTJpVTR1NDMtUmxSbldja1Z2NmhBc2hlY25oUE5TVlcyR2VaMWUwSm1sSVRRSE5hb1Q5NGw5aDVTOHNSem11em82SG9icXg3THBrTzNCUVh2VHJhcEc0alFDTmlRLTdOLU5fV3U5YXAtS1VCLWo1THBSdw?oc=5",
+   "n": 6,
+   "text": "IPO headline, Nov 2026: \"India EV Maker Considers IPO as Shift to Electric Mobility Grows\" (Bloomberg.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNnBNdzRNSFpBT3dnS1pVb19lWEFueGpXQl9ZSGl2Smh5OXlEeWtWWFVZS2ZRb19rYUxuZlZidzdERFpnQk13NWtvRFFzT0RzaV9BVXdWMUdSNERIM2s5S25pcVlYU1J4ZVNaTlBxZG4zUW5DX3hiTGVIUHdZTEFfdk9HVHVsYnV6RFBVMHh3dlFYeHhDTXZIbXNBYmlmelNBQXp5WTVsejZEU1VCQkpsMUN6UFVNZWRXYzhfQnk3X1M5RzZv?oc=5",
+   "n": 7,
+   "text": "IPO headline, Nov 2026: \"Webasto Nears EV Battery Sale, Eyes $500M India IPO\" (Fuel Cells Works)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSVZLXzQtWjZWYW1oU2FHMW1BN0NwSXVhSEMwSU9HQnVLUFRPVEluSGhUS2dDRzNzb0FEb1FJQXdnNFJkRUZZb2JzcERCdmxGS1F6WFNFVU0tSXpmOENabGxZcGZxTDFHV1FRUjBtd3daUW5YQWJPV2tOa2ZBZ21pUmZqTEcwa05HWVpQc2JsdWZfYUNMN1Fpb1hRMjFRZDc2b3AwT2REcVFmRHgtMWRHS3cxYTRqNy1PeVdNRVhYaVpyTUhtUUd5OGlTdWtqUHNmbzZxamh4bHFkbXJDZDh2UnRTOEHSAeoBQVVfeXFMTVBxTm9aQlU2dG5faVJiZjF0QWRIdTQ1bHljMnVGX2x4TGRyTHpLenVueGhCS2JyU0RicE1MWlZIMDQxeEp2OVl5eF9fM1dEMlVJSGxsRU85QTF1WWVnUWZGT19TZHlMSGZaZzJTQ2R1SUE2ZW9QWkEtQUFna0dhcllNbkJsSlJQeVYxVDhwemFLU2lCZjhlSTVzYXhSOURna3phdUViWDZWbldWVkxFT1czSU0zMjlDd2o3Z3dpOS1nX1NNZi12ODhxX1lCTUkyQ3dlXzhDTlZBbFF0eFhBdzU2V09ETVZORVlR?oc=5",
+   "n": 8,
+   "text": "M&A headline, Oct 2026: \"Varroc to acquire 45% stake in Forsee Power India for EV battery joint venture\" (ET Auto)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVm1MbmNXendkVU94YzhnSmJsWTJMcDZIb1JzTnkycVAzVGd1eFRJb1NCRUR1UHpCbHFWejJRaXEwcDNxT196ZmNQNmxseUprdThDLUhvVDVGLWNWUV9SVHpsbVI0VXpnLXowTjJ1QV9LUEE2bEhLUnlfa0ZROGxORnNEUC1DOWhaNkVFeXdlaldneWxkM3dZa0U1ZUpIUDBKSFB5My1SRE5pTjUtLWhtejVPckJoZmtXWnR1ZVNoQVpBdnA5eU1JcThUamotNGYydERz0gHYAUFVX3lxTE9ZRFAzdEVkSmJ2X3l4TE9YYWVJOVVJZGtYYk9MYzFZNDl5QWk0dlZJMEhRRTNDbFQ4YmFyWWFkYjJ6THNaclNjQURVWFk2YzlOYlZDa2t6NzgzY0ZhR0FxUUdLQjdBQU1jekgtRk4yUUlnRnZrMUR0R0lqMU1MdnVLalEyTWp1UkNqNUdFeGJpY3daWnBwemVONVpmT3VZY0c3WUt3NHpMSktkZ04tek1DUWtGUks4cTR1UTJ6bVFMVXVKS0FTQ0NUeER4b0NCOHlzMC0zRHZ1Yg?oc=5",
+   "n": 9,
+   "text": "M&A headline, Aug 2026: \"ChargeZone, Landmark Cars partner to offer EV charging credits to buyers\" (ET Auto)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXgzLWFLd2RqeFUxNUNVVzVqamc5Q3BpdDVxSnBjV1NLeUtOUG5VdDg2VGRQTjF2blR1U3ByVVlSOE1ZYklHTXVrUzBtdUJvRjNTaUVOekNyWlN2ZDRzTVpQSTVaeUxnLVJHR3VfOFk2Y3ZLNUVzNkJrbjdtMkRQeHVXbzdZcXlUMTZIOTdzLWtfaDZJb3JIYUlOUDJKR3AyV0VKTTI2TzBWcmV0c2c?oc=5",
+   "n": 10,
+   "text": "Funding headline, Aug 2026: \"Yamaha-backed Indian EV startup River Mobility raises $120 mln\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeklVcTc1cklkUEZFTFE4U3UxYU1ITm02OUhhYTJSUF9HN1BIZk9sZ1Fra3Rnc2RwUlZiOEZNc05mREs2N2pkQ3BZb3ZUc1RSRVZYOXlMTDV1dUxETnB5b0pKNjEyaUhYdUhsTlU2RGZrOHlXWkRmU2lTLTlNQzRzRG90QXZRalJRRjNKbzdhVGxxQy1lMG5TQmk1VFZiZkNIN2cyeV9CN0oxMk5tZlFfeTFQQnlrMFJpT1E?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Honda integrates four charging networks into app ahead of first Indian EV launch\" (electrive.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzBxaTl4V2xtMi11SVgtZGdKQVRYems5UlFGUTdpVDlXcFFhR05RMkE3S0xWUVA4M253eVpxTTVoT1NGOXFVV2RKZ3VqM3N3ZEVfZzRQbHlkb2dNVzNCYXMtMFA3OC1iVk5SY1FFV1FVcXJ2Zzl4cWZ2dmY3UXNJWWVLTVEwbWFOcmVCVlVHa24tSFgwbnZGQWNDdGRNQQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"DHL launches India EV and battery logistics network\" (Heavy Lift & Project Forwarding International)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1gxdGEzck1VaXM1eWp1Q1Q2LWJVV1g4WlQ3bGlHWVVULVJINDQxOEJaeUM0MVhUS3NaRlVaUWl2WVh1OFotcC1zNWtHMDZkTGNpQTQxcU1uMlBKYjYyb2VFUlVjckF3TlJrNnR1My1VbVRHcEplbDdpdnU2bXBZWGZZQXJnbzFEcnc?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Tata Safari EV Launch in Jan 2027 - What We Know So Far\" (CarLelo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT0NMNFFWaWxQUzh4TzQ3M05lc0ljM2VIcGQwWlcwSnlKaHRLSkJWdUxvX3FHNnF0UDdHVnVGbEZLU1NZbEFvSVA1bDNxT0RlMGs1MVNrR0xjMVBpTlprdndnV3Y5Vld3WFJGOHNKSVVLcmdEZ3ZlS2s4NGxkeFN1YWFXN0Q4eTdBOU50aFp0V2c2UFhtdnM2N1YwcFhQblhNY2VrVElGSmkxU3dNanlqTVNRRVVwUXJ1U0ZZaFJrLV9OaUlMYndvaHFPRmk2akXSAdQBQVVfeXFMTUVMSVpkbmVnWGFIRHpOUmtfX1h6VUk5NlA3LTl1Q21XajA0TVQyRGpyVjg3ZU01dFBmeU1oMzlrTE1qUTRCZGMxSW5hdHNUQ0hjVzlrM3dMWWNEOHJsN2stT0JJUFVuS2dDVG1SZVlBRDRrazBlb09ub3pDcmJVSEg3Z1gxY3NJU1hkeEFRMm9US0d3ZkE2S0pKM0RKXzVuVE9WS2E2ZWwtTkRweEszdjZaTFBsQVcyOWtMekJvSGxsR2M0aHpHYVFRVTBYUkxpMmlHTTQ?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"Switch Mobility plans ₹500 crore investment, 6-7 EV launches in 2027\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV1hEMklDdTc3RzRrNHBwSks2U05qRDAyc3Ixb3MwekRFOVJSZno2Wmx3VVREUHFlVnV0SXBxR0FhVS1jNG42WnNXSG1EV0N6cWswTWVPS0pyYVk4M0Y5b09PbVR0WlRxbEluOWZVdUpzTTlCM1BoRUNGQ3dkOUUxY3RMMW1tVkp2YTdoaXNCMUJ5MTN2Q09fbjF3?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Sep 2026: \"From fuel economy regulations to electrification pathways: Assessing India’s electric vehicle adoption and battery capacity needs (2026–2040)\" (International Council on Clean Transportation)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS0lBMXRnRlFlWmlUbWxnZ184WkJtT1JJcTBXU2hpUDFMQzc1eEswSGJPaGRjWURaRFpGUTAzeVpRZlI0UXBZZEJMYS1TSi13aDJscHdveVgyOHAxM1RDSWltX1Z6RUlCV0c1a281b3h0VFN3RUlRQnkwVnphY1NnUXo2LVJLbVVnQkJyeGJjV09JOFJGZGk1Z2JTUzRKdHl4V2FGcE9JQzZERjBYVkF1VDl0eEx3VUM3emhUYXRiNlg2M3ZOWjNZTFVpVXN0Z9IB0AFBVV95cUxPYklmcWhVdVV6NXZ0bkF2cWE3UUd2MkZkN0dFLXVNUEhfRDczRURBdk9EZkRZMURqMVZZdHREM1VpN09GdnRVbHQ5Q1lUWXBCeVowT1lYMlp3TVA1R3d0anQzVE1RcV9lOWE5T3V5b2xDb0ZoZ3RiZTVIcldGYUg3QVYtUDZnTFZQNXRYT01EdlZVM09IaURoUU01WmdzY0doV3JNd3RTOVVuVDFiYTh6R2RlQzRBam9VY2RQaE5zamFONk9aSjR6RGVzY2tVZGt5?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Sep 2026: \"BMW India CEO: Remove EV Road Tax Caps to Boost Adoption\" (Rediff.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 11 new brands named for Electric cars."
   }
  ],
- "facts_hash": "9f6f79a4dc8a",
+ "facts_hash": "77cd60a884a5",
  "id": "electric_cars",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Electric car' fell to 130,647 in the last 12 months, which is -37% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Electric cars did 10 points worse than a typical product."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are sustainability and ethics (60 papers), price and affordability (48 papers), quality and performance (37 papers), and family, friends and social influence (32 papers)."
+   "text": "Research indicates that sustainability and ethics are the most frequently cited drivers of buying, followed by price and affordability."
   },
   {
    "facts": [
-    4
+    11,
+    13,
+    14
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Electric cars."
+   "text": "Recent activity includes Honda integrating charging networks ahead of its first Indian EV launch, Tata launching the Safari EV in Jan 2027, and Switch Mobility planning six to seven EV launches in 2027."
+  },
+  {
+   "facts": [
+    8,
+    9
+   ],
+   "text": "Market developments also include Varroc acquiring a stake in Forsee Power India for an EV battery joint venture and ChargeZone partnering with Landmark Cars to offer EV charging credits."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Despite these launches and partnerships, Wikipedia readership for Electric cars fell by 37% in the last 12 months, performing 10 points worse than a typical product."
   }
  ]
 }

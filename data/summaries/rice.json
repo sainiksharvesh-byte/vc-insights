@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:36:28+00:00",
+ "at": "2026-12-12T00:01:58+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,22 +10,22 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Branded rice are in the database; 1 were published since 2024."
+   "text": "17 research papers on Indian consumers of Branded rice are in the database; 7 were published since 2024. Research output on the topic changed +43% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: taste, smell and sensory appeal (2 papers); family, friends and social influence (1 papers); appearance, self-image and status (1 papers); advertising and promotion (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (5 papers); price and affordability (3 papers); packaging and labelling (2 papers); income, age and demographics (2 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: LT Foods (2), Amir Chand (1), KidZania India (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: LT Foods (2), Amir Chand (1), KidZania India (1), GRM Overseas (1), India Gate (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Amir Chand (Aug 2026)."
+   "text": "Brands the news calls new in the last 12 months: Amir Chand (Aug 2026), GRM Overseas (Apr 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX3NPNFlycXd0enhuZTgxamlJbEFFSHF5VnlGVnBjX3RPSl9Yemo4RzJhOTNfaEVxWTUyeHk0Tzg0RHVVdEFncTJuZ1RhaHpHVVBYdDdFLUwyNkM1MHpKRUtHeHFjbUswWVFRTG9CZkVkb0FSVmNTNXo1Nk1VS3RHVUNvanE2M1dSUlpMbkRuYjVDbGFYUkxoNmRtcklIYV84WktLOGV0YUFkM1RDWm9vVjlQRDJmcUhBajdGUUtYak1MMW5q?oc=5",
@@ -38,49 +38,50 @@
    "text": "Regulation headline, Aug 2026: \"Australian Court rules basmati not exclusive to India, pitting Punjab exporters against Pakistan\" (The New Indian Express)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnFWMFcwSU9CSWppYmxCaHdMYVdrTmw0RmZ4QWh3T2F6YlVSd2dpQWhTZy1PaGxzRWNKLUE5UHg5S1FOb05qbC1FV2dCTi1jOFhDcjZCbG5MendxUGtXUklLRmZaQmc5X3BwdWxoY2Q3NDIwck54aXd2ckdsV3FpSXNEMGJILUxLbkQ5Sm1fbVMzck81UkZLSmkteGdUa3BFcUQzR1M2NlFXV0ZxeGFsdnZwWG5RLVVfazlsSkJBa0lmOGNIcmVLT9IBzgFBVV95cUxQaGlsWjNuM3NkQTJia1JhckdRcWRwY1pCZjlkRmxxSGxLX2JXOHFWbjM1VHU4NU42RFZxY19kSGVwS1czUGIxS2hKclpTVkVpb3o3WGVKR19IRGNiYjNoWUxVcmVGZnFSckhESzVXTkxzNTVHUDdxRDB1cWI4R243ckxRMlhYMnRiV0VGQURJajhQeHBjbmJ2MlVMUFRiUGkzaHJ4WWllUHNOTXBZU0VpQ1dhMU9tTUpxdnRzQ2ZUbm94VHIyVGROMEpTRndKUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zc3B2UHkyWlpHTTFGaHBkc1lPVWt5bFQ4cWJBUl9nQWVfRlFtYWhCeUM1ekFqVlVWX2RHNGZSTW5VM3o1QVNnTFRHR29Hdlp3YWRmbjdXVGdqNUFIbElSOTRjRGpPblhxdWtpWUsxaWNfQ1kxTVdMSURiWTFnZw?oc=5",
    "n": 8,
-   "text": "Regulation headline, Jun 2025: \"After Punjab, Haryana may ban harmful pesticides, help Indian Basmati rice clear strict overseas standards\" (Livemint)."
+   "text": "Regulation headline, Sep 2025: \"EU Pesticide Rules Impact Pakistan’s Basmati Exports\" (Indian Rice Exporters Federation)."
   },
   {
    "link": "#entrants",
    "n": 9,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Branded rice."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Branded rice."
   }
  ],
- "facts_hash": "9d11ce2ed0ba",
+ "facts_hash": "832366738c62",
  "id": "rice",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    9
+    2
    ],
-   "text": "In the last 12 months, the database holds 1 funding, M&A or IPO headline and 1 new brand named for Branded rice."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Companies named most often in business headlines are LT Foods (2), Amir Chand (1), and KidZania India (1)."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "The news calls Amir Chand a new brand in Aug 2026."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Research findings name taste, smell and sensory appeal (2 papers); family, friends and social influence (1 papers); appearance, self-image and status (1 papers); advertising and promotion (1 papers) as drivers of buying."
+   "text": "Research output on Indian consumers of Branded rice changed +43% in the last 3 years vs the 3 before, with 7 papers published since 2024 out of a total of 17 research papers."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership for the English Wikipedia article 'Rice' was 432,226 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Branded rice did 3 points better than a typical product."
+   "text": "Readership for Branded rice did 3 points better than a typical product, recording -24% vs the 12 months before while the median product changed -27%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (5 papers), price and affordability (3 papers), packaging and labelling (2 papers), and income, age and demographics (2 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include LT Foods (2), Amir Chand (1), KidZania India (1), GRM Overseas (1), and India Gate (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Brands the news calls new in the last 12 months are Amir Chand (Aug 2026) and GRM Overseas (Apr 2026), alongside an IPO headline for Basmati Rice Exporter Amir Chand Files ₹440-Crore IPO; Opens On 24 March."
   }
  ]
 }

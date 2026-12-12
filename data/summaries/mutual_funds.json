@@ -1,44 +1,110 @@
 {
- "at": "2026-12-05T04:29:03+00:00",
+ "at": "2026-12-11T23:50:58+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Mutual funds and SIPs are in the database; 5 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Mutual fund': 118,629 in the last 12 months, -66% vs the 12 months before; the median product changed -27%, so Mutual funds and SIPs did 39 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "254 research papers on Indian consumers of Mutual funds and SIPs are in the database; 191 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (3 papers); income, age and demographics (3 papers); quality and performance (2 papers); convenience and availability (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (94 papers); income, age and demographics (70 papers); quality and performance (40 papers); price and affordability (29 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Groww (3), India capital markets ETF (1), FOF (1), Tonbo Imaging India (1), Amansa Investments (1), HDFC Life (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mutual funds and SIPs."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: FOF (Dec 2026), India capital markets ETF (Dec 2026), Tonbo Imaging India (Oct 2026), Gift City Fund (Aug 2026), SBI Funds Management (Jul 2026), India High-Speed Trader (Jun 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMjZkdHF0TE4yY3RKcUNxTTNXYTUtZDBULW1PWGZpZlItTmk3aWl3ZFlFOUtNUVp5blk1dFhBd1JLT0pEdzkxQnNfNmp0TE1DejZyOTBNRTZ4dWdZdHlzMzVUWDNxZ1o3OUdwX0xpaVdBX0I5dVprTmQtTXFxQVdFd1lEUG5WNk4zV3hCdUdwYTFtZ0xJZng2WngyTWVrbHA5MGtkQjhFb2tBby0tZktrbkNYNUtlWWJRRlFrY25EaDdiZUdWenNZ0gHMAUFVX3lxTE5iU3FVRmlVNUtWWld4TlJqVUVBMll5aHNMaWRzdkV6enB2endQZElJNC1GSmcyMW9zUlJZQmRtdGFwaEFabHVfNEVYdmx0cFBXWllrSGVpbXV3bWZrRXExQmw2S2ZjQnR5a3pILUQzUG5LZWltanBSbDgxME1URXVDNFQtMXo5ZHZsTElLNmdoeXg3V0lLcnlSWlF0bktTS05HYUZyYXNkdjVqTDE1WnY2RndlSFJJWTYxSExVOHVpZnVFYlh2TkliR2tsYQ?oc=5",
+   "n": 6,
+   "text": "IPO headline, Oct 2026: \"Bigger bids, fewer bets: mutual funds get selective in IPO market\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNDNKSXJzdk92UGd4NEJ3MjdWM1I4ekRKR0NjWFA0Uk5lRXlJYXNSeTRWem5FYW5sVnV1Z2FrcEh3azV0MmdDajNETk9GRFdzb1VBRUU0RlMwWFJmQVRvWjFjQ2hIMFdYN3FGUEFGaHJMakRVTmRqR0pEaTZwSnNtVWxoUms2T19xVXJVRlo4MlVrSHg0bXZQUS1rVGgzRTM1ZnAxQThBZWRrNm5jWFJIeXd4Q1Q3eVNqSFdicmtFd3l2bGZLR2lDTENCZWIxSERDMllub1NBQkhXV3A1MmFRc2ZSM2U5R3JmWmlCdE1xY01YTEk?oc=5",
+   "n": 7,
+   "text": "IPO headline, Oct 2026: \"Tonbo Imaging India IPO: Amansa Investments, SBI Mutual Fund, HDFC Life, others invest ₹413 crore ahead of IPO\" (Upstox)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWUJKTGE5bXhWOHVFUW5kUFVTOEZyWFRmQ2dCcTBrNVVwU1lROGNIZDVoc192ajEzWGxIeFVPLVBNM3FEdUJDMlhGQnNUUF81eHFCRHBoc21WV3gwaTJOc2tyZXpULW5zcVJDVjF4aVNRZXU2U0dWRjhIZzFTQUdHRE55T1VSS2xwZlZGSGxUNjJSRENJaGRmZFd2NU5ydFQ5NDVoYmJGMGRTdzY1T1p4N3NvYm8tSkl6V0dRN2pURVJXNXozRmRvSzg2QUJLTEYzQmFBaWdjYUdJSnNkbW0tX0FlNGF0TEZiMndVLVBCUXpkTDFSaklnVGxULTJNTGVhbXlJb2RzRnpsR3VJVlp4UnBn0gGXAkFVX3lxTE90MDd6aExkYnRKdzI5UnJnR1laYThsdzhTelhEZUdzaGFxM2o5VURHa2R6Ny0xS1N5Q1hSXzl4Tmd4dGpDQTJ2Q3UtWjFUNFFXVmFuNWZWQm00cm9LUUdNOE0yTm9hTW5vUFJ0b1N6emVHQUNKb2tfRjUyZ3NKUF80ellIemRvQ2lBdm51dWdqZmN2dVJueDZRUy1UeUM1RzZKbVFoZ2xOR2ZJaG5DR3M4V2hlalRwZkJFMW5uZndhY1l2OEt0V3VhRXd4eEFGRDE4MHVKR3gyXzMxWC1QOFpzRlNFNWNiV3d0NVpmMVR1dlotN0VjMTJmcS1ZaHUzbGRjNG13aGE5MUhFWGhvNlJlN2lldTVDbw?oc=5",
+   "n": 8,
+   "text": "M&A headline, Oct 2026: \"Bank of India Mutual Fund buys 0.57% stake in One Mobikwik Systems, Enigma Investment picks up 0.8% shares...\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVHZocWMzYmdvRDI1aFV5VXF0V1lCSm5HblR6Ry1YdVQ5VjllclQ2MVRWRVprNURfU3F3Q2psUGV3UkFPYUs0VXdJMHJCb3Nrc1FuOUxlMWV2RjZodjNubUVWUlVCZGF3YnJ3Um9JajVQUzYxYlVsT2F1TzVuc1M1d2NLOGoxeDFaTWtyc0RFSzhTczFZUlcyTDMyRUVMdWhzYWozZm50cXRvU3pBRU9XanFmWUxod1dTLWtQa3BGZmpmM1JRdGhaQ0laOTNsZEpyWmMwSXhRcDlKTnF5QnFsR3ctaDdtN2pSMmpaYTNPZ0NlVFo4N1E2TjR0Y1RkbkV4QVRTaUdvV2kxVnRH0gGSAkFVX3lxTE8zMHRFUU0yLUE0VXFTTU8wQTJGc2JENlZiRWhDY0tnRUw0TFVPb1BhOUdxT1RKaUhIMkhtZ29NUnRnaEg5UUcyRVY1M1dhR3lCRzFSdUlyVGZiRHJwZ08zNEt4VGhSTmREOWlsOHdub0swRXJUdTdGVmgwLWh4SmI5LXRwUnloZUdxdWd3cDBEaWV4dFQwNlpfYzhsUHo1TndGMGdlbHByMjU3YmZacU83U3NzMFptendVVUYxb0R6eVFuOU51YzItdTJfcjBvODZVbTNDYlN0a015b19ESVh3d1NacUVyZXNXWXkxLXdaTXctVDdKTXRrdkFraWZDTEo5Z1ptaGpIeWM2aHNzbzdzTWc?oc=5",
+   "n": 9,
+   "text": "IPO headline, Sep 2026: \"Mutual funds take ₹2,495 crore exposure in NSE IPO anchor book: Nippon India Large Cap tops the list of 10 schemes\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmppaWZwVW5qUThYZ0hlcFQxdUNySzlJbVE0aHliS2E0UTZiNlVmbjM3RmJpYll5SWlDY0FBU1RyRmlkdExERzFpcjk1YWpxT21RamphcEZJT19KNTByTXhudXdRbXdwT2lYUm5jNEEtQlBWR1pJWVdYd2Q0bGR2azlQMFVKSFNHSzU2T3hPeFZ6aFhfY1FLSG5UN1dsbmlKV3FOUWVCcHItZFh1?oc=5",
+   "n": 10,
+   "text": "IPO headline, Jul 2026: \"Zepto’s IPO is off. The mutual funds you own did it for you\" (Value Research)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1dNbU9EQUZIc1JfTGRKQlRUUDBQbDhvWlRGTjRkX2hCcnE0Q2VOTVpIa3IwMElCNm9VWFF2czlQVG80cndpSTlMWndWbUJkWDdVaGIxclhfbFgyZ0k1ZEhlWlo1elE5WnNVbkZCaTBZMUlxeWlIZUZMdGdTQmJBLXVxcjE5LTN5bEJnUG1fRmhZRnBZa1hvTDdVZ2lGTnI5eW9YUFdIZ0JMbm95LU1F?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Mirae Asset Mutual Fund launches India capital markets ETF, FOF\" (NewsBytes)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSzNLRUQwdlI2dENON2V1MXN6SjdRNFdSOWY5WVBpS3BZVGdYdEFiR09ELUxEc1RiZHJ1NXZPaEJqUFFUMjJ4c05jM2ZaSkNJMzV5anpFM1hxTGtBa0s1NTlwVzVfRkd4WEdtZHFEbmJyTmdvWm1mMzZ6VUlybGp1aXFvd3FGSW03QkJCdi1McW1KTXZsUkFUV0Q0NVFfNW0tM203OVpjZ1lHSFY4WEtVazROMHdXSGtDc3pSVHlhbkk5TDVvV2JuSjhUME5SREFWRWxIWUFkdWVDTHBDLUItek1obEtobDkzMTZLaTR3cTlXa1ZBR0ZoSW9qNVBxd9IB_gFBVV95cUxPSzNLRUQwdlI2dENON2V1MXN6SjdRNFdSOWY5WVBpS3BZVGdYdEFiR09ELUxEc1RiZHJ1NXZPaEJqUFFUMjJ4c05jM2ZaSkNJMzV5anpFM1hxTGtBa0s1NTlwVzVfRkd4WEdtZHFEbmJyTmdvWm1mMzZ6VUlybGp1aXFvd3FGSW03QkJCdi1McW1KTXZsUkFUV0Q0NVFfNW0tM203OVpjZ1lHSFY4WEtVazROMHdXSGtDc3pSVHlhbkk5TDVvV2JuSjhUME5SREFWRWxIWUFkdWVDTHBDLUItek1obEtobDkzMTZLaTR3cTlXa1ZBR0ZoSW9qNVBxdw?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"HDFC securities Launches Portfolio Optimiser, Indias First End-to-End Health & Repair Engine for Equity and Mutual Fund Investors\" (TheWire.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnJhblNjNm90dXZQTWUwWThrSGJGNVNTbzhFNlZhWmlRaGRXVFBGOGxra1ZIVmVrbGJaX2paUDNaY3RwY2JpRWUydWtMOVdnOFZuS2RYSHhxTlhRVGFzTWhZejdLMXpYQVpXWjhXM3UxbmxZSGQ1OXVjSjFsdDZ5YnNSOGtzYXV2MGVoeU5keTJtdDdIUEpKcGVveG9sN1dGU2stY05qWjdnZDNfTjRhSWdJS3BBdw?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Sep 2026: \"India's SEBI proposes net settlement of cash market trades for mutual funds\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZk1FLVlXTGlTaE5YNERNbHBrUTZxZ0FvYXIyb20wNW03eHQ3Y0hmaEVKR3luc3R1em9zUEdqTlZyUkFOSTViYUUxdFBRYW5RYUNSSzl3aHYyYkQ5RTFvQmdUaG52aG9HeDlhMmFzNmlUS2VqbzhoMWQ4cFdrSEtQZjA5X05oVzFGWWVScmVOVWRtVHQxT0FKTG80a184d1VKdDlpYmVrMXlOWkJ2c0hn?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Jul 2026: \"SEBI Approves Carnelian Asset Management's Mutual Fund Business, Expanding Retail Investment Offerings\" (Kotak Neo)."
+  },
+  {
+   "link": "#entrants",
+   "n": 15,
+   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 6 new brands named for Mutual funds and SIPs."
   }
  ],
- "facts_hash": "20237b9628f6",
+ "facts_hash": "0833c41a93fa",
  "id": "mutual_funds",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    15
    ],
-   "text": "The database contains 15 research papers on Indian consumers of Mutual funds and SIPs, with 5 published since 2024."
+   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 6 new brands named for Mutual funds and SIPs."
   },
   {
    "facts": [
-    2
+    5
    ],
-   "text": "Research findings most often name perceived risk, privacy and security as drivers of buying, followed by income, age and demographics, quality and performance, and convenience and availability."
+   "text": "Brands the news calls new in the last 12 months include FOF (Dec 2026), India capital markets ETF (Dec 2026), Tonbo Imaging India (Oct 2026), Gift City Fund (Aug 2026), SBI Funds Management (Jul 2026), and India High-Speed Trader (Jun 2026)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Groww (3), India capital markets ETF (1), FOF (1), Tonbo Imaging India (1), Amansa Investments (1), and HDFC Life (1)."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mutual funds and SIPs."
+   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (94 papers); income, age and demographics (70 papers); quality and performance (40 papers); and price and affordability (29 papers)."
   }
  ]
 }

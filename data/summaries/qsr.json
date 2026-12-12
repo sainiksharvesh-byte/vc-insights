@@ -1,44 +1,75 @@
 {
- "at": "2026-12-05T04:31:12+00:00",
- "dropped": 0,
+ "at": "2026-12-11T23:59:30+00:00",
+ "dropped": 5,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Quick-service restaurants (pizza, burger, chicken) are in the database; 6 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Fast-food restaurant': 90,497 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Quick-service restaurants (pizza, burger, chicken) did 2 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "79 research papers on Indian consumers of Quick-service restaurants (pizza, burger, chicken) are in the database; 28 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (6 papers); convenience and availability (3 papers); price and affordability (3 papers); income, age and demographics (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (24 papers); income, age and demographics (16 papers); convenience and availability (14 papers); price and affordability (14 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Devyani (7), Sapphire (5), Chinese Wok (3), Babai Tiffins (3), Boba Bhai (2), Inspira (2)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Quick-service restaurants (pizza, burger, chicken)."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: The Dough Therapy (Oct 2026), Third Wave Coffee (Aug 2026), The Potato Project (Jul 2026), Chinese Wok (Jan 2026), Babai Tiffins (Jan 2026), Domino's (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTg0U050NXkzb3FmUDhtTVlVV0oyaUYtRUktbVhZcm5oc1d0T2g5aU9ROUFxZnJNQ0NIamJUemdTclJ5UndpOEExSHVCb1lNU0NhLWhUNXpXcUhEMkNuUXdfcVY5dndwMHNsMnM3aDJLbFhVZE02UE9qcW92Mnl6TzluUFFYa2hQV2hZNWlZUC12M0pJRG5BMUNHaU1aNDN5eEY5d3N1U0NuTDgwdDJRZXBUOWE?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"Boba Bhai raises $18 million to widen its QSR playbook\" (food.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZUo2WTA1NUxWQ2JZemh2SHpkNkxBem9SSGE1dGxkRlNIbmNrU3I0czJoaW1YSE9vNG0zZW1QdUlYMF9vNk5zelVrd1NidE5KTFZOb3A0d1pqU1F1TEpBX2IzYkxiZnQ1dmdaZnJyckp2Qjc0TjVER3hpNGdNbDV4eExGTjFhUWV3bEw4akNzVHppZUx4OC1fNHE1TVNXSzB20gGgAUFVX3lxTE9lSjZZMDU1TFZDYll6aHZIemQ2TEF6b1JIYTV0bGRGU0huY2tTcjRzMmhpbVhIT280bTNlbVB1SVgwX282TnN6VWt3U2J0TkpMVk5vcDR3WmpTUXVMSkFfYjNiTGJmdDV2Z1pmcnJySnZCNzRONURHeGk0Z01sNXh4TEZOMWFRZXdsTDhqQ3NUemllTHg4LV80cTVNU1dLMHY?oc=5",
+   "n": 7,
+   "text": "Funding headline, Oct 2026: \"Pizza brand The Dough Therapy raises Rs 5.25 Cr in seed round\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmRiN0ZheVJfWlkydVJpQl80VlZ3Rmkxai1NcTZUdGszQXFFd05Qc0VqZVFjRVR4eGw5cExzcjhSV3gyMkFIWkRKdUJmdTN5d0x6UEp0c0lsUF9EZDFZVTd0ZUhYZGd3a1hKMUFRX1J2UWxXTVd5YThrRGdBU2xmY3RFekNRMlVRTGIwdWRHbnQ5QUJ5RGN4WDdBeWNFMTlmWXVQUm4waHBpczYtQ1E?oc=5",
+   "n": 8,
+   "text": "Funding headline, Sep 2026: \"Popo Global Raises Rs 532 Crore From Artal Asia to Expand The Pizza Bakery and Other Brands\" (ascendants.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTUR1dEN1azRFbWd0RTYwU2lOYXFISVlqd2tSSUtidHlrTkRtcTFsYm9kWGRWTVBVNmd1aFJleU1vd0FJU2tZOHRtNGZtNGY2MnpPVEo4VGVpcTAtcExJcGZnY2VVc1pIVU5oUEJNRUVDR1dac0ZXUk1SendfVVlnR1lTbGxTcTVZVzl6WGFCRHZyRnFoU25XUHVBaTUwQTF6N3hXS0NyWEoxTF83a2lWcmQ4ZE5kVURiLThpRUxUNnBHS1BYcXBaRlJfSkPSAcwBQVVfeXFMTU1EdXRDdWs0RW1ndEU2MFNpTmFxSElZandrUklLYnR5a05EbXExbGJvZFhkVk1QVTZndWhSZXlNb3dBSVNrWTh0bTRmbTRmNjJ6T1RKOFRlaXEwLXBMSXBmZ2NlVXNaSFVOaFBCTUVFQ0dXWnNGV1JNUnp3X1VZZ0dZU2xsU3E1WVc5elhhQkR2ckZxaFNuV1B1QWk1MEExejd4V0tDclhKMUxfN2tpVnJkOGROZFVEYi04aUVMVDZwR0tQWHFwWkZSX0pD?oc=5",
+   "n": 9,
+   "text": "Funding headline, Aug 2026: \"Indian specialty coffee QSR Third Wave Coffee raises Rs 408 crore to scale operations\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazRJWi1EYkQ0UGFMVnZtQmVNaGtiZ2praUtzdU0wcHdsZWRYMnZIaUxFc0N5NUVJZDc3M3JibDVOQkltT0VjSnlwLUl5S3lSMC1WZVdpNEQzbWp0QzNTaExhdEpTNEJpOGtGT0M1WUd2bDlkUXVaRFN5VEtNWmZtZEZBZGh0aVdsWHdWY1RrQlNRcW03bzZCQ0JxMHlLTUtKTVhsRUtuSnMzX2w4Z2tfOFJyal9hTE1TOVRR?oc=5",
+   "n": 10,
+   "text": "M&A headline, Jul 2026: \"Inspira Fuels Burger King India Acquisition with ₹1,800 Crore Credit\" (Entrepreneur India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY3F0ajhfekphdk9nay1Gd1M4Y0NhS0REVjAxWkVhQ1VlNFZ5eVdIc1B6a2h4YjI5c2lwNGF5Zk9Tc0ZqQ2JmVm9kb3ZiZkFIY2lMVWJmbUlWSkprckJVQmtkdjNMUmsyZGtBZU1oQkZnN0tySDNTOHN4bS1YZmVjTml4czR4NGFuRVhnMWdpMGxKc2pBRXVQRkhaRUY3V0RLU1VWMWF4NlRtY2kxdVBmTGtxdEVsQkFsQzh3SHgzQXFoUU5kcTVFeWJDUUhzbEFkSzAyZkZRQnhXTzBScHZUTlVkSzNFMDQ0dUZXMU0xaTloTzIx0gH6AUFVX3lxTE0zcEhLVk1LOXZNMldFMFlnQk1GVjA1THptOWxTb0twb3RFVlJRMFZKcDhpYnY0V2l1b3NjdUlRNngyT19LMUFlRzVvOE9neHVvdEhQMXZpRzIyWGo2Ym9KSDJLbFo1QzUxRzVLQ2lTQXFNY09YMGYzd04tS0h4eUExNFc1UHladm1WdGlSXzBQcHlZb0lKZ0tDa3RDTEtKYktDdzRfZW9iRTJHWnpQQ1Y2QnhWWHkyeEdqZDUzSFBObUhzWVQyS09aQVg3TmR5d3habzFGbXg4OUdqbEdvdmFJTzkxNng3XzJ2OVdIV2J0UnZtcTM0WG5VZlE?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Oct 2026: \"From paneer to pizza, FSSAI puts India’s ₹200 lakh crore consumer boom to the test. Who pays?\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGN5SkxXcE5RNkk0ZVVQcjlmSlZOVFp1RG5fZ0tnUzRoMFNjdklUVjRSY3RzSHdhdlA3aU5NbFMwaXhlZkZtMThkLWhfa0gxS0dtaU1jb2E2RDNjZU5YbjIxVGdPcThYY2Q3UlVOdHhqRkZYVF81Y250R0NZOUpDcEVvVDFUM2dWNS1rMGF3bzBxeHV3aUtPdTVWUVltekVjdlFOczB6bUxOX1J4NzJkeFl6eDN6TUNMUnlEN1VCLXBJbzhRbXg5cEhTMlpaY1J1Rkhncg?oc=5",
+   "n": 12,
+   "text": "Regulation headline, May 2026: \"Lenexis Foodworks Secures CCI Clearance for Burger King India Operator Stake Purchase\" (Entrepreneur India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 19 funding, M&A or IPO headlines and 6 new brands named for Quick-service restaurants (pizza, burger, chicken)."
   }
  ],
- "facts_hash": "0f9cfd5944f6",
+ "facts_hash": "dc6822a5f870",
  "id": "qsr",
  "model": "qwen3.5:9b",
- "sentences": [
-  {
-   "facts": [
-    1
-   ],
-   "text": "The database contains 15 research papers on Indian consumers of Quick-service restaurants (pizza, burger, chicken), with 6 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Research findings name quality and performance most often as drivers of buying, followed by convenience and availability, price and affordability, and income, age and demographics."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Quick-service restaurants (pizza, burger, chicken)."
-  }
- ]
+ "sentences": []
 }

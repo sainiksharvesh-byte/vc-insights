@@ -1,44 +1,76 @@
 {
- "at": "2026-12-05T04:51:10+00:00",
- "dropped": 0,
+ "at": "2026-12-11T23:52:37+00:00",
+ "dropped": 1,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Organic food are in the database; 1 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Organic food': 48,415 in the last 12 months, -42% vs the 12 months before; the median product changed -27%, so Organic food did 14 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "310 research papers on Indian consumers of Organic food are in the database; 140 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (11 papers); health and safety (6 papers); income, age and demographics (6 papers); family, friends and social influence (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (230 papers); health and safety (130 papers); sustainability and ethics (99 papers); price and affordability (71 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Vedha Earth & Orchards Private Limited (1), Organic Tattva (1), Suminter India Organics (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Organic food."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Vedha Earth & Orchards Private Limited (Nov 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRW8xMW9uemQ2ZDc5LUxlZXFHQTkwdklwR01ldkNsZXUxTlBLN3A3blVoLVVneWRFUmRLVEpCZTZwTWVIZFBGWFFHcmY0bndnNXJZNFRxanJ6QTJUbEFBbTRoZVYwTlg0OGlhWEVnMkNKdTl5bEw0SDZ2eHFzbnBQRW9SeTFvNHNSSFg1SzVKVXZxdHl0TDFmTEdvVXowTWM1allPMGNNMHZ5T2lhR3BDbmV1OE1Ta29HeTh0ZVhNUVl0WS02WXB6Ug?oc=5",
+   "n": 6,
+   "text": "Funding headline, Jul 2026: \"{Funding Alert} Suminter India Organics Secures Rs 25 Cr to Scale Organic Food Ingredient Sourcing\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOVhBUllZZThHODBEaFlpd3BocTBZam9MTWoxWW5BcVNTVlpZc1RpcTBnWFd3X3RBSFJ2c3VWc1RzeUNyLWk4cnNPR2FUdXRuVzBxQTNzVTcwN0ctXzhpdnRaMlpYUU5xYnNYTmNnQlZzLXNaNjQ2V09kV3JnZkQ1RlZhNHRmd0RTUy1RVVhGejFIYmI2di1BcTFTNFVfLV9XQTdvOXpsczNlaUlLb2dsZ0Q1UFo4SUlfRmpZZmJJR3pmX210aWZzN0I0cVZMMnJpa0VEOUtqeldBMjRDODdKa2sxcEVuMGZjWE9Cd2VkQ3FncE5RdjdGX0NfeHpZS3ZoRVdXMi1LZmtvcEQ0Z1h5S2xMb1U?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Vedha Earth & Orchards Private Limited Launches in Salem to Bridge Australia-New Zealand Organic Food Trade and Sustainable Agri-Tech Processing\" (indiagazette.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOTDY3NDh3MndjbDdRa3BQZWJERXJ0MDdFYlhQTFdhcTY0bzFUdVdYWGR5d2tidnRPaE9lSTVHZU1odl9HS2ZlZFlOR1FJRld4MWJicFI0R2JCU3RQc0o4N0J0bVlNOGhCNGxpSU42RjZSaE9OU1JEbzlubWh0VnFrT2FSV2pjMGR5WHlQRjBGanI3emhrQWxrb1dLa1FxT3ZLYVpBNm50VFRvNjFVbHVBUExSdmlxOVowV3hGaG14blRfNkZGU1lEYllkaGdDbVNZSXY2WGhfcHo1eTFhX3pxZ3ItWUh6U2UtdFp0U1FOUUl6c3FLbWVIc2VEMGQ5NWV3MFEyMWhTR1dyVWFKUWx5Ug?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Jan 2026: \"Hyderabad Founders Build Clean-Label Organic Food Ecosystem, Asking India To Count Chemicals Not Just Calories - Have 60% Repeat Customers\" (Startup Pedia)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Organic food."
   }
  ],
- "facts_hash": "6583d34d85db",
+ "facts_hash": "49fa2466d590",
  "id": "organic_food",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "The database contains 15 research papers on Indian consumers of Organic food, with only 1 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Research findings name ingredients, natural and chemical-free as the most often cited drivers of buying across 11 papers, followed by health and safety in 6 papers."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Organic food."
+   "text": "Research indicates that buyers are primarily driven by ingredients, natural and chemical-free attributes, health and safety, sustainability and ethics, and price and affordability."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Vedha Earth & Orchards Private Limited is also named as a new brand from Nov 2026, while Organic Tattva and Suminter India Organics appear in business headlines."
+  },
+  {
+   "facts": [
+    1,
+    9
+   ],
+   "text": "Interest appears mixed as the database holds only 1 funding, M&A or IPO headline and 1 new brands named for Organic food in the last 12 months, while Wikipedia readership dropped -42%."
   }
  ]
 }

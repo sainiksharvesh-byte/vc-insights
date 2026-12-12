@@ -1,24 +1,89 @@
 {
- "at": "2026-12-05T04:23:30+00:00",
+ "at": "2026-12-11T23:15:02+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Digital wallets are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Digital wallet': 48,328 in the last 12 months, -60% vs the 12 months before; the median product changed -27%, so Digital wallets did 32 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "238 research papers on Indian consumers of Digital wallets are in the database; 138 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: usefulness and ease (technology) (6 papers); perceived risk, privacy and security (5 papers); income, age and demographics (5 papers); brand image, trust and loyalty (4 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (70 papers); convenience and availability (69 papers); income, age and demographics (54 papers); brand image, trust and loyalty (52 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Walmart (6), Visa (6), Apple (4), SBI Card (4), Resilient Asset Management (3), Funding Societies (3)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVS1BeGE1eGs3cGM4UVVLcUZ1ZkpUeHVtM0xSWGhXaTdFRHZEWVV0M0pMODBVNWdOVEpqdVdmb3JmVG54YmJVbERYNHphWHNxVDk2NmNsRUVwYWlfU2hRWVAyRlI5cjBVQkx4bHg0dG1pSmFISU9mbEczMTNaU0dFX2g2a3FtY0hqTlhWSHZabjlLMkQ0czU2YWhELURCRlhmWEdta2xBOGM2T2hGbzE2cjl6ZVNEeHloTXc?oc=5",
+   "n": 5,
+   "text": "IPO headline, Dec 2026: \"PhonePe Revives $1 Billion Secondary IPO as Walmart Prepares Partial Exit\" (Disruption Banking)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUUyUDM4T2NlUWpzMzJRWS1BNXU0RnQwcWNlQ1hYZ3VaQjBkT3lYNjNybU1QcC1fQ09qRlY3ME1GbUxkMV9lZGFaLUo0SGtWTEtCVHNwaXhMd3pvRUFIMHdCdjlrQ3FrYlU0bzczbkJlZ3cyZ3k5NUN2YkV2dEY5ZGRTeU5BMmF1R0V4UGQtYXJzandoT3BpSUl4Q05IbGgwZy10WkViWjNIZERHQVI3MEFvVG5ocUhWV3JlcXM1aXFhaTJhMkNoc1B0M3FDYkd4NHIxdQ?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Walmart Stock: PhonePe Updates IPO Filing as Parent Investor Walmart Plans to Offload Part of Its Stake\" (Kotak Neo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2hLSlp0OW1HSnVmZmJZNzY5SzRlYmFDQnM1MG90OWQ4dFJTX0xlZXpvZlc4V09BTWctNVFCRVVrU1NXRU5fTUhzcS1rdDE1RUNHM1RDaGVlSDBsZGcyX2dXM2FGYXJyQ2NnM3ZucGZJaDJZR0IwNWRTMGh4UnQ5eWY4c1lncU9Pb2tDN0tBOV9PT2Q5YW5COERlbzI3UW5IZ1c3NEs3NFJfNEZSa1ZpdTBCUQ?oc=5",
+   "n": 7,
+   "text": "IPO headline, Dec 2026: \"Walmart’s PhonePe Said to Plan Update to IPO Filing This Month\" (Bloomberg.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEFoTldMTGcyLWJkNjhUVTdaLV94YXktcG5GUEc4UDBMRHl0dTMtT25pMEg5UVBoMENVWjhwdldGeHpUSlk3ekswbVlCMEo0bkVOc1JIdDNoS2JyU0tIdElwcExmYnE2aHFkS0Q1VFhXZzlhbm45bkV6Ulo4cUxYVU5iLWdhSjRZYmk1dkVXUHBNRlB0UHN0SzNNeVNpclFYT2trS1JR?oc=5",
+   "n": 8,
+   "text": "IPO headline, Dec 2026: \"Walmart Is Up 12% in 2026 and Reshaping India Ahead of PhonePe’s $15 Billion IPO\" (TIKR.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0ZPMy1aRVh2bkpmOHZfd1E2ZFIybXNqdDlHY0Z3Rk41cEhKd290angxaGltRUJlU3Zwb0x4RVQzTUtaS2VwT1RhOHo1WUlpQmxidUN1TTc0dDZ1TXhLN3ZabE5VbWE0LTRSSmxPUUVxNUNEWmVFUWZnbE9oeHJ1d2l6VHhuVFVTc0FoNjIzNGswc25hd1VOSjVRZnZoSnZ2LUdCeWk5MHZva3hVQzZpSUtrSFJsMVM4ajdsVTRLeWpHQ2hRNC05RENyRWN5cXZDeWlOeW54b9IB3AFBVV95cUxPMmpBeDlmRERtNWxsUmt2aVByWkhQcXFxXy1qcG05OTk1MGhTMGd6UlJnenRvRGpMd2FRSVJMb2tyVF9xbE1JTUtJNGxxRVVHOVVoQzFud2MzUmkzTmtERzRmR1pIQlJ4NHBwMUZCNm03VDY3RVJpTnROWERGVTFkYlFCYzhZUU1WN1AwbmkxUDdGaXJqdF9jVEx3aUEyYU1sdklneGRLWS1uYlNEbWdjbzIxRlhPZGcwejBwZkNMOG9yWFl5Q0tJbjFGM3lpa0dkOFp2X2duZnloQ2st?oc=5",
+   "n": 9,
+   "text": "IPO headline, Dec 2026: \"Flipkart seeks RBI nod to transfer NBFC licence to PhonePe ahead of IPO\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPN0J1U3g2VkFfckc3VUd6TzVlUzNKeXQ3d0tLcjBDeXRSeWJYT3RHaG5QSF9aYjhjOXlfV0VlZVFTSUxsNW5CdHZlUlZkRnJWSGtKZXQ5ZHphY09DNEtQbi1jNHpYdGhCNVdvRjlWLTBaalFoSVBjb2VBbDVSV214MXIxcTBQSVZIZ0RRZ0lSRWVkSmc5S1dtVWRrTVBQZUNSczZBd1RSR0pxY250ZHUtd3JFa0EzZTlSV2VFRkR0MkZudndBOXJGM1lUaVdSZ2h6SzI5MXJpbjF4RjVvUWtSeXdLR3dhS2VyV2ZzallsRWlERXlmY1h4N19BMGNiN2ZZTG44QTBNVU1PTThNcWJhb1VibG0zX3FGOFRVSnVvWdIBpwJBVV95cUxPMHBPb2dyNnpQMHhyN3JTSzNBcElJNEp2Wm1DRzhPckw0Zm1kOHJ0U0RuTkN5YzlpSS1lNjUwZkNZTUpRR2kwYmEzNER2TkItQU9VdVp6MGttaXhBeWxWMERnWUFrMlNLZEVFZFRMZExhZ3R6YTBFUmhaSkNwWW9CVi13ZVhiNUkwWjZzR0dQTlJ2SFBnTkdQa19sRWNZeVB2cnhHQ2dCRENUa0NCNURVTFMtVjRiSzdFajRFN2tfTzRtOUhvMGVWcFlzcnJmX3BBSUVRb1ZjaC1jR091OHRTX2tRLVlCUFN3aWZzWHZZN2pRSnMyUTVIS05RNmEtWDRfZllsYkY0QmdsS0dfZ1VEek1iT2xlMTdJTXJxRGpuWTZZUHktcUYw?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Stock Picks Today: Tata Motors PV, Amber Enterprises, Ashok Leyland, Paytm, And More On Brokerages' Radar\" (NDTV Profit)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd3haak9HbGNyUzZEX3JqRW93RVA5bHZrV2ZJZVJzOEUxanY3NXh4ckhjVUE3X19SZDNDY21Wam04M2c1aUd0WVNNYlFhSlo3Y2xzUDNkalFnQ0JnSk81OFBHQ1BGV2x4VlNLcXJNSFJSMVAxdnJldE5RdFFBcThxSXcxUGFmVDN1d0stNGJvWk5GaFBEYjFLSm4ybkRodmYxTEtITVg3cktwUHJqRlBJeklGR3BzNTJSU0VGZmc0REFKWGpFM1lIYmp4MHpfeXlhTlkwMS1uZW5sZ9IB3wFBVV95cUxQUTI0ZmJDS2xvcHNES2VTZnBwY2J3ZDN1X2NnQzF3d2JsMzZVdjJGSzVrVmlxQlNYVjA3RjVtazFQdmlVZjNJZUx4S29CZDdObVV1eEtHaF9vSmF1b2VaQnhCRFctOUFNZlJ6RURlYnhtTTNXSEVfaHNUYUpUdllwY0pTNXNGMU9FZ3A1bkZtRzJPTV9zVTgyWTRQd1UxbnByVGY2eWhyc1RxNVVTeVVoVVRmcERGVEJ2WjVFQS1UYWd6SHBQeHR5Q2NscVhzYVNJSXQ1WkxFbU4xWU5MWWFv?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"Paytm shares hit record high; regain Rs 1,900 mark in five years since market debut\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMktZMTctTk9NcmJ4VkhDcTdOak5CM2hfbVY5X1p3RjI3ZUI1SnFLN0pYYUh5czlOSDJUVlZJSmdHWGl0TzE5Z3F5aHJuU2tBLXRRZks3d1FKMjJJTTA5Rmt2LUp3eFg4YUFsR2xBRzgtRVpoMjRGb3F5cWtwcjNRQThoOTFGa2d4aXdVU2NvTGJOYUVOVFVpaHc1cmx3eldOZWZQNDdPSkdHRHpVaFFpQkFteFJEUENvUXJVOExYd1VnYlFNSk5mZDBfMzl2X0NTTDBna0VoV1M4MjhTLWk0TERHTmpxS3JJejliczBxZVRQNk9lbW43VkFCN3JYazhWdkxN0gGIAkFVX3lxTE9rZmR6OU5VOUIzdWVxS0FyM1VDOEpZSW5UZ3F5NTdoYUlRYXB3UHBKeERhNF81VGI2cThNLUVobHlXZ1JMc2hrWS1FcmxRNEM2TXVtOHBhWURnUGpid2ZmMHZlNVAzUG54OUtuMUdUcEZLaVN2aDZ5Nl90czkzWGJrdGZ2OXR6OVZsMHUxVzdUakxFSnFoUmFSWVNiR2dlZHMwZjhqWEJsYmNKVWZEWUJIa2xHbThXVHVtZ01NM0NOelE3bFJjRjJTSjBmeTN3ajVuZGhLZnAxM1lNOHBMYXRJbkxWd3ljTmV6VDFJTmcxalhzRFNndHRoeWdJM0J5SXduUDdNVXJfZQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"PhonePe launches Tatkal NPS, enables instant pension account opening with Rs 250 investment\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVml5WW9YbWZRWkJGV283NElEdGtTZzZaTzVnTHF0bU5OeGxCZGZ1aWdZQlp6RTVrS0M3aEtnMmI5U1cxcy13NUZkOU00c1g1OXZKdkowb2MwWkxMSmRpS2xNeGhfUG52MVloc3l0OWJMWVpjNGNjT3NNMS1CZTlSdFZTa0RCTy1teEdPY2tXYUF2N2s0V3djZGs4Zk5RUURjZXZkdUhxQl9uSDNwbU1ld0IwRlB3Z3RWcnFIdlFIMEtYNnJVZTZVbUNCV29JMjRhWmd0cNIB2gFBVV95cUxNZnlpLUFSREdVQ1hNM0QxOElBSm9hT2tzc3VpcVNYakdTWkMxUnl1WVFlajRuLU1JYW9SWUduTDY5WHZJZklicFdUbGVBemk1M0ttV25pQUszckFHQmZLNl9RYURYUVYydGlld19rLUU2cGVhSURfZVpvb05CVUFFTEw0TDkzcjhBU2FGWlVJSlNGQVJhYVVxdElkUm43dG4yVVBLMWZFNU1uaE1LeEVBUUdMeWdXTHBkY21JYkY1NHdmeHB4MXdrazVORDNkYWlYTUZCZVpsS2dxUQ?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"PhonePe launches Tatkal NPS, lets users open pension accounts with ₹250\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTXF5TzBsME1GcnVuSDNXOHlCcDRBV3VYZmJNNGUwOFBMMmRlVVVaRmJFRXpaVjNUNHg3YmthbjdpNWJ5R1VfdGpZaGhoRXc1UllPaVhNRWlIZjNfUGM5Ui1TSmlhbHVXTXlKV1V3MVRuc2RUVGZ5MHhVcy1GcE5oeXdUa2otS01JbVktSTNFTUZHUHI5NU1keVJGMjgxUDFoYV91S3VrZW1ibDBMSG1ZUjlPWUN3VmtzcTFLSE1NMlA1Wl8za2c?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Dec 2026: \"Walmart-backed Flipkart seeks RBI nod to transfer lending unit to PhonePe, sources say\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORHpZTXVEbFg4amRjTkhQYWZuUVZNLVlqUUJYXzVwbld4VDJQd1lfNXY1ZXVNeTM4dlhDc2VNbGNGcjRqd3ViNC1kTGJRRmw2cFR3TDlkUTh6ZUpxWmZpYUxRQ3R5ZUM3MENadDVWTkJMcm5HaWFYWjZsbURVeGwwckd0UjNyemVSMy1KTkVjU0dfWWxDWEVSRDlrOUVfWWUyWFBuNjN1VzQzRVl5YVhFemREc2FZU1pUajFjRWFXcHhKNjNGQW5mS2JLdTJkQ0prWEQwdmpSTDA?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Nov 2026: \"Confidentiality vs Accountability: The Karnataka High Court's Decision In The PhonePe Case\" (Legal 500)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital wallets."
+   "n": 16,
+   "text": "In the last 12 months the database holds 38 funding, M&A or IPO headlines and 0 new brands named for Digital wallets."
   }
  ],
- "facts_hash": "5aca77ef94bc",
+ "facts_hash": "85e133991874",
  "id": "digital_wallets",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +91,25 @@
    "facts": [
     1
    ],
-   "text": "Research on Indian digital wallet consumers includes 15 papers in the database, with 2 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Most cited drivers of buying are usefulness and ease (technology) from 6 papers, perceived risk, privacy and security from 5 papers, income, age and demographics from 5 papers, and brand image, trust and loyalty from 4 papers."
+   "text": "Readership of the English Wikipedia article 'Digital wallet' dropped to 48,328 in the last 12 months, which is -60% vs the 12 months before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital wallets."
+   "text": "Research findings name perceived risk, privacy and security (70 papers) and convenience and availability (69 papers) as the most often drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Walmart (6), Visa (6), Apple (4), SBI Card (4), Resilient Asset Management (3), and Funding Societies (3)."
+  },
+  {
+   "facts": [
+    16
+   ],
+   "text": "In the last 12 months the database holds 38 funding, M&A or IPO headlines and 0 new brands named for Digital wallets."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:16:26+00:00",
+ "at": "2026-12-11T23:06:15+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,52 +10,117 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "13 research papers on Indian consumers of Cafes and coffee chains are in the database; 6 were published since 2024."
+   "text": "23 research papers on Indian consumers of Cafes and coffee chains are in the database; 11 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (6 papers); price and affordability (6 papers); quality and performance (4 papers); taste, smell and sensory appeal (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (8 papers); price and affordability (8 papers); quality and performance (6 papers); advertising and promotion (4 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Third Wave Coffee (5), blenz (3), McCain (2), Saroj (1), Caffeino (1), Invision Brands (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cafes and coffee chains."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Cocoa & Katli (Oct 2026), Kruti Coffee (Aug 2026), First Coffee (Aug 2026), Aditya Birla New Age Hospitality (Jul 2026), abcoffee (May 2026), India Post (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVHpDdEhVNHJta2lDRTN4LXZPSkdPb1MzejNTZ1cyd1dpemczSG54VC14TTJwMnFDaUlzYmZhc19mWFdSdkxKanNIVW1fS1dkdTNWekdCTEhId1F0MC1wdHhOeDVoWnVfdzdCMnhrV2FrbWtnMG41V1ZiSUlyWjhTYWlYYWZwNm9tQy1raUxYTkZzWHRYcXYwazlTc3JfNlZPMHVGMmQweldpajA?oc=5",
+   "n": 6,
+   "text": "Funding headline, Oct 2026: \"Harajuku Tokyo Café raises $3 million in Pre-Series A funding led by Zero W\" (Hotelier India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGdYSVotWGNyXy1BQi1UbmtTRjMxQzZmUEtRemhod1pmSXNGQ0Q5TzlpVHFVQk5Ya2ZUMXQ0R1FpcVd4T0R4R1hGX05iRHNYRk1pOEJvcWpPSnV4YmtPaXowdjMyOGR1dDFneVJKUHVKNnJMX2FPdHZUYVNYV3B5UXI1cGtMcjRIUjh0bzZUOWVPWnBPYzg5elpiSU43cEhySW4yUmNWdzBTWXhzalN2M3VLdThEelZaQUE?oc=5",
+   "n": 7,
+   "text": "Funding headline, Oct 2026: \"{Funding Alert} Harajuku Tokyo Café Secures $3 Mn to Expand Japanese Food Business in India\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUkhEaFUtbWN0TEltWTFpeEdndzc5MU5IaG5SeEw2b3kzZGdoM0VmZUhCQXZvdHM4MmNYTDZmcjFoOWhZMzdpUG9KWVFhNmdFS1R1RFlWT2llS251SUVFTS1kVVkya2p5aGpPeU9oS240X0ZUWTJ1WTlneDBQZGY4TjBKdFk4Rm5WeUpkM09zRWZNZ05ZeDR5RVZEMHctZ3ZZcjE4aDFyQU9GcU9xMXI5YVVuSndHWjQ?oc=5",
+   "n": 8,
+   "text": "Funding headline, Oct 2026: \"Harajuku Tokyo Cafe Raises $3 Million to Expand Across India\" (Asia Business Outlook)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2doS25aNnh2bkpuaFVSV2ZIMFlmVkRINmNsQ0xNb3lGYXdOdTZQQXN4RzVUNFBYZXN6NkFIM0hjeWQ5aU9lNzFHTGx5TmVjWEI4aW80MTZob1F6dThrcGZuLS1UQlhyc1NsSVhINmxSWHROR1lsV3RfTFF4OVl4UUVpajB6WnY5RGY4ZHoydGhHMy1CYnJVbnlUaTliSWJNdVJBLVk2Y1M4T1Nm?oc=5",
+   "n": 9,
+   "text": "Funding headline, Aug 2026: \"First Coffee raises $1.3 million in pre-series A round to expand India footprint\" (India Retailing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDlwVnZOX19sZ2dEMGZyWWt1c0ZDT1VtSkRwRFBZelBHWlZ4OWQxTlF6QzVnMnhGb01rRURlbF8zeUdQUk9kdjh6Vl9vOFBzc2RTM0VDTDF3YVVuTktvLTQ1VktIMHZDdTZ0bHplMHpXam1BQm1VV2o1Q1RKM1JWcmVnUVJ2ZVZURGNaeEU0aWlXNG1kaE9Hckl3UlpvTl9wZmNkVUMxNTEyMnRCMmc5aVVzaGJBb0hGem53YVlxOHFsa1IwTGFHM0ZleXdSNEw1MjRNZDFnZFPSAd4BQVVfeXFMTm1hVVgyYUFtU08tdXdNcWR0cUE4NzBlTl9vU3UyNDdLeVdnb2pINkFsdjUtald0S3VKcWJPWWl5VHNWb2pYN25qVVh3S3NHc0VfT1Nhd3R4THJTLUFNem1sd3FVQ3NSTkFjdVZ2cXpILWo5eWhiU1gzUEt4NkQ1OXRyNTFzbnRaeE1INHFaQmFTbGZMTDNsV0x0MzdPRlRfZy03MGZ1ZzlfZzg4YmdiTVdFd2I3czRJR2NVQVpCZXRleThsMjltc3AxNmpNcmxZb2otVmlaeWJSYmF6Smd3?oc=5",
+   "n": 10,
+   "text": "Funding headline, May 2026: \"Coffee chain abcoffee raises ₹61 crore in pre-Series B funding round\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXBIUF9TMjg4ejlqSC1FWHNaZy0tR29rWlpjM1oteEJxaklnY0hFLUtrRU1EQ2hpazVnbUNGVHFRaFZ4cGt3YmIxMTgyX3RuWURKZkZLVTRwTElXRzZkSThCQUpGcmpScXJEUGgzUWhJWER3UUdDalJzbmdPcm9Tczc2UVFFbXI2YmRLM1d1bXdQRFA4Z0o0UzR0bHA3dzZHVC1F?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Saroj enters the retail café segment with Caffeino launch in Chembur\" (Hotelier India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vTjY1WThTNjZhTHBjZllIdGtXbGVSbDVlZzI4LVp0S3lMNllMaS1OSnlVZWZURU9sY216cWpJNG9OdXVWZFRyZzE1VWotc28tUnc?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Actors and entrepreneurs Jackky Bhagnani and Rakul Preet Singh brought Canadian café chain Blenz to India and inaugurated its first outlet in Versova, Mumbai. The launch followed a partnership involving the duo, Invision Brands and Franchise India Group.\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbXM3SGtfdXVwTzhETEdvTVJxWUwwOF9rZEoyR3ZlaWZoUWtidHlTNUh4dklmNEhJMnNnVWhucm5tNlBSa3VweV96aFNJX2IzcFp1N2I0QUl4Q0xKdlppdTdQYnJwa0o1endSMzBnSXpPTUFrTll2ZDF4VTg0Umd2dU5wcG01aUxuUnpSeVpOdl9MS0ljeVpoeURPZ1JyWnd5VkN5Yl9SOE9JWVhrQ2pwSUc1WHlLWGdPNmlueDhjaUJ1VENwUU81eHdBQS1DS3hidTJ3?oc=5",
+   "n": 13,
+   "text": "Launch headline, Nov 2026: \"Franchise TV Exclusive: Canadian Café Brand blenz Enters India; Launches Its First Outlet in Mumbai\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMlVBTU00aENWZUJQQjFDZHBsaS1XMDZUUHNLT0lDWUtET19scWJtNWZCMnI3Q2FxLXh5TlZJSTkxYnhUT3NQNDRXT2RhYTJsVDgyS1hFQVRVR1VSeHU4SmhIT0YzYUl0VUZSVllZNU1ZT19BcUhnWHJsV2NPWVg5NWd2R1RFTEJSTm1venNfSWQyWTZ5Mkg1VUl0a2RsNVpQaHJKMDZ0aF9GaDFMZzE1MzBUbEphdERFX1ROWmk2bElOUUtyZ2RtQ1FzSVNxVnlLeG05V0dqamlhTHo0MEQ0ZVBla3ZiZkd6eUM0ZGZ4enhHaFZ3RFE?oc=5",
+   "n": 14,
+   "text": "Launch headline, Nov 2026: \"Jackky Bhagnani and Rakul Preet Singh Bring Canadian Café Brand blenz to India, Open First Outlet in Mumbai\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQREt4aDFkanYtZEEzMXBNOGZGaVpFZDNhdENWd1RrMWRQNGI3UzdvNVZLdC1PNDFmR0FVY0VubHBaQXlHOEp1elZQZVA3Nzd2cGJZYVlwM1EtOTZEdjA3dEFDNExXZEhjWXVKaHR0bHNfWGNmS3lQa0xfaFhmMm5OeFQtOA?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Oct 2026: \"New CAFE 3 Norms – New Fuel Rules for Indian Cars, EVs and Hybrids From 2027\" (CarLelo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTU51UXU2dmJydkR6WFpvTEs4VDE5UGRGTkkxQ2xJSWd0QTVqM0t1eTdkaG0zVmJtZ0Y3Z0xKVlE0WnNzOXRPSmZtTS1BeWlyX0lSbUZUeFJYZjN2MndyY0cwdFJMYTFhVXRlUnlGdG15MHdDcXFKZnRJQTBTcTljaUtqLTdTbXdQYVRMQnZNUFFhNWF2U2xuWVdjdGVpVUxrSzdsVVNWZW9tM2NSNEFuR2hVeG1LQjVONWNZNlRXTzVOZHJqRlVuM0JEakZqdzTSAdQBQVVfeXFMTlN4WkxwcmV5bmRIbEpWaE53eTVNZ3FRS2hobGtaQU1TdTI3OUlUdzV4bFpqM2VkZkY0Y3k3WHZiUmliOWZBc3RnVGc4ZVlqSFJIQ0MwS3JSTzRRSG0wSG0tcV9BczlxVzFwQW5zNW5nblEwRWJ0Q2RKbnJNVE80YVVMOVhIR0ZuOWNCcmJDQUVsOEFFTXIxT05sNkg2cFVid0NTUmoyaFFyc1dIUzNveHRlSm95QmRKUWJ4eE1Sb1QwLWhlTktjTUo0Mm1OSVNydVBXTjA?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Oct 2026: \"Stricter CAFE III norms notified: 6 things car buyers should know\" (The Economic Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 7 new brands named for Cafes and coffee chains."
   }
  ],
- "facts_hash": "563e8249810e",
+ "facts_hash": "6fbcecb2ba91",
  "id": "cafes",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    17
    ],
-   "text": "Readership of the English Wikipedia article 'Coffeehouse' was 111,567 in the last 12 months, showing a -17% change versus the previous year."
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 7 new brands named for Cafes and coffee chains."
   },
   {
    "facts": [
-    1
+    6
    ],
-   "text": "The median product changed -27%, so Cafes and coffee chains did 10 points better than a typical product."
+   "text": "Funding headline, Oct 2026: \"Harajuku Tokyo Café raises $3 million in Pre-Series A funding led by Zero W\" (Hotelier India)."
   },
   {
    "facts": [
-    2
+    9
    ],
-   "text": "Six research papers on Indian consumers of Cafes and coffee chains are in the database, with 6 published since 2024."
+   "text": "Funding headline, Aug 2026: \"First Coffee raises $1.3 million in pre-series A round to expand India footprint\" (India Retailing)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "Funding headline, May 2026: \"Coffee chain abcoffee raises ₹61 crore in pre-Series B funding round\" (Business Standard)."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (6 papers); price and affordability (6 papers); quality and performance (4 papers); taste, smell and sensory appeal (2 papers)."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cafes and coffee chains."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (8 papers); price and affordability (8 papers); quality and performance (6 papers); advertising and promotion (4 papers)."
   }
  ]
 }

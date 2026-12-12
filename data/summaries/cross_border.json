@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:17:00+00:00",
+ "at": "2026-12-11T23:11:39+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,20 +10,40 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "6 research papers on Indian consumers of Cross-border payments and remittances are in the database; 4 were published since 2024."
+   "text": "10 research papers on Indian consumers of Cross-border payments and remittances are in the database; 6 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (3 papers); income, age and demographics (2 papers); usefulness and ease (technology) (1 papers); quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (4 papers); convenience and availability (3 papers); perceived risk, privacy and security (2 papers); appearance, self-image and status (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Muthoot Finance (1), MoneyGram (1), FedNow (1), IndusInd Bank (1), Mastercard (1), Jio Payment Solutions (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cross-border payments and remittances."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: FedNow (Dec 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUzdCQ2VZdXBmVTZTWVZlUFo1M1RNZm50M28tbUpHaWtjUzVyZFBYblFyenpVMkpGb0ZmNVhGNVluYmxkWHU2ODB5XzdUWjNtZExuakpQY0x0VlNValNqSkFyQmhhM2hiMFhNcnFQemxBYTRjeVlMRGVhMll2LTc3dE94TjFsS1hZcVBrNGJEdEJ1T0tiTHlYd1YwT2RMeVcwLXBxblpjSE4yYWhyaWxxaHpZb1dfVTdua2hwMk53dzZwdXIwTmVLVDVicXdtTThSV1BvaFU2OVdFbE1Vd1FGamg2elNLamZIZ19sN3JsQXUzUVVYdnB5SjN0c2JmM1Q5NDloY1M2endMZGVSNDJoeWVn0gGXAkFVX3lxTFB2VEtZV1F6QkZyZHFFWjY5VGJuY0RDMHRPMi1ITk02dUM4cUZmdjV6ei1tbTJLNm5XTHgxZ2hEQlVrU3FOV0RNNE9naWhjdWtPQnJRcmwxQmpmTUFPbkl3VGh5Q1F1a0JycGRiTy1EU09tOHU2UTZmN0pWWnJVblk5cXRWeWJveDN5WHFVMTkxTDhhWmxXRjFrNkpydFNSd2I2QW81ekVYVFpfbmN6VmdKbEd6QjBuU1gtREJSWEZwTFZQYkdyb0NzbjY4eFFMM25IMXFPelc4dUY4dTFlZ29IV3hrVTA4NWU1eDdXTGNwZU1mWFhVTE9aUjY2bUZvTVFpSFM1SmVNTVN6c3Fha0ZfVjFCOTFrOA?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Aug 2026: \"Income Tax Department crackdown: Suspicious foreign remittances under scrutiny - all you need to know\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4enMzTW9FWC1oQlVnLU1WbmhuMkNBQ25CWS1TcG5McWlBLUhSNVNKcVk1amthVEh2NXE1QTY1Z2tKM2ttdDdFUng4Znh5OTFaT25aWVRWeUw4MkwtTi05Qg?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Aug 2026: \"Liberalised Remittance Scheme (LRS): Meaning, Rules, Limits and How It Works\" (Groww)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Cross-border payments and remittances."
   }
  ],
- "facts_hash": "830d8f06730f",
+ "facts_hash": "aa5a2cfb0225",
  "id": "cross_border",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,25 +51,25 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Remittance' was 96,308 in the last 12 months, -32% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Cross-border payments and remittances did 5 points worse than a typical product."
+   "text": "Readership of the English Wikipedia article 'Remittance' fell by -32% in the last 12 months, performing 5 points worse than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are convenience and availability (3 papers)."
+   "text": "Research findings name income, age and demographics as the most often cited drivers of buying, followed by convenience and availability."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cross-border payments and remittances."
+   "text": "Companies named most often in business headlines include Muthoot Finance, MoneyGram, FedNow, IndusInd Bank, Mastercard, and Jio Payment Solutions."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and only 1 new brand named for Cross-border payments and remittances."
   }
  ]
 }

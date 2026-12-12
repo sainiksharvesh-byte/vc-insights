@@ -1,44 +1,98 @@
 {
- "at": "2026-12-05T15:31:10+00:00",
- "dropped": 0,
+ "at": "2026-12-11T23:56:48+00:00",
+ "dropped": 1,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "2 research papers on Indian consumers of Pilgrimage and spiritual travel are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Pilgrimage': 136,431 in the last 12 months, -20% vs the 12 months before; the median product changed -27%, so Pilgrimage and spiritual travel did 7 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "13 research papers on Indian consumers of Pilgrimage and spiritual travel are in the database; 10 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (1 papers); habit and familiarity (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); habit and familiarity (2 papers); appearance, self-image and status (1 papers); social media and influencers (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: IHG Hotels & Resorts (1), voco Vrindavan (1), Sayaji Hotels (1), Ekadasha Teertha Yatra (1), Summit Hotels & Resorts (1), The Mandir Collection (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pilgrimage and spiritual travel."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Summit Hotels & Resorts (Jun 2026), Tamara Leisure (Jun 2026), IRCTC (Mar 2026), Asego (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZEc5elY5MTFkMGpKazM5SmszeGlQZ3B3ZjFKbGhBNDVRS0dSeXpiOVdLREp6R05sYmtiVG91aTg0U3c4ZVZiM2Y3T0xiME1TVW9YQldsNGQ3b08tQmFMY3hMdDcwSnFlZkdXUUVQTmJlS1FnS1J2Mkd6T0lNMkpzNmFLR2ZzTlNHbXZlRzN6ZDJuVDBNSmNiWjBwVzN4Z0Nhbl9FeTlNMW5vYzIyOWQ2QTVNRm9UeWZLMXk2eXFwcmlpZFNQOFRCaExiVlJCWVpFR093XzhlU2ZLanJyak8xTE9jUTR6cWx1ZUhWeTFIcHBPUdIB9wFBVV95cUxOVDExWEUwNWJkRTNncUg4MUJ6OVA0ZldWcmx1cHU3eDBMUG1zUVFfRzR6SmpFS0RQNGRMLTNKbW9EY3RKamhwUFlvRkxyYU0zRkduOXBibmg3bFFSR09MWUpTVFNJQks4OVU3SjdfT1MtQzJWa19sX2REeFZJbVdjYTdVMjRSMVZmNUZoSV9xRnpkY1RTZG5pb1pqZWlVTWd2T1NRLWROLTNsNk43Y19MMFE5SDBqd0ZBNXpyYXdHeFlrbHN0RkNUa3d1V2NBTGR6VWN1YVhZam5ZdjlIQWNOLUkxODFqNVhBVVBkRXg3bjZPSFBtMmFv?oc=5",
+   "n": 6,
+   "text": "M&A headline, Aug 2026: \"HC quashes state’s temporary acquisition of Char Dham helipad over ‘protocol violation’\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMlBrT1RJZE9oS1RJb000V0tjeFN4X2lWQXVOWGIzRU42NlRoZVdvY3NXbG5vZFVDUjNndVI3Z3M0VEpBOWZ4emFIOUY5TkQtQkp2OGF1ZV82dkw5VzZWeFNCNi1Ld0h2VHJoV2RyMEU5T1hSU2xVWVR5WjA0YXJTblk5M1pVc092cmdvbFpXX181Y0NnTFFRX1pZemJsVGpqVEtMV3JIeElZLTJHTU1paGFmWHlsZVZLYVlyYUNqSEpzWmVybFNELXdzMlI0UWhUbHRpa3RhQVVpNG9HTjFidXhyRdIB6AFBVV95cUxOVWo1ZEZYYy11MVJjNUtPd2VVN2lpLUEyVlpoQ0xWZzRnWm9RZXNkNFdlRFU0RV9TOEFqczlLRkhpall4SVVKSVlzaVgtc0c2THJxdWRDVEs3RHlkRTFhcVpldlNXbDdRQmxMZEJlaHZUVUg2QUFRaGIxSGk2N1pOekhQNUFQSkxEZ3RnMGJnb1ZrZTdJYVNOQ2doRDJNdVJDTHBhUnVRbXdSb19aMmZmNThFMlhURnBLX0M3N2ZUUlV6OWhGR0pyZEE1OEVyRVRGWk15M3E3SVc5eEJVZkxLQ2t2X2ZHUkNR?oc=5",
+   "n": 7,
+   "text": "Funding headline, Feb 2026: \"Uttar Pradesh Budget 2026–27 Boosts Religious Tourism With Major Funding For Pilgrimage Site Development\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYl9ERndjQWgtOXBaWnF2eks5MWhhQ0J0dElWQmRMdHdGM09BNGtIMktKYnVOVWM4dnA0NjhQOFQzRXJVdWJrcjFPcS10NFJUSjJ1UnI0VEd6TzdfaVBmY2I1THJaWGh5UE13ZmhHcGFrVlk5c1ZaSjhBLW1IandKU3lWVk1PMWhlb3JENkpaaFJCcUJZTzc3cTRHX3dydXF5ZDRFTjM1QnpzbW43M1ZMSlByNnM3TzdPS1pHdTFHTUZDMnpmUzZaUk1GRVVXTDVTeHE3UFRMZlNFNUpqeWJ3b1hVU3PSAeoBQVVfeXFMTjMzYXNLZ2RBSWs4b1JPWDMxR0pfWW90cldRUldia2kyNjRSSFhaQ1o2a3VmaTVCTFZhS01SU216VmVZeUs1eDRBZzU3MlY3OEY5WDRMR1hvdVZhQ2pLWXhCN1FFLW9NeEJyNmNlT2JQTGdLbGwzMGxiVmtXTTFRNlJJcjJBaW5GaExoMU9jNzd0WHV2a0pQTGU1YkVtMEhtc0w3aDdGRENiVjRoeDF3ak9zOW1hLWU5NkhmLVBsQUd1bm5uRFZzNzRPNXVZVlh4bWduUkNQTEpWZ2I3X0FicXdOV2l2Tkk5UHZR?oc=5",
+   "n": 8,
+   "text": "IPO headline, Jan 2026: \"‘A Blessed Pilgrimage’: NSE CEO on IPO approval and Tirumala temple darshan\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXVzVDFLa3dUdHVRME9TQ2tKaHgzREZ6aGZMT0dpUWNISjRhZERNRHJRS25oWFp1Q184cFpKcXdMWXdjT0JDNVREQzBzOUFJOWRGSjgzc3RBMTE2RGpKVXhqQWxwSWd4X3VEaU54VTBaYTFCZHB2S2lydzZMQmd0ek5FdGVFaHhBbUNKRnZGYWR6RHBOdUJ4aU13bGJhM3JOVlFfb1FMbUFFZWdT?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"India–Nepal train link set for 23 November launch, opening 604-km pilgrimage route\" (Trav Talk)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaXVBTzZVUTVqLVNJZGxRU3FKc29GNDJGWl83Zk5tWkF2Qkx5RnF5SjR5cmVzZk5RR1JkSFNXMlJMc3JOMVBGT1E4SmFNcFIwaDljdjN3Q0FhWl9LMGExX2U0LTZrUGdsTjRLYnYtWlM3T0V0VlBmS2lRN281SGVtQ0JWc3lDWUNKZ1BmMm5kSXR4d2YxN3VBLVVHSG81U0F3a2NHOE1TLWtaeGczSXd3bzF6Y1ZaRHhhOHAtREl1VVNqSHREejkyeTFncVpCaTVYTl9ZTl9aRGZYQUFwWXFRTkJHWGYwdHo10gHuAUFVX3lxTE9PX0E3WnRMcVlOME8wOXVXeDNxZ1dsV19GcWlId09LVXEzWHhaNGlVWUdVd19uQ2dPcEd2RnVhZEV0ZmRMSkFBMDVEUFNzaGRIMlpfbFlra1FEaGZMcDBiX09nQmg5MXFNbHFTM1dnd29NZE5LU3B2QW15dzdWYUNrR1NyeWZwUno3Y3hPQ2pNbmU2WXBJbWNabzBEakdTZkVQNmRlVU5tbzdyUTZEejF6eDFoNXQyS3E3TS1UZE9nTDhsTkRjMFIxQXByNFhnSXVCaU90N0VZcDludmREMHhCM2VuTzJXOW5lcTNKQkE?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"UPSTDC launches 'Dharm Yatra' connecting Prayagraj to major pilgrimage circuit\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFljeUtZSV9FU3IxZFdmZm02UlA1Rm16WXU3MHNVTDJTZHBudWQzclY3VUhEZzgtbVE1dkRVd1NlZC1sc3NmWVVfX181Sk5sMWx0SW9teFRMLWwybnJPYUZ1ZDIyTWgwTUN3aldHX2RUYWc1VHFTQ3FNTEd2NEVYalhKVU54LVpOeWM1b2o3TkNHZmFMMG9CeDBFaVByZWh3Q016S05nby1IZGlMdFNUSXBYUURtZDMxalNJ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Oct 2026: \"From footfall to economic value: Is India’s spiritual tourism economy entering a new era?\" (Travel Trends Today)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 4 new brands named for Pilgrimage and spiritual travel."
   }
  ],
- "facts_hash": "542e17e55acd",
+ "facts_hash": "a915a6484fdf",
  "id": "pilgrimage",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Two research papers on Indian consumers of Pilgrimage and spiritual travel are in the database; 2 were published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (1 papers) and habit and familiarity (1 papers)."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pilgrimage and spiritual travel."
+   "text": "Research indicates that income, age, demographics, habit, familiarity, appearance, self-image, status, social media, and influencers drive buying decisions among Indian consumers of Pilgrimage and spiritual travel."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies most active in business headlines include IHG Hotels & Resorts, voco Vrindavan, Sayaji Hotels, Ekadasha Teertha Yatra, Summit Hotels & Resorts, and The Mandir Collection."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8
+   ],
+   "text": "Recent headlines cover funding for pilgrimage site development in Uttar Pradesh, an IPO approval for Tirumala temple darshan, and an M&A headline regarding the Char Dham helipad."
+  },
+  {
+   "facts": [
+    1,
+    12
+   ],
+   "text": "The database holds 3 funding, M&A or IPO headlines and 4 new brands named for Pilgrimage and spiritual travel in the last 12 months, with Wikipedia readership showing a -20% decline but performing 7 points better than the median product."
   }
  ]
 }

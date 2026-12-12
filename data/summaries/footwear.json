@@ -1,77 +1,132 @@
 {
- "at": "2026-12-05T04:30:42+00:00",
+ "at": "2026-12-11T23:26:02+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Footwear are in the database; 4 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Footwear': 53,079 in the last 12 months, -27% vs the 12 months before; the median product changed -27%, so Footwear did 0 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "22 research papers on Indian consumers of Footwear are in the database; 5 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (6 papers); price and affordability (4 papers); income, age and demographics (3 papers); advertising and promotion (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (6 papers); price and affordability (4 papers); quality and performance (4 papers); advertising and promotion (3 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Rene Caovilla (2), RANNR (1), Evenflow Brands (1), Reebok (1), Puma (1), Venii (1)."
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Prada (12), Comet (8), Gully Labs (3), Nike (3), Zaydn (3), Crocs (3)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "Brands the news calls new in the last 12 months: Venii (Aug 2026), One8 (May 2026)."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Zaydn (Aug 2026), Venii (Aug 2026), Nexus (May 2026), Crocs (Feb 2026), Gully Labs (Jan 2026), Prada (Jan 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWU1MZGFFcHlCbUg0SWdpWVVpTlF1X3ZLbEFGNTM2UVRLby1PRFdlaTg0US0tUjdTczZaQU5fMmZweGZfRjlyR09DdXoxdmhjTnptdkZoZWEzWmJBMVpNeG9SVlRkay12czg4SU9BUlhwT05SYTY1NUpQejhudGNGaGp5LUtyWlJjN3ExSVJTLVhJRWc1NGpfUGhwWDZRWXJJbVNzV1c3T2Rnc2pjV2JCbmlIdU5sWm1HeWNrTXBYX0Z4Slg1QnYyNW9fcFY2djBwVFg2NFRhb3ozT0cxTV8wMzBXSGRhN3hjYnpnVDVRWVJjSHJlcDFScjdIWVRNRm03MnVCUNIBigJBVV95cUxNTkkzVTQySjBodG1GaHU2ZWNsbnBEY1cwbmVZNDd1Zjdrb3NZdl9aWWtDSk9vWDJqOVBwajdacm5aLUN5Q2p0ZWw1YjMwT2p3clp0RzV6TnA0eUdOSzJIbVBGa1c1RlpvYjhXVWxuM0hkM2FyMmZsbmptOFcyWWNtQXppTmlGMTVHeVBtOFJkckQyejZSdUVManJrUTA3S3IzUDJxNEc0UXVvOEk2dldLbzdpZnFJNFM1WWhFQUZvT09aaEdHaUZGZ0lmQUU5WEdMeEhUbXRxTzJQSVVGcEl0Z3FZZG94S1VkaFhjQ1dKdmVPV3NRYjdVZVJwNzc0QjA4eFFTWWROVVFJZw?oc=5",
-   "n": 5,
-   "text": "Launch headline, Nov 2026: \"Italian luxury footwear brand Rene Caovilla enters India, opens first boutique in New Delhi\" (ET Retail)."
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnJmS1pscnJGcGg4dDU5WXlibVVuZEJIcmxSZGNEMGpTS1FlaDJBdUhfYTFSRklSOTZJd3I3LWstQ0hHR0JWclRuSXNaYXQ4V08yWTNUY1BQbTZqaXRPUnk5Ti1mc2JydkNnc1JGQjBQUVNVOFFvX2pWU0Z6V0VhaDZ5bjczcUdiWWlvYWpaM21sV3hSdnVrTzE1cl80ZWMwRXdPT1dWS0TSAa4BQVVfeXFMTUpvS2Q4STVhN2t3dVROejNCVHI2SFpPa2FHRlo1UkJRVlRMZHhVazlyN0lyeFVZWU90T3VmSGNNclZfYXF0ajFNMmlkVjdCbWtEUnVpcmtTc3pLQkk5cVh6Ymt5M3J5SHpQSjBONkg5T2tOVU11aXNsYkE5bGxQNGt0ancwaU9GV3BvMlhoS2ZtUHFtOGNMR0lwSHNwSk01Z3ZkR1RrNk4zQlo0ZzJR?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Can Sachin and Virat get you to buy Indian sports shoes?\" (Firstpost)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU094VEVNSDBJeFhrd0dvT0lHTGw3SC1rRmNHSWQyN3BSd041SUxUT3JLX1N3OXEzT3V5OUpSeERwVENhOUlkb0x6bi1ORmFKb2RiZDR0bl9JVnloQUpRQ0JiYmw1VUNiMFR1bno3ZFpfSG1mTWVpRDhqeXgzLXlHOWVCcmxYVy1DVmJvQnBYQ3dWLTR3c2kzRENxeVZMZw?oc=5",
+   "n": 7,
+   "text": "Funding headline, Sep 2026: \"D2C Sneaker Brand Comet Raises ₹100 Cr To Expand Offline Presence\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR1VWTnZnWHpGNUlmNTRSN3FRV3YwWHl3RENFMjVwVkFFNFJJYndWWDJCQmQtRmhoR0pkamRiaDZLblhUZHhOc250cVAybDBCNnBURS1OQzE2dzJMWTl0VU1wQjhicUpGMzZvcHNWU1BSbDg3RjdXcnZjV0lWcDBHbkF1QXF3OVVNQ2N2cEhvb2NnaU55Z1N4UTkzSF84UllFYnAta0NETGFkak4yVGZMaE1QOE54TEJEY2VnZDhvSTBzVkNBMUQyMnZVczk2V1pEZHfSAdIBQVVfeXFMUEdVVk52Z1h6RjVJZjU0UjdxUVd2MFh5d0RDRTI1cFZBRTRSSWJ3VlgyQkJkLUZoaEdKZGpkYmg2S25YVGR4TnNudHFQMmwwQjZwVEUtTkMxNncyTFk5dFVNcEI4YnFKRjM2b3BzVlNQUmw4N0Y3V3J2Y1dJVnAwR25BdUFxdzlVTUNjdnBIb29jZ2lOeWdTeFE5M0hfOFJZRWJwLWtDRExhZGpOMlRmTGhNUDhOeExCRGNlZ2Q4b0kwc1ZDQTFEMjJ2VXM5NldaRGR3?oc=5",
+   "n": 8,
+   "text": "Funding headline, Sep 2026: \"Sneaker brand Comet raises Rs 100 crore to expand retail network and develop new footwear\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMUtOZXlvdXczb0d3MUgwTTVWakV5eS1uMVNSVzFNMmROb015V003Rk91SU5HMExCbmEtenpsYXVzVWV2T3Nzb0MtWXQ1ZHdEQXRWeEwwa3c2VUFQa1RZNkhRWjMwR2ZiTW9BR3hfTl9hT2IyRjlYVUlGSjNWR0g4cVpHZ1FWRkJxVnpKNDNNbGZaNXpsNEZCRXp4TjVSMkJUeEFtdEN2MlVVNTY0dUYyZjZJVUlPZ9IBtgFBVV95cUxPMUtOZXlvdXczb0d3MUgwTTVWakV5eS1uMVNSVzFNMmROb015V003Rk91SU5HMExCbmEtenpsYXVzVWV2T3Nzb0MtWXQ1ZHdEQXRWeEwwa3c2VUFQa1RZNkhRWjMwR2ZiTW9BR3hfTl9hT2IyRjlYVUlGSjNWR0g4cVpHZ1FWRkJxVnpKNDNNbGZaNXpsNEZCRXp4TjVSMkJUeEFtdEN2MlVVNTY0dUYyZjZJVUlPZw?oc=5",
+   "n": 9,
+   "text": "Funding headline, Sep 2026: \"Exclusive: Sneaker brand Comet raising Rs 99 Cr at over 3X valuation premium\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUWQ0Z1FBeWo1NElraFBPZ244UWkydGdPa3Z0M0JSd3VKeW9EelVMb2h5VzN2NFFDcEI2ODJVU0w4YW5CdWJzdWhsREZqc0tIUmo0emJSNlhJakY4SkF5cmh6ODB5anR6a2YtVERUUGJXTklod1FYbFdRQW0wa3NTMjJOa01WUjZDeU1BenR3MVB2WUJabWpHRVZsTFlaRUVNemRyWHNVUnpkY0xpdGIzTHdkenVZb0pHV2szdGNhb2dYN1JyVnQ3OUo3R3FiV0VKazlj0gHYAUFVX3lxTE9GZEdXVUM4WG9sTnItQlpVQjFvU3owYVJEbkZ2WXBiR1I3UDdfNXNQWThaTmRLdWpjcFNEVUtaVGlORlgwTW9FdGdMNVlyNXlZbENHVWEzRVdneC1EUVhpMHhnaXpSOGIzYnhENzR5Y1NXNHhWcGxxdmwzWGNnT0FUaHU3VmxpMFF0YVFESmRvb2pwc2hHbU5DdHFON3ZyMm9MM2gtNmJ5RUE1Q01jYlNVSTZaUDhwSVliSmF5V3I2Nklrb05sdE00T3hjcFNERGs0dkZLV3k4Sw?oc=5",
+   "n": 10,
+   "text": "Funding headline, Aug 2026: \"Zaydn raises $681K to scale its Gen-Z sneaker business\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYnd0TUJqZEo0aXZzVUdhQWk3N21Ec0JDTS1XNVVKcTlyNWhKRWZjbUt2bUwyVVVEa3kzYXo4ZEJKMFZxY1l4MWo0bV8zSldXekVyNFZhbUFvcXcySk5HRURGSnBMZkRoREp0YTR0WUJRYmZUYmNXRlBOZjc1c1NBYlBMZWJiZEl3MS1nRndXRVZjQnF6VGo4MnZodVNTMkYxQ0NQZ0xsNERKQUJmSFgyMlRaeUZLVHlpdVVtc290MWfSAcABQVVfeXFMUGJ3dE1CamRKNGl2c1VHYUFpNzdtRHNCQ00tVzVVSnE5cjVoSkVmY21Ldm1MMlVVRGt5M2F6OGRCSjBWcWNZeDFqNG1fM0pXV3pFcjRWYW1Bb3F3MkpOR0VERkpwTGZEaERKdGE0dFlCUWJmVGJjV0ZQTmY3NXNTQWJQTGViYmRJdzEtZ0Z3V0VWY0JxelRqODJ2aHVTUzJGMUNDUGdMbDRESkFCZkhYMjJUWnlGS1R5aXVVbXNvdDFn?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"Brooks Running Shoes Return to India After 2.5 Years. Launch Online With Flipkart\" (TheWire.in)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR3JEVThuTXJoZWVwSEVwS2RzOUlhRDRBYUttTUdxSXhsZUEzZzJaeV9WNFlNdTQ4M1BuT01vUDRtd1NsNzZRU3ZXa3JXZE8xVjYzRFk3dWJ0dlVnUkNXekZZeXA2clhXOFlUYkFweHlwekNSdkpEemdlVGc4LS1VZ2tyczVHYWlVMHB6am5wRHB3cVJYTWo2WWduT0dnZXRqdGlPVXQyc2czOGhuRHpPMXRPbWVPUFBz?oc=5",
-   "n": 6,
+   "n": 12,
    "text": "Launch headline, Nov 2026: \"Italian luxury footwear brand Rene Caovilla launches first India boutique in New Delhi\" (India Retailing)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZWltanJrSVFMRERyY09iZEpuc05kNnlxMW4zXzkyOGlrZ2N5eHhQSUllYkF5b0l2SFZHbEllazZvWEVmNTMxMU9iXy1NdDYzbTRUR2VoeWV5ZjYwWnNQWDdpa21EQVZkUnl4RGNYWWFXOTA4bGJwNlBqMDRhT1RndWRBdDFKWE5YVnV5RE9PeldPUXVGN1ktVVhMMXBlOWE4OEo3Zm85ZldTM1NTTDRBZERsU1BiWjlOdUVNRTdMekhOQW5UbjRCajNiN3BKNW5RYnJ2ODhiMV9yM2UyVUdmQlduSjJpcURyMm1VSlMxd3EwRGo2Q0RXMUR30gH_AUFVX3lxTE56bHFkVy1vZlpralAtVFcyWjI2SndLR3Q2UVhFd3E5QTVDaUlvMFhGdE9lMTZrWXV6Z1ozTnZwZk1uTGN5UXdkZmJENktVNWdwTS1VZnl2QXZDU3lsbGNScUxTMGtPdDhsM2ZFc0J3N1d0X21pWkZNQWZoa3M2RXgwdVlVdUVIYjd0VmJDWUo4VGEyT0VmenNPWVBySDVrM212S0dPVnY4UFNrZ0VyVWM3U1dmMkFjNEZvX1dFc0duN3F2MDl5T1drZm42V2pVNFQxRzdQN0ROZUdpZzVoajhtVUVJY3JQcXV0UGtmdVZHSjlDU2ZPNEJqeXg2RGRrTQ?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"Nike launches first running shoes designed for India. What makes it different? Price, health benefits, top features\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2xDWlZyQ0JRWmVqRnY2bW9PamRreUdlWW80QUtmTTNER3V3Tkw5cmlxQ3Uyby1xZ0Z3RENvYU1uQl9TdzYyYnphV2dsM25HWU4wWjdPc1k4SmRfdjVSUDgzV0tQXzlSQVUtR0lHQUhtTDlIcEdQU3NIb1lyWkRJRUs1RE5uc3Y5UVpNWVlxMkU1TGRqb29OcnpONlJCZ09GeUtCSHBBWUlnQ2cxdXRWSUlxVnBTaEpMcEhOTE92VExndw?oc=5",
+   "n": 14,
+   "text": "Launch headline, Oct 2026: \"Knya Launches Specialised Clogs for Healthcare Professionals\" (Passionate In Marketing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUVRtVWxyTElEcG9zUTZnY3E1czBCNmhfSkVYRUVxT1ItRS04TFIwNDNOSkdaS1lSdUt5dkw0TkJxc0docDZSRXlFVnZ4RWt5V3pxQnpMRzVnQjZac0VwSk11MGp0Y3h0eXZ6SlZwNnVnZElVVlZfRktVLTI5Q18wemdxQlI2Wk9hVlJaT21tcUVDQ0h0WThZaUxPWnQ2MTh4Nk1NeXJkX2ExX0t5WFNTcHhWQkhEMFF2V3M0Q1pQTVpLd3BYRlQ5N1dxZmZWcUhSN2UtOVhGdEIwTlFqMndRbTU0ekVBX3M4MXFiekpKaW5LYnBaS0EzVmVDT27SAYMCQVVfeXFMTmdlY3Bxenl3MlFzV1RrU2FtTms3Q2RyeFlRVEVjUW50MUZsRloyam5zdHhOVG1ZRWVNMWpxT3dYVUsyU3BUVTJDSFZydHdPdXUzM3duSjZxZUhXb2YtMVF5ckctSHpWYmlBOGVLQlNuSXh1Nk5KU3Q4UDdDTTQzN1lzMnBYRXV0OENWd2R4NlN3c2JPZUlwdnJ0OFpVRC15MHBEYnJua2F0akZBaE1zd1NRYzlzMW16Q01kMnNabFoyMDl0b1U4bXd0SUxSUHJYMUtvanZzdUp2Q084dVItWmVxN0hiU0ZJdW1ZNUt0MGFmbDRibHZZclV5Ty03b3NLTm1ocw?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2025: \"Advocate Rakesh Kishore who hurled shoe at former Supreme Court Chief Justice B R Gavai attacked with slippers in Delhi court\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1RzQTlzaWpxalNxY3JRbWJRQXdoVXJDVFRRUGxpZjFNemx3ZGJ6cDJhT1BTRGVCOEhDWXJnRnEyVHBTWnBlWTF0UmZNekJ6MlVwQkxMNGpRSVBRUk9zYmM0NXpoUm5CaTkwbzNxX0NwVmE1TU81SlA5a0hmdTNWalpfZ0UzU1Q1b0VrOUtxdlBzMVBRZFlDMEZRck0tbmwtTVZqV2psZFlnbUZ3cFdlRTZMSW5Zd9IBvgFBVV95cUxOWGlVY2s5Z1laSUpXYzVwUGtXdEtoR1N2RmQtVGFkTUdJTWZndF92QlhzMVRwUlR1SXpaR1BBNVF4WjFabHBRcFFZQkpFRlRUSkJaOFVPNTJyNldaTi1MeW9JUGxlWVZ4RU1fa1h1dHZ4Q0VDb1ZKVS1LWWh0TGU0VkxaZ1hMNm5LajhYb2t5aVJKV1RJNENZOTVDYTBtRS1RTEVlTFg3ZTYyOVlLMk1CLU5kRWo3WDhES0labU5B?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Jul 2025: \"Prada Dragged To Court Over Rs 1.2 Lakh Kolhapuri Chappals: \"Pay Back Indians\"\" (NDTV)."
+  },
+  {
    "link": "#entrants",
-   "n": 7,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Footwear."
+   "n": 17,
+   "text": "In the last 12 months the database holds 13 funding, M&A or IPO headlines and 10 new brands named for Footwear."
   }
  ],
- "facts_hash": "7fd488c07f51",
+ "facts_hash": "f0c2aa4c94f0",
  "id": "footwear",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4
    ],
-   "text": "The database contains 15 research papers on Indian consumers of Footwear, with 4 published since 2024."
+   "text": "In the last 12 months, companies such as Prada, Comet, Gully Labs, Nike, Zaydn, and Crocs appear most often in business headlines regarding Indian footwear."
   },
   {
    "facts": [
-    2
+    5,
+    11,
+    12
    ],
-   "text": "Research findings name brand image, trust and loyalty (6 papers), price and affordability (4 papers), income, age and demographics (3 papers), and advertising and promotion (2 papers) as the most often cited drivers of buying."
+   "text": "New brands identified include Zaydn, Venii, Nexus, Crocs, Gully Labs, and Prada, while Brooks Running Shoes returned to India and Rene Caovilla launched its first boutique in New Delhi."
   },
   {
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Rene Caovilla (2), RANNR (1), Evenflow Brands (1), Reebok (1), Puma (1), and Venii (1)."
+   "text": "Research findings name brand image, trust and loyalty, price and affordability, quality and performance, and advertising and promotion as the most often cited drivers of buying."
   },
   {
    "facts": [
-    5,
-    6
+    7,
+    8,
+    9,
+    10
    ],
-   "text": "Launch headlines from Nov 2026 state that Italian luxury footwear brand Rene Caovilla enters India, opens first boutique in New Delhi (ET Retail) and launches first India boutique in New Delhi (India Retailing)."
+   "text": "Funding activity includes Comet raising ₹100 Cr to expand its offline presence and Zaydn raising $681K to scale its Gen-Z sneaker business."
   },
   {
    "facts": [
-    7
+    2,
+    17
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Footwear."
+   "text": "The database holds 22 research papers on Indian consumers of Footwear, with 5 published since 2024, and 13 funding, M&A or IPO headlines alongside 10 new brands named in the last 12 months."
   }
  ]
 }

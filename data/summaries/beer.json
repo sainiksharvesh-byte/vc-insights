@@ -1,24 +1,74 @@
 {
- "at": "2026-12-05T04:20:25+00:00",
+ "at": "2026-12-11T23:04:00+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "5 research papers on Indian consumers of Beer are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Beer': 344,791 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Beer did 5 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "7 research papers on Indian consumers of Beer are in the database; 2 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
+   "n": 3,
    "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); price and affordability (2 papers); taste, smell and sensory appeal (2 papers); perceived risk, privacy and security (1 papers)."
   },
   {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Carlsberg (3), Kati Patang (3), United Breweries (2), Lion Brewery Co (2), UBL (2), Amstel Grande (1)."
+  },
+  {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Beer."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Lion Brewery Co (Oct 2026), Carlsberg India (Jul 2026), Kingfisher Smooth (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjAxMkR3Zk1xSGphakZCRElSUFQxWHpET1FnTkI0SU83UzRSYzNzNWNhZ1l6UkFCeWRIeFFnWkZuYV9UNFl4YlBVRnk1Vnc1Tk1pYXpZSDNwNGh0dlNmVUE5UjByTW5jcGQwUUlDSFlXV2pBMEp1cnVweXd1U2d0UzI4WGRCc3J4YU5ocV83YUQtclHSAZgBQVVfeXFMTk01cnI5b3JDRFVNYWV0VXBaVUdPcEJzY0VzZGFNZHYtT0tnekFOQlFkZHFtR1hNRW1FTHJyaGh3SHVTRWZjZEw1Qy1MUmxDSnpfTF9DLVBfa2F2aGJrZFBBWG9TQkY1cXZVNE5hOWxULVN6VDNYUU9MVnhITnZPZzR4VTV0eUtTZFFUakwtem0tOGx4SW03Znc?oc=5",
+   "n": 6,
+   "text": "IPO headline, Oct 2026: \"Carlsberg India moves closer to IPO: What its updated filing reveals about the beer maker\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXE0ZVlydExiZUFPWFBzSy1RXzYtT3pINy13X3VGbGdOTFhqN0RUcFVlMXR4Mjk4ajRWcEpzbUJrSldPc2VlNnRDM0xOczlOeVNnSWVabUdIb21QUE9NU0FCcVRRUWhOb3Z4Vk1YM2I4T3kxSXgta3lUa2t6cmlHYlpMR1dzX25GOUJVbEhYamxPZE4yektEdFVlTElCUzJEeXJZ0gGwAUFVX3lxTE1vYmYzODZ1a2RVczl6Tkw3QjhaSGNlbElnckt5ZXpZUTJnekNHQnJtMV9fcmtaT2dfLUcwY0xlQlQtLTRVUGViVXdmS0pZbXZqWDFhRFRQREQ0X1o4cm0zQVhic3RSQlU4TlFra0dRb3JIbUkyMlRRVUdsVlpDb0JVSk5TU1JUN0k2Sk5BMEFuQlhlaVVqQVlrZG50N0RxYnVNMnlMZmJiRTQ2X2RaSGRT?oc=5",
+   "n": 7,
+   "text": "IPO headline, Jul 2026: \"Beer major Carlsberg India files for $700 mn IPO\" (The New Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPX29aeE5fTGNfWEY4QmpWRnhQMVBrZTRQTzdKbENCRXMzdEtMaHRRRlVrRmRsNHFQSWdaNlc2TEFKTVlsakd3aTR5YVJxTDhDeHBJb2hnQkw3UXdOZ2pTZl9XUXFoaHVobzY0TmFHdktBOTZhc1h0X0dabk9heGpPdDJFV1NBSk9ZZlhNdGdVbmRHenBIVUtZdDJkQnBnUVFyNzFKMWFtSVRVUDJwZ0xyeUNhc0ppY2ZsRmtXUXI0OXh4UzFHeDlXQjNhcDZDdzZGdTl1SnJTT1BlS1dtdmdKM1ZvYmhQbFZWRnZqZjFlQ1RPQkxKb2xUOWxtVVdRV2RiMnFjdmhYY3ctMWtqZm530gGUAkFVX3lxTE5SS0FNNEFESE82aEswVmdub2JnS1pWZzdJQjlPb21DM3ZhT0M5V3hkRnFMbzNBNi1RRVU1YU5DUXRyMXZSX1k2TWZZODBDa2ZoWDlLcXR0TDdFb09NekM1c1FrLW1rSTFxeDMwZnd3YUtmRjBjNEhkbHZZMDAwNkIyMUswSUtGR3RYMkNGdF9LQlNfYWZZUndDV2hDdnYzTGhaWERERUJfdVVIUzZuYm03cUtpclpzemF3R0RoQ2RJUnl3dExOMnFKNnRuM3loNE82aHhjQzlQT21hSDQ0S1VjSzQ4bFdfYkdxSG5rQldHRkpORm54M0hOeGF2Z0pMa1gyUWxocmkwbE9Hc2pPbVQ4clV2cQ?oc=5",
+   "n": 8,
+   "text": "M&A headline, Mar 2026: \"Beer brand Kati Patang acquires Agnetta International for Rs 3.5 crore\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQM0tzSkRGYmlvZ0c3NE43S0xsaWFfRG9QY3gtbXFIeVdFRVdISzVmVGxMZEFJUTRNVXhSWE9wbi1ZSnVraElMUURLZ2k2YThHeUw2ZmhVMUdQOXdpT3llYTU2LWY4bTIyS0ZWdG9fQzdQWlZScFJnZEhIcXM2djhYdzBGaHo2cEdmX1FaS3dPUUhPYTdSQTJWOEc5ZTZYNmRWZ0xPSUdFNWhBM0lDTExSNlU3R29ac0d4M2dqNlpQRjJQRXBiSDZrQklCOHFFaE5RRDRvZXlOYUtuTEhGY0p6cEFTUUJwNDZEZVowSXVJOVB3aXcwYUxjRzhXcjdRd2_SAYQCQVVfeXFMTnhlblcyLUFaMGtHS1JaWVBqSFlsMGVSYnpnbjZIUHU0SE0xY3NpRUN3V2k5OFI1M1dMUENPMG9VQ1g2VHpINmpINnJQUWxnSUFsZGU3Rjg5elF5eWJBTkRFdjl1Q01yeS1ySjVzQmdZcnlIbGptdWJ6QkJxa0hFU1ZIS0VkQi1tZTM2d0VleUFSTF9QQXhNOWMzWlZYUzFsQjJhZ1dPV2NCUDA0TTA4RlFXVEp2dktSZDY1NjFsZVdmdjdGelV5dTBjY25rdENqYTUzN1FaWUpaWE9MZWp0RjdqcDZaUHZiVHd0dDFndGZHWEhjWTFPajhVdGZRMUVIZzdObFY?oc=5",
+   "n": 9,
+   "text": "Funding headline, Feb 2026: \"Carlsberg IPO soon? Beer maker plans to raise $700 million from Indian stock market, says report — All you need to know\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlphMmRFU3ZYRjZQTVFid0RQQ3VkaUpqdzB4UFUyMmpORWZCbVNJMDRvdG1JRjg0bVBBcmZoMTI0d05EVkEzWnVKc3F4bWhoWU04d2hwX2ViYy1kOVoyUUZMQm1nLXJudUtGbWRMMzJPR0ZuckthQ3B1RmdwS2pSczhxTzFFdXJPdkx3ZDNkVGxKYmlPeTRQMEZMVmcwY1pqQ0ViMl9n?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"Simba Beer Launches Simba Wild to Expand Premium Craft Beer Portfolio in India\" (Aabkari Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlRrY29DeV81Rnd4bDZsTkpUbjllaHR3bFM3WmN4eHJFS1QyZG02SzkwdnJyeEw3OVVsRy10LUZ3RUVhMkNTbU1NNlRGdGVpYzdlTGdqY1B0RmNxdUpiR0lQU3FqQnhCenB6NXlrR2ZGYmlKczlVX2Y3S00ySVd3LVpLY292dXpzR1dyaTE5WnlyUk9aa3FHS3I4VWhfanFxRHAzdWZIblR5RlNnSHc?oc=5",
+   "n": 11,
+   "text": "Launch headline, Oct 2026: \"United Breweries has launched its premium strong beer, Amstel Grande, in West Bengal, marking a new chapter in India’s premium beer market\" (Aabkari Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS01wR09sUnFZT1RCeV9NdTIxZVIwc3dYUmpySXY3QWNDT2NSMi01aFFpeUVaaEgyX1dZdEdMS0tfNnJtem1kTUVneXZYV0VkaDQxaXVOTGs3WlJ0U1Q3bTVvTnFKMXN3X29iNWRtQXBUUVZLV2E5QzBGYVU3RGRyUWNXdHl5X2xCTmVmNFJzczdpUFpOX3lQMkJsY1U3allKUkxMeEFfWlR0azg?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"Lion Brewery Co Returns to India After 60 Years, Launches in Delhi in July 2026 With Island Lager and Pale Ale\" (Aabkari Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 3 new brands named for Beer."
   }
  ],
- "facts_hash": "91868f2fa912",
+ "facts_hash": "73bd21f39d6a",
  "id": "beer",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +76,36 @@
    "facts": [
     1
    ],
-   "text": "Five research papers on Indian consumers of Beer are in the database; 2 were published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (2 papers); price and affordability (2 papers); taste, smell and sensory appeal (2 papers); perceived risk, privacy and security (1 papers)."
+   "text": "Interest in Beer is falling relative to other products, as Wikipedia readership dropped 32% over the last 12 months while the median product changed -27%, meaning Beer did 5 points worse than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Beer."
+   "text": "Research identifies brand image, trust and loyalty (2 papers), price and affordability (2 papers), taste, smell and sensory appeal (2 papers), and perceived risk, privacy and security (1 papers) as the most often named drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Carlsberg (3), Kati Patang (3), United Breweries (2), Lion Brewery Co (2), UBL (2), and Amstel Grande (1) are the companies named most often in business headlines."
+  },
+  {
+   "facts": [
+    5,
+    10,
+    11
+   ],
+   "text": "New brands include Lion Brewery Co (Oct 2026), Carlsberg India (Jul 2026), Kingfisher Smooth (Mar 2026), Simba Wild, and Amstel Grande."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "text": "Recent headlines mention Carlsberg India moves closer to IPO in Oct 2026, Carlsberg India files for $700 mn IPO in Jul 2026, Beer brand Kati Patang acquires Agnetta International for Rs 3.5 crore in Mar 2026, and Carlsberg IPO soon plans to raise $700 million in Feb 2026."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:28:13+00:00",
+ "at": "2026-12-11T23:41:29+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,90 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "16 research papers on Indian consumers of Laptops and PCs are in the database; 8 were published since 2024."
+   "text": "37 research papers on Indian consumers of Laptops and PCs are in the database; 18 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); income, age and demographics (3 papers); convenience and availability (3 papers); quality and performance (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (7 papers); quality and performance (6 papers); price and affordability (5 papers); convenience and availability (5 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: ASUS (13), Acer (8), Dell (5), Vivobook (5), Intel (5), HP (4)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laptops and PCs."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Acer Aspire 3 (Jul 2026), ASUS Vivobook 15 (Jul 2026), ASUS ExpertBook Ultra Copilot+ PC (Apr 2026), Dell (Apr 2026), Asus (Apr 2026), HP (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa1B3Z3hMRzdZZ0p4RFBmX3A3NlI5eTlobUdqS05sdTJmanMzM0tyZnRfTVZHbkpYMG5QLTlsNHZGVHhWRUlRakRwWEg4eGdiaXdUWmpYazBUSFdxdVhpVl9GYmZqMXhNLUIyYm91U3VYLUg0V3YwVTF6dHQ4bzU0Z3JhMFZickwzZUJCa09RZzB3Z20yOGZpZzJiTHM2MGNoWVFvQTY4ZVozbDAyNFduWVZPYkxDRWNFRkJfSkE0ZHpQQWh5UmVHYnVWTktYb2VmRVB6WkJxcWk4dF9VdVNGT3Nn0gHnAUFVX3lxTE9TR3gtRV91OHFyWWNGaEJGQkZ0eVF3U2w2Tk5ILTQ3RDgyX2VaX3FRZUIwZmlwR0gzRUZ6d0JyUXZuUC1CMVJES0h1T0FjU1A4Qkp1QnpHWmU5NVhQS0pvR1JiMDZrS2FJQVBmMVFxZWRpemVHanNISDl4N0QtTzVvY2Uycl9VaEpWeTBjNHJyQThNV3liNnVTV2tscVN1TmN2djQxamFPNDJZbkJPd1lKOTJqR1AtZGg2OGpNUUdmRk53Qy04Rmt6T2lMc0lUV056Y3gyR3lULVZvNkVUTXBRMjNtRXdObw?oc=5",
+   "n": 6,
+   "text": "M&A headline, Jul 2026: \"One laptop for the whole family: The 5 best home laptops to buy in India right now\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFJnMXVyVGRXM09SNlQtX18wTUxoZTFYV2dxVmlDOEZuVHE0d0l1TExyZ1BTRWNPNFprbnhEWlhVVjhxQTZmcHdZVVVuR1lUQjRtNzUzSURGeWlhMG54U3Q5Smhla1RmN3RycWgxYkRVVmZ3UVF0cjFGaHpVZlJ1UnhkUVF1TWRPb1ZpblJkbXl1NVk3eXBIQUZpWTZNaW1LTUVxaGh5aGxzQQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Acer launches Googlebook 14 convertible laptop in India at ₹1,69,999\" (varindia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYXRMcC1sZkc1OWVPeHVKMUozUUl0bmV6MHk5NWJadjI4eDZMQVlHLThWMl9oRG1Jc0hVRmg5MVhZZ09UaW5LX3dPQmtfcnoxV2dIclhOWlh6RDZFeE81ckVUSFIyTVFLVTMxSzNYOE9RNEl4LTZxeE1Rb2VXOUR0eF9oNVZ6VkdHM0JyaVExcEhFN29XVm5xMDdMQTNkajN1VmpMaDRCRFZ3UnlCQjJRSDRTM0xVeUZ5VWdMdUZPY19GSTFyN0FYM3cycnE4S1XSAdYBQVVfeXFMTzB0ZmJPbWh0QVVDZ2xiei1BdTZKMjBjcE1nY2hzWVh6amJIeFJuMkpJM1NUekRLdW5hOEE4SUVEbEk2QzdVXzBqbWxaTU14aHVwc1dIZEw1QUstbDc2RzJkNE1hZXlkdWVXSGIycUhIanhjMXo4ME14TTh3UWNPX3J6YWVHNEdMVXB1TkRXVzZYWm95c3I2Ql9XZnM2RmpiMUFwTWNGS25lVElnVmZaOTNDbk9jTWdob0FfRTI3bFNua094YzdnLWZtYjhNMGR3YmlGcWdCdw?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"Lenovo India Q2 revenue up 16%; AI PCs, enterprise demand drive growth\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWXR3YXJtMFRFN0pNU2hBc2ZuOUtqZjdxOE9fMkFkMnplUmpzWUd1dno0ell3eWZLaHByWWo3MnlfTVVBRzJBeFFnYl84cXY1ZU1ZSVQ1NVRPZ21KTjljbGxpbmZSYnQ4blpDbGh4NElmWGpfMGJOWGQ1V19WaHlQdXJmcGNBencxcmtwY0tHSGlwNG9UTkkzVk1zZDR3Y0hMT1ZEd3RKRDdLR0hleGVBQlktRXdIRlEyM2g5MHpYZUFqaXZXMXl3NUlxS0NFM3BOYTJfVWgtempiUGFiWm8w0gHkAUFVX3lxTE1oSThhcWNmSWR3MWJZTjhMR3BjTzR0bVFaVVY4dDJMN1hUUmxVREo1YnhSck1EUEwwMmp0bkwyelIzcGQwd2tEN1JYS1F4TzhXSHB4Y1FxMU5VUUNUZFMzd3ZFb3lwbDVfZm9lSDhpellncElJbWd4ZTJVTU1sNTJqbWdjMnBiZ0xTZERtUGRPb0l0dTBUQTB0dTlsTmYxVktfS1l3Ul9WMEUzbEwtUnlGaTdZR1hHZVlvZ2hXalBIZVlDbUtBX0k3RW1YT3AzUnpKcjR1ajA0cGlrcE42bldHOUVoQw?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Asus TUF Gaming F16 (2026), A15 (2026) Laptops and T700 Mini Desktop Launched in India: Price, Specificat...\" (Gadgets 360)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzV4UUIxNGFfMF9sUzVnbVdhdlRienJYUGU2Q3I5bVFxMXlaalVQbDNNWUJ2M3IwVG5HVXZfWndYdXhKRjJPcVZLTlJZZ1V4a0ZZZGJTeldhOVJtaUVIVWU4NmtVdGpuUXRGSldoemFSbjVjSGF3ZzV3NzFIRzhnYU5pWUFwam1hX1c1c2lwWWtIT2tiTnE3RENwSExvVjZyVDAwVldZMWlvTy1o?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Asus Launches a ‘Made in India’ Gaming Laptop and a Surprisingly Tiny Desktop\" (Smartprix)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRXJvbERXR0JjYUxtekVtZVRISE52cmtLN1ZGM2ZfNGw2d1U3enM5OXhZUTBTRG00LTI5aWtzcnJXdUEzUExKSUdPVXp0dG10a0dCSGIzSG14a2pBcFhmWnI2OXprQm53UmVDRWJRT2thUU9KdWV6UnNBMERwaVJqVFUyVW5UY010WnJiVlVhOHpVQW9yUzR3U01vYzlGclFzLWdFUHVYVFlkTXRDNl8yOEFwa1RuMnEwdTNoTEV0MEM5Nk1LRDA1M0xjeEl6Z9IB0wFBVV95cUxOS0lnTmpjZ0JRVWdHb3dmN19XV2k1VXoxckpfZ2Zfa1JmV0RsMnFOUHlmek14WUdEcVAwdGd5NUNZdkpsdGZvMGhpY09oNkItMnpSYkdVdGpybmZucTBZSWY3OGliMVB2enQ1M2xaWE1RM3NVcEdBLWJ1X3hSLXZWdnFYQVdxT1BfaUUzb2pZMHpqdkVhTkRFTkpPNEdWNU9DdnNPTDhzZmNnTGdYTnI0aWNJVmVuekJXek9NT0lkdmlPcmdIY3N5UHU0SWZKNEJWczRJ?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Oct 2023: \"Thomson eyes market share via Make in India amid change in laptop import norms\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 14 new brands named for Laptops and PCs."
   }
  ],
- "facts_hash": "eb907731de63",
+ "facts_hash": "633fc74524c2",
  "id": "laptops",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Laptop' was 191,252 in the last 12 months, representing -28% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Laptops and PCs did 0 points worse than a typical product."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (3 papers), income, age and demographics (3 papers), convenience and availability (3 papers), and quality and performance (2 papers)."
+   "text": "Research on Indian consumers identifies income, age, demographics, quality, performance, price, affordability, convenience, and availability as the primary drivers of buying."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laptops and PCs."
+   "text": "In the last 12 months, companies named most often in business headlines include ASUS with 13 mentions, Acer with 8, Dell with 5, Vivobook with 5, Intel with 5, and HP with 4."
+  },
+  {
+   "facts": [
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "New brands and models highlighted in the last 12 months include Acer Aspire 3 (Jul 2026), ASUS Vivobook 15 (Jul 2026), ASUS ExpertBook Ultra Copilot+ PC (Apr 2026), Dell (Apr 2026), Asus (Apr 2026), HP (Jan 2026), Acer Googlebook 14 convertible laptop (Dec 2026), Lenovo India Q2 revenue up 16% driven by AI PCs and enterprise demand (Nov 2026), Asus TUF Gaming F16 (2026) and A15 (2026) Laptops and T700 Mini Desktop (Nov 2026), and a Made in India Gaming Laptop and Tiny Desktop from Asus (Nov 2026)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 14 new brands named for Laptops and PCs in the last 12 months."
   }
  ]
 }

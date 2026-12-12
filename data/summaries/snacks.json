@@ -1,102 +1,124 @@
 {
- "at": "2026-12-05T04:34:11+00:00",
+ "at": "2026-12-12T00:07:32+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Snacks and confectionery are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Snack': 70,122 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Snacks and confectionery did 2 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "133 research papers on Indian consumers of Snacks and confectionery are in the database; 35 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); income, age and demographics (2 papers); convenience and availability (2 papers); advertising and promotion (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (27 papers); income, age and demographics (24 papers); health and safety (22 papers); brand image, trust and loyalty (19 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Haldiram Snacks (3), PepsiCo (3), GOPAL (1), InCred Capital (1), Quintessentially India (1), Cinépolis India (1)."
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Ben's Cookies (10), Manam Chocolate (8), DS Group (8), Cinépolis (7), Parle (5), PepsiCo (4)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "Brands the news calls new in the last 12 months: Haldiram Snacks (Nov 2026), Crazy Snacks (Jun 2026), Good Goodies (Apr 2026), Udaan Yatri Café (Feb 2026), Troovy (Dec 2025)."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Good Goodies (Apr 2026), Terafab (Mar 2026), Cookie Cartel (Feb 2026), ButterHands (Jan 2026), Meesho (Dec 2025), Toffee Coffee Roasters (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNTTJHU1NfS2hDMi0tOEtmLVB1dVVtRVZ3RWxvQV9BQ2V1NEc3enZ1OW13U05ZV2VPSUtBdkVFZkpyN1lxVms2aDBJRng0X2xmWWd0NGVPR1lPZlViVUF4b2dKOWl5dDZraG16LTlCXzBCRVF1UjNGVEtEOUF3NkZmdzdVSEVCX0g5Y3JpVlVZbEMwNkNYUS1Wd0cweWtVSW5aa2VfeWlKY2xlOFJzMi1xYUVON0JrUjNfLWZCQWRsdnlKYkktYW1FS1gwNURSR1NHWjl0U0lpTjZ5Qk1YSnA1dXhnQUdVMHdqX05lSUFuTEF0MHowbXFJZW9pYTFUWThEOG5PR0pxclAxREJkaGN3U1VtUXpfckFWcUVuZUZpS05hM1hCYy1LREctS2c2WGRwS05Kdi1rNW9MRVZOakwySEx3MGpJWVFUd0HSAc8CQVVfeXFMUERsTmc3ZUh0WVlFRXFzV1JUU0daODBvV0s4TGw1cG95NlBBVUpTX3pUYS1SeUdyU19Dcy1CMzJuSlN4T3plMHFFRVoyeFFZNTdydEZUZnl5dVNpX2hlZEpGQmJOMk1lUmplcUFLNkZCUEdvMkVLUGJhQTZQMGhrNVItS0lCX3Q2ZzJGS2xWQ0NvbjNYUUpNM3NrVE02SHdRVzRnakFRMVphUHB0N2IwQ2F4MU9HelJ3U3JJSHh6Ml9XY2c2cUc0VXJJQkgtQ1VkZWRRY09KVmRrOE1PTUdMUlE0ZzFvYkc1V1NXbXhQYTN1MU9tUkY4WURCb3Z1UzE4MU9CMXhlaWloT2FQaENGV3pYZTBYVEdTanc3a2ZhSW1xRi1ndk9WcVJERTF2VmdqQmVzRF9vQm5Nal9sek1tYU8yMV9hN1ZZaWJIckd4dWs?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Kerala auto-rickshaw driver makes an unexpected stop to buy snacks for schoolchildren; their excited react\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd2FIR0o5NGFLUDZRZUV3MTNRbnh2TjZrYUM5REdRZ2NNSEN6dDVXd1BZT2JWMFpBR3NITFlxLWotREZhNUx0ZE94b1NLMmtWM0tXd0R1MTczT0pVRlhiU2s2aFNyU3phNE5NZG96QkdfbHUyUEN3ZDh0RFAxeVBRR1lR?oc=5",
+   "n": 7,
+   "text": "Funding headline, Dec 2026: \"Ixana Raises $19M as Wi-R Chips Enter Mass Production for AI Wearables\" (Indianweb2.com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVh6c0lFSWNrRGYzMDZ3OUR0bWViU2Ntdm43Nl9DNVNRVHlxcF9tYnFSX25xeWVTZHdpY2ZYZUN4cmNqOWxsTWtQWXE0U0h5R1hqMzUzR2d5RDhRQlJncDkzR3BuaDZQNU9BNlh0MUhzenN1MFdFaDVWaFR4dEEwNVlOc2d5RDJNSGtsVkJGOWxaVTdWcnc?oc=5",
-   "n": 5,
+   "n": 8,
    "text": "IPO headline, Nov 2026: \"India Digest: Haldiram Snacks plans IPO; InCred Capital buys Quintessentially India\" (DealStreetAsia)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVjlkRWk4cUhSSnFCbnprazlfdzdZbEI0N2IwNUlpT2gxbGFSR2dYSWhQRklMejlzZ0VfZm9Da1pINk5qeDVmZ1FuamFFQ1ZQd2daZXNPR0JpRWdLaGkyNGs0TDNVZV9TSHczZ0tfY3RlQkVJZ0VnSnFuaWtVN1ZfT3A0YkxybXF4aDkxeU1RYUZMdEFVY3RJZTRRREY0a1lxWF9Qa2NTYnRRUTNMN2dWTV9la2lEZERYMkswU2h3WnktbVltQ2VUYl9XVWxzczkyTEY1THF30gHbAUFVX3lxTE5JblZtamFPcE9UYXdGazE1c29hNk01V1piZFdSZUs5RUtJcm1oU1hLXzh5Nk9CMEtpc012VUl3ZG5yeGptUGt6Nkl6TDJBOThPaWNlZzZyMXh4a1FlWEZMZk5vVjRheGhWeGwxQ2oybk9qdnNQQnZCNFBDT3FvaUFxN1J6LWd0NGQwSlk3NW1kdVp6ZTdCNndJMXBaM19MQVNPVm95MnN1SDdTUms0VkF3d2RCU1BYUU1sV1ktMTY5b3NFTlBjVlBhOVVkQXJDR3BlMndmcVhHU2ZRYw?oc=5",
-   "n": 6,
+   "n": 9,
    "text": "IPO headline, Nov 2026: \"Haldiram Snacks begins IPO process, eyes ₹10,000 crore listing in late 2027\" (Business Standard)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUenIwak83TUlmMEdPc3FLMEpDUFdxYzV6blhlSnZiX0ZSb3JPX1dNZFN4ckliOENqekZsbm8tY1FydHFJWE1PMWtMWENuTW1qdnZSTU5lNjFIUWtQUjdR?oc=5",
-   "n": 7,
-   "text": "IPO headline, Jun 2026: \"Crazy Snacks IPO Date, Price Band, GMP, Subscription & Allotment\" (IndiaIPO)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNb0RjczJKYzNDTHB0aTlhcUpKZzdETmxwWWY0QVVyUER3S3dDZWFhNHphcVZvZkRBOFkxNXhBbkotZXcyUFpyc2hGUTFCQXpkSi12MUZnaUU5WW92Ml9obGp2cnBIU2ozRmFaaEEtM0VodURBSUtYTnVoSFhxcUFNOTVqVXp3LWM4MlZoMWpKSF9qQzBQamtoVkZnS0x0MXRBMHB5ZWtlN1lfSGpfY0JEZGdJNU9QZXE1aDFTb3F0MmdLQmdnSmJocXlnanZOdzVVWjhNUDdkalBCbW5jSnVKSmJ1ZUtmRjlwYUdfa2EtMGdNY0Q5YXfSAfsBQVVfeXFMTzVVM3FyTVlFdkFKNXlSVTc4RkpuMlpkVzFjRExaeXNCZEhBcDFER2dFTXFjVTRTek5KWUgtZUc0SlQzMkFzWmg1eDhjMUhWS2FuRlNPTWRQZjFvQnlRSmtIWXZtdWtONTVtM3dSb0tlUTNnaTh3VXhidzB6aTFTZ21RUUFlM1V2Yk9LMzFFOEk0Z3dRcnIyd1BSaEU2YzF2QmJoaF84ZHlUaHp6YmNBYzNnMFB0TVY1NWlHYTlLdGxudXltYm1YUmdRaXpxZFJZTjFHdFoyVllRa2twNDdXWnBnZmlCZFV1TjB0MFNGdk9KWXMtZm9VY0JKaFU?oc=5",
-   "n": 8,
-   "text": "M&A headline, Feb 2026: \"L Catterton gets CCI clearance to acquire stake in Haldiram Snacks Food\" (ET Retail)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZTJaZXNKc3hyZ2NtWDh6VDd3VTNKa3hRTERBbExxdUlKZ18weXZkRFFGX2hvQkplRndLREdCNVRDUzJnR0UxckVyVGNRa01iVFM5bE8zM19SdVlrNS0zVi1RNHBlMl8xaGFycnRUME9yc1F6ODBzam4zV3JZTlpKUkc5UE13MWJuUnRfMFBjTXB3NHFwVFc5VWYzRFJyM0IweWlfVHZBTWhkbWlyQUFYQkxfTm9hQjlvUDh6ckZR?oc=5",
-   "n": 9,
-   "text": "Launch headline, Nov 2026: \"Gopal Snacks GOPAL wafer consumer scheme launch FY27\" (Kalkine India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQjZMSmpxRDdmelNFY3A2U3V6VXZRZWZJRFlhbnFyMlJocTh3MTBHbnhtcTdRUHUxRWRNaF90VDNHUmkwQ1puLVZwWlFiSHFYcDJROFA3VHFMTWFMNExEMkszRFVZVmV2RUFMaUE0Z1UtamxHSjNGN20zM3ZpUVBJZ1l2NkotOFRmMG4yQUJldWJGbmdOeXpXMUh5eHJhYWNFR2JqVlZZTHcwNHdCWFBWYUdRUWstMDhpWDRmemZuNkVxQ0duSzlONG12Z2VnVDdDNmxMMElXNEVfNjBk0gHiAUFVX3lxTE5udFVFdC1nOGFEa1czUDdPNTBzY3RZdnZhelRkNEd0ZVhtbS1ZVkFvbVl1TzJCTDJHcnlXYjlRRWlNbkNQWDl4V3huU2FYUFhZbWFwVDVnRFpNVzFrNUdjYXhTQkt0aTV2NEMxYW9IREF3VGl1RjNKQXpvU3IyZ0FwQU1WVWpCSDRZV2RDdFMxMlRURUdheGdvblUtVXZNODhSM0RGSUhnN0x3ZnhqMEt5dWxEQjlWLU5MNjJWMlVnX3JZLU5WTmo0ZVhkUzJTcm8yLW8tV0wtWTJrQ3NmQXBFZmc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPaGlIWTFkMlh5U1BNN2Iwb3ppOXVKeXg1bjZ0ekZad0JuMGZXeUtHMHctRnl4VmdRTVNSNGhiOHNzYUZpdG9lU1FaSHpFcWRqOFFmUmlQekEyVElnSVFPaEhjRlNIMjhIOUNLclRIYktmbHNPdi1QZUNEeGdPUXp5aDk0bXFocWFGaTJiRnJ5SHNncVdtdHFMa3B6b2lmZ3p5NE1SRngwSDlMSDdJdzgtc0FsRGVfTnJNS1JkaWZGMGctaENITndtdEhhV3JKMEdQREFidUp0Q1hoa1FuNjJKRE16cm5lTG9GN0N2bTl2RVd5eGpDdExmdUkyeVNNXzM5eGxXbGVTQnlZYmlJUzRF0gGcAkFVX3lxTFBrRzFyQzhpZEpNNDNiRURuUm1GNEladXoxWFl1YXhhYWJ5clJSME1ZZll2YmVISTRwS3JBREh5QmFxUDRGZU1Lb3hYV3RMY1Z1MzdKSkNselpaWXJpbm0zUDM5MEhndkhxcVZrZi04Y1BpT0tpLUpiR1EyU0hTeTZMc0RrQmx5NjNuM2dyY1NyVE5LZlVxcHNwSFF5d1VMTU10Y1BYNUNNWVhSdlZzck1rTlR2alpQM3NOZ2I4TlpRWUpzZlVRa3Z5Y1g0VkhVakdzT0VhWXBCV1JLSk5XNjc0Z2tPY1k0cl9WLVd6cFp1S19NT2dnYm1NMFJ0dnl5dWMweV91cDBWck5sY3dzdXJveE9oYU5jU3RTWXJL?oc=5",
    "n": 10,
-   "text": "Regulation headline, Jul 2026: \"Indians want protein, clean labels and period-friendly snacks, says new survey\" (India Today)."
+   "text": "M&A headline, Nov 2026: \"From Local To Global: Pajson Agro India To Acquire Pacific Global FZCO, Adding 60,000 MT Capacity At The World’s Largest Cashew Origin\" (Outlook Business)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbmRwU3lHTVZMRkF3ekV0OTBWdWFLM2diNXQ4ZlI1SmNlM09tdXlfM1Q0Q3Vzc0lXX3B2NGFkU2piZmk4NGx4dDZzUlN4aGRSN0lMWFJYUFNCQnJsSDNlYXEwVHp6TXhEcHUtQXZJRXZNVFVialBzWHdva0o5UW00TE41MkRxWGpwMkdXMVNEZ19zUElKdExlY2xTcUN2NkFTSkV6S180alpObDNvd2dxSElxaVlPVWVIZHRBQdIBygFBVV95cUxQRWxjU2NDVTA3OTRHLXVDRV9nOWtCNmVJc2FZbjlaQTliMjZrd1Q2UzdhTldMRGdXVnpEa1dWM3IyYVJZSldFQ2tISWVSSUI2M0oyQmduZjhQRDY0NGVLcVh1cFY4YjYxZ3lOU3Y4Q0UwN0pWX2tacW5VaEJ5WDgxMy1aTXlET01OYnhUVkhJb0FmVWEyNV9uVW93MUFmeWF5T0JCNmRoZ2l0eGU1V2ZDWWVFNENwU1VxMDk3QXdndFhUMzdCNkQ2QzhR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVjFxd0F6RGJYeElOZndUZHBBSUlkVkM0SXJTZ3R6N3ZwT2ZtUjFmbm5iWFR5bEVFalNmU2h5NE9jSE9qUU1pcTUyNWtGX2kyTXNjMF9zanZwWmZFUWFzOU1PU3lfcGZheUVlZGk4ZzZVbVQxNzFqQ08zdFhEVHpfRFFQTndOR1g1cmRqS2NvOHBIakJWTXpGQnhLN01vNjJuZEd0WkNwNVROWndJT1lXdnBxUlBFMTBxVWQzVk05b0E3Vm9HZ0RHSnZMejUwNmpjQXRLTjNOdzdqRUl2cTZ2NUNqUDBJdVNhWmwxR283aVN6OHQ5YmdoaHM0ODVsUm8?oc=5",
    "n": 11,
-   "text": "Regulation headline, Jul 2026: \"Indians want more protein, cleaner labels in snacks, says Farmley report\" (Fortune India)."
+   "text": "Launch headline, Dec 2026: \"iQOO 16 and iQOO 16s Launched in Malaysia With Snapdragon Chips, Massive Batteries and Up to 165Hz AMOLED Displays; India Launch on January 7\" (My Mobile India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWEtRN2lQLTB6cldZeWVrRUh6WUpDZmVRZ2xYVUI2b0NNZzJsZ01CZVp1d3FTdHNQVEI2dHNQZnQxQWpHQnBpQUNHanZJWGYxTk05QXo3Z1JXNFdySXUyMFFMZndCVlRPVnNIbE9YeXVNZzUxVFM1T09rVXR2SDVWMTlza0NJblpPaE5DMEVJNkJwbUJYZm1YQmJTY0VHNEdYcTAwd0J5V1hkd2RDampiX1M1QnB3ZjJfT0lxS1pMTTBsZEs5X2ZsX1I5dkZsbWJzV3Y4V0hsZklWeGJrY1l5V1luVTlnSE8xRE5ubzFqNNIB9AFBVV95cUxQUnBOYnZNandXcWI2MklxUXZGNkliaEE3YlJCamlIUnh0NzcxaG5pd05QX1VyMDNneExPQ2tRZ3c0TWxhLWpqRzdCNk9TS2dMeENGbHczUDJxemhwbnh2ZnpSZTdiczNTaWNWR19ncVpTcXJLS25zRndub0FuMEZLZE9nR0JhNUs4NF9XaTBHZTYzM2FobmpoZUx4cU1taUFLTWRPQkpXVjhIQjI3WVVXZkVWX0EwV3dLVklnZDNUNnk1aVJPSlYzNXZxRTFsQmNCT0UwQ3pOLXB6aUJKTGRkRm9YREhETVB1bU9NN0hXTm0wRU9y?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Acer Launches Googlebook 14 Convertible Laptop in India Featuring 3K 120Hz OLED Display, Googlebook OS, and Intel Core Ultra Chips\" (Gadget Bridge)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYkFpQzI1OERBd0JUeW9uRnJEZkZ6Y2VZTVJfZEtNUkd6ZTJhZXgwVnRtbEVmeEI1eGY1Ml93a2NDZG5WYWlKdlVfNW05dXo3OWJaYi1oQmlmQkRoWU5QUDRBdUYwWU5kR3M2NU5FWnp3cG1JQ1ktZ3YyNGVxeXJITjBjc2MyWm03SDF6UGFpMUpYSS02S19SUWRYUHFlVGFESWVJejkyZEZiOGJhY0gtV2tFTHBxY0MwTV9SSHZ2MFExa1kzVElNRnJsMTRJemR4RGltU1Y1VjFOV0VfY3lWY0hmONIB4wFBVV95cUxQYkFpQzI1OERBd0JUeW9uRnJEZkZ6Y2VZTVJfZEtNUkd6ZTJhZXgwVnRtbEVmeEI1eGY1Ml93a2NDZG5WYWlKdlVfNW05dXo3OWJaYi1oQmlmQkRoWU5QUDRBdUYwWU5kR3M2NU5FWnp3cG1JQ1ktZ3YyNGVxeXJITjBjc2MyWm03SDF6UGFpMUpYSS02S19SUWRYUHFlVGFESWVJejkyZEZiOGJhY0gtV2tFTHBxY0MwTV9SSHZ2MFExa1kzVElNRnJsMTRJemR4RGltU1Y1VjFOV0VfY3lWY0hmOA?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Former Indian cricketer Yuvraj Singh's Twiddles launches first range of protein bars\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc2hfZ2xpRUZ0WFNneVN1LS1TdEgxV3FqRTVfenF4MDJIaFhVMDlrOGJQenZLOGxCY1pSUEVuY3kzY1FKeVJDbUhpOU5zVVozRkZPY0ZKbDZMdG1yVTVZWHRyNGl6M2xxTU5KR0FqQk8yX2tZaWdMZUlSTDNsdXNmdEFwU3dNc1Z0WUtwemJ2M29EbmtjNjZUSEltSkEwMDBFNzFPMXh3WC0xa09PdG1MMkR4eFVhSEI2WGRhaE1zUE51Um1oSlBJOXhyY0s?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"V-P Radhakrishnan launches India’s first non-GMO high-expansion popcorn maize hybrid seed in Andhra Pradesh\" (DD News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMVdpSGlZeGJMRnZpdTRGbUhtQ2Y3OGJBLTU1M2lxOGhOZmtmajNtelhfQlhacTdPYU0tSVBiR3RnMk5PWjFlazl6LVdBeG5nVDFaTTZrOHpPdWxuUGM5TTdiaml6NkVNR3l5Y2xQNWZMel8zcVRtSWUzMjlmWm1aRVhCVlNkdFBsR3kwUFhac1ZDa21pTEg5SW9WeHJVMktCTjVjREk4ZXJUZHl4ZnowUnlfMzEzNG80VzFVSGFtLW5fRUtfRVpwSG56QjlqamNKYlFpT21uNVhHWVVua3U5TWF3STlKYjdTZTE4X3BNdVJ2TFJ1SzJuWWl2bjdwTkY1VEFVU9IBigJBVV95cUxOclR6T3h1N3NvNktiakp5cWRnUU1QT09xUXZ6dGF5NURLZzllcGRjSk44U2EzYmkySUFndUpQNzhucnhWNGtLUTVTam5vNmk1WTgyWEpsMmoyWmMwSXhDYlFVQmNCMTFWV0VDcXp3X0JlY1RiZlJyTHdTQ3BoUDRUZFJKaWk3Q1VUbHNOeVhUQmlWYTI0SW5pQjFORHpfa0FKYm11MTBRV3FxWS11dDFKa2IzejBlRE1YX3JVUUF6WlBBa191WnFOTndqbnNGMS1tY29rdXE2TTdFNWx0ajRTZGdQcDBLM3MwUE5LS042VndSUjg2TENTTFdyX1dHRmZnTVJncXh1ZXF2dw?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Rs 420 worth of chocolates for Rs 210 in Delhi? Man questions FSSAI over street vendor's sale: Watch video\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZkJBM0VnVzFGVmVnS1FPTHhjeDQ4cmxUbUVkRm1oWHVWRE5zSkVSdmg3S3BUMFc5WkhHR01vOTRyRGZsTkFZaW40S3Z3eFZYQmlHV1h1VXJHSE1YS21Ya2licnU1UDJFcDJlcHdNbXJsX0FTT0w2WDA0Z0dQTXlsTXZFSmZmWVNxOER4VnNpU1duTGt0VzhyYnFFel91clZVTUZmWnh3ZEdEWnU2cmtFNFlITUZzeVd3VExpd1hKNXZ5U2lqNS02ekE0Ykk3b2pBNUhvWEVMZWtxVnB1VXhOR1NDdHJOTDhT?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Nov 2026: \"FSSAI halts bhujia production at CG Foods plant after hygiene lapses\" (food.economictimes.indiatimes.com)."
   },
   {
    "link": "#entrants",
-   "n": 12,
-   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 5 new brands named for Snacks and confectionery."
+   "n": 17,
+   "text": "In the last 12 months the database holds 32 funding, M&A or IPO headlines and 22 new brands named for Snacks and confectionery."
   }
  ],
- "facts_hash": "4854e43d5f55",
+ "facts_hash": "333248156bfc",
  "id": "snacks",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    12
-   ],
-   "text": "The category shows activity with four funding, M&A, or IPO headlines and five new brands named in the last 12 months."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "Companies most often named in business headlines are Haldiram Snacks (3), PepsiCo (3), GOPAL (1), InCred Capital (1), Quintessentially India (1), and Cinépolis India (1)."
+   "text": "Research on Indian consumers identifies price and affordability as the most frequent driver of buying, followed by income, demographics, health, safety, brand image, trust, and loyalty."
   },
   {
    "facts": [
-    4
+    4,
+    5
    ],
-   "text": "New brands called out in news include Haldiram Snacks (Nov 2026), Crazy Snacks (Jun 2026), Good Goodies (Apr 2026), Udaan Yatri Café (Feb 2026), and Troovy (Dec 2025)."
+   "text": "In the last 12 months, business headlines named Ben's Cookies, Manam Chocolate, DS Group, Cinépolis, Parle, and PepsiCo as active companies while news also highlighted new brands including Good Goodies, Terafab, Cookie Cartel, ButterHands, Meesho, and Toffee Coffee Roasters."
   },
   {
    "facts": [
-    2
+    8,
+    9,
+    10
    ],
-   "text": "Research findings name brand image, trust and loyalty (2 papers); income, age and demographics (2 papers); convenience and availability (2 papers); and advertising and promotion (2 papers) as drivers of buying."
+   "text": "Recent headlines mention Haldiram Snacks planning an IPO with a target listing of ₹10,000 crore in late 2027 and Pajson Agro India acquiring Pacific Global FZCO to add capacity."
   },
   {
    "facts": [
-    10,
-    11
+    15,
+    16
    ],
-   "text": "Recent headlines note that Indians want protein, clean labels and period-friendly snacks, says new survey (India Today) and a Farmley report (Fortune India)."
+   "text": "Regulatory issues include questions about Rs 420 worth of chocolates sold for Rs 210 in Delhi and the halting of bhujia production at a CG Foods plant after hygiene lapses."
   }
  ]
 }

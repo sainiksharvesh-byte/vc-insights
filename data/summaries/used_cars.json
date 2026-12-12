@@ -1,24 +1,69 @@
 {
- "at": "2026-12-05T05:04:32+00:00",
+ "at": "2026-12-12T00:14:47+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Used cars are in the database; 6 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Used car': 12,235 in the last 12 months, -44% vs the 12 months before; the median product changed -27%, so Used cars did 17 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "18 research papers on Indian consumers of Used cars are in the database; 7 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); price and affordability (3 papers); sustainability and ethics (3 papers); convenience and availability (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); perceived risk, privacy and security (3 papers); price and affordability (3 papers); sustainability and ethics (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: OLX India (3), Spinny (3), CarTrade (2), Landmark Cars (1), Crisil Ratings (1), CarWale (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTlFyRlJZRktoM1NOVDAtZGkxWE9BOEdDTzhhU3lKUUpuU2hJYTJnNURCVjdaU3hFOENIaUJVNEZ3ejdIUHhYRE9uUVpWNWhyWGc?oc=5",
+   "n": 5,
+   "text": "Funding headline, Sep 2026: \"Gurugram-based used-car retailing platform Spinny has confidentially filed draft papers with SEBI for an IPO, according to media reports. The startup is looking to raise between Rs 2,500 crore and Rs 3,000 crore through the proposed IPO, which is expected to\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVNMc3hUMnVKVXdZOEMxanR2SzFmd2Vqd3B6NnFwTGduT1JJYjk3NEdaUEdwUlFwMnRSbEtlT1hCTVdZdllFOWpBZURZVk9HRk0zWDVkRTc0TnJFMEdPbUVCZUZHNjJwYkdWa3pyUjh3WFZIT1RhS0hkVzk4YmQzdC1zck91d0w4bXl0OVZrWEs?oc=5",
+   "n": 6,
+   "text": "Funding headline, Sep 2026: \"Spinny IPO: Used-Car Marketplace Files Confidential Papers With SEBI to Raise ₹2,500-3,000 Crore\" (Kotak Neo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSUVmZ0ozRW9tOHFSZEFJRmpRcFBLU19EbVE4UHhIMV9QT1NVT0h0elJDb2JtVG9xLUZ0QXJzNERDczNwQ0txM1RHWl9jRW5kYko0N0g4bzdGS2g4UWM2aG1QQTczam55MkwxbS1sQ1hXX2doNXBDZjRXZnlleHhKaWdWUm5DbEVadVpXUktqYTU4ZEpLeTZKSlpBenczc3FOWVNsRFFPTzVYWEpwYU1IcHN1aXpfWE5wQmQ5bUxqUFNhME9mNUpsU25WVDFXcERDZzNTbTJIa3doLTNuTUVrWHBtUU9FVUsyN01OSFdJUDbSAfYBQVVfeXFMTU5PSm5aYmxfblYxaWRTOW1tUXduUmw2X2dZZGhVenFreVBUVHV2X2IxZm1aWGFnMmxHVWN6ZjlXaU1uRENsSjBuUUx5U1JSdHd5LXcxanYxTDl2WXlwdmJWVEd3TDZkSHU3djJXUldrdjA4Y1RKbmNyRk9GS1JUUDNhOGNweHJnd0FJZllHYnJZNGJscnI4UTZiUkNuWW4ydllNQ2RoakZPM2gwTW9CSzROR3BqV3dqVWVIdG5HcmZ3c2RGQTBDTDdPQUFqTTZPRTJ1R19vbmNtRjF6M2w0a2QzNng5OTVicjVtQVRlQ3pMb3VsblBR?oc=5",
+   "n": 7,
+   "text": "IPO headline, Aug 2026: \"Spinny IPO: used-car platform eyes stock market debut in 2027; taps bankers to launch IPO\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRXJ4RmhQV0tKZGMzVmJ0WDRsNkIwZ0plYTFoWDYxZ3paQ256RUVQUmEtZ3pfcFdzNkNMcWtDdlYtWmR0eTBqaktQZ05qZFBCSjBjZGJTRjFSbDQwZDRVNGRjMHR0S2diVWprWmdlendLeUU5VGlDQlRnMy1Rc3R1alRYZVVKNm9BbmEtR1NzaEZLejl3cnM4bXFwR1c4emlKb1lDX1Nta05ZcnpabjlScFJEQ2d2dDhIbzBLYlZNNzd5eUZ3aHUxTzIzZEljZDhob1pQR3lzZDVoMnM3djdYeVY0NWdscjREb3fSAe8BQVVfeXFMTzlDNHh1dFREY3NZNElrNjllZkFrdk1GZ29uTkhjVkdTajlBUjFFQTQzcjJSV3JDTThVVzZRMWZlN05VaXFjY3gtLWRjaWU5SEFBOTFWaUJ6SHN4QnE5bTg3MjRaUV9iZVRHUVNidDQyR3RHRTdndTVCci1ZdDRiVE5sajBkWG5kYWVqdGRsZlY4YXpBSGpSOGZYOTZzdVZkV1hiVng1YnNUak5RTnRMZ2VTank2TV9BaGpwMWV2MUd0ZW9VU0l2a1FuXzYtaDJZYkdRZkRlUE9SQ09xSFl3bTdVa0xhQXh4Y1YzcUM0RGc?oc=5",
+   "n": 8,
+   "text": "IPO headline, Jun 2026: \"Used-car platform Spinny begins work on IPO, eyes up to $300 million raise\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmVRR2o0VDFGSDZvYzFRUWNIeHh4NmJCQUZyZ0Ytc1YwQUNWZGwtVDRQUkRER1d6ZlkzNk1pLUpCYTAxN0N0SG51d1hnVk5OaXNxdFpyZmRFYWx0cks5bEQ2Rk1jZlNlNlV5NGxxNFBuWXFtamlOVXJ0M2hBblZmZm5zaFRjUlRXNGM1Z1liT2ZyVkQtR25yMVFXeFRqQUEwc2pIc0tyRXJrRXFSVFI3YW1kRjF1SXdxcm55ZmdPZlFRa1JTX1ItNy1JVlVKSjhIN1h0LUhFZC1HckHSAeABQVVfeXFMTkxWNVc4RjlGSmJVZVFSWGUxelVJZlBVdzN2V0RnNUUyc21HdlgydE9NRklMaWlsbk1kVGFlVGhuTm53NzJ3VllwaEZRTXJBQXRId2RRVjJ1azNoS3dBNDBYVHdxTUlkS183OXhDYWxEZDI2LS1rWkY1amg5Si1uOGU3VnhiX3k5ZklucC10eXFlbWtFelk2T1ZiOHB1M0dmb3VaQldrRHAxcWtmQ0xObWYwS3l1SExWem5mcTJWUEdrZk1ZendiT0FaY3NyV05QOU03MWpDOTFjUGR4U1NNeGk?oc=5",
+   "n": 9,
+   "text": "IPO headline, Mar 2026: \"Cars24's India used-cars CEO Himanshu Ratnoo quits amid company’s IPO plans\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnBvSTJfUnE4eGY1cDJUZTNMcXNDRFczbm1MRzZ1Y2VOZHZUZ2VidnN3YW5zbElJWkIzQ2o0cGl0ZUxTem56LVZoVnBvS2M3aDFXX2p5RmNtVVBPNGQ5TjAwZnFKeVhkZUV0NmhXMUozeHd2WUNTOFhNWnZxdU9vZUpVWllURzRhZ2l3Zk00VGF6Z25GRnZ1aDVTbFlpQk5aelJLQ9IBqAFBVV95cUxQR0hRdWYyWnAxYWcxZ3U5S2l2VVlQUkNQNTZSVVh4SkxELUNvWlBTN2h1d2l1Q3JaVEdGdWVKZDVFTnlhZlRESDBqQTFIdHRnWjIzUmZ3SmJJTTJlUWtuMXFHWnN1VzFrZE1jTlUzZmFQYURtcm1JUW9hUThDMlpMaVJ2dnB3RDhBY1hRRWt3S3RrMEhldlNPSTcycEVpZkdsZTZUb1dmSzY?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Nov 2026: \"Explainer: How E20 norms have hit Punjab’s used-car market\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa2xIZ0xER3RMR1ByVC1qQml2OEJ5WUNucVBUVFd3a3pMN29PLVZvNXNIR2ZjRjgwenpjVkpMX2lnUjRnY2NaWTFUa3ZuRkdHbFdna0JLZmlFRFJHNkVuaUhJQUtnNmlWSGQzWWtEa1E1UHJVRlQ3TE16MVhKYU10ZDY4S0xCa0JJV09MSndZNVYyM01HeTh5STB4TkRrNWZlQ0U5YVRuUVZROEFuclJuZUNIeXJjWVFrdTFWRW1ZS2dNd3FrZGRMN0IyeGlzWWtqd28yczZITk5IN1dKYWdJSjZ1TGVQUkNqckQ3eTRWY0hsOUk0enltR1JlWTN5QdIBgwJBVV95cUxQQnNGazd6SVEtbFhUd1pQa1NSZWJDVzhTOHQxQVpDYWJteEVsVFg0ZEhxWE9uakNObzhPbTZxd3hsQ2xCVGNzNWlVZ1ExcVk5WXJ5WkhVeUJ0YUNvMld5RUJJNmRINzRKOExxVXJINnRmcXY5dzd4UU9iYTgyWlNoVTFuY0hHMEpEekFHTG10SXF0emRoUGlvNUowMjE4aVg2VUpUaGUycEZqcGx5RXU1Q01ybGsxaFdmdFF2Zi1Dd3JRMjUyaXVVRHFKeExBNk4wcEQzX0t5dy04RVhoSkpjc1o3NnBlbzJFUnUweng4ZzV1X1YyYXR6aTVhZWR1enZCYXc0?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2024: \"GST impact: India’s used car market braces for slowdown after decision to increase tax rate from 12% to...\" (Moneycontrol.com)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Used cars."
+   "n": 12,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 0 new brands named for Used cars."
   }
  ],
- "facts_hash": "992e76fb6b48",
+ "facts_hash": "a692799e518c",
  "id": "used_cars",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +71,25 @@
    "facts": [
     1
    ],
-   "text": "Research on Indian consumers of used cars includes 15 papers in the database, with 6 published since 2024."
+   "text": "In the last 12 months, readership of English Wikipedia articles on 'Used car' dropped by -44%, performing 17 points worse than a typical product which saw a median change of -27%."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "The most frequent drivers of buying identified by research are income, age and demographics (5 papers), price and affordability (3 papers), sustainability and ethics (3 papers), and convenience and availability (2 papers)."
+   "text": "The most active companies named in business headlines are OLX India, Spinny, CarTrade, Landmark Cars, Crisil Ratings, and CarWale."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for used cars."
+   "text": "Research findings name income, age and demographics, perceived risk, privacy and security, price and affordability, and sustainability and ethics as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "Interest is mixed with five funding, M&A or IPO headlines recorded in the last 12 months versus zero new brands named for Used cars."
   }
  ]
 }

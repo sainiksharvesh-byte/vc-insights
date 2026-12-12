@@ -1,24 +1,34 @@
 {
- "at": "2026-12-05T15:21:57+00:00",
- "dropped": 0,
+ "at": "2026-12-11T23:21:17+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "19 research papers on Indian consumers of Fashion e-commerce are in the database; 17 were published since 2024."
+   "text": "24 research papers on Indian consumers of Fashion e-commerce are in the database; 21 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (7 papers); quality and performance (7 papers); social media and influencers (6 papers); advertising and promotion (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (8 papers); social media and influencers (8 papers); quality and performance (7 papers); advertising and promotion (5 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Ajio (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRVRnelp5a2RBQzVhcndFaHZlQ2hjRVZwazB2LUdfUkt6NDM3V19OckZReGJYeGJOOC1CN0ZpWHJCTDlhY2xNOUJHczB0S3BNaHRBNHRPQ3dlR3VpRkVoRGNhMXBNbS1aSk11M0Q1NDg2MDkzMXU0eGhoY0NXZVhWMW1UMHVmVVNWWGt1QkZtX3UxMDhnR3JaZG1qNjJyQlNoY1ZPcjUtNWlLbFJwdHQ4V19VaEJoclhWeG9FS1ZFOEhJQTNpYnZIdkdaZkFqTlFZUllJ0gHaAUFVX3lxTE1rSVlXckMwWUo3SFNZMTcxN1ZyLUdoak5zQUZlZ01oSmYyeGlYbGN1R21SdURMaDhGRmxSLWZwNVVSMGlMTmNxVVdRSTRHWTY1Q1lYWk56dDVxR2xrUWFRYkxsRlBYOHNvNUR3VFk1YXRvWVRqZFNXdk5rMmlVY05NcVJkWEJBOGFhYUFudFBnQzg1ZkhuZ1BSdnV4bjJhX3JSLVBYZ0pFM3BxMi1hTjk4QTEtSnNuLXFDallZQ1ljX3VJWmRoVS1Oc0lsdkFpNXFxelNrNmcxbllR?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Sep 2018: \"How a homegrown label revolutionised online fashion retail in Mizoram\" (The Indian Express)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fashion e-commerce."
   }
  ],
- "facts_hash": "ea388f085b31",
+ "facts_hash": "64a2e1900da1",
  "id": "fashion_ecommerce",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +36,20 @@
    "facts": [
     1
    ],
-   "text": "The database contains 19 research papers on Indian consumers of Fashion e-commerce, with 17 published since 2024."
+   "text": "Twenty-four research papers on Indian consumers of Fashion e-commerce are in the database, with 21 published since 2024."
   },
   {
    "facts": [
     2
    ],
-   "text": "Research findings name brand image, trust and loyalty (7 papers), quality and performance (7 papers), social media and influencers (6 papers), and advertising and promotion (3 papers) as the most often cited drivers of buying."
+   "text": "Research findings name brand image, trust and loyalty (8 papers), social media and influencers (8 papers), quality and performance (7 papers), and advertising and promotion (5 papers) as the most often cited drivers of buying."
   },
   {
    "facts": [
-    3
+    3,
+    5
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fashion e-commerce."
+   "text": "Ajio is the company named most often in business headlines in the last 12 months, while the database holds 0 funding, M&A or IPO headlines and 0 new brands for Fashion e-commerce in that same period."
   }
  ]
 }

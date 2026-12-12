@@ -1,63 +1,92 @@
 {
- "at": "2026-12-05T04:33:15+00:00",
- "dropped": 3,
+ "at": "2026-12-11T23:30:07+00:00",
+ "dropped": 0,
  "facts": [
   {
-   "link": "#players",
+   "link": "#trends",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: Streax Shampoo (1)."
+   "text": "Readers of the English Wikipedia article 'Human hair color': 158,258 in the last 12 months, -19% vs the 12 months before; the median product changed -27%, so Hair colour and dye did 8 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "4 research papers on Indian consumers of Hair colour and dye are in the database; 0 were published since 2024. Research output on the topic changed +62% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (2 papers); convenience and availability (1 papers); advertising and promotion (1 papers); perceived risk, privacy and security (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Godrej Hair Lab (2), L'Oréal Professionnel (2), L'Oréal Paris (1), AMA Herbal Group (1), Godrej Professional (1), Garnier Color Naturals (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Godrej Hair Lab (Nov 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkx3YmRtSENtRmZObGEzXzZGOFpRdnJLNEhObG10RUp5My1COUM3eE1WajRJM2E3NXY0XzlqVWdsZ01RTVFFY1VZOFBESUZYZUZyQkRzbTdGNkxNdjh6Y3RCa0xzRTdOQk0xYWs3Rkk3b19xa21jbURKc0xyQUZIVS1mTEpwQ2NFcC10VGQ3Tnk0TjM2UndEbXdJcUFvdmktemdnSHZKSGUxNG1rM0ZvQg?oc=5",
-   "n": 2,
+   "n": 6,
    "text": "IPO headline, Dec 2026: \"India Joins UNESCO's Multinational Henna Heritage Listing\" (BW Businessworld)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZjBtTXM3WTZDdTdPNVdJc0Eta2t0TG1LYnBDMWVPaWJrTkZSa2t0eFlZczktcGFMaFpaR1hYVmZOUnhwN0tDVVozSmFpN1RKZ1c5Mm1ubjdKMk9PTVd5bDEtUzJ3a2p1ZWpIZkphYkEyaWE2U1BWcHZIc1YwYlRJQU1vWUhHMjRLcXA5bXJBNUUwNDN6R2JINFFPcDRIcXZ6dU5FSkJrTjE3d0xYcDk1OWVtNWVldGY1Wnphc3VlQm5COXBRWUg5Ukdtd2plXzI4aEZFRVR6SWVuZXkwS1FCaEJYSU1lY3dZbFNnTDJMUkJIeDBRTGdyZ1p4THc?oc=5",
-   "n": 3,
+   "n": 7,
    "text": "Launch headline, Nov 2026: \"Godrej Hair Lab Launches Smart Black Shampoo Hair Colour\" (Passionate In Marketing)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTm5pdUV4empFTkdXcnQ1TjgyaGZVY1RGeWVFWTl1ZU5HWl9GYVdqa0tkRFFCcmx3UWxYLU9SeW9sN0JoVTNCN2VSNTdIYUlfVDdBMjE4OEktSWNibDVKY3ZuYk5PUTlRaHcwNE5MY1FhNFB2OFh3MjdQcHlpZFQ0ZzliYm1XR0hJdmZZWTVvYzV1N0JTSlVnQ1JnOFY0V3lGUVVZdFVBemRCbGNFQ0JCeFZNRzQ5bG9QeUJrTUxiRdIBxAFBVV95cUxOc3g4N3ZqSW9tbnlGeVNvenZ5bl8zRXctNjFZVXZjenoxcklWZTQ4WHZIZElNWkh2ZjNKNmlIMS16eG5STkFLTno1NmlucE5va1VBc2xJeVJHYWFVel9uR2oxS3U2b0pEQ3hVZFZ4TldNS2RCako5N0g1NDNlTWlHcnFtY25TM1VwczFJMUhseTJRSUQtXzBmNGFpRTdReWVwXy1ZSFlXT2gwdmxSTFUxYzAwcG15dmVUQk90V0w2cGxOV1cx?oc=5",
-   "n": 4,
+   "n": 8,
    "text": "Launch headline, Oct 2026: \"Godrej Hair Lab Launches Smart Black Hair Colour With Glove-Free Application\" (ABP Live English)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUTBQT1RXRU00M2Fsay1ZeE53ZGZMdDZnSXNRZVJGa3dZYzFiSng4V2o2RGNneEl3aEV0ZnlhRDNDN3UzSkZrZGtFYVpEQUNTYkVWTXhuaUVKcGRROHdJX3hqV1dLWEdfNGlDNXNkUmFJU1F0TGpvdjItZW5YMmdwN1RMS0NHckpXRTA4Ykt1VHhFWW52LVNWLWlIVkdPaElNNWdxVGVDTmZkS2lQRF94X2ZNYWJOVEc4NTNqZUZETko1TmowYjFCM0JFMDBTSVE?oc=5",
-   "n": 5,
-   "text": "Launch headline, Sep 2026: \"L’Oréal Paris launches India-first festive hair colour range with regional faces\" (IMPACT Magazine)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG1LNmNPdXVHdWlmWllwNWt5Y2dPNTlGMkxLdDBPZWt2QzZtTkV1VnFQZExneGtqSlJqYk02MEFscUJLSXBTV3BoOWxWMkJweWNmRzJHVXBCMFE2ano4TzQ2QllKenVlYmthWnduZW9FREdzZnpGUFpMQnZxOE0wb1hYbmtHLTZuQjJjdQ?oc=5",
-   "n": 6,
-   "text": "Regulation headline, Sep 2026: \"Is Pure Henna Banned in Europe Under the New Cosmetic Rules?\" (TyN Magazine)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdndsalhWa2NLWVpKcFlDUnR4WXBVeTRPWFYyWWpxR05YSkJWbkNXRGZSbVBXY2FJR0VhVTdxRExvYmVPQlBqMVo1UjhBbWktczU3LXBWRXp2SXdBOFAxcTZ1M09xNFZWeHA2eDd6djhRQk9IZzc0dHg4SkVqUDVFeUZXVURvVl9QeDNsblVEOFA1NWFubm45N2lrLUVENnF4SUdVa01yVUczTnVoTkE1LW5jcjQtOTR3bWJoMnBxbmJ3OFVLdWE1c0IzS3RQTkhiMjJz0gHYAUFVX3lxTFBnSGU2WEFjVW12S2JpLURmQjRaclFxSkZrenJNcmFlODFQS0ZoRTVZcG9RdF9VV1VmeUF2M045RDUxbHAydnE3YVVseng4SUFFOEZlUzR2X1NkVUJmNnNsMUM4UEhncUpYczViVHphbGw2V21ZNG5DTWpPdHN6SzBlcjI0SjN0d1BfeWJjR0pKVWJiT2ZaRHpZa0ZSYnZRTkM1cG82U1cxRk9Ddkctd3ZuRmVCUWtSMS1UY2Y1a0RWWmNBRldoR0FWNWlUa2l1TEo2NkdTWXA3Sw?oc=5",
-   "n": 7,
+   "n": 9,
    "text": "Regulation headline, Jun 2026: \"Hair Dye under Regulator’s Lens; Firms asked to prove safety compliance\" (The Times of India)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdmRWVG9meFZTQkZReFpuNmtCNWNCWGpYM2JnM1NHTEY4ckpFamxjbzR1cGhOWE5JU25sWmktckFjUWxpNHYtcEtwU3pZUDlOS3dmM2tfSF9ERHBTN2JCZHRJczE1RmRNbkNQcnRBdlhMMEZJb3dOUXJVdElDWnNCeFFIUnBTM0xxWHN3SHBvWGhrY0pZR0Ywa2ZjM3V0T0d4VFRlN293eC1TQVRxRmg5QWZtcFhfVHlPUkRHWUREVEhseDNLdFNvMjVCbXdRTUxUY1HSAdcBQVVfeXFMT3VoSmxKY1RCWjA2UGhnd0hiZlYzWjYzMnBEQno0NHFjVmpWOFVsU1VfeHRiZU5XRzY0YjRBMVNlc2cwNk83dDN3eG14NlczZHJiV25tbGdrXzBjbVdfQTkxTkFFZUhiVGxKWGNrWEZHRVdmNGlYdXBzT2VvTmxtYTNKcGtVSHExRjN5UkgxOTlsQnNwWndxcElDM0JPQURET3ZTWGRXN0ZPWGVkWG5GRWUtVVhWc2dlZ0dFUnNOVUdvMko3eEJBd0luMUtRaWtNazlHQW1RdGc?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Jun 2026: \"Drug regulator orders hair colour makers to adhere to product standards\" (Livemint)."
+  },
+  {
    "link": "#entrants",
-   "n": 8,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Hair colour and dye."
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Hair colour and dye."
   }
  ],
- "facts_hash": "f3936da702b8",
+ "facts_hash": "43d31b0d8ef8",
  "id": "hair_colour",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    5,
+    7,
     8
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Hair colour and dye."
+   "text": "In the last 12 months, Godrej Hair Lab launched Smart Black Shampoo Hair Colour and Smart Black Hair Colour With Glove-Free Application."
   },
   {
    "facts": [
-    1
+    4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months: Streax Shampoo (1)."
+   "text": "Business headlines in this period most often name Godrej Hair Lab (2), L'Oréal Professionnel (2), L'Oréal Paris (1), AMA Herbal Group (1), Godrej Professional (1), and Garnier Color Naturals (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name ingredients, natural and chemical-free, convenience and availability, advertising and promotion, and perceived risk, privacy and security as drivers of buying."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 1 new brand named for Hair colour and dye in the last 12 months."
   }
  ]
 }

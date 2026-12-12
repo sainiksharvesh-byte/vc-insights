@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:15:02+00:00",
+ "at": "2026-12-11T23:12:56+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,48 +8,59 @@
    "text": "Readers of the English Wikipedia article 'Deodorant': 74,275 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Deodorant and body spray did 2 points worse than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Ananta Capital (1), Phitku (1)."
+   "text": "4 research papers on Indian consumers of Deodorant and body spray are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); brand image, trust and loyalty (1 papers); innovation and new features (1 papers); appearance, self-image and status (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Reliance (1), Brylcreem (1), Ananta Capital (1), Phitku (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOVYzZWE5U3QzZGh5clNYRmlDdV84U2ViN2hzOGlweHRpbk1YV1ZfdHN3Q3htOHNxbk1YNEJseDJNbkZLQlVYaTlXeDBVc3BtTDNNTkI0TXA1MWxnaEdBQzZWWFh4WTJEcjlmSGFkbVA2Z19YcjJSRVZOVGlLYzNnZlpyajhGQzZSVlJWRnF1UXdpY0wwNVZqMnJsQ3JVaEhpUzRZU1BaWmNrSDl2WkJ4T2U3Mk5pcTM3azhteW9nT3U2b3czaS1hQkgzQnpjQnNWdlE3WXNSV2lJZ9IB3wFBVV95cUxOOE8zOC0yOHVUMkIydVVWLUxIX0xNdkFrb085OHZGcXllT3BfTW1HUUJwc0twMExlQV9wNXVEWjd4ellMeFFkZC1yN0wxQnlwTXpzVl9MaG1Ka2xCa3BLOVI2Zk1sTEZBM1RlNXVFQUFsdWYyTFIzWnp3c05BTm9VQ244ajJROW8zS244dW5peW1lakRNcUI1ck11aWtPb3g4cDE3c2dfS0hFSUx1Z3JOTzNYalpBQTJGSDVGQlZGVDk2bjM4djNpdnlJVGVvT002N1g1dmlHakYyLXFCa0hN?oc=5",
-   "n": 3,
+   "n": 5,
    "text": "M&A headline, Jul 2026: \"PE firm Ananta Capital buys majority stake in D2C deodorant brand Phitku\" (The Economic Times)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOV18wU2NoQjdHSnB3RzVUUURMeFVSWDNkRDBGRW52dUxPRXp2Y0FKR1UxYmVNeDR3ZHhjY3BxS2hlLW1abVJnc0VRdmNwQVA2WWFqYzY3ZVZPcklPTXBfREVUc0MxbnRoR3dfYk1GQy1pMGpJTjM1OU9vQlZ4YThqSXFIY2lDS3FCOHRpeEQ4cV9rU2tCekt4T3pHSzBpbUJyNGVTcEotclRTbEhHRnU5RktSLTREbkItTGFvVVkxWWpuZ3NROGNkc21sZXYxenBQQVd0SkRsMDJsX0thenpMR3Q5S0hxNldzX3dVYkIyQTlCZkhaWG1EN01qMzdZZVdHLWUxbA?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"Reliance’s Brylcreem expands from hair styling, enters face wash and deodorant segments for men's grooming\" (ANI News)."
+  },
+  {
    "link": "#entrants",
-   "n": 4,
+   "n": 7,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Deodorant and body spray."
   }
  ],
- "facts_hash": "9b56e3aa82a5",
+ "facts_hash": "db3cfca75b5a",
  "id": "deodorant",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    4,
+    5,
+    6
+   ],
+   "text": "In the last 12 months, Reliance's Brylcreem entered the deodorant segment while PE firm Ananta Capital bought a majority stake in D2C deodorant brand Phitku."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "PE firm Ananta Capital bought a majority stake in D2C deodorant brand Phitku in July 2026."
+   "text": "Research papers identify price and affordability, brand image and trust, innovation and new features, and appearance and self-image as the most often named drivers of buying."
   },
   {
    "facts": [
-    2
+    7
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Ananta Capital and Phitku."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Deodorant and body spray."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Readers of the English Wikipedia article 'Deodorant' were 74,275 in the last 12 months, which is -29% vs the 12 months before."
+   "text": "The database holds 1 funding or M&A headline and 0 new brands for Deodorant and body spray in the last 12 months."
   }
  ]
 }

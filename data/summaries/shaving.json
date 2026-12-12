@@ -1,107 +1,100 @@
 {
- "at": "2026-12-05T04:33:03+00:00",
+ "at": "2026-12-12T00:05:10+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN0c3ZXdoZWU2ZUFPRlNBdzdCMDBaMzl2bUUzSWJrRUJ3aXBRazlwMFhqaklMSXZXSEJMdzhwZ0IzYlM5OFhTc25raWluMUhoeVlHdVo3UDNUX2Zid1pyYUVaQ0lwZ2J1NTRjRGhrYlp1ZUVaXzFLMkV1X214aW5kT1pmOTRCXzE4bWVYbDlwRzNyUGtndWR2Ni1zUnZzSjltQzZ5WW1Xaw?oc=5",
+   "link": "#trends",
    "n": 1,
+   "text": "Readers of the English Wikipedia article 'Razor': 55,274 in the last 12 months, -20% vs the 12 months before; the median product changed -27%, so Razors and shaving did 7 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "7 research papers on Indian consumers of Razors and shaving are in the database; 3 were published since 2024. Research output on the topic changed +71% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); convenience and availability (2 papers); income, age and demographics (2 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Vi-John (2), rE (1), Gillette (1), Switch4 (1), Colgate (1), Palmolive (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: rE (Nov 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN0c3ZXdoZWU2ZUFPRlNBdzdCMDBaMzl2bUUzSWJrRUJ3aXBRazlwMFhqaklMSXZXSEJMdzhwZ0IzYlM5OFhTc25raWluMUhoeVlHdVo3UDNUX2Zid1pyYUVaQ0lwZ2J1NTRjRGhrYlp1ZUVaXzFLMkV1X214aW5kT1pmOTRCXzE4bWVYbDlwRzNyUGtndWR2Ni1zUnZzSjltQzZ5WW1Xaw?oc=5",
+   "n": 6,
    "text": "Funding headline, Nov 2026: \"Razor Capital raises $75M second fund for India's growth-stage startups\" (Dealroom)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0szTm5tX2JlSk5IRVFOTFUyY2NuYUthQl9qMUlWYWVtYzJiVGdNdGxkN2tMYWUwTW1YODBwN1UyRWRva1l3aTcxNWxGNTVqUWJPQk4zZFRrc2F1Tzl6a2d2SDVGSFBUXzJXQi0wS25Vc2pRT1NlYV9oUUVNNjNzcGV2X3p2M3MxWUl2LXBmZWFqcFJseE5MekdDX3ZzOXpwLWs2aWlOTGZ6REU5V3doZWxGVHY1QTV1N1hiMzN1bmxHWU5FRDE5Q2ZCVUpab2vSAdQBQVVfeXFMUGJma0lqMWI1VmpIWDNjUG00WHNlM0hoZVVONDZpUWhJTEJLT0lnZTB2bmxTZzVDS18zMENlamFod0s4Y2IzV3RUM2o3ZmtjWmdMMUNMQzVpTlMyU0VQMHdmQUM2bm5VYlNwNkNGNExSeFVkRjN5OWM5bmUtWVh4M1o1VjNvUzhQUEstODNNUFpfOHgzR3ozNi02SlNaMXBueXBvclRXSVg3MVNQNkg0U210eFVsdXlLeC02RldUbWRKTzFXMWphVnZwdVhEcG1MalVNTDc?oc=5",
-   "n": 2,
-   "text": "IPO headline, Jul 2026: \"SBI Funds pays razor-thin banker fees on top India IPO of 2026\" (The Economic Times)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3owdlpjT1o5Zkw4WGVmWUtlamZkS3B4azIxN00zQ3Nva2pPWWtucEJIbldjOVJjUi1LLUtVeUI1d0FOUWFHX0l4ZjdGbzNBMm5sbUx2MFZIT0tpcUlUSXh1djl0U2xRaHN0aUFkeWF0ckRFclpWMEkzT29lTW11SDdXQmg3TEdKcG9Jb3hjLUJ1d0pXLUduS0gyY2Nzek9XTU1fUnV2Y2RnMFRBc1NCYmpWZmdoYk1PVG5hNjB2WkRZTUUxazRtSGU2ZHl1Y0lhUEFnNVFn0gHbAUFVX3lxTFBNdnJnMnBTWDhocTVmSS1WWmllZlo5MGwxTWY5Q3A4VXByVTB4TmR1VU5MSUpWbDh1bTRudFR2aHJETjFGaHp3S1F4VFFHeThCRkJTMEY0TU9FVE1jVE9oZWNLMmE5N0t2Mk9qdm1lUW5DLTJaWHVScHZqZDFTVWVvUm9TVDBVQzJ1Zl9yU2V3Yl9jeGs3Qy1zSWFGVXBqTHVLZ0lLeVJURjhCcFRsQVhYV3YxM1RzeHNuUDhoQVRlZDg5QXp1UDlleVVFVE5ZTnpPajFLcGNkWHJsNA?oc=5",
-   "n": 3,
+   "n": 7,
    "text": "IPO headline, Jul 2026: \"SBI Funds Management pays razor-thin banker fees on top India IPO of 2026\" (Business Standard)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQXhEdmNnNC1GLWFnUFZ3dmUxYTRDSXV2TXpnbzlKTjN0QUpMY3k0emY1N3A2UEVUV01pc016c2RWR1REenNYSmFSTFZvN0xvM1B0QXFpUnh1NnlCWkozY3cwSjBmQ3FqWk9qMThvZ2tvaEprbVlIUlVKSF85NEtfbVlrTlZsS3ZZbDJSMHFSZWZEeEk1b3UxV0praHN5Tm5KRXVPSEJnMGdNUmpDZkY4LU8zYw?oc=5",
-   "n": 4,
-   "text": "IPO headline, Jul 2026: \"SBI Funds Pays Razor-Thin Banker Fees on Top India IPO of 2026\" (Bloomberg.com)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOalpaLXVnQ2tIcDRBODh6UUtNdkRCT1lhX1FQSjhLdFlJenJhblJJNE9mOGdud2Q1WC1jM2plaGhKMUJuNDhFcFF2c21Yc3pwRDdYNUhmMzMwNXYybXk3X0lzaUtWQmxTVE9zZDR6Q3BvNUVzNTliUGhfeHhQc29yX2xDNTdoRUUyNjF3ajBJX3dhR2J6ZkJYbExjeFFtUnNjOWVTT01zaEpCYVM2M2lac0N4dmhqZ0MzQVJfdlFWeHhrMS12VE1GU2pqUGxrWGkyendPVmtRTVN0T21wdW85TGRfckhwN2lUMWtKbTQwTGJlbHhkQ2o4?oc=5",
-   "n": 5,
+   "n": 8,
    "text": "M&A headline, Mar 2026: \"House Of Malhotra International Acquires Harry’s Former Razor Blade Manufacturing Plant From Germany’s Feintechnik\" (Outlook India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOckNtWnJCQ01IaFBqRkZ5a28ySmNlVVRET3REaVBmM3ZzVkhHZ1laQ0IzRXFjM3AzWjFSTnN2SGhKakhJWFZyT0NaOTVtUERfMW9aRUpQTHNvb1NZYmo5ZmVDMTM5Vm85S3ZRbnhmU2FZTXZvSnhMUWV0NGdUMkhtUy1GU0lManF6N1ZXZHJrSGR3TnpkM0hQcmU2UFBad1VRS044aGFYS3BZanJ1dXlSZTdsZHQwcE93T0pZWkhxV1NyNzFYNmNHLWd6dmlnXzRqTFREZGNUeDRURXItbW1Cc3FHelDSAeoBQVVfeXFMT0o5N2tqeHFoMXluZzk2Q3JPVkF2UWswOUt5MTRVVDlneElONkhYTWc2NEx1c3YxSnNzQXdGS21KSEt5b19pU1V0Ml85QjZ1Wm1Ndy1ONmNRSXN3UjlmLXN6TF80cGN4aWtWMWVTMzNUeUFpSGlHNzlDRU5yd0hCRFBOY2o4YmZqRVdsRjdCQTZMOTBtcWhNazVKdXpzeFZocGx0aHNyNjVaVWUwbWpIYzVvUC1DaHN3SjVobkM5aVhtd2dfUGhwRmJUTzFQTTVhRk12anUybUYzWC1QcklzV2VFR1JNMlBhTXdn?oc=5",
-   "n": 6,
+   "n": 9,
    "text": "Launch headline, Nov 2026: \"Bombay Shaving Company parent launches recovery brand rE with 14 products\" (ET Retail)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRjhhZFJLRjF2M2lMTUNFZS0zd2laYUg4SW1Xb09nUHVlMFNaWUI4Z0tjNU9FOU16eno4Ym5pSHRURmxGZ1pEUFJrUlBPRU10QXJneU9MaXVxT1Q1cHpzRl9CVXFjM0RBQjBQeUdSak9FSUlKZm5PcFFpUEt1dGQ3SUdJcEpUMDYxRUdmQTJZd0FWTXQxdl9tMHNVc3ZOSV9aMW54SnAzQUNoRXJTX2M3X1EwR096OV9V?oc=5",
-   "n": 7,
+   "n": 10,
    "text": "Launch headline, Oct 2026: \"Vi-John launches affordable twin-blade razor for Maharashtra market, eyes mass-market consumers\" (ANI News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdzJ6YzZJNnlZMDVfdnBtbG5KRUQwRnY1RkNLR2ZEaUNfcmVHa3p4UkZURXBjbWhCMUVpXzI4Tm1qOHVfN2lXNXlGa25HdWpzYnlHVWVtWW5qbXlVVVo0UU94WWlJdVJBUGEtYVdKSzdIUV95RU5DRDBtSmtjeVA1UTF5cjd3ZHE0dEVpTllOSlFDaW5sX1hUbDV0SVdzdDhxMkpFZVliZDlNNkV2RWhKWWowZVBTQXpMcTNXc1ZqZHJ5aUprY0hKSHlkX1hGeWlqa2Z3U1FyN3llLV9Fc0JB?oc=5",
-   "n": 8,
-   "text": "Launch headline, Sep 2026: \"Bombay Shaving Company launches The Anandi Fellowship to identify and back India’s next generation of entrepreneurs\" (India Education Diary)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdXFWLWJhcnljSXRoRmF3VmRGbVRFclFPUmI1ekkteGNRa01jbEJtWDVobUJMSjM3TkVsSV81OFdsYk91RjVxVTRUc0E1WjVxdkw1cTVJSkxkMnRQZVdQd2U5Z2E5aWZRUVBZeWNoa2w2NmRWYms5ZzZYVFJHMFI0YllJWmluWlFCN1J2UDNDMkEtSXFvQUxfSV82QVRobUhqdU03UTVBWGxObmRkSXZBdUpoNEJuTFJPR25YRjZyclBrQkxOZnA2ZU9BNW1lekdPSmdFVkF2Z1RJMm9odjNNYndGY2dJbEY3?oc=5",
-   "n": 9,
-   "text": "Launch headline, Sep 2026: \"Bombay Shaving Company Launches Anandi Fellowship\" (Passionate In Marketing)."
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObko4T3lSeWJkS0twWXlScUU0djdWeXZ3QnVnRDZnWkpxUHI5WnRqLVBPRnQ4VGN6U2p4WFY1NUcxdkdoX1hLN2xmREtjZmhMX29Gb293NVRfYWpwaDFhR3NBeXNNVXFRMDk1Ym5XQjM4a2g3bTNoOXFZRTAwbC0yZnVqeGpQelhyLU51N2IxOUg1bmFDOUoyT2pnVlNXdDUxYTdmWXI3Q0x0Sjh6M0N6OWFrX3o1eVBnM05CcXpBSQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Sep 2026: \"Bombay Shaving Company launches Anandi Fellowship to identify young entrepreneurs across India\" (marketech apac)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1cwMWplVFlYbGJVaGRJT1Z2eDBONTRWZDJYTFNGNmZ0UjBVcjBkMDA4MHlicjA2R2g1Wkc5alJuV0tJNTVPaHZ2ZTRWcHQyOFRHSEtzajk3YVlVclVwYVRvSFVZQXZBbk9IbW5taXpMd3Z6UlUtQi1QZTlzZHA4RGxzTmNFRFhuU0dWQ1Bmb2RyMnpXM04tazdWaWlDWTZhU3FsemdoYlhmc0UyMVk1dUlvYUZRYzB2cFhTSG12U1J1OE1tLWZYbmRaYUF0NWtUOGFubk1qM1RiREVtZGxNUjV6WlJEWGVlUm1vZzkycFZad3IweVlCZkQyTzdFRFhvNG5YYzRBcTFMeDRtSzFUS0lTNA?oc=5",
-   "n": 10,
+   "n": 12,
    "text": "Regulation headline, Sep 2026: \"Bombay Shaving Company Changed Its Ad After A Court Order. The BSC vs Gillette Fight Is Really About How Far A Challenger Can Go After A Market Leader\" (Inventiva)."
   },
   {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 0 new brands named for Razors and shaving."
+   "n": 13,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 1 new brands named for Razors and shaving."
   }
  ],
- "facts_hash": "3b88902b33fd",
+ "facts_hash": "51c454b5b92b",
  "id": "shaving",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
-    2,
-    3,
+    2
+   ],
+   "text": "Research output on Indian consumers of Razors and shaving changed +71% in the last 3 years vs the 3 before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are health and safety (2 papers), convenience and availability (2 papers), income, age and demographics (2 papers), and brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "facts": [
     4
    ],
-   "text": "Funding activity includes Razor Capital raising $75M in Nov 2026 and SBI Funds Management paying razor-thin banker fees on the top India IPO of 2026."
+   "text": "Companies named most often in business headlines in the last 12 months include Vi-John (2), rE (1), Gillette (1), Switch4 (1), Colgate (1), and Palmolive (1)."
   },
   {
    "facts": [
-    5
+    13
    ],
-   "text": "In M&A, House Of Malhotra International acquired Harry's former razor blade manufacturing plant from Germany's Feintechnik in Mar 2026."
-  },
-  {
-   "facts": [
-    6,
-    7
-   ],
-   "text": "Launches include Bombay Shaving Company parent launching recovery brand rE with 14 products in Nov 2026 and Vi-John launching an affordable twin-blade razor for Maharashtra market in Oct 2026."
-  },
-  {
-   "facts": [
-    8,
-    9
-   ],
-   "text": "Bombay Shaving Company also launched The Anandi Fellowship to identify and back India's next generation of entrepreneurs in Sep 2026."
-  },
-  {
-   "facts": [
-    10
-   ],
-   "text": "Regulatory news notes that Bombay Shaving Company changed its ad after a court order regarding the BSC vs Gillette fight in Sep 2026."
-  },
-  {
-   "facts": [
-    11
-   ],
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 0 new brands named for Razors and shaving."
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 1 new brands named for Razors and shaving."
   }
  ]
 }

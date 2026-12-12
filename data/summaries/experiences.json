@@ -1,55 +1,99 @@
 {
- "at": "2026-12-05T15:16:22+00:00",
- "dropped": 0,
+ "at": "2026-12-11T23:19:37+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Experiential travel': 5,819 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Holidays, experiences and religious tourism did 1 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Experiential travel': 5,819 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Holidays, experiences and religious tourism did 2 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Holidays, experiences and religious tourism are in the database; 2 were published since 2024."
+   "text": "14 research papers on Indian consumers of Holidays, experiences and religious tourism are in the database; 10 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: habit and familiarity (1 papers); perceived risk, privacy and security (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); habit and familiarity (2 papers); appearance, self-image and status (1 papers); social media and influencers (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: WanderOn (3), Cleartrip (1), Sayaji Hotels (1), Ekadasha Teertha Yatra (1), Summit Hotels & Resorts (1), The Mandir Collection (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Holidays, experiences and religious tourism."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Summit Hotels & Resorts (Jun 2026), Tamara Leisure (Jun 2026), WanderOn (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR0NSMnhFZUdjUTdwOTZXQTdwNGhTbVJVSnozLTQ2d25IR1ladFdBNDAyT1l6SG9wSjF0R29mbGg2TDVKWU1ubm54YnR3OGZXY0wwc0RhMG1vTEdCclNDZGMyT1Z4aXhIRTJWbVp4eUlvN3hXZjVwME1lSHhDSm9idEp4TXpVZDYzVDdnMG5BeDM0VW1DX3ZmOGlfVDZ4b3g5dnc2WVJhRHl2M0QyT0tFZWVXSVNDcktzSlJBXzZFeDFVcFZpX0xSVkxjRkVjR01uT1ZYVE00MWM4cWFfandaZlVuSlB6ems?oc=5",
+   "n": 6,
+   "text": "M&A headline, Mar 2026: \"MakeMyTrip Buys Majority Stake in Flamingo Transworld to Expand Holiday Packages Business\" (Open Magazine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMlBrT1RJZE9oS1RJb000V0tjeFN4X2lWQXVOWGIzRU42NlRoZVdvY3NXbG5vZFVDUjNndVI3Z3M0VEpBOWZ4emFIOUY5TkQtQkp2OGF1ZV82dkw5VzZWeFNCNi1Ld0h2VHJoV2RyMEU5T1hSU2xVWVR5WjA0YXJTblk5M1pVc092cmdvbFpXX181Y0NnTFFRX1pZemJsVGpqVEtMV3JIeElZLTJHTU1paGFmWHlsZVZLYVlyYUNqSEpzWmVybFNELXdzMlI0UWhUbHRpa3RhQVVpNG9HTjFidXhyRdIB6AFBVV95cUxOVWo1ZEZYYy11MVJjNUtPd2VVN2lpLUEyVlpoQ0xWZzRnWm9RZXNkNFdlRFU0RV9TOEFqczlLRkhpall4SVVKSVlzaVgtc0c2THJxdWRDVEs3RHlkRTFhcVpldlNXbDdRQmxMZEJlaHZUVUg2QUFRaGIxSGk2N1pOekhQNUFQSkxEZ3RnMGJnb1ZrZTdJYVNOQ2doRDJNdVJDTHBhUnVRbXdSb19aMmZmNThFMlhURnBLX0M3N2ZUUlV6OWhGR0pyZEE1OEVyRVRGWk15M3E3SVc5eEJVZkxLQ2t2X2ZHUkNR?oc=5",
+   "n": 7,
+   "text": "Funding headline, Feb 2026: \"Uttar Pradesh Budget 2026–27 Boosts Religious Tourism With Major Funding For Pilgrimage Site Development\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlUE9BaE9fTXJCN2pJOXNpSGlKZU01YWNyMzFEdzF2NTBYNFR3VHhnVVhQSjA3dTFpcm5kX3pKXzBLT180UDI0SlctVEx0SnhWN2c?oc=5",
+   "n": 8,
+   "text": "Funding headline, Jan 2026: \"WanderOn, a community-led experiential travel brand for Gen Z and millennial travellers, has raised Rs 54 crore in its Series A funding round led by DSG Consumer Partners and Client Associates Alternate Fund. The fundraise stands out as one of the largest i\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRE1ldU5OczFYMXJBaXFyVVprV1BBY2FqWFNRVXlYaE16eGNvWnd2N19Xc1NJN0tSbFR1TFl0LTFuR3Y1SnBhVjdHcnZIRWJEQjVJb0NnclU5WGhLTENTbjBXWHBRUUhDckdOMG4wczNRNUo5UWVlaHVQM3FLZkk1RGRURW5FQTZPQ1ZycnlKajRsdFRGeW1MRjhWdWJOdlR2Tkw5aHlrWTNnTXJIMGpHQUhCMmN1M1NJdlptSnl6WEh5MU90VVJ3dkY4OHhPMzJFZVZQTERqQWNHUjVTbDUtUA?oc=5",
+   "n": 9,
+   "text": "Funding headline, Jan 2026: \"Gurugram’s WanderOn Secures ₹54 Crore Series A to Revolutionize Experiential Travel for Gen Z\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWFsSHo5NURqU0F0Wk5VS3c2cVNFOTlqZVRmTVljSmxsVm1zcUJaMTgzM0NKTjV1ZHRzclpUcmExckZ3WkJkMXJnV2pWbDBubGFfRHp1SjhQUlFRSWIzUVhJbm80Z1ZBS01ZUnhLMld5U0dMblpCNV9wNUw4TGhQV1RkdXl4bmtQSm04ZVpKWjZUU2Y4aG5BTWtibFpLRFBQdGY4ckpHS1lIbXo1QjNZeQ?oc=5",
+   "n": 10,
+   "text": "Funding headline, Jan 2026: \"WanderOn secures Rs 54 Cr Series A funding to scale experiential travel offerings\" (YourStory.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZnVueEZaQ2luSXNwTnZZTHVWT2M2X0lBSDdwUThHaENwZXFzRE8xX05mcWNSeGhvNTU1NThZV2VzRkNudTVkTnZwRWloMUtvMDJuY0N4aGpTQ1VLcmZvTW10RkRLbm16Sm9DVU0xYm1DYWN0VW5uTC1XaTJTQTg0ZGpZbHhLNW54bWxBdHMwRF9icGFmRFR4ZmlRNjI1cHlDXzdQVWQ5VmJJejl2S3JSczN1VnNSRU5La0VEclMtUGdQYVhaMVpOb0RNZHZJRnFNWlF2YmhBRThpVUtoejdvZERpenU1VFBVSXfSAe8BQVVfeXFMT0E3WFhwellFYkQwQUpKMWxEQ0VQNE9WV3pKZmEtWXRQTDg2WXpFdHZGVThrMDdkMkN5bUdPMzFSUk4zX3RPdy1xd05LeUNvVjNMZzBuX1VnUDJ2ZThtdTZvM19SWTZjSHJRbVJ5NU9TSWYzRVB5Znk5WWpZVnduVkJmcXpVem0tNW9RMGVBLXh6WEFEdmRuMFozTkk2X1RwS2NDZHN3WlNPZHVmM1hFaWo3aF9YSlZ3UE5sNXdQZkRNMEhTRDA4eHFoeHJ0OE9qYm5pWE1ITlZiR0JlYjN5ajlGREdTNDJxUWRmYm9wUGc?oc=5",
+   "n": 11,
+   "text": "Launch headline, Oct 2026: \"Odisha Deputy CM Parida launches India’s first MICE incentive portal to boost investment, experiential travel\" (Sambad English)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFljeUtZSV9FU3IxZFdmZm02UlA1Rm16WXU3MHNVTDJTZHBudWQzclY3VUhEZzgtbVE1dkRVd1NlZC1sc3NmWVVfX181Sk5sMWx0SW9teFRMLWwybnJPYUZ1ZDIyTWgwTUN3aldHX2RUYWc1VHFTQ3FNTEd2NEVYalhKVU54LVpOeWM1b2o3TkNHZmFMMG9CeDBFaVByZWh3Q016S05nby1IZGlMdFNUSXBYUURtZDMxalNJ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"From footfall to economic value: Is India’s spiritual tourism economy entering a new era?\" (Travel Trends Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU29BbmRuSmlJZXlVeFhIWkxpeDBGR3d1TEJPVEtGNW5EcWNPbl9FeFhaM1R3dGxRemJ5MFFOejZlSEpfVlZGcjhwSXVXXzhUNlJEaUxwWThjYnJ4RWNET1FWekRFekVmMFhyMmFsVnRqbTV2UzM4UXMyMVVaZHlXc2tCWU51dlJmOUJ6a2IwY3psMkZjd05FU1FhSWk4X0F4anNqM2dlUENtNzRmQlJmUjlMSDJ2N2dsSklUWDJUQWJoekVYYVNHY21oNXhCWVBvS25ndkl6WVJTY0d1emFaT21rbFZ3TnoxNXpPVnFPWkxMZFNVdFFZ0gH8AUFVX3lxTFBvM2FrU1BLS3JXLWpGd0c2WlNpbC1aTDF6WVp0ZkVJRVRTMGROdEt0YnZhOVpEcTlrai1iWFppQmNEX2poTXB2T0JiY1padkZ5ek1MMmVZQy1MYTlBVDBLUW1iN0tCaEFabVhtRlA5RTRtZmxWSE44eFZhQ0pPdW0tZ29odmxCMTRoY0hyZlZmRlFVNjJrdkl6cEQxc1I5M2dDaXlqVkRTbUU1QW54bUZOS0RxZXVjUUJvNXVCVzBuMUhMSnNBN1MtZk9abkhBWkNOODJ1c1JoSmxxbnhIM2FWbTVxSU0wS2ZfVEtLbjV6V3RFajJld3llTEVLQg?oc=5",
+   "n": 13,
+   "text": "Launch headline, Sep 2026: \"Cleartrip enters holiday packages segment with flexible, expert-curated itineraries\" (ET TravelWorld)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 3 new brands named for Holidays, experiences and religious tourism."
   }
  ],
- "facts_hash": "32859d933d94",
+ "facts_hash": "8e926f3e9eb2",
  "id": "experiences",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Experiential travel' was 5,819 in the last 12 months, a -29% drop compared to the previous year."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Holidays, experiences and religious tourism did 1 points worse than a typical product."
-  },
-  {
-   "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Holidays, experiences and religious tourism."
+   "text": "Business headlines also named WanderOn (3), Cleartrip (1), Sayaji Hotels (1), Ekadasha Teertha Yatra (1), Summit Hotels & Resorts (1), and The Mandir Collection (1) as active companies."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are habit and familiarity (1 papers) and perceived risk, privacy and security (1 papers)."
+   "text": "Research findings name income, age and demographics (3 papers), habit and familiarity (2 papers), appearance, self-image and status (1 papers), and social media and influencers (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    14
+   ],
+   "text": "The database holds 5 funding, M&A or IPO headlines and 3 new brands named for Holidays, experiences and religious tourism in the last 12 months."
   }
  ]
 }

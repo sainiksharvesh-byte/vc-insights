@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:44:41+00:00",
+ "at": "2026-12-12T00:12:53+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -13,32 +13,49 @@
    "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); usefulness and ease (technology) (1 papers); family, friends and social influence (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "#players",
    "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Panchkula (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVFBMnVRelA3S3hSeEJ0OWJmMEdzTVJiV3NNT0VzSlRkblJkeWNPMWJWV19oUGg2eU1CSTVaTTNPWEJSX2w5bVZUa3hsR0cyTzFjRTdKMzQ2c3dYczJsdEEzRTg0SmNNcnpxblNwblBVay1GU0VETDBBbXlvN3VnMmRqOGRSa1B4MFRvcFZHNVk4eDlkYmowNzhHQWtDWHFCaUF0MzM0eWFvLVVXcDYyNm1jVW5tN0drMjF5bmpn0gHCAUFVX3lxTE9YRkNtaFZIeVNha1hRRjEwOWQwaENlRVBZcFdXR3lUM2JJOHFGX19qVUkteF9MQUpYMnVvTG1naXNyMU83MFRwMWxkcHVSWVF6dTBMaG5FNXljQlVfWmp3TzF6cWcxNWdVOTZLVTNhcjI5djg2emNEYk1IOWNZeXVGRF9qck5QM0RsUzZISG1TV2ZEZWxrWEh5RnZXWWR1LUlHQkxMdnIwTG1jU0Z6SHpJN1oxOTZHaWtyQjRkRVYwMTVR?oc=5",
+   "n": 4,
+   "text": "Launch headline, Oct 2026: \"Navratri gift for elderly: Panchkula launches tiffin service for 156 households\" (The Tribune)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tiffin and meal subscriptions."
   }
  ],
- "facts_hash": "68ff266cc06d",
+ "facts_hash": "7794ea3f9ccb",
  "id": "tiffin_services",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1,
     2
    ],
-   "text": "Research indicates that convenience, availability, usefulness, ease of technology, and social influence are the primary drivers for buying tiffin and meal subscriptions in India."
+   "text": "Research on Indian consumers of Tiffin and meal subscriptions shows that convenience, availability, usefulness, ease of technology, and social influence are the most often named drivers of buying."
   },
   {
    "facts": [
     3
    ],
-   "text": "No new brands, funding, M&A deals, or IPO headlines have been recorded for this category in the last 12 months."
+   "text": "In the last 12 months, Panchkula is the company named most often in business headlines for this category."
   },
   {
    "facts": [
-    1
+    4
    ],
-   "text": "The database contains only one research paper on Indian consumers of tiffin and meal subscriptions, with zero papers published since 2024."
+   "text": "A launch headline from Oct 2026 reports that Panchkula launched a tiffin service for 156 households as a Navratri gift for the elderly."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tiffin and meal subscriptions in the last 12 months."
   }
  ]
 }
