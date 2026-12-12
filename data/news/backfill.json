@@ -176,6 +176,9 @@
  "books_publishing": [
   "biz:2026-09"
  ],
+ "brand:360 one wam": [
+  "1y"
+ ],
  "brand:acko general insurance": [
   "1y"
  ],
@@ -192,6 +195,9 @@
   "1y"
  ],
  "brand:axio (amazon pay later)": [
+  "1y"
+ ],
+ "brand:axis bank": [
   "1y"
  ],
  "brand:axis bank cards": [
@@ -227,6 +233,9 @@
  "brand:ditto insurance": [
   "1y"
  ],
+ "brand:et money": [
+  "1y"
+ ],
  "brand:fampay": [
   "1y"
  ],
@@ -251,6 +260,12 @@
  "brand:groww": [
   "1y"
  ],
+ "brand:hdfc amc": [
+  "1y"
+ ],
+ "brand:hdfc bank": [
+  "1y"
+ ],
  "brand:hdfc bank cards": [
   "1y"
  ],
@@ -263,6 +278,9 @@
  "brand:hdfc securities": [
   "1y"
  ],
+ "brand:icici bank": [
+  "1y"
+ ],
  "brand:icici bank cards": [
   "1y"
  ],
@@ -272,10 +290,22 @@
  "brand:icici lombard": [
   "1y"
  ],
+ "brand:icici prudential amc": [
+  "1y"
+ ],
  "brand:icici prudential life": [
   "1y"
  ],
+ "brand:idfc first bank": [
+  "1y"
+ ],
  "brand:iifl finance": [
+  "1y"
+ ],
+ "brand:indmoney": [
+  "1y"
+ ],
+ "brand:indusind bank": [
   "1y"
  ],
  "brand:jiopay": [
@@ -285,6 +315,9 @@
   "1y"
  ],
  "brand:kiwi": [
+  "1y"
+ ],
+ "brand:kotak mahindra bank": [
   "1y"
  ],
  "brand:kotak securities": [
@@ -314,6 +347,9 @@
  "brand:moneyview": [
   "1y"
  ],
+ "brand:motilal oswal": [
+  "1y"
+ ],
  "brand:muthoot finance": [
   "1y"
  ],
@@ -323,13 +359,22 @@
  "brand:new india assurance": [
   "1y"
  ],
+ "brand:nippon india mf": [
+  "1y"
+ ],
  "brand:niva bupa health": [
+  "1y"
+ ],
+ "brand:nuvama wealth": [
   "1y"
  ],
  "brand:onsurity": [
   "1y"
  ],
  "brand:paytm": [
+  "1y"
+ ],
+ "brand:paytm money": [
   "1y"
  ],
  "brand:phonepe": [
@@ -353,13 +398,22 @@
  "brand:sbi life insurance": [
   "1y"
  ],
+ "brand:sbi mutual fund": [
+  "1y"
+ ],
  "brand:shriram finance": [
   "1y"
  ],
  "brand:slice": [
   "1y"
  ],
+ "brand:smallcase": [
+  "1y"
+ ],
  "brand:star health insurance": [
+  "1y"
+ ],
+ "brand:state bank of india (sbi)": [
   "1y"
  ],
  "brand:super.money": [
@@ -375,6 +429,12 @@
   "1y"
  ],
  "brand:upstox": [
+  "1y"
+ ],
+ "brand:wint wealth": [
+  "1y"
+ ],
+ "brand:yes bank": [
   "1y"
  ],
  "brand:zerodha": [
@@ -1690,5 +1750,71 @@
  ],
  "vodka_gin": [
   "biz:2026-09"
+ ],
+ "wallets_belts": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12"
+ ],
+ "washing_machines": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "watches": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "water_bottles": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "water_purifier": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "wealth_management": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "weight_loss_drugs": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "weight_management": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "whisky": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "wine": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "winterwear": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "womens_western": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
+ ],
+ "yoga": [
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03"
  ]
 }
