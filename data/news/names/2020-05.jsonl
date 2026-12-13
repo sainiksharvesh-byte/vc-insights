@@ -20,3 +20,4 @@
 {"at": "2026-12-12T19:35:35+00:00", "id": "e498f9dd76ee9af4", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Being Yoga", "new": true, "parent": "", "role": "other"}], "published": "2020-05-03T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:34:30+00:00", "id": "e8f96c524eaafe61", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Khelo India e-Pathshala", "new": true, "parent": "SAI", "role": "subject"}], "published": "2020-05-31T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:22:15+00:00", "id": "ea570128008aa528", "model": "qwen3.5:9b", "names": [], "published": "2020-05-30T07:00:00+00:00", "v": 2}
+{"at": "2026-12-13T18:05:28+00:00", "id": "f52e71d5309c7047", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "ZFW Hospitality", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Biryani Street", "new": false, "parent": "ZFW Hospitality", "role": "other"}], "published": "2020-05-19T07:00:00+00:00", "v": 2}
