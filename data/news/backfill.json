@@ -277,6 +277,9 @@
  "brand:bank of baroda": [
   "1y"
  ],
+ "brand:beardo": [
+  "1y"
+ ],
  "brand:bharatpe": [
   "1y"
  ],
@@ -284,6 +287,12 @@
   "1y"
  ],
  "brand:billdesk": [
+  "1y"
+ ],
+ "brand:biotique": [
+  "1y"
+ ],
+ "brand:bombay shaving company": [
   "1y"
  ],
  "brand:canara bank": [
@@ -299,6 +308,9 @@
   "1y"
  ],
  "brand:ccavenue": [
+  "1y"
+ ],
+ "brand:cetaphil": [
   "1y"
  ],
  "brand:cholamandalam finance": [
@@ -317,6 +329,9 @@
   "1y"
  ],
  "brand:dot & key": [
+  "1y"
+ ],
+ "brand:dove": [
   "1y"
  ],
  "brand:easebuzz": [
@@ -343,7 +358,16 @@
  "brand:flipkart pay later": [
   "1y"
  ],
+ "brand:forest essentials": [
+  "1y"
+ ],
+ "brand:foxtale": [
+  "1y"
+ ],
  "brand:freecharge": [
+  "1y"
+ ],
+ "brand:garnier": [
   "1y"
  ],
  "brand:go digit insurance": [
@@ -421,7 +445,13 @@
  "brand:juspay": [
   "1y"
  ],
+ "brand:kama ayurveda": [
+  "1y"
+ ],
  "brand:karza technologies": [
+  "1y"
+ ],
+ "brand:kay beauty": [
   "1y"
  ],
  "brand:kissht": [
@@ -440,6 +470,9 @@
   "1y"
  ],
  "brand:l&t finance": [
+  "1y"
+ ],
+ "brand:l'oréal paris": [
   "1y"
  ],
  "brand:lakmé": [
@@ -466,6 +499,9 @@
  "brand:max life insurance": [
   "1y"
  ],
+ "brand:maybelline new york": [
+  "1y"
+ ],
  "brand:minimalist": [
   "1y"
  ],
@@ -484,6 +520,9 @@
  "brand:navi": [
   "1y"
  ],
+ "brand:neutrogena": [
+  "1y"
+ ],
  "brand:new india assurance": [
   "1y"
  ],
@@ -493,7 +532,13 @@
  "brand:niva bupa health": [
   "1y"
  ],
+ "brand:nivea": [
+  "1y"
+ ],
  "brand:nuvama wealth": [
+  "1y"
+ ],
+ "brand:nykaa cosmetics": [
   "1y"
  ],
  "brand:onsurity": [
@@ -512,6 +557,9 @@
   "1y"
  ],
  "brand:phonepe": [
+  "1y"
+ ],
+ "brand:pilgrim": [
   "1y"
  ],
  "brand:pine labs": [
@@ -533,6 +581,9 @@
   "1y"
  ],
  "brand:razorpay": [
+  "1y"
+ ],
+ "brand:reliance trends": [
   "1y"
  ],
  "brand:rupeek": [
@@ -604,7 +655,13 @@
  "brand:utkarsh small finance bank": [
   "1y"
  ],
+ "brand:westside": [
+  "1y"
+ ],
  "brand:wint wealth": [
+  "1y"
+ ],
+ "brand:wishcare": [
   "1y"
  ],
  "brand:yes bank": [
@@ -617,6 +674,9 @@
   "1y"
  ],
  "brand:zeta": [
+  "1y"
+ ],
+ "brand:zudio": [
   "1y"
  ],
  "brandy": [
@@ -704,61 +764,80 @@
   "biz:2026-06"
  ],
  "coconut_water": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cod_returns": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "coding_kids": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "coffee": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cold_cuts": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cold_pressed_oil": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "collagen": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "comfort_footwear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "comics_webtoons": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "computer_accessories": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "condiments": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "conditioner": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "condoms": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "confectionery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "contact_lenses": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cookies": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cookware": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "coworking": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "craft_beer": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "creatine": [
   "biz:2026-09"
