@@ -160,61 +160,80 @@
   "biz:2026-06"
  ],
  "bath_body": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bath_salts_scrubs": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "batters": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "beard_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "beauty_ecommerce": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "beauty_services": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "beer": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "besan_sooji_poha": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bicycles": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bike_taxis": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "birds_small_pets": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "biscuits": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bnpl": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "board_games": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "body_lotion": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "body_mist": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "body_wash": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bonds": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "books_publishing": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "brand:360 one wam": [
   "1y"
@@ -232,6 +251,9 @@
   "1y"
  ],
  "brand:angel one": [
+  "1y"
+ ],
+ "brand:aqualogica": [
   "1y"
  ],
  "brand:au small finance bank": [
@@ -261,6 +283,9 @@
  "brand:bhim": [
   "1y"
  ],
+ "brand:billdesk": [
+  "1y"
+ ],
  "brand:canara bank": [
   "1y"
  ],
@@ -271,6 +296,9 @@
   "1y"
  ],
  "brand:cashfree payments": [
+  "1y"
+ ],
+ "brand:ccavenue": [
   "1y"
  ],
  "brand:cholamandalam finance": [
@@ -286,6 +314,12 @@
   "1y"
  ],
  "brand:ditto insurance": [
+  "1y"
+ ],
+ "brand:dot & key": [
+  "1y"
+ ],
+ "brand:easebuzz": [
   "1y"
  ],
  "brand:equitas small finance bank": [
@@ -339,6 +373,9 @@
  "brand:hdfc securities": [
   "1y"
  ],
+ "brand:hyperverge": [
+  "1y"
+ ],
  "brand:icici bank": [
   "1y"
  ],
@@ -369,6 +406,12 @@
  "brand:indusind bank": [
   "1y"
  ],
+ "brand:infosys finacle": [
+  "1y"
+ ],
+ "brand:intellect design arena": [
+  "1y"
+ ],
  "brand:jana small finance bank": [
   "1y"
  ],
@@ -376,6 +419,9 @@
   "1y"
  ],
  "brand:juspay": [
+  "1y"
+ ],
+ "brand:karza technologies": [
   "1y"
  ],
  "brand:kissht": [
@@ -396,7 +442,13 @@
  "brand:l&t finance": [
   "1y"
  ],
+ "brand:lakmé": [
+  "1y"
+ ],
  "brand:lendingkart": [
+  "1y"
+ ],
+ "brand:lentra": [
   "1y"
  ],
  "brand:lic of india": [
@@ -405,10 +457,16 @@
  "brand:m2p fintech": [
   "1y"
  ],
+ "brand:mamaearth": [
+  "1y"
+ ],
  "brand:manappuram finance": [
   "1y"
  ],
  "brand:max life insurance": [
+  "1y"
+ ],
+ "brand:minimalist": [
   "1y"
  ],
  "brand:mobikwik": [
@@ -462,6 +520,9 @@
  "brand:plum": [
   "1y"
  ],
+ "brand:plum goodness": [
+  "1y"
+ ],
  "brand:policybazaar": [
   "1y"
  ],
@@ -486,7 +547,13 @@
  "brand:sbi mutual fund": [
   "1y"
  ],
+ "brand:setu": [
+  "1y"
+ ],
  "brand:shriram finance": [
+  "1y"
+ ],
+ "brand:signzy": [
   "1y"
  ],
  "brand:slice": [
@@ -501,6 +568,9 @@
  "brand:state bank of india (sbi)": [
   "1y"
  ],
+ "brand:sugar cosmetics": [
+  "1y"
+ ],
  "brand:super.money": [
   "1y"
  ],
@@ -511,6 +581,12 @@
   "1y"
  ],
  "brand:tata capital": [
+  "1y"
+ ],
+ "brand:tcs bancs": [
+  "1y"
+ ],
+ "brand:the derma co": [
   "1y"
  ],
  "brand:turtlemint": [
@@ -534,6 +610,9 @@
  "brand:yes bank": [
   "1y"
  ],
+ "brand:yubi (credavenue)": [
+  "1y"
+ ],
  "brand:zerodha": [
   "1y"
  ],
@@ -541,67 +620,88 @@
   "1y"
  ],
  "brandy": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "bread": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "breakfast_cereal": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "breakfast_convenience": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cafes": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cakes_bakery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cameras": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "canned_food": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "car_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cards": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cars": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "casual_dining": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cat_litter": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cheese": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "chewing_gum": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "chimney": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "chips": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "chocolate": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cigarettes_tobacco": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cinema": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cloud_kitchens": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "coconut_water": [
   "biz:2026-09"
