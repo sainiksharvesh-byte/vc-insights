@@ -11684,6 +11684,7 @@
    "Entertainment companies of India",
    "Film distributors of India",
    "Film production companies of India",
+   "Indian companies established in 2020",
    "Mass media companies of India"
   ],
   "industry": "media_entertainment",
@@ -14464,6 +14465,13 @@
   ],
   "industry": "media_entertainment",
   "title": "Andhar Maya"
+ },
+ "Q134984489": {
+  "cats": [
+   "Indian companies established in 2022"
+  ],
+  "industry": "",
+  "title": "Virgio"
  },
  "Q134984673": {
   "cats": [
@@ -17844,6 +17852,16 @@
   ],
   "industry": "media_entertainment",
   "title": "O Saathi Re (TV series)"
+ },
+ "Q142319295": {
+  "cats": [
+   "Catering and food service companies of India",
+   "Indian restaurateurs",
+   "Restaurants in India",
+   "Service companies of India"
+  ],
+  "industry": "restaurants_food_service",
+  "title": "Chintan Pandya"
  },
  "Q142331117": {
   "cats": [
@@ -28928,6 +28946,16 @@
   "industry": "media_entertainment",
   "title": "Ji Sirji!"
  },
+ "Q21539957": {
+  "cats": [
+   "Entertainment companies of India",
+   "Television production companies of India",
+   "Zee Entertainment Enterprises",
+   "Zee Zindagi original programming"
+  ],
+  "industry": "media_entertainment",
+  "title": "Shert"
+ },
  "Q21559125": {
   "cats": [
    "Entertainment companies of India",
@@ -34601,13 +34629,6 @@
   "industry": "",
   "title": "Odisha Coal and Power Limited"
  },
- "Q28173200": {
-  "cats": [
-   "Insurance companies of India"
-  ],
-  "industry": "insurance",
-  "title": "PNB Metlife India Insurance Company"
- },
  "Q28173289": {
   "cats": [
    "Shopping malls in India",
@@ -38339,18 +38360,6 @@
   ],
   "industry": "media_entertainment",
   "title": "UTV Motion Pictures"
- },
- "Q3547553": {
-  "cats": [
-   "Entertainment companies of India",
-   "Information technology companies of India",
-   "Software companies based in Mumbai",
-   "Software companies of India",
-   "Technology companies of India",
-   "Television production companies of India"
-  ],
-  "industry": "media_entertainment",
-  "title": "UTV Software Communications"
  },
  "Q3547555": {
   "cats": [
@@ -54259,15 +54268,6 @@
   ],
   "industry": "media_entertainment",
   "title": "Kannamoochi Yenada"
- },
- "Q6364365": {
-  "cats": [
-   "Bus companies of India",
-   "State road transport corporations of India",
-   "Transport companies of India"
-  ],
-  "industry": "mobility",
-  "title": "Kanpur Lucknow Roadways Service"
  },
  "Q63644110": {
   "cats": [
