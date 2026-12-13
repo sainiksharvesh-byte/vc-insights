@@ -1,0 +1,10174 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-13T04:59:09+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063139374",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BOURBON",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719134852",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202225512",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Original Oreo",
+   "owner": "",
+   "quantity": "41.75 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719134845",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G Biscuit",
+   "owner": "",
+   "quantity": "45gm"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725015275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Fantasy Choco fills",
+   "owner": "",
+   "quantity": "69g (6 packs x 11.5g)"
+  },
+  {
+   "brands": [
+    "Kinder"
+   ],
+   "code": "80768258",
+   "db": "food",
+   "labels": [],
+   "name": "Kinderjoy For Girl",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Parle",
+    "Parle platina"
+   ],
+   "code": "8901719117183",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hide & Seek",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Mayora"
+   ],
+   "code": "8996001312506",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Malkist Cheese Flavoured Crunchy Layered Cracker Biscuits",
+   "owner": "",
+   "quantity": "144g"
+  },
+  {
+   "brands": [
+    "Oreo โอรีโอ"
+   ],
+   "code": "8992760223015",
+   "db": "food",
+   "labels": [],
+   "name": "oreo",
+   "owner": "",
+   "quantity": "119.6 g"
+  },
+  {
+   "brands": [
+    "Kinder"
+   ],
+   "code": "8000500347508",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "no-artificial-preservatives",
+    "no-artificial-colors",
+    "no-artificial-colours-and-preservatives"
+   ],
+   "name": "Kinder Cards 3шт",
+   "owner": "",
+   "quantity": "77g"
+  },
+  {
+   "brands": [
+    "KitKat",
+    "Nestle nutrition"
+   ],
+   "code": "8901058005233",
+   "db": "food",
+   "labels": [],
+   "name": "Kitkat mini chocolate coated wafer",
+   "owner": "",
+   "quantity": "11.9g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135248",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Krackjack",
+   "owner": "",
+   "quantity": "56.7g"
+  },
+  {
+   "brands": [
+    "Brityana"
+   ],
+   "code": "8901063370050",
+   "db": "food",
+   "labels": [],
+   "name": "Good day Biscuits",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "BABYMONSTER OREO"
+   ],
+   "code": "8992760221028",
+   "db": "food",
+   "labels": [
+    "halal",
+    "Haram"
+   ],
+   "name": "17000725 Oreo Original (Vanilla)",
+   "owner": "",
+   "quantity": "123g g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093676",
+   "db": "food",
+   "labels": [],
+   "name": "Good Day",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029408",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "0% Transfat"
+   ],
+   "name": "Jim Jam Biscuits",
+   "owner": "",
+   "quantity": "62g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725016296",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Fantasy Bourbon Biscuit",
+   "owner": "",
+   "quantity": "108g"
+  },
+  {
+   "brands": [
+    "Bingo",
+    "ITC Limited"
+   ],
+   "code": "8901725013684",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bingo! Mad Angles Achaari Masti",
+   "owner": "",
+   "quantity": "58 gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019249",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Little Hearts",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123001214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lotte Choco Pie",
+   "owner": "",
+   "quantity": "23g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081005046",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Choco Fills",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063026308",
+   "db": "food",
+   "labels": [],
+   "name": "brittania nutri choice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719129988",
+   "db": "food",
+   "labels": [],
+   "name": "Happy happy - Parl",
+   "owner": "",
+   "quantity": "31.5 g"
+  },
+  {
+   "brands": [
+    "Dukes"
+   ],
+   "code": "8906009803777",
+   "db": "food",
+   "labels": [],
+   "name": "Waffy - choco flavoured wafer roll",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500764",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "balaji wafers chataka pataka",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Britania"
+   ],
+   "code": "8901063142428",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri choice Digestive",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135118",
+   "db": "food",
+   "labels": [],
+   "name": "MONACO",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lotus"
+   ],
+   "code": "7622202325557",
+   "db": "food",
+   "labels": [
+    "no-artificial-colors",
+    "no-artificial-flavors",
+    "no-colorings",
+    "no-flavors"
+   ],
+   "name": "Biscoff",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142664",
+   "db": "food",
+   "labels": [],
+   "name": "britannia",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063370074",
+   "db": "food",
+   "labels": [],
+   "name": "8901063370074",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093287",
+   "db": "food",
+   "labels": [],
+   "name": "Good Day Cashew Cookies",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Cadbuary"
+   ],
+   "code": "7622202225550",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo choco",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032018513",
+   "db": "food",
+   "labels": [],
+   "name": "Doodh Biscuits",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719100369",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle Bis Hide &seek",
+   "owner": "",
+   "quantity": "33 g"
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500245",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Balaji Wafers Masala Sev Murmura",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123005403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Lotto Choco Pie With Rich Marshmallow",
+   "owner": "",
+   "quantity": "336g"
+  },
+  {
+   "brands": [
+    "ITC LIMITED",
+    "Sunfeast"
+   ],
+   "code": "8901725015886",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Fantasy Choco Fills",
+   "owner": "",
+   "quantity": "2 PACKS X 9 G = 18 g"
+  },
+  {
+   "brands": [
+    "Britannia Industries Ltd"
+   ],
+   "code": "8901063014299",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Vita Marie Gold Biscuits",
+   "owner": "",
+   "quantity": "248 g"
+  },
+  {
+   "brands": [
+    "Kurkure"
+   ],
+   "code": "8901491100533",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Chatka",
+   "owner": "",
+   "quantity": "78.9"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063035249",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia milk bikis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "balaji"
+   ],
+   "code": "8906010500870",
+   "db": "food",
+   "labels": [],
+   "name": "BALAJI CREAM ONION",
+   "owner": "",
+   "quantity": "32 gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063014459",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vita Marie GOLD",
+   "owner": "",
+   "quantity": "166.8 g"
+  },
+  {
+   "brands": [
+    "Ferrero",
+    "Kinder"
+   ],
+   "code": "8000500418512",
+   "db": "food",
+   "labels": [],
+   "name": "Schokobons crispy",
+   "owner": "",
+   "quantity": "4 x 5,6 g = 22.4 g"
+  },
+  {
+   "brands": [
+    "Parle Biscuits PVT Ltd"
+   ],
+   "code": "8901719130144",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Hide & Seek Cookies",
+   "owner": "",
+   "quantity": "412.5g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058022179",
+   "db": "food",
+   "labels": [],
+   "name": "Munch",
+   "owner": "",
+   "quantity": "17.4g"
+  },
+  {
+   "brands": [
+    "Lot"
+   ],
+   "code": "7622202308697",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lotus Caramelized cookie",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029422",
+   "db": "food",
+   "labels": [],
+   "name": "Jimjam",
+   "owner": "",
+   "quantity": "92g + 8g = 100g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142855",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri Choice Digestive Zero",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063001022",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia nutri choice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063367296",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "50 50",
+   "owner": "",
+   "quantity": "75.6g"
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8906159751096",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nabati Richoco Cocoa Cream Wafer",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135293",
+   "db": "food",
+   "labels": [],
+   "name": "krackjack",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719129926",
+   "db": "food",
+   "labels": [],
+   "name": "Parle G Oats and Berries Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063023901",
+   "db": "food",
+   "labels": [],
+   "name": "Marie Gold",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719117220",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Hide &seek 200g(30)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063155619",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Tiger Krunch Chocochips",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Mayora"
+   ],
+   "code": "8996001312490",
+   "db": "food",
+   "labels": [],
+   "name": "Mayora Malkist Chocolate Flavored Sandwich Cracker Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "00551281",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo dark chocolate creme flavored",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500030",
+   "db": "food",
+   "labels": [],
+   "name": "Malasa Masti",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "KitKat"
+   ],
+   "code": "8901058904741",
+   "db": "food",
+   "labels": [],
+   "name": "Nestle kit Kat (Ind)",
+   "owner": "",
+   "quantity": "28.5 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719131219",
+   "db": "food",
+   "labels": [],
+   "name": "Parle g 800 g",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135217",
+   "db": "food",
+   "labels": [],
+   "name": "Krackjack",
+   "owner": "",
+   "quantity": "28.35gm"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123870",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G 250g",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Parle",
+    "Simply Good"
+   ],
+   "code": "19017198",
+   "db": "food",
+   "labels": [
+    "no-cholesterol",
+    "Simply Good"
+   ],
+   "name": "Parle Cream Cracker Original",
+   "owner": "",
+   "quantity": "22g"
+  },
+  {
+   "brands": [
+    "Manner"
+   ],
+   "code": "0073935942400",
+   "db": "food",
+   "labels": [],
+   "name": "Manner - Chocolate Cream Filled Wafers, 2.5oz (72g)",
+   "owner": "",
+   "quantity": "2"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029255",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jimjam 57g (57)",
+   "owner": "",
+   "quantity": "57 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058005080",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Munch Max",
+   "owner": "",
+   "quantity": "38.5 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019232",
+   "db": "food",
+   "labels": [],
+   "name": "Little Hearts Classic Crunch",
+   "owner": "",
+   "quantity": "30.1g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063136434",
+   "db": "food",
+   "labels": [
+    "real-california-milk"
+   ],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063139213",
+   "db": "food",
+   "labels": [],
+   "name": "Brit bourbon 150g (sys)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719101038",
+   "db": "food",
+   "labels": [],
+   "name": "Parle - G",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RiteBite"
+   ],
+   "code": "8906009533148",
+   "db": "food",
+   "labels": [],
+   "name": "Max Protein GrainBreakfast Cookie",
+   "owner": "",
+   "quantity": "weight 55g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012578",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Milk bikis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622202236914",
+   "db": "food",
+   "labels": [],
+   "name": "Original Oreo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422711365",
+   "db": "food",
+   "labels": [],
+   "name": "Nariyal Biscuit",
+   "owner": "",
+   "quantity": "68g 10 Biscuit per Packet"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081003394",
+   "db": "food",
+   "labels": [],
+   "name": "WOWZERS",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063139329",
+   "db": "food",
+   "labels": [],
+   "name": "bourbon",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162914",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "iso-22000",
+    "no-trans-fat",
+    "fssc-iso-22000",
+    "green-dot-india",
+    "haccp"
+   ],
+   "name": "Marie Gold Biscuit",
+   "owner": "",
+   "quantity": "64 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093522",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Day - Cashew Cookies",
+   "owner": "",
+   "quantity": "52.5 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092853",
+   "db": "food",
+   "labels": [],
+   "name": "Good Day cashew cookie",
+   "owner": "",
+   "quantity": "30.2 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162532",
+   "db": "food",
+   "labels": [],
+   "name": "Marie gold",
+   "owner": "",
+   "quantity": "33g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725016258",
+   "db": "food",
+   "labels": [],
+   "name": "Dark fantasy bourbon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719105913",
+   "db": "food",
+   "labels": [
+    "Snacks"
+   ],
+   "name": "parle hide & seek 120g",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130014",
+   "db": "food",
+   "labels": [],
+   "name": "Happy happy biscuit - Parle - Parle",
+   "owner": "",
+   "quantity": "63gr"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121630",
+   "db": "food",
+   "labels": [],
+   "name": "20-20",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135255",
+   "db": "food",
+   "labels": [],
+   "name": "Krackjack",
+   "owner": "",
+   "quantity": "69.3 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063016873",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "50-50",
+   "owner": "",
+   "quantity": "62.8 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063155534",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tiger Krunch ChocoChips",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063367173",
+   "db": "food",
+   "labels": [],
+   "name": "5050 Maska Chaska",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia Digestive"
+   ],
+   "code": "8901063142015",
+   "db": "food",
+   "labels": [
+    "India"
+   ],
+   "name": "Nutri Choice",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009070834",
+   "db": "food",
+   "labels": [],
+   "name": "Unibic cashew badam cookies 500g",
+   "owner": "",
+   "quantity": "450g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063163331",
+   "db": "food",
+   "labels": [],
+   "name": "Tiger glucose biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135767",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G ROYALE",
+   "owner": "",
+   "quantity": "4 Biscuits and 48g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142244",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri choice zero",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162648",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Marie Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009079165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Unibic Choco Chip Cookies",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Parle-G"
+   ],
+   "code": "8901719135729",
+   "db": "food",
+   "labels": [],
+   "name": "Biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "dark fantasy"
+   ],
+   "code": "8909081005053",
+   "db": "food",
+   "labels": [],
+   "name": "8909081005053",
+   "owner": "",
+   "quantity": "471.5g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162549",
+   "db": "food",
+   "labels": [],
+   "name": "Marie gold",
+   "owner": "",
+   "quantity": "30.8 g"
+  },
+  {
+   "brands": [
+    "Brittania"
+   ],
+   "code": "8901063028234",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nice Time Sugar Showered Coconut Biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719134937",
+   "db": "food",
+   "labels": [],
+   "name": "Parle g dark biscuits",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Coffee-Mate"
+   ],
+   "code": "8901725012953",
+   "db": "food",
+   "labels": [],
+   "name": "sunfeast Marie light 10 MRP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719126468",
+   "db": "food",
+   "labels": [],
+   "name": "parle 20-20",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135156",
+   "db": "food",
+   "labels": [],
+   "name": "PARLE MONACO",
+   "owner": "",
+   "quantity": "185.6"
+  },
+  {
+   "brands": [
+    "KitKat"
+   ],
+   "code": "8901058016116",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat 50",
+   "owner": "",
+   "quantity": "19 gm"
+  },
+  {
+   "brands": [
+    "Oreo",
+    "Cadbury"
+   ],
+   "code": "7622202252419",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo Original",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063139336",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia bourbon 100g",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725015015",
+   "db": "food",
+   "labels": [],
+   "name": "8901725015015",
+   "owner": "",
+   "quantity": "242g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127106",
+   "db": "food",
+   "labels": [],
+   "name": "NG",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135477",
+   "db": "food",
+   "labels": [],
+   "name": "Parle G gold",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135323",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "parle krackjack",
+   "owner": "",
+   "quantity": "705.6 g (16 x 44.1 g)"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142466",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri Choice Digestive",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029279",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jimjam",
+   "owner": "",
+   "quantity": "138 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093089",
+   "db": "food",
+   "labels": [],
+   "name": "Good day Cashew",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Sunfest"
+   ],
+   "code": "8909081001123",
+   "db": "food",
+   "labels": [],
+   "name": "Bounce Chocho",
+   "owner": "",
+   "quantity": "31"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092822",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BRITANNIA Good day  BUTTER COOKIES",
+   "owner": "",
+   "quantity": "52.5 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719129179",
+   "db": "food",
+   "labels": [],
+   "name": "PARLE COCONUT",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719125348",
+   "db": "food",
+   "labels": [],
+   "name": "8901719125348",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063367180",
+   "db": "food",
+   "labels": [],
+   "name": "50-50 Maska Chaska",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010500269",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Poprings Masala flavour",
+   "owner": "",
+   "quantity": "22 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063004139",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Good day Chocolate Cookies 400g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121685",
+   "db": "food",
+   "labels": [],
+   "name": "20 20 butter cookies 200g",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032018810",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali Doodh biscuits",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063028241",
+   "db": "food",
+   "labels": [],
+   "name": "Nice Time",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012868",
+   "db": "food",
+   "labels": [],
+   "name": "Milk bikis biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063014411",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vita Marie Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725016234",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Dark Fantasy Bourbon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162464",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BRITANNIA marie GOLD",
+   "owner": "",
+   "quantity": "68 g"
+  },
+  {
+   "brands": [
+    "Sunder"
+   ],
+   "code": "8906152260175",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Sunder Coconut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8908003115818",
+   "db": "food",
+   "labels": [],
+   "name": "Osmania biscuits",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "ITC Limited",
+    "Sunfeast"
+   ],
+   "code": "8901725014988",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Fantasy Yumfills Pie",
+   "owner": "",
+   "quantity": "22 g"
+  },
+  {
+   "brands": [
+    "Ferrero Rocher"
+   ],
+   "code": "8000500126936",
+   "db": "food",
+   "labels": [
+    "sistema-de-etiquetado-frontal-de-alimentos-y-bebidas",
+    "pure-cocoa-butter",
+    "exceso-azucares",
+    "exceso-calorias",
+    "exceso-grasas-saturadas"
+   ],
+   "name": "Ferrero Rocher",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Threptin"
+   ],
+   "code": "8901401000533",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Threptin Diskettes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063026346",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutri Choice",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063155343",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Tiger Crunch ChocoChips",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ferrero"
+   ],
+   "code": "4008400351926",
+   "db": "food",
+   "labels": [
+    "no-preservatives",
+    "no-colorings",
+    "no-dyes-or-preservatives"
+   ],
+   "name": "Hanuta Minis",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719125478",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Parle-G gold 75g",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Britaninia"
+   ],
+   "code": "8901063033689",
+   "db": "food",
+   "labels": [],
+   "name": "Britaninia Treat Choco Creme Biscuits",
+   "owner": "",
+   "quantity": "51 gram"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162600",
+   "db": "food",
+   "labels": [],
+   "name": "Marie Gold",
+   "owner": "",
+   "quantity": "117g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725013004",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Marie light family pack",
+   "owner": "",
+   "quantity": "924g"
+  },
+  {
+   "brands": [
+    "Britannia Industries Ltd"
+   ],
+   "code": "8901063014145",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vita Marie Gold",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719129933",
+   "db": "food",
+   "labels": [],
+   "name": "Parle G Oats and Berries Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201712617",
+   "db": "food",
+   "labels": [],
+   "name": "Chocobakes choco chip",
+   "owner": "",
+   "quantity": "167g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725017552",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Nice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142534",
+   "db": "food",
+   "labels": [],
+   "name": "BRITANNIA nutri Choice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719124143",
+   "db": "food",
+   "labels": [],
+   "name": "ParleG gold 75 g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063155442",
+   "db": "food",
+   "labels": [],
+   "name": "Tiger Krunch ChocoChips",
+   "owner": "",
+   "quantity": "31.5g"
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8908008674785",
+   "db": "food",
+   "labels": [],
+   "name": "Wafer richeese",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012752",
+   "db": "food",
+   "labels": [],
+   "name": "BRITANNIA MiIk Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063014268",
+   "db": "food",
+   "labels": [],
+   "name": "Vita Marie Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019671",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nariyal Biscuits",
+   "owner": "",
+   "quantity": "75gm Rs 10"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725016562",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast 5-grain Digestive",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719134975",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Marie 800g",
+   "owner": "",
+   "quantity": "800 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093409",
+   "db": "food",
+   "labels": [],
+   "name": "good day cashew cookies",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019664",
+   "db": "food",
+   "labels": [],
+   "name": "Aarogya Multigrain Biscuits",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725013011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "marie light",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063032927",
+   "db": "food",
+   "labels": [],
+   "name": "treat burst",
+   "owner": "",
+   "quantity": "14g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019171",
+   "db": "food",
+   "labels": [],
+   "name": "Little Hearts",
+   "owner": "",
+   "quantity": "13g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012776",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063032989",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Stars",
+   "owner": "",
+   "quantity": "68.9 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063016934",
+   "db": "food",
+   "labels": [],
+   "name": "BRITANNIA 5050",
+   "owner": "",
+   "quantity": "69.2g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135743",
+   "db": "food",
+   "labels": [],
+   "name": "Parle G gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009079813",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Chip Cookies",
+   "owner": "",
+   "quantity": "600g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009070636",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit & Nut Cookies",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017559",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia 5050 Potazos 71.5g",
+   "owner": "",
+   "quantity": "29.0g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017399",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia 5050 maska chaska (300g)",
+   "owner": "",
+   "quantity": "300 g (6 x 50 g)"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725004682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-trans-fat",
+    "green-dot-india"
+   ],
+   "name": "farmlite oats & chocolate Cookies",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Dukes"
+   ],
+   "code": "8901972006040",
+   "db": "food",
+   "labels": [],
+   "name": "Nice Sugar sprinkled coconut biscuits",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "DUKES"
+   ],
+   "code": "8906009803784",
+   "db": "food",
+   "labels": [],
+   "name": "Dukes Waffy straberry",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725004668",
+   "db": "food",
+   "labels": [],
+   "name": "Oats & Almonds Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081000300",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Sandwich Crème Vanilla Flavoured Crème",
+   "owner": "",
+   "quantity": "83g"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8909081000324",
+   "db": "food",
+   "labels": [],
+   "name": "8909081000324",
+   "owner": "",
+   "quantity": "3 x 83 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012660",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "Fssai"
+   ],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622202225598",
+   "db": "food",
+   "labels": [],
+   "name": "OREO",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nitro Choice"
+   ],
+   "code": "8901063142657",
+   "db": "food",
+   "labels": [],
+   "name": "Digestvie nutri choice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202253638",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo 5 Pack",
+   "owner": "",
+   "quantity": "459.25g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135569",
+   "db": "food",
+   "labels": [],
+   "name": "Parle m",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "unibic"
+   ],
+   "code": "8906188960032",
+   "db": "food",
+   "labels": [],
+   "name": "unibic fruit and nut cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135828",
+   "db": "food",
+   "labels": [],
+   "name": "Hide$seek",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dukes"
+   ],
+   "code": "8901972058612",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Waffy Chocolate",
+   "owner": "DUKES",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029262",
+   "db": "food",
+   "labels": [],
+   "name": "Jim jam92 g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8908008674808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wafer",
+   "owner": "",
+   "quantity": "28 g"
+  },
+  {
+   "brands": [
+    "Papadopoulos"
+   ],
+   "code": "8901314717429",
+   "db": "food",
+   "labels": [],
+   "name": "Papadopoulos caprice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "sunfest"
+   ],
+   "code": "8909081001161",
+   "db": "food",
+   "labels": [],
+   "name": "Bounce chocho",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135521",
+   "db": "food",
+   "labels": [],
+   "name": "PARLE MARIE",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719112744",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G Gluco Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725013028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Marie Light",
+   "owner": "",
+   "quantity": "162g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063155459",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tiger Krunch ChocoChips",
+   "owner": "",
+   "quantity": "63 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017702",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "50 50 Gol Maal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719117206",
+   "db": "food",
+   "labels": [],
+   "name": "Hide & Seek Caffé Mocha",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081001185",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bounce Orange Cream Biscuit",
+   "owner": "",
+   "quantity": "62g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092815",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Britannia goodday",
+   "owner": "",
+   "quantity": "34.5"
+  },
+  {
+   "brands": [
+    "Brittania"
+   ],
+   "code": "8901063092761",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Day Butter Jeera",
+   "owner": "",
+   "quantity": "450"
+  },
+  {
+   "brands": [
+    "mcvities"
+   ],
+   "code": "8906033744329",
+   "db": "food",
+   "labels": [],
+   "name": "MEVities Hobnobs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622202252396",
+   "db": "food",
+   "labels": [],
+   "name": "OREO 30/-",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135750",
+   "db": "food",
+   "labels": [],
+   "name": "Parle G gold 475gm rs 67",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "3948725016258",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Bourbon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle platina"
+   ],
+   "code": "3948719105913",
+   "db": "food",
+   "labels": [],
+   "name": "Hide and seek",
+   "owner": "",
+   "quantity": "120 gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012493",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bikis biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017627",
+   "db": "food",
+   "labels": [],
+   "name": "Brit 50-50 maska chaska 40g (20)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725015879",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Choco Fills",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719120800",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G 250",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Brotannica"
+   ],
+   "code": "8901063019188",
+   "db": "food",
+   "labels": [],
+   "name": "Little Hearts",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092617",
+   "db": "food",
+   "labels": [
+    "no-trans-fat"
+   ],
+   "name": "Good Day Butter Cookies",
+   "owner": "",
+   "quantity": "68g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019027",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Little Hearts Classic",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121432",
+   "db": "food",
+   "labels": [],
+   "name": "Monaco Classic Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622201756741",
+   "db": "food",
+   "labels": [],
+   "name": "Sandwich Biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162426",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Marie gold",
+   "owner": "",
+   "quantity": "73 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012530",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": "66.8"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092747",
+   "db": "food",
+   "labels": [],
+   "name": "Good day Rs, 5/-",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142305",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri Choice",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Britannia",
+    "Parle"
+   ],
+   "code": "8901719128462",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle-G",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201756697",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo",
+   "owner": "",
+   "quantity": "43.75g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092686",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india"
+   ],
+   "name": "Good Day Butter Cookies (25)",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622201757250",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719124600",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Monaco can 150g",
+   "owner": "",
+   "quantity": "12"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093393",
+   "db": "food",
+   "labels": [],
+   "name": "Good day cashew cookies",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063363779",
+   "db": "food",
+   "labels": [
+    "Contains Egg"
+   ],
+   "name": "Britannia cake fruity fun",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725000622",
+   "db": "food",
+   "labels": [],
+   "name": "sunfeast Mom",
+   "owner": "",
+   "quantity": "30"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093355",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Day Cashew Cookies Medium Pack 600g",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123795",
+   "db": "food",
+   "labels": [],
+   "name": "Parle monaco(200g)",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092730",
+   "db": "food",
+   "labels": [],
+   "name": "britannia",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725114404",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8906065032647",
+   "db": "food",
+   "labels": [],
+   "name": "Osmania Biscuit",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063014282",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063028227",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia nice time (8)",
+   "owner": "",
+   "quantity": "4"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063026162",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot",
+    "green-dot-india",
+    "Sugar free cracker"
+   ],
+   "name": "BRITANNIA nutri SUGAR, FREE",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Oreo",
+    "Cadbury"
+   ],
+   "code": "7622201757212",
+   "db": "food",
+   "labels": [],
+   "name": "Original Oreo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmlite",
+    "Sunfeast"
+   ],
+   "code": "8901725004675",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats and Raisins Cookies",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142114",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Nutri Choice Oats",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009077291",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oatmeal cookies Sugar free",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719131141",
+   "db": "food",
+   "labels": [],
+   "name": "Parle 20-20 Cashew Cookies",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123917",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G GOLD 1kg",
+   "owner": "",
+   "quantity": "1 Kg"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121746",
+   "db": "food",
+   "labels": [],
+   "name": "Parle G",
+   "owner": "",
+   "quantity": "55g"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622201428501",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725132873",
+   "db": "food",
+   "labels": [],
+   "name": "dark fantasy Choc Fills",
+   "owner": "",
+   "quantity": "20"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719112393",
+   "db": "food",
+   "labels": [],
+   "name": "Parle G",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162143",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "marie Gold",
+   "owner": "",
+   "quantity": "89g"
+  },
+  {
+   "brands": [
+    "Fine Food"
+   ],
+   "code": "7610827760259",
+   "db": "food",
+   "labels": [
+    "made-in-italy"
+   ],
+   "name": "Cantucci Toscani - Fine food",
+   "owner": "",
+   "quantity": "250 g e"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092402",
+   "db": "food",
+   "labels": [],
+   "name": "Good Day",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081004391",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Supermilk Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142862",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "Nutri Choice Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058033045",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KitKat",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009070902",
+   "db": "food",
+   "labels": [],
+   "name": "unibic honey otmeal",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058020021",
+   "db": "food",
+   "labels": [],
+   "name": "Munch Nut Max",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "UNIBIC"
+   ],
+   "code": "8906188960025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Chip Cookies",
+   "owner": "",
+   "quantity": "67.5 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029453",
+   "db": "food",
+   "labels": [],
+   "name": "Jimjam Pops",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009070308",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats Digestive",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081011979",
+   "db": "food",
+   "labels": [],
+   "name": "Marie light",
+   "owner": "",
+   "quantity": "37g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019287",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Little Hearts",
+   "owner": "",
+   "quantity": "13 g, 6 Biscuits"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009077543",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Multigrain Cookies",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Loyka"
+   ],
+   "code": "8908014250003",
+   "db": "food",
+   "labels": [],
+   "name": "Almond Brittle",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901063371019",
+   "db": "food",
+   "labels": [],
+   "name": "Marie Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081011962",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Marie Light",
+   "owner": "",
+   "quantity": "71.7 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719139734",
+   "db": "food",
+   "labels": [],
+   "name": "Hide & Seek",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063025479",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Bikkis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019270",
+   "db": "food",
+   "labels": [],
+   "name": "Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906188960629",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Atta Biskut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mom's Magic"
+   ],
+   "code": "8909081003370",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter Cookie",
+   "owner": "",
+   "quantity": "126g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063371255",
+   "db": "food",
+   "labels": [],
+   "name": "Marie gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Horlicks"
+   ],
+   "code": "8909106038714",
+   "db": "food",
+   "labels": [],
+   "name": "Horlicks",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029316",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "brittania Jimjam pops",
+   "owner": "",
+   "quantity": "350g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725006167",
+   "db": "food",
+   "labels": [],
+   "name": "Marie light",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Sunder"
+   ],
+   "code": "8906152260205",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunder jeera salt biscuit 50 MRP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Slurrp farm",
+    "Wholes foods"
+   ],
+   "code": "8908006217038",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Ragi Cookies",
+   "owner": "",
+   "quantity": "80gms"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063035232",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bikis - Milk Sandwich",
+   "owner": "",
+   "quantity": "112.8g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422711303",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aarogya  Multi Grain Biscuits",
+   "owner": "",
+   "quantity": "68g"
+  },
+  {
+   "brands": [
+    "Britannia Industries Ltd"
+   ],
+   "code": "8901063029415",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jim Jam",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "0723246289731",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G Royale",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia",
+    "Britannia Industries Ltd"
+   ],
+   "code": "8901063371064",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Marie Gold",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Americana"
+   ],
+   "code": "8904022916337",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081011863",
+   "db": "food",
+   "labels": [],
+   "name": "Mom's Magic Cashew & Almond Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Americana"
+   ],
+   "code": "8904022919567",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut Crunchy Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719139994",
+   "db": "food",
+   "labels": [],
+   "name": "20-20 cashew cookies",
+   "owner": "",
+   "quantity": "34.4 grams"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063163102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hershey's"
+   ],
+   "code": "8901071705783",
+   "db": "food",
+   "labels": [],
+   "name": "COOKIES 'N' CREME",
+   "owner": "",
+   "quantity": "38g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063139466",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bourbon Creme biscuit",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422707290",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Creamfeast",
+   "owner": "",
+   "quantity": "65g"
+  },
+  {
+   "brands": [
+    "Rite bite"
+   ],
+   "code": "8906009532912",
+   "db": "food",
+   "labels": [],
+   "name": "Max Protein No Maida 7 Grains Choco Chips 10g Protein Cookies",
+   "owner": "",
+   "quantity": "55g"
+  },
+  {
+   "brands": [
+    "Satvikveda"
+   ],
+   "code": "8939111450584",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Millet jaggery cookies",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036673275",
+   "db": "food",
+   "labels": [],
+   "name": "Nandini cookies",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Mylo Care"
+   ],
+   "code": "8904380616634",
+   "db": "food",
+   "labels": [],
+   "name": "Mamagro Protein Diskettes",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063371033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia marie gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010500139",
+   "db": "food",
+   "labels": [],
+   "name": "Balaji Wafers Crunchem Masala Masti",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "McVitie's"
+   ],
+   "code": "8906033740758",
+   "db": "food",
+   "labels": [
+    "source-of-fibre",
+    "high-fibres"
+   ],
+   "name": "McVitie's Digestive",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009079288",
+   "db": "food",
+   "labels": [],
+   "name": "Kesar Cashew Badam Cookies",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "UNIBIC"
+   ],
+   "code": "8906009072029",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Pista Badam Cookies",
+   "owner": "",
+   "quantity": "135g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "3948719127465",
+   "db": "food",
+   "labels": [],
+   "name": "HIDE & SEEK Choco Chip Creme Sandwiches",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725006969",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sunfeast all rounder chatpata",
+   "owner": "",
+   "quantity": "282"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725116828",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Desserts Choco Nut Dipped",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dukes"
+   ],
+   "code": "8906009809663",
+   "db": "food",
+   "labels": [],
+   "name": "Waffy orange flavour",
+   "owner": "",
+   "quantity": "1X (100g)"
+  },
+  {
+   "brands": [
+    "Unbic"
+   ],
+   "code": "8906009079356",
+   "db": "food",
+   "labels": [],
+   "name": "unibic choco nut cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058612023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gaia Protein Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8908000097568",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gaia Oatmeal Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "sunfest"
+   ],
+   "code": "8901725019358",
+   "db": "food",
+   "labels": [],
+   "name": "MOMS MAGIC Cashew& almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "McVitie's"
+   ],
+   "code": "8906033744732",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tasties coconut cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anmol"
+   ],
+   "code": "8902268013261",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Anmol Hit & Run Choco Chip Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Farmlite",
+    "Sunfeast"
+   ],
+   "code": "8901125015165",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Farmlite Digestive",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009072111",
+   "db": "food",
+   "labels": [],
+   "name": "Unibic orange splash cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8901928692006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bisk Farm Jeera Wonder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amrut Tea"
+   ],
+   "code": "8908018726184",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amrut Tea Classic Cookies",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719124341",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle Magix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Craze"
+   ],
+   "code": "0946558360046",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Craze crispy day",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Craze"
+   ],
+   "code": "8906158360008",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Craze Crispy day butter cookies",
+   "owner": "",
+   "quantity": "600g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719113871",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle Platina Hide&Seek Choco Rolls",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rustic Belt"
+   ],
+   "code": "8906164500061",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rustic Belt Butter Salt Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719124853",
+   "db": "food",
+   "labels": [],
+   "name": "PARLE HIDE AND SEEK",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "SUNFEAST"
+   ],
+   "code": "8909081005138",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SUNFEAST DREAM CRÈME",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009076843",
+   "db": "food",
+   "labels": [],
+   "name": "Unibic Signature Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Salty"
+   ],
+   "code": "8901041000597",
+   "db": "food",
+   "labels": [],
+   "name": "Salty Salt Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Harsh"
+   ],
+   "code": "8906122609485",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Harsh Waffela",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "mibbles"
+   ],
+   "code": "8908014583248",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Jowar Butter Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "9NUTZ"
+   ],
+   "code": "8908023604132",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Finger Millet Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle Biscuits"
+   ],
+   "code": "0723246283326",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906188960483",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "cookiz dates & jaggery",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yoga Bar"
+   ],
+   "code": "8904335604198",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Protein cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906078260785",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pista almond cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priyagold"
+   ],
+   "code": "8901652142235",
+   "db": "food",
+   "labels": [],
+   "name": "Puff tangy lemon sandwich biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Neo"
+   ],
+   "code": "8906099642751",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Hack",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cave Man"
+   ],
+   "code": "8906023493312",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Organic Caveman bakkit foxtail millet",
+   "owner": "",
+   "quantity": "60g (6 pack ×10g)"
+  },
+  {
+   "brands": [
+    "Perrys"
+   ],
+   "code": "8908002700961",
+   "db": "food",
+   "labels": [],
+   "name": "Milky Biscuits",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Phabulous"
+   ],
+   "code": "8906191630052",
+   "db": "food",
+   "labels": [
+    "no-gluten",
+    "no-added-sugar"
+   ],
+   "name": "Strawberry Wafer Bar",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Raja"
+   ],
+   "code": "8906002520411",
+   "db": "food",
+   "labels": [],
+   "name": "Raja marie biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dukes"
+   ],
+   "code": "8901972061056",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dukes Utsav Danish Butter Cookies",
+   "owner": "",
+   "quantity": "400gm"
+  },
+  {
+   "brands": [
+    "Oreo",
+    "Cadbury"
+   ],
+   "code": "7622202836619",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo Golden Vanilla",
+   "owner": "",
+   "quantity": "108.55g"
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8906159751089",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nabati Richeese Cheese Wafer",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "D'lite"
+   ],
+   "code": "8901548312483",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Sugar free D'lite Assorted Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906078264738",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cremica Classic Bourbon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Right Shift"
+   ],
+   "code": "8909081000843",
+   "db": "food",
+   "labels": [],
+   "name": "Jaggery oats Cookies",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422711372",
+   "db": "food",
+   "labels": [],
+   "name": "Nariyal(Coconut) Biscuit",
+   "owner": "",
+   "quantity": "204 gm"
+  },
+  {
+   "brands": [
+    "Sobisco"
+   ],
+   "code": "8902351999021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Desire butter",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunder"
+   ],
+   "code": "6900152261905",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunder coconut cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719129230",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-cholesterol",
+    "0% Transfat"
+   ],
+   "name": "Parles Wafers Tangy Tomato",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Natible"
+   ],
+   "code": "8908023413178",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Ragi Mini Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Open Secret"
+   ],
+   "code": "8908013328130",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Almond Cookies",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "ITC LIMITED",
+    "Sunfeast"
+   ],
+   "code": "8909081008269",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast MOM'S MAGIC ghee roasted cashew & almond biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Relish"
+   ],
+   "code": "9501025175014",
+   "db": "food",
+   "labels": [],
+   "name": "Relish cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Relish"
+   ],
+   "code": "9501025174918",
+   "db": "food",
+   "labels": [],
+   "name": "Relish cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Relish"
+   ],
+   "code": "9501025175113",
+   "db": "food",
+   "labels": [],
+   "name": "Relish Ginger, honey& oats cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Relish"
+   ],
+   "code": "9501025177414",
+   "db": "food",
+   "labels": [],
+   "name": "Relish cashew, almond & oats cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MILK - MA"
+   ],
+   "code": "8906032341048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "FSSAI"
+   ],
+   "name": "Coconut Cookies",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719140013",
+   "db": "food",
+   "labels": [],
+   "name": "Parle 20-20",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "swaadesi",
+    "unibic"
+   ],
+   "code": "8906188960636",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unibic Swaadesi Kaju Biskut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunder"
+   ],
+   "code": "8906152260984",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaggy Marie",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "CHITALE BANDHU"
+   ],
+   "code": "0846203003284",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Shrewsbury cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "supply6"
+   ],
+   "code": "8906043348586",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cookie & Cream Protein Wafer",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Stroom"
+   ],
+   "code": "8906161540480",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-added-sugar"
+   ],
+   "name": "Protein wafer",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081012938",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "marie light",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nandini"
+   ],
+   "code": "8906036673282",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut cookies",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Slurp farms"
+   ],
+   "code": "0532544357239",
+   "db": "food",
+   "labels": [],
+   "name": "Banana Oat Cookies",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8906159751195",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Nabati Wafer Richoco Cocoa Cream Wafer Biscuits",
+   "owner": "",
+   "quantity": "62 g"
+  },
+  {
+   "brands": [
+    "Kilobeaters"
+   ],
+   "code": "7435870713447",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Cookies",
+   "owner": "",
+   "quantity": "3x30g"
+  },
+  {
+   "brands": [
+    "SOBISCO"
+   ],
+   "code": "8902351998390",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Prime Time Elaichi Flavoured Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "bonn"
+   ],
+   "code": "8904022916092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eatrite"
+   ],
+   "code": "0001117002040",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cookies",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Raptakos Brett"
+   ],
+   "code": "8901401000458",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Threptin",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719138522",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk biscuits",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "Elite"
+   ],
+   "code": "8906016492209",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Elite Premium Milk Rusk",
+   "owner": "",
+   "quantity": "116g"
+  },
+  {
+   "brands": [
+    "Cookie Man"
+   ],
+   "code": "8906151602747",
+   "db": "food",
+   "labels": [],
+   "name": "The cookie Lovers collection",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Maliban"
+   ],
+   "code": "8904132907614",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "digestives",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063004146",
+   "db": "food",
+   "labels": [],
+   "name": "good day",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719113451",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "20-20 Cashew Cookies",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622201756932",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Oreo coco creme",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bourn Vita"
+   ],
+   "code": "7622202207754",
+   "db": "food",
+   "labels": [],
+   "name": "Bourn Vita Biscuits",
+   "owner": "",
+   "quantity": "111.6g"
+  },
+  {
+   "brands": [
+    "Amore"
+   ],
+   "code": "8904287005418",
+   "db": "food",
+   "labels": [],
+   "name": "Amore",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009072678",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unibic Choco nut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "UNIBIC"
+   ],
+   "code": "8906009072128",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Orange Splash Cookies",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Fabsta"
+   ],
+   "code": "8904296905419",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fabsta Digestive Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Choki Choki",
+    "Mayora"
+   ],
+   "code": "8996001357194",
+   "db": "food",
+   "labels": [],
+   "name": "Choki choki rollz",
+   "owner": "",
+   "quantity": "5x10g"
+  },
+  {
+   "brands": [
+    "Britannia Nutrichoice"
+   ],
+   "code": "8901063142718",
+   "db": "food",
+   "labels": [],
+   "name": "Oats & Millets Orange Flavour Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8906159751119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nabati CocoLava Coconut Flavoured Cream Wafer Biscuits",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081012235",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-trans-fat",
+    "green-dot-india"
+   ],
+   "name": "Supermilk Biscuits",
+   "owner": "",
+   "quantity": "37.7 g"
+  },
+  {
+   "brands": [
+    "Let's Try"
+   ],
+   "code": "8906161390658",
+   "db": "food",
+   "labels": [],
+   "name": "Oats Coconut Cookies",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "Dukes"
+   ],
+   "code": "8901972068826",
+   "db": "food",
+   "labels": [],
+   "name": "Nibbles Jeera",
+   "owner": "",
+   "quantity": "150 Gram"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906001383727",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Swaadesi",
+    "unibic"
+   ],
+   "code": "8906188960643",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "unibic Swaadesi Fruit Biskut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lil Miss Cookie"
+   ],
+   "code": "8939120931432",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cookie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "UNIBIC"
+   ],
+   "code": "8906188960186",
+   "db": "food",
+   "labels": [],
+   "name": "UNIBIC Wafer RICH CHOCOLATE",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Americano"
+   ],
+   "code": "6971606793495",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crispy roll strawberry",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Swechha"
+   ],
+   "code": "8904281903871",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fiber Rich Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Monginis"
+   ],
+   "code": "8908022121173",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cookies",
+   "owner": "",
+   "quantity": "180g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "0685450116831",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Rusk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "McVitie's"
+   ],
+   "code": "8906033741441",
+   "db": "food",
+   "labels": [],
+   "name": "Digestive mcvities",
+   "owner": "",
+   "quantity": "200"
+  },
+  {
+   "brands": [
+    "Max Protein"
+   ],
+   "code": "8906009534725",
+   "db": "food",
+   "labels": [],
+   "name": "Max Protein 7 Grain Breakfast Cookie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8906074827012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan"
+   ],
+   "name": "Fruit Biscuit (Vegan)",
+   "owner": "",
+   "quantity": "400gm 7 serving"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725013066",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Mom's Magic Cashew & Almond",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719128325",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Shakti",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130892",
+   "db": "food",
+   "labels": [],
+   "name": "HiDE &SEEK CHOCOLATE FLAVOURED Creme Sandwiches",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "UNIBIC"
+   ],
+   "code": "8906188960018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Nut Cookies",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063370067",
+   "db": "food",
+   "labels": [],
+   "name": "good day",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8906159751102",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nabati Pink Lava Cream Wafer Biscuits",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Malkist",
+    "Mayora"
+   ],
+   "code": "8996001305706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mayora Malkist Chocolate Crackers",
+   "owner": "",
+   "quantity": "72 g"
+  },
+  {
+   "brands": [
+    "Cafe niloufer"
+   ],
+   "code": "8908010271194",
+   "db": "food",
+   "labels": [],
+   "name": "Osmania biscuit",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "prakash food products"
+   ],
+   "code": "8905557770180",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "atta cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Full Bloom"
+   ],
+   "code": "8905507001302",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Strawberry Flavoured Wafers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Munchy's"
+   ],
+   "code": "9556439887138",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "crackers butter flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063138162",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri choice Arrowroot",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009077017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "UNIBIC Fruit & Nut Cookies",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Sunfest"
+   ],
+   "code": "8901725012335",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dream cream 20",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725015435",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Marie Light Vita Orange",
+   "owner": "",
+   "quantity": "95.6g"
+  },
+  {
+   "brands": [
+    "Max Protein",
+    "Ritebite"
+   ],
+   "code": "8906009535159",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "7 Grain Breakfast Cookie Choco Almond",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009073958",
+   "db": "food",
+   "labels": [],
+   "name": "Unibic Coconut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "McVitie's"
+   ],
+   "code": "8906033743773",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Mc vities hobnobs",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081000249",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy",
+   "owner": "",
+   "quantity": "79g"
+  },
+  {
+   "brands": [
+    "Sunfest"
+   ],
+   "code": "8909081000232",
+   "db": "food",
+   "labels": [],
+   "name": "Dark BISCUITS",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "bratina"
+   ],
+   "code": "8901063164406",
+   "db": "food",
+   "labels": [],
+   "name": "TIGER Creem orange",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063158351",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chunkies Coconut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle",
+    "Parle Platina"
+   ],
+   "code": "8901719136764",
+   "db": "food",
+   "labels": [],
+   "name": "Hide&Seek Vanilla",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063367258",
+   "db": "food",
+   "labels": [],
+   "name": "britannia 5050",
+   "owner": "",
+   "quantity": "38 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063367319",
+   "db": "food",
+   "labels": [],
+   "name": "Maska Chaska",
+   "owner": "",
+   "quantity": "38 g"
+  },
+  {
+   "brands": [
+    "RDM Foods"
+   ],
+   "code": "8908022408588",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "RDM Roasted Biscuit Delux",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262220347",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063028258",
+   "db": "food",
+   "labels": [],
+   "name": "Nice time",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Belgian waffle co"
+   ],
+   "code": "0900040556096",
+   "db": "food",
+   "labels": [],
+   "name": "Waffle crisps double choco",
+   "owner": "",
+   "quantity": "85 g"
+  },
+  {
+   "brands": [
+    "Priyagold"
+   ],
+   "code": "8901652142846",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cheese Cracker Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Craze"
+   ],
+   "code": "8906158360077",
+   "db": "food",
+   "labels": [],
+   "name": "Cashew Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Smart essentials"
+   ],
+   "code": "9312165919334",
+   "db": "food",
+   "labels": [],
+   "name": "Vanilla wafers",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123597",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "pale fab bourbon",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009073972",
+   "db": "food",
+   "labels": [],
+   "name": "Danish coconut cookies",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058005905",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat Dark Chocolate Coated Wafer",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Britannia",
+    "5050"
+   ],
+   "code": "8901063017887",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "5050 Golmaal Butter Garlic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009073484",
+   "db": "food",
+   "labels": [],
+   "name": "Unibic Cubz",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019201",
+   "db": "food",
+   "labels": [],
+   "name": "8901063019201",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "firstcrop"
+   ],
+   "code": "8905507062471",
+   "db": "food",
+   "labels": [],
+   "name": "fruits and nuts cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gol Maal"
+   ],
+   "code": "8901063367340",
+   "db": "food",
+   "labels": [],
+   "name": "50 50 Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Pran"
+   ],
+   "code": "0840205712915",
+   "db": "food",
+   "labels": [],
+   "name": "Potata",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Mom's Magic",
+    "Sunfeast"
+   ],
+   "code": "8909081011214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mom's Magic Ghee Roasted Cashew Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132913325",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Indipendence Choco Vanilla Creme",
+   "owner": "",
+   "quantity": "44.5 g"
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8906159751584",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wafers",
+   "owner": "",
+   "quantity": "6 Packs (30 g) 180 g"
+  },
+  {
+   "brands": [
+    "ITC"
+   ],
+   "code": "8909081001550",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Farmlite Digestive High Fibre",
+   "owner": "",
+   "quantity": "133g"
+  },
+  {
+   "brands": [
+    "fssai"
+   ],
+   "code": "4911264371057",
+   "db": "food",
+   "labels": [],
+   "name": "Bicuit",
+   "owner": "",
+   "quantity": "1pack"
+  },
+  {
+   "brands": [
+    "McVities"
+   ],
+   "code": "8906033745050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "high-in-calcium"
+   ],
+   "name": "Mcvities Butter Cookie 68 GR.",
+   "owner": "",
+   "quantity": "68 g"
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010503987",
+   "db": "food",
+   "labels": [
+    "Wafers"
+   ],
+   "name": "Soft Imli",
+   "owner": "",
+   "quantity": "100000"
+  },
+  {
+   "brands": [
+    "Tata Soulfull"
+   ],
+   "code": "8906113491662",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Soulfull Rusk Elaichi",
+   "owner": "",
+   "quantity": "183g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063032675",
+   "db": "food",
+   "labels": [],
+   "name": "B. waffy choco",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719107320",
+   "db": "food",
+   "labels": [],
+   "name": "PARLE Fab JAM-In With Mixed Fruit Jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mrs. Bector's"
+   ],
+   "code": "8906078264899",
+   "db": "food",
+   "labels": [],
+   "name": "Cremica coconut 🥥",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mayora"
+   ],
+   "code": "8996001312667",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Malkist Cappuccino",
+   "owner": "",
+   "quantity": "144g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130748",
+   "db": "food",
+   "labels": [],
+   "name": "parle 20 20 ( 604)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadburys"
+   ],
+   "code": "7622202230257",
+   "db": "food",
+   "labels": [],
+   "name": "Perk Plus",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle",
+    "Parle Platina"
+   ],
+   "code": "8901719137037",
+   "db": "food",
+   "labels": [],
+   "name": "Hide seak",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063014442",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vita Marie Gold",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "3948063142855",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri Choice",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906001383819",
+   "db": "food",
+   "labels": [],
+   "name": "Non Stop Jeera Lite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Taakat"
+   ],
+   "code": "8908022676260",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hunger Bar Multigrain Baked Bar - Fruit & Nut .",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063094147",
+   "db": "food",
+   "labels": [],
+   "name": "good day",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201756918",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Oreo Vanilla 481.25g",
+   "owner": "",
+   "quantity": "581.25 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123429",
+   "db": "food",
+   "labels": [],
+   "name": "Fab! Bourbon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130724",
+   "db": "food",
+   "labels": [],
+   "name": "parle 2020 gold",
+   "owner": "",
+   "quantity": "604.8g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8909081001536",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Sunfeast SUPER EGG & MILK",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012554",
+   "db": "food",
+   "labels": [],
+   "name": "Milk BIKIS CLASSIC",
+   "owner": "",
+   "quantity": "115g"
+  },
+  {
+   "brands": [
+    "McVitie's"
+   ],
+   "code": "8906033741465",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mcvitites 959 g",
+   "owner": "",
+   "quantity": "959.1g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063155497",
+   "db": "food",
+   "labels": [],
+   "name": "TIGER KRUNCH COCONUT",
+   "owner": "",
+   "quantity": "75G"
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8901928131505",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bisk Farm Nice",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Open Secret"
+   ],
+   "code": "8904057302648",
+   "db": "food",
+   "labels": [],
+   "name": "Un-junked jeera biscuit",
+   "owner": "",
+   "quantity": "40 g"
+  },
+  {
+   "brands": [
+    "Sugar Free"
+   ],
+   "code": "8901548310434",
+   "db": "food",
+   "labels": [
+    "no-added-sugar",
+    "tidy-man"
+   ],
+   "name": "Delivery Nutty Almond Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Jahagirdar Foods"
+   ],
+   "code": "8906041540104",
+   "db": "food",
+   "labels": [],
+   "name": "8906041540104",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunder"
+   ],
+   "code": "8906152260885",
+   "db": "food",
+   "labels": [],
+   "name": "Marie go round",
+   "owner": "",
+   "quantity": "74g"
+  },
+  {
+   "brands": [
+    "Snackible"
+   ],
+   "code": "8906151232715",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snackible Dipsters",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Mrs. Bector's Cremica"
+   ],
+   "code": "8906078262178",
+   "db": "food",
+   "labels": [],
+   "name": "Bourbo",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Right Shift"
+   ],
+   "code": "8909081000867",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Right Shift Jaggery Ragi Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Open Secret"
+   ],
+   "code": "8908013328147",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "White Choco Cashew Nutty Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sobisco"
+   ],
+   "code": "8902351997591",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hum Tum Krackers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063019225",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Little Hearts",
+   "owner": "",
+   "quantity": "15g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162723",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Marie Gold biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725113544",
+   "db": "food",
+   "labels": [],
+   "name": "Glouse",
+   "owner": "",
+   "quantity": "88"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123801",
+   "db": "food",
+   "labels": [],
+   "name": "Parle MONACO 400g",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Fortune"
+   ],
+   "code": "8906007289085",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune ata 5kg",
+   "owner": "",
+   "quantity": "5kg"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719119385",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "parle 20,20 Nice sugar",
+   "owner": "",
+   "quantity": "68.75g"
+  },
+  {
+   "brands": [
+    "Britannia Industries Ltd"
+   ],
+   "code": "8901063028210",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Nice",
+   "owner": "",
+   "quantity": "59.4g"
+  },
+  {
+   "brands": [
+    "Monaco"
+   ],
+   "code": "8901719123788",
+   "db": "food",
+   "labels": [],
+   "name": "Parle manaco 250g",
+   "owner": "",
+   "quantity": "250gm"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127366",
+   "db": "food",
+   "labels": [],
+   "name": "Hide & Seek Choco Rolls",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622201757236",
+   "db": "food",
+   "labels": [],
+   "name": "OREO",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "3948063139374",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "sunfest"
+   ],
+   "code": "8901725015428",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast marie light Vita Orange",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bratania"
+   ],
+   "code": "8901063092754",
+   "db": "food",
+   "labels": [],
+   "name": "Good Day Fruit &Nut",
+   "owner": "",
+   "quantity": "450"
+  },
+  {
+   "brands": [
+    "Maganlal's chikki"
+   ],
+   "code": "8906060010107",
+   "db": "food",
+   "labels": [],
+   "name": "Crushed peanut chikki",
+   "owner": "",
+   "quantity": "500gm"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135194",
+   "db": "food",
+   "labels": [],
+   "name": "PARLE MONACO",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906078262093",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "oatmeal digestive biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priyagold"
+   ],
+   "code": "8901652142860",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Delite",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "0200449312355",
+   "db": "food",
+   "labels": [],
+   "name": "Kolhapuri Cookies",
+   "owner": "",
+   "quantity": "180"
+  },
+  {
+   "brands": [
+    "Nourish Organics"
+   ],
+   "code": "8908001375894",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Almond Buckwheat Cookies",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Britannia Nutrichoice"
+   ],
+   "code": "8901063154025",
+   "db": "food",
+   "labels": [
+    "suitable-for-diabetics"
+   ],
+   "name": "Ragi cookies",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Priyagold"
+   ],
+   "code": "8906029790033",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Snakker",
+   "owner": "",
+   "quantity": "24 g"
+  },
+  {
+   "brands": [
+    "britannnia"
+   ],
+   "code": "8901063142022",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Nutrichoice Digestive",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063016613",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia 50 50 SWEET & SALTY",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063035102",
+   "db": "food",
+   "labels": [],
+   "name": "milk bikis",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142541",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia nutri choice 200g(sys)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017719",
+   "db": "food",
+   "labels": [],
+   "name": "50 50 Golmaal",
+   "owner": "",
+   "quantity": "110g"
+  },
+  {
+   "brands": [
+    "Royal Toast"
+   ],
+   "code": "8903363006837",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Real Elaichi Toasted Bread",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063016682",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "5050",
+   "owner": "",
+   "quantity": "38g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009072784",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Biscott",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719124754",
+   "db": "food",
+   "labels": [],
+   "name": "20-20 Nice - sugar sprinkled coconut biscuits",
+   "owner": "",
+   "quantity": "5 x 100g"
+  },
+  {
+   "brands": [
+    "Sunfest"
+   ],
+   "code": "8901725003074",
+   "db": "food",
+   "labels": [],
+   "name": "Bounce 10 choco",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063138469",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Thin Arrowroot",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Mario"
+   ],
+   "code": "8904300201582",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut Crunchy",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063021037",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tiger Brita Biscuits",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "0941458000702",
+   "db": "food",
+   "labels": [],
+   "name": "Munch",
+   "owner": "",
+   "quantity": "160.2g"
+  },
+  {
+   "brands": [
+    "Threptin"
+   ],
+   "code": "8901401000465",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Threptin Diskettes",
+   "owner": "",
+   "quantity": "275g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142213",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia nutri choice 75g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "serena indopangan"
+   ],
+   "code": "8888166607613",
+   "db": "food",
+   "labels": [],
+   "name": "k-fox",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063033306",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Treat Orange Creme",
+   "owner": "",
+   "quantity": "51g"
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8909081005077",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Glucose Biscuits",
+   "owner": "",
+   "quantity": "92g"
+  },
+  {
+   "brands": [
+    "Superyou"
+   ],
+   "code": "8908024977020",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gmos",
+    "no-artificial-colors",
+    "no-artificial-preservatives",
+    "no-palm-oil",
+    "green-dot-india",
+    "no-added-sugar",
+    "no-artificial-colours-and-preservatives"
+   ],
+   "name": "Superyou Protein Wafer",
+   "owner": "",
+   "quantity": "10 g"
+  },
+  {
+   "brands": [
+    "Chakote"
+   ],
+   "code": "8908019312348",
+   "db": "food",
+   "labels": [],
+   "name": "Coconut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093621",
+   "db": "food",
+   "labels": [],
+   "name": "good day",
+   "owner": "",
+   "quantity": "90.5g"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622202252372",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo strawberry",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009076744",
+   "db": "food",
+   "labels": [],
+   "name": "Choco ripple cookies",
+   "owner": "",
+   "quantity": "98.8 g * 5 units"
+  },
+  {
+   "brands": [
+    "Ferrero"
+   ],
+   "code": "8000500394847",
+   "db": "food",
+   "labels": [],
+   "name": "Kinder Joy",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725133511",
+   "db": "food",
+   "labels": [],
+   "name": "Bounce",
+   "owner": "",
+   "quantity": "41g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063154049",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Nutrichoice Oatmeal Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719107870",
+   "db": "food",
+   "labels": [],
+   "name": "Choco rolls",
+   "owner": "",
+   "quantity": "12.5 g"
+  },
+  {
+   "brands": [
+    "Kravour"
+   ],
+   "code": "19060668",
+   "db": "food",
+   "labels": [],
+   "name": "Wafer Biscuit",
+   "owner": "",
+   "quantity": "⁷⁵g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725101374",
+   "db": "food",
+   "labels": [],
+   "name": "Dark fantasy buy3 get1",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Delfi"
+   ],
+   "code": "8991001780898",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Twister",
+   "owner": "",
+   "quantity": "320 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093485",
+   "db": "food",
+   "labels": [],
+   "name": "Good Day",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365018",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Biscafe Biscuit 🍪",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "priyagold"
+   ],
+   "code": "8901652142136",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Delite",
+   "owner": "",
+   "quantity": "35 g"
+  },
+  {
+   "brands": [
+    "Pickwick"
+   ],
+   "code": "8902041020417",
+   "db": "food",
+   "labels": [],
+   "name": "Creamy Water Biscuits",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Pran"
+   ],
+   "code": "0840205718573",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Potata",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719116520",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Bode&seek 120g(26)",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719125768",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hide & Seek Milano Chocolate Chip",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123894",
+   "db": "food",
+   "labels": [],
+   "name": "Parle -G (800g)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012547",
+   "db": "food",
+   "labels": [],
+   "name": "Milk bikis",
+   "owner": "",
+   "quantity": "57.5g"
+  },
+  {
+   "brands": [
+    "Bisky Bites"
+   ],
+   "code": "8903363008688",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Blast Sandwich Biscuits",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127359",
+   "db": "food",
+   "labels": [],
+   "name": "Parle milk shakti",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parale"
+   ],
+   "code": "8901719128486",
+   "db": "food",
+   "labels": [],
+   "name": "Parle g rs 10",
+   "owner": "",
+   "quantity": "100"
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8906017862438",
+   "db": "food",
+   "labels": [],
+   "name": "Wafer Chocolate",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Open Secrets"
+   ],
+   "code": "8906166360328",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "UNIBIC"
+   ],
+   "code": "8906009077420",
+   "db": "food",
+   "labels": [],
+   "name": "Pineapple cookies (sugar free)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719129018",
+   "db": "food",
+   "labels": [],
+   "name": "Marie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725132804",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Sandwich Crème",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725003036",
+   "db": "food",
+   "labels": [],
+   "name": "Bounce",
+   "owner": "",
+   "quantity": "32g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012721",
+   "db": "food",
+   "labels": [],
+   "name": "BRITANNIA MiIk Bikis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "0099044527406",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Thin Arrowroot",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422705272",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali nariyal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012783",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719129117",
+   "db": "food",
+   "labels": [],
+   "name": "Hide & Seek Milano collection vanila cream filled",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Dukes"
+   ],
+   "code": "8901972058629",
+   "db": "food",
+   "labels": [],
+   "name": "Waffy Orange",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202395741",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Creme Oreos",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji"
+   ],
+   "code": "8906010502201",
+   "db": "food",
+   "labels": [],
+   "name": "Chana Jor Garam",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Sunfest"
+   ],
+   "code": "8901725012977",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast marie light",
+   "owner": "",
+   "quantity": "186"
+  },
+  {
+   "brands": [
+    "sunfest"
+   ],
+   "code": "8909081001192",
+   "db": "food",
+   "labels": [],
+   "name": "Bounce  pineapple cream biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "nabati"
+   ],
+   "code": "8908008674860",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "wafer",
+   "owner": "",
+   "quantity": "12g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202274190",
+   "db": "food",
+   "labels": [],
+   "name": "Choco akes",
+   "owner": "",
+   "quantity": "24,276 gm"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719135316",
+   "db": "food",
+   "labels": [],
+   "name": "Krack jack",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata"
+   ],
+   "code": "8904296905396",
+   "db": "food",
+   "labels": [],
+   "name": "Fabsta Digestive Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063093607",
+   "db": "food",
+   "labels": [],
+   "name": "8901063093607(565)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "3948063142695",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri Choice Digestive Zero",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Balaji Wafers"
+   ],
+   "code": "8906010503574",
+   "db": "food",
+   "labels": [],
+   "name": "Cream Wafers",
+   "owner": "",
+   "quantity": "16g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "3948063139213",
+   "db": "food",
+   "labels": [],
+   "name": "BRITANNIA BOURBON",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Hide & Seek"
+   ],
+   "code": "8901719135866",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Hide&Seek",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "TRDP Mario"
+   ],
+   "code": "8904300201353",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Rusk",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Duke's"
+   ],
+   "code": "8906009809694",
+   "db": "food",
+   "labels": [
+    "Fssat"
+   ],
+   "name": "Waffy",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058013863",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kitkat Double Choco",
+   "owner": "",
+   "quantity": "63g"
+  },
+  {
+   "brands": [
+    "Amore"
+   ],
+   "code": "8904287005395",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Delight",
+   "owner": "",
+   "quantity": "28g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063025509",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia",
+    "Nutrichoice"
+   ],
+   "code": "8901063026018",
+   "db": "food",
+   "labels": [],
+   "name": "Cracker",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Priyagold"
+   ],
+   "code": "8901652140583",
+   "db": "food",
+   "labels": [],
+   "name": "Puff choco vanilla flavoured sandwich biscuits",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Parle-G"
+   ],
+   "code": "8901719100956",
+   "db": "food",
+   "labels": [],
+   "name": "Parle G",
+   "owner": "",
+   "quantity": "80g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719106538",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hide & Seek Cashew Butter",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "3948719100369",
+   "db": "food",
+   "labels": [],
+   "name": "Hide And Seek",
+   "owner": "",
+   "quantity": "33g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017221",
+   "db": "food",
+   "labels": [],
+   "name": "Brittania Maska chaska",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719112492",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hide & Seek Black Bourbon",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029231",
+   "db": "food",
+   "labels": [],
+   "name": "Jim jam",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dukes"
+   ],
+   "code": "8901972062947",
+   "db": "food",
+   "labels": [],
+   "name": "Creme 4 Fun",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201431594",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegetarian-society"
+   ],
+   "name": "Oreo Cream Biscuit",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725134310",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Nice, 75 g",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622201428525",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo Original",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8908004010822",
+   "db": "food",
+   "labels": [],
+   "name": "Karachi'S Fruit Biscuits, Karachi'S Fruit",
+   "owner": "Karachi Inc3",
+   "quantity": "4 Pieces"
+  },
+  {
+   "brands": [
+    "Britannia",
+    "Good Day"
+   ],
+   "code": "8901063091023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Day Harmony",
+   "owner": "",
+   "quantity": "120 g"
+  },
+  {
+   "brands": [
+    "PRIYAGOLD"
+   ],
+   "code": "8901652140620",
+   "db": "food",
+   "labels": [],
+   "name": "Puff",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201098971",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocobakes",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Nabati"
+   ],
+   "code": "8993175549387",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nextar Soft Brownies",
+   "owner": "",
+   "quantity": "36 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201432263",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo Cricket Edition",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012332",
+   "db": "food",
+   "labels": [],
+   "name": "milk bikies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012349",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725119423",
+   "db": "food",
+   "labels": [],
+   "name": "Moms magic Cashew & Almonds",
+   "owner": "",
+   "quantity": "197 gm"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063163287",
+   "db": "food",
+   "labels": [],
+   "name": "Tiger glucose biscuits",
+   "owner": "",
+   "quantity": "49.7 grams"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906078260563",
+   "db": "food",
+   "labels": [],
+   "name": "butter bke",
+   "owner": "",
+   "quantity": "37g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063004207",
+   "db": "food",
+   "labels": [
+    "green-dot"
+   ],
+   "name": "Britannia Good Day Chocochip Cookies",
+   "owner": "",
+   "quantity": "111g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719122644",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Happy Happy Choco-Chip Cookies",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201712631",
+   "db": "food",
+   "labels": [],
+   "name": "cadbury",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725134327",
+   "db": "food",
+   "labels": [],
+   "name": "Nice Sugar Sprinkled Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123139",
+   "db": "food",
+   "labels": [],
+   "name": "Hide&seek bisc",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725114961",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Marie Light",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162525",
+   "db": "food",
+   "labels": [],
+   "name": "Marie gold 5*117g (4)",
+   "owner": "",
+   "quantity": "4"
+  },
+  {
+   "brands": [
+    "Mukkund"
+   ],
+   "code": "8902268011830",
+   "db": "food",
+   "labels": [
+    "Lemon Flavour Biscuit"
+   ],
+   "name": "Kream Time",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719126505",
+   "db": "food",
+   "labels": [],
+   "name": "Hide and seek choco rolls",
+   "owner": "",
+   "quantity": "125 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063033399",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Treat Vanilla Creme",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017795",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "5050 Golmaal",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009077581",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Kiss Cookies",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123948",
+   "db": "food",
+   "labels": [],
+   "name": "Parle g gold 500g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8901928272703",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BISK FARM Chatpata",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "the Baker's Dozen"
+   ],
+   "code": "8906076132602",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Choco Chip Cookies",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906001385295",
+   "db": "food",
+   "labels": [],
+   "name": "Kaju Khajoor Cookies",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Sunfest"
+   ],
+   "code": "8901725110123",
+   "db": "food",
+   "labels": [],
+   "name": "Moms magic  50",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle",
+    "Parle-G"
+   ],
+   "code": "8901719125263",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle-G Kismi Dal Chini Cinnamon Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Craze"
+   ],
+   "code": "8906158360145",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Craze Coffee Marie",
+   "owner": "",
+   "quantity": "125g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719128004",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle-G Oats & berries",
+   "owner": "",
+   "quantity": "93.75g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725010805",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Millets Ragi And Jowar Cookies",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Priyagold"
+   ],
+   "code": "8901652140897",
+   "db": "food",
+   "labels": [],
+   "name": "Marie lite biscuit",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009073286",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "UNIBIC Biscott Caramel Cinnamon Flavour",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "McVities"
+   ],
+   "code": "8906033744725",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "McVities Tasties Cashew & Almond Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130809",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Biskfarm"
+   ],
+   "code": "8901928014501",
+   "db": "food",
+   "labels": [
+    "iso-22000",
+    "iso-22000-2018"
+   ],
+   "name": "Rich Marie",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Delfi",
+    "Twister"
+   ],
+   "code": "8991001780775",
+   "db": "food",
+   "labels": [],
+   "name": "Wafer Roll",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Priyagold"
+   ],
+   "code": "8901652140231",
+   "db": "food",
+   "labels": [],
+   "name": "Priyagold Classic Creme Orange Flavoured Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063004191",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063032729",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Treat coconut wafers",
+   "owner": "",
+   "quantity": "55 g"
+  },
+  {
+   "brands": [
+    "McVities"
+   ],
+   "code": "8906033741366",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Digestive Biscuit",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "First Crop"
+   ],
+   "code": "8905507011424",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "First Crop Butter Cookies",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Sunder"
+   ],
+   "code": "8906152260182",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sundar coconut cookies 30 MRP",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfest"
+   ],
+   "code": "8909081001130",
+   "db": "food",
+   "labels": [],
+   "name": "Bounce",
+   "owner": "",
+   "quantity": "29"
+  },
+  {
+   "brands": [
+    "mc vities"
+   ],
+   "code": "8906033740215",
+   "db": "food",
+   "labels": [],
+   "name": "Mcvities TASTIES CASHEW ALMOND",
+   "owner": "",
+   "quantity": "52.6g"
+  },
+  {
+   "brands": [
+    "mcvities"
+   ],
+   "code": "8906033740208",
+   "db": "food",
+   "labels": [],
+   "name": "MVities TASTIES BUTTER COOKIeS",
+   "owner": "",
+   "quantity": "52.6g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719124419",
+   "db": "food",
+   "labels": [],
+   "name": "Parle magix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081004117",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Wowzers Lemon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bakemate"
+   ],
+   "code": "8906009800837",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bakemate Snap It",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "3047063093522",
+   "db": "food",
+   "labels": [],
+   "name": "Good Day",
+   "owner": "",
+   "quantity": "52.5g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081004827",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Choco Fills",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Global Choice"
+   ],
+   "code": "0692058029630",
+   "db": "food",
+   "labels": [
+    "no-eggs",
+    "Sans Oeuf"
+   ],
+   "name": "Jeera Cookies",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906188960131",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sugar free cashew cookies",
+   "owner": "",
+   "quantity": "67.5"
+  },
+  {
+   "brands": [
+    "Chitale Bandhu"
+   ],
+   "code": "0846203003611",
+   "db": "food",
+   "labels": [],
+   "name": "Chakli Sticks",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130403",
+   "db": "food",
+   "labels": [],
+   "name": "nutriticrunch digestive",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121647",
+   "db": "food",
+   "labels": [],
+   "name": "2020 butter cookies",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063035164",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081008238",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Mom's Magic Ghee Roasted Cashew & Almond Biscuits",
+   "owner": "",
+   "quantity": "54.4 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063004122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "GoodDay Choco Chip",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233030272",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "100-natural",
+    "green-dot-india"
+   ],
+   "name": "Perk",
+   "owner": "",
+   "quantity": "14.3 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719255144",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle-G",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Parle-G"
+   ],
+   "code": "8901719255151",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G Original Gluco Biscuits",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725132859",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy",
+   "owner": "",
+   "quantity": "20g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725134723",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bounce Choco Twist",
+   "owner": "",
+   "quantity": "82 g"
+  },
+  {
+   "brands": [
+    "Pillsbury"
+   ],
+   "code": "8904150502242",
+   "db": "food",
+   "labels": [],
+   "name": "Mini Cookie Cake",
+   "owner": "",
+   "quantity": "66 g"
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8906074821461",
+   "db": "food",
+   "labels": [],
+   "name": "Butterly Osmania Biscuits",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "karachi bakery"
+   ],
+   "code": "8908003115979",
+   "db": "food",
+   "labels": [],
+   "name": "karachi's cashew biscuits",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063139206",
+   "db": "food",
+   "labels": [],
+   "name": "Bourbon",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "3948063154025",
+   "db": "food",
+   "labels": [
+    "suitable-for-diabetics"
+   ],
+   "name": "Nutri choise essentials",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8901928014006",
+   "db": "food",
+   "labels": [],
+   "name": "Marie biscuits",
+   "owner": "",
+   "quantity": "300gram"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719702051",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Monaco Classic Biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sapphire"
+   ],
+   "code": "9556995120946",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Cookies",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725101381",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "13"
+  },
+  {
+   "brands": [
+    "PARLITE FOODS"
+   ],
+   "code": "8901719903724",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "O'Choco",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233027555",
+   "db": "food",
+   "labels": [],
+   "name": "Cadbury Choco Creme Oreo",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725136215",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy BIG Choco Fills",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906001385783",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Glucose",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262220552",
+   "db": "food",
+   "labels": [],
+   "name": "Chocolate Cookies",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063162242",
+   "db": "food",
+   "labels": [],
+   "name": "Britannia Marie Gold",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063139190",
+   "db": "food",
+   "labels": [],
+   "name": "Bourbon",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901233022536",
+   "db": "food",
+   "labels": [],
+   "name": "Bournvita biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "kabi bite"
+   ],
+   "code": "8906012906021",
+   "db": "food",
+   "labels": [],
+   "name": "protein diskettes",
+   "owner": "",
+   "quantity": "250"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063136441",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal"
+   ],
+   "name": "The Original Bourbon Creme Biscuit with Chocolate",
+   "owner": "",
+   "quantity": "390 g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725113520",
+   "db": "food",
+   "labels": [],
+   "name": "Glucose Biscuits",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719116063",
+   "db": "food",
+   "labels": [],
+   "name": "Monaco",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719115400",
+   "db": "food",
+   "labels": [],
+   "name": "Milano",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719117251",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rusk Real Premium Elaichi",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719101311",
+   "db": "food",
+   "labels": [],
+   "name": "Magix",
+   "owner": "",
+   "quantity": "40.86 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719117312",
+   "db": "food",
+   "labels": [],
+   "name": "Parle-G Original Gluco Biscuits",
+   "owner": "",
+   "quantity": "800 g"
+  },
+  {
+   "brands": [
+    "Britannia Industries Ltd"
+   ],
+   "code": "8901063162297",
+   "db": "food",
+   "labels": [],
+   "name": "marie gold",
+   "owner": "",
+   "quantity": "39g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725114848",
+   "db": "food",
+   "labels": [
+    "world-beer-awards",
+    "world-beer-awards-2019"
+   ],
+   "name": "Marie light",
+   "owner": "",
+   "quantity": "40.7g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "9908463001088",
+   "db": "food",
+   "labels": [],
+   "name": "Nutri Choice",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009077277",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter Cookies Sugar Free75g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009077802",
+   "db": "food",
+   "labels": [],
+   "name": "Shortbread",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725116071",
+   "db": "food",
+   "labels": [],
+   "name": "All Rounder",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063017481",
+   "db": "food",
+   "labels": [],
+   "name": "50-50 Maska Chaska",
+   "owner": "",
+   "quantity": "45.5g"
+  },
+  {
+   "brands": [
+    "Lotte"
+   ],
+   "code": "8901123005380",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Lotte Choco Pie",
+   "owner": "",
+   "quantity": "56g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725133979",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Dark Fantasy Bourbon, Classic Biscuit",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "cookie man"
+   ],
+   "code": "8908008556692",
+   "db": "food",
+   "labels": [
+    "Australian foods india"
+   ],
+   "name": "Cookie man hand pund chocolate cookies",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719124044",
+   "db": "food",
+   "labels": [],
+   "name": "Happy Happy Choco-Chip Cookies",
+   "owner": "",
+   "quantity": "60 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092495",
+   "db": "food",
+   "labels": [],
+   "name": "good day butter cookiew",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8906074826640",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Vegan Pistachio Millet Biscuit",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "unbic"
+   ],
+   "code": "8906009071909",
+   "db": "food",
+   "labels": [],
+   "name": "choco cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anmol"
+   ],
+   "code": "8902268010857",
+   "db": "food",
+   "labels": [],
+   "name": "Yummy",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029217",
+   "db": "food",
+   "labels": [],
+   "name": "Jim Jam",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032018506",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Doodh Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063155329",
+   "db": "food",
+   "labels": [],
+   "name": "Tiger Crunch biscuit 400g",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Tamyam"
+   ],
+   "code": "8904406403095",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tamyam creme Chocolat wafters",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8901928753004",
+   "db": "food",
+   "labels": [],
+   "name": "Rich Marie",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "UNIBIC"
+   ],
+   "code": "8906009078021",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "UNIBIC Cashew Cookies",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123900",
+   "db": "food",
+   "labels": [],
+   "name": "Parle g gold",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "immunity"
+   ],
+   "code": "8939111642958",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "choco ragi millet cookies",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622201756789",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo Strawberry Biscuit",
+   "owner": "",
+   "quantity": "43.75"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009078670",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-trans-fat",
+    "green-dot-india",
+    "no-cholesterol"
+   ],
+   "name": "Unibic Frunit and Nut cookies",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "Sunfeast Farmlite"
+   ],
+   "code": "8901725002206",
+   "db": "food",
+   "labels": [],
+   "name": "5-Grain Digestive High Fibre",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725007652",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mom's Magic",
+   "owner": "",
+   "quantity": "73"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063016880",
+   "db": "food",
+   "labels": [],
+   "name": "50 50",
+   "owner": "",
+   "quantity": "76"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012608",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": "33.5g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063164321",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tiger Kreemz Orange",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012615",
+   "db": "food",
+   "labels": [],
+   "name": "Milk bikies biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719126109",
+   "db": "food",
+   "labels": [],
+   "name": "parle 20 20 choco",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "The Bakers Dozen"
+   ],
+   "code": "8906076132107",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cookies",
+   "owner": "",
+   "quantity": "28g"
+  },
+  {
+   "brands": [
+    "The Baker's Dozen"
+   ],
+   "code": "8906076132381",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dark Chocolate Cookies",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202015366",
+   "db": "food",
+   "labels": [],
+   "name": "Choco Crème Flavoured Oreo 288.75g",
+   "owner": "",
+   "quantity": "288.75g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063016859",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "50 50 Sweet & Salty",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142367",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia NutriChoice oats chocolate & almond",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365384",
+   "db": "food",
+   "labels": [
+    "non-vegetarian",
+    "brown-triangle-india"
+   ],
+   "name": "Britannia Cake Gobbles 35g",
+   "owner": "",
+   "quantity": "35g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719112485",
+   "db": "food",
+   "labels": [],
+   "name": "Parle Hide & seek black bourbon 100g(24)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092501",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BRITANN Good day 600 g",
+   "owner": "",
+   "quantity": "600 g"
+  },
+  {
+   "brands": [
+    "Sangam"
+   ],
+   "code": "8906075800915",
+   "db": "food",
+   "labels": [],
+   "name": "Fruit biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029286",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jimjam 460g",
+   "owner": "",
+   "quantity": "460 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201757359",
+   "db": "food",
+   "labels": [],
+   "name": "Bourn Vita biscuits",
+   "owner": "",
+   "quantity": "120g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719125812",
+   "db": "food",
+   "labels": [],
+   "name": "hide & seek Milano choco filled cocoa rich biscuits",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Amul"
+   ],
+   "code": "8901262221382",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Butter Nankhatai",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8906017862520",
+   "db": "food",
+   "labels": [],
+   "name": "Burst",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Snackible"
+   ],
+   "code": "8906151233064",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "vegan",
+    "no-additives"
+   ],
+   "name": "Ginger Snap Cookies",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "McVitie's"
+   ],
+   "code": "8906033742455",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Digestive",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063029309",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jimjam Pops",
+   "owner": "",
+   "quantity": "70 g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009075068",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Atta Marie Thinz",
+   "owner": "",
+   "quantity": "495 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012516",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009074788",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oats Marie Thinz",
+   "owner": "",
+   "quantity": "58 g"
+  },
+  {
+   "brands": [
+    "Parle",
+    "Parle Platina"
+   ],
+   "code": "8901719123085",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Bourbon",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Orion"
+   ],
+   "code": "8906130900130",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco-Pie",
+   "owner": "",
+   "quantity": "56g"
+  },
+  {
+   "brands": [
+    "Manna"
+   ],
+   "code": "8906008354508",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chocolate Cream Wafers",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "4906409077291",
+   "db": "food",
+   "labels": [],
+   "name": "Unibic Sugar Free Buscits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast Farmlite"
+   ],
+   "code": "8901725013882",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Millets Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Harvest Gold"
+   ],
+   "code": "8906020461307",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Crem Bites",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142442",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nutri Choice Seeds",
+   "owner": "",
+   "quantity": "75 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063365216",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "biscafe",
+   "owner": "",
+   "quantity": "29.5g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725000295",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfast glucose 1 kg",
+   "owner": "",
+   "quantity": "1kg(1pkt)"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009071732",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Unibic Choco nut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130045",
+   "db": "food",
+   "labels": [],
+   "name": "Parle happy happy 396",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719130151",
+   "db": "food",
+   "labels": [],
+   "name": "Parle hide &seek milano 125g",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dark Fantasy",
+    "Sunfeast"
+   ],
+   "code": "0961475015275",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Fills",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725013042",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Marie Light",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "LaVida"
+   ],
+   "code": "8904344620462",
+   "db": "food",
+   "labels": [],
+   "name": "Cinnamon & Brown Sugar Biscuits",
+   "owner": "",
+   "quantity": "126 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063012622",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Milk Bikis",
+   "owner": "",
+   "quantity": "67 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622202013744",
+   "db": "food",
+   "labels": [],
+   "name": "Bournvita biscuit",
+   "owner": "",
+   "quantity": "120"
+  },
+  {
+   "brands": [
+    "Pickwick"
+   ],
+   "code": "8902041020431",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Creamy Wafer Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mc Vitie's"
+   ],
+   "code": "8906033743155",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "calcium-source",
+    "contains-gluten",
+    "contains-milk",
+    "contains-soy",
+    "green-dot-india",
+    "Contains Sulphite",
+    "Contains nuts"
+   ],
+   "name": "Orange Creams",
+   "owner": "",
+   "quantity": "61.2g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719121661",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "2020 blue",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Farmlite",
+    "Sunfeast"
+   ],
+   "code": "8901725015565",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Digestive",
+   "owner": "",
+   "quantity": "800g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719101007",
+   "db": "food",
+   "labels": [
+    "parle"
+   ],
+   "name": "Parle-g",
+   "owner": "",
+   "quantity": "188g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009073965",
+   "db": "food",
+   "labels": [],
+   "name": "Danish Coconut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "chitale"
+   ],
+   "code": "0846203002881",
+   "db": "food",
+   "labels": [
+    "source-of-fibre",
+    "high-fibres"
+   ],
+   "name": "seed and choco chip cookies",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "2296637125669",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo",
+   "owner": "",
+   "quantity": "43.75 g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201385125",
+   "db": "food",
+   "labels": [],
+   "name": "cadbury",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8901928312904",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coco Malai",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8901928350456",
+   "db": "food",
+   "labels": [],
+   "name": "Googly biscuit",
+   "owner": "",
+   "quantity": "10 biscuits & 35 gram"
+  },
+  {
+   "brands": [
+    "Raja"
+   ],
+   "code": "8906002521494",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeera Krunch Biscuits",
+   "owner": "",
+   "quantity": "102 g"
+  },
+  {
+   "brands": [
+    "Cave Man"
+   ],
+   "code": "8906023491455",
+   "db": "food",
+   "labels": [
+    "no-gluten"
+   ],
+   "name": "Kodo Coco Fun",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8906065030131",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Karachi Biscuits Fruit Almond",
+   "owner": "",
+   "quantity": "400"
+  },
+  {
+   "brands": [
+    "Big Mishra"
+   ],
+   "code": "8906015724486",
+   "db": "food",
+   "labels": [],
+   "name": "Butter cookies",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "nabati"
+   ],
+   "code": "8906159750211",
+   "db": "food",
+   "labels": [],
+   "name": "manati wafer",
+   "owner": "",
+   "quantity": "62 g"
+  },
+  {
+   "brands": [
+    "Pran"
+   ],
+   "code": "0840205724765",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pran Potata Cream & Onion Flavoured Potato Biscuit",
+   "owner": "",
+   "quantity": "75Gm"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009072906",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "UNIBIC Cashew Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ITC",
+    "Sunfeast"
+   ],
+   "code": "8901725004996",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunfeast Thin Arrowroot",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725015442",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast all, rounder sweet",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Country Delight"
+   ],
+   "code": "8906117364160",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Country Delight Butter Atta Biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Threptin"
+   ],
+   "code": "0001241000224",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Threptin",
+   "owner": "",
+   "quantity": "275 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127120",
+   "db": "food",
+   "labels": [],
+   "name": "Parle hide&seek",
+   "owner": "",
+   "quantity": "308"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719120985",
+   "db": "food",
+   "labels": [],
+   "name": "Parle krack jack700g",
+   "owner": "",
+   "quantity": "700g"
+  },
+  {
+   "brands": [
+    "nabati"
+   ],
+   "code": "8908008674846",
+   "db": "food",
+   "labels": [],
+   "name": "nabati wafer",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "kikibix"
+   ],
+   "code": "7419871158155",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "260gm"
+  },
+  {
+   "brands": [
+    "bikaneri namkeen wala"
+   ],
+   "code": "0980003400017",
+   "db": "food",
+   "labels": [],
+   "name": "Biscuit",
+   "owner": "",
+   "quantity": "400g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725015909",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy",
+   "owner": "",
+   "quantity": "75"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906078260181",
+   "db": "food",
+   "labels": [],
+   "name": "Marie Classic",
+   "owner": "",
+   "quantity": "10 g"
+  },
+  {
+   "brands": [
+    "Americana"
+   ],
+   "code": "8904022910205",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Americana Coconut Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Amore"
+   ],
+   "code": "8904287005401",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amore",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Munchee"
+   ],
+   "code": "0981156663809",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lemon Flavour Puff Biscuits",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719127113",
+   "db": "food",
+   "labels": [],
+   "name": "Hide & seek Milano chocolate chip",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8906133312329",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "green-dot-india"
+   ],
+   "name": "Karachi Bakery Multi Nutrition Cookies",
+   "owner": "",
+   "quantity": "250gm"
+  },
+  {
+   "brands": [
+    "UNIBIC"
+   ],
+   "code": "8906009079844",
+   "db": "food",
+   "labels": [],
+   "name": "UNIBIC Cashew Badam Cookies",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081000263",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfast darkfasy",
+   "owner": "",
+   "quantity": "3 x 83 g"
+  },
+  {
+   "brands": [
+    "Anand"
+   ],
+   "code": "8906069721769",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Anand badamika",
+   "owner": "",
+   "quantity": "225g"
+  },
+  {
+   "brands": [
+    "Chauhan Foods"
+   ],
+   "code": "8906171950019",
+   "db": "food",
+   "labels": [],
+   "name": "Soya Chips",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058612016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gaia Cookies Ragi",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8909081001208",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Bounce DAY & NIGHT",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422705050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Patanjali 7Grain Biscuit Digestive",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063032958",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "BRITANNIA Treat Creme Wafers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Karachi Bakery"
+   ],
+   "code": "8906074820525",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Karachi Bakery Rose Shortbread Biscuit",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "8901058010510",
+   "db": "food",
+   "labels": [],
+   "name": "Munch brownie max",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "3948725014988",
+   "db": "food",
+   "labels": [],
+   "name": "Dark Fantasy Yumfills Pie",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "The Baker's Dozen"
+   ],
+   "code": "8906076132466",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "bebe burp"
+   ],
+   "code": "8939997430236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-artificial-flavors",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "bebe burp Ragi Cookies",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "BRB"
+   ],
+   "code": "8906117091240",
+   "db": "food",
+   "labels": [],
+   "name": "Peanut Butter Shortcuts",
+   "owner": "",
+   "quantity": "25gm"
+  },
+  {
+   "brands": [
+    "Sobisco"
+   ],
+   "code": "8902351999854",
+   "db": "food",
+   "labels": [],
+   "name": "Dhoom Delicious Butter Biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "C-Top"
+   ],
+   "code": "8906107930610",
+   "db": "food",
+   "labels": [],
+   "name": "JCB Jelly Candy Biscuit",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "britania"
+   ],
+   "code": "3948063004139",
+   "db": "food",
+   "labels": [],
+   "name": "GOOD DAY (chocochip cookies)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Anmol"
+   ],
+   "code": "8902268002753",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yummy Orange Flavoured Sandwich",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Anmol"
+   ],
+   "code": "8902268003972",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yummy Elaichi Flavoured Sandwich",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009071602",
+   "db": "food",
+   "labels": [],
+   "name": "unibic choco nut",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009077314",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "150 g"
+  },
+  {
+   "brands": [
+    "BTW"
+   ],
+   "code": "8908002026467",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeera Special",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Cocoaland"
+   ],
+   "code": "9556296321554",
+   "db": "food",
+   "labels": [],
+   "name": "Chocopie",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063142336",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "nutri choice",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Milk Ma"
+   ],
+   "code": "8906032341086",
+   "db": "food",
+   "labels": [],
+   "name": "Cashew biscuits",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Milk Ma"
+   ],
+   "code": "8906032341093",
+   "db": "food",
+   "labels": [],
+   "name": "Milk-Ma Butter Cookies",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Oreo"
+   ],
+   "code": "7622201464486",
+   "db": "food",
+   "labels": [],
+   "name": "Oreo",
+   "owner": "",
+   "quantity": "7"
+  },
+  {
+   "brands": [
+    "Unibic"
+   ],
+   "code": "8906009070759",
+   "db": "food",
+   "labels": [],
+   "name": "Milk Cookies",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063032323",
+   "db": "food",
+   "labels": [],
+   "name": "Treat Cream Wafers",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britania"
+   ],
+   "code": "8901063162365",
+   "db": "food",
+   "labels": [],
+   "name": "Marie Gold",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "DiamondR"
+   ],
+   "code": "8906137490146",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coconut Dreamz",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719117213",
+   "db": "food",
+   "labels": [],
+   "name": "Parle HIDE&SEEK",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Sunfeast"
+   ],
+   "code": "8901725000592",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfest Marie Light",
+   "owner": "",
+   "quantity": "1"
+  },
+  {
+   "brands": [
+    "Vaidya's"
+   ],
+   "code": "8906084560022",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "Ragi with oats biscuits",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719126970",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Parle 20 20cashew biscuits",
+   "owner": "",
+   "quantity": "604g"
+  },
+  {
+   "brands": [
+    "Cadbury"
+   ],
+   "code": "7622201801878",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Oreo Original",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063090347",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "dukes"
+   ],
+   "code": "8901972062930",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "creme 4 fun",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "bonn"
+   ],
+   "code": "8904022913398",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Bourbonn",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "4901265161429",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pure Magic Chocolush",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Cremica"
+   ],
+   "code": "8906078263588",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Digestive High Bran Biscuits",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019787",
+   "db": "food",
+   "labels": [],
+   "name": "Marie biscut",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719126123",
+   "db": "food",
+   "labels": [],
+   "name": "PARLE magic ORANGE",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719123092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hide&Seek Black Bourbon",
+   "owner": "",
+   "quantity": "300 g"
+  },
+  {
+   "brands": [
+    "Nova Nova"
+   ],
+   "code": "8908019726220",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nova nova Waffle Cookies",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "SUNFEAST"
+   ],
+   "code": "8901725017545",
+   "db": "food",
+   "labels": [],
+   "name": "Nice",
+   "owner": "",
+   "quantity": "64g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719115929",
+   "db": "food",
+   "labels": [],
+   "name": "Black bourbon",
+   "owner": "",
+   "quantity": "40gram"
+  },
+  {
+   "brands": [
+    "Sunder"
+   ],
+   "code": "8904270007559",
+   "db": "food",
+   "labels": [],
+   "name": "Biscuits",
+   "owner": "",
+   "quantity": "42g"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063092792",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Britannia Good Day Butter Jeera Biscuits",
+   "owner": "",
+   "quantity": "90g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360698120",
+   "db": "food",
+   "labels": [],
+   "name": "Pista Badam Cookies",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360698137",
+   "db": "food",
+   "labels": [],
+   "name": "Chocochip Cookies",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "SUPERYOU"
+   ],
+   "code": "8908024977167",
+   "db": "food",
+   "labels": [
+    "no-added-sugar"
+   ],
+   "name": "SUPERYOU PROTEIN WAFER COFFEE",
+   "owner": "",
+   "quantity": "10 nos"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058023329",
+   "db": "food",
+   "labels": [],
+   "name": "KitKat Delights Hazelnut",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bisk Farm"
+   ],
+   "code": "8901928043006",
+   "db": "food",
+   "labels": [],
+   "name": "Champ Milkuit tasty Milk Biscuit",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360693408",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Cookies",
+   "owner": "",
+   "quantity": "340g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360699752",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Cookies",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360698106",
+   "db": "food",
+   "labels": [],
+   "name": "Cashew Cookies",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360698113",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Cookies",
+   "owner": "",
+   "quantity": "150g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360698151",
+   "db": "food",
+   "labels": [],
+   "name": "Sugar Free Oatmeal Cookies",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360698168",
+   "db": "food",
+   "labels": [],
+   "name": "Sugar Free Cashew Cookies",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Daily bite"
+   ],
+   "code": "6290360698144",
+   "db": "food",
+   "labels": [],
+   "name": "Sugar Free Cashew Cookies",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Parle"
+   ],
+   "code": "8901719125461",
+   "db": "food",
+   "labels": [],
+   "name": "parle 20-20 gold butter cookies 67.5 gm",
+   "owner": "",
+   "quantity": "67.5 gm"
+  }
+ ]
+}
