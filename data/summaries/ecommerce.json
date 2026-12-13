@@ -1,71 +1,126 @@
 {
- "at": "2026-12-05T04:25:18+00:00",
- "dropped": 1,
+ "at": "2026-12-13T21:07:09+00:00",
+ "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "44 research papers on Indian consumers of E-commerce and retail are in the database; 36 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'E-commerce': 282,607 in the last 12 months, -35% vs the 12 months before; the median product changed -27%, so E-commerce and retail did 8 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1481 research papers on Indian consumers of E-commerce and retail are in the database; 848 were published since 2024. Research output on the topic changed +83% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (17 papers); social media and influencers (14 papers); convenience and availability (13 papers); quality and performance (9 papers)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTklhYUd4bE1Dc2d1d3RCV1N5UlJwVWtDUEVYM0dyWldpM3g2Vk5BM1lYTmd2UVBaTmJsWF9hVU1hLVZXTWROSDYxc0p3RXNlV1lGNFBYRzBrNXVNemRMaGNxcWJEN2JlanFPM0pSZHZXZFNhZ2lOTXlWTkRkYkFzVnpUMVQyWVd3VGJVV3IxR3B0ZHlMa0ItWHBVTlFxZkhYUUlYWlVEeVlSbVNVV2VCUk1Wc3pOOUHSAbwBQVVfeXFMT3dVQ1g4OVRleHJVTkF0WjBoNVNwOXNqZW40RkVvZ2w2Q01ta2R3VGdjTDJkNlVGZ1pIWnd5NjVZZ3cxcHdpTF9NNU9TY2I5RmhuNXVaOXJtUWRfN1QySE1CVTYtZlNfaUxGRlA5TmhXRktfZERkSWRNVU1ISUoySklZVUk0aVdSYl9TR19hR01SQzRwSkg0bTRsSXZRMnFKR2RVTzlxcGRvOVNINjQtX2FSWTZPUmg3Tk1PZVU?oc=5",
    "n": 3,
-   "text": "Funding headline, Nov 2026: \"India's B2C ecommerce funding declines by one-third to $1.6 bn in 2026 YTD\" (Business Standard)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (419 papers); convenience and availability (316 papers); quality and performance (306 papers); price and affordability (271 papers)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjlTZmFuZUhKQ0hjd0JodDNVQ1c2OFJsal8ydXloQm5YcnVNVVREQzR2cjdNZjlMRkRXRzJnb0h0VncwX2QxLVhPZERDOHdPYkRCN3JsSEQxVEFLaTdpcVdaRHNlVThLR0pQTHFiSDNnTHRsSG5oSk5KTEw3c0JpTlJxMmV1OHZGMDJCNnJGMA?oc=5",
+   "link": "#players",
    "n": 4,
-   "text": "IPO headline, May 2026: \"Meesho IPO Gets SEBI Nod: Inside India’s $7–8 Billion E-Commerce Listing\" (Kotak Neo)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc2tYQ0c4bGpBNmtRaWpuSl9aSHg1NnJyb3drejNuU2NLUnZpbm5SZkJrUXpTTnBhM0J0VzR2eS1VbE15UmdvZFZZb0tNR2VRcHR6UHNWakhhU2U3ODZXZWt5cTl5d20tQUlIRG9vQ1BkNUxPOUxoM1NuTXJjTnZJanZiY0ZCOVZfcTB3Q0xJdXJDVGZSQnVDM1o0OUt6SWJUWkZSTUJZT2c3NV9pek9nb3hndkRWakxGdU5JVHBiOVpBUkNndlJGUTVyaWEwN3VCaHdB?oc=5",
-   "n": 5,
-   "text": "Launch headline, Oct 2026: \"WPP Media launches ‘From Concept to Scale’ playbook for India’s e-commerce landscape\" (IMPACT Magazine)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1VrSzBTZXkwTS1xT2xVSUE3dDdKWG94RUdVb3hwRzM0T0czMTBIYnJydzJ2SC1FUWFpQk5oTHB1YkwtQmRmSHFxV19tSFc0eTFFVnRqbUNUVGM2R1M4X3d2RVo4dmw0N1R2ZXZsbmxBcDJUUTkwaXhUcFY4WEVDWmVXbUdNZ1NaNU40ZTZGN1EtenI4RHUyT1JFWEI?oc=5",
-   "n": 6,
-   "text": "Regulation headline, Oct 2026: \"India’s E-Commerce Rules 2026: Pricing, Dark Patterns, and Data Protection Obligations\" (India Briefing)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeHJUVjNyX0xpMWZLd1VnNkg5UFNXMUxPN1ltY1k1TEJxaEtORnZUcWNSaG1qaHRKb1FCM2twcl93RTRxTmlPeXdvZUtiNTJneXZnbTRURGpuT0d3VUs5bWhwTTc5VEhTM0RnVGUxWGExR1FlN1c1dWVnNnA4WjhlT3NfbVZPNDlqT29lc1MyR0kyT2RRZlpsakVXSFFROFBuUk9vRlpiZHRkQmVxRmhLY3E4bXBDcTY0RHZuUDljblhUUmM0MXc3bXVYbmtPeTdCTnBzdnViRXVfQdIB3wFBVV95cUxQMEJsdENoMzJHSkt5QldsRnkxSllUWXp0bW5oUnAtcDBLaEZYeHdrWWhQcGZJSzdTLXVNLUsycHBrcG11VG1xMjJEUnZzUzd6NWJCM0dLMk9lZTVKWTQ1dWx3eU5ORGJ1S05fbE5GYXFxV0paSXFhdjNIUmhxeUt6YXpTN0NmUWlzd2VEdEx4V0JWUTUzTE5LblFleEpyRUxwTzViNTVvT2U4S1FCSHFIaVBBdWMwMXo1REYtWlhtRXIwVjNvR2I0V2pQYmgzTTI2UGFYMWc1cUlwbC1fbkxZ?oc=5",
-   "n": 7,
-   "text": "Regulation headline, Oct 2026: \"GST Council may ease compliance for e-commerce sellers, protect input tax credit for buyers\" (Telegraph India)."
+   "text": "Companies named most often in business headlines in the last 12 months: Flipkart (49), Amazon (49), Zepto (19), Meesho (17), Walmart (12), Kirana Club (11)."
   },
   {
    "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: LuLu Hypermarket (Jan 2026), Truva (Jan 2026), NOVA (Jan 2026), Amazon Pay (Jan 2026), Adintors app (Dec 2025), Adintors (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0ZPMy1aRVh2bkpmOHZfd1E2ZFIybXNqdDlHY0Z3Rk41cEhKd290angxaGltRUJlU3Zwb0x4RVQzTUtaS2VwT1RhOHo1WUlpQmxidUN1TTc0dDZ1TXhLN3ZabE5VbWE0LTRSSmxPUUVxNUNEWmVFUWZnbE9oeHJ1d2l6VHhuVFVTc0FoNjIzNGswc25hd1VOSjVRZnZoSnZ2LUdCeWk5MHZva3hVQzZpSUtrSFJsMVM4ajdsVTRLeWpHQ2hRNC05RENyRWN5cXZDeWlOeW54b9IB3AFBVV95cUxPMmpBeDlmRERtNWxsUmt2aVByWkhQcXFxXy1qcG05OTk1MGhTMGd6UlJnenRvRGpMd2FRSVJMb2tyVF9xbE1JTUtJNGxxRVVHOVVoQzFud2MzUmkzTmtERzRmR1pIQlJ4NHBwMUZCNm03VDY3RVJpTnROWERGVTFkYlFCYzhZUU1WN1AwbmkxUDdGaXJqdF9jVEx3aUEyYU1sdklneGRLWS1uYlNEbWdjbzIxRlhPZGcwejBwZkNMOG9yWFl5Q0tJbjFGM3lpa0dkOFp2X2duZnloQ2st?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Flipkart seeks RBI nod to transfer NBFC licence to PhonePe ahead of IPO\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFNUUkQ1T1hqczZHTDdjNW9TMFJ5TElySk5xR3FqWmZJZ0JHZmZTNU96d3lnTlEyQWdjRXpyNUlfSXhaR2pGMWNoZEZQQnpRY21DWlB4ek9ueUZlV0x6TmwxMTZ2UzdaYUpWVllyRkpzeU5tOEVBeXZZT2RLTlJfdGlwOEtOcUN2OUJBM1lvLUcxY3l1b21DNA?oc=5",
+   "n": 7,
+   "text": "IPO headline, Dec 2026: \"Flipkart Names BlackRock Boss Rohit Bhagat After IPO Delay\" (Business Chief)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzdtQ3lyRE1Pck5LM3NrWUV0QWJrRWRITHd0ZlpxSzJiTjJkZzZ4SjZpa1NnYTRiYkJESktWXzNNajItSEdERDgtbTJXaWlQcGFEOXc3RGdnYnl6WFBIQjJ3S3BFR3F5WjVSUVJ2bUs1bDNoZURrd1d4ZUFnYzd3N1pXOGtQcTVjS0JxWHpLcUNCclFHSFN0LXZodGl3RDdyVFowZThXbnJFR3JIMmtZRkF3?oc=5",
    "n": 8,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for E-commerce and retail."
+   "text": "M&A headline, Dec 2026: \"Walmart Offers to Buy Flipkart Employees’ Stock as IPO Delayed\" (Bloomberg)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcm5NbTZqQkF2dVVmdmVpMVVGczJlSTA3SHFwTnhSbEtIdDJXb2luMVpjQmtTUlh5UG8wbDhxcEkwcjRETW5jWGVQTHVOcjRyRDRVNEZfZUhndV9JcmdkazlaakY0TGJwVXBqQWJLRzZvRWpTN0ljRC1DQmpOaGZRZjhnWVFpZUZzSXg3dTMwRGE4ekZ5cVk4aU9pazZ3b25YNGlOcWpIb1h0dUVZNWxF?oc=5",
+   "n": 9,
+   "text": "IPO headline, Dec 2026: \"Flipkart taps ex-BlackRock exec Bhagat as CEO as $1.46T-revenue firm eyes IPO\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LdExTbFUtNEVvMDR2eVFvZ0NRQkxacnJNRVlHT25qcnZBZHplVmNRb0pSRDQ1TGNKb1JId0kzZmROcXp1Z01wUE1NRmNGZHhzRWtZd1ZjTERoNDVQTmJKdnhsTzhrRkM2VUHSAW9BVV95cUxOcW5KNnhDeTJ1V3lqbDRRWmVGZ1liMmdhYm52TXpPa2RHNkthVE1neTVoU3VaTWJOLWthM0VIcG1IcGt0eWQ5Q2tUeXpabjhZaXJOT0dYRDVEY3o3ay1YWlR2cUlNU3hXM3ZTVWRoMjQ?oc=5",
+   "n": 10,
+   "text": "IPO headline, Dec 2026: \"Why is Flipkart’s IPO taking so long? Walmart may hold the key\" (ThePrint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmMzeEV0Z0xTOEhyZjJabU1VUGZOQkQxWVRSSXJpZ0ZuMVBBMW5HY2FIMzljbGxINWo3TUR5U0hheEdoa1FNWVJNRWxXb0VDQU00bjduTlhUYmFIQlBGRHpvTmZpS01CZHAzczlqODduUEtmRW5yeGNMb2NkT2Mwak1PRXpJX0JCWHBqSW5GMnZ4SXA1N2pKcHJnYjBjUW1TLXN5QUVCREJHQjRBX1dmTWJFWEQtb2JsLThMbGNPOU1VbWxtRFpydQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"CAIT Urges Centre To Introduce National Retail Trade Policy, Cites E-Commerce Concerns\" (BW Businessworld)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWUdhaXpnTGY2bXQ2WV84MWhfUUlZd0tSeDR6RjN4ZUYxWHRzVmdfRFZlUGYzeEo1VFRucXpOcXQxWm9IcVNaSmRVOXBOdm1qaklZOTItTHF3Z2l4VGlPSWFzcUQzSmpxLS1XaDN0XzU0VmtLck40NERaSmJsNnptbDNvS21CR2s2VFVhTDVtVEx1dURDUjlHbWlDNF9UWS1UcWhIWDN2blozOF9WMnJTUVVzMTVyN043bEF2MTRfcVFiZ1BtU2lSRHA3WWM4NUdXQUprV2hVQjZzN0pNQU9HbnEtWkpwSUxyT1BIQ1FxR19hNnJuS0tCWlZJLXpnWEU0MkJZVE1xYVHSAY4CQVVfeXFMUFhwVFZGRURPTUNnQ0xBS19SbHZBd01OaWw2NE50S2ExRG1hckVkcXZZTW1Rd0RIUkNTRWpDUndHenNxUkNZQlBpOTdPX3hpb0VHOF9VWDVObkNFZ2xlT3g1RW9CcDFjS3M4QVBENGdiUDRHWkRLNV9xMXM4UVZoSW1Qek5LLURzN0FRdG1ndjljcmdqbHhkS1cwTDMwRV9hVDluWl9RVEhmbFcxRi10Ry1LdTFEdlVNRFR0U1FwV29sR19ocHVKM29SdExFU3puazJmQ1pJZDdEM0JhM0d5cXFfXzd6UjRoc0UyYVlRY3YyMVlNaEtabW9BZXl5WnpibTNMTTFlZmI1OUFNdUZB?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Amazon breaks its own record, signs largest rocket launch contract with Jeff Bezos' company for...\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR05NMlA3VHF6aW9EVG01RzNNRGtFZGx3bHRSRkc3NHgxelBCX3VERkF3ZHc2WkU5RWRiLWV3WC02Zml5b2c0UDZGRnpzbjNZY3ZwWEhuemoxUjd3OHpDcGY1bGMyUWhDVEU4aUd5aWc3dlNuZzBGVjNzaWZQOTBCTURhR0ZQUHZDWTNFbmNEcDF4RFZHWUU5RTdoLWktc0lrQU13NER2cDllZk5NODk0Qmw2QkJiRE0?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Jeff Bezos' Latest Space Bet is 120 Blue Origin Rockets Launching Amazon Satellites\" (Analytics India Magazine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEwtRVVxNGoxM0QyVk9nN3RLSVhzNW5EcllqSEhKc3ZoXzRwNTJ0RVdTenZROFZXQ0Q1TlFIS3BpOTZka2hJWkJNNkxmQko4eXVwT0U3Mll4XzlIcXJrVjhMT3hjNDU5NzJpWXFQZEZJNGlDX0s5UDVXemlVblFYX0ljX0JmVEhXZG0zOXo2dnlLX0J2SFBXb05XVDZoSlZZT2xPWUZEQ29kQzZ3VXJCclg4b9IBswFBVV95cUxQaEwtRVVxNGoxM0QyVk9nN3RLSVhzNW5EcllqSEhKc3ZoXzRwNTJ0RVdTenZROFZXQ0Q1TlFIS3BpOTZka2hJWkJNNkxmQko4eXVwT0U3Mll4XzlIcXJrVjhMT3hjNDU5NzJpWXFQZEZJNGlDX0s5UDVXemlVblFYX0ljX0JmVEhXZG0zOXo2dnlLX0J2SFBXb05XVDZoSlZZT2xPWUZEQ29kQzZ3VXJCclg4bw?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"Naar Launches Video-Led Social Commerce Platform with Global Ambitions\" (TheWire.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakk5V3FYU0dBV0VNNk11R05OamEzb293NmplZnNMZW1MaDFEQ2xqX1VtZmQyM3YtUjJFbHVYZk5WX0RFcjM1MmdVc3dwZUtaaWw2MjB2V0diVklCSHNVSlQ3cFRMV0xVZ2Nqc0xSMTFJN2JmQldXLURreWltZzI5UjZsaUxfZXh4bDBnSkZTdldqX2g2aWNwQ1JtTkFaOXM?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"India's 2026 E-commerce Rules: The Limits of Search Ranking Transparency\" (The Policy Edge)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTXF5TzBsME1GcnVuSDNXOHlCcDRBV3VYZmJNNGUwOFBMMmRlVVVaRmJFRXpaVjNUNHg3YmthbjdpNWJ5R1VfdGpZaGhoRXc1UllPaVhNRWlIZjNfUGM5Ui1TSmlhbHVXTXlKV1V3MVRuc2RUVGZ5MHhVcy1GcE5oeXdUa2otS01JbVktSTNFTUZHUHI5NU1keVJGMjgxUDFoYV91S3VrZW1ibDBMSG1ZUjlPWUN3VmtzcTFLSE1NMlA1Wl8za2c?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"Walmart-backed Flipkart seeks RBI nod to transfer lending unit to PhonePe, sources say\" (Reuters)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 89 funding, M&A or IPO headlines and 42 new brands named for E-commerce and retail."
   }
  ],
- "facts_hash": "752d586df2b8",
+ "facts_hash": "187cbd5b4035",
  "id": "ecommerce",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    3,
+    2
+   ],
+   "text": "Research output on Indian consumers of E-commerce and retail changed +83% in the last 3 years vs the 3 before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are brand image, trust and loyalty (419 papers), convenience and availability (316 papers), quality and performance (306 papers), and price and affordability (271 papers)."
+  },
+  {
+   "facts": [
     4
    ],
-   "text": "Funding for B2C ecommerce declined by one-third to $1.6 bn in 2026 YTD while Meesho received an SEBI nod for a listing valued at $7–8 Billion."
+   "text": "Companies named most often in business headlines in the last 12 months are Flipkart (49), Amazon (49), Zepto (19), Meesho (17), Walmart (12), and Kirana Club (11)."
   },
   {
    "facts": [
-    8
+    5
    ],
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for E-commerce and retail."
+   "text": "Brands the news calls new in the last 12 months include LuLu Hypermarket (Jan 2026), Truva (Jan 2026), NOVA (Jan 2026), Amazon Pay (Jan 2026), Adintors app (Dec 2025), and Adintors (Dec 2025)."
   },
   {
    "facts": [
-    6,
-    7
+    17
    ],
-   "text": "Recent regulatory updates include India's E-Commerce Rules 2026 covering pricing and data protection, alongside potential GST Council moves to ease compliance."
+   "text": "In the last 12 months the database holds 89 funding, M&A or IPO headlines and 42 new brands named for E-commerce and retail."
   }
  ]
 }

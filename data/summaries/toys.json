@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T15:30:38+00:00",
- "dropped": 0,
+ "at": "2026-12-13T21:40:50+00:00",
+ "dropped": 2,
  "facts": [
   {
    "link": "#trends",
@@ -10,46 +10,99 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "9 research papers on Indian consumers of Toys and games are in the database; 2 were published since 2024."
+   "text": "19 research papers on Indian consumers of Toys and games are in the database; 5 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); quality and performance (3 papers); advertising and promotion (2 papers); family, friends and social influence (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (4 papers); brand image, trust and loyalty (3 papers); family, friends and social influence (2 papers); price and affordability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: EBG Group (3), Adhira (2), Funskool (2), Play Panda (2), Bidso (2), Qualis Assurance (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Toys and games."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: EBG Group (Sep 2026), Adhira (Sep 2026), Digitoonz (Jun 2026), The EleFant (May 2026), Gubbachhi (May 2026), Bidso (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcl9MTHpWcDNzV1VaOUYxb0lwaTdYR1g4eVNaMG9RLVdBdjR3MEhWQUotbFFVLXVmNFFoWWxpb3psV1dHRE5ILUZVMkstcGpoTnpxQnZJMlNZS3BUclpMdkNRNnNHQ29kLXJwcW4yQ3RadUJ6RnY1eVdfZU1IV0NKVW5tclRXVC1wTmJaZXVpTXpuMDdtaEY1c3VUWngxemVScVJjUDFselh2VUk4eDFsdlBaVkdBVWcxYU8wdnh1dDZnaGdnc0pFNWVn0gHQAUFVX3lxTE9oQlJqTUFWYXRWV2VtOFItMDBTbVExTEpyRXE3c3RIb1hFTDFOUGpqdlQ4U2h5R215R1RMU3U4RVdzOVJ4VF9DclNMSE4wSVhWdDZqY2UzcXFxYld1MGtIOGU3MlFqV0VQaEFBd0V4MWdseDFvUGYtS1NZRmJsLVc2anpXS3laLVNZaFB4ZTBucVh6c0NIaGFIU3ZQQk96UVdyM3dXQ1Z1Ti15UFVkM1BjbURtMkhNd3pYUEdYcEwxQ3lmelU4bjNNMmlkdkplUV8?oc=5",
+   "n": 6,
+   "text": "M&A headline, Aug 2026: \"Funskool India acquires rights to sell Paw Patrol toys in India\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY1ozMGpwcDhMQURPSXFIYUQxeWdaODBuaEl3amEwTHJvRnRZSmFZZUFnVzJTQWlfemwyTlZTS0tOOTNNeVdhajA2SUxfSlloLVJPZDBfLXh4THZpdWNoY3ZzU0FEUVRaa2RTUV9rU1h5eVFacGFweTJhOGdCS09ma1IwRDloRk5mMHN0NkhxN1FuQ0ZSSU5FTnFNRlhtcGtmWEVEOC1UX2VrNTgtTHk2QTNVZXdGMzUyUjh5dXlyWC1wOWloWXVIcWhkUHhnU2ZIMW5pQ01WWmxuSjRHWXFXY0RiZXEzU0Z4WFdPeXdYY1o3QdIB9wFBVV95cUxQRHhRVHk5YWxmM002SV96TXNGZGJRTHNOZ0VoajJYemNFakhTdUVQXzFpYmp1cTRpRk1vbmh4dlRsX0lYNmJ3X2IzSDAxZVUxWE1kZ0x2QkE4dDcxU1FKWXQwSnJkZzg2UWVwS3U4RldWb0d2ZGVtYy1tdkFfVlZCanV6UmZONk13clZGenZiV0hPNzVzbENvQ1d0UWV3TVBfZGZWQkhtZERUVVR3aWN4emhfZkMxZTQ5Z1JXYVpwV2JFbTRXWHpvR2d3US1QRDVQOWNKcUJ0dm9WRkJ2bGdWSkVsQmhmek9VczduV3VXamZwbXA2WGlF?oc=5",
+   "n": 7,
+   "text": "M&A headline, Jul 2026: \"From Hot Wheels to Funko Pops: Why India's adults are collecting toys to buy back their childhood\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjJFdkJ2Mmh5Z1hmZXVGZ2hKUmJ6M09PamhxQkFzVkRyX1VkY3V2OFA0SWJMQmphTW5HM1ZfNmJRQ3V5TWVhVDlGZEhuMVpNamtTUlplYUVKR044YXhkZGtlcXN0eDBfd0Vic0FvaEtKLWdXTWlfbTdOUFM5RmlhckJrZHhOWHVyT2U2ZnZFbDYxX3BJc0Iwb0ZISU1lQWhXWkZ0OWdlcExlZVVlNnlKNzhXQW45VHJTODNLLVpQUjRyWVJpTXfSAcwBQVVfeXFMT044a21fRDBfQl9EQWFYV0pkSUxIaU81SzBXZGY5QVNZblJWT2RBeElMb0V0WlItTGota3VTMXZhbm41TDAzOUh1ejhyVkVUamxEeEFIaDhvdEs4MkxONE1ZYUp4WWJkdVZKUDlrNFdDSVMyMS1MVGdLMkZ2WElKWkMxbXZ0aVJZeC1QVXBKYWRSbHlGaWV6V1ZfZllObTg2NTVvTm5KRXMzSG4yTkFZNlVzUFJMQkl0djBJTGYxZUVUMGNYQndOemV2Rjk2?oc=5",
+   "n": 8,
+   "text": "M&A headline, Jun 2026: \"KV Toys India acquires 50% stake in Play Panda to enter STEM toys market\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOW5FS3ZNeXdhRFg0VE9uLXQ5OFVYdjZPMVlTaXQycktBVnRua0Njc3JneFhBaXk3bGJxVXQyaEVpYVFVN1ZsdnFORkIwVzRwVFQwRG9JcG5GQTRoZlNiOXpOTFVsRHlVenNlQ29YYTVSMmg4Ymh6ckdPYmdfMTJrakJHUHluSW5rNWpUZjR6UHo4ZHEtdElvVEhZdzEwT05peDNqQjJkWGxPSTNPX2FNbVRycnl1VVN1TnNFU0hhREhLWWxwdDBvLWk5b2pTS3I3WlBLMENtcm9YckhUcVE?oc=5",
+   "n": 9,
+   "text": "M&A headline, Jun 2026: \"K V Toys India to buy 50% stake in Play Panda for ₹4.5 crore\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMndlX3VRdmNhYzM5d2d6akVqMDZmd2NjRGpxeG9jRk45RlJsTDJVdDdPc1ltOTBMY1lNc01HZ0V2REFsWG8zRmFIME5janBrNXM2anFkTmxEc0I1R0xUVkhVMjJQSjFRbzBOYW5Gc1NxSGdLQmNMVS1WeXAwY3Flc0ZsQnVfZ3JqakFFNnI1ZFY3S1lVQmlhYkFqRDJrOVhmM0xhbEM1a1lYeVQ0S1lVaWJyeGxzM1AyU3FPYnBEV1c3cUR6OVIyT2h2ODVDT0d0OHNQUDFzbFF4d9IB3wFBVV95cUxOT0NlWTQyZVVKUEpSVFZ0eXRoNy1oOUp3T1NhVGgxQkprTDd0aGExM2ZwWEVjNzB3cld4eFJ1YWZPVFl0YmhfanBmaUl0d2Fxb1NHZzlrV3NXcGVRbURIczc4NS16MkRkRlVXUm9GQkdHUmxuRzlaOEZXY1Q0R09zZzBXcjVXYWxHWnBLN1RFak9lUy1uYjBzYkpGNjZjRTV4VFA1WXg0aFZSLUlZdkdxU3Zza201M1MzMjJSQ1c0U0EtbFpvczlZZjJUbTd1SUNPWG5UMUI0T3hJLXVXc1pJ?oc=5",
+   "n": 10,
+   "text": "Funding headline, May 2026: \"Legend of Toys raises ₹21 Cr pre-series A funding\" (ET Entrepreneur)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWi1wLVBsWU54d21CLVRpZHlUNnY0U0U3WGhyZFNNT3JTWnVmcE0zaUdKWUl3Wk9nUE9HYUY0U3p5WUVVMVB1NFBKeVB5N2RCV3dQVnplSUU0eklvV3FNaGVvZmhsQXBRUHpBc2FwRVUwa0wwbG1mV3hxMjlScG5mcTd4Q0Vydld6WUhUTy1NemZBUFZSaXhYRjczTVU4VTVidUxPN3lWWGRYV0kwOHY4VFI5eThsR1JnOVh6cHl0ZFo3MXA3bHRjQWk0dmUtYzZ1R0VkNHlveHg4ektTazJCTElXRGJzdVpXeHhFZ21SQVdDb3FKMlI2Ri1KSWxCdw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"Furniture quality inspection firm Qualis Assurance launches Clear To Load for textile, tile and toy inspection in India\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQck1yUlU1eDFVRi1RNkQ4cFFuNmVYM2VqYlA5d2F4ZjctbG1lS2RVUmtHanJPNWlueFQxTGstMGh3VzFWYXpOemxGb25TNTdZMW9YYjBSWDlHZklMaGVwQ2ZSNG9uUDd5XzRNemgzWVF5LVIzMzFiUllDQmNZWXFYcQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Sep 2026: \"EBG Group Launches Adhira & Appa Toys With ₹50 Cr Investment, Championing Vocal for Local & Made‑in‑India Toy Innovation\" (Indianweb2.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLWpuNGRIM2lTMHZxM205SVZ1ZmJJRm9Bb1BMMXNQN3gzM3VxY0YwRXNnSWNyT19MTEtJdEZhQVpoSzRHRGtjTUxkSVJzX1NsVHVRdVljMUE1V3g4VWEyZ1J1OERjQ0JMbGc4UXNEaFgzOU5UdE5NMlM1N1BGeWZMNWR3emJfTHJyUGZuNkMwZ2hSeXcyS0xDYnU4Tkw5bEQyZGJNYWdCZU1xUDRXSllEXzdUM0tnTXZzcDhqMlRZTl9sR0g1VEN3RzczYjlhaDQxYXBwMFBYc2VWMnpuaWY4?oc=5",
+   "n": 13,
+   "text": "Launch headline, Sep 2026: \"EBG Group enters India’s toy and play segment with Adhira & Appa Toys, Unveils ₹50 Crore Expansion Plan\" (Passionate In Marketing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVXdzUWVWUFlLcDlzWFlUcDNIbDhvdzlzWHFFUFhaUHRDTzl2cFM1cmhTOFR5b0ktZXI2SXlra3BzOUJyMV9RTHQxOFVxRlZUTkY2NENOUDVaTHZuMW9BTnBwZDFEbk42bTZHZ0VpYkpnb0JmVFZVVHV1NXdNZE9HSkdyT18zSFhza0RBLTlaQ05oMnl1TU9iYWV6aWVwLWgx?oc=5",
+   "n": 14,
+   "text": "Launch headline, Sep 2026: \"Retail India News: EBG Group Launches Adhira and Appa Toys in India\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQTFLQlNwNVVKRTEta3BDbmJTS2xrek5qc0VNLXNTV3JNaWZNeGxkQmJDa0ZoVGg4bDVQUFlaM2NKQVVYQjhWN1hmNV9ORnNraTBnLUVJWjk3cXotOWRNRUxkRHY4ZV9Fc2l2U0EwWlZVMjB2OEwyZnBYM3EzVzFzaVdNUXQxMkp2Z1NWN1dFZ3ppaTk1TlFaVmNSdXdYRngwNkV6a1Zsa2s1MWJ3N05malVtV2doS0hKdEZsUnliLVBhR3FBV0NtTG55QVhPeENLd2lv0gHYAUFVX3lxTE5Hakk0NHliZWZGWmg4V3FObHZQeTFIOWR6Q2FseXk5VHpOUmFYLXpEOUVrVVlsaFo3MjgxZTZuem1WWEwxdVpZM3Brc29DVTBnRDVsdzBsTHBKUGdUbFRFbkJJbE4yY1NCNjVicUxOZTlvWV9zRjExYUZETkdVYlczYVpxdjloTEdKdEhBMW44OGREaTVNN2U1VHJRbnFiR3NRVFAtZDl5SW1lMDU4Uzhzb1V2N1hoWTAtUFlDWC1hMC02cXFoZGNzM0d4dUlYLWp0RzZHVkF1Tg?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Aug 2026: \"CCPA imposes ₹5 lakh penalty on Flipkart over non-BIS compliant toys\" (Storyboard18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1h1M3JmNVRTWTlxVmJ5NzdZSkVGMk8wY2VxR3NHZFB6WGpMQWVreGdXaGZob1RIR0c0UWxyeFJLQ2h3WWt3elV5bnBYekU2bENRY2EzdlVOSW93MjZ3UUJnd2YydDNseHlFME5hU1dqT2lOVzg1N2dsRVBGUGhHQ29XbWlmREpJM2NvNEYyZWc1ZmJ0RkJWM3d0ODBXYlZOSGxEYnptQ0VWMmc1cnpWYVdqNHUybHY3SG9JSkxIUkE0a2fSAcgBQVVfeXFMTVhNLUVzOGhpWUEzZkJraGtkcHQwcGVLa1NHdzhZQXJLcGVsQ2h1SVdHVkd6TlZGTGpuRmRiSms2OXhuWVl1ZUhEV0E5T2tVbWIwNG1ZWVl3TjA1c3JVRjBpbW9UY2tzQnFJYjJCSE1GZVJiLVJzRHFMZHJaOGhkRmx2d0dsbEZxcHppOFN4VUFzNWtEVEhEQ3BGN2x1dmJxWXUwcXZqTnRCbzRoVzVyOFBnVVFDcjhWRXJRWHJ5aklUOGlJLTFma04?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Feb 2026: \"What a viral monkey, an IKEA plush toy, and a US Supreme Court ruling reveal about tariffs\" (theprint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 14 funding, M&A or IPO headlines and 6 new brands named for Toys and games."
   }
  ],
- "facts_hash": "44a3c8aad9df",
+ "facts_hash": "330048122b53",
  "id": "toys",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Toy' was 102,331 in the last 12 months, which is -5% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Toys and games did 22 points better than a typical product while the median product changed -27%."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (3 papers), quality and performance (3 papers), advertising and promotion (2 papers), and family, friends and social influence (2 papers)."
+   "text": "Research papers identify quality and performance as the most frequent drivers of buying, followed by brand image, trust and loyalty, family, friends and social influence, and price and affordability."
   },
   {
    "facts": [
-    4
+    17
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Toys and games."
+   "text": "The database holds 14 funding, M&A or IPO headlines and 6 new brands named for Toys and games in the last 12 months."
   }
  ]
 }

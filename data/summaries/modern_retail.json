@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:39:55+00:00",
+ "at": "2026-12-13T21:26:44+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,52 +10,80 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "54 research papers on Indian consumers of Supermarkets and modern retail are in the database; 19 were published since 2024."
+   "text": "73 research papers on Indian consumers of Supermarkets and modern retail are in the database; 25 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (16 papers); income, age and demographics (12 papers); convenience and availability (11 papers); price and affordability (11 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (22 papers); quality and performance (20 papers); price and affordability (18 papers); convenience and availability (14 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: LuLu Group (2), Zepto (1), Carrefour (1), Apparel Group (1), Rawabi Group (1), The Flavours of India (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Supermarkets and modern retail."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Rawabi Group (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFowVUJqQ1AtY0U2cHhEQl9DTXpPaUhMUWRReUY2Wmw0b3FBTzN0ZEJLYld3eUV5LWJRZVloRE13VjFGNDFJeU5kam10MWl0QXVrdHhzSUcyMEZtQi04bGMydHhCWklXS3phNkg5MHNROUJxNEt3b3BCdC1kMHZWeEFpQ3I1RXFEbkNpSElXS2U2NU05U1BCWUx3d2dtY3BwdndzaS1GTU1rQ2FrbTBtcEhWbE1DM0pXTUpFOFoxWW1DMWtCLTVkMkh1VdIB0AFBVV95cUxPeDNYdHJ0OFBOajB6ZTZtX0NibG1JRkp3VWt5TGQ0VEpBVDdmMElHZ1ZHLWFzeWc5QXRvWkVxQUQwYmVxYTNmeXZoNi1HLWxzOGU2aGZuNjZXRFZkMzI3T3Ewbl9OOUhKT2haOFk3SlU4MVBZbHp0SHE2Wm9hVTk3M19WR2FTbzVZblRfbFFhejdNb1NtUUhpRm1RTkNmek1leVNvUzZLLWhHd1J2T2pBZ3pwVS1oX2R1UGhrY0J4MGhvZVpuLWN1QlUyWkMzd252?oc=5",
+   "n": 6,
+   "text": "IPO headline, Sep 2026: \"Zepto's IPO rests on quick commerce's ability to beat modern retail\" (Forbes India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1dTZ1VUZjZDdzNZMktUQl83bE53RW5nZnFMMWZrbldhcWJ0djZ2ZXlMNUxfZjBRSUc3RXNrdDB6bGRIODE5N1ZYRjd5YmQyLUwtcFgwd3pIdE11dDZjX3hla2dReW5RS2RDRHRVUUpBaHQ1VGJtV0NOLTR6SlY0NGdEZEJ4NkVka1VRZ0txaEdfZ2lWZC1GN1BmZFN1YUJaSTRPai1R?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"LuLu Hypermarket Opens New Store in Greater Noida - FranchiseTV\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYjlUT2dWOXJJWjRFUVg1bFNMTmRyU3BFYzN6a1dxMmQ3OEx6UG8tZDZ5eTNlSG93cFI2Q0RWR2pJdFVSbTI3Ym5BbkYzM00yRjE4ZFRyZms4OTU1TU1oTlQ1UjQ3YzFYRlN4Q1pNMEdPOEd5cEQ4d0x6Yjh4b0Y3YkZmZm96Y3oxUFo0THRtdkhqWWRSR2NNUUpkMy1MS0FwQW5lcEdRVnA3MjBrLWN5a1hUVGxQWERPM1VGeGt6RDNVYXZERkxWMFBNc3BWOF9JUDdCUWRTX0JqbXA1aE05d3ZRQU9yWGlSd1E?oc=5",
+   "n": 8,
+   "text": "Launch headline, Oct 2026: \"UAE-based LuLu Group makes Chennai debut with 1 lakh sq. ft hypermarket, India’s first and largest one within a metro station\" (Startup Pedia)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Supermarkets and modern retail."
   }
  ],
- "facts_hash": "12e0f6ed3f49",
+ "facts_hash": "37f8dcad3b40",
  "id": "modern_retail",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Supermarket' was 118,823 in the last 12 months, representing -23% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Supermarkets and modern retail did 5 points better than a typical product."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "54 research papers on Indian consumers of Supermarkets and modern retail are in the database, with 19 published since 2024."
+   "text": "Research on Indian consumers of Supermarkets and modern retail includes 73 papers in the database, with 25 published since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include quality and performance (16 papers), income, age and demographics (12 papers), convenience and availability (11 papers), and price and affordability (11 papers)."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (22 papers), quality and performance (20 papers), price and affordability (18 papers), and convenience and availability (14 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Supermarkets and modern retail."
+   "text": "Companies named most often in business headlines in the last 12 months include LuLu Group (2), Zepto (1), Carrefour (1), Apparel Group (1), Rawabi Group (1), and The Flavours of India (1)."
+  },
+  {
+   "facts": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "Brands the news calls new in the last 12 months are Rawabi Group (Aug 2026), while IPO headlines mention Zepto's IPO rests on quick commerce's ability to beat modern retail and launch headlines note LuLu Hypermarket Opens New Store in Greater Noida and UAE-based LuLu Group makes Chennai debut with 1 lakh sq. ft hypermarket, India's first and largest one within a metro station."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Supermarkets and modern retail."
   }
  ]
 }

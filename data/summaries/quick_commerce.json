@@ -1,44 +1,104 @@
 {
- "at": "2026-12-05T04:57:07+00:00",
- "dropped": 0,
+ "at": "2026-12-13T21:32:58+00:00",
+ "dropped": 1,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Quick commerce are in the database; 15 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Q-commerce': 20,438 in the last 12 months, -47% vs the 12 months before; the median product changed -27%, so Quick commerce did 20 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "93 research papers on Indian consumers of Quick commerce are in the database; 92 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (7 papers); income, age and demographics (4 papers); habit and familiarity (2 papers); quality and performance (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (45 papers); price and affordability (27 papers); quality and performance (23 papers); brand image, trust and loyalty (23 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Flipkart (2), Select (2), Eternal (2), L'Oréal (1), CeraVe (1), SBI Card (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Quick commerce."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Minutes (Sep 2026), Fairdeal.Market (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYnVvajdSUWxSZGR4SExSV0RBeUItOGtGb0x2TTVQM0FISlRFV3VLdXRGeVlWcDZoUEJpdTl2RmNVcFpoRTI3eHhnQ2VtMllBRGJjS1hwR2pLa0Qtay1ocW5CR1NjbElBdjhnRjBuTkw4X1IxR285NXNwQzU0V1N1bk9xQU1TZUFQcC0xSFlYbVN4M0VYclprSzd0Y2pMWThLejJPeVRsUGNfUE9tWDR4TXJkYW9uenJuWldQSU9maHg4V3praWpNUFh5OWEzSnp1RUpBVHhHNXV2RFRza1Zrd1lYYVpUZHhJVEHSAe8BQVVfeXFMUGhyNVZpaDMwemlUMDJ4SVFudFBPM2Rzd3oxMldyTUFNUnBpc2JYeVViZjRhbVNEVEJ2cm51aE1SZ3RJYnVnMGZta1BMc0xhaml4Y2xDU21ObHYtYmRSRmVXUi1GLWE0OGtJcFNTREs5N0VTNGx5YU5zRmpWSl9uTjNJY1d4TVB3RUFHQXRlUVh0dkpFeTZmN0diSTJXSExGNi0zV2NzVzhLY1o1U1JSSzdrUHRoZkRsTFNFTG5DYldEMV9yTDQyZXFrc3EzbGV6X1B3NEFUOTVqVUVXMkt6S0FoM1BrNUxvbHpfZFE2NVE?oc=5",
+   "n": 6,
+   "text": "M&A headline, Sep 2026: \"'Blinkit is delivering it in 12 mins': Netizens mock 12-hour-long queues to buy iPhone 18 Pro in...\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFowVUJqQ1AtY0U2cHhEQl9DTXpPaUhMUWRReUY2Wmw0b3FBTzN0ZEJLYld3eUV5LWJRZVloRE13VjFGNDFJeU5kam10MWl0QXVrdHhzSUcyMEZtQi04bGMydHhCWklXS3phNkg5MHNROUJxNEt3b3BCdC1kMHZWeEFpQ3I1RXFEbkNpSElXS2U2NU05U1BCWUx3d2dtY3BwdndzaS1GTU1rQ2FrbTBtcEhWbE1DM0pXTUpFOFoxWW1DMWtCLTVkMkh1VdIB0AFBVV95cUxPeDNYdHJ0OFBOajB6ZTZtX0NibG1JRkp3VWt5TGQ0VEpBVDdmMElHZ1ZHLWFzeWc5QXRvWkVxQUQwYmVxYTNmeXZoNi1HLWxzOGU2aGZuNjZXRFZkMzI3T3Ewbl9OOUhKT2haOFk3SlU4MVBZbHp0SHE2Wm9hVTk3M19WR2FTbzVZblRfbFFhejdNb1NtUUhpRm1RTkNmek1leVNvUzZLLWhHd1J2T2pBZ3pwVS1oX2R1UGhrY0J4MGhvZVpuLWN1QlUyWkMzd252?oc=5",
+   "n": 7,
+   "text": "IPO headline, Sep 2026: \"Zepto's IPO rests on quick commerce's ability to beat modern retail\" (Forbes India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkwwbkJUbFp4cWoxVTFkQ2I5OEhIT0VyTkQ1cS1mdlctUW1ZR21IMVhRUzdRc1Rnd2s5bzB3cHEybVRVTUNYb2NYOTJKa01HcmxCWmJaaF9XemFibEEwcnVMQ1h5WF9jNlowc0dWUGpmb2c1MDhLZm9LV2NBLTdBV0pNUHA?oc=5",
+   "n": 8,
+   "text": "IPO headline, Aug 2026: \"Sebi Approves Zepto IPO; 5 More Companies Get Nod\" (Kotak Neo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2JLN3kyb3hveks0aWVTUXJTM2ZBLS1MMV9GTGZuanUxUTdiamRNSWxvS1piVEdFbkFYZG1sRUZEM2tITmlEY3RiVm1yejVVNEplWTlWcHp0N1NfbWdTWVE5Rl8wc2pNZ0s1a2dyTm9UUkM4TVN6d1BnS3lCbklteU1BX1dUQktvVTFJOEJ0MW5KMG42X1U2bkdZNVVJaXEwRmc?oc=5",
+   "n": 9,
+   "text": "Funding headline, Aug 2026: \"India’s Yulu raises $93M as quick-commerce boom fuels e-bike demand\" (TechCrunch)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVG5WNmxkMjhPSjU4RXJHN0NHTDcybUZUQ0dHa0NMcTVzMUtKSEticWs0Q1U5ajFhc3ZVSmlBSFJ2YTZxYVJiR1djcHVTeHdTRHptUG1sODBpUUN6Y3lZZGlBTTNRTEhVRHg4d3JDUTRiREVZMkJnSGVLLVdhWHF0aFF1QVpWWUZPV0dZN0RCS3lyekZUYS14Z01zN0JMeXRUSTNMUTJIN3FlaUhxVnFKMVhvVlRGLTRrZS1FS3ZlSdIBxAFBVV95cUxNc3RwOFBtWHFiaXhUSzFCUEhSVkpZRU5wck5EcDFtTHRHQ2Z2OUJYZ2ctS1E2S1kxYVFjZUFXdlJYcTBmNHZOVUtCSkJXSFpTb1JFR0R4b2hfSTR4Q3p0TzZ4VS1KRlY3N3Z3NlNENHZ2TUdYUDBBT2pFNU1vOGNzODhSSlVEZXlkRDY1NVNudHhueUFwaWEzdE04RTRDQ3lGeXJVNnhhRjRqaTlad2l2UG9yOWNfeXNZaExtcTg4am90dVhy?oc=5",
+   "n": 10,
+   "text": "Funding headline, Aug 2026: \"As Zepto holds IPO plan, AICPDF flags valuation, cash-burn risks in quick-commerce IPOs; seeks SEBI review\" (Storyboard18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUWZpN1pPVUxOVjcwSVlhNC1SZmN1dVNVeDBVazB6clVYU2hZRTE0SVRGWkg0U2hrMjdnZzA2cVQySS1yQUZCNk9GTnlSX04wdEV5NlVxbVJsQUYyNWN6azhHa2lnZnFfdEJBRlhVbWZuaTNYNjNhN0dmRUVFZ3FWOUFtMTVVS2tkTDVGTFlWX18xdmlPZnNwMmNLYlRhX1NCQ25Sb1dQS1RRSkthbzcxd3drUW45UWRUZkM1R21mRzdsbDN4b3dFMXlMM0NaZzDSAdQBQVVfeXFMTkpSSkZDd2FxenFlenp2M1U0QzM2OFJYb0pMTUJ0VFBkeXNPQ3RrN3dxUEtUWXFGVUpnMzc1RW5RY1FYTkNkSm4teUlFaTNmeWV4RDY3dDVXOG4tVV9kdUlOVlY4VDJWem50NE01NUpEeVlXekRkYzFXYWhEa0t3RzgwMHpKaDJiOGdYeXFCTGxCMmgwTVd5U3lVcGxaelNobVVKRGN4U1N4Q1diVVAybjNzYXptRDJYWFUyVEhwVzhNN2p6SGlIQmtpZmpXLVNCUmNxNHE?oc=5",
+   "n": 11,
+   "text": "Launch headline, Oct 2026: \"L’Oréal steps up quick commerce push in India as CeraVe expands into new cities\" (Storyboard18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXQ3U29jS2lwYmNBaXhnaGcwbzRkVEZkT1lzaEIwbXRLYXI0V2VwTmhodWgzRUZZYlNtZ3FsWHczVHlWVHFHNkJIY19reWQyQm1lOEhUcHo0OWhfOFFSUGg4RDdhSENwTnlnVmszbUZHTjFPVlJxb2J1Ry1jczVNdjJWdGVDU0tTVjRfNXJKNG5RRXN6S2VaMndBVTFMdUhQT1Q3S0tyS0oyOG9ZSmgtZW1NOHNFT3d2YTFFTlJ5QWZIM0doLTQyRVhLT05sbW1DS1Bn?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"SBI Card and Eternal launch co-branded Eternal SBI Card with discounts on Zomato, Blinkit, Bistro and District\" (Live From A Lounge)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZXF6U3F6WVBJbUtHZ3ZtdVJFeF9oM2RKSUdHLUZWRkxoSWc1SnNsZ0l5TEpsb2dxWXp4bEdMckhXT2tubUNBUGNrYjhNREpjUU90aFFSSGZZSERuc2xzUFRnbzREeXNCUXctZEhRclhkbDdzMGJLWV8zYzRyU2I1M1pZRjBKQW4wVmdpZ1RfWkdqcWZ0UFE5TXZNX1R0UHB2RWdLc0VNZXZ0YVpDc29kNUJSVlEzV0lqeTItbkxMLTdnYTRIZXItcmJjY1DSAdIBQVVfeXFMUHlNWUxPQnh6NG9LX3ZFb2RpQmtSVmxfcWxCRWJ3eUNnblpQeVhYdVkwX00xVTRoLVpxVmc4M2duM1NXaTdHaEpNY0VXVUVNbk9JZXpxeUtSSm1tZjhiMFkyU09SX2Jud2NNWS02QURTLVpUbk9EVGtMZzE0bGpMYWJTejg4cXRFY2F1STlQajdtUWlSaTZnb2pBWVRRM2NLcTVSMUVjbk5UVGdSUThOYktpTWFYeU5hWjdmM1J5ZUNSTGo1UTZHdE9uSVZ2eHpRVnJn?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Oct 2026: \"UNIQLO India allocates 15% of media budget to CTV, rules out quick commerce entry\" (Storyboard18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0FsdnQwNGRnLUJGNWJtTnRZUjVPTDd6czBKUTJVcXBVQzhCUmNGUzBXSlhZQS1fMWhSRnFfcDlxVGhVUGVOdGlhZ3dUSWtqNEw2bWZXdC0xYm5SYm1LYl91dFhDM0l1V1FwN29SRVotUzZvN1Fhb1BBZHlHazVuLTh6Y3U2MnNtYmMzSUptLWM5QTQtd3RXUkd5cUNlRzhKd2JZdXJ30gGzAUFVX3lxTFBqcnhMbDZmcDRZR1lLbXp3bndtZVB0aGJoeXZaNF94eUE3SFlycHlsWTJHd1hhZVNLY3NBSEg4c0FYdk9JaU9PTHMyZnpLenIzME5wSnZCYUhkVEp5UDFULUI4VU5TUlREcVc3Y2dyWXF0Tnl2RHpsMGlqa015MHJDei1LR2tlZzV4ZXBsZnBrVnlfOVRkU0ltLVhhYXNhcDNKU3U0dDFRTEo1aEFvM0N4UGtV?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Aug 2026: \"GST, quick commerce and war: The year that rewired FMCG\" (Fortune India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 15,
+   "text": "In the last 12 months the database holds 21 funding, M&A or IPO headlines and 2 new brands named for Quick commerce."
   }
  ],
- "facts_hash": "7295cbf913fd",
+ "facts_hash": "c6299ab2e009",
  "id": "quick_commerce",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    3
+   ],
+   "text": "Research indicates that convenience and availability are the primary drivers of buying in quick commerce, supported by 45 papers."
+  },
+  {
+   "facts": [
     1
    ],
-   "text": "Fifteen research papers on Indian consumers of Quick commerce are in the database; 15 were published since 2024."
+   "text": "However, interest appears to be falling relative to other products, as Wikipedia readership dropped -47% and the median product changed -27%."
   },
   {
    "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (7 papers); income, age and demographics (4 papers); habit and familiarity (2 papers); quality and performance (2 papers)."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Quick commerce."
+   "text": "The database contains 93 research papers on Indian consumers of Quick commerce, with 92 published since 2024."
   }
  ]
 }

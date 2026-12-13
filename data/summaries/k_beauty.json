@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:32:27+00:00",
+ "at": "2026-12-13T21:21:36+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -15,12 +15,12 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Mamonde (3), Nykaa (3), Areum Nexus (2), Amorepacific (2), Medicube (2), KorinMi (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Mamonde (4), Nykaa (3), Areum Nexus (2), Amorepacific (2), Medicube (2), KorinMi (2)."
   },
   {
    "link": "#entrants",
    "n": 4,
-   "text": "Brands the news calls new in the last 12 months: ISLAND Beauty (Oct 2026), Mamonde (Aug 2026), KorinMi (May 2026), Nykaa (Feb 2026)."
+   "text": "Brands the news calls new in the last 12 months: ISLAND Beauty (Oct 2026), Mamonde (Aug 2026), KorinMi (May 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONWt1cmc3bnFIVHpiMTVRVzVvYWxJUUNJUlB5djN4cHRtVzlBRXptUVg4UkV1SU90aDk4WGdVdXpfNDBjaGJqRWN5ejR5QlNKVE94UjRmV0FRdjNNY29aNHJ2N29EMFB4OEhqN2daM1JhY045U2lubWlYaFdzUHZaRzN6ekxHZURqUEYyTHRzTnlHeWZDQmlrT3YzRjFmU3EzbDZyWk1rMTFEY1gwdmdRUUkzSWE3X21oTEUwWXlxelUzc00zRnJ6TEh1M3l2N1F0RzlRNlJDby04UG9PVTNIUDhiOHQ?oc=5",
@@ -50,10 +50,10 @@
   {
    "link": "#entrants",
    "n": 10,
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 4 new brands named for Korean and Japanese beauty."
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 3 new brands named for Korean and Japanese beauty."
   }
  ],
- "facts_hash": "c2ec6018b3ed",
+ "facts_hash": "c11acfd47b90",
  "id": "k_beauty",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -61,19 +61,19 @@
    "facts": [
     1
    ],
-   "text": "In the last 12 months, readers of the English Wikipedia article 'K-beauty' numbered 26,905, which is -5% vs the 12 months before."
+   "text": "Readership of English Wikipedia articles on K-beauty fell by 5% in the last 12 months, though this category outperformed a typical product by 23 points."
   },
   {
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Mamonde (3), Nykaa (3), Areum Nexus (2), Amorepacific (2), Medicube (2), and KorinMi (2)."
+   "text": "The most frequently named companies in business headlines are Mamonde (4), Nykaa (3), Areum Nexus (2), Amorepacific (2), Medicube (2), and KorinMi (2)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Brands the news calls new in the last 12 months are ISLAND Beauty (Oct 2026), Mamonde (Aug 2026), KorinMi (May 2026), and Nykaa (Feb 2026)."
+   "text": "New brands highlighted include ISLAND Beauty (Oct 2026), Mamonde (Aug 2026), and KorinMi (May 2026)."
   },
   {
    "facts": [
@@ -81,20 +81,20 @@
     6,
     7
    ],
-   "text": "Funding headlines include Shirley Setia and Korean skincare expert, Jinsoon Lee's ISLAND Beauty Raises ₹2.58 Crore from AJVC & Angels in Oct 2026, KorinMi secures ₹10 crore investment to expand K-beauty clinic network across India in Jun 2026, and KorinMi Raises ₹3 Cr To Expand Korean Skincare In India in May 2026."
+   "text": "Funding activity includes ISLAND Beauty raising ₹2.58 Crore from AJVC & Angels in Oct 2026, KorinMi securing ₹10 crore investment in Jun 2026 and raising ₹3 Cr in May 2026."
   },
   {
    "facts": [
     8,
     9
    ],
-   "text": "Launch headlines include Areum Nexus To Introduce Korean Skincare Brands ONGREDIENTS And RETURNU In India in Dec 2026 and Korean skincare brand d'Alba clocks 280% MoM sales growth on Tira, plans premium launch in India in Nov 2026."
+   "text": "Launch headlines note Areum Nexus introducing brands ONGREDIENTS And RETURNU in Dec 2026 and d'Alba planning a premium launch after clocking 280% MoM sales growth in Nov 2026."
   },
   {
    "facts": [
     10
    ],
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 4 new brands named for Korean and Japanese beauty."
+   "text": "The database holds 3 funding, M&A or IPO headlines and 3 new brands named for Korean and Japanese beauty in the last 12 months."
   }
  ]
 }

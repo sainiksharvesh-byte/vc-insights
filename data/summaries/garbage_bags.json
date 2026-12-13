@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-13T21:04:51+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Bin bag': 17,526 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Garbage bags and cling wrap did 11 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1 research papers on Indian consumers of Garbage bags and cling wrap are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Garbage bags and cling wrap."
+  }
+ ],
+ "facts_hash": "7db15fdee087",
+ "id": "garbage_bags",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Bin bag' was 17,526 in the last 12 months, -17% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Garbage bags and cling wrap did 11 points better than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Garbage bags and cling wrap."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "There are 1 research papers on Indian consumers of Garbage bags and cling wrap in the database; 1 were published since 2024."
+  }
+ ]
+}

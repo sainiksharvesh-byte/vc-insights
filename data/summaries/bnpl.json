@@ -1,44 +1,94 @@
 {
- "at": "2026-12-05T04:15:33+00:00",
+ "at": "2026-12-13T20:58:39+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Buy now, pay later are in the database; 14 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Buy now, pay later': 51,957 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Buy now, pay later did 1 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "72 research papers on Indian consumers of Buy now, pay later are in the database; 69 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); perceived risk, privacy and security (5 papers); convenience and availability (3 papers); price and affordability (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (22 papers); convenience and availability (21 papers); income, age and demographics (21 papers); brand image, trust and loyalty (10 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Flipkart (2), MobiKwik (1), Taku (1), FirstCash (1), AFF (1), PayU Finance (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcGh4d2h5ZEVOQjQ2NjBJSUNDMG1UU2MyNWEzcWFldk1idkVRaWxSejQtZ3RYV0ZGOTZrb1FpeVFfN2pWUmwxSW5Wc3l5N1J1ZF9nMnhhM1VMcHdpYWJtM2VBdHVQd1lmSVp1VEl4VHJTRVVjLXlhTlhPTVd4ekI5X2YtZGVKRmdfUjZPRzluNFcxUlBucTRxRDBvY0wyRVphcFAtdU82MnhVb09EX295MW5RTl8wUEtzUEZYRUloMU44ZFRPUXVYV0FONDhIYVnSAdQBQVVfeXFMTUlXWmxqRlp0V19kSGo3UkRSNzNjdXhocnhvcnc2Y3NaVGVmbzhJeWVoTWNaRHlONTFnVnRYbHRSSWstdmo1bzhlUWdNdlNOV1F4NVNONDdSUlZKSzFTRTJ5S2VYaVd2WHJvd1VrVGR5ek5fc0pvZndraGpPejhKSkhBVWZNeHpXbUl1enpjTmFFN2o1ZDBhbEpsUjhSQzItaFhUMzR4dnA1b3p1ZDhUWlFPRTVodEVEMmxXek9ESEd1ZWVqY3ZGSFZxa0xNYWpnVmRCZjY?oc=5",
+   "n": 5,
+   "text": "M&A headline, Dec 2026: \"Payments biz to act as user acquisition engine, to focus on BNPL: MobiKwik’s Taku\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHpnOUdZQ1ZIRkFqM2xnZ3hIay1DZXJQNlNLaUFvYXpTWTcxSUFfQUlMeUp4ZnJJQVpIR3VkcTIwSVRBaC1OYjNmVEJNZG82eEZqSm1Kc1ZaMnp5a1ljZFhWZ0NVSHJqNW90STNrRTBxdHJDaEhJZ3VuX25NZUEtWGFXRzNhMV94cTAtQXZtMmhJMGJuc0JfR0h5cUE4ZnVJakYtWHFjdm9KNUJEWnJ3bXluR0JfaVJCXzNBaDJxMNIBxAFBVV95cUxPdlhiWkNpV0pnTTJNNzB3QXpxeHBFMnZaVy1OWUE5Q25YWE1oS1VNa2o1VXhJbThuMGEtZUh5MVU1MG95c2tDQnVjeDRMR1Y2OWhoSmFhS3hfNkNyV3A0cXc2WWNMbkFaRjZQUHVIZU84NjlNaTYtRERIeWdxeFhubkttQTEwWFRPTGo4U09OQmVROWQwTEh4Ym1ubmdUVzF3aEdhM3dUN1NGeXZ4YUNwWE4tZ3ltZGd1STRteGxWaFhYc3lQ?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"FirstCash to buy fintech AFF in $1.17 bln deal to enter BNPL market\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnRMSklLZXJ1VXYwUy1RWVBpOThkRkNvRDhKMERVTVk4Mzh1MzBlVjh5TGhNc3cwUmE5YVMwXy1QQTZUNmtScnpzS2Y2NlJFWW5LYk9UNEJ2ekhKNWVGdTRrSTEtd3RlZWs4em9FN3RNTTl6SFdjdXR6REtfeWVhM09tWmwxR0cxU1liNTJSMGNpNTRmMDV5SzZraXFrYThGZ01QQ2JzQW1rSHNPYU1tbDFWVkpQV0nSAb4BQVVfeXFMT0lKbEtCYlg0by1FWm9OT1BoMGprdzI3bDBnTERmUHVWUWJNRnQzTE53VjQxcHZnajJxb0ROREZpU1hVR3N5VVV5bEpoS1ZOaHBURjNpV1hTa3JyQmRmeUF4WGFPaU1KamdRaUxVT0dxOUdYVmFsSkZiY2pvQWZHclF2d2FldjlYRndrdHJkZjVrYVM2eW9SNEJuTFc5OFFraFhnTVRlcHJKc0hKR3c2R1A2QWZkSV83MjdmbF9PUQ?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Aug 2026: \"Gen Z’s buy-now, pay-later habit fuelling unsecured loans, worrying RBI\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeUQ5NnJIWnJHak5EUmVGZmxZNzFjeWVaZTAxNWFjVnJMdGUyYlBPSERDODRmd3U3REpPc3doNG5WQm9TQmVMMy0wR296UnctRmJpNW1zdXBzb0phcWtkRjVfM0hZSGZ4WEdtVW1QSkQ0VXlvN1JFVnR5X0luUndOQlMxN205clRwYU1zWFAydXYzRUtiVnQ1blVPejdaSkpVQ2ZYSldBQ05sMFBmOXM2SzQtSVNLTl91T0JJa0tubzdIdF83OGFXbUNqMHpoT0FqQ3RSOQ?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Jul 2026: \"BNPL Boom: Household Consumption Distortions and the RBI’s Tightening of Unsecured Credit\" (IMPRI Impact and Policy Research Institute)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Buy now, pay later."
+   "n": 9,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Buy now, pay later."
   }
  ],
- "facts_hash": "e9ca1c03bd6e",
+ "facts_hash": "916bea0f4879",
  "id": "bnpl",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Fifteen research papers on Indian consumers of Buy now, pay later are in the database; 14 were published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (5 papers); perceived risk, privacy and security (5 papers); convenience and availability (3 papers); price and affordability (2 papers)."
+   "text": "Research papers on Indian consumers of Buy now, pay later number 72 in the database, with 69 published since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Buy now, pay later."
+   "text": "Factors research findings name most often as drivers of buying include perceived risk, privacy and security (22 papers), convenience and availability (21 papers), income, age and demographics (21 papers), and brand image, trust and loyalty (10 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Flipkart (2), MobiKwik (1), Taku (1), FirstCash (1), AFF (1), and PayU Finance (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "M&A headlines from Dec 2026 mention MobiKwik's Taku acting as a user acquisition engine to focus on BNPL and FirstCash buying fintech AFF in $1.17 bln deal to enter BNPL market."
+  },
+  {
+   "facts": [
+    7,
+    8
+   ],
+   "text": "Regulation headlines from Aug 2026 and Jul 2026 note Gen Z's buy-now, pay-later habit fuelling unsecured loans worrying RBI and the RBI's tightening of unsecured credit."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Buy now, pay later."
   }
  ]
 }

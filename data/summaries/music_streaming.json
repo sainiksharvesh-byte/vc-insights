@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:33:20+00:00",
+ "at": "2026-12-13T21:28:00+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,91 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "5 research papers on Indian consumers of Music and audio streaming are in the database; 4 were published since 2024."
+   "text": "12 research papers on Indian consumers of Music and audio streaming are in the database; 9 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); quality and performance (2 papers); brand image, trust and loyalty (2 papers); social media and influencers (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (2 papers); income, age and demographics (2 papers); quality and performance (2 papers); brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Running Mode (1), Audiobooks+ (1), DIVINE (1), Gully Gang (1), Fifty Nine Records (1), Filam (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Music and audio streaming."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Running Mode (Nov 2026), Audiobooks+ (Nov 2026), Dhurandhar (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUG1oZTlNSDdac1pPSEhidFBHb0ptRVl2UE9ja1JwekFIbDRtcF9OVXFZa1REZXdoVnVkQzJyUUR3OGJpTV92SUQ2c0tZeVp5eFpMNWNXamljTU5iOVNXbTBadU1yS0JPZHdnWnZjMnZCVlBmcTEwQnowRDE1cHdXeF93MGIyQzdoM0swNmtXeHFNdw?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Spotify Launches Running Mode in India\" (metroindia.net)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMC12RlFKZjVoZ3dLaFlNZm9XX3Q1NFVCcFNmX0dkZzgyUzNtU1VZMWl6MEhBYkYwVXJ0Y3FpWU5GUHNUSmNhdW1RRnp4LUpWZzdGSEFPZG1ZWVlKbF95M0pHRUQ3YzlBUy1leDl3NFZjUVFhSkstb2RJT1RfUzNZU1N5ZU1qczM4QnpXQldYRUFteEIzeUx1Sk5CU0hFYWgtSE9oWS1DX3dQZVBpU1ZuNmc2Vk1qQQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Spotify Launches Audiobooks in India with Audiobooks+ Subscriptions\" (Telugu Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXhZcHBxV1VZcF92UDkzSi03aS1oVVI0UE5vRHpjMXNLdHdkRWU1bHhZZUVGbW1xVkl2dFQ0YzdOQ1FmQ2FuU1BXQjlwQlRJSldTOUQ3djd0MGpwZVVLcF9PN29UbHFJV0xfb3RXdzhzd2QzLTFNOWthbkRoY2JNWmNCcS1PQQ?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"Spotify Opens a New Chapter in India with the Launch of Audiobooks\" (Indianweb2.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDg0SGhacllNQ21GSFpaRDRZVjhaeHpZaU1fam5UMHlXQTJyaEFmMXptSUxPb1pwemE3eDBlM1hoZkFXS2NfT1R3djZvWWx4TnN6WmE0SXVxQlllR2VfQ3VjcUgySUZSMmFmeHR2ZzVTN2VvY0NHVzcwSHh1RmNvUjJVMjlwenRMSVBhSkdkbWdKeUo1MUhmNFVPdFN2WVg0OTJyYzRoY2NPR1dyR2RuWVk3T0hwcU1hMzhncXFIRF9mRTFsTDFF0gHOAUFVX3lxTFBuWHF5UHNQYTluejh2czNVaDFzRmdDdmFIUWhJaEFIWmZ3OVFyTFI2MzQ5bzl3RXd0ZlJnakpCLU9va1VWR2QxbmZXSHFxXzNKbnVMMno1Ymg2SHpKZHRCemN4WlhkMVQ5dmZvSHpIMGpyMGpoXzZwWFpKTzZHOXBBQWhreWZST0VlWDZ4RDNfUTUxTTRGdmtaVFhrQm5sOWJzQzFlNzV3dDVuc29uZ2ptM18yNzg4V0pERXRnODAzTjRJc1U2aDRfYmNQNDN3?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Spotify launches audiobooks in India with over 3.5 lakh titles\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YeXA1VU5FbG41d2lsNk1BR3NjVjF6TXdvcUt6LWtPeWhJYXU2cjBuSTkxclB1b3h1Um5fMmR3TVBNcmo2OGljYUVfYUUzekFldXFFYzg0eDRCQ1hIenhLeExfS2RNb1pnSEpkTkxOUmduQmtfMThidQ?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Aug 2026: \"Spotify AI Persona labels vs India’s synthetic media rules\" (MediaNama)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkRPN3JrU3lub29SVEx3Q3B3Q3V4V3hNZUVKdzE1S1pxMkFaZFB6YUdsdS1UMTBDWE1NTkhUOUdFM0hfUlBrMmlvS0J4dE9zLU1vOXpZQTE1VjJESFdkYndYVzF3aFowMWdsSU12Yld5d3ZQTGVVNTNveEFjdVZiNWc3b0RrUkZOOUFWX0dOTTVYdEVscTQ3VEFvS0NtTHBoTlhSR2o3RFp1VWd0TVE?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Apr 2019: \"Spotify Sued by India’s Oldest Label, Will Remove Catalog From Platform\" (Variety)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Music and audio streaming."
   }
  ],
- "facts_hash": "8c599acb40ef",
+ "facts_hash": "d24ccf8548eb",
  "id": "music_streaming",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
    ],
-   "text": "Readership of the English Wikipedia article 'Music streaming service' was 62,718 in the last 12 months, which is -10% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Music and audio streaming did 18 points better than a typical product."
+   "text": "Spotify launched Running Mode, Audiobooks+, and opened a new chapter in India with audiobooks featuring over 3.5 lakh titles in November 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (2 papers); quality and performance (2 papers); brand image, trust and loyalty (2 papers); social media and influencers (1 papers)."
+   "text": "Research papers identify convenience and availability, income, age and demographics, quality and performance, and brand image, trust and loyalty as the most often named drivers of buying."
   },
   {
    "facts": [
-    4
+    1
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Music and audio streaming."
+   "text": "Readership for the English Wikipedia article 'Music streaming service' was 62,718 in the last 12 months, which is -10% vs the 12 months before."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 3 new brands named for Music and audio streaming in the last 12 months."
   }
  ]
 }

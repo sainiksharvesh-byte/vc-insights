@@ -1,11 +1,11 @@
 {
- "at": "2026-12-07T18:35:36+00:00",
+ "at": "2026-12-13T21:36:25+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Smart ring': 23,138 in the last 12 months, -42% vs the 12 months before; the median product changed -27%, so Smart rings did 14 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Smart ring': 23,138 in the last 12 months, -42% vs the 12 months before; the median product changed -27%, so Smart rings did 15 points worse than a typical product."
   },
   {
    "link": "#players",
@@ -38,22 +38,17 @@
    "text": "Launch headline, Oct 2026: \"The world’s smallest smart ring Oura 5 enters Indian market: How is it different from the rest?\" (CNBC TV18)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUUtRkJxYUVfcS1xZ2RNU21ma0FMTjNQTWNsVFpTamNrc2FwZ3YxNEI0ZzQ2ZDdqVjVmcENSVFQtVzJUQUoxbm5UMnBzRUhtZ3pUVWczOTU1Tlc0S1p2OFM2cE9EZFZfVlJJU0FTczdvc0d2LU5TR09aNVpEVjRmbjhtSXQyQkxMVHpWMzFDenRiM1VRSkdLaW5CRlpQS214WTl6VHZqNnF2UmNHUnRqZGd4WWpxelJ2X0NZbF81VGgtWk5DTVlsbdIBzgFBVV95cUxOckJQVFJTeTlCRmNsTl83eDlVWHltck41R1JMQWduaWcxQkFLeVNCRG1vMzNSbUpEbWdUSDY5XzBneU1WUnRWX0VPMDFOcTRxN2ZuSjVCSWJUa1k2WU9JWGVqMkJVV3d5aGR1QXFYS0JCLTJOdU1NUXNYRHgtV3hHTDlHZjBEMUpwZm1KcTVLWTNmWjNRZl9hWTgwVmdxeTgyeW1yTFJqamlmaWJWaHlYYm1DSW5FRVg4bThDMmEzQU4zc3I0MzZzS19mSWNDZw?oc=5",
-   "n": 8,
-   "text": "Launch headline, Sep 2026: \"Garmin Cirqa Smart Ring Reportedly Gets Regulatory Approval With 10 Size Options; Price, Launch Date Leak...\" (Gadgets 360)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTGd6Z3FqR0xvNDdEUlZ2SEtWZzVuWUNqUkFfZVZ1TlZudkdrdXAyTU4tQTljbVNDbUU0Wk8zaDRyaTM5RUNRZDdNNkRiSjNDMmRqS1FtaklidVBNU0lHeDQ0VzM3bU9vVkpUYVBKMUdCRFdYWlFBdDlvTU5zd21LelA0M0YyLTVLZFl6OUhxMVdPYWUwc1ZEaW1yaGZ0Wkh6R2VQSmxTdHliTjhybFgwQmJFLUc4ajd5T0pmQ0hPSVJxMTZ0WDNIQk9PWDQ4MzNsVWZPd0NMdFFYM25QWE5Zdm5B0gHnAUFVX3lxTE1OSzZZNnhTT2ZJOUxhdkR1UVVXNTdKaFliX2F2WC1fMDluMWlkREw0SE5kUkhEaUxoeU05cDl5NEZXQ2Nac0hFM3ZXNHE4T3BSTHkyMllWd2xBekx3OFY0djNoNUpOOWtfZm0zcWpicHpxY1hDTzRDa1p6b19WZ3R3UFVjYWtxRFhkSkF1eUhUaW91N3lLWnJSX3VBWFQ4MDdzSk51aFZYclBaX3A3UG5kdThSUlhEbjF0NzNvZEhIckc5cGNLU0xwWnNxaGw4czVCN0RWdDBsVFZ4blMxSjMtSXh0U0dDaw?oc=5",
-   "n": 9,
+   "n": 8,
    "text": "Regulation headline, Aug 2025: \"Now Ultrahuman is taking Oura to court for copying its smart ring\" (The Times of India)."
   },
   {
    "link": "#entrants",
-   "n": 10,
+   "n": 9,
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 7 new brands named for Smart rings."
   }
  ],
- "facts_hash": "ac24655a845e",
+ "facts_hash": "4bfbdb142b0f",
  "id": "smart_rings",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -73,7 +68,7 @@
    "facts": [
     3
    ],
-   "text": "New brands launched or entered the market include Oura 5 (Oct 2026), Cirqa (Sep 2026), Ultrahuman (Sep 2026), Oura Ring (May 2026), Oura (Apr 2026), and boAt (Dec 2025)."
+   "text": "New brands highlighted by news outlets are Oura 5 (Oct 2026), Cirqa (Sep 2026), Ultrahuman (Sep 2026), Oura Ring (May 2026), Oura (Apr 2026), and boAt (Dec 2025)."
   },
   {
    "facts": [
@@ -81,11 +76,11 @@
     5,
     6
    ],
-   "text": "Recent headlines mention an IPO for Smart ring maker Oura in Sep 2026, Ultrahuman raising $60 million to expand smart ring business in Sep 2026, and Aina AI Smart Ring Launched in India at Rs 47,000 in Nov 2026."
+   "text": "Recent headlines mention an IPO filing by Smart ring maker Oura in Sep 2026, funding for Ultrahuman of $60 million in Sep 2026, and a launch of the Aina AI Smart Ring in India at Rs 47,000 in Nov 2026."
   },
   {
    "facts": [
-    10
+    9
    ],
    "text": "The database holds 2 funding, M&A or IPO headlines and 7 new brands named for Smart rings in the last 12 months."
   }

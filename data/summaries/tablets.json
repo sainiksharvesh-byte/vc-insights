@@ -1,6 +1,6 @@
 {
- "at": "2026-12-07T18:36:56+00:00",
- "dropped": 0,
+ "at": "2026-12-13T21:39:18+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -10,7 +10,7 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Apple (9), iPhone (4), MacBook (3), Samsung (2), Oppo (1), iMac (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Apple (10), iPhone (5), MacBook (3), Samsung (2), Axis Bank (2), Oppo (1)."
   },
   {
    "link": "#entrants",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 6 new brands named for Tablets."
   }
  ],
- "facts_hash": "e55be131f50f",
+ "facts_hash": "582f657bffbd",
  "id": "tablets",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -57,21 +57,20 @@
    "facts": [
     2
    ],
-   "text": "Apple is the most active company with 9 headlines, while Samsung has 2 and Oppo has 1."
+   "text": "Apple is the most active company with 10 headlines, while Samsung has 2 and Oppo has 1."
   },
   {
    "facts": [
     3,
     8
    ],
-   "text": "New brands named for Tablets in the last 12 months include Moto Pad 70 Pro (Jul 2026) and Apple (Mar 2026)."
+   "text": "New brands named for Tablets include Moto Pad 70 Pro in Jul 2026 and Apple in Mar 2026."
   },
   {
    "facts": [
-    5,
-    6
+    8
    ],
-   "text": "Recent launch headlines mention an OLED iPad mini at ₹82,900 with the A20 Pro chip and an Oppo Pad Mini for Rs 94999."
+   "text": "The database holds 0 funding, M&A or IPO headlines for Tablets in the last 12 months."
   }
  ]
 }

@@ -1,44 +1,64 @@
 {
- "at": "2026-12-05T04:58:00+00:00",
+ "at": "2026-12-13T21:34:40+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Sexual wellness products are in the database; 3 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Lubricant': 84,430 in the last 12 months, -39% vs the 12 months before; the median product changed -27%, so Sexual wellness products did 12 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "20 research papers on Indian consumers of Sexual wellness products are in the database; 5 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); health and safety (3 papers); price and affordability (2 papers); sustainability and ethics (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (6 papers); quality and performance (3 papers); health and safety (3 papers); price and affordability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: IPONE (4), Motul (4), LANXESS (2), IndianOil (2), Shell (1), BPCL (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXZYYVYyRWNTcWhXZFNUSmt5dVkzemdRXzA1Vk5mUW5ScU9kNHpZZTJRMXN2WGZoRHE3Vi0wYWRmTVpOUG5XMGlvUlRWamctNzNNSmRQU1MzQUU3NGlyMzJuSDZmWWNzWC1HWVVUTzl3OU11akRwVV9hcXNjUGtYREgzVFFjN1NLcndmbTdIWEQ4ZzVQY0pnT2ZRUjZfWHRJdlFWbGZWQWp5X1djR09TLUVRZmI2U0phd3o0VnZ3?oc=5",
+   "n": 5,
+   "text": "Funding headline, May 2026: \"IPONE Enters India With Premium Motorcycle Lubricants Backed By Motul\" (BBC TopGear India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbkVEN0JIam5vTTkxQ2dlYjFVbGdQamp2ZjdVVmtZenVNOXFJUUV3NWhjVG1kNnV3NHZjTW9VdXVib0lYbGgzekg1SG5Ed3g0RnpUcVJuVUM4cDd6Y3pHeE1oNVZwNnJTT0NUcVZnRTBtS04wbXRtcHFPWkJFQlBjVS1qMzkzQ0pCSHhRYS1VT0kzNk1SMWlHcHBxeEZkX1JaMlZSb3lkTEJaMkY4VllnTnoxQkNXNEdnUDloWWV2enlRem03Q1JrcThtMWQ1Z1BMQzZGSm1sNUszNkpPSm5jV0IxVzDSAeoBQVVfeXFMTUJlWVBNNjY5WnU3MUU5UEJrcTZDajBBdFdHcTNaQUozaG5KamhKRnRHS01nYW1iSU05eGphNXFDaDRVSmJpTFZnS0VmQk8wcUtVUVpMZl81YW1NcXhWaWNTdGxvLTZqWHh5LWVXUVdHNENiMnN2cTVDX1d1aVlTY21uODBkZEZhRzZjSUJPMW9YbWEyU2I0aGRvVmJCenluTWJjVVFTQTZXSFlKQWd3Yl9DQzFQM09idUhvT3pYRUwtSHB0YlRsdW9RME5UZjVZVXkyMDFaemd2aGh6a1lVWEl0eUd5Q3hfWFNn?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Shell launches new synthetic lubricant range, prices start at Rs 590 per litre\" (India Today)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sexual wellness products."
+   "n": 7,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Sexual wellness products."
   }
  ],
- "facts_hash": "df9971664429",
+ "facts_hash": "2c7d2926de8e",
  "id": "sexual_wellness",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Research on Indian consumers of sexual wellness products includes 15 papers in the database, with 3 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Drivers of buying most often named by research findings are income, age and demographics (5 papers), health and safety (3 papers), price and affordability (2 papers), and sustainability and ethics (2 papers)."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for sexual wellness products."
+   "text": "Research on Indian consumers of Sexual wellness products lists income, age and demographics as the most frequent drivers of buying."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months, the database holds 0 new brands named for Sexual wellness products."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on lubricants fell by 39% in the last 12 months, with Sexual wellness products performing 12 points worse than a typical product."
   }
  ]
 }

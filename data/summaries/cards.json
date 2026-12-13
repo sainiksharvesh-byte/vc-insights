@@ -1,24 +1,79 @@
 {
- "at": "2026-12-05T04:16:03+00:00",
- "dropped": 0,
+ "at": "2026-12-13T21:00:15+00:00",
+ "dropped": 1,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Credit and debit cards are in the database; 1 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Credit card': 246,503 in the last 12 months, -42% vs the 12 months before; the median product changed -27%, so Credit and debit cards did 15 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "140 research papers on Indian consumers of Credit and debit cards are in the database; 67 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (5 papers); perceived risk, privacy and security (4 papers); income, age and demographics (3 papers); appearance, self-image and status (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (40 papers); perceived risk, privacy and security (36 papers); income, age and demographics (34 papers); brand image, trust and loyalty (18 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: SBI (9), Axis Bank (9), Apple (8), Google (6), Mastercard (4), RuPay (4)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Credit and debit cards."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Advantage SBI Card (Sep 2026), Apple Pay (Sep 2026), Amazon Pay (Sep 2026), CheQ (Aug 2026), AU SFB (May 2026), Google (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSTZqNWE2ZmhHRGkzdTBMZWM1cm1EUFdaZC05LVZYLU5wYUVQclJqSjRuZDhveGZqTGRQeVFxNHY0ZDJIZWl3YjIxcE5DVzJ4NkhLOE1aSEdtUVpjVWl6ZjZBNnZteklBV01kNVBCRHhwVGQ5RWVCTG9jWnc0WGM5azliMlQtWU42dGczengxZTRsSVpYckZaQ0JzekFJZTU5dGg0MkEtV29UWUNvaWQxd09xVGwtdHhoOEotc3JINzlPeTc4Q1JkOGMyLU5mM3FWREp5bndhVzNsWGRJa3NhWGRlNA?oc=5",
+   "n": 6,
+   "text": "M&A headline, May 2026: \"Federal Bank Executes SCB India Credit Card Portfolio Acquisition\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmU0c0NtZHBoY0lrUnVJRWUtTEVHMmdfaHBSeDBfbXhETUo0bll5cWxZbGJXOXpoUDBlc3pNRVJ5b0piU3Y3aTdqcGNFaVJHQWhkS0x6ams5OUFUZXctSmkweHJuXzFDdEJOOXlHQThraW1CSGEtWF82eVRES1ZNT1JUY3VmZTZfaUdOWWdRUHhzN3RUdHZ2Q3NhY25aUQ?oc=5",
+   "n": 7,
+   "text": "M&A headline, May 2026: \"Federal Bank to buy StanChart India credit card book\" (Yahoo Finance)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTdMM0lhc1ppWjdBSWZ1MkxxVWlHOE1ZZGxjdDlRYXYyalRiS2U2bjhEV1dVZjNPX3ltRVAxNnVQeG5OSHNvcHF0TzlORlRXMVNxRWpXcDkzR2Z4bURVX3J1YWlXcl9RR2FiUE5RUGRGcExBQWp2eDl2U1Q4bmYzQVJaN25ESG9NcHJNMGtxSkpSTE42a3dWT0hPVmdDdUZrUlFtbnBVR1J0dGpkd0Y1eUlDcFY0ODF2WE1SNzg2Nlo3ZVBLcDg0MldB0gHXAUFVX3lxTE9sZ2laU3NtOTJEa0RPWlBmSmxMWWdiRi1KUTFhT3B4U1hHQ3ZvNlMtSGpmSFlKUloyMkoyRFNLZVFUYzhFQ1N5cjN1YnJJZGhGaGY1ZmdoTUZsZ3FoaC0xaGdVNlpMLTJabVQ3QWFHZnB1WUduNUp1NDM2Qlp6dmFNbHlYaHBBT1Yza3hBRWN4Q2NZMmRIcHRYNTNnOTB1S3JCdTdVeE01TFg1VFhZTFdaeE9XSTMtOVFfcEdqUWFtNXpOYjRIb1UxajBJRWI0YUpkR0gwYll3?oc=5",
+   "n": 8,
+   "text": "M&A headline, Apr 2026: \"Federal Bank to acquire select credit card portfolio of Standard Chartered India\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOamhMRmxNcDBYWFZpYk1WSEdSeV9kdjNPYjVVMXJERkpsTmZiMFdNSkRiaTQtVnRoRGh1Y2YwUTRtNG5YZjNzeFZmck1sYk82X1lIX2VjSE9ucVFOaklEQUlQZ1l2RGJUS3YtQmNZQVE4dElTS0paWklWN0U0RzE0cUE2UEYtUnBVRk5feHhiWGI1UWZhMWFMZE1uZmI2WHhvQmF5OHM1WFo4Q3lGSkZWdkZScUlVLURRR1Jwcm9tMm1SQ2Y2bmRyR2Qza1h1XzduVmswMVo5RHlLZw?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Introducing India's first entertainment-led credit card from HDFC Bank, Times Internet and Mastercard\" (Bilkul Online)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Air India and SBI Card to Launch Co-Branded Credit Card\" (https://safariindia.com/)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDYxTmNYVnFSVjViX1U1ZmhqREhGMl9yb2poMzlnVkY0ZzEzeGp1bGNyTi1PNlVFbmNfUlIzbUR1N0tnd29WY0h1Mk1mUHBDQlEwbXRhQVpUWjlsWENfVFZBWFEyMWpTdzM5aGZHbERRSDhGbXRsV3F2Xy1fQ3ktOTI3aEl3LWc5U2JkMWRJTDZVYkJYWDE5cTdwbEtzWU51endxN2pFeWMtNk0tcFc1em1GZncwdEFhWWV3VmFJNDQzSDg?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"HSBC Launches Apple Pay for Visa, Mastercard Credit Card Holders in India\" (marketscreener.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2NXTmhCVU85ZkVZSERBOFA4ZndMUUlkX3MwY1BuZVB0dWNfUzRsb3VEYVg0VUExUmZuRnRsT2hXQ2Q3NmpRUmpCYmlXbE5VT0o5ak9LYmIxb2FJOTllLWpTbTluTXVTSmRJQWNhb05HX0E0aFBzbzRlOFhFaVcyd25tYTh3dUhsOEJZRjhoNW9VMW5PaHpQcWlZZnNMWjlRSkRfZk53c015MHRjaVVlU3ZhYkJoQ1RpTkdZ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"HSBC India Launches Apple Pay for Visa and Mastercard Credit Cards\" (marketscreener.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOM1l5UjJsMnI0Y0UtYVJPRjdfQ3M2Vm1Pd3oyZXBVMmwwOE55N01HUkdjZm8xWFV0VUtTX1dua1RPZ3hjZlhQY04wTzMzbE9PekoxOGkxeklVR1JOZDlYNUtEVFpVNnVUcGhfMFdUNlNNb0YtU3QtREFtUmM0NFVsdXdMal9zSHB5amI5Zi1ZWDBmYmtXWTZpeUxUdEk3TW1aaGR0bW12OHVZTy1wMEdINjA5aG1fM3RqUkRQdmxxSUk2d2k5blo2SVl6T21odERqYVA2blVNNVB0SjZWREHSAeMBQVVfeXFMTnZpcXV6bkxjZnE5b1JsSXJyYTVRWGZDUktwdDN0a3ZyQTMxREtYNVBkbk1tS3EtMkV5bW1GQ2JnUlg3a3NlSEw3VnNLNHF5Ulk0MFNtU242RGJaRG91Tm5yb2R5MngtRjdYY1dHZzZ4QklTaUVGa2kyX1FtenBteEM1aEZZNFljdUVXc1lPeGVoTnJoY3dieHlEcmUzd0xCTmJKTjRHclFkY2FqZTFyUVpNaDBxWUozT0tqaUd0c2p5LWpaS1BUa2JMXy1wOHRRNmZhWWRfcW9jeTlSVVhrSjlzY0E?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Jan 2026: \"Credit cards in 2025: Tax clarity, RBI rules and a shift in spending\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 7 new brands named for Credit and debit cards."
   }
  ],
- "facts_hash": "da906bb57372",
+ "facts_hash": "42a7e6f250b1",
  "id": "cards",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +81,25 @@
    "facts": [
     1
    ],
-   "text": "Research on Indian consumers of credit and debit cards includes 15 papers in the database, with 1 published since 2024."
+   "text": "Interest in Credit and debit cards is falling compared with a typical product, which performed better than this category by 15 points over the last 12 months."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "The most frequent drivers of buying identified by research are convenience and availability (5 papers), perceived risk, privacy and security (4 papers), income, age and demographics (3 papers), and appearance, self-image and status (2 papers)."
+   "text": "The most active companies named in business headlines are SBI (9), Axis Bank (9), Apple (8), Google (6), Mastercard (4), and RuPay (4)."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for credit and debit cards."
+   "text": "Research findings name convenience and availability (40 papers) and perceived risk, privacy and security (36 papers) as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands launched in the last 12 months include Advantage SBI Card (Sep 2026), Apple Pay (Sep 2026), Amazon Pay (Sep 2026), CheQ (Aug 2026), AU SFB (May 2026), and Google (Dec 2025)."
   }
  ]
 }

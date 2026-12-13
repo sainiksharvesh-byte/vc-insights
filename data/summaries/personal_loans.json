@@ -1,44 +1,133 @@
 {
- "at": "2026-12-05T04:30:38+00:00",
+ "at": "2026-12-13T21:30:48+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Digital personal loans are in the database; 10 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Unsecured debt': 19,142 in the last 12 months, -34% vs the 12 months before; the median product changed -27%, so Digital personal loans did 7 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "48 research papers on Indian consumers of Digital personal loans are in the database; 38 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (4 papers); family, friends and social influence (3 papers); quality and performance (2 papers); brand image, trust and loyalty (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (12 papers); income, age and demographics (9 papers); sustainability and ethics (7 papers); quality and performance (6 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Moneyview (2), Fibe (2), Moneyboxx Finance (1), Moneyboxx go (1), Raama Finance (1), Rupya Lelo (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital personal loans."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Moneyboxx go (Dec 2026), Rupya Lelo (Nov 2026), NeoGrowth (Oct 2026), Moneyview (Sep 2026), Fibe (Jul 2026), KreditBee (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHNPSWpOemNXdkw2UmFtLXpyYXd0Q2JtQWlIUlZ3Q1V0RkRjWm53Z2FianM1Wk9UZjlndTNNRnBHZWI1b1FYSnhTZi00OFFmcGJCRGVmS2tWc2FGWFlTaG5ZSElBYnJLVWhNb1Y5Sy1OUlBTcFFYdXc1TjBCc2U5MHBVRzQ2NTZyby1GbXBIRHlBcTllWm5PbGF3?oc=5",
+   "n": 6,
+   "text": "Funding headline, Oct 2026: \"NeoGrowth Raises ₹85 Cr To Expand Digital Lending Capabilities\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdFc2aFJZT3NnNnNVNHV6ZHBlbXdjU1BBa0tscWZtXzFKbHhpUTN3ZWpMc0dscVg5WnV6eWtmY3hkX2lxUGllbmVEeF9VQ0I0NG1SVzhMdGE2d2p3akRPWUY0X0pJN2o3UEo3TmNENmZyVDBPQjNIc01jem5yakhUT3U4SngxVzVjcmVidzNMdjU4UDdHSlJfdHRxYkJwTUQ4YjdMVWoteUVuQk9vbVdjLVo5MG9vWnhxMy1kMFJDb2puVUc3UWNPeEI0bldsUWdiX1dDLXpxaUdxazVtTUxNTVhiZm93RmxXdDR3SzJjVWM2M3piUm1r0gH8AUFVX3lxTE5FVjNrdWpRc1BmUlhjNklaNTRDN3ZfZjBkWmUzMEUwQXNja0ZuX2daLXN3RkdfRUtCWWhGMTZ0YWw4YTJUbUZBX0lRMzh6WlVyRXJ2VXFnYWxDZjhHVnc0QnpaRTh6V09qU0VfU184WUxyRUc5VklNM3NGU2oxWUU0LWNoSFJpR3c0S2xNOGMyUzBpX1V1akkwTGdiY2pOMTc5VWNIVEgzYURnTnJabEdoQU5odFc0VVN0bzMzbmNFanNkV0pVQmxndUdVU3JiTkJEMTR4VGdBTkZ3S3VLMG94Zkp3Y0gycnZ4TjdwdkNERm1NR2xaLU9JNnZnNw?oc=5",
+   "n": 7,
+   "text": "Funding headline, Sep 2026: \"Digital lending platform Moneyview raises over Rs 327 crore via anchor book ahead of Rs 1,092-crore IPO\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2VNMWQ0dXRZV3RaTC1ZeUFnM2tNTmFiTUl1dm5sbkJlcDlyRnhlVTF0Z092ck9RVHg4a24yZkg2VmNWQ1U3YjdzbGROc1dsdEM0MnVaSjZBSkxHVlY0MzZKdUlrcVF5RElBd1YxMFNnTUFKNURtRWZ5UFkzSy05U0hIRjd0QW1mT2tmcU1hSVlZSXA3UXRieV92bnA0bjFFcHNqcdIBqgFBVV95cUxNSFdVVGJqTUpkSWhvUGVQb0NWRE1YTFJkdFViT2FYUHhxemFYWWZ4X2VGZTg5ZlhTWWxJVTRtNGNaTHFaY25IZ0FVNzRrSGU0MWs5SnBSUzRwUXppeUNoWDNkSmszaWRTbTVnUEFDWkgwTDlFZWVtZHVRWE9jYnNhRFNPaWhlamxLeVdTSmJWYkhqRkNIUnoxc2xFa3ZfSTFIZWwzWVlpcEt6UQ?oc=5",
+   "n": 8,
+   "text": "IPO headline, Sep 2026: \"Digital lending platform Fibe gets SEBI nod to launch IPO\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YSi10RTd1cUJmRTZVRkk1UHktN0VRVVlzQnN5amJjTjBLS2hrcnlSS0ZtcGtaOTB6S0pGSnhfQ0ZjMU4wb203Wi01SG5hZjBZMXc?oc=5",
+   "n": 9,
+   "text": "IPO headline, Sep 2026: \"Moneyview, an Indian fintech and digital lending platform, has halved the fresh issue in its proposed IPO to Rs 750 crore from Rs 1,500 crore. The company has also reduced the offer-for-sale (OFS) component to about 10.04 crore equity shares from up to 13.6\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElCS28wTFZqMllHLTVDTl9EN1ZwS21Nc1d5T1R5OHNvRnFUdDRIUDZLbGF5b1J0YnVwMDRJTmltelFWc2dyLTVuYWwwMVhodEZaRGxFcWRCTE16OWs3aW5FMjBULVJRN29KSFphcFNSY1l0NEx4TXh2LV9wWmdxcUtqZHBDb0p6NnZTaFc2Vmx0TnN1eHlYUk9uZ3ZoMjNFX1lN?oc=5",
+   "n": 10,
+   "text": "IPO headline, Jul 2026: \"Digital lending firm Fibe files draft papers for IPO with SEBI, eyes Rs 750 cr fresh issue\" (MediaNama)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSFk4M2Rka0JGdV9SVUN0QmxuWmwxNGpENzZReGRJYjNvQjBSb3dwQ1NJdVo5SzctZHFweTZMcUdxNEhJNTRMVW4xVFVRVFNmTFZ0dFhMaWR2cjV5Z2hjTXR6cUpsd2NsbWhXWnQ3dlJSdERySTVuQnh0S3JzMmlnT0hpVTZDREZ1VElzbkFwWW1DeFRvUlBXdGF5RDV6QTlMWVRmRmVSeTNkcVBMR3RVWHFjcjk3czVwbWlJVDlGX2s?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Moneyboxx Finance approves launch of digital lending app Moneyboxx go\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzlkUUgzZFRCY3dnYzVkVGstdXdFNGpieWtSYnkzMVJUV0R6cUZSSDAtMDdMN1pSR2U5ajFZLWk3bE9MeG5qbTVrZkRTQTlwNUZrbnlCVE8zYUY3N3diMTFEM21pbmtNTFl6cGw3aGRDdVhnM3RYTWJlTUhNR3Y5Ny1aMG1WWmFjN0Y3OXZUa0dJeXNGWEVvY2lOal9peXQ1Z216QzJIWVprQUtsendsOHEtaFg?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Raama Finance launches digital lending product Rupya Lelo\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWlDLTlsSGUzWW92N3F3SG84ZmxpT2FUcVItcTZSSk1sdnpJaGEwUGFCbkNnMnhzcG16WU1EdldhcjEwOVVrc1VjejA3dUlnc2w4eDdYR3Vpd2llbXBTM1hqWnZweWdhLVBnNmd0VDFTLWRvdFRicGlUeHVXTFJJVVBMYmk1N0thM2Y3QzY0QkFyRlhCbFc0ZTY2d3lHSXMwV1FhSzZoak9WV3dzbGMxeTZmdWFseG9sV3BsUzZoVjRCZ0V5ZlNPZGVydnRQRHZjb0Jn?oc=5",
+   "n": 13,
+   "text": "Launch headline, Sep 2026: \"India entering strong personal loan growth cycle as unsecured credit revives: UBS\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcjVUaHVhT0hVNjQ5d0xSYUIzeXJ0SDlOd2xnWklHOUdYN0xQalpJb2toXzJHMXFwUEE0dk8zdU1vbVBIMDZCMkd6dlhIcWhrR2FRTW9QTDJ1TUZqSGdrZnU2eExZbHpJQlU2N2tIOWJtR0FqTDN2cFdzSS1NeTlMclVSV0lGZ0Y2NEJfVlNjd2dYVEdFMS1CenhkaHZrZWfSAaQBQVVfeXFMTm5JclRZUENfMzJ2WVRqSFVQME8wdjZuQWZnRkFCd1pDa1Q0U1Q2NkNGYXpVanVDMmdjakFmc1VCZ1JxLUo3RTJhRGx1WjZINDJvX3J2ZEVRVkdpRHJ5TTRLTURTOW84c0toOW1pU20tV3JPTGJNWEpqY1N0ZnJXLXpJRjFkek5tcDVsV2FQeGR2akE3c254SWl3NWIzUXl1WHZtUEs?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Nov 2026: \"RBI’s New Digital Lending Rules 2026: What Consumers Should Know\" (Sangri Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRUN5QS05cTluU2haU2pld3FsLW15aUM1U2luNlNHMV85RTVVblZJZTZtUkk1bUJTUk5XQ01zeVVrX3hTTGNrdkNBclVoYWFza21RaGZBeldSTUpsVlRoYjBaTG5lRl9kU2E0Y0JZWmpOa3I0Y0dHUGotcS1tYW9YdldRYVZhR2pNbGI3T0M1bEdSZVNudS1HSFRYNWRNLUNnUDRoYk5ldVpndkxqSXlWZVBtUXdlUVN3YUF6XzQ2VGhidWZoWjUwWXFEZzEzTTE1TlltbdIB0AFBVV95cUxOUm9yOGNlVV9GMUN2SnFhVXE5VUZtYkxIelBZYVpXako2a0V5WWdINGNTT2p4NDY4d3BnMnB1T1dPTkxvSTdONDlPZW1OSS1MdGJmVDVrQjZ6OWZJVGNlbHlMaU4tOU4tb1VBcU84VEI5bWNJeERZUnA0VTEyZ1oycHpzMElpVHNXN2dad2xmbGNVeXJTeFdpN2ZYMkpwVm95aU1hb2w4NWt5SmVTLWJ5WkdfUldmdkpRYmVjZWxZR21GVEhVMW5TWEV3M21Ydnpj?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Nov 2023: \"India's tougher personal loan rules may force some NBFCs to tap bond market\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 16,
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 6 new brands named for Digital personal loans."
   }
  ],
- "facts_hash": "c8da8309a0c0",
+ "facts_hash": "b409f0974837",
  "id": "personal_loans",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16
    ],
-   "text": "The database contains 15 research papers on Indian consumers of Digital personal loans, with 10 published since 2024."
+   "text": "Digital lending activity in India includes six new brand launches and six funding or IPO headlines over the last 12 months."
   },
   {
    "facts": [
-    2
+    6,
+    7
    ],
-   "text": "Research findings name perceived risk, privacy and security (4 papers), family, friends and social influence (3 papers), quality and performance (2 papers), and brand image, trust and loyalty (2 papers) as the most often cited drivers of buying."
+   "text": "NeoGrowth raised ₹85 Cr in Oct 2026 to expand digital lending capabilities while Moneyview raised over Rs 327 crore via anchor book ahead of its IPO."
+  },
+  {
+   "facts": [
+    8,
+    11
+   ],
+   "text": "Fibe received SEBI nod to launch its IPO in Sep 2026 and Moneyboxx Finance approved the launch of Moneyboxx go in Dec 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital personal loans."
+   "text": "Research identifies perceived risk, privacy and security as the most often named drivers of buying among Indian consumers of Digital personal loans."
+  },
+  {
+   "facts": [
+    1,
+    13
+   ],
+   "text": "Despite headlines noting India entering a strong personal loan growth cycle in Sep 2026, Wikipedia readership for unsecured debt fell -34% with Digital personal loans performing 7 points worse than a typical product."
   }
  ]
 }

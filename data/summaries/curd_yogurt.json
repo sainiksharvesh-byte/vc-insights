@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:17:40+00:00",
+ "at": "2026-12-13T21:04:01+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Curd, yogurt and buttermilk are in the database; 4 were published since 2024."
+   "text": "26 research papers on Indian consumers of Curd, yogurt and buttermilk are in the database; 13 were published since 2024. Research output on the topic changed +87% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); family, friends and social influence (1 papers); health and safety (1 papers); price and affordability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (8 papers); health and safety (8 papers); perceived risk, privacy and security (4 papers); taste, smell and sensory appeal (3 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: smöoy (2), Epigamia (1), Heritage Foods (1), Myfroyoland (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: smöoy (2), Milky Mist (1), Epigamia (1), Heritage Foods (1), Myfroyoland (1)."
   },
   {
    "link": "#entrants",
@@ -48,33 +48,40 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Curd, yogurt and buttermilk."
   }
  ],
- "facts_hash": "5a0ee4a8a585",
+ "facts_hash": "7dbaec5bda49",
  "id": "curd_yogurt",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    5
+    2
    ],
-   "text": "In the last 12 months, smöoy (Aug 2026) is the only new brand named for Curd, yogurt and buttermilk."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Companies most often named in business headlines are smöoy (2), Epigamia (1), Heritage Foods (1), and Myfroyoland (1)."
+   "text": "Research output on Indian consumers of Curd, yogurt and buttermilk changed +87% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name income, age and demographics (3 papers) as the most frequent drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (8 papers), health and safety (8 papers), perceived risk, privacy and security (4 papers), and taste, smell and sensory appeal (3 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include smöoy (2), Milky Mist (1), Epigamia (1), Heritage Foods (1), and Myfroyoland (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Brands the news calls new in the last 12 months are smöoy (Aug 2026) and a French Brand Yogurt Factory which opened a new outlet in Hyderabad in Sep 2026."
   },
   {
    "facts": [
     9
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines for this category in the last 12 months."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Curd, yogurt and buttermilk."
   }
  ]
 }

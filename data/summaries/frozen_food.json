@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T15:24:20+00:00",
- "dropped": 0,
+ "at": "2026-12-13T21:14:11+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Frozen food are in the database; 2 were published since 2024."
+   "text": "8 research papers on Indian consumers of Frozen food are in the database; 6 were published since 2024. Research output on the topic changed +100% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); price and affordability (2 papers); habit and familiarity (1 papers); quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (7 papers); price and affordability (6 papers); quality and performance (4 papers); convenience and availability (4 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: McCain (3), Protein Pantry (2), Cargill (2), Sharrp Ventures (1), HyFun Foods (1), ITC (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: McCain Foods (2), Protein Pantry (2), Sharrp Ventures (1), HyFun Foods (1), Advent (1), IBF (1)."
   },
   {
    "link": "#entrants",
@@ -40,7 +40,7 @@
   {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmdDMWo1SlZ5dzIza0E5RFlMOHRHSXJCTG52a0tMSndhd25FSXZzbzJ2ME5pM2dzeFZrX2N3NnBuVGZLX2V4b28tRUg4WkFON0dmZlR4ZW0wYjNMSkhVVldvcXVEWm5tNGN0UENBU01GdmJKQjNvbEtjZWhib0FYOTZYYTd2c1FBNXpOcnozbDhlYkVFUkhKWVBWRHk3MVgzYnQ5SFppNENXVy1vemNYU0YzT2huM1oyMFMtSGgxMWw?oc=5",
    "n": 8,
-   "text": "Funding headline, Sep 2026: \"Protein Pantry Raises Rs 9 Cr Seed Funding to Scale In-House Frozen Food Manufacturing\" (ascendants.in)."
+   "text": "Funding headline, Sep 2026: \"Protein Pantry Raises Rs 9 Cr Seed Funding to Scale In-House Frozen Food Manufacturing\" (https://ascendants.in/)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmNSTVIwa3RTVndmeXpFN1czLTVNcjlYZ2l6ZVJpbXhZY1A3WGc3c21uSlptN25qMklxWElzRVVSQ3hJcjBYYUhBa3FUak9rNEpraFZ3TlpVTHExQWRvNGllRnpkbGxXRXZDVnF2VXZIR1B3ZGFaSGh4V0U4OU8yNFVlNE0tQzdNWUVGa01wUnUydHNOQWhJ?oc=5",
@@ -48,31 +48,42 @@
    "text": "IPO headline, May 2026: \"HyFun Foods Eyes 2028 IPO Amid India’s Frozen Food Boom\" (Kotak Neo)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdm5Uc0I0bHNSNkF3U1lfSmpEOFdtay1EQV9iV0lNdnkxbUd6YUlRNWRIdWl6N0o1OTgtSXJhcDhQYnVfQzIyRkV0LUJnci14MWpWZmNDSzJGNTNVbmRkbG9RME5wc2pFSGFzYWFLWDF6SVM1ckVmMFpwZ0pzQ21QUU10T3NDNWxCVjJreFNBMGZVdGgtR3VtUE9xNjI1ZDFtbkZnaTNCY0JMbTdzMlpMa0R3YVdGTFRJWGJtakIzR0pNYXdhR2tzdGFIcUxSSUR1Yk40MFVFX2xYUnJETWdraVJvajlzZldFM1dqaDJwdk9wN3JUa1FJ0gH8AUFVX3lxTE5nVjhmSjVLS2NRcEtQa255V2FZeVFrRGJOVGRwTHc4ZWFNdlJ0OHFsX09FUlMyVjdncVQxWnlZU1JQeHJOLVpUSEVUbndxZERfZ0JtZXR2TmNZdzd2RTVXeXV0dnFSeWdod3kzYTlTOFBnLTFndm9GYmxDZS1GX2gwLTFzQnZUVjE1ZnhodUZUcnJfT0FydlM1d21wUXNiYnRnX21NZlUzbnJaaTdOeDRhaS1VU3c2WHNuMnUwMWlHQktKQV9paXBtclNuTWdNamVsb1hVOWt1eXBnanU5Q0h1X3FySDdqNkNuMGRxZVhEbmM1N1VMaVcza3ozRg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFZ5WFRabDlabTVTUElvbkZwUFBBTjQ3LVJMQlRaZ05XbDFjamhNb2ctZjFVNTIyenh6MmhyYTI2RE9HeS1sUE82cWVMTGNKenNocmE1SEpqMHNDTGhEUjF2R1NVYmdFc0lBVmUzYnZHMFBnUjVKdkVmQVZOTEJhYzRCdzUxbDV2NWc5R1BpSXBMU0tBb3RUX1BPSnBRVGZ4a0lIYWVvX1NaaENkdmtvVEdhMEVtd00zaWpTWW1pTUrSAcYBQVVfeXFMTVlxTXlWXzNwanFVRzRiZU0zY2VFa2txNG1DUExNNUlmVXVabHJ6b29RbmFhNkJwalFOSUJiN3dPZWlHLUJlNF9Nc3BmdkI1Mi1GZ1p0WndoNHlDOXNyYmpNUXVjVzl3bkZMSm1ZZ0hMN0JyRU03d2ctYjhzendnNmVTSnNIVVNydktJNWlRR0Z3WmEzR0VkRW1IcnZrZmhQNjZOWmpqajZlRHdOQzJQdldwYktRZVVrNExMQjZZNldVbEFrb1ln?oc=5",
    "n": 10,
+   "text": "M&A headline, May 2026: \"Advent to invest $150mn for minority stake in frozen food maker IBF\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdm5Uc0I0bHNSNkF3U1lfSmpEOFdtay1EQV9iV0lNdnkxbUd6YUlRNWRIdWl6N0o1OTgtSXJhcDhQYnVfQzIyRkV0LUJnci14MWpWZmNDSzJGNTNVbmRkbG9RME5wc2pFSGFzYWFLWDF6SVM1ckVmMFpwZ0pzQ21QUU10T3NDNWxCVjJreFNBMGZVdGgtR3VtUE9xNjI1ZDFtbkZnaTNCY0JMbTdzMlpMa0R3YVdGTFRJWGJtakIzR0pNYXdhR2tzdGFIcUxSSUR1Yk40MFVFX2xYUnJETWdraVJvajlzZldFM1dqaDJwdk9wN3JUa1FJ0gH8AUFVX3lxTE5nVjhmSjVLS2NRcEtQa255V2FZeVFrRGJOVGRwTHc4ZWFNdlJ0OHFsX09FUlMyVjdncVQxWnlZU1JQeHJOLVpUSEVUbndxZERfZ0JtZXR2TmNZdzd2RTVXeXV0dnFSeWdod3kzYTlTOFBnLTFndm9GYmxDZS1GX2gwLTFzQnZUVjE1ZnhodUZUcnJfT0FydlM1d21wUXNiYnRnX21NZlUzbnJaaTdOeDRhaS1VU3c2WHNuMnUwMWlHQktKQV9paXBtclNuTWdNamVsb1hVOWt1eXBnanU5Q0h1X3FySDdqNkNuMGRxZVhEbmM1N1VMaVcza3ozRg?oc=5",
+   "n": 11,
    "text": "Regulation headline, Mar 2024: \"BigBasket eyes larger share of private label sales with new frozen foods brand\" (The Times of India)."
   },
   {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 2 new brands named for Frozen food."
+   "n": 12,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 2 new brands named for Frozen food."
   }
  ],
- "facts_hash": "1740cc598ee7",
+ "facts_hash": "a646cc499330",
  "id": "frozen_food",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "In the last 12 months, readers of the English Wikipedia article 'Frozen food' numbered 31,180, which is -21% vs the 12 months before."
+   "text": "Research output on Indian consumers of Frozen food changed +100% in the last 3 years vs the 3 before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are health and safety (7 papers), price and affordability (6 papers), quality and performance (4 papers), and convenience and availability (4 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines include McCain (3), Protein Pantry (2), Cargill (2), Sharrp Ventures (1), HyFun Foods (1), and ITC (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include McCain Foods (2), Protein Pantry (2), Sharrp Ventures (1), HyFun Foods (1), Advent (1), and IBF (1)."
   },
   {
    "facts": [
@@ -82,15 +93,39 @@
   },
   {
    "facts": [
-    3
+    6
    ],
-   "text": "Factors research findings name most often as drivers of buying are health and safety (2 papers), price and affordability (2 papers), habit and familiarity (1 papers), and quality and performance (1 papers)."
+   "text": "M&A headline, Oct 2026: \"McCain Foods acquires Indian frozen food company as relations with Canada thaw\" (The Globe and Mail)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "Funding headline, Sep 2026: \"Delhi-based frozen food brand Protein Pantry raises Rs 9 crore from Sharrp Ventures, other investors\" (Indian Startup News)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "Funding headline, Sep 2026: \"Protein Pantry Raises Rs 9 Cr Seed Funding to Scale In-House Frozen Food Manufacturing\" (https://ascendants.in/)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "M&A headline, May 2026: \"Advent to invest $150mn for minority stake in frozen food maker IBF\" (Moneycontrol.com)."
   },
   {
    "facts": [
     11
    ],
-   "text": "The database holds 4 funding, M&A or IPO headlines and 2 new brands named for Frozen food in the last 12 months."
+   "text": "Regulation headline, Mar 2024: \"BigBasket eyes larger share of private label sales with new frozen foods brand\" (The Times of India)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 2 new brands named for Frozen food."
   }
  ]
 }

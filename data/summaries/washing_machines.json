@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:56:48+00:00",
+ "at": "2026-12-13T21:41:50+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,77 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Washing machines are in the database; 3 were published since 2024."
+   "text": "18 research papers on Indian consumers of Washing machines are in the database; 6 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); price and affordability (2 papers); quality and performance (1 papers); convenience and availability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (6 papers); brand image, trust and loyalty (5 papers); price and affordability (2 papers); convenience and availability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Haier (7), LG (6), AKAI (5), Hisense (5), Acerpure (2), Itel (2)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Washing machines."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: M70 LED TVs (Oct 2026), Hisense India (Jul 2026), Hisense (Jul 2026), LG (May 2026), Thomson (Mar 2026), AKAI (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMEU3Z3ZhTUVMcXFDcEl2Rkcxc0YtVkNaUTJtZ1NaSEdGNzlGT19yVTdFOHB1Z0gzdk5oenN2bWdoekQtaTFnTEpQMXV2b2pMVUo1LUpveTlWMG9ZZEQ1LVY4SXdiLVJYZDd6dWdpVWE5NF8yc1NZbDFza2tpVFYyVUp0aVBrTEQ2MFZORDZ4YzZFMkxxUVZGNl9QaDZLR0p2dUxNaHM1dThUaTZYQXd4a1EzUjBqVkpqcXlGM20xaE9wd1h0Q1ZHTXlSLUYyQjVWbDl5dk54Z2E0LUd6VkFJUTdkWFBBdDVISzc1Wm1IMkJ0R3pkenVnaDJjaExIb21XR0ZWQlkzbmxHand4a1BVNWFRRURXWkM3bzliemdOVFdhNmRadkhTN19qR3LSAbICQVVfeXFMTTY1R0FFRVJnZEVnS1ZacWVPdUNIRzZOek9zcG9vQ3dpTDcyTEFYekVMYmNFVzgyUXFTbDJmRDVtVHF5MndqdHpybUY4OEI2dTA4UkhFRHJtY0Q3dFRtV3AzalJpZ1RsZjFpaXlBN1h5MmpjLXBjbkFudkkzS3gwZzRFWXNHNXN5X3hkTjdQVFMxWWZsbUkxZG9LSy1GUjk2VG43WjBuSml4QUp3V3ZxM3JZSU5kdk9iV2FSLXB6MlVDb2RwdmpwVlZwblJDYk5FZ0U3OExTSTlxX3lNRkprSGpBcDM1SVpoektxbkY1cGtRelh1Z1g1R0hnNXBMeVB2aVFEVndsRXFkVWtxQ1RLZGI4MGFVTFN5S2sxQkROY2ROTHFMZDFyZ1BfOXU1LTRTcEZn?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Acerpure launches its first-ever washing machines in India, starting at Rs 9,999 and Chill AC range with\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSy03OXY0bWd2NFFLcEd3Vmctb3Q0Q1dHQ1ZzV3paMU5KeUx5QWd1MlFPYlBEdV9hZFl3dDQyZjNWUUg2RUM4TzJpYmkzTHhDVXpuX0o3UUhvNkVvZ3NPeS1MaDFVTXVTaG00OVI4cl9sSFJtaU9Vd3lTYWhUd3RRcFk2a2phVFF4OHE1ODBNWXNNRHNoMFRtZlBmR0VWNm5YZ3lqcXJRWHNncEtmRm9vajRqTXVwU040UU40NQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Acerpure Enters India's Washing Machine Market, Launches PINOKI ACs\" (siliconindiahomes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQkl4ZllTX3gwb3U2QzlibWdmSEZpTGJ5RDJjWFlfQjJCV3g1QzR0U083OU9aUzJZekJNREpYV1I2UGE5RWR1d2pReWx4NE5qbHZoUFYwc21CSlZLbFJpaHFaUTFtNGl4LUhLT2NRZ0N6czhwajVCLUs1S2F0RzFCQUFyNEpVeEhNOEVSRjViQk4xZHRTS1VyUUVCVi16UVA3UG1RN3E1UFZ3VHRfcThqZkZnbnVGY0lRSUVqTWJ5RW1LbDJDdk5WVC1hRVY3Y0VodHQtT3NMMUJ5Nm5IamhCc1BfZkROSlhCZjU4MWxOVU9lTnRPeFRFUTdB0gH_AUFVX3lxTFBEY1B5QlNjZ2dzTXdaU3NHeE41Q1RQUXBMVS1vcEszOUpCaElyci1ON3FYbUZHcFdpeFNoOWx5NFc4YTB4cElDTUdvTjlpeFVRanZFWTdTZndKWHEyS2dOMjd3RzdNYmZhSHI2TldiNmhVV3E5Zk9zMEowQmwtVV9fNlM2eTF5MTA3NXJiWlllazhBRlVzaTRtNkNIV1VjQXhFQndKcm40TGh3dlMwa2JiSW5CN0ZLRWxXTER6OEdNVWl5b2pEd3VNYzRxbFJaT0szUUxZc1NQYmVSMFdCcFNZWmFpTFBtVHJCM3RvdXBZb2E5ZjFQbEJpUGtXMF9oSQ?oc=5",
+   "n": 8,
+   "text": "Launch headline, Oct 2026: \"Haier unveils In-Vista refrigerator, M3 washing machine and Mini LED TVs: Price, features and availability\" (India TV News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWWdybUVmRnBPUXNXdmlOdHB1SjFfbTZOUzI4ak90eVBScDYxeEdKcHd0c05LNXptb1pMSXo0T0ozN19rYjcwQUkxbk42QmlVa1hKbmY0RjRBZkFja2J2UjZoZ05HSk5qZzJWSVNXdXpOZTdfSHNRLVNvV0xSSDVOUV9wZ1VBTTJiNEpjWTRVMjhFb2N0UnMwWUVtNEZfaXdtanFlb2lqeDN0UFJyQkUwdlZUM2lfckRsSWhHdXVWdTZOcHlEdjNmanZjaUE1VUtaclg5SFpLX0FUTFnSAeABQVVfeXFMUDdwUkZQaG56aVdiemx3R3o2WW5fa0RtWDNkWExweVBEaTF4ZXRPZWoxLUVKUXpLVmpScE9mSlpoZEhUQmd5MHlrYzJQczN0N3NLc1FlWjVyODFoWmRfUXNPOWhEUm9QemFOM0dXTWhncjV3UVRXWVAycTRpaURkZnFFZHNmUU1VME5pd1JSTURqQUVkVkUzWm43LUJ5TnpDREF4WlhSakNiY1pYTEtScjV1OG5MYlJUNHdDa1l5UVcyNlJnOFZld0dwaXpZLVF2eGU4VjE2SURxdFc1ZzFLcGk?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"Haier launches washing machine with AI inside it, brings M70 LED TVs to India\" (India Today)."
+  },
+  {
+   "link": "#entrants",
+   "n": 10,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 6 new brands named for Washing machines."
   }
  ],
- "facts_hash": "dfa916c6b1f1",
+ "facts_hash": "98a027c94033",
  "id": "washing_machines",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4,
+    6
    ],
-   "text": "Readership of the English Wikipedia article 'Washing machine' was 131,945 in the last 12 months, representing -21% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Washing machines did 6 points better than a typical product."
+   "text": "Haier is the most active company with seven mentions, followed by LG with six, while Acerpure launched its first washing machines in India in November 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (2 papers), price and affordability (2 papers), quality and performance (1 papers), and convenience and availability (1 papers)."
+   "text": "Research identifies quality and performance as the primary drivers of buying decisions, supported by brand image and trust."
   },
   {
    "facts": [
-    4
+    1
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Washing machines."
+   "text": "The category performed six points better than a typical product despite a decline in Wikipedia readership compared to the previous year."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "No funding, M&A, or IPO headlines were recorded for this sector in the last 12 months."
   }
  ]
 }

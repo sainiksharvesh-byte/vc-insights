@@ -1,11 +1,11 @@
 {
- "at": "2026-12-07T18:31:32+00:00",
+ "at": "2026-12-13T21:31:53+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Plus-size clothing': 16,918 in the last 12 months, -53% vs the 12 months before; the median product changed -27%, so Plus-size fashion did 25 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Plus-size clothing': 16,918 in the last 12 months, -53% vs the 12 months before; the median product changed -27%, so Plus-size fashion did 26 points worse than a typical product."
   },
   {
    "link": "#research",
@@ -18,38 +18,43 @@
    "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); quality and performance (1 papers); brand image, trust and loyalty (1 papers); advertising and promotion (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjNjVGI3dDZCM3k2LU51bzB5RVZDX1FMNlEzTlhpclpYYlRlNGl6QjhmMlpNd1VFV01vRm9qUWNQbW13OG1zOHpvcU50NTBaNFlQZkV1ZGVRalkxaThzZGhzZmVWX2Y4MXp6NGt6Vld6M0VPMm1GdmQwekZnZDFaYVdyQ3F1TTFMMm9VaDFQd2NoWURCV3o3S3hDVk5zR0t0NU53?oc=5",
    "n": 4,
+   "text": "Regulation headline, Aug 2021: \"Championing inclusivity: 10 homegrown labels that make stylish, plus-size clothing\" (Luxebook India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plus-size fashion."
   }
  ],
- "facts_hash": "14caf516829b",
+ "facts_hash": "e6af1de80ce3",
  "id": "plus_size",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    5
    ],
-   "text": "Readership of the English Wikipedia article 'Plus-size clothing' was 16,918 in the last 12 months, representing a -53% decline versus the previous 12 months."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plus-size fashion."
   },
   {
    "facts": [
     1
    ],
-   "text": "The median product changed -27%, so Plus-size fashion did 25 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Plus-size clothing' were 16,918 in the last 12 months, -53% vs the 12 months before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name price and affordability (1 papers), quality and performance (1 papers), brand image, trust and loyalty (1 papers), and advertising and promotion (1 papers) as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying include price and affordability (1 papers), quality and performance (1 papers), brand image, trust and loyalty (1 papers), and advertising and promotion (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plus-size fashion."
+   "text": "A regulation headline from Aug 2021 in Luxebook India mentioned 'Championing inclusivity: 10 homegrown labels that make stylish, plus-size clothing'."
   }
  ]
 }
