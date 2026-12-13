@@ -1,0 +1,13 @@
+{
+ "fetched_at": "2026-12-13T14:58:55+00:00",
+ "found": 3,
+ "full_at": "2026-12-13T14:58:55+00:00",
+ "id": "home_fragrance",
+ "papers": [],
+ "query": "(\"scented candles\" OR \"reed diffuser\" OR \"home fragrance\" OR \"scented candle\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2024": 2,
+  "2025": 1
+ }
+}

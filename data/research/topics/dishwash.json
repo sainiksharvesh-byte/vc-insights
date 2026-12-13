@@ -1,0 +1,23 @@
+{
+ "fetched_at": "2026-12-13T14:56:49+00:00",
+ "found": 16,
+ "full_at": "2026-12-13T14:56:49+00:00",
+ "id": "dishwash",
+ "papers": [],
+ "query": "(dishwash OR \"dish wash\" OR \"dishwashing liquid\" OR dishwasher) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2010": 1,
+  "2012": 1,
+  "2013": 1,
+  "2014": 1,
+  "2015": 1,
+  "2016": 1,
+  "2017": 1,
+  "2022": 1,
+  "2023": 1,
+  "2024": 1,
+  "2025": 3,
+  "2026": 3
+ }
+}

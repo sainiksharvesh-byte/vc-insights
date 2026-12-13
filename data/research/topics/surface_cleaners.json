@@ -1,0 +1,35 @@
+{
+ "fetched_at": "2026-12-13T14:57:08+00:00",
+ "found": 79,
+ "full_at": "2026-12-13T14:57:08+00:00",
+ "id": "surface_cleaners",
+ "papers": [
+  "W7160278084",
+  "W4410467869"
+ ],
+ "query": "(\"floor cleaner\" OR \"toilet cleaner\" OR \"surface cleaner\" OR disinfectant) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4410467869": 0.2517,
+  "W7160278084": 1.2998
+ },
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2008": 1,
+  "2010": 2,
+  "2011": 2,
+  "2012": 7,
+  "2013": 5,
+  "2014": 2,
+  "2016": 2,
+  "2018": 1,
+  "2019": 3,
+  "2020": 13,
+  "2021": 10,
+  "2022": 8,
+  "2023": 1,
+  "2024": 4,
+  "2025": 10,
+  "2026": 6
+ }
+}

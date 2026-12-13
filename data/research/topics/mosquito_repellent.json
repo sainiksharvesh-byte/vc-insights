@@ -1,0 +1,41 @@
+{
+ "fetched_at": "2026-12-13T14:58:44+00:00",
+ "found": 37,
+ "full_at": "2026-12-13T14:58:44+00:00",
+ "id": "mosquito_repellent",
+ "papers": [
+  "W3089374382",
+  "W4405197704",
+  "W7160215368",
+  "W2973865305",
+  "W4412743161"
+ ],
+ "query": "(\"mosquito repellent\" OR \"mosquito repellents\" OR \"mosquito coil\" OR \"anti-mosquito\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2973865305": 0.3709,
+  "W3089374382": 0.7722,
+  "W4405197704": 0.6659,
+  "W4412743161": 0.112,
+  "W7160215368": 0.4802
+ },
+ "years": {
+  "2005": 1,
+  "2008": 1,
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2012": 2,
+  "2013": 3,
+  "2014": 1,
+  "2015": 1,
+  "2016": 2,
+  "2017": 1,
+  "2019": 3,
+  "2020": 4,
+  "2022": 2,
+  "2023": 3,
+  "2024": 1,
+  "2025": 6,
+  "2026": 3
+ }
+}

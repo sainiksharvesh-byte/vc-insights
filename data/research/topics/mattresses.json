@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-13T14:53:54+00:00",
+ "found": 31,
+ "full_at": "2026-12-13T14:53:54+00:00",
+ "id": "mattresses",
+ "papers": [
+  "W7203973635"
+ ],
+ "query": "(mattress OR mattresses) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7203973635": 1.0
+ },
+ "years": {
+  "2008": 2,
+  "2010": 1,
+  "2011": 3,
+  "2013": 3,
+  "2017": 1,
+  "2018": 3,
+  "2020": 1,
+  "2022": 2,
+  "2023": 3,
+  "2024": 1,
+  "2025": 4,
+  "2026": 7
+ }
+}

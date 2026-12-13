@@ -1,0 +1,45 @@
+{
+ "fetched_at": "2026-12-13T14:57:37+00:00",
+ "found": 48,
+ "full_at": "2026-12-13T14:57:37+00:00",
+ "id": "laundry_services",
+ "papers": [
+  "W2972485927",
+  "W4384965353",
+  "W2230278707",
+  "W3208436452",
+  "W7204965008",
+  "W7155075359",
+  "W7217910687",
+  "W7236131173"
+ ],
+ "query": "(\"laundry service\" OR \"dry cleaning\" OR \"home services\" OR \"house cleaning service\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2230278707": 1.2278,
+  "W2972485927": 1.5147,
+  "W3208436452": 1.0752,
+  "W4384965353": 1.4084,
+  "W7155075359": 1.0594,
+  "W7204965008": 1.0648,
+  "W7217910687": 1.02,
+  "W7236131173": 0.8373
+ },
+ "years": {
+  "2008": 1,
+  "2010": 2,
+  "2011": 2,
+  "2012": 1,
+  "2013": 1,
+  "2014": 1,
+  "2015": 1,
+  "2016": 2,
+  "2019": 4,
+  "2020": 1,
+  "2021": 3,
+  "2022": 7,
+  "2023": 3,
+  "2024": 2,
+  "2025": 8,
+  "2026": 9
+ }
+}

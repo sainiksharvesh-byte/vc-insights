@@ -1,0 +1,21 @@
+{
+ "fetched_at": "2026-12-13T14:58:07+00:00",
+ "found": 21,
+ "full_at": "2026-12-13T14:58:07+00:00",
+ "id": "tissue_paper",
+ "papers": [],
+ "query": "(\"tissue paper\" OR \"toilet paper\" OR \"toilet roll\" OR \"kitchen towel\" OR \"facial tissue\" OR \"wet wipes\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2007": 2,
+  "2011": 2,
+  "2013": 2,
+  "2014": 1,
+  "2016": 1,
+  "2018": 3,
+  "2020": 2,
+  "2021": 2,
+  "2022": 3,
+  "2026": 3
+ }
+}

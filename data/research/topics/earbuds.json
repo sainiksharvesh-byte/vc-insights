@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-13T15:00:25+00:00",
+ "found": 44,
+ "full_at": "2026-12-13T15:00:25+00:00",
+ "id": "earbuds",
+ "papers": [
+  "W4311343214",
+  "W7240551168",
+  "W4392842785",
+  "W7169664833",
+  "W7204207865",
+  "W7105895310",
+  "W4396789098"
+ ],
+ "query": "(earbuds OR TWS OR \"true wireless\" OR headphones OR earphones OR neckband) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4311343214": 1.297,
+  "W4392842785": 0.9502,
+  "W4396789098": 0.2433,
+  "W7105895310": 0.3623,
+  "W7169664833": 0.92,
+  "W7204207865": 0.8141,
+  "W7240551168": 1.0
+ },
+ "years": {
+  "2005": 1,
+  "2008": 2,
+  "2010": 3,
+  "2011": 1,
+  "2012": 1,
+  "2014": 2,
+  "2015": 2,
+  "2018": 3,
+  "2019": 2,
+  "2021": 2,
+  "2022": 3,
+  "2023": 2,
+  "2024": 4,
+  "2025": 6,
+  "2026": 10
+ }
+}

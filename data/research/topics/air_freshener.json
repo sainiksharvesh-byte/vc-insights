@@ -1,0 +1,23 @@
+{
+ "fetched_at": "2026-12-13T14:57:20+00:00",
+ "found": 6,
+ "full_at": "2026-12-13T14:57:20+00:00",
+ "id": "air_freshener",
+ "papers": [
+  "W2004773779",
+  "W4410467869"
+ ],
+ "query": "(\"air freshener\" OR \"air fresheners\" OR \"room freshener\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2004773779": 0.7033,
+  "W4410467869": 0.5537
+ },
+ "years": {
+  "2011": 1,
+  "2019": 1,
+  "2022": 1,
+  "2023": 1,
+  "2024": 1,
+  "2025": 1
+ }
+}

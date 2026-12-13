@@ -1,0 +1,31 @@
+{
+ "fetched_at": "2026-12-13T14:58:37+00:00",
+ "found": 41,
+ "full_at": "2026-12-13T14:58:37+00:00",
+ "id": "pooja_items",
+ "papers": [
+  "W4400740031",
+  "W7230040067"
+ ],
+ "query": "(agarbatti OR \"incense sticks\" OR dhoop OR \"pooja essentials\" OR \"puja items\" OR camphor) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4400740031": 1.1253,
+  "W7230040067": 0.9684
+ },
+ "years": {
+  "2012": 1,
+  "2013": 2,
+  "2014": 1,
+  "2015": 1,
+  "2017": 1,
+  "2018": 2,
+  "2019": 1,
+  "2020": 2,
+  "2021": 3,
+  "2022": 4,
+  "2023": 6,
+  "2024": 6,
+  "2025": 3,
+  "2026": 8
+ }
+}

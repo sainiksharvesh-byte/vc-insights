@@ -1,0 +1,18 @@
+{
+ "fetched_at": "2026-12-13T15:00:04+00:00",
+ "found": 12,
+ "full_at": "2026-12-13T15:00:04+00:00",
+ "id": "power_banks_chargers",
+ "papers": [],
+ "query": "(\"power bank\" OR \"power banks\" OR \"fast charger\" OR \"charging cable\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2016": 1,
+  "2018": 1,
+  "2020": 1,
+  "2021": 2,
+  "2024": 1,
+  "2025": 2,
+  "2026": 4
+ }
+}

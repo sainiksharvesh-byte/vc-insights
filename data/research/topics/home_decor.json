@@ -1,0 +1,30 @@
+{
+ "fetched_at": "2026-12-13T14:54:06+00:00",
+ "found": 27,
+ "full_at": "2026-12-13T14:54:06+00:00",
+ "id": "home_decor",
+ "papers": [
+  "W7133961040",
+  "W4416281572",
+  "W3092216951",
+  "W7117681876"
+ ],
+ "query": "(\"home decor\" OR \"home décor\" OR \"wall art\" OR \"decor items\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3092216951": 0.3078,
+  "W4416281572": 1.3716,
+  "W7117681876": 0.2923,
+  "W7133961040": 1.4348
+ },
+ "years": {
+  "2006": 1,
+  "2011": 2,
+  "2016": 2,
+  "2020": 2,
+  "2022": 3,
+  "2023": 4,
+  "2024": 1,
+  "2025": 7,
+  "2026": 5
+ }
+}

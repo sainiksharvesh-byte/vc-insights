@@ -1,0 +1,44 @@
+{
+ "fetched_at": "2026-12-13T14:56:27+00:00",
+ "found": 116,
+ "full_at": "2026-12-13T14:56:27+00:00",
+ "id": "water_bottles",
+ "papers": [
+  "W2309474042",
+  "W7134126776",
+  "W4390488592",
+  "W4292183553",
+  "W7221280418",
+  "W7127040083"
+ ],
+ "query": "(\"water bottle\" OR \"water bottles\" OR flask OR tumbler OR \"steel bottle\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2309474042": 1.7317,
+  "W4292183553": 0.5243,
+  "W4390488592": 0.7122,
+  "W7127040083": 0.2102,
+  "W7134126776": 1.5593,
+  "W7221280418": 0.4812
+ },
+ "years": {
+  "2005": 1,
+  "2008": 2,
+  "2009": 1,
+  "2010": 4,
+  "2011": 2,
+  "2012": 6,
+  "2013": 5,
+  "2014": 6,
+  "2015": 1,
+  "2016": 4,
+  "2018": 1,
+  "2019": 4,
+  "2020": 4,
+  "2021": 4,
+  "2022": 3,
+  "2023": 2,
+  "2024": 7,
+  "2025": 17,
+  "2026": 42
+ }
+}

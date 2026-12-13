@@ -1,0 +1,43 @@
+{
+ "fetched_at": "2026-12-13T14:55:30+00:00",
+ "found": 46,
+ "full_at": "2026-12-13T14:55:30+00:00",
+ "id": "chimney",
+ "papers": [
+  "W4283008834",
+  "W3090319837",
+  "W3216764763",
+  "W4386002475",
+  "W4391283694"
+ ],
+ "query": "(\"kitchen chimney\" OR chimneys OR \"gas hob\" OR \"gas stove\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3090319837": 1.3484,
+  "W3216764763": 1.1116,
+  "W4283008834": 1.4049,
+  "W4386002475": 1.094,
+  "W4391283694": 1.0183
+ },
+ "years": {
+  "2005": 1,
+  "2007": 1,
+  "2008": 1,
+  "2009": 2,
+  "2010": 1,
+  "2011": 2,
+  "2012": 2,
+  "2013": 1,
+  "2014": 2,
+  "2016": 1,
+  "2017": 1,
+  "2018": 3,
+  "2019": 1,
+  "2020": 4,
+  "2021": 3,
+  "2022": 3,
+  "2023": 4,
+  "2024": 3,
+  "2025": 4,
+  "2026": 6
+ }
+}

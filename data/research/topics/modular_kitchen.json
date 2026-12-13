@@ -1,0 +1,47 @@
+{
+ "fetched_at": "2026-12-13T14:54:18+00:00",
+ "found": 58,
+ "full_at": "2026-12-13T14:54:18+00:00",
+ "id": "modular_kitchen",
+ "papers": [
+  "W7128296729",
+  "W7136221771",
+  "W2755274360",
+  "W4409592223",
+  "W4396240325",
+  "W4409737742",
+  "W7216552454",
+  "W7196969124"
+ ],
+ "query": "(\"modular kitchen\" OR \"home interiors\" OR \"interior design\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2755274360": 1.3903,
+  "W4396240325": 1.0772,
+  "W4409592223": 1.1618,
+  "W4409737742": 1.0661,
+  "W7128296729": 1.4261,
+  "W7136221771": 1.4108,
+  "W7196969124": 0.3147,
+  "W7216552454": 0.7613
+ },
+ "years": {
+  "2005": 1,
+  "2006": 1,
+  "2008": 1,
+  "2009": 3,
+  "2010": 1,
+  "2013": 4,
+  "2014": 2,
+  "2015": 2,
+  "2016": 1,
+  "2017": 6,
+  "2019": 4,
+  "2020": 3,
+  "2021": 4,
+  "2022": 2,
+  "2023": 1,
+  "2024": 1,
+  "2025": 10,
+  "2026": 11
+ }
+}

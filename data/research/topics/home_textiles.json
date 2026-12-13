@@ -1,0 +1,39 @@
+{
+ "fetched_at": "2026-12-13T14:54:11+00:00",
+ "found": 92,
+ "full_at": "2026-12-13T14:54:11+00:00",
+ "id": "home_textiles",
+ "papers": [
+  "W2955006753",
+  "W2755274360"
+ ],
+ "query": "(bedsheets OR \"bed linen\" OR curtains OR \"home textiles\" OR towels) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2755274360": 0.9694,
+  "W2955006753": 1.0128
+ },
+ "years": {
+  "2005": 1,
+  "2006": 1,
+  "2007": 1,
+  "2008": 1,
+  "2009": 3,
+  "2010": 1,
+  "2011": 4,
+  "2012": 1,
+  "2013": 5,
+  "2014": 3,
+  "2015": 1,
+  "2016": 1,
+  "2017": 7,
+  "2018": 4,
+  "2019": 7,
+  "2020": 9,
+  "2021": 8,
+  "2022": 5,
+  "2023": 5,
+  "2024": 7,
+  "2025": 3,
+  "2026": 14
+ }
+}

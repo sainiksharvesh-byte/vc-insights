@@ -1,0 +1,32 @@
+{
+ "fetched_at": "2026-12-13T14:54:37+00:00",
+ "found": 18,
+ "full_at": "2026-12-13T14:54:37+00:00",
+ "id": "induction_cooktop",
+ "papers": [
+  "W4283008834",
+  "W3090319837",
+  "W3216764763",
+  "W4386002475",
+  "W4391283694"
+ ],
+ "query": "(\"induction cooktop\" OR \"gas stove\" OR \"kitchen chimney\" OR cooktop) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3090319837": 1.4646,
+  "W3216764763": 1.1931,
+  "W4283008834": 1.5316,
+  "W4386002475": 1.18,
+  "W4391283694": 1.0976
+ },
+ "years": {
+  "2011": 1,
+  "2019": 1,
+  "2020": 2,
+  "2021": 2,
+  "2022": 1,
+  "2023": 3,
+  "2024": 3,
+  "2025": 3,
+  "2026": 2
+ }
+}

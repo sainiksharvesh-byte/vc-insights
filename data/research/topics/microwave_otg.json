@@ -1,0 +1,49 @@
+{
+ "fetched_at": "2026-12-13T14:56:24+00:00",
+ "found": 204,
+ "full_at": "2026-12-13T14:56:24+00:00",
+ "id": "microwave_otg",
+ "papers": [
+  "W3123172850",
+  "W7219532536",
+  "W7225900814",
+  "W7241659240",
+  "W2417696988",
+  "W1920331176",
+  "W3198869844"
+ ],
+ "query": "(\"microwave oven\" OR microwave OR OTG OR \"oven toaster grill\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1920331176": 0.1899,
+  "W2417696988": 0.7203,
+  "W3123172850": 1.0449,
+  "W3198869844": 0.0956,
+  "W7219532536": 0.8058,
+  "W7225900814": 0.7463,
+  "W7241659240": 0.7335
+ },
+ "years": {
+  "2005": 4,
+  "2006": 2,
+  "2007": 4,
+  "2008": 6,
+  "2009": 5,
+  "2010": 4,
+  "2011": 6,
+  "2012": 12,
+  "2013": 7,
+  "2014": 9,
+  "2015": 8,
+  "2016": 3,
+  "2017": 5,
+  "2018": 4,
+  "2019": 9,
+  "2020": 17,
+  "2021": 14,
+  "2022": 9,
+  "2023": 12,
+  "2024": 13,
+  "2025": 24,
+  "2026": 27
+ }
+}

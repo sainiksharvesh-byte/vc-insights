@@ -1,0 +1,24 @@
+{
+ "fetched_at": "2026-12-13T14:58:18+00:00",
+ "found": 12,
+ "full_at": "2026-12-13T14:58:18+00:00",
+ "id": "garbage_bags",
+ "papers": [
+  "W4413220545"
+ ],
+ "query": "(\"garbage bags\" OR \"garbage bag\" OR \"trash bags\" OR \"cling wrap\" OR \"aluminium foil\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4413220545": 0.1876
+ },
+ "years": {
+  "2012": 1,
+  "2015": 1,
+  "2016": 1,
+  "2020": 1,
+  "2021": 2,
+  "2023": 1,
+  "2024": 1,
+  "2025": 2,
+  "2026": 2
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-13T14:59:52+00:00",
+ "found": 42,
+ "full_at": "2026-12-13T14:59:52+00:00",
+ "id": "tablets",
+ "papers": [],
+ "query": "(iPad OR \"Android tablet\" OR \"tablet PC\" OR \"Galaxy Tab\" OR \"tablets for students\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2011": 4,
+  "2012": 3,
+  "2013": 1,
+  "2014": 2,
+  "2015": 4,
+  "2016": 2,
+  "2017": 5,
+  "2018": 1,
+  "2019": 2,
+  "2020": 6,
+  "2022": 2,
+  "2023": 3,
+  "2024": 3,
+  "2025": 1,
+  "2026": 3
+ }
+}

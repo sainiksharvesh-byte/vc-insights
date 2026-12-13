@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-13T14:59:44+00:00",
+ "found": 73,
+ "full_at": "2026-12-13T14:59:44+00:00",
+ "id": "mobile_accessories",
+ "papers": [],
+ "query": "(\"power bank\" OR chargers OR \"mobile accessories\" OR \"phone case\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2006": 4,
+  "2008": 2,
+  "2011": 1,
+  "2013": 2,
+  "2015": 1,
+  "2016": 2,
+  "2017": 1,
+  "2018": 3,
+  "2019": 1,
+  "2020": 1,
+  "2021": 3,
+  "2022": 6,
+  "2023": 4,
+  "2024": 10,
+  "2025": 12,
+  "2026": 20
+ }
+}

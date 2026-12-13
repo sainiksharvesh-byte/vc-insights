@@ -1,0 +1,39 @@
+{
+ "fetched_at": "2026-12-13T14:54:24+00:00",
+ "found": 501,
+ "full_at": "2026-12-13T14:54:24+00:00",
+ "id": "mixer_grinder",
+ "papers": [
+  "W7167271838",
+  "W3013273035"
+ ],
+ "query": "(\"mixer grinder\" OR \"mixer grinders\" OR \"food processor\" OR blender) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3013273035": 0.6536,
+  "W7167271838": 0.7376
+ },
+ "years": {
+  "2005": 2,
+  "2006": 3,
+  "2007": 2,
+  "2008": 6,
+  "2009": 6,
+  "2010": 5,
+  "2011": 10,
+  "2012": 15,
+  "2013": 15,
+  "2014": 19,
+  "2015": 29,
+  "2016": 17,
+  "2017": 22,
+  "2018": 22,
+  "2019": 19,
+  "2020": 25,
+  "2021": 28,
+  "2022": 34,
+  "2023": 45,
+  "2024": 36,
+  "2025": 55,
+  "2026": 86
+ }
+}

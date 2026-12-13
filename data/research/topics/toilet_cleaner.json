@@ -1,0 +1,15 @@
+{
+ "fetched_at": "2026-12-13T14:57:59+00:00",
+ "found": 5,
+ "full_at": "2026-12-13T14:57:59+00:00",
+ "id": "toilet_cleaner",
+ "papers": [],
+ "query": "(\"toilet cleaner\" OR \"bathroom cleaner\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2011": 1,
+  "2012": 2,
+  "2016": 1,
+  "2021": 1
+ }
+}

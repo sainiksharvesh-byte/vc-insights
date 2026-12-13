@@ -1,0 +1,16 @@
+{
+ "fetched_at": "2026-12-13T14:53:51+00:00",
+ "found": 2,
+ "full_at": "2026-12-13T14:53:51+00:00",
+ "id": "furniture_rental",
+ "papers": [
+  "W3109829986"
+ ],
+ "query": "(\"furniture rental\" OR \"rent furniture\" OR \"appliance rental\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3109829986": 0.7813
+ },
+ "years": {
+  "2021": 2
+ }
+}
