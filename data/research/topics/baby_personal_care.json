@@ -1,0 +1,20 @@
+{
+ "fetched_at": "2026-12-14T16:15:38+00:00",
+ "found": 5,
+ "full_at": "2026-12-14T16:15:38+00:00",
+ "id": "baby_personal_care",
+ "papers": [
+  "W7212386453",
+  "W4389009743"
+ ],
+ "query": "(\"baby lotion\" OR \"baby oil\" OR \"baby shampoo\" OR \"baby skincare\" OR \"baby powder\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4389009743": 0.2492,
+  "W7212386453": 0.8621
+ },
+ "years": {
+  "2023": 3,
+  "2025": 1,
+  "2026": 1
+ }
+}

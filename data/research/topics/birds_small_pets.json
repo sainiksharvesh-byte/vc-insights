@@ -1,0 +1,37 @@
+{
+ "fetched_at": "2026-12-14T16:18:41+00:00",
+ "found": 42,
+ "full_at": "2026-12-14T16:18:41+00:00",
+ "id": "birds_small_pets",
+ "papers": [
+  "W2146141715",
+  "W2112287207"
+ ],
+ "query": "(\"pet birds\" OR \"bird seed\" OR birdseed OR \"bird cage\" OR hamster OR \"guinea pig\" OR \"pet rabbit\" OR \"small pets\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2112287207": 0.3647,
+  "W2146141715": 1.537
+ },
+ "years": {
+  "2005": 3,
+  "2006": 1,
+  "2008": 3,
+  "2009": 1,
+  "2010": 1,
+  "2011": 2,
+  "2012": 4,
+  "2013": 4,
+  "2014": 2,
+  "2015": 1,
+  "2016": 3,
+  "2018": 1,
+  "2019": 5,
+  "2020": 2,
+  "2021": 2,
+  "2022": 1,
+  "2023": 1,
+  "2024": 3,
+  "2025": 1,
+  "2026": 1
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-14T16:12:17+00:00",
+ "found": 37,
+ "full_at": "2026-12-14T16:12:17+00:00",
+ "id": "smartwatch",
+ "papers": [
+  "W7203660797",
+  "W3084078206",
+  "W7218350718",
+  "W7220209281",
+  "W7204132882",
+  "W7123163199",
+  "W4310807641",
+  "W7105895310"
+ ],
+ "query": "(smartwatch OR smartwatches OR \"smart watch\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3084078206": 1.3137,
+  "W4310807641": 0.629,
+  "W7105895310": 0.2949,
+  "W7123163199": 0.6484,
+  "W7203660797": 1.6,
+  "W7204132882": 0.972,
+  "W7218350718": 1.239,
+  "W7220209281": 1.1677
+ },
+ "years": {
+  "2020": 2,
+  "2021": 4,
+  "2022": 5,
+  "2023": 6,
+  "2024": 2,
+  "2025": 8,
+  "2026": 10
+ }
+}

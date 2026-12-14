@@ -1,0 +1,22 @@
+{
+ "fetched_at": "2026-12-14T16:13:10+00:00",
+ "found": 18,
+ "full_at": "2026-12-14T16:13:10+00:00",
+ "id": "gaming_consoles",
+ "papers": [],
+ "query": "(\"gaming console\" OR PlayStation OR Xbox OR Nintendo OR \"gaming accessories\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2008": 1,
+  "2011": 2,
+  "2012": 1,
+  "2016": 1,
+  "2017": 1,
+  "2018": 1,
+  "2020": 2,
+  "2022": 4,
+  "2023": 1,
+  "2024": 1,
+  "2026": 3
+ }
+}

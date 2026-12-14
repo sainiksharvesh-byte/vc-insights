@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-14T16:12:41+00:00",
+ "found": 23,
+ "full_at": "2026-12-14T16:12:41+00:00",
+ "id": "headphones",
+ "papers": [
+  "W7240551168",
+  "W7165762767",
+  "W4392842785",
+  "W7105895310",
+  "W4396789098"
+ ],
+ "query": "(headphones OR headphone OR neckband OR neckbands) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4392842785": 0.919,
+  "W4396789098": 0.2404,
+  "W7105895310": 0.3337,
+  "W7165762767": 0.9283,
+  "W7240551168": 1.0
+ },
+ "years": {
+  "2005": 1,
+  "2008": 2,
+  "2011": 1,
+  "2014": 1,
+  "2018": 1,
+  "2021": 2,
+  "2023": 1,
+  "2024": 3,
+  "2025": 6,
+  "2026": 5
+ }
+}

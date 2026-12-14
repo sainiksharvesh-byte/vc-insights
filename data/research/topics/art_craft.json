@@ -1,0 +1,15 @@
+{
+ "fetched_at": "2026-12-14T16:17:21+00:00",
+ "found": 5,
+ "full_at": "2026-12-14T16:17:21+00:00",
+ "id": "art_craft",
+ "papers": [],
+ "query": "(\"art supplies\" OR \"craft supplies\" OR \"colour pencils\" OR crayons) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2013": 1,
+  "2017": 2,
+  "2020": 1,
+  "2026": 1
+ }
+}

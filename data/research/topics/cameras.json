@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-14T16:13:17+00:00",
+ "found": 38,
+ "full_at": "2026-12-14T16:13:17+00:00",
+ "id": "cameras",
+ "papers": [
+  "W2744411092"
+ ],
+ "query": "(\"digital camera\" OR \"action camera\" OR DSLR OR \"mirrorless camera\" OR \"camera brand\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2744411092": 0.7772
+ },
+ "years": {
+  "2005": 1,
+  "2008": 2,
+  "2009": 3,
+  "2010": 1,
+  "2013": 2,
+  "2014": 1,
+  "2015": 3,
+  "2016": 1,
+  "2017": 3,
+  "2018": 3,
+  "2019": 2,
+  "2020": 2,
+  "2021": 4,
+  "2022": 1,
+  "2023": 2,
+  "2024": 4,
+  "2025": 1,
+  "2026": 2
+ }
+}

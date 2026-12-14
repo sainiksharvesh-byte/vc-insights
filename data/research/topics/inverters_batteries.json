@@ -1,0 +1,14 @@
+{
+ "fetched_at": "2026-12-14T16:14:57+00:00",
+ "found": 3,
+ "full_at": "2026-12-14T16:14:57+00:00",
+ "id": "inverters_batteries",
+ "papers": [],
+ "query": "(\"home inverter\" OR \"inverter battery\" OR \"home battery\" OR \"home UPS\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2018": 1,
+  "2025": 1,
+  "2026": 1
+ }
+}

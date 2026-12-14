@@ -1,0 +1,21 @@
+{
+ "fetched_at": "2026-12-14T16:17:00+00:00",
+ "found": 18,
+ "full_at": "2026-12-14T16:17:00+00:00",
+ "id": "kids_books",
+ "papers": [],
+ "query": "(\"children's books\" OR \"kids books\" OR \"activity kits\" OR \"STEM kits\" OR \"learning kits\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2008": 2,
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2014": 1,
+  "2015": 1,
+  "2022": 5,
+  "2023": 1,
+  "2025": 2,
+  "2026": 3
+ }
+}

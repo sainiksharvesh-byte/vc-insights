@@ -1,0 +1,29 @@
+{
+ "fetched_at": "2026-12-14T16:16:08+00:00",
+ "found": 28,
+ "full_at": "2026-12-14T16:16:08+00:00",
+ "id": "baby_formula",
+ "papers": [
+  "W7160233858"
+ ],
+ "query": "(\"infant formula\" OR \"baby formula\" OR \"formula milk\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7160233858": 0.3706
+ },
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2009": 1,
+  "2012": 3,
+  "2013": 2,
+  "2016": 2,
+  "2018": 2,
+  "2019": 1,
+  "2020": 3,
+  "2021": 1,
+  "2022": 3,
+  "2023": 2,
+  "2025": 3,
+  "2026": 3
+ }
+}

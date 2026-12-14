@@ -1,0 +1,46 @@
+{
+ "fetched_at": "2026-12-14T16:14:24+00:00",
+ "found": 49,
+ "full_at": "2026-12-14T16:14:24+00:00",
+ "id": "geysers",
+ "papers": [
+  "W4390544992",
+  "W3049057729",
+  "W96621735",
+  "W2318160440",
+  "W4298142484",
+  "W7214062070",
+  "W2219682961",
+  "W4230283202"
+ ],
+ "query": "(geyser OR geysers OR \"water heater\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2219682961": 0.5013,
+  "W2318160440": 0.8552,
+  "W3049057729": 1.548,
+  "W4230283202": 0.3398,
+  "W4298142484": 0.6697,
+  "W4390544992": 1.6108,
+  "W7214062070": 0.6306,
+  "W96621735": 1.107
+ },
+ "years": {
+  "2010": 1,
+  "2011": 2,
+  "2012": 3,
+  "2013": 1,
+  "2014": 1,
+  "2015": 6,
+  "2016": 4,
+  "2017": 1,
+  "2018": 4,
+  "2019": 1,
+  "2020": 4,
+  "2021": 5,
+  "2022": 2,
+  "2023": 3,
+  "2024": 4,
+  "2025": 3,
+  "2026": 4
+ }
+}

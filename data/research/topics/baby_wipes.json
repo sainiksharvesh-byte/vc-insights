@@ -1,0 +1,15 @@
+{
+ "fetched_at": "2026-12-14T16:15:49+00:00",
+ "found": 5,
+ "full_at": "2026-12-14T16:15:49+00:00",
+ "id": "baby_wipes",
+ "papers": [],
+ "query": "(\"baby wipes\" OR \"wet wipes\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2007": 1,
+  "2016": 1,
+  "2022": 2,
+  "2026": 1
+ }
+}

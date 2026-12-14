@@ -1,0 +1,30 @@
+{
+ "fetched_at": "2026-12-14T16:12:28+00:00",
+ "found": 23,
+ "full_at": "2026-12-14T16:12:28+00:00",
+ "id": "fitness_band",
+ "papers": [
+  "W4295238720",
+  "W3168007808",
+  "W3184388919",
+  "W3084078206",
+  "W7116348243"
+ ],
+ "query": "(\"fitness band\" OR \"fitness tracker\" OR \"smart ring\" OR \"wearable fitness\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3084078206": 1.1629,
+  "W3168007808": 1.4375,
+  "W3184388919": 1.1743,
+  "W4295238720": 1.4952,
+  "W7116348243": 0.8973
+ },
+ "years": {
+  "2020": 3,
+  "2021": 3,
+  "2022": 2,
+  "2023": 3,
+  "2024": 1,
+  "2025": 3,
+  "2026": 8
+ }
+}

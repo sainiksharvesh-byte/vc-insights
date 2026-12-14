@@ -1,0 +1,31 @@
+{
+ "fetched_at": "2026-12-14T16:15:19+00:00",
+ "found": 27,
+ "full_at": "2026-12-14T16:15:19+00:00",
+ "id": "diapers",
+ "papers": [
+  "W3094271302",
+  "W2739673974"
+ ],
+ "query": "(diaper OR diapers OR nappies OR \"cloth diaper\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2739673974": 0.2617,
+  "W3094271302": 1.0
+ },
+ "years": {
+  "2006": 2,
+  "2009": 1,
+  "2011": 2,
+  "2014": 1,
+  "2015": 1,
+  "2016": 1,
+  "2017": 1,
+  "2018": 2,
+  "2020": 3,
+  "2022": 3,
+  "2023": 3,
+  "2024": 1,
+  "2025": 3,
+  "2026": 3
+ }
+}

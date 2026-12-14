@@ -1,0 +1,13 @@
+{
+ "fetched_at": "2026-12-14T16:19:15+00:00",
+ "found": 2,
+ "full_at": "2026-12-14T16:19:15+00:00",
+ "id": "pet_boarding",
+ "papers": [],
+ "query": "(\"pet boarding\" OR \"dog boarding\" OR \"pet daycare\" OR \"dog daycare\" OR \"pet sitting\" OR \"pet sitter\" OR \"dog walking\" OR \"dog walker\" OR \"pet hostel\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2019": 1,
+  "2026": 1
+ }
+}

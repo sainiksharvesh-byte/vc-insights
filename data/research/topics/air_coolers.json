@@ -1,0 +1,24 @@
+{
+ "fetched_at": "2026-12-14T16:14:46+00:00",
+ "found": 10,
+ "full_at": "2026-12-14T16:14:46+00:00",
+ "id": "air_coolers",
+ "papers": [
+  "W4403272563",
+  "W2326589220"
+ ],
+ "query": "(\"air cooler\" OR \"air coolers\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2326589220": 0.6447,
+  "W4403272563": 1.0716
+ },
+ "years": {
+  "2013": 1,
+  "2014": 1,
+  "2019": 1,
+  "2020": 2,
+  "2024": 2,
+  "2025": 1,
+  "2026": 2
+ }
+}

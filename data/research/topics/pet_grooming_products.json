@@ -1,0 +1,10 @@
+{
+ "fetched_at": "2026-12-14T16:18:52+00:00",
+ "found": 0,
+ "full_at": "2026-12-14T16:18:52+00:00",
+ "id": "pet_grooming_products",
+ "papers": [],
+ "query": "(\"dog shampoo\" OR \"pet shampoo\" OR \"cat shampoo\" OR \"flea and tick\" OR \"tick and flea\" OR \"anti-tick\" OR \"pet wipes\" OR \"pet deodoriser\" OR \"pet deodorizer\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {}
+}

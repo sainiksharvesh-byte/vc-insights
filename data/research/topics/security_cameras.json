@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-12-14T16:15:12+00:00",
+ "found": 57,
+ "full_at": "2026-12-14T16:15:12+00:00",
+ "id": "security_cameras",
+ "papers": [
+  "W3093164601",
+  "W3138917351",
+  "W4413472785",
+  "W3205933713",
+  "W4401918457",
+  "W4255893877",
+  "W7215337458"
+ ],
+ "query": "(\"security camera\" OR CCTV OR \"video doorbell\" OR \"smart lock\" OR \"smart locks\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3093164601": 1.5335,
+  "W3138917351": 1.4093,
+  "W3205933713": 0.6418,
+  "W4255893877": 0.2251,
+  "W4401918457": 0.2856,
+  "W4413472785": 1.3716,
+  "W7215337458": 0.1013
+ },
+ "years": {
+  "2007": 1,
+  "2009": 1,
+  "2011": 1,
+  "2012": 1,
+  "2013": 2,
+  "2016": 2,
+  "2017": 1,
+  "2019": 2,
+  "2020": 8,
+  "2021": 6,
+  "2022": 3,
+  "2023": 3,
+  "2024": 7,
+  "2025": 7,
+  "2026": 12
+ }
+}

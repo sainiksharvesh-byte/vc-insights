@@ -1,0 +1,14 @@
+{
+ "fetched_at": "2026-12-14T16:16:19+00:00",
+ "found": 6,
+ "full_at": "2026-12-14T16:16:19+00:00",
+ "id": "baby_clothing",
+ "papers": [],
+ "query": "(\"baby clothing\" OR \"baby clothes\" OR \"infant wear\" OR babywear) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2018": 2,
+  "2020": 3,
+  "2021": 1
+ }
+}

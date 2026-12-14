@@ -1,0 +1,13 @@
+{
+ "fetched_at": "2026-12-14T16:18:19+00:00",
+ "found": 2,
+ "full_at": "2026-12-14T16:18:19+00:00",
+ "id": "pet_treats",
+ "papers": [],
+ "query": "(\"dog treats\" OR \"cat treats\" OR \"pet treats\" OR \"dog chews\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2009": 1,
+  "2013": 1
+ }
+}

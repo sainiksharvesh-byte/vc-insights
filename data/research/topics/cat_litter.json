@@ -1,0 +1,12 @@
+{
+ "fetched_at": "2026-12-14T16:18:30+00:00",
+ "found": 1,
+ "full_at": "2026-12-14T16:18:30+00:00",
+ "id": "cat_litter",
+ "papers": [],
+ "query": "(\"cat litter\" OR \"kitty litter\" OR \"litter box\" OR \"litter boxes\" OR \"clumping litter\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2024": 1
+ }
+}

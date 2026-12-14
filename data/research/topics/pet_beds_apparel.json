@@ -1,0 +1,10 @@
+{
+ "fetched_at": "2026-12-14T16:19:03+00:00",
+ "found": 0,
+ "full_at": "2026-12-14T16:19:03+00:00",
+ "id": "pet_beds_apparel",
+ "papers": [],
+ "query": "(\"dog bed\" OR \"pet bed\" OR \"cat bed\" OR \"dog clothes\" OR \"pet apparel\" OR \"dog harness\" OR \"pet carrier\" OR \"dog leash\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {}
+}
