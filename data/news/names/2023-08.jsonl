@@ -18,6 +18,7 @@
 {"at": "2026-12-05T12:44:17+00:00", "id": "3cae9f4ef52580f2", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Pluckk", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-10T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:54:21+00:00", "id": "3cc8c6cecceeb2cf", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Impact Mints India", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-08T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:38:59+00:00", "id": "3d2037322ea49ce0", "model": "qwen3.5:9b", "names": [], "published": "2023-08-25T07:00:00+00:00", "v": 2}
+{"at": "2026-12-14T19:26:27+00:00", "id": "3f1d84f75e8c2b5b", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Leucine Rich Bio", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Rychbiome Indus", "new": false, "parent": "Leucine Rich Bio", "role": "subject"}], "published": "2023-08-17T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:28:04+00:00", "id": "429a3e8fd2d3b773", "model": "qwen3.5:9b", "names": [], "published": "2023-08-12T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:23:59+00:00", "id": "4317dfa3bf725d19", "model": "qwen3.5:9b", "names": [], "published": "2023-08-30T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T14:42:12+00:00", "id": "47e541a3105411ff", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Hairline International Hair and Skin Clinic", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-03T07:00:00+00:00", "v": 2}
@@ -80,6 +81,7 @@
 {"at": "2026-12-06T12:37:22+00:00", "id": "e0f2d6345456994a", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Aretto", "new": true, "parent": "", "role": "subject"}], "published": "2023-08-18T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:21:26+00:00", "id": "e2a75a97e67e1cdb", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Tecno Camon 20 Avocado Art Edition", "new": true, "parent": "", "role": "subject"}], "published": "2023-08-29T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:03:53+00:00", "id": "e2f949a78133bfca", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Centuary Mattresses", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-31T07:00:00+00:00", "v": 2}
+{"at": "2026-12-14T19:28:09+00:00", "id": "e38d552d8b709932", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "D'Decor", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-18T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T14:47:35+00:00", "id": "e3f966d660a942c2", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Westfalia", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-21T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:47:48+00:00", "id": "e57ee266404f3254", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Crisil", "new": false, "parent": "", "role": "other"}], "published": "2023-08-31T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:28:04+00:00", "id": "e5a88a28f8767259", "model": "qwen3.5:9b", "names": [], "published": "2023-08-22T07:00:00+00:00", "v": 2}

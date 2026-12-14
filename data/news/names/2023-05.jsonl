@@ -68,6 +68,7 @@
 {"at": "2026-12-06T12:54:20+00:00", "id": "c5f61cdf6e57549f", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Athulya Senior Care", "new": false, "parent": "", "role": "subject"}], "published": "2023-05-30T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T09:05:42+00:00", "id": "c748b399c34757ae", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Tasva", "new": false, "parent": "", "role": "subject"}], "published": "2023-05-05T07:00:00+00:00", "v": 2}
 {"at": "2026-12-12T18:50:12+00:00", "id": "ca856897a0c92736", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Crayons Advertising", "new": false, "parent": "", "role": "subject"}], "published": "2023-05-17T07:00:00+00:00", "v": 2}
+{"at": "2026-12-14T19:26:27+00:00", "id": "cc944249268bb2ba", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "TTK Prestige", "new": false, "parent": "", "role": "subject"}], "published": "2023-05-30T07:00:00+00:00", "v": 2}
 {"at": "2026-12-10T18:40:43+00:00", "id": "d2150c1ae577e18e", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "VLCC", "new": false, "parent": "", "role": "subject"}], "published": "2023-05-16T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:26:45+00:00", "id": "dccc879db21a6e8f", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "iD fresh food", "new": true, "parent": "", "role": "subject"}], "published": "2023-05-31T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:07:32+00:00", "id": "dce71c0b704f4376", "model": "qwen3.5:9b", "names": [], "published": "2023-05-18T07:00:00+00:00", "v": 2}
