@@ -244,6 +244,9 @@
  "brand:airtel payments bank": [
   "1y"
  ],
+ "brand:allen solly": [
+  "1y"
+ ],
  "brand:amazon pay": [
   "1y"
  ],
@@ -280,10 +283,16 @@
  "brand:beardo": [
   "1y"
  ],
+ "brand:bewakoof": [
+  "1y"
+ ],
  "brand:bharatpe": [
   "1y"
  ],
  "brand:bhim": [
+  "1y"
+ ],
+ "brand:biba": [
   "1y"
  ],
  "brand:billdesk": [
@@ -343,6 +352,9 @@
  "brand:et money": [
   "1y"
  ],
+ "brand:fabindia": [
+  "1y"
+ ],
  "brand:fampay": [
   "1y"
  ],
@@ -379,6 +391,9 @@
  "brand:groww": [
   "1y"
  ],
+ "brand:h&m": [
+  "1y"
+ ],
  "brand:hdfc amc": [
   "1y"
  ],
@@ -395,6 +410,9 @@
   "1y"
  ],
  "brand:hdfc securities": [
+  "1y"
+ ],
+ "brand:hrx by hrithik roshan": [
   "1y"
  ],
  "brand:hyperverge": [
@@ -442,6 +460,9 @@
  "brand:jiopay": [
   "1y"
  ],
+ "brand:jockey india": [
+  "1y"
+ ],
  "brand:juspay": [
   "1y"
  ],
@@ -484,7 +505,13 @@
  "brand:lentra": [
   "1y"
  ],
+ "brand:levi's": [
+  "1y"
+ ],
  "brand:lic of india": [
+  "1y"
+ ],
+ "brand:louis philippe": [
   "1y"
  ],
  "brand:m2p fintech": [
@@ -494,6 +521,12 @@
   "1y"
  ],
  "brand:manappuram finance": [
+  "1y"
+ ],
+ "brand:manyavar": [
+  "1y"
+ ],
+ "brand:max fashion": [
   "1y"
  ],
  "brand:max life insurance": [
@@ -556,6 +589,9 @@
  "brand:perfios": [
   "1y"
  ],
+ "brand:peter england": [
+  "1y"
+ ],
  "brand:phonepe": [
   "1y"
  ],
@@ -580,10 +616,16 @@
  "brand:punjab national bank (pnb)": [
   "1y"
  ],
+ "brand:rare rabbit": [
+  "1y"
+ ],
  "brand:razorpay": [
   "1y"
  ],
  "brand:reliance trends": [
+  "1y"
+ ],
+ "brand:roadster": [
   "1y"
  ],
  "brand:rupeek": [
@@ -613,6 +655,9 @@
  "brand:smallcase": [
   "1y"
  ],
+ "brand:snitch": [
+  "1y"
+ ],
  "brand:star health insurance": [
   "1y"
  ],
@@ -640,6 +685,9 @@
  "brand:the derma co": [
   "1y"
  ],
+ "brand:the souled store": [
+  "1y"
+ ],
  "brand:turtlemint": [
   "1y"
  ],
@@ -649,10 +697,19 @@
  "brand:union bank of india": [
   "1y"
  ],
+ "brand:uniqlo": [
+  "1y"
+ ],
  "brand:upstox": [
   "1y"
  ],
  "brand:utkarsh small finance bank": [
+  "1y"
+ ],
+ "brand:van heusen": [
+  "1y"
+ ],
+ "brand:w for woman": [
   "1y"
  ],
  "brand:westside": [
@@ -668,6 +725,9 @@
   "1y"
  ],
  "brand:yubi (credavenue)": [
+  "1y"
+ ],
+ "brand:zara": [
   "1y"
  ],
  "brand:zerodha": [
@@ -840,94 +900,124 @@
   "biz:2026-06"
  ],
  "creatine": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "creator_economy": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "credit_score": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cross_border": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cruises": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "crypto": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "curd_yogurt": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "cut_fruits": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "d2c_brands": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dairy": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dairy_cream": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dairy_whitener": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "demi_fine": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "denim": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dental_clinics": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "deodorant": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dermatology": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "detergent": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "diagnostics": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "diamond_jewellery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "diapers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "digestives": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "digital_gold": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "digital_kyc": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "digital_news": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "digital_wallets": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dips_chutneys": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dishwash": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dishwasher": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "dog_training": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "drink_mixes": [
   "biz:2026-09"
