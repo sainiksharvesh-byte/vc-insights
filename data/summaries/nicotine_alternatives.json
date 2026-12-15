@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:02:13+00:00",
+ "at": "2026-12-15T00:42:41+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "9 research papers on Indian consumers of Nicotine alternatives and quitting aids are in the database; 3 were published since 2024."
+   "text": "30 research papers on Indian consumers of Nicotine alternatives and quitting aids are in the database; 11 were published since 2024. Research output on the topic changed +6% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); health and safety (3 papers); price and affordability (2 papers); appearance, self-image and status (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (10 papers); income, age and demographics (7 papers); price and affordability (6 papers); perceived risk, privacy and security (5 papers)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFlLbGR5UjR5WktyZmdJZzc2RGZDTkRaREg3T1BDclRuWEYtbWhsZV84WVZWSHpTdjhwOS05ZlJUM2x3RzJvN0F0TlIyS2JpLTNxVUpUbEE0UHVxM0JnLV85bG1xbGxKNzJQOHcyVkt1bjVUN2tYZDVsbXRCQkE1NHdDNjJNd240dXNIZ05DV2ZGTk11aURSdW1vTERCUlh3ZmNwNmt0TXlNQzhCb3lYVzdfbTJ3VURNSjZhdDRUUGlBc08xbkHSAcsBQVVfeXFMT0JHMWhTbjBtQ1RNSV8xNnhBUkxQamNYelR1MFpXbGFmTTlCSVhvWTE1VXlQRFNFT2hGNG01M3JEZGJsanI4MmxlN0pqV0lJeXJOblJYREI3ME1TVy1GeHlVV3hPOFdFQUZyMzZZZlhNc1gxYnBmVjZSMjZZSXd2RFFRbUNVRUVWdzAydC12bmVJekVFaFZoRjV6cFVQb0RRa3NqcWNLQVFwd2MtYllnWkxEczJnRlZ3MHI2SjB2M0lQQWEyeXdtWjBDMFU?oc=5",
@@ -38,10 +38,22 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Nicotine alternatives and quitting aids."
   }
  ],
- "facts_hash": "017a46f64e3c",
+ "facts_hash": "ec0ac2f0aee8",
  "id": "nicotine_alternatives",
  "model": "qwen3.5:9b",
  "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on Nicotine alternatives and quitting aids changed +6% in the last 3 years vs the 3 before, with 11 of the 30 research papers on Indian consumers published since 2024."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "According to research findings, health and safety is the factor named most often as a driver of buying in 10 papers, followed by income, age and demographics in 7 papers."
+  },
   {
    "facts": [
     7
@@ -50,28 +62,16 @@
   },
   {
    "facts": [
-    1
-   ],
-   "text": "Readers of the English Wikipedia article 'Nicotine gum' numbered 17,355 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Nicotine alternatives and quitting aids did 3 points better than a typical product."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (3 papers), health and safety (3 papers), price and affordability (2 papers), and appearance, self-image and status (2 papers)."
-  },
-  {
-   "facts": [
     4,
-    5
-   ],
-   "text": "Recent headlines include an M&A headline from Feb 2026 stating 'People asked not to buy oral nicotine pouches online' (The Times of India) and a regulation headline from Nov 2026 about Delhi Police busting a banned e-cigarette network supplying products near schools, colleges | Latest News Delhi (Hindustan Times)."
-  },
-  {
-   "facts": [
     6
    ],
-   "text": "A regulation headline from Sep 2026 states 'Sale of imported nicotine pouches: Duty-free shops not exempt from domestic regulatory laws, says HC' (ThePrint)."
+   "text": "Recent headlines include an M&A report from Feb 2026 stating 'People asked not to buy oral nicotine pouches online' and a regulation update from Sep 2026 that the HC ruled 'Sale of imported nicotine pouches: Duty-free shops not exempt from domestic regulatory laws'."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A separate regulation headline from Nov 2026 reports that Delhi Police busted a banned e-cigarette network supplying products near schools and colleges."
   }
  ]
 }

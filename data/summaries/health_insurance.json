@@ -1,44 +1,119 @@
 {
- "at": "2026-12-05T04:37:04+00:00",
+ "at": "2026-12-15T00:36:44+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Health insurance are in the database; 5 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Health insurance': 64,329 in the last 12 months, -54% vs the 12 months before; the median product changed -27%, so Health insurance did 27 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "119 research papers on Indian consumers of Health insurance are in the database; 57 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (12 papers); income, age and demographics (6 papers); family, friends and social influence (4 papers); price and affordability (4 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (71 papers); income, age and demographics (29 papers); quality and performance (20 papers); price and affordability (19 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Star Health (2), ICICI Lombard (2), Policybazaar (1), Alete (1), Young Star NEO (1), Prudential (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Health insurance."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Alete (Nov 2026), Fetal Flourish (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXhIS3VGenphZ2NiYWp2ZW1YRkRYNllCRkJYVUhxcGJWUVoxcHJScmFUWFFaeGNfM2hJWEhPSFhjSkdUbDdUR19MNWd6enBUdEpvTlF2Sl81NTVBSzRibzJkZm8xU0pXdTNOZUJPQzJiUmlpbkRELUc4cU90V3NyOUxOVXhPY25OTm0zMUNJS0p6Wk5pX19Lb2xlUm1iMGtHUloxVXhyeFdoWXF6UmEyOW43dnB4R0lmb0ZWR2xnci1BZ9IBxwFBVV95cUxNa2ZmN19FTHNvZm1laUZ3TEcwVXhtdHhCbW1PYUNtTXlxWWY4R1hHLXBCMXRFcHhVclZ3NjBKaUhXQ1lwbnBEMjdJZmVqY2RTdDB5VDFSWUFDTExxVVktRGJNLUpGWnd6bkwxby02bzYwYTRhRnRZTVpldm9xc2J5THV5TnQwNTVqdWg2SGRpWXF2ZmFpeWd5b05sS3dORVpBREE3RjBuUkdSRjQ3dHdjQWFyam5URDZyTm8tMUNZNTdJdmZYdmRJ?oc=5",
+   "n": 6,
+   "text": "Funding headline, May 2026: \"Amazon India expands health insurance for delivery associates, raises mediclaim to ₹1.5 lakh\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUTQ5OUxEV3N6bnVjeGZycjBFVkpqMTh2WURrdU9Va25yYTRiLVN5SERDUG9tOTlzVGpiMG91TU54RHllMWIwYkd5Vmtrb3IwU0EyN0FsdjJBekhJeXd3M3F3c3R3OC0xM3piVWgwNW0zODAzZDVSZkNMZkVVWlpOQlJwYVpRRXI3NmlDZU9FSmZicl9lY3hwWTBNR3c3ZFZ6eTdyYjVLQ1NxOE5l?oc=5",
+   "n": 7,
+   "text": "Funding headline, Mar 2026: \"Mediclaim Financing Gains Boost with Structured Funding\" (Entrepreneur India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSDF5T25ENW5uR05JWUVkbEtKVlRpZEk4YWl3cGMyZVl6bjNqMENtYVBERklmSmdGVEJtdlQ2Y1lOeEJMSFhfd0tSOGFBYWJIQ1VJczRzMDBFNzJCOXVZYjFzRjQwM3A0ZnI2WVNqWWEwN3JsNWVRVERxV0pqYjNEZ3FlYUphWWFwcjJTRFpnTHVpeXJRVUJZam5hRUttQVRvdHRSOUFNa0d3SGppdy1UemR6ek5YNDJ3dTJ3TUs0V1ZHYUtkdWN5Q3EzTmFVYzg3eEt4SlcxVmgzd1NqWGl0eVVB?oc=5",
+   "n": 8,
+   "text": "IPO headline, Feb 2026: \"Religare Enterprises likely to announce demerger and listing of Care Health Insurance\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOWZTaGNFcG5OSm9ObE1iQzUzX1VnWGtjUlhRZ3VuREc5UjQ1dHp3dzFrSU84V0o4VWRWOW4xN1BOX2VWVTFtR2E1bmhMRTliSGg0VlZnRWFJTEhsV19LbGxfRGJ4OC1raGliQ2Njc09VbnBIN1BBSHhiUlA4QlpQQnZZWXd4bS1mS3FiV3pxVmd5bzMzaGluNmdBQjlaa3ZFdVZDOVlVVlVpYnJuTFpKMUxWUzQ4U0Z5NGlRRnk5Z0FwX1pEY3Q5Q0l6dlJ3cUFiaEVMSndLNFY2LXR3U1NhTjFfeDZMZ9IB8wFBVV95cUxPNEZCQjJjNXdGZGUtYTNtR2swS242d2h0Z0pPRWs5WjVDcDNuNXBzWnJhOHFDUEJ0TDZXZ1pmTl9PRmU3Tml0ZVcxUkJQUjIyb0Z0TS1XRVd5ZFMzaXZWVnpDQjJQV2taU09PZjFIaWM2SE5FdktMQ0RVVFEya0tZWnhwQkNCcFB6eGlsX01IdldhbC1KSm1DSkhLMUNLZzVITGFUYVFMT09ZUzNWVXR4YW1TaC1Yc3NfT2ZXSWxuMkIxTDVRRGJrYm1JTF9DTkZwU3JkdW5DZzh3M1M5R3ZWUzl4VHM5eHRxbXNTSXRQNWNJelk?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Policybazaar launches AI tools to help customers assess health insurance needs, find suitable plans\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeldHY3JvS083YXcyWWxqT2pFLTZLd0ZsWURIaDQ1Z2JENDctR2VuRE9XOTRydGJlWFgwMmhKTkNLSnc1c05EWnNKSmFjZktlQW91dnJ2Qjh1b0o2eXlaZkZBaXVONER6VkFqNVVjRW9DaWphS003SGNsSjRXR0ZJcjV1M08ydXFLcnN5dTJKMGFxc0kxVk9OZkZad2RRa3FQOTdsYzZWNXpNV0FLV1FUNHJDeHlURE5fSENqT0lTSmFQWDI2b1U2RldLeEM0d1l0VHFSLTJIa9IB3AFBVV95cUxPTzEzWWs5YS1aZVlYTjdSWjQxdlRoZzdrdmZqZ3FtMWdlOTZxNE9heGRKNzdCWHhkdzN1Yk9zZGtiMEV2TUdGVE42eXkwbVFWRDdWcFpRWk1IVVZQMThYdzYtWWN0Uy15Sm82NEFzVEVRdXJNYWVjSFRVRThuNE9JcEhPTXBneFluZUVWV0xsUnM0ajh6QnpUeTdCbGxnTHh1bk5ST1IxNjFuV01UZGs1M0E3dUxYaXlSMV9RZ2MtNGV6WTJxOXdsc3ZVWWxWQm5BN0NNS0tRdmp6QlFB?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Tamil Nadu CM Vijay Launches Health Insurance Scheme For Senior Citizens Aged 70 And Above\" (ABP Live English)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN2VhZV8xcU1pYnpMRkVOdEtuZUZvUlBkT1RyR3NWRS0zR3VIM3gyNmg4Ymw4dDRoVk8xa3ROWUh2WUREanVuZXJtUWZQOUp2ckM5dU45bkhnM2U5NmpVQVdIMXA0OTV4Z3BzLXQzWnRNZHBGZ1BLZzZwS1VsUkowczlhVWx6RlVFQXFYZDNiZ01xS2xDbGR3Zmo2RXo2Y1hqSExKM1ZjN3RHQXZnb05LN1kyLTlxemliQkFuVnR4ZFNrMmcyVXFaRzFHV3VKNnlQektfX2NFMjlqNVN4aHU5bTg1LVFlNzRieU52ZUtWRWYwRDVCX2FTdmowelc5cFJZcnE2b2lnZTE0UzRaOXNFMDNJN2cyQ0owODRIM19B?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"Elevating Health Concierge: Insurance Veteran Rajesh Relan and Alete Unveil Borderless Healthcare for Indian HNIs Alongside NIVA BUPA Health Insurance\" (https://www.indiagazette.com/)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWUlRa0JrdG1YeHhPaFRHc3UzUHlHbkpULVExMUFQdkxBSWgxR0ZwUWszUjdDQzBRMDRQR3NhUC1Vb3cyS1hHcEJJUm5GblZnbXRkMTk5Yzh3eTQyeUppa0pkUG40Vm1hOEpTcXVWQndTODI5UW9BaG5sSHluWUN4dzYtQy1uREVENV95QjRFQV85Sm8xUmhSeVp0d0JqblJfZFdlTkdNS2RwWk1VcXBBdWlTenRldGhjWFNMTURxckwtd0YzbmFJ0gHMAUFVX3lxTFAxQlFkTHlCbEE5NUxQZVdnU2lFOFN2dGl5bmF6VlRpeGpCTFhwN3R6RHd3M3psbWtNbnNpT3RzX1FwMTV5OG8xTHctRHU0STV2dVRLV0ozdTdwOUstME9NeUs3a3VfNmtEQm9Lc2w5d2dXem81clcwbkNrVWM3bU1JVl9kUlc5UG5NYkh0NF9acmxzWmxPa1dFeXhzdWtoVl9malNUSmF4R2ZpTlQ1SjVvTFRQZGFla3NWRk1NcGtma2tGNldJeU9QWlEwZQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Time Travel comes to health insurance: Star Health launches Young Star NEO for young India\" (TheWire.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTTVjakVHWlE2OHFsUV9pZ1lFelRoTnctNzJDMXRwUWxZQ2ljQWRfalJyZXpJcnVjdEsxeHZ6czVwTGU4QXNsanVsNUNXWEhGdDhtd1ptTHRLUXdMOVdtUGE2Y2xEcXc5aGt4bUxvdHBDQXFxVGl2UnFmNUg2VWJYbHdpbEhqeUhHSEpKOHBVUF9idzNoZW1mNzhQSG9GSVB2Y2ZOUGNHSWdDT3AzRmQ2QUllOXY1a0ZiYl9OQlBRck9GTlJpMlNZdTlSYm5SVkxMTUhfNkd3?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Nov 2026: \"Star Health Insurance Fined ₹2 Crore by IRDAI over COVID-19 Claim Rejections, Arbitrary Deductions\" (Moneylife)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQV9OdTAtaXliT3lWM2pMOXhuX1gxeEcyeHFHaFlRQ3RfNHZLZDY3SHhWUkRaZV9PMU1SaGl6czBxQWIyV0ZxendTUWluM1ZmbGhxSURaTDVwaUtIN1JMRVl4WlA1a2d3RTFsSGVsMXpua1dSaUVuWFhtako2SXhhUjJvdmZrYUp6WnpGTGRJdjlycUlEckNOdzlzV2M3WWlzREVMNE8wNjEyRk9vak1ITFN5X1Y3SG5aT0JpOGhXekNpellSc0ozRHpXNVdZVERndlEtOVNjaDZIbnAwWGdN?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Oct 2026: \"Lower premium, bigger hospital bill? How mandatory co-pay could change health insurance in India\" (Zee Business)."
+  },
+  {
+   "link": "#entrants",
+   "n": 15,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Health insurance."
   }
  ],
- "facts_hash": "1dc5362f9220",
+ "facts_hash": "e6932baac75a",
  "id": "health_insurance",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    15
    ],
-   "text": "Fifteen research papers on Indian consumers of Health insurance are in the database; 5 were published since 2024."
+   "text": "In the last 12 months, the database holds three funding, M&A or IPO headlines and two new brands named for health insurance."
   },
   {
    "facts": [
-    2
+    5
    ],
-   "text": "Factors research findings name most often as drivers of buying include health and safety (12 papers); income, age and demographics (6 papers); family, friends and social influence (4 papers); price and affordability (4 papers)."
+   "text": "New brands include Alete in Nov 2026 and Fetal Flourish in Jan 2026."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines are Star Health, ICICI Lombard, Policybazaar, Alete, Young Star NEO, and Prudential."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Health insurance."
+   "text": "Research findings name health and safety as the most frequent driver of buying, followed by income, age and demographics, quality and performance, and price and affordability."
+  },
+  {
+   "facts": [
+    6,
+    8,
+    9,
+    12
+   ],
+   "text": "Recent activity includes Amazon India expanding coverage for delivery associates in May 2026, Care Health Insurance likely announcing a demerger in Feb 2026, Policybazaar launching AI tools in Dec 2026, and Star Health launching Young Star NEO in Nov 2026."
   }
  ]
 }

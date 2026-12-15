@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T15:17:32+00:00",
- "dropped": 0,
+ "at": "2026-12-15T00:34:30+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -10,20 +10,55 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Fitness bands and smart rings are in the database; 1 were published since 2024."
+   "text": "6 research papers on Indian consumers of Fitness bands and smart rings are in the database; 1 were published since 2024. Research output on the topic changed -12% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); perceived risk, privacy and security (1 papers); quality and performance (1 papers); price and affordability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (3 papers); health and safety (2 papers); advertising and promotion (2 papers); usefulness and ease (technology) (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Google (9), Fitbit (7), Oura (7), Garmin (2), Fastrack Smart (1), Flex (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fitness bands and smart rings."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Noise (Jul 2026), Pebble Qore View (Jun 2026), Oura Ring (May 2026), Luna (May 2026), Oura (Apr 2026), boAt (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3pWSkdFWklXU1o3cTc1NGJzRU5YSlBjQkYzNXp6R21kaUxKV1FaQXBPRU1hLXlmVWw2RWdWUWpYbWtmWTVLVXZyVFliZlEtNlpKY3B0ZFgtWlpRRXFxTVhfaXlXeTRXcHgzUWpBNU1KM1NSV2JORUhOMjhXS0hNM2V3ZExqcUlvSUJJeVlRNA?oc=5",
+   "n": 6,
+   "text": "IPO headline, Sep 2026: \"Smart ring maker Oura files for US IPO\" (FashionNetwork India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUs1alFyQmc1WHVTQnN5MW5LdjA2LTBmV2JiYXI3RkFPdmtTWENfbVkxeVZGQnl6WnBvNkZZTzVWdjFnYnNSZnpoMTFLMXkwMUE0X1l3elZjbENUWDlDSXEyVzNRSEpsOWNpZUFDb00yN2xCbl90aW5LaWNrRzRLb08wekE1Y0tMSGxZRS15eWo3RGp3UVdUWVhDeEJ3ek5zUFNMY2ZGb050TEpqRTdJMHE3T3pNdHg0TmFoZHhLSFpHX19jbGZVa2l2VlNYUlJ0RXfSAdcBQVVfeXFMT090ZERCLU85M0VsOGZjVzlzLXczeFN5YUJCX0RLM3ZHVHp6b1RPR2kyZGoyc2Fjb21DVVBpT25QNVFxOHl5U0lGa003Q1YtRzBwd2dLZVpyc25GR0FoWHYwdnZ4RFhraGtrLUFhbUZvTFB0a2dvWEVwc0VPZ1VjYjZUX25pZXVWSVlTMmNyWTNwRzFyNUNlTmdGNU5VVWZOUGFFLTZSWEQza2R6d3hvS1VqRk5pSXFwUV9iQ2hkR3hWY2Q2Q1hkR1BlMUJLaUFUNERTQTN4eHM?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Google Fitbit Edge India Launch Seems Imminent as Fitness Tracker Clears Key Regulatory Hurdle: Report\" (Gadgets 360)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUm1GSHUxMWZuM3huRWxWT2xjam9abW1xLXVPU0pVVHFKWFNObmpjeDNlXzhIM0lRN1BINDl2OTBxZU1pV20ybWF1NjBRY0JqWU1RM0dqVFE1ZDFoWklrRzg2YTNpbTF2X0hCcGdQSEMwdEJBUzFzanppdVhaMVBzcUxRcW9HdldCVjk4aGN4YURuTE9HZGxEVmpLWnJMYjgyYUxaODR0QkhnWG9jR29hTEV5am1hUGZBZkFBTnZGZFAwRl9QZlFKQ2ZhVWJkODgyc3IyNS1sdkdVMkcxa3ppRXlVY0R6aTlfZnfSAe8BQVVfeXFMUE9JRlQ2TEl0RmZjZF94MkhrSUdVbHVjZjdLNzJXbXFsUlJCbWJLaUFKTlczc2lTclgtN0VuT1Y4NllJbUhzWXFGWjY4N1FLNGxZRDRjSTZTdU5wZ3haakliZHFxN1Vuek1ZQ2hWdzlJQUFrOFpCRHdmS2oxd3RrYTdvRVRPMGRZNmVwQ2tNNjI0UDdhczBpeXdqTXRyRE84MTIyZk1oamItc09FMHo5cG1mYndvVllDVmR4T0tuU2JUREhlbkhTWDR1bjIxVXBFZXE4RVhyMFUwVDhpUmlnRm9MVVhBZzl3NkpWLUU1SWs?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"Fastrack Smart Launches ‘Flex’, Its First Screenless Fitness Band in India at ₹4,499: Key Features, Specs, and Availability\" (Gadget Bridge)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZjBhdmFhQ2NSenRNMGhtYUVRUXBjeFJaSDZpSVdfR1hUSXZvN0JhRjBuMHVXb2VUNDZRaDgwNUVoUHMtZ3loQ2h4LU4tb283UmNUdDJOYnZncTNHbG9hMFdRSzZuMmpna0JETEdTS1ZVQkxtV2JhUGYwVTNaOWthcU5nZW1sMUpXVFlXSk90emdwTloyano0Zk81bjR1Wm1HUnBJTFZJdmJkcUN3ZnRhVDFrU3dLNFFwNzVVaDJnazkxaHpaRTdVbkJReVVKYTkxbDJmY25pektfaFdPb1hpSFl5VUZCZGc?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Urban Arc Go 2 Fitness Band, Q9i AI ANC TWS Earbuds Launched in India: Price, Specifications\" (Gadgets 360)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSkZyaVdJcWR4YmVJeXROWGNYc0wyLVA1R3hrdGxjbUhQeXJBZ0NKaXYzRVJockt5NEJWd0tFVnYyMXptVGYtamd3M2thZTA1T0Z4OURSWDkwa3lZMUZITUJ4UlEyZTdFdS1yamk3bFJHNkZwdGZWX2lDNFFidWFJMlM1akthdkE1aEpfZGtjWURCcG14TUhVdDNhMVpYazFPRFlrTWUzNm00T2trVG5VWnkyMEUtYms2VjJxNFBmSFlHWDVER0VLSTRoUDF4M294MUIxVEhzNNIB1wFBVV95cUxQSkZyaVdJcWR4YmVJeXROWGNYc0wyLVA1R3hrdGxjbUhQeXJBZ0NKaXYzRVJockt5NEJWd0tFVnYyMXptVGYtamd3M2thZTA1T0Z4OURSWDkwa3lZMUZITUJ4UlEyZTdFdS1yamk3bFJHNkZwdGZWX2lDNFFidWFJMlM1akthdkE1aEpfZGtjWURCcG14TUhVdDNhMVpYazFPRFlrTWUzNm00T2trVG5VWnkyMEUtYms2VjJxNFBmSFlHWDVER0VLSTRoUDF4M294MUIxVEhzNA?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Aina AI Smart Ring Launched in India at Rs 47,000: Features, Price and More\" (Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 17 new brands named for Fitness bands and smart rings."
   }
  ],
- "facts_hash": "2a1d5d2aade5",
+ "facts_hash": "7cf827fefd2b",
  "id": "fitness_band",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,25 +66,29 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Fitness tracker' was 15,137 in the last 12 months, representing a -13% change versus the previous 12 months."
+   "text": "Readership of fitness tracker content in India declined by 13% over the last 12 months, though Fitness bands and smart rings performed 15 points better than a typical product."
   },
   {
    "facts": [
-    1
+    2
    ],
-   "text": "While the median product changed -27%, Fitness bands and smart rings did 15 points better than a typical product."
+   "text": "Research output on Indian consumers changed -12% in the last 3 years, with only 1 paper published since 2024 among the 6 total papers in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name health and safety, perceived risk privacy and security, quality and performance, and price and affordability as drivers of buying."
+   "text": "Buying drivers identified in research include quality and performance (3 papers), health and safety (2 papers), advertising and promotion (2 papers), and usefulness and ease of technology (2 papers)."
   },
   {
    "facts": [
-    4
+    6,
+    7,
+    8,
+    9,
+    10
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fitness bands and smart rings."
+   "text": "Recent activity includes an IPO filing by Oura in Sep 2026 and launches for the Fitbit Edge India, Fastrack Smart Flex, Urban Arc Go 2, and Aina AI Smart Ring in Nov 2026."
   }
  ]
 }

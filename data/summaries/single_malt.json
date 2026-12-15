@@ -1,16 +1,16 @@
 {
- "at": "2026-12-06T15:49:45+00:00",
- "dropped": 0,
+ "at": "2026-12-15T00:47:56+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#players",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: Alcobrew (5), Amrut (5), Teacher's (3), Indri (3), Gamber Valley (2), RADICO (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Amrut (6), Alcobrew (5), Gamber Valley (3), Teacher's (3), Indri (3), Mahura (3)."
   },
   {
    "link": "#entrants",
    "n": 2,
-   "text": "Brands the news calls new in the last 12 months: Ruby Port Cask (Oct 2026), Diwali Collector's Edition 2026 (Oct 2026), The Glendronach (May 2026), Brown-Forman (May 2026), Amrut Distillery (Jan 2026), Amrut (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months: The Glendronach (May 2026), Brown-Forman (May 2026), Amrut Distillery (Jan 2026), Amrut (Jan 2026), Amrut Distilleries (Jan 2026), Mahura (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaTdhSG8zTm9Lb05adnBjYUhILWNkc1lNVHZlNE1WUHZDNTM2YXRLU3hBLWd4ektkSEU1ZGpvRXFZcy1xV01NclQxMnZ1aUVlY3JJdUxOZlJ5WE15emotV0pQVTYzQ1c2eXkwV084VU1PWUJKVGdIdVQteTQ4Q24tQ09LZjllbEV2c2RKYnU0WVROY1BJQ2xtYkJIcWtka3VHQzNvTg?oc=5",
@@ -35,10 +35,10 @@
   {
    "link": "#entrants",
    "n": 7,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 8 new brands named for Indian single malts."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 11 new brands named for Indian single malts."
   }
  ],
- "facts_hash": "40f97bca59f4",
+ "facts_hash": "a0ed38622f67",
  "id": "single_malt",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -46,28 +46,19 @@
    "facts": [
     1
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Alcobrew (5), Amrut (5), Teacher's (3), Indri (3), Gamber Valley (2), and RADICO (2)."
+   "text": "In the last 12 months, companies named most often in business headlines include Amrut (6), Alcobrew (5), Gamber Valley (3), Teacher's (3), Indri (3), and Mahura (3)."
   },
   {
    "facts": [
     2
    ],
-   "text": "New brands highlighted by news outlets in the last 12 months are Ruby Port Cask (Oct 2026), Diwali Collector's Edition 2026 (Oct 2026), The Glendronach (May 2026), Brown-Forman (May 2026), Amrut Distillery (Jan 2026), and Amrut (Jan 2026)."
-  },
-  {
-   "facts": [
-    3,
-    4,
-    5,
-    6
-   ],
-   "text": "Recent launch headlines from Nov 2026 feature Alcobrew Launches Gamber Valley Pravah and Tapah Indian Single Malts in Five States, GianChand Unveils Diwali 2026 Gifting Collection Featuring Three Indian Single Malt Whiskies, Teacher's Launches 12, 15 and 18-Year-Old Highland Single Malt Scotch Whiskies in India, and Radico Khaitan unveils final 2 Rampur Jugalbandi single malts priced at ₹50,000 each."
+   "text": "News sources call The Glendronach, Brown-Forman, Amrut Distillery, Amrut, Amrut Distilleries, and Mahura new brands from January to May 2026."
   },
   {
    "facts": [
     7
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 8 new brands named for Indian single malts."
+   "text": "The database holds 11 new brands named for Indian single malts but records 0 funding, M&A or IPO headlines in the last 12 months."
   }
  ]
 }

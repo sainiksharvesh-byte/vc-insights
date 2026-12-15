@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:58:19+00:00",
+ "at": "2026-12-15T00:51:57+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,41 +10,87 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Water purifiers are in the database; 0 were published since 2024."
+   "text": "14 research papers on Indian consumers of Water purifiers are in the database; 1 were published since 2024. Research output on the topic changed -22% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (5 papers); health and safety (3 papers); advertising and promotion (3 papers); price and affordability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Native (4), Urban Company (3), KENT (2), V-Guard (2), iDrink.in (1), Rentomojo (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Water purifiers."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Native (Aug 2026), Rentomojo (Jul 2026), Boon Tap (Jun 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZXZ4Ul80dWNQX0FJOHU4T0pGTmZjVnJUUDJ2eWh4bnJtem5vUGg2RmMzMDc3NUwzbzZBV1JydW1CNkNnQVNhYU9WZmtFcmVtUnpvTGFpNl9UZzBrNmVOZmVSaTJCUWE5TlFvR0hlcEluem8yb0RjNzg0UnJGUWluNFlVTG5xcDU1MXZtYXJ1M2dwazlxUjFYaGg1cHFpY1QxNGNNTmVoVHBEejdPRk9uem9IUklvdEU4b29aWmRhXzBHNWlTclhYMjBvY3piOU5BM2RBNzFuV2RoR2RLSEg2bk96R0VLMXpJM2ZaMnhqbw?oc=5",
+   "n": 6,
+   "text": "Funding headline, Jul 2026: \"Native M2 Pro Water Purifier Review: Excellent Purification Backed by a Useful Smart Ecosystem\" (MySmartPrice)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnBKSXlzUDlaWW1SMHN5aThjdTQ5bWxpQ201Z0YweWF4N2dNNVRjTi1ZY0tZWkVwUm95SG5BX0VGYWwyeVJLa1lHZU83QzR0eEh0N01fbzhRdWx3SC1fUXd3aFZYZmlrMWFfaFhQUFl0amdXWUxKY2tseEdIUV91eTl3MXNMZUEwNmtfRjMxTHFRQlRwUUdoQXc5bWk4R2lyV1lvN0JONE11VEUzbHRaeEJEYWthWGFkQ01tRWxYWHVpeEEyd2sta09QNGhZdw?oc=5",
+   "n": 7,
+   "text": "M&A headline, Jun 2026: \"Premium Water Purifiers to Buy Before Monsoon: Best Picks for Indian Homes in 2026\" (Gizbot)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNG8yczBjMWF5MC1VWXdpejQwbTBZbTVhdFU1b18yWS1kSEFjTmotaXJhazk0dzVqNXZSQXhzaE1qZmJVWmphandIdXBRYlAtRW4teHhBVUtITFlNeGR0ZFM4bXZXU28zZDJxZzFqZTdyNWlKdVIxWHhyY0hRS3FFbWlXcDVST0VqOHFSdm5JbHgxVUJtOUliTEtrWUg0THdlNmF0TmhuZkl5YTdXblZndkF3aHdlWERtNHQtbDNzTXlWTHJXWWxVQw?oc=5",
+   "n": 8,
+   "text": "IPO headline, May 2026: \"Indian water-purifier maker Kent RO delays IPO as Mideast war dents sentiment\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOekdlWUVGM2gzUXlsLWhVX05ZQXI1X0piVzdKVnBpSXlNc3V3UWhNaWNOUUpicUZBUkxiYTJCRHJFRkxCSVNVeE9IUmQ3RjFFSW5XMVgxRDFyTXI1TS1DTlBaYzRBczZibVpzWVNwWHlFLVJrRFFtenpWaTg4a3haMi0xMGxpXzNSeEpyWVYxQlFjWDNnZExnNWJ6Y2Ruelk1Z0hNU0FTYS0tRlNwZmgzcTQ4RG4wcGtfOHJwVU9IUFRteTVZUUNsRjE1VlphS2h2UjB2WGl2Yjkzdw?oc=5",
+   "n": 9,
+   "text": "M&A headline, Feb 2026: \"5 RO Water Purifiers to Buy in India (February 2026): What Actually Matters Beyond Brand Names\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNR2NKZWlQUXlwX1BrTjRsb1Q0UkJURFRMRFE3S2hmQXRmU0Y1Z05XUzRFbDROaEJ1Ti1VMkdaQVlOZDRmVjZUUDRzeDVaNURqaUlqYjRJQzNRalVRZ0lGSDAtVGJ4MzF4NlVfUlhGOEVfUTdYQXpKaUYxNE1FcXZoazFrQUtWM3M4NlhuTThUaVlFTEdkYVlZUDZ4OENobUppcDdDOHZwRlkxZkpibUpTVHdFY0FOZlZMS2VBai1fcmU5ckhGT0NDM1V0c0dWSm8xU0U0cEFsdmpoR0ZVd1FGbW5TRVZVUjQzZFh2T3lYM2pWRjdjWS1ia21vVlU2bGZBQzdnQnFwRHZqSW0xQ1VsR9IBlgJBVV95cUxQTDdKbWdZUDRSalJDSXhjWHBWbnpCamQ2bTR6N0Q3MnRTYlk3ZDZ2UHVhWkxNVVczUlNRM0k3T0VyYlBhajQzeWFDdFpBWUdpOWEyMzBJbkFaVEdETWpQbWk4UFhIbTNPS0pkN2VFMERTTWtkam81Q3lDMkltVExEX2xvcTJIMGNwbWFKZkNXN1NybUNTaFZnYW5fU3FSRXFkZUtMQWJxZzA2NVV2RmMyVXU3cWRGVi1Sb0dSeTF3dU81aTV0cHdvazZ1RzBkQnduS0E2cnd3OWt0TUhsUEZISXZIVnY1aVF2TU8wVEwtaHdaeXZZdktINDNoUVk2LXUxMHpiTUFBeUZHYjZ6UmlpNEctUnIwUQ?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Aug 2026: \"Urban Company takes Kent RO to court over its water purifier ads; read 'disclosure update' to NSE\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 3 new brands named for Water purifiers."
   }
  ],
- "facts_hash": "167903f42d42",
+ "facts_hash": "b20ace07163a",
  "id": "water_purifier",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Water purification' was 80,930 in the last 12 months, -55% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Water purifiers did 28 points worse than a typical product."
+   "text": "Research output on Indian water purifier consumers has declined by 22% in the last three years compared to the previous three."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Water purifiers."
+   "text": "According to research findings, quality and performance are cited most often as drivers of buying, followed by health and safety, advertising and promotion, and price and affordability."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "There are 1 research papers on Indian consumers of Water purifiers in the database; 0 were published since 2024."
+   "text": "Companies named most often in business headlines include Native, Urban Company, KENT, V-Guard, iDrink.in, and Rentomojo."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands identified by news sources are Native, Rentomojo, and Boon Tap."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "The database holds four funding, M&A or IPO headlines and three new brands named for water purifiers in the last 12 months."
   }
  ]
 }

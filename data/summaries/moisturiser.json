@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:28:51+00:00",
+ "at": "2026-12-15T00:41:54+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,20 +20,40 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (1), Dot and Key (1)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ05odDM3YjBzcE45SUtVX25UY3plVU4tanJHb21YWDhPX0tNd0JIZnZKa2lmV3VleTFYdUprYnBGRHNseE1pQ1NpRGdUTUNKdVJHRzFqX0ppN0ZYTGQ5RzJua1hmc2hHdE5FYjNuanN6ejFzSUdweTNCM1lOaDJxaURmLWl2R2pKOVk3RUxnLURzSmtJSF9Nb3JGN3puSDhnZV93V9IBqgFBVV95cUxObG16TW0yaHdmWkRzczFubDEzMHlPZHRtR0tOX0xXMEdfeWZWMjBXaHk3OVFmS1dUNktTM1ZETmdGWTYxSWg0c1ZGSE43dEN6UzdXLWdveDdmU3lTR1hKWFFRSDdzdnFQT1ZHX2pMZ3BUWUU0UDZkMy02aExSLU1wZzhicE51Zm1qdC1Rd25pWlBlXzMyZF9Sdk5zOG81VldSVkZGcm1kTWxUQQ?oc=5",
-   "n": 5,
-   "text": "Launch headline, Oct 2026: \"Dot & Key Launches Evolved Barrier Repair Moisturizer Formulation\" (TheWire.in)."
+   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (2), Swiss Beauty Care (1), Dot and Key (1), NIVEA (1), Baby Forest (1), Malli Malli (1)."
   },
   {
    "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: NIVEA (Aug 2026), Malli Malli (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2wyMVBsSWswbXBCcEI3UEdKZFV5WDIxVFJmMWpXU2tPNHJra0Yzc05GeVd6bDZkb0JicnV6Y3dXNjdZbzJfM0N2S2tFU3lETW9QS0V2akY0R2phU1pvWWJCZXVoOFJrSnFDS1JlSFN6MnF6LUVEclZjdDM3a0xnbXUxOHhDRjdkRGJDQUlkWU9hWWgxZ0NDSW1GVjNsY3JfTml2RkJRR0ppakduSGMtX9IBtAFBVV95cUxQWnlhdkpLaG82dmFCaHc4cW4tNGJjUDNVa0I4eF9aMGFmcXM5NFhfcjQwU3pFX1VLSmtBakNqMkJEZV9oemJCdnhyVFBvR2QxUlU4dVlUT2tBb3BzcGEwbXEza3ExVU1KSUhGdW9GVi1vYmh2czhUOGdSeTdWMHVHUjA5U2xTRGFCclBENGdmczl4V3U3WkJYTnllZVZRczBwdUluREdYZzhnZDZvVmJreW1laEM?oc=5",
    "n": 6,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Moisturisers and creams."
+   "text": "Launch headline, Oct 2026: \"Dot & Key Launches Evolved Barrier Repair Moisturizer Formulation\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkV6c3QwNG8xV19keFp5UHJjUHJLZ3JmQllaM2xFdkkyc29LU3FrdTFFRTZFVHpNQzdjdWFzUDRkQ2lhamVFcTdYcEFDbThRbENiZjJnSDR2VTZRY0tyN3RrcmV3a0RyNDE3dmtRYjBYQXBubnhITlNCUHdiNzA5S1FSamhTQVhkcTZvWTFaeVEzSkRqa3ZYTnptRG3SAaABQVVfeXFMTzVxSDVvQWFSclItZndTNEZsckdPZ1dFX29FZ0wtYmtnVGRGN2NYNlBZSDlnU210QXhpQ29fZEVzWU4zcTZ4c19YTDFRRU1RZm9ZSmJIdUU2cVpTM1Q4VmlxMWVLYklhLUI1NHJIX2RWcHNBRE9rRll5cVFvdGFVcF9QR043ZVdtbXJxbEFkRkxDNHpKZTVPUTc2WGpzWnVoeg?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"Swiss Beauty Care Launches Korean Sorbet Moisturiser\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcnNZMzZ3Y2sxQU5zNkswZFp3OFlVWV9XRlZqVThtNHdyQnMzSkZDeE4yVVplNExTS3l6MkpKOUMyWUUtNkJpZTRSWG9na1VmZ19kMHFtZDFlRGN1N3pSU1c4bE1kSTdOS0dweERMVTZfWWdrM2FVbzdRZUR3M1hYVTFEcEtNZWl3Z251bVNGbWlVc2lWQkVXOGJCU29DQkw1cG5QM05CbGNNNXA5bEJMRlQ0N241Z2hBNmg5UEhwcEw4QVlfYUdXQTB3?oc=5",
+   "n": 8,
+   "text": "Launch headline, Sep 2026: \"Dot & Key Expands Its Moisturiser Range With New Dragon Fruit Bounce Jelly Moisturiser\" (Press Trust of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTUsxLWhmM2pjY0pYdVA5QTlGUDd1T2Qxc3E0TE9yOGJxMW1iQnJlaVhESmNzN2VzNUtEYU1nbzFXLUZSNHdVNXpEMktadUszY0d3andIY3ZyNDNHeXZ2a0IwbDR1TWhGWXpIY1VVUVpKT3lzcWJvVVlyaGYzeWVNSGlZakRDa2swZkR1QU1GUGZoejV5SEstRlduMzRXY3BNTXhoOHFodkxNdWdZUjk2c1d3c1pVM3NaSEhrYlNwbU5wMDdKQTZ2SWgxYUY4STBQQjlEUm530gHbAUFVX3lxTE1INUFZTnUzWk96RmYwVzdDSjhKMzVpS0xOMlFDUnlPb3pHRnJVTjY3aXBDU0pidTdpaGU2dEV0b0hnY2o4VjAtS0ttaElpZmVxSDNHS1BFamlrZ3hxWnVCcTZRM0NCb1o0eXNrLTRweHFWMXhfcm1TcjdBV2o2ZWtGMEk1SFkxVVZJY0xPbkgxcWZXNERKM291SDNEcm9DSVAwWk5sMGtqRFlRdHNqVHNSTmNIdl9JRF83R2hPRkFVdmVrcEczdXRTUGpBdE96N0lzRXpkUHpNc2k1MA?oc=5",
+   "n": 9,
+   "text": "Regulation headline, May 2024: \"Nivea vs Ponds: Why are two famous moisturiser brands battling in court?\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 10,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Moisturisers and creams."
   }
  ],
- "facts_hash": "7d1fec443545",
+ "facts_hash": "5f0c25d0dcc7",
  "id": "moisturiser",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,31 +61,31 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Moisturizer' was 39,100 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Moisturisers and creams did 4 points worse than a typical product."
+   "text": "Research indicates that interest in moisturisers and creams is falling relative to other products, as Wikipedia readership dropped 31% and the category performed 4 points worse than a typical product."
   },
   {
    "facts": [
+    2,
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); health and safety (1 papers)."
+   "text": "The few research papers identify quality, performance, natural ingredients, and health safety as the primary drivers for Indian consumers."
   },
   {
    "facts": [
-    4
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
    ],
-   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (1), Dot and Key (1)."
+   "text": "Recent activity includes launches from Dot & Key, Swiss Beauty Care, NIVEA, Baby Forest, and Malli Malli, alongside a court battle between Nivea and Ponds."
   },
   {
    "facts": [
-    5
+    10
    ],
-   "text": "A launch headline, Oct 2026 states: 'Dot & Key Launches Evolved Barrier Repair Moisturizer Formulation' (TheWire.in)."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Moisturisers and creams."
+   "text": "In the last 12 months, there have been no funding, M&A, or IPO headlines for this category."
   }
  ]
 }

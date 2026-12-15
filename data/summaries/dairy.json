@@ -1,115 +1,127 @@
 {
- "at": "2026-12-05T04:22:36+00:00",
+ "at": "2026-12-15T00:29:16+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Dairy are in the database; 8 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Dairy': 60,038 in the last 12 months, -15% vs the 12 months before; the median product changed -27%, so Dairy did 12 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "305 research papers on Indian consumers of Dairy are in the database; 124 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); convenience and availability (4 papers); health and safety (4 papers); family, friends and social influence (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (79 papers); health and safety (70 papers); price and affordability (61 papers); quality and performance (55 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Milky Mist (12), Mother Dairy (7), Provilac (3), Cadbury Dairy Milk (3), DLG (2), Panthera Growth Partners (2)."
-  },
-  {
-   "link": "#entrants",
    "n": 4,
-   "text": "Brands the news calls new in the last 12 months: Milky Mist Dairy Foods (Aug 2026), Sid's Farm (Jul 2026), Milky Mist Dairy (Jul 2026), Milky Mist (Jul 2026), Mother Dairy (Jun 2026), Dairy Day (Apr 2026)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHdtN2pFS0NRX3E5b3ZkTjhhcVh5dXdFVFAtMGgxMnZxRGJKWFMyaG9LY3ZneG84UTJSWmJVR05kaGxta05Sc2lYTDZWblpWcEdHTDNoX2JlMFJUaVVhbXZ1Y0JWMUNDX1FRNTNoMzdPaWU3b05zWnNfN1o5X0VkNVZVXzNZLXljSE5PX0k2TDN4aVlyTnRIOGY5ZWpuVC1GUXFRTF9JZzhsRHpu?oc=5",
-   "n": 5,
-   "text": "M&A headline, Sep 2026: \"ITC Acquires Sproutlife For ₹645 Crore And Targets Eastern India Dairy Growth\" (Sahi)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSEJjUm8tNEtackFTV2R2ejhmRWtoc1VXeGlnWWV4NlYwaXpHaDAzSmZOQ1B4VkVyZGFBbS1RTmc2WDNONXRILW1VcHJPcVNFQk9TcUttZ1pEWU5PNG5hTFF6bEJLOHV4Z050cDBJUlFZei1iQTV5YzMwNUpZVDh6cmszNzhKcFh1eXNNLVJRNDVEWTdIdFh4UE9vUl9QNXl3aVlaYUxzak51anlKWVJjLXNRVkUzX2FTZ2t4UGZQNUtqbTByNHh2RUE2MllwQk8yOGdFaWdteG41Z1o0a0dNVnkybkdDa3ppeUVkckprY2swZw?oc=5",
-   "n": 6,
-   "text": "Funding headline, Sep 2026: \"Provilac Raises 14 Million USD From Panthera Growth Partners to Build India's Leading High-Protein Dairy Brand\" (ANI News)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdHVadllTaEloZTFpQTdVT0FMNk9YUmFFaUxCMnVMemU4NWZJR3hhRW8yZ0Rjc21KSkJnbWFQcWFHUFFkM0lGc0czSjE4T2ExMU1SdE0xWGQxY0pTaHJJWlNGRXNTbW1SVml5OGVwUDZKd0NBdEs5WmYwY0Ixbm1RYzlkTWNfbjEzZWdiWmxrRlZ3bVpvSmtfVzhuM0ZqYW9yTnlidGRYODgwVk5NY09OSHpFYWZkVndPOU1hMXZMV2FRMmlNdlRNNWFweGZidmh6djJRb3lJZTRsTnd6SHRQV0Ffbk9pTS1tbEpFNA?oc=5",
-   "n": 7,
-   "text": "Funding headline, Sep 2026: \"Provilac Raises 14 Million USD From Panthera Growth Partners to Build India's Leading High-Protein Dairy Brand\" (Business Wire India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFZKbWlCaFlROTZ5QzBYZHZsa3ZWcmQ3UG0xNURwYjVUTFZCdFM3RzBCU2ZwVW1JZ05pYnNySURRazM2dkVqZVk3TjlucHEyTElOazlTN1MwUldMSFRJWkZHLWVLZlpBcXNmd2dvTEZ0cV9ENUZ1Q1Z0a2NMV3dUVUdfODUtOGpQVDQzdVdhdFNEM2I5?oc=5",
-   "n": 8,
-   "text": "Funding headline, Sep 2026: \"Provilac raises $14M to scale high-protein dairy in India\" (Dealroom)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV1M5UDZ5MHNQOWNYRDZNaGpWdGhEOUlXZ2Z6RXd5M0c1aktJSDhBNkpxZmJkVjA0dlgyalpPeEdiM19iaUZYVm00cXVKcFJDUzNlRGtuaERFQXY0N2Zwa1pRcklNUS1fQ3FJUWxkNWZZczFJdDA5TmdXMnV2NW9pOTFZeVROVndWa2FBX2NXejIwdzJWZXB1Sm5BbGtHTkctN3fSAacBQVVfeXFMT25nMjZrVTFBWDZjVTdHZWU1LXYycEdNcmsxbGpjdW9RQzBRcHJPc3JZS0pKTFZ6R2pHRXBoeUpra2thTzN6OFgyajUwdThlX1gxTldGdWJJZEZlYmlzTHNKQ1c4bUpMcFl5eEREdy1Pa3BOQ3U4Y2lvQWkzdHlnZ2tRNy1HcFZGN2twbVUxZHlXbFRhd1M4VjhuVVpKRU4zVVcyWXk4OTg?oc=5",
-   "n": 9,
-   "text": "IPO headline, Aug 2026: \"Milky Mist Dairy Foods Shares Debut At ₹165, Nearly 18% Above IPO Price\" (Curly Tales)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUNiZG1tc0V0ZWoteWtmVTcyU08tZU53aXBlZ1RSb1ktZDBJbEFRYUhqcS1ieFRsc2JNYmd4VEJJSlU5NHIyQ25uME9LN0F6RGtmUVlNby1MbEFMdVRoMWFRcjJEdDRFY3padTlwVlV5dk54azllY09HU1dvTlUzaGo0SG1qYVN6S1JrOFl6YmM?oc=5",
-   "n": 10,
-   "text": "Launch headline, Nov 2026: \"DLG launches India Dairy XPO 2027 in New Delhi\" (Dairy Business Middle East & Africa)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTM3VFdibzh1Tk5vU1hyRHpBT29obUVHUmFnZkZhQjlrbW9jSUdNWlhJNjlZVVhUdTBmdDE1NF9fRV85OUdwX2w4TE5sNnJsTm1zUjd1RGFnNWU3QkFZanl3NjlTdUd3c21EdUVKNW1XWEtiYmZIWFpqM2V3Z25KYmtFYjdJS3dUMlE?oc=5",
-   "n": 11,
-   "text": "Launch headline, Nov 2026: \"DLG launches India Dairy XPO\" (Feed Strategy)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQm5rY2VkVFFjbnpkTzN2VkFuU21IVDNaVE9GSFg5VEFxbFJDUWZvanJISHNacHVyLVR4dFBwWFl0M2ZFVHhWZjNHaHBRU00tRGFFQ3VFQktreU5SLTVZOVJUNTM2VHZMc0QwQVJhNTRDUDJweHZrR0tELTBXbnMtOGVHSEJVTURTblZMdTVmZndSdGxoRHZtV001b3hDTFhJR1VfVmZqQzluNlNGY0dwc0VXYW13NDVKZXc4eVJxa3UyWG1Da3VCX0JRa25nUnpuSVpvRjlYWUJ5bUhacnfSAeMBQVVfeXFMTVE3VzZCbWpMdlJfaHdYSmVIUVFhWU1rQVNhQ2RuYkFxaHVOX05mSWhfejY0VGlXRFplM1kzcGlHQVR2YWtneDVRTjN2R1ktbGNYUzZkQ19HT0pkZVhUUjRfUE0wbEdxR0hvV1NnMFB2WU1PcHE5M05aLThvc1JsMGtzZU5uZlFvYWhYbFRaMk9TcFJhRXdSZWctZFNVQzh6RS1UQy15ZXFoWUM0RzlLUFZ4YjBfRFM0Rm9TZzZoaE11SHQ5SURpWEM3VzlVcTktd0UydDBENFd1TUhDV0tMYi1fTWM?oc=5",
-   "n": 12,
-   "text": "Launch headline, Oct 2026: \"PM Kisan Instalment Released; Dairy Projects and Metro Expansion Unveiled in Gujarat - India Today\" (India Today)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUzdHd2h3ZlZ3NVliaHJLVnFaaHgyNlJEclRxTVJoRVpBS3l4NFJUZTlTUXRJdkdSOVlqUWxfelZrd0pFaTZsamdrYnJUYlBEcVZMSDI2VzJTOGlKME9hc2xSTXBwTTBVeksxTkstOGljM2w0Sm5TRFdGQnRVVkVYWk9TSFJqcXc5V19qUGFNblB4VEdQQ3loM1hweF9WTkdqaXZCZjFGOGVtcklheFlTZS1fTlZRRTcwWnhNaEFWSXFoQzBzdDhKdmlJV2lWbUlLdFBYN18xdUhmZ25KQTdLdGVfWDA0djRRVGs0N1dHczVRZWpWYkw00gH8AUFVX3lxTE9UTWZpNlZvNkFZUUhXcGFPMmhxMHJmaE9JMGRoMW5udm5wcEtvT0U0UDBFNVRZWWRGcHNxMTl6WGY2eU9mdFFTMTJIYXp3cEltNktaN3JsdVg3MmY3VGJVVGNMRC04VWI3ckI2TmYxQ1dHWko5WTluTHd0WGdXekhIVXFkX1FJWkE4ekVVb0wtamxtSERja2wyQ2hPbnF0M3FmX21kaVM1ZWlqWGkxMERncFV5NUhaMWhCTlZkVnpHRkhoUmJMR2VHWGdGMFBxcVRFaGc5blV3YTVabWZxRUI2NXZKVVZRZVVWYW9rWkJ6R2oyV0pYRlNPcElEWQ?oc=5",
-   "n": 13,
-   "text": "Launch headline, Sep 2026: \"Hatsun Agro Product Ltd. Partners with Government of Odisha and State Bank of India to Launch Go-Dhan to Empower Dairy Farmers\" (TheWire.in)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQLThkS3A2STloZVVtT1pxb3hiQ2UxLXd2bFQ3ZjBvYU01aWxTblF5UzJEVTV5WGxxdTc3QThRX3dyTTBKcm9GeFFJZUVaNk9iektZeTA0MFZ1NmRjWnRCejZEd2psVUxWSkhkYk00bXYwV2Jvd3M3QlU2enFRWklYYmpybjRFR1FlSU5RY29NU1IzNThqdFV3X2V4aS0yZmFHYWhleGpPc19LR3M0emtCMTgtLTJyWXJ6T3lMWEQ5ZXBadGtpakN2TFdTV1JsZHcxUWp3LVVSeEhOdGF0em5aX3lnOGxfMURyUGwwTtIB8gFBVV95cUxNOWZmX3VvUE9aSFBaemI1OE1BUnhEMkNMN2JYSmhyTl9zekJfam84RTNoeTJxcXBkQWhJUTVtN0lXZFVQbWYxWDE4bEVGOVRrdmZNRURISjNVbzU5SGZCcWIzUlJNYTc4VTNoU3RlajhRSnpMSkxyQkJ4NEVDaFBYSDdvU1N3ZkgycG9Xa014RlZ0VDZ2aXJaQmY2S05DSjlHeWZNNlpYN3BJczAzbndMWmpOOGtmLS1aTmhCV0RHdVlmazBpQUh4VDRzVzN1OTZPQkgtRkxfSDBONEpiSHp0NlNfeklmM29HMWZ4MzY2NDByZw?oc=5",
-   "n": 14,
-   "text": "Regulation headline, Oct 2026: \"‘Unsafe, substandard’: FSSAI flags Nestle dairy whitener sample from Delhi’s Hotel Lalit; orders sales ha\" (The Times of India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWFNpTmp1RHpFQmp6cV9jMS1XdExfbGNlNVdVWHVueWpNMlpqdFdsVGdabHB1SFE3TVNraVJNdHUxdDZnX25JV2dPQ1hDeW1iVkJmSVA3aGZ1eGdpTDRMWFowV2lSQzVEdjdQaTBac0NZMTE2MnNURTJwR3JOQnhnX2IzaV9tZGJ6NmFucGFRN01qZG9FTWxXbjZwMW5VZFVXeXJtOENtamNReHBnUkl2eXI2ZmNaNkpSNWJKUE94NGdWZjJVSlhyaml2cmNramVFZFE?oc=5",
-   "n": 15,
-   "text": "Regulation headline, Sep 2026: \"FSSAI legal action against Nestlé India infant formula: implications for dairy and formula markets\" (CMB News)."
+   "text": "Companies named most often in business headlines in the last 12 months: Kwality Wall's (11), Reliance (8), Milky Mist (6), Galacia (5), Magnum (5), Heritage Foods (4)."
   },
   {
    "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Ob & Gob Ice Cream (Apr 2026), Hocco (Apr 2026), FruBon (Apr 2026), The New Secret of Mahi Energy (Apr 2026), Curefoods (Mar 2026), Provilac (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWndqcVR4bzFMZ3E4RG93MTZDMnIyLTBMNEdScnBBT0J2SVNhSXN5dVVpaWxDdkZ6Q1otcDI3T2VrLXc2TjNIb3lrTURLMDJNNk43YmZ3eEo4eTBRb2lORmE1aWVueU5rZk5UVVRYLUZzN1NDd0VXR3J5a2dxTDhWckxEdnRYb3NPN2lMWjJ6ZVBtNHBrZ05JeTZsbnpiM3pzWloxOHNEbERSeGF1RnJrZUlB?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Kwality Wall's in talks to buy stake in zero-sugar ice cream maker Go Zero\" (Industry Odisha)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT3RTTDg1X3ZnbGR2cmMta2hNc2FYVENiWXg1RFc2WWRCZGE0RW9nS1NBenRPYnBJejRPQlNwRzBmbzFEZ0hwdjVnUU5GN05YWjhXZGx3bTQ1bWRBZjRna3dJb1R0eldmaDBMSlFwNXdWUVVET3pqRmNaWXBDRUxCT2pPUVN6UkUxMUJXOFNDSlh5Mm5VZFc0Z21pM2FneDVDVVNRdWE4NXJEcURWeXNNczRlME1nOUpzcUlQeThQR0xFYlpmZ0NaMA?oc=5",
+   "n": 7,
+   "text": "M&A headline, Dec 2026: \"HubSpot Acquires AI Marketing Platform Tofu To Expand Its Agentic AI Capabilities\" (BW Marketing World)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOazJic2g1dUJHWWFiZ3NJQ1hCTHZGZTVwdlpObWdGZDBha1ZXWG05U2FWcGlka21ST1FDazg2VmI1VFhkNUJHU0xsUmU5ZkJ3djZyb043ZFQxU0ZZTzFYa2h1Y1RUZTdDNnJxZDJsd2hVMjM1TGhOZTdBS0p6T0UydkpPOFlTd3ZiU0xBQjBmQzRibnhSeDUzNUZtWHJWbTQtRG5SdWx6TTYzWkZyVklwa0s5WGdfYk1FUEE2OWZ0RkZseFd1dXFjRlp0ZWjSAdIBQVVfeXFMTlpINVlxYTZFNVlvQUxWNXY5RHlkS3BQU1doX2ZEUU1rVjFzbUpxaXlwR25RaEZoT1FzckFBYi00ajJBbHdWZ1RldmpEZU5wLVJldUVEM2FteTFGREFkbU0zUmZ2OVJKM0taVEVYUE01ZExkSUttN1FBTmFQS1Y2NmtYMFpaWlQ0TVplU1R5RlFUVjRsZkJlZ0M4Z2Q3amYyREtKa0ZOaUI2VGhzdV9jTWlsbHV3bmxub3RYbXljT1Q0VkJIYnIxNDhQWHJBdlVheDNB?oc=5",
+   "n": 8,
+   "text": "Funding headline, Nov 2026: \"Mother Dairy raises milk prices by ₹2-₹4 per litre, effective Thursday\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWVlqYnM0UHBEYXltbXFDaXBBclk5UENjRTI5RlNzalBKcnBoS25oM25MRnFteV80d0x4NGZBUzE4Zjg2ZFBiblQ0TmJKS3M1eXFKNFRnRG1ETGVpRllJOFgxZ20wbTZESXdzVEF6cHpjSGVYQlV2TTRGX1hZRnJaNFQ5SFR0TWc0VHJjT3lWam9aR0FBQlRRZFdhRFB4WmQ5bFh4blZlWjNIUy10dVJsUjBMVHZ1ODZtVFNGMGtwb20wdHlhRWU0NNIB1gFBVV95cUxQVF9nMG0yLUdCTUp3djJneHNYTXM5TkVEaUZkNmt5TWd3bWpuQ0hzckRwRzYwYUd3RXRjMDhHeWhCaFZtYk1ZSlhTV3loOHN1aXAwWlplRGpiVGlZNXYyeE1HWG5OT3FwX2hnZ0tNbXZCOFlXUURWVVlWMmJ1NGtZa3VKM3Q2ZFo5MTNZb05CR0JBa1FDVmVTX05tYXBUbkd0OTZnUG1EWlZMemNaRUt2TTNhY2tzb0k3clNySVhER1NRbWdlOFNHRHE4Z2RRdGhBQ2Npd2N3?oc=5",
+   "n": 9,
+   "text": "Funding headline, Nov 2026: \"The hidden threat to India’s milk, meat and eggs: A global animal health funding crisis\" (Deccan Herald)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmdLOWJsbzdvTGhvMFloMm1zTW9vRUkxZ1dVbm1HZGZGNXZRUFI0UzhIZDBTbU5oR1Z1azE0MmpjYzN0SDVpX2N2VHMxREJKaENETHVHdWctdGlLRDA4YjJuVmcwMnY4Z1FtX0pVTDJWU1BQNzZTV0pWbmZyd3NGblhCaWJaWVdPRzI0VVRQM0RLS1ZlYkZJc9IBoAFBVV95cUxNbkhYQWUza0dLUE5Dd25GVExSMXBqU1hMaUdndkM0N3NNU3lnVUdIRDVUU3FHcTRQMlU1RVppVHhOdDhtUHJaNzNmQjliclJPM2hiNTVvOWlHUld5RnczcmpQYXBhajJCSWhhTXNtaHFfTGJXWXJ4dGdaWHBUakpQZDdJS0J1RnpsMXpDUEI5QlN5b2MzbElubmpObTA3TGU1?oc=5",
+   "n": 10,
+   "text": "M&A headline, Oct 2026: \"Kwality Wall’s looks to scoop up a stake in VC-backed ice cream brand\" (VCCircle)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbzJPMU9xWTBYX1FSeW5fOXpJd29qNmZNMHFRNmFSLVRkSXcybDBsaE5CbzNoVHJHOFk5QnBXNERYYW9OVHVCcU9NQi1zYkNHZl9sU0d1ckhEYTJSZExyM0pvUVdEU1NGU25CeTZqdG9TZnRRbFhEa0F5NkxaYll6MFVNUG91eGdoMFVtOFZXVWZYMDNMSC1OUWtESHF0QWZ2Mmw0RWVGQ1lkT28?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"NOVUS launches RELYZANT trace minerals for India’s dairy industry\" (Dairynews.today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZXJFVzREWmhjS3d2cEgxUklUNUx0ZElqRkN6OUxlejRIcWxYMmV5UFczU2NDSFlsVHowaHEyMlo5OHBlcjh1NkdPa2pyS0RJcjdZbzEwZGNvZXBDT0Z0S2dDX2FydFVCcGdsTVdVWEhvWkczN25RS0xmWGlnMEdhNDdmV3ZtaG5ueFA2RnRLSkIySnFUOXBmam94ZmdJMUVlNm1kUE9tckVFNHYweXBfbkQ0TjY?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"India launches dairy programme targeting 4.5 million smallholder farmers\" (Dairynews.today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaVoxNnJzcXkwWEFpanNQMVZ3dVNZZkpLaVpHWVJ2aTFQdVQwcGpRU2lxUXlpWWhSRE1UOE42ZDc1aGdtbVhuOTNQSjBhaW1mbmoxUm5EazR6N0dHNmhUUG5sUTlEODJ1OVpFem5tbktJVnN3QXpsNlJHWkFqMkNYbVdacWFBcDRiMXBXTEg4VUtqbWI5ZTlHNTlB?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Taco Bell’s Butter Chicken Chalupa Makes US Debut After Fan Vote\" (GV Wire)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rVVo0Mm1qWmdTR0RWMmZpM19rSGdQMVVfeGNWcWt3MExOb09IeWpXX28ydmVNWmNQd1NKcWNOaTVQYjdUZ2Nrd09lSUhVM28yaFN5NDhITVljM3FGVlRZRmEwQkhHemQwamVJb0ZOdlpuQzJmVkFGc0VPdFg1dw?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"Supermarket launches new Diwali ghee\" (FBC News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTEFRa0lYQjZmcVJ6emdCWGFsbFVNSGNYNG9EVnlzWDlwR09EbEtCVDBwaFllclhCTDRZaldtZlVyVzVXdmdwdDRDUFpiTjVnRlQ3dVk2ZzJ0TU1Wd2g2cnI1Snh1ckVDSlU0SmxqUTRsUnBEZHd4VzJKX2lVQjZnb1R6azhCRGpLUE92ek5GS212VlVVa0NhZ1FWUGpSMEFVRVdiUEpRaFI1d0gyREdtRDJ1a01HUm5zaEhuX2JoV1B5YW9wSC11NngwaEVHWlVGRGpIdzVBcm40Z0phajVUQW95M2hxR1NPUkVQSVFpSDVHUHBE0gH0AUFVX3lxTE9MQVFrSVhCNmZxUnp6Z0JYYWxsVU1IY1g0b0RWeXNYOXBHT0RsS0JUMHBoWWVyWEJMNFlqV21mVXJXNVd2Z3B0NENQWmJONWdGVDd1WTZnMnRNTVZ3aDZycjVKeHVyRUNKVTRKbGpRNGxScERkd3hXMkpfaVVCNmdvVHprOEJEaktQT3Z6TkZLbXZWVVVrQ2FnUVZQalIwQVVFV2JQSlFoUjV3SDJER21EMnVrTUdSbnNoSG5fYmhXUHlhb3BILXU2eDBoRUdaVUZEakh3NUFybjRnSmFqNVRBb3kzaHFHU09SRVBJUWlINUdQcEQ?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Amul Clears The Air On Butter And Ghee Shortage, Dairy Giant Blames Local Supply Bottlenecks And Rules Out\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOTRFQnc1N3JERmlKcGU1LXRNM2oxYVFLUWM1V1FWZm5JMlppeWx3MnhwTzlmX3JNcHgzaUZxQjM4OTU2OGRQdGczZjVYZzAzb190cElHaUhOOVdvcE9oVnAtS3d0RGJDYXd2YmZhVktHZ2xXUjQ2YV9vSnZhWXNDYWZNdnRFbm9xa1N1WjNrTFFsbDNVSE0xYXdYYlJWaEdhcG1NR2NpNkNReC1xM0tnNjMyb2trM01DSnhWejBJZXEyWDN0eHFLem9PTjQ4Nm41YWxkWTBR0gHbAUFVX3lxTE9NTmU3ZDYwd2wtTnNiMjNraEJFekNPa0pLRW9acElkVWpMMnUzMVJiakpEenpuUjdOWXJjMGlXY1ZWOUs3ZHVFRm5KamU5U2h1MU9ZTl81ZEJHSGhCU0xSODNid2dRVXUxaEJtbHJyQkp0ODVXaElNcktzeTludURRY1lkNU1uTFBrby02U0hFS1ZhOXlSc3VEUTdkZWlQQWgyc3hZaVJ1c18yajktY04zQ2loTWlCMUl1eXNHR0F2RVljdUJXYXRZeEwtdW5vcU9fZUVBUGlDTTNhaw?oc=5",
    "n": 16,
-   "text": "In the last 12 months the database holds 18 funding, M&A or IPO headlines and 9 new brands named for Dairy."
+   "text": "Regulation headline, Dec 2026: \"Amul rules out butter shortage across India, no further price hike soon\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 34 funding, M&A or IPO headlines and 24 new brands named for Dairy."
   }
  ],
- "facts_hash": "e6d01df2e6bd",
+ "facts_hash": "0ae379f4788f",
  "id": "dairy",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    16
+    4
    ],
-   "text": "In the last 12 months the database holds 18 funding, M&A or IPO headlines and 9 new brands named for Dairy."
+   "text": "In the last 12 months, companies such as Kwality Wall's, Reliance, Milky Mist, Galacia, Magnum, and Heritage Foods have appeared most often in business headlines."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands named in news include Ob & Gob Ice Cream, Hocco, FruBon, The New Secret of Mahi Energy, Curefoods, and Provilac."
   },
   {
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months: Milky Mist (12), Mother Dairy (7), Provilac (3), Cadbury Dairy Milk (3), DLG (2), Panthera Growth Partners (2)."
+   "text": "Research identifies income, age, demographics, health and safety, price and affordability, and quality and performance as the most often named drivers of buying."
   },
   {
    "facts": [
-    2
+    6,
+    8
    ],
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); convenience and availability (4 papers); health and safety (4 papers); family, friends and social influence (3 papers)."
+   "text": "Activity includes M&A talks for Kwality Wall's to buy a stake in Go Zero and funding headlines regarding Mother Dairy raising milk prices."
   },
   {
    "facts": [
-    1
+    17
    ],
-   "text": "15 research papers on Indian consumers of Dairy are in the database; 8 were published since 2024."
+   "text": "The database holds 34 funding, M&A or IPO headlines and 24 new brands named for Dairy in the last 12 months."
   }
  ]
 }

@@ -1,44 +1,88 @@
 {
- "at": "2026-12-05T15:26:16+00:00",
+ "at": "2026-12-15T00:44:52+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "3 research papers on Indian consumers of Podcasts and audio are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Podcast': 316,334 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Podcasts and audio did 4 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "5 research papers on Indian consumers of Podcasts and audio are in the database; 4 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); quality and performance (2 papers); social media and influencers (1 papers); appearance, self-image and status (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); quality and performance (2 papers); social media and influencers (1 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Spotify (8), Dove (1), TADKA (1), Le Cordon Bleu (1), Free Fire India (1), Xbox (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Podcasts and audio."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: TADKA (Nov 2026), Penguin Random House India (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMC12RlFKZjVoZ3dLaFlNZm9XX3Q1NFVCcFNmX0dkZzgyUzNtU1VZMWl6MEhBYkYwVXJ0Y3FpWU5GUHNUSmNhdW1RRnp4LUpWZzdGSEFPZG1ZWVlKbF95M0pHRUQ3YzlBUy1leDl3NFZjUVFhSkstb2RJT1RfUzNZU1N5ZU1qczM4QnpXQldYRUFteEIzeUx1Sk5CU0hFYWgtSE9oWS1DX3dQZVBpU1ZuNmc2Vk1qQQ?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Spotify Launches Audiobooks in India with Audiobooks+ Subscriptions\" (Telugu Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRG1VSEFseEQ5QXhVQU9hOHJ5U21NQ2pRSDFpLWVsQk1LOUpGSjl1aHJJTjZyM2tSbk15OFdDTlZXc1o0SjN3ZVphWktBVnEyY18zc0J6RUVXWEdNSW94MTlVc0xUVnJta1o2WmpDMVdhSnlzejZYa002SEcyYnNObjc0OXdRam51RFA4SDhiS1RLMXVRWEJPcmJVMXc3SmQya3RPSU5UMzlQY3dlUTJkQVM2Qjl2VUFnMTB0X1RKUnhXU0pELUIzcXhma2NHWTh0N2ZmZjVqTG9ZLWlLQm5Xb1IzcjjSAesBQVVfeXFMUGdvRXVLVnRxdmx3YVlLSHduZTUxUFBuX3FtM3JiZjMyb0w1bDZYYk9kdVZYR1ZHaGh6dDAzNk13cFBoc2JlUzI2dHJxczhVeFpSVXBlVUZldnU3anY5ZEQ2NjBYb1k4WFJCZ2RELWFIMlJPQnBpU1NnVjhuaVZEbUZoX0NKdHA2R1NvcFc4eXZnX3huVTRWRV9xbU5hMjNXeUlvWlZvZVZMN0laTVgzLUNSYVJQSGdoVDRpVGtLd3ZlMk9TY1djZWJOTUdOMjJjQmQ5aG53NXVtTVk3QVliLTZiMC10R2UwT1NfYw?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Spotify introduces audiobooks in India across 8 languages, offers 15 hours monthly for Rs 199\" (The Financial Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnJnaURyM1p4ZjlzcDJTeGlFVm5xVm01TFo0dHB6cEZPNHN6VXBVczRoOUE1Q1hzUy1RRkVCUmc4LURCbHR2VE56b3FLUExFcFZJNDF4eDY5Yk15ZlBkUDZoUl9GQnBRZ2IwNXZVVHp0TGxXX2F3eGVmejBSbjh3bXdoZElHQlZMdWpFWFJEVlFFTHdyWHBfaUFDeWlhRnpTSHgya3ExTUZwS0JMNTVETE1DWDNzMkVLYzdoMWpKNG1meDY3bTZBd0Myb0pIb0U?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"Spotify Introduces Audiobooks in India, Adds 7,000 Regional-Language Titles\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXhZcHBxV1VZcF92UDkzSi03aS1oVVI0UE5vRHpjMXNLdHdkRWU1bHhZZUVGbW1xVkl2dFQ0YzdOQ1FmQ2FuU1BXQjlwQlRJSldTOUQ3djd0MGpwZVVLcF9PN29UbHFJV0xfb3RXdzhzd2QzLTFNOWthbkRoY2JNWmNCcS1PQQ?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Spotify Opens a New Chapter in India with the Launch of Audiobooks\" (Indianweb2.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 10,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Podcasts and audio."
   }
  ],
- "facts_hash": "fdb0f189a2d3",
+ "facts_hash": "8d2ce51b5e98",
  "id": "podcasts",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4,
+    5
    ],
-   "text": "Three research papers on Indian consumers of Podcasts and audio are in the database; 2 were published since 2024."
+   "text": "Spotify is the most active company in business headlines with 8 mentions, while TADKA and Penguin Random House India are the two new brands named in news from November 2026."
   },
   {
    "facts": [
-    2
+    6,
+    7,
+    8
    ],
-   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (2 papers); quality and performance (2 papers); social media and influencers (1 papers); appearance, self-image and status (1 papers)."
+   "text": "In November 2026, Spotify launched audiobooks in India across 8 languages with 7,000 regional-language titles and an Audiobooks+ subscription offering 15 hours monthly for Rs 199."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Podcasts and audio."
+   "text": "Research identifies income, age, demographics, quality, performance, social media, influencers, brand image, trust, and loyalty as the factors most often named as drivers of buying."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Interest is falling compared with other products because Wikipedia readership dropped 31% and the median product changed -27%, so Podcasts and audio did 4 points worse than a typical product."
   }
  ]
 }

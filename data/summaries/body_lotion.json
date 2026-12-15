@@ -1,44 +1,60 @@
 {
- "at": "2026-12-05T04:19:36+00:00",
- "dropped": 0,
+ "at": "2026-12-15T00:26:06+00:00",
+ "dropped": 1,
  "facts": [
   {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QVDU0V3kxTnl6WDF4SmZxam5hcWJQMXE0X0tVWGxiVy1vSXBReDVNYWJ1VGNDUEhqZUtoYkwxTWh1NFVINkR1bDdVdnpPWnNOVXlUOGJZelRYdDNWVnktdWNpZ2t4dw?oc=5",
+   "link": "#trends",
    "n": 1,
-   "text": "Launch headline, Nov 2026: \"Hula Hoop By Foxtale Launches Sleep With Me, A 12.5% AHA BHA Resurfacing Body Lotion\" (IFAB MEDIA)."
+   "text": "Readers of the English Wikipedia article 'Lotion': 26,764 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Body lotion did 1 points worse than a typical product."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNS2txZ2hVT2dkV1ZtaF9Sa3FXYWtOejMtYlM4WmJqSWdpd2ZQbHhSb25BVmJBTFpqbUF6bmNKcG1uZzlxR3ZEV2dNNFZsMGtKN2JCNFZRT3FPb2l3N1BGNGxuLTMxZ0ZVbHFyZ0VfZFhOeFNSelVDaUpoOXh6WS1YeF9rc2ZKOWl2dkM5aUppdlNnbThON0Fvamg0MTNaTnVFYWVRX3l1azFRclRYNjJ6cDJxNklxdEstRzlzYVhxR0ZSa0poZ2Q3MXJENERXQmR0blVzU0pNSElialhEejRNUDEtM3oxeExuQmRnR21YM3JaY0FuaUE2V1V0bUxQdWl1ZkdTN0hZTkttQy04Q293cjBGU1hYVEk?oc=5",
+   "link": "#players",
    "n": 2,
-   "text": "Regulation headline, Apr 2024: \"ASCI bans 176 ads including Dabur Vatika, Saregama Carvaan, HUL Dove Go Body Lotion, Hyundai Creta, Oral-B, Good Knight Power, Dettol Cool in July 2018\" (Moneylife)."
+   "text": "Companies named most often in business headlines in the last 12 months: Hula Hoop By Foxtale (1), Sleep With Me (1), Marico (1)."
   },
   {
    "link": "#entrants",
    "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body lotion."
+   "text": "Brands the news calls new in the last 12 months: Sleep With Me (Nov 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QVDU0V3kxTnl6WDF4SmZxam5hcWJQMXE0X0tVWGxiVy1vSXBReDVNYWJ1VGNDUEhqZUtoYkwxTWh1NFVINkR1bDdVdnpPWnNOVXlUOGJZelRYdDNWVnktdWNpZ2t4dw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Nov 2026: \"Hula Hoop By Foxtale Launches Sleep With Me, A 12.5% AHA BHA Resurfacing Body Lotion\" (IFAB MEDIA)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNS2txZ2hVT2dkV1ZtaF9Sa3FXYWtOejMtYlM4WmJqSWdpd2ZQbHhSb25BVmJBTFpqbUF6bmNKcG1uZzlxR3ZEV2dNNFZsMGtKN2JCNFZRT3FPb2l3N1BGNGxuLTMxZ0ZVbHFyZ0VfZFhOeFNSelVDaUpoOXh6WS1YeF9rc2ZKOWl2dkM5aUppdlNnbThON0Fvamg0MTNaTnVFYWVRX3l1azFRclRYNjJ6cDJxNklxdEstRzlzYVhxR0ZSa0poZ2Q3MXJENERXQmR0blVzU0pNSElialhEejRNUDEtM3oxeExuQmRnR21YM3JaY0FuaUE2V1V0bUxQdWl1ZkdTN0hZTkttQy04Q293cjBGU1hYVEk?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Apr 2024: \"ASCI bans 176 ads including Dabur Vatika, Saregama Carvaan, HUL Dove Go Body Lotion, Hyundai Creta, Oral-B, Good Knight Power, Dettol Cool in July 2018\" (Moneylife)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Body lotion."
   }
  ],
- "facts_hash": "d49607e5a5c7",
+ "facts_hash": "6fe4011e29f6",
  "id": "body_lotion",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Foxtale launched a new body lotion called Sleep With Me in November 2026."
-  },
-  {
-   "facts": [
+    3,
     2
    ],
-   "text": "ASCI banned ads for HUL Dove Go Body Lotion among others in July 2018."
+   "text": "The news also identifies Sleep With Me as a new brand from Nov 2026 and lists Marico among companies named in business headlines."
   },
   {
    "facts": [
-    3
+    6
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body lotion."
+   "text": "According to the database, there are 0 funding, M&A or IPO headlines for Body lotion in the last 12 months and only 1 new brand named."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Lotion' was 26,764 in the last 12 months, which is -29% vs the 12 months before."
   }
  ]
 }

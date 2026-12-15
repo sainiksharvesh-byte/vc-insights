@@ -1,44 +1,104 @@
 {
- "at": "2026-12-05T15:21:20+00:00",
+ "at": "2026-12-15T00:32:00+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Esports are in the database; 1 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Esports': 260,477 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Esports did 1 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Esports are in the database; 3 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); convenience and availability (1 papers); health and safety (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: KRAFTON (16), JioBlast (2), MPL (1), Free Fire India (1), Battlin (1), Dr. Quirk Set (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Esports."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Free Fire India (Oct 2026), Battlin (Oct 2026), KRAFTON (Aug 2026), KRAFTON Ad Platform India (Aug 2026), Druvaen X-Suit (Jul 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQjFUdkdybk9MRXdXZloxcWVXQXdjaUFqd0g0Rm80SkZTREU3VUtvWEcwZU5xbTV3aTI5NndoWVFrMXFqNzNPNm9wZVZxRWlsRlduMEJBMExvdTdhajVHYTFSeVc4ZVk3ejRiNmFEb0ZHbUNjaDhjV3FPdVVudlBTc19oNXFwMXg3MWFteEt4TGVFYXhHQlZQMnVmc3BDU201Qm5faHRKUWxoQUVyZnh3Y2ticWxzOFZ5ektkSXN2ZFVVdVZ3UTFlajRlMVktendET1dNOGhjSQ?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"India-based Esports Platform MPL Raises $90 Million Series C\" (Legal 500)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQeWM5NHpaMnpXN1ZSLTdHZFpjOG43Zkpld0tvYXM5UFRmUXBhR2NmWVd2QXJGRTc2U3ppcFE4M3N0cUFJUlBVU1picDFNRm9qZTdNZ1QyWHpZWFF4LU1MLWhMeXdUS05sVDYtOUNCQWZmT0pXakViS2tfczlTbkgzM1JmLTlsc1lXMC1nakN0YnlDS3c2blo0cFhibTMzT0dqZTlRTEpFWFRRY09vdDBQZ1UzUUpGdm1sQy0wUjU3MnZtc3dPV3U5WngwNno4a2FfcEJvb0xaQ0dkTjdiTzN6czF2WGdZOG5Jem5xRWY4S21PdjFCd1RoOWpCUmxJczFPam1aNF9QWW8tak02T29jdVZDZGU1N1RoNGtkdGRMV09QaU1MbmFJMi1Id9IBsAJBVV95cUxPakJSMVFacG14cXdZdW5RS01fNTV6MEVHSFljUGhFdXRtUHc5NWVhanJDZW5uQU1sZ0h3NXBrckR2VFRsQU5tWGM1cXBpdDdENTZWQndpMTZPTEN5U1M4bTNyTTZrbExsZG1hbWxyVVJaZjdMeDBCQ1hDV2lSV1BXSG03aTA4MS1MbktnMXpFdzRrMVVaVVhuc213RXYwdUhLZ3VvUUozQVlHUDBzelRHWDd4OWhuQVNNcWRJdlpTQVRhdUhPRVVNc1R0N1BoeEl0MmdaNFZRMGlDRUczd18tbW1DS2NrdmgyRlZncFFqSFJVem82Yjl5eHctdVFMZjVyM2gzMy1XX01jaVFiS1RsZzVMY0RWXzNXY21uUXZXUWdhMTZyQWs4VThkSE5SSmth?oc=5",
+   "n": 7,
+   "text": "Funding headline, Sep 2026: \"India’s esports & gaming community rallies as S8UL’s Gulrez Khan raises Rs 4.85 lakh for Nepal relief and\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDhkTVBjSGZ3bEg5THRsYkQtdDVvY2NxcGY3TGx5aUp0b0ZfUjN4b3BvMnEtX2NOVklhOHFjX200WWFvSnByb2ZDSEcwWnFWVHdrcEU5YWp6Zjc3WjZ0YlFFc2lReHdtVmRJVlRaUFZ1OTFEZHloUnJhU3FESmJIUlVteXRnQ2NEd0Z0VWxvTGE4SG9qZUQ0MjRFMU01WXJpWnBlSlYtOGUzdmFTeXJVTTQ1ZjFBb3VtUkpMdUpIam04cFAtdDFLdTZDZGNUWnJVZ2QteUhPZlZuRUNzNWNJbw?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"KRAFTON announces BGMI Air for Android and iOS: Launch date, download size and features\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VZzMzZ09mdmNZZ1JFOFdrR1FRS0NrQzA3bDV5TzFyNHNBRHBpZEhTbUJhM1FrS3FnSmxiUE1meG5RcDl0eWhLLTF2MnNDb2NQQnlSdUlhak04SXJ0SU5BdXAtamxSLUFWUVg4MjdkeUhma01VeEtMVW1B0gHOAkFVX3lxTFBSSVJDa08weUlyRDg4alhEeHF0clRTWURiMWJnTWtJVnBtNDRSR1AyNFFHOHlERVJyRDJ3QTNlNHBhdzhneTFoSDMtcmljU2Zhbm9OSnJnUjBCTzhWTlZ4enJnd1pkY1FfcjdLZXNYbTdNMmIzLTZ5MU8tV1duQWhtV3NwWVlBUGtLTktwMTk0V2lza2Z0QWVOU0JhUHpJdnJUai1CTmpTRnY5dGVDbVBxZlVkVjlrNWdIVFAxQTAzS1RlVXk0UkgtdXQzNUdpS0tYVFVvX0hkQ1lDbWJZd3pKMHRnXzM4MC1tazJvNFBxZGljZnF1bWxqb0c2NUFHRFpXY2Nxak5UdjN6dEN6VnpPVE8ySndtcWN0bU1ZQWF6OGpHMm5nb3hscHZXb2s1VEcyS1RTT2EtYVlWMEtHU2N5SFpOYlVTNUJkWm9sbnc?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"BGMI Air open beta available to download ahead of December 10 launch\" (FoneArena.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTG56ZTBTdkRDVnRVSEt3RWp2cl8zOEdObm5PTXY4Nl9id243NlpPTktmbFNzbFJBbWdjUk04LXdpcW1FejRBUUhzam9kaWFuMGtxX0o5QnJCbTRZekZja3lyX25EWG03Tlljc1BpSTc4ZS1ZeVYxOGJ2QkV2N1lVSkh2X2RVQkllVGo4djFWMWFqNWhRWnB6ZVZtRDJWNERxdUxDSThVVW52dUNTVXl6V2d2cDk2clJrSWIzXzNNUkswdHhPalMyU2h3Q3FDdzhP?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"BGMI Air opens pre-registration for iOS users ahead of December 10 launch\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRWnBEc2JSM0hqS1gzM3NESjZKQnJ0UWJlTmg3c292Rm5IZ0JJeFBNSkZhaFJ3cXUzSk00TzlrZ25qb3lSOVdWWU00Rjh6OEljZUFLamhocXI2Y0R4S2FLVXNTVElNREpPN3BnR2kwUkJ1dw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"BGMI Air to launch in India on 10th December after crossing 14 million pre-registrations\" (MobiGyaan)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 5 new brands named for Esports."
   }
  ],
- "facts_hash": "9f56c0e72392",
+ "facts_hash": "169a9cddd569",
  "id": "esports",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
+    4
    ],
-   "text": "Research indicates that quality and performance are the most often cited drivers of buying for Esports in India."
+   "text": "In the last 12 months, KRAFTON (16), JioBlast (2), MPL (1), Free Fire India (1), Battlin (1), and Dr. Quirk Set (1) are the companies named most often in business headlines for Esports."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands identified include Free Fire India (Oct 2026), Battlin (Oct 2026), KRAFTON (Aug 2026), KRAFTON Ad Platform India (Aug 2026), and Druvaen X-Suit (Jul 2026)."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Funding activity includes a headline from Nov 2026 stating 'India-based Esports Platform MPL Raises $90 Million Series C' (Legal 500) and another from Sep 2026 about S8UL's Gulrez Khan raising Rs 4.85 lakh for Nepal relief."
+  },
+  {
+   "facts": [
+    9,
+    10,
+    11
+   ],
+   "text": "Launch headlines cover BGMI Air open beta availability in Nov 2026 and its planned launch on December 10 after crossing 14 million pre-registrations."
   },
   {
    "facts": [
     3
    ],
-   "text": "There has been no funding, M&A, IPO activity, or new brand launches named for Esports in the last 12 months."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Only one research paper on Indian consumers of Esports is in the database, with one published since 2024."
+   "text": "Research findings name quality and performance (1 papers), convenience and availability (1 papers), health and safety (1 papers), and income, age and demographics (1 papers) as drivers of buying."
   }
  ]
 }

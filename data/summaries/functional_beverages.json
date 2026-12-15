@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:22:26+00:00",
+ "at": "2026-12-15T00:35:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,27 +8,37 @@
    "text": "Readers of the English Wikipedia article 'Functional beverage': 11,302 in the last 12 months, -23% vs the 12 months before; the median product changed -27%, so Functional and wellness drinks did 4 points better than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "8 research papers on Indian consumers of Functional and wellness drinks are in the database; 6 were published since 2024. Research output on the topic changed +80% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (4 papers); quality and performance (2 papers); advertising and promotion (2 papers); price and affordability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
    "text": "Companies named most often in business headlines in the last 12 months: Coca-Cola (1), Nyte Don (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmQ5V3NROU82aVNPNnBxM1FKakVuOW8yV3RTN19TWUJyZU5HUnRvSzh4N1RTMEE0amoxdHlCa3Fabm9WeDM4TXJYT3NTTHpSb1lWZ2l0WkRBeUpscVJCcVQ2Snhma1I5OXI5Vld5MVF2MFY0cExDdkpRbE9mR1dUdTNxYw?oc=5",
-   "n": 3,
+   "n": 5,
    "text": "Funding headline, Mar 2026: \"Indian startups raised $1.4B in February; Brewing authentic kombucha\" (YourStory.com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWJETGNUVVBBd1dXSGxMVGRvRHJiTlA0QWh5aGV3bkxZTkJGR2FUMEEzWW9HdjZMMmk3OWs2Z3BlZi1NdnktZXFTVDZpMEZCLVVkNzB4dmhnNUFKamZ5T0JLZzBiQzlLQzQ2S05zTFRqT1FLbVRjMUVzaFk3QTlhMmRTSjVjZXRieFlxUUdESm1uQlZDdjRMeW8yMFFlaUNFM1R5dGdxZGJKTlJvNHZQb0ljaFlpMWJlTGlvbnQ4ak1LYlhVODM0R1V3Qk1iZw?oc=5",
-   "n": 4,
+   "n": 6,
    "text": "Launch headline, Nov 2026: \"Coca-Cola Enters Men's Wellness With Nyte Don, Betting On India's Expanding Functional Drinks Market\" (inventiva.co.in)."
   },
   {
    "link": "#entrants",
-   "n": 5,
+   "n": 7,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Functional and wellness drinks."
   }
  ],
- "facts_hash": "fac1efb0a8f3",
+ "facts_hash": "aa30aec371f2",
  "id": "functional_beverages",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -36,25 +46,31 @@
    "facts": [
     2
    ],
-   "text": "Coca-Cola and Nyte Don are the companies most often named in business headlines regarding functional and wellness drinks."
+   "text": "Research output on Indian consumers of Functional and wellness drinks changed +80% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "A funding headline from March 2026 mentions Indian startups raising $1.4B while brewing authentic kombucha."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (4 papers), quality and performance (2 papers), advertising and promotion (2 papers), and price and affordability (2 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In November 2026, Coca-Cola entered the men's wellness market with Nyte Don, betting on India's expanding functional drinks market."
+   "text": "Companies named most often in business headlines in the last 12 months are Coca-Cola (1) and Nyte Don (1)."
   },
   {
    "facts": [
     5
    ],
-   "text": "The database holds one funding headline and zero new brands named for this category in the last 12 months."
+   "text": "A funding headline from Mar 2026 mentions Indian startups raised $1.4B in February with a focus on Brewing authentic kombucha."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Functional and wellness drinks."
   }
  ]
 }

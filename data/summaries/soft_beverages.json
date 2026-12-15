@@ -1,109 +1,126 @@
 {
- "at": "2026-12-05T05:00:56+00:00",
+ "at": "2026-12-15T00:49:02+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Non-alcoholic beverages are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Non-alcoholic drink': 32,065 in the last 12 months, -48% vs the 12 months before; the median product changed -27%, so Non-alcoholic beverages did 21 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "186 research papers on Indian consumers of Non-alcoholic beverages are in the database; 67 were published since 2024. Research output on the topic changed +68% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (4 papers); income, age and demographics (4 papers); brand image, trust and loyalty (3 papers); advertising and promotion (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (43 papers); brand image, trust and loyalty (31 papers); income, age and demographics (31 papers); quality and performance (30 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Varun Beverages (9), Medusa Beverages (4), CALPIS (4), Asahi Group (3), Twizza (3), Third Eye Distillery (2)."
-  },
-  {
-   "link": "#entrants",
    "n": 4,
-   "text": "Brands the news calls new in the last 12 months: SLMG Beverages (Oct 2026), Kathy's Beverages (May 2026), Chini Kum (Feb 2026)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOGtORy1ENU0tdzJlUnVqNVUya2ViNG5pZWw3OWk2d2M2OHJOaG9pZ1pCQm5jY0UyOXZwYkZaSVk5czZRZEY0eXFQaW5fT2VYVWhqcVZIZ2RKRHFadjBIZnh5QkhodXZvWFN4ZloxaERzNTduOE9UblJqVW1EeWhnaHdjakhJeHJFODFkN0dDRDZ0UFdOckc3aDh5QmlIOExEQ0JSVnpEekFGTS1fb3FLYjk2LUhRZGhLWmg3dVB3ZTNjZUZORmJlaEY0ZG9wcWhkU2MweDBoOVVFWlo0bXFRaXVxbENaNjVYLVUzWUpGQ1UxUnNkYjVZ0gH8AUFVX3lxTE9xZ1JpNGkzOWEtUmJCWXJuVlpXM1RyTldReXNoNGxzQ2RZS2xreTAtUURsX043TzktaEVuOEdlNDZkQTYxMkwxRC1uSEdqX2xxaTFmekRfZV9yZTJjamhRQnRXbWNZRWh5aTkxMjYyUjJBRFhUdEg1bGwtbTBmcHlRdUZNNklaeEItMFhLa1JORi1TZE5QRlVad3VuVjdxenEtT01XM3JpREt6OXR5NzR0cFIwQ25udkVpejV6Y3VPOHBFUWVjSWxvSlNXUXViRDR0OXFVY3ZYSVV0SDR5MjdqUmJ4QW5IZ2wta3k1OXdsMmtib0tZMlJnaUtucQ?oc=5",
-   "n": 5,
-   "text": "IPO headline, Oct 2026: \"SLMG Beverages, Coca Cola's largest bottler in India, eyes Rs 20,000 crore turnover in 5 yrs, IPO in...\" (Moneycontrol.com)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdFV5aDlaZkNGOHRaNThaT0hlNWQ5ejZBeDJtZzF1OEJlZW9XZmVWSTM3aEpKY3hyVFh2d0cwbDVPeTBkMGg0Y2xnY2FfNXlpY0tpTTdNeHVuQmhxN0Q0TkVPYnhZYUNBTmZTMG9Gd1MtMW9FXzRaWU9ZUFBPVEU1aDU2SmlUY2RmQzhWY0l2aUpnbXQ2blU4VUZwam9KUkpLXzJyR1dZb25ZRkNRQ3pkSjEtdTVKcXFjSmFQaGU4aHhtZFlXc2d5VjFWeGFFOHpqRVV4RzBSTTjSAd8BQVVfeXFMTnQwMjM5TjVMc01MLTBpRlJMMDJXY2FQVGdaX21tN0o2anNHOEtZVVE2OENnMmZqaGtadmw3VG9tT093Nm83WGN1X185cUlJQWJET093N3pYLTU5c1hDeHVDRWd2OWFlY0Z5aU5KQWdycUp5QWI1N0N0RFNlN1AtZzBMY0JvTS0xeEp0OXo0UDd6WlliLTBJTGtsVkY1eGdWdzdHRG1PTU5IZVFLaWctS0wzX2JLd2ZjNW8tWE1Mcm4yNHd0Z1NPckJxQVZhbXAyZ1BBX0x6aGdlY2JsdU5Caw?oc=5",
-   "n": 6,
-   "text": "IPO headline, Jun 2026: \"Coca-Cola explores IPO for Hindustan Coca-Cola Beverages in India, targets 2027 listing\" (BusinessLine)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNV0JOME9CMWhPNlpOMkh3Z3JmaXo2TUFGdUY5d1lrUU9QNlVwSGlXRGJvYlVLdlRIa3lVdzRjN19majhsUmwwR09aN256ai04NUp2Rm1odzZhcHNubGFHQVZ5WFBnc3BERDhsSDFpdVV5TmlSNTRuQjhEWmF3aE5WVWxxcThKVlZsY2lJelR3RXZPV0x4QThXT2xVOE5lMGRzMEJ6MXlFcWQyeGMxcW9HZXhiSjZnNUNqRXNiU285U2ozNUZKUEVVc1AweGNEbTE4N1lTdWdkQzY3UWZZSXBzWmhSXzVFN1l4ck5NSnlnTUF4TVcwWmUxUXdBNmVlT1lLd3RvdnlOTXV3NE96YXhfWjh4ZzhlWUY1ZC1pZlNIaDFWSXN3WGJsNXBIdkFQbDZiaFhER3QtTWsyclNQeTlCSNIBxgJBVV95cUxPSzExeFEtQkFxQkNxY3hBakFHaTNadGwxeTcyd3ZWZ25VUy1lbmFsQ3pZb0w4N2tfbFhONHJucmlVZDNiM0wxZGlNM1NFMEhYUWJzelQ1OXFtUUVualhURnpXTUVyV2FDQXNibXZrUHlLMlVfLU9nVFpvTnVpQl9Jb1h6V0JEaHpQd1lpRzBaVTh4OExyQ3I0bGp3Um9zYjZaZU9EWDNIMzBZbHFJTmF1WFBXQmtULXp1ZGt3d1h4LXZUSzFtSUR6cjBaSG9ZU3dMNFZndEJKVlhoRXExUFFjRGExcFgydDdsMTdLTlU5ZzA4aEpoXzVSa3V6UnZtLWdiSFlkOGdKNExfRnlGc3Zmc25VZkwzZFVMS0FlOGFxWnBoWXUzYzZXUTVnQ01qVlZBX21YbHJZNmRfN3o0dDdwLUtsTjVzZw?oc=5",
-   "n": 7,
-   "text": "Funding headline, May 2026: \"Kathy's Beverages secures Rs 6 crore Pre-Series A funding to accelerate expansion of Mumbai-based Bobakat bu..\" (ET HospitalityWorld)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWU1yYzNaTGR6RHdZU1NNWWRsZjYxUjA0U2R0d0dQYmNsMDJaaDlHbGduT0g5MGFWd25UdkZncDY0NUt6Mk9nV3FWUlpZTE1wZmc0WHl4WEVSdjE0c21YNU1xcnJVMnJlOU1MY05qS1ViVDJhZjNiSnN0ZTM5bzd5M3FyT1AzczFLTlJhQi1zeWx4QWlNLUxBbFJQN3pHaVVwVjM3QWVEQjBGTkIwZVBmd0Z1aTBlaGc5YUZpVGlSdFc1bFk3TmNvWFFRS3lkWXFsRWtEYzBXeFJtMGV6?oc=5",
-   "n": 8,
-   "text": "M&A headline, Apr 2026: \"Varun Beverages Completes R2.1 Billion Twizza Acquisition to Boost Africa Hospitality Supply\" (Entrepreneur India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVk94OUJUdm5EZzcwX2E2WkZPVUVZYnBCQkszVEF0YWlacEs3dUl1T2lqVlNVWl9kTzRwekZVMTczR3hsczd0R1ZnQmU4dEI2LXlkT1lsVFdsYzJkYUVHMEVCUE8yOHAzazNhNkxoaktiMHpCTjBWd0RPTVpVSGpzU2lYZkdnWEN5SFVXeHZqbmlyWXNtbnlCSUZSYnRtX0trdXhpSG4wRE45ZHRiX3Ayazk3NGhZQVEzUWo5YjFtY2ZSRk9mVUdwWjRB?oc=5",
-   "n": 9,
-   "text": "M&A headline, Mar 2026: \"India's Varun Beverages completes R2.1bn acquisition of SA soft drinks maker, Twizza\" (businessreport.co.za)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeWxSNHRLRkRZb1ZYUE15WmRkN21pbFpNRkFTZjNSckJzZF8tOEN4VkNsMm5IOFR2dnNjMFBONXhOaWowZUV6ZW9RRWs0bmFPbTdLNk5sQnhlM3pIbnl2NDBQLUxDeW8wQ0ZsOHVsWHdwNEtmSzdJSzZ5MllFMEFzV3AzQ05wRWotaW9welFiVXE2WFhLajBWMjN0N0JDRDd1N1Y3QVgtZUY2Q2lfQTQ3QzhVSHU5RDNFNmp0UDFxbzROMG5ybGdFSGhQTUltbW1Ed1J3ZnVxa090alBiQlRyS0tSMmwycnlyOVQ2WE5KNExISzhjVzBfcG5EdG40d9IBgwJBVV95cUxNTlc1elViYTJncnFsNkFZM2hUcTNrVEpMOEhQNWtSaXQzR1ZJN193c3FfbTJ5OFA5SnBNUnFWZ0REcWRrOUh2dVF5cmRhbTNvTWZzVjlMZUNic1BMM0oxbHVZQkNiY3FGMFlwZ2tLaTdWek9HbUdUVWJTdzJUNEVkS21kZ05rQXVYdXhXTGN2LXBSUHRhYmJSblZxQmY2el83ZDVYcFJHMUE1VXZzeUdtT1VBTXJQbjJpQ1ZrWXlJV2lQalU2bDZBcVFRQ0F2cWNYQUZQalpEQzIydUVrUnMzcUdDVkFXbFE5enZhbm9mQVctQ09kWE45aGE3V1VLUURTaWZV?oc=5",
-   "n": 10,
-   "text": "Launch headline, Nov 2026: \"Medusa Beverages partners with Third Eye Distillery to enter premium spirits market\" (ET Retail)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQWZLLTVya0JpSEZ0UzFCVzZMVWZHVllHRTUxSFpNcEY5NnlvM05zUEc3THF0T3ByZW9Rb1JOdm40dGpWM003bEU4SDZ6RTV6V2JzUkRIMkNWcVk1Rjc1QUEzQjRVTDBZWWFTSWt4TkRFYXctM19Hd0FaSEFPSEdGRVpac3R6eVpRLWhZdlF4MndqbUhEOVJ4S0x3WXpkNTVid0EweWdZZFZFZXI1eVo3QWtMMWdHTUR2ajMxLUpnNC1sNnZhUHBLSThVektFdWtFelNCMlJn0gHbAUFVX3lxTE1objUzOXNBanFmVkl2cjdIbjd3bm5aUFNxbEFpdTBiUGVjZ19ZdFhnOE5MZ3dNSV9aY2w5QTlRc1lBbGVQY3NTLWdsVlJFbTZsSDl0c0ZDQXktRGZzQ2dsWHlualJpT0pIdTZmRGlKS2wxQjc5LUtnNnVMcm10WXNXV1h1UHBfTDQwY0xfTmtjajg3V0lwZ1hJVkthTUpUdmdkOUZ3YTlZelRJUkdESF9xTnlTYm0taGRTR0hySGNTTXRQay1wcG9YSGZ4YVFjdmFoODZyMjZSbHZiVQ?oc=5",
-   "n": 11,
-   "text": "Regulation headline, Nov 2026: \"PepsiCo marketing beverages as 'energy drinks' to dupe consumers: FSSAI\" (Business Standard)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUdZbm9NRXJyUDE0MWc5bUNseVZoT1duVTgzWUdKeFc0TVpXWVQzNUpjTUVXZTBydG5za1pyMml3aFhVOUExdUUwZ0J2eUNDLWlCNF9WMEtNMmFzelZlVmF1RnVSZDJhbGJBUUZiOEJfR09nakpGZUY4Q3NFNmdWZDlaSVExWFVmdVVZbFp3WU9CY0JMLTEzMnY3eEU1dw?oc=5",
-   "n": 12,
-   "text": "Regulation headline, Jul 2026: \"India bans \"energy drink\" marketing on high-caffeine beverages\" (Nutraceutical Business Review)."
+   "text": "Companies named most often in business headlines in the last 12 months: Coca-Cola (57), Hindustan Coca-Cola (9), HCCH (6), Asahi (5), Thums Up (4), CALPIS (4)."
   },
   {
    "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Sting Classic Kick (May 2026), Bombay Banta (May 2026), Not Rocket Science (May 2026), Zyro Energy Drink (Mar 2026), Nothing Phone 4a (Feb 2026), No Filter (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQcGVxaFBlbXVPTGs5ZU9idDBvMTBBWXFpNUhkNTFnd2tCVm11cERrYkF3azBjMTFobnhHWFhOMkdXYWxrcTJPV1hQZDhJcW1mM1FicEdzZXkwWkczTkxUcUhuSnZ5MzFvZTZNVk1wZjJzWUFCd2JKaS1QLTR4cWRnZ0NaU2IxWWZzN0dlRDlYb2Zid3AtdHJrdTZRMVVtUS1nT05CMWcxNnRyVkFXOWlpWjlXRlBSaGt1bHVfbTlscmd3RmY3WU91eS1kWll6dm9HSW1yb3pwTUhXcmFseXZQQ1dsN3F4bmcyNmxlQ1ItZ1cwSjNMNDFzdlp0S2lfXzZNZ09Kdnc5LTlJalQ5MDMzckhhNUJsQjJRbFpJblVGRHA3cDZkbFE4cGFSSUIwQTlybU5EOVN5YkI1c0nSAcACQVVfeXFMUGIyTkdELVJpc1lIemZGVlVWWWZyQ1RUeW14eFFXTWh4ZTFxcFhMZGJFRkd4al9WdTZFQXhXdjFZc0FpZ19tRzJGZnY4dUc3RWtKU1EwVlZkcWpwOXN2V3k5SXBmSmNCeVA4T1ZaTE1Cejl2N2E1VU5tUlFMSU9DQ3dkcVpnb3ZmNUptdm9kRUxKQW5kb3RqNkZncFBHaEFqdGMxOVFKRFYzbzc1eDlKWTNlNmlsZHZMZDlXdURzLWZlcWZObGJ6SGdNX3A3X3hUQ3c2Rk5tUEVtTlJSR2hfX2VrWlE3VEMySVdoZzJRR3J0bDBnVGxBT3MwV0t2WjhKem0tOG5pWEpQWHByTDByZmJLTTZEVWV4TDBuVG9jTk4tVGhmTHpONUxUY3Brcy1CZnpBeklDMnQxVHBpa09iSnA?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Kobe Bryant invested $6 million in a sports drink brand in 2014; Coca-Cola's acquisition later turned his\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVTRQRUM3SXQ0WHNmbUg1bC14dDY0WVROSThnam9yNWFoOFV1dzZ0N2txYUtCTVFKMUQ1MUNkVjAxeDlzRXB1OGhMYzJ6ZE4zTTZsYnE1ZVkzYVFYOWNBNUw0T3hxSnp5MDJZMlZTWEJSQjF2TEdfeXUxYmx2UU9kNS1BOERxendiYmxsaTNPWWhKY1pacW5YTkNBOHU4UXFXcHc2U05xV1hHak95?oc=5",
+   "n": 7,
+   "text": "IPO headline, Nov 2026: \"Carlsberg, Pernod Ricard and Coca-Cola Advance India IPO Plans at Different Stages\" (Aabkari Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc3UwTUlSSzAwV2VOdHYzZ256SFVWOW9tMWRCdFRUOENMRzlKRVRvLU9GZDlXX0N5RE01SlhfN3pwbzRkYks1NUoxemNNSERfRkxoYXgyOUp6dkozWE1sWkxBTEt6dEYyMWpDd0FCbklhWmVOeGVVNUU3NDMzakdBeXdqTzFNSzBrOEI4eWtiLVZEa0ptWDVqVldiRFYwQ2FSdXFZNUEwYkg3Y2RxS2l2RXhyQXJiOXlFT0RQdm55R3ctVWZqZkJhNUhOUmx4ZUVaQnIzcElJTzZUMW5MS1ZSQTFSLWsyaGtkWHM4NXE0bEFWazV2T3lIeEdQRdIBgAJBVV95cUxNa0NPd2hia1VZX1FreGNsUG45ZjVVLWs4QW9ZaGJqeFlvWEQ4OElSM1FVUnVrOHRRQVBHSk5yZEtDMjlNTXZpUE1DbTEzU2pXd1dqSDh6TTkwWEctdmMtR3BncnpSeHNxQ1ktWFA4VUlteUU1YjlMZFR3NkY3OHZZZHVSTDlQclB3djV4R2dGSUNYQlNTdlgzN2ZXQ1h2U1NVWUNhekVSbVpZTzB3blVhZUx4SXVHbFZQTW9yLVQzZWtfdFlHYV9YMXlDazBMR0JlUV96SFBrLVJ0OFFqSzVTQktTNWdTdGlFejNVV0NqYURpalNHRHUydHg4aElOalBs?oc=5",
+   "n": 8,
+   "text": "IPO headline, Nov 2026: \"Coca Cola bottler gears up for India IPO to rival Pepsi’s Varun Beverages. How do they stack up?\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaTJ5R0c2SnR6OVlmVUd6M21kcjZKbHVCYlFSc01Ic1M5Mlgzd1VBcDhIYTFwb19BVVMwcV9uT1pfWnpIby1JbTdlOXRMWXBFM1o0S2hUR3N6SDdwcWlOSUZNR0l4Z2lISnZXMU1lSER3aDkwei15U0FYUlR3MnpRSHBMOUJtM0pLTTFYTHkzdGo5aXpWQTdyMHhQYlRydHpGLThSM0NCSk4xRlpKOGdhX2hmLXU3Q01YeEhOckZLWjFKVHI2Z3hpb3U5d2xqSVQ3ZFg2V1FhcjliaUnSAeIBQVVfeXFMTmliZFpESDJicFFWZTdjOEZsLWtXSjhQdE1pZ2RTdWZjQzh4ZEQ3T2s3RHZDMmZFOVdYVDVDQ1E1c3FGWDVMaWt4b0F5V29JZmlmUFhEWFV0bE15OTB2dUVJYlYybXplOTV5c0RFM0lhd095emJkR2dTcDNNeEx4TUJaRUhhYUd5eXNxdkMzbFhncExGd2lycjNXc0FpTV9XY0k0azZTRDV4SEFmSS02MHJNcW4xUThXZmROcEFXS1FYeEZ4cFRhYnM4Y0c5OXcwVkdCeVlnM0M0TVczZjFia3FOQQ?oc=5",
+   "n": 9,
+   "text": "IPO headline, Nov 2026: \"Thums Up to Kinley: Inside Hindustan Coca-Cola IPO DRHP— 41 Drinks, 1.7M outlets & OFS\" (The Financial Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlpGQXpiTnZoeEZnT1YyZlRpbXlYSnNnRFNCbWdsOGhXdlFvcUtKQ1UxSEoxXzcwWjVCVHNSTmJ6NTl4a1NHWnFTSWViNGdfQVl1OWhXdmtmdVFMaGJxZlhIOXlDVU1WVS1LX2VlTGp2NVQ5YTFlcWU0WmRqN2kxNmdtT3lEYTZ1cWw0VWxOanlGU1ViYVRVaXBkWU5OWHFRalpocW1LTWxKOXdSNmhr?oc=5",
+   "n": 10,
+   "text": "Funding headline, Nov 2026: \"India's listed unicorns find AI juice\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMXlrSnF4d0tkT1VjYWs2dmNybmpiSUtCSUQzY1JDVUg0ZlBkM2JyUzBOek8yeWFJMVU1eUt5QW52UVlkWUtYWTh0MkJOYkVnZ25WQ1RHU2ZQYlVWYTR5T1JZaVF5Rlk3V0hXZjN6a25ibTZTUnRORWZlaU5xd3N3STd5eVNjbU5XYmI2YXg2VW9QZ05NZGNSdjZnNXgzRU93YVhySkxxSzJzQXl6dldESjRJbEJodVIwVHBDQ2N2OGpCcUZuZ3ZfRThfRG5ZSDlFaFU4UHJB0gHbAUFVX3lxTE9hLTQtcXg0MEhWRXdQVzNNc1oxaERlakZEQ2ctcElFa3dWaFRjNFZnX29RaU9rTFRKYzdrNk1jY095eVMwQXVLckhVSmhMeGt6elNvZkszZUprSm9JeGVLMzdQTWZiTHRPMXIzTjc0WFhyU1JjcW9lYWRnUzBOVC1qSmhDdFlYUTE5WGpCX2JPT2ZqZmFuZ2tfcHVXbzNqbURtSmQyb0NtcWhtbWt1ODhjN3dieWZoS0RFcHlsb2JJSzB6RHhJYks2NjBEcXljYWN0UHlBSGhGcnJCWQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola India enters wellness segment with Mankind, launches Nyte Don\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX01hXzFYUXNzdTBWYWtlTHBDR1hQZlQyQXNsQlNUYXhyNk5EZFlsVmdhVS1oTzJGS0l1Wmlaam5VYkNJT3NRclNDejgzNTllTGdXMWEwQm1ZRmtrcDhLWlAwNlRyU2x3dUFlRVhkUmd2RWpJWS1rRF9CT2N4Vi1MZGY1S0JwZmlXbW5LZjJubEZHbXd1NnY0SFdiTWRYLTdmcnFpZzZ3dVROdXVTOTZXMHJWZ3hsTlVVcFBteWhaSHVHM2dScVVxdDhJRTFLV3JhWkdPV9IB1AFBVV95cUxQX01hXzFYUXNzdTBWYWtlTHBDR1hQZlQyQXNsQlNUYXhyNk5EZFlsVmdhVS1oTzJGS0l1Wmlaam5VYkNJT3NRclNDejgzNTllTGdXMWEwQm1ZRmtrcDhLWlAwNlRyU2x3dUFlRVhkUmd2RWpJWS1rRF9CT2N4Vi1MZGY1S0JwZmlXbW5LZjJubEZHbXd1NnY0SFdiTWRYLTdmcnFpZzZ3dVROdXVTOTZXMHJWZ3hsTlVVcFBteWhaSHVHM2dScVVxdDhJRTFLV3JhWkdPVw?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola partners with Mankind Pharma to launch wellness beverage\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2xYdmhkOWRKRkNvZFNSemwzb29yQ29DWGNWbm8xRWx2N1FRelZNeWs4ZUtDdlcxTl9zODJlR3dFSXd6Z0dGclRCYmtTTDVPYjc1dk5RUjd5WHZJbXhFbTk3MmpVNnl1UnI5UnNpYWdnbTVKWWF5WEpCZl9rWXRkRi0tZlpTYlJsZWs1dTFNbHVCQnUzdmJaXy1TSWhCZk0xWlRCREVlVF9YQnlEUWJfT9IBtgFBVV95cUxPRmhtMUl4dnV1YlItazdtWXotcEtSUzk1emQwRkttcnBRclJ3TG53V19teTdoakRsUm9vdms4RUtVS1lma0stSzBCeTlMNldHVm5RWWJpZUxxQUZaU2pHU3BfcWNUUTdjS2VTcUxGX0xldDh0ejhjYmxKenFZU2NmRWRQR3VDdlVzN3ZNUXNKdzRra3V5bTNXeHdmWGNTQzFyMnMxaHAyRXJjWHNxYWZlRGZvQ1E3dw?oc=5",
    "n": 13,
-   "text": "In the last 12 months the database holds 7 funding, M&A or IPO headlines and 3 new brands named for Non-alcoholic beverages."
+   "text": "Launch headline, Dec 2026: \"Coca-Cola Zero Zero India Launch: The Marketing Strategy Behind Its No-Sugar, No-Caffeine Pitch\" (Newsd.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZU1UMWR1Sk1YRnJsNklRX1BLcjNpTlRwN3VBaUVMMFJyc2xJTEE0TjhROFF0a2RTc3h3VjI5dkFiNVdEQlhwVmx3TjJrTWhkSXctNHM3SUd4d0pGeGY4XzM3UmdUUGJwQ1l2YlhuMk9uOUZUY1pMQlRpdng0VzhSSTZmbXlEVTM2TVZMZC1uMTF5d3ltdDgwd2FHX2xuVmdDVWlfenU4a2JMblVXYTBoc0VKNHBVM2pMQkNhNHBLWV9DX3paTHFWbjlRZDR0Z9IBzgFBVV95cUxOZU1UMWR1Sk1YRnJsNklRX1BLcjNpTlRwN3VBaUVMMFJyc2xJTEE0TjhROFF0a2RTc3h3VjI5dkFiNVdEQlhwVmx3TjJrTWhkSXctNHM3SUd4d0pGeGY4XzM3UmdUUGJwQ1l2YlhuMk9uOUZUY1pMQlRpdng0VzhSSTZmbXlEVTM2TVZMZC1uMTF5d3ltdDgwd2FHX2xuVmdDVWlfenU4a2JMblVXYTBoc0VKNHBVM2pMQkNhNHBLWV9DX3paTHFWbjlRZDR0Zw?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola introduces Fuze Tea in India through McDonald’s partnership\" (BMI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JRHcwbEF2SVdzLVNCTmtVLXBtMGN2NmJMVjVpaUpTLUlGWHdRd1ZvTFJMX2Y3dmhrd2lGcktBQkRLTHUtbGYxeklIWHpaU25ncFE?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"The Food Safety and Standards Authority of India (FSSAI) has issued a notice to Muthiah Beverage and Confectionery Pvt Ltd (MBCPL), a bottling partner of Mukesh Ambani-led Reliance's Campa soft drink brand, after finding expired flavouring ingredients dur\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVmdqRXhHVUdBZ2JWWHpGalhBNXJLQ05mVWhtdDA5STJ6Z1M1Z0J6a2VtMHFiaTRuUl91Z1J2bDItemI3ZGZYcW5PY1N5cWl2ckY1MFQ3bVNHU0hQeVpMN1JUYkF0UTJodlZZUTg3NmpzTHdUa1JKRlpvWXNQajJfNFVTVTJDdkJmWFlBSXVyRGJvbFZhVk9SelNZSTRTcXhnMGtnWlRHckZZWXdRNWtHS1BmZV9OQV9zOGZYdmd0MllWNEFrTlIzRzNaeUgwSVFNdDcwY28tbl9ob0lWa19hN3VKTXVTMlBS0gHuAUFVX3lxTE92X3NIbEwzdDZiZWhJLU9DeFU2UzRORnYzck9JeG0xWENiTUhtekdzWGtmSnIxZTVTOGVjU1Zmbk5tOWpPSldRSS1YU0JvYTJENmVlV0RtYVhiSEE2eUZOR3JnY2tDUXJ2Sjd3YVZsWktmTlhSblIwLXNQOVRFQWNKaElFcmdhYVhCa1lCSFRjcE9zQkpJX3dMX0E1Rm0yZ29uemNTSG13SnVpdkxDUGM5N0p5MWVfQnkzS3Q4X3ZmenVmVFRhTlYyUVB4M00xek9YR3puQU1CVXVsQUd3VWNqVkZGYTByekpZU0IyRHc?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"Tukaram Mundhe Cracks Down On Packaged Drinking Water, Bans Illegal Refilling: What You Should Know\" (News18)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 54 funding, M&A or IPO headlines and 19 new brands named for Non-alcoholic beverages."
   }
  ],
- "facts_hash": "1f55bac27eec",
+ "facts_hash": "3e1bd686bc2d",
  "id": "soft_beverages",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    13
+    2
    ],
-   "text": "The category shows activity with seven funding, M&A, or IPO headlines and three new brands named in the last 12 months."
+   "text": "Research output on Indian consumers of Non-alcoholic beverages changed +68% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Varun Beverages is the most active company with nine business headlines, followed by Medusa Beverages and CALPIS with four each."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (43 papers), brand image, trust and loyalty (31 papers), income, age and demographics (31 papers), and quality and performance (30 papers)."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "Research identifies price and affordability as the most frequent drivers of buying, cited in four papers, while income, age, demographics, brand image, trust, loyalty, advertising, and promotion are also noted."
+   "text": "Companies named most often in business headlines in the last 12 months include Coca-Cola (57), Hindustan Coca-Cola (9), HCCH (6), Asahi (5), Thums Up (4), and CALPIS (4)."
   },
   {
    "facts": [
-    5,
-    6
+    5
    ],
-   "text": "Recent events include SLMG Beverages, Coca Cola's largest bottler in India, eyeing an IPO in October 2026, and Coca-Cola exploring an IPO for Hindustan Coca-Cola Beverages targeting a 2027 listing."
+   "text": "Brands the news calls new in the last 12 months are Sting Classic Kick (May 2026), Bombay Banta (May 2026), Not Rocket Science (May 2026), Zyro Energy Drink (Mar 2026), Nothing Phone 4a (Feb 2026), and No Filter (Dec 2025)."
   },
   {
    "facts": [
-    7,
-    8,
-    9
+    17
    ],
-   "text": "Other notable developments involve Kathy's Beverages securing Rs 6 crore Pre-Series A funding in May 2026 and Varun Beverages completing a R2.1 Billion acquisition of Twizza in April 2026."
+   "text": "In the last 12 months the database holds 54 funding, M&A or IPO headlines and 19 new brands named for Non-alcoholic beverages."
   }
  ]
 }

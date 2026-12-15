@@ -1,44 +1,65 @@
 {
- "at": "2026-12-05T15:30:56+00:00",
+ "at": "2026-12-15T00:40:26+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Mayonnaise and dips are in the database; 0 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Mayonnaise': 287,639 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Mayonnaise and dips did 3 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Mayonnaise and dips are in the database; 0 were published since 2024. Research output on the topic changed +4% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
+   "n": 3,
    "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPanVwYVZ3V3g1OHdrclBfc3FUY0FUUFZ0Wi1fMkRRbTdSaXRLZEtpSjlCYjBNcGhYMmo5SlRJWTRDREdsSDF2MGhPVHpWWVhlWmVnakJtTk1RZkpGZWF5bHg3NjREbHVhSFFJbFQ5TERzZUdFaFdTZC1BSllHRG92ZXRNNE50dmtqQ28yOGpzQWUwdkFBRS1xNDh3dk5aV0UwSzZfMGg4cG41MDBlQTllTHFaazd3TkR0VUdqNVNXNWxmd1NLNjNIRTBHb1BQSGRDalE?oc=5",
+   "n": 4,
+   "text": "Launch headline, Sep 2026: \"Mayo World Launches Export Awareness Roadshow to Help Indian MSMEs Explore Global Markets\" (Mid-Day)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXZ2NUJ3OHVkdEdwRzd1OXhHTFhRLVp4T0ZaZWRuNUFEZm9DbHJoQkpKU1lJQ0lNMDNKcHcxQWloLTBybkhKcmZONnNKYkxaLXhqdGFSZnZpZDlaS2t6d05PdllhNTd4aldidEhiQ0tyM3B4emlBMFppeWI4c3BseDJOUnhVeFdaX0FBbVR2RE5QNWZZSkp6LXBaMnUwdWl2ZWd3ck40Q23SAa4BQVVfeXFMTlNPUUtTNGhLYlpHbXJNWDRaLXZFekp2TmQ3MEZxdjRtTDg1WkxFUS02SDZic3FfZUprdVdFRzlSaEZjY1R5dVVzanBoOWZacGpwaklkWTZvb3EzSlRCdnBydXh5Z29STVRldm5LY19oWDFNOENNaGxoSE9oUDJSeGF3ODI5a25uWjZZZk1qaTJJYWhacUxfU2NSYnZPbFBjem82SjNiQXlkTlc2ck9n?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Apr 2025: \"Tamil Nadu Mayonnaise Ban: What's The Impact On Egg Prices?\" (News18)."
+  },
+  {
    "link": "#entrants",
-   "n": 3,
+   "n": 6,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mayonnaise and dips."
   }
  ],
- "facts_hash": "195b46f89627",
+ "facts_hash": "36115e6bdc12",
  "id": "mayonnaise",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
+    6
    ],
-   "text": "Research indicates that brand image, trust and loyalty are the most often cited drivers of buying for Mayonnaise and dips in India."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mayonnaise and dips."
   },
   {
    "facts": [
     1
    ],
-   "text": "The database holds 1 research paper on Indian consumers of Mayonnaise and dips, with 0 papers published since 2024."
+   "text": "Readers of the English Wikipedia article 'Mayonnaise' were 287,639 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Mayonnaise and dips did 3 points worse than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months, there are 0 funding, M&A or IPO headlines and 0 new brands named for Mayonnaise and dips."
+   "text": "Factors research findings name most often as drivers of buying are brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on the topic changed +4% in the last 3 years vs the 3 before."
   }
  ]
 }

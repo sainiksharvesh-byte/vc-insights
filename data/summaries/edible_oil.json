@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:25:24+00:00",
+ "at": "2026-12-15T00:30:57+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "10 research papers on Indian consumers of Edible oil are in the database; 5 were published since 2024."
+   "text": "46 research papers on Indian consumers of Edible oil are in the database; 17 were published since 2024. Research output on the topic changed +66% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (6 papers); brand image, trust and loyalty (4 papers); quality and performance (3 papers); price and affordability (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (14 papers); health and safety (13 papers); price and affordability (11 papers); brand image, trust and loyalty (6 papers)."
   },
   {
    "link": "#players",
@@ -58,7 +58,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Edible oil."
   }
  ],
- "facts_hash": "c294264b4575",
+ "facts_hash": "b74a91e572c6",
  "id": "edible_oil",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -66,25 +66,25 @@
    "facts": [
     11
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Edible oil."
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Edible oil."
   },
   {
    "facts": [
     5
    ],
-   "text": "Brands the news calls new in the last 12 months: Hesthetic (Apr 2026)."
+   "text": "Brands the news calls new in the last 12 months include Hesthetic (Apr 2026)."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying: health and safety (6 papers); brand image, trust and loyalty (4 papers); quality and performance (3 papers); price and affordability (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (14 papers); health and safety (13 papers); price and affordability (11 papers); brand image, trust and loyalty (6 papers)."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readers of the English Wikipedia article 'Cooking oil': 70,371 in the last 12 months, -36% vs the 12 months before; the median product changed -27%, so Edible oil did 9 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Cooking oil' were 70,371 in the last 12 months, -36% vs the 12 months before; the median product changed -27%, so Edible oil did 9 points worse than a typical product."
   }
  ]
 }

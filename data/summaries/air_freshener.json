@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:41:06+00:00",
+ "at": "2026-12-15T00:24:02+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Air fresheners are in the database; 1 were published since 2024."
+   "text": "2 research papers on Indian consumers of Air fresheners are in the database; 1 were published since 2024."
   },
   {
    "link": "#buying",
@@ -23,7 +23,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air fresheners."
   }
  ],
- "facts_hash": "2f67da31454e",
+ "facts_hash": "d8e830eae62e",
  "id": "air_freshener",
  "model": "qwen3.5:9b",
  "sentences": [

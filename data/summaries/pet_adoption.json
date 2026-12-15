@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:09:38+00:00",
+ "at": "2026-12-15T00:44:07+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,38 +18,54 @@
    "text": "Factors research findings name most often as drivers of buying: income, age and demographics (1 papers); advertising and promotion (1 papers); sustainability and ethics (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "#players",
    "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet adoption, shelters and breeders."
+   "text": "Companies named most often in business headlines in the last 12 months: Trashed Panda (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSmY4MXM3aE80TlB1Q1ppaVNWM2stVzJsZEdTd0p2VERuSHhoV2dTc05JVHZIMmZRdzNsbndSVnM5Rkg2RmJiWDd2UDVkN2NYTnFxbFNpaGMtcXFjZEFUU0tZem1mNjZqU2dfX0hYZ3g4em05REhaSDlmQ0RDdFRicE9SNWQ2ZHJnTkotYjNsZlR5NlBTS0VhTnlkRHlyVXAzRUNpdmxCZU5faDRmelktdXRuc1lYMWNkTGdRN1U3M24yWHZVNWh1MEk5ZXBIT0xOVkN2aFYzRzdjTXU2aDlESUpBU21ITVppV2ZDSU1MMGpjelRqVE5rLTBVTDXSAYICQVVfeXFMTzlHTU5OME55bm8tb1l1c0Rmblc5TWx3VFhLSnh1ZTZGYkR2SURUX0ZFaXA3bHN0a0N0VUJsVDBEbkVYcXl4NUdYVFdCSXRta3ZHMDZzak1mVUZSWC1zUHRqYzZmUDkySUQ2RVR0ZHFxX1ExOFhZT0NGSExFVWtwZlFzQndzWkFYZ21lbjBvUklTNktVb0JQSWMyY0ZiLWt5RmtpazB6SmFfNHpMUERJM0hGQl80QUcwNWRWVC1zYkJVZ180REtRb09XYmU2WHhvODQ1bTNRVmhpR0pxME9zZDBNOExiTUh1YWxtSksxZHE0cF83TzVNYUFEQmx3dnJaRldB?oc=5",
+   "n": 5,
+   "text": "Funding headline, Nov 2026: \"‘Trashed Panda’ strikes gold: Drunk raccoon’s viral liquor store stunt helps raise ₹2.3 crore for animal shelter\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Pet adoption, shelters and breeders."
   }
  ],
- "facts_hash": "e42d41300534",
+ "facts_hash": "34f291a9041e",
  "id": "pet_adoption",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Pet adoption' was 16,615 in the last 12 months, representing a -42% decline versus the previous year."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Pet adoption, shelters and breeders did 15 points worse than a typical product."
-  },
-  {
-   "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet adoption, shelters and breeders."
+   "text": "In the last 12 months, Trashed Panda was the only company named in business headlines for Pet adoption, shelters and breeders."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A funding headline from Nov 2026 reports that a viral stunt by Drunk raccoon helped raise ₹2.3 crore for an animal shelter."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Pet adoption' fell to 16,615 in the last 12 months, which is -42% versus the previous year."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include income, age and demographics, advertising and promotion, and sustainability and ethics."
+   "text": "Research findings name income, age and demographics, advertising and promotion, and sustainability and ethics as drivers of buying."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for this category in the last 12 months."
   }
  ]
 }
