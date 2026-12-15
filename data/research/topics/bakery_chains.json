@@ -1,0 +1,20 @@
+{
+ "fetched_at": "2026-12-15T20:49:32+00:00",
+ "found": 3,
+ "full_at": "2026-12-15T20:49:32+00:00",
+ "id": "bakery_chains",
+ "papers": [
+  "W1595094988",
+  "W4311400478"
+ ],
+ "query": "(\"bakery chain\" OR patisserie OR \"bakery cafe\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1595094988": 1.8043,
+  "W4311400478": 0.9687
+ },
+ "years": {
+  "2006": 1,
+  "2022": 1,
+  "2026": 1
+ }
+}

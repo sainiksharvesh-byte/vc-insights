@@ -1,0 +1,23 @@
+{
+ "fetched_at": "2026-12-15T20:51:03+00:00",
+ "found": 10,
+ "full_at": "2026-12-15T20:51:03+00:00",
+ "id": "live_commerce",
+ "papers": [
+  "W7203971186",
+  "W7221664238",
+  "W7162448806"
+ ],
+ "query": "(\"live commerce\" OR \"live shopping\" OR \"video commerce\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7162448806": 0.2886,
+  "W7203971186": 1.6,
+  "W7221664238": 1.0341
+ },
+ "years": {
+  "2021": 2,
+  "2023": 1,
+  "2025": 3,
+  "2026": 4
+ }
+}

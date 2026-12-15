@@ -1,0 +1,23 @@
+{
+ "fetched_at": "2026-12-15T20:47:50+00:00",
+ "found": 9,
+ "full_at": "2026-12-15T20:47:50+00:00",
+ "id": "pet_adoption",
+ "papers": [
+  "W7125427552",
+  "W7163163775"
+ ],
+ "query": "(\"pet adoption\" OR \"adopt a dog\" OR \"adopt a pet\" OR \"animal shelter\" OR \"dog breeder\" OR \"dog breeders\" OR \"pet breeding\" OR \"puppy mill\" OR \"pet shop\" OR \"pet shops\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W7125427552": 1.3716,
+  "W7163163775": 1.0531
+ },
+ "years": {
+  "2020": 1,
+  "2022": 1,
+  "2023": 2,
+  "2024": 1,
+  "2025": 1,
+  "2026": 3
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "fetched_at": "2026-12-15T20:48:41+00:00",
+ "found": 37,
+ "full_at": "2026-12-15T20:48:41+00:00",
+ "id": "cloud_kitchens",
+ "papers": [
+  "W4380270761",
+  "W7217886856",
+  "W4409142649",
+  "W4287880165",
+  "W7130332143",
+  "W7203829301",
+  "W7214731387",
+  "W4414880387",
+  "W7212156807",
+  "W7127902561",
+  "W4399650724"
+ ],
+ "query": "(\"cloud kitchen\" OR \"cloud kitchens\" OR \"ghost kitchen\" OR \"dark kitchen\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4287880165": 1.3179,
+  "W4380270761": 1.7918,
+  "W4399650724": 0.0548,
+  "W4409142649": 1.5647,
+  "W4414880387": 0.8956,
+  "W7127902561": 0.1453,
+  "W7130332143": 1.0332,
+  "W7203829301": 0.9954,
+  "W7212156807": 0.3892,
+  "W7214731387": 0.9465,
+  "W7217886856": 1.7004
+ },
+ "years": {
+  "2018": 1,
+  "2019": 1,
+  "2020": 1,
+  "2021": 3,
+  "2022": 4,
+  "2023": 2,
+  "2024": 2,
+  "2025": 10,
+  "2026": 13
+ }
+}

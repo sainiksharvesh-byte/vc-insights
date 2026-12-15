@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-15T20:50:52+00:00",
+ "found": 19,
+ "full_at": "2026-12-15T20:50:52+00:00",
+ "id": "b2b_ecommerce",
+ "papers": [
+  "W2888314854",
+  "W2883824464",
+  "W7217141485",
+  "W7224822685",
+  "W2270543653"
+ ],
+ "query": "(\"B2B e-commerce\" OR \"B2B ecommerce\" OR \"B2B marketplace\" OR \"retailer app\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2270543653": 0.5865,
+  "W2883824464": 1.6716,
+  "W2888314854": 1.7277,
+  "W7217141485": 1.227,
+  "W7224822685": 1.0269
+ },
+ "years": {
+  "2009": 1,
+  "2011": 1,
+  "2014": 1,
+  "2015": 1,
+  "2018": 5,
+  "2020": 1,
+  "2022": 1,
+  "2023": 1,
+  "2025": 1,
+  "2026": 6
+ }
+}

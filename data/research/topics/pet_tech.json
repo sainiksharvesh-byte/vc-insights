@@ -1,0 +1,18 @@
+{
+ "fetched_at": "2026-12-15T20:47:39+00:00",
+ "found": 13,
+ "full_at": "2026-12-15T20:47:39+00:00",
+ "id": "pet_tech",
+ "papers": [],
+ "query": "(\"pet tech\" OR pettech OR \"GPS collar\" OR \"pet tracker\" OR \"smart pet feeder\" OR \"automatic pet feeder\" OR \"pet camera\" OR \"smart collar\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2015": 1,
+  "2017": 1,
+  "2022": 2,
+  "2023": 1,
+  "2024": 3,
+  "2025": 3,
+  "2026": 2
+ }
+}

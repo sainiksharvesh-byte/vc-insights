@@ -1,0 +1,12 @@
+{
+ "fetched_at": "2026-12-15T20:48:01+00:00",
+ "found": 1,
+ "full_at": "2026-12-15T20:48:01+00:00",
+ "id": "pet_pharmacy",
+ "papers": [],
+ "query": "(\"pet pharmacy\" OR \"pet medicines\" OR \"pet supplements\" OR \"dog supplements\" OR \"dog deworming\" OR \"pet dewormer\" OR \"pet vaccine\" OR \"rabies vaccine for dogs\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2026": 1
+ }
+}

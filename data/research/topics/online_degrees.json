@@ -1,0 +1,20 @@
+{
+ "fetched_at": "2026-12-15T20:53:46+00:00",
+ "found": 3,
+ "full_at": "2026-12-15T20:53:46+00:00",
+ "id": "online_degrees",
+ "papers": [
+  "W4399740479",
+  "W7171632702"
+ ],
+ "query": "(\"online degree\" OR \"online MBA\" OR \"online degrees\" OR \"online university\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4399740479": 1.6903,
+  "W7171632702": 0.9582
+ },
+ "years": {
+  "2020": 1,
+  "2024": 1,
+  "2026": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "fetched_at": "2026-12-15T20:49:11+00:00",
+ "found": 30,
+ "full_at": "2026-12-15T20:49:11+00:00",
+ "id": "tiffin_services",
+ "papers": [
+  "W4385938025"
+ ],
+ "query": "(\"tiffin service\" OR \"tiffin services\" OR \"meal subscription\" OR \"home-cooked meals\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4385938025": 0.4768
+ },
+ "years": {
+  "2013": 2,
+  "2018": 1,
+  "2019": 2,
+  "2020": 3,
+  "2021": 1,
+  "2022": 1,
+  "2023": 3,
+  "2024": 3,
+  "2025": 7,
+  "2026": 7
+ }
+}

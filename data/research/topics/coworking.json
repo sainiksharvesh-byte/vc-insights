@@ -1,0 +1,41 @@
+{
+ "fetched_at": "2026-12-15T20:52:08+00:00",
+ "found": 124,
+ "full_at": "2026-12-15T20:52:08+00:00",
+ "id": "coworking",
+ "papers": [
+  "W3163337131",
+  "W4224949051",
+  "W7160642172"
+ ],
+ "query": "(\"co-living\" OR coliving OR \"co-working\" OR coworking) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3163337131": 1.4971,
+  "W4224949051": 0.8871,
+  "W7160642172": 0.0565
+ },
+ "years": {
+  "2005": 1,
+  "2006": 2,
+  "2007": 2,
+  "2008": 7,
+  "2009": 1,
+  "2010": 3,
+  "2011": 4,
+  "2012": 5,
+  "2013": 5,
+  "2014": 3,
+  "2015": 5,
+  "2016": 2,
+  "2017": 6,
+  "2018": 7,
+  "2019": 3,
+  "2020": 6,
+  "2021": 6,
+  "2022": 8,
+  "2023": 10,
+  "2024": 8,
+  "2025": 13,
+  "2026": 17
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-15T20:51:43+00:00",
+ "found": 41,
+ "full_at": "2026-12-15T20:51:43+00:00",
+ "id": "rail_bus",
+ "papers": [
+  "W4403308029",
+  "W7204786508",
+  "W7137853020",
+  "W2974151719"
+ ],
+ "query": "(\"bus travel\" OR \"intercity bus\" OR \"rail travel\" OR \"train travel\" OR redBus) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2974151719": 1.0497,
+  "W4403308029": 1.5942,
+  "W7137853020": 1.3,
+  "W7204786508": 1.4845
+ },
+ "years": {
+  "2010": 1,
+  "2011": 2,
+  "2012": 2,
+  "2014": 1,
+  "2015": 1,
+  "2017": 1,
+  "2018": 1,
+  "2019": 7,
+  "2020": 3,
+  "2021": 1,
+  "2022": 3,
+  "2023": 3,
+  "2024": 5,
+  "2025": 4,
+  "2026": 6
+ }
+}

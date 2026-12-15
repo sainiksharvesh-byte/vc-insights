@@ -1,0 +1,20 @@
+{
+ "fetched_at": "2026-12-15T20:52:30+00:00",
+ "found": 10,
+ "full_at": "2026-12-15T20:52:30+00:00",
+ "id": "visa_services",
+ "papers": [],
+ "query": "(\"visa services\" OR \"visa application\" OR \"travel visa\" OR \"e-visa\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {},
+ "years": {
+  "2007": 1,
+  "2012": 1,
+  "2013": 1,
+  "2014": 1,
+  "2015": 1,
+  "2017": 1,
+  "2019": 1,
+  "2023": 1,
+  "2026": 2
+ }
+}
