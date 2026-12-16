@@ -1,0 +1,32 @@
+{
+ "fetched_at": "2026-12-16T12:48:39+00:00",
+ "found": 37,
+ "full_at": "2026-12-16T12:48:39+00:00",
+ "id": "weight_loss_drugs",
+ "papers": [
+  "W7116838712",
+  "W7171500681",
+  "W4392747574",
+  "W7164571001"
+ ],
+ "query": "(\"GLP-1\" OR semaglutide OR tirzepatide OR Ozempic OR Mounjaro OR Wegovy OR \"weight-loss drug\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4392747574": 0.2113,
+  "W7116838712": 0.8508,
+  "W7164571001": 0.064,
+  "W7171500681": 0.8444
+ },
+ "years": {
+  "2006": 1,
+  "2011": 1,
+  "2012": 2,
+  "2014": 1,
+  "2016": 1,
+  "2019": 2,
+  "2021": 2,
+  "2022": 3,
+  "2024": 4,
+  "2025": 12,
+  "2026": 8
+ }
+}

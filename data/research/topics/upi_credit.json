@@ -1,0 +1,14 @@
+{
+ "fetched_at": "2026-12-16T12:52:59+00:00",
+ "found": 12,
+ "full_at": "2026-12-16T12:52:59+00:00",
+ "id": "upi_credit",
+ "papers": [],
+ "query": "(\"credit on UPI\" OR \"UPI credit\" OR \"credit line on UPI\" OR \"RuPay credit card on UPI\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {},
+ "years": {
+  "2023": 1,
+  "2025": 4,
+  "2026": 7
+ }
+}

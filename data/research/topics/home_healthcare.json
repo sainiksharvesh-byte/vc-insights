@@ -1,0 +1,50 @@
+{
+ "fetched_at": "2026-12-16T12:48:07+00:00",
+ "found": 80,
+ "full_at": "2026-12-16T12:48:07+00:00",
+ "id": "home_healthcare",
+ "papers": [
+  "W4387222307",
+  "W3184094843",
+  "W7207692722",
+  "W7223156556",
+  "W7133492824",
+  "W3181815596",
+  "W4290673882",
+  "W4243238310"
+ ],
+ "query": "(\"home healthcare\" OR \"home health care\" OR \"elder care\" OR \"elderly care\" OR \"senior care\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3181815596": 0.9945,
+  "W3184094843": 1.4629,
+  "W4243238310": 0.8636,
+  "W4290673882": 0.9536,
+  "W4387222307": 1.654,
+  "W7133492824": 1.1241,
+  "W7207692722": 1.3277,
+  "W7223156556": 1.1735
+ },
+ "years": {
+  "2005": 1,
+  "2006": 1,
+  "2008": 1,
+  "2009": 2,
+  "2010": 1,
+  "2011": 1,
+  "2012": 5,
+  "2013": 2,
+  "2014": 2,
+  "2015": 1,
+  "2016": 2,
+  "2017": 2,
+  "2018": 1,
+  "2019": 2,
+  "2020": 2,
+  "2021": 7,
+  "2022": 3,
+  "2023": 6,
+  "2024": 5,
+  "2025": 11,
+  "2026": 22
+ }
+}

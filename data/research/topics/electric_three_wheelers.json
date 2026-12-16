@@ -1,0 +1,32 @@
+{
+ "fetched_at": "2026-12-16T12:52:13+00:00",
+ "found": 31,
+ "full_at": "2026-12-16T12:52:13+00:00",
+ "id": "electric_three_wheelers",
+ "papers": [
+  "W7237271948",
+  "W4393025555",
+  "W7203664850",
+  "W3086608179",
+  "W4317616760"
+ ],
+ "query": "(\"electric three-wheeler\" OR \"e-rickshaw\" OR \"e-rickshaws\" OR \"electric auto\" OR \"e-3W\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3086608179": 0.8656,
+  "W4317616760": 0.7767,
+  "W4393025555": 1.1899,
+  "W7203664850": 1.0428,
+  "W7237271948": 1.4364
+ },
+ "years": {
+  "2015": 1,
+  "2019": 3,
+  "2020": 1,
+  "2021": 4,
+  "2022": 1,
+  "2023": 4,
+  "2024": 4,
+  "2025": 5,
+  "2026": 8
+ }
+}

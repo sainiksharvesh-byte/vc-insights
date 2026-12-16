@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-16T12:49:29+00:00",
+ "found": 28,
+ "full_at": "2026-12-16T12:49:29+00:00",
+ "id": "fantasy_sports",
+ "papers": [
+  "W7141410295",
+  "W4409207977",
+  "W7221531617",
+  "W4389408634",
+  "W4386210752",
+  "W7220724485",
+  "W7170428298"
+ ],
+ "query": "(\"fantasy sports\" OR \"real-money gaming\" OR Dream11 OR rummy OR \"online betting\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W4386210752": 1.1403,
+  "W4389408634": 1.1858,
+  "W4409207977": 1.4004,
+  "W7141410295": 1.6,
+  "W7170428298": 0.2862,
+  "W7220724485": 0.6733,
+  "W7221531617": 1.2129
+ },
+ "years": {
+  "2014": 1,
+  "2022": 1,
+  "2023": 2,
+  "2024": 4,
+  "2025": 7,
+  "2026": 13
+ }
+}

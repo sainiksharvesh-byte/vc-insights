@@ -1,0 +1,30 @@
+{
+ "fetched_at": "2026-12-16T12:50:18+00:00",
+ "found": 21,
+ "full_at": "2026-12-16T12:50:18+00:00",
+ "id": "esports",
+ "papers": [
+  "W3099077707",
+  "W7169509171",
+  "W4403341394",
+  "W4411259911",
+  "W4405009641"
+ ],
+ "query": "(esports OR \"e-sports\" OR BGMI) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3099077707": 1.6903,
+  "W4403341394": 0.8678,
+  "W4405009641": 0.2239,
+  "W4411259911": 0.6232,
+  "W7169509171": 1.0409
+ },
+ "years": {
+  "2020": 1,
+  "2021": 3,
+  "2022": 1,
+  "2023": 2,
+  "2024": 3,
+  "2025": 4,
+  "2026": 7
+ }
+}

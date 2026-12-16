@@ -1,0 +1,36 @@
+{
+ "fetched_at": "2026-12-16T12:50:00+00:00",
+ "found": 47,
+ "full_at": "2026-12-16T12:50:00+00:00",
+ "id": "digital_news",
+ "papers": [
+  "W2999450097",
+  "W4281927194",
+  "W2615159373",
+  "W7116629478",
+  "W4410614896",
+  "W7166592817"
+ ],
+ "query": "(\"digital news\" OR \"news subscription\" OR \"news apps\" OR paywall) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W2615159373": 1.2827,
+  "W2999450097": 1.9181,
+  "W4281927194": 1.6608,
+  "W4410614896": 1.2272,
+  "W7116629478": 1.2524,
+  "W7166592817": 1.1274
+ },
+ "years": {
+  "2015": 1,
+  "2016": 1,
+  "2017": 1,
+  "2019": 2,
+  "2020": 3,
+  "2021": 2,
+  "2022": 2,
+  "2023": 3,
+  "2024": 6,
+  "2025": 7,
+  "2026": 19
+ }
+}

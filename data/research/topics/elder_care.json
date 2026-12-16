@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-16T12:48:17+00:00",
+ "found": 66,
+ "full_at": "2026-12-16T12:48:17+00:00",
+ "id": "elder_care",
+ "papers": [
+  "W4394845380",
+  "W3184094843",
+  "W7165452466",
+  "W7207692722",
+  "W7133492824"
+ ],
+ "query": "(\"elder care\" OR eldercare OR \"senior care\" OR \"assisted living\" OR \"senior living\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W3184094843": 1.1522,
+  "W4394845380": 1.2902,
+  "W7133492824": 0.1964,
+  "W7165452466": 1.0,
+  "W7207692722": 0.5026
+ },
+ "years": {
+  "2006": 1,
+  "2007": 1,
+  "2008": 1,
+  "2009": 4,
+  "2011": 1,
+  "2013": 2,
+  "2014": 2,
+  "2015": 1,
+  "2017": 2,
+  "2018": 4,
+  "2019": 4,
+  "2021": 3,
+  "2022": 3,
+  "2023": 3,
+  "2024": 9,
+  "2025": 12,
+  "2026": 13
+ }
+}

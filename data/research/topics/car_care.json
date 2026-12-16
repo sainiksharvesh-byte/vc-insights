@@ -1,0 +1,35 @@
+{
+ "fetched_at": "2026-12-16T12:52:39+00:00",
+ "found": 22,
+ "full_at": "2026-12-16T12:52:39+00:00",
+ "id": "car_care",
+ "papers": [
+  "W4399384575",
+  "W4408651861",
+  "W7217620750",
+  "W1523141844",
+  "W1598527268"
+ ],
+ "query": "(\"car service\" OR \"car servicing\" OR \"car wash\" OR \"car care\" OR \"car repair\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "scores": {
+  "W1523141844": 0.4139,
+  "W1598527268": 0.3332,
+  "W4399384575": 1.6,
+  "W4408651861": 1.3923,
+  "W7217620750": 1.0532
+ },
+ "years": {
+  "2011": 1,
+  "2012": 1,
+  "2013": 2,
+  "2014": 2,
+  "2015": 1,
+  "2020": 2,
+  "2021": 1,
+  "2022": 1,
+  "2023": 4,
+  "2024": 3,
+  "2025": 2,
+  "2026": 2
+ }
+}
