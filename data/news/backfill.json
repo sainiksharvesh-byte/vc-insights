@@ -256,6 +256,9 @@
  "brand:american express india": [
   "1y"
  ],
+ "brand:american tourister": [
+  "1y"
+ ],
  "brand:angel one": [
   "1y"
  ],
@@ -310,6 +313,12 @@
  "brand:biotique": [
   "1y"
  ],
+ "brand:birkenstock": [
+  "1y"
+ ],
+ "brand:bluestone": [
+  "1y"
+ ],
  "brand:bombay shaving company": [
   "1y"
  ],
@@ -319,6 +328,9 @@
  "brand:canara bank": [
   "1y"
  ],
+ "brand:caratlane": [
+  "1y"
+ ],
  "brand:care health insurance": [
   "1y"
  ],
@@ -326,6 +338,9 @@
   "1y"
  ],
  "brand:cashfree payments": [
+  "1y"
+ ],
+ "brand:casio india": [
   "1y"
  ],
  "brand:ccavenue": [
@@ -382,6 +397,9 @@
  "brand:fampay": [
   "1y"
  ],
+ "brand:fastrack": [
+  "1y"
+ ],
  "brand:federal bank": [
   "1y"
  ],
@@ -397,13 +415,22 @@
  "brand:forest essentials": [
   "1y"
  ],
+ "brand:fossil": [
+  "1y"
+ ],
  "brand:foxtale": [
   "1y"
  ],
  "brand:freecharge": [
   "1y"
  ],
+ "brand:frido": [
+  "1y"
+ ],
  "brand:garnier": [
+  "1y"
+ ],
+ "brand:giva": [
   "1y"
  ],
  "brand:go digit insurance": [
@@ -487,7 +514,13 @@
  "brand:jockey india": [
   "1y"
  ],
+ "brand:joyalukkas": [
+  "1y"
+ ],
  "brand:juspay": [
+  "1y"
+ ],
+ "brand:kalyan jewellers": [
   "1y"
  ],
  "brand:kama ayurveda": [
@@ -547,6 +580,9 @@
  "brand:m2p fintech": [
   "1y"
  ],
+ "brand:malabar gold & diamonds": [
+  "1y"
+ ],
  "brand:mamaearth": [
   "1y"
  ],
@@ -565,6 +601,9 @@
  "brand:maybelline new york": [
   "1y"
  ],
+ "brand:melorra": [
+  "1y"
+ ],
  "brand:metro brands": [
   "1y"
  ],
@@ -572,6 +611,9 @@
   "1y"
  ],
  "brand:mobikwik": [
+  "1y"
+ ],
+ "brand:mokobara": [
   "1y"
  ],
  "brand:moneyview": [
@@ -617,6 +659,9 @@
   "1y"
  ],
  "brand:onsurity": [
+  "1y"
+ ],
+ "brand:palmonas": [
   "1y"
  ],
  "brand:paragon": [
@@ -685,6 +730,9 @@
  "brand:rupeek": [
   "1y"
  ],
+ "brand:safari industries": [
+  "1y"
+ ],
  "brand:sbi card": [
   "1y"
  ],
@@ -692,6 +740,9 @@
   "1y"
  ],
  "brand:sbi mutual fund": [
+  "1y"
+ ],
+ "brand:senco gold & diamonds": [
   "1y"
  ],
  "brand:setu": [
@@ -730,6 +781,9 @@
  "brand:suryoday small finance bank": [
   "1y"
  ],
+ "brand:tanishq": [
+  "1y"
+ ],
  "brand:tata aia life": [
   "1y"
  ],
@@ -743,6 +797,9 @@
   "1y"
  ],
  "brand:the souled store": [
+  "1y"
+ ],
+ "brand:titan watches": [
   "1y"
  ],
  "brand:turtlemint": [
@@ -764,6 +821,9 @@
   "1y"
  ],
  "brand:van heusen": [
+  "1y"
+ ],
+ "brand:vip industries": [
   "1y"
  ],
  "brand:w for woman": [
@@ -1240,25 +1300,32 @@
   "biz:2026-06"
  ],
  "feature_phones": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fertility": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "financial_inclusion": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fine_dining": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fintech_infra": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "first_aid": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fitness": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fitness_apps": [
   "biz:2026-09"
