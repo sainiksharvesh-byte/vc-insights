@@ -1,34 +1,44 @@
 {
- "at": "2026-12-06T15:17:23+00:00",
- "dropped": 2,
+ "at": "2026-12-16T16:50:30+00:00",
+ "dropped": 0,
  "facts": [
   {
-   "link": "#players",
+   "link": "#research",
    "n": 1,
+   "text": "3 research papers on Indian consumers of Bike taxis are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); price and affordability (2 papers); health and safety (2 papers); convenience and availability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
    "text": "Companies named most often in business headlines in the last 12 months: Uber (2), Rapido (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONExTSTg3b0NSQmdCSVA1eFBSTUdrVmZkbDEtSkxIS1NjM3RCemptN0xfanNfM1RObmcxc3hROHIxTmg2NzNxLUJvaS16YXRnaGlPMHBMaVhLTmluTFlNZlJSbUIxMVdBVXh2ZzVSQzVuaVBpdkhQTTk5VXBPeDVYM0NvNHQzaVJYSERBLTdoTy1yeXNOTXBQZmowWl9qZEM3bS0ySVVZNkFZRlVibzdVMTRqSllpU21FLUhSSzV1b2JsaFE?oc=5",
-   "n": 2,
+   "n": 4,
    "text": "Launch headline, Oct 2026: \"Rapido rolls out ‘bike lift’ option amid Karnataka bike taxi row\" (Deccan Herald)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZV9PcFZUanZPNk9yZXJnb2FmVGpJaTE4NnFZb2ctMk4zNldpaXkzZzl0Z1BDOEpXVlZNcmNzVFBwVjAtX3pUS2VWX3RORWJhOVVhYTY2S1BvSVhvbDVWbWdPd0g4ZDRDSGRfQmNlUTBTSXVnM0llZDhwYW13OC02MUFRM2NGT2NqX1p3UDhpNVJkTjFjWnJZMmlDWDZYZ083SUw5UW5tYmtiNlpDQ0RhUzhuZ2Z2QklaT3FfbTE4UDBjRnR2ZHlHS3BwbnN1S1dhRkQ5cmt2ODJRdTIyRXp5dFN5QnBqZ2IxU1ZKbEJEONIB9AFBVV95cUxOQmVyTWk1SnlRMkhMWU50ZGJxYTRIZ3BabVRaVV82N205Z3RHd05LMTVmalNsMWdiWTEza1ZnM2t6MF9UakpyS1JxWFBRLVFXNms2NEhNNW5sREE2bFB4WGMzMGFjandEZXYxVGxGVWNCeHZFV1A2UDRiOFRTalc3dXhUVTBUczdzXzc0VGg0WXM5LU15VHZTMFB5WFhCSHQwdlBXWTg2Ylo5THo5amFwS2d3SktFRUg1bXB4X181Y2E3X1ItdGdHX1Fxd2tDQVhHWUxDZWtXaFRQMGxsTWR6VUQ0S3hwWktPWk1UNmVNdVFVbmdB?oc=5",
-   "n": 3,
-   "text": "Regulation headline, Nov 2026: \"Rapido sees Karnataka bike taxi ruling as boost to category, seeks regulatory framework for growth\" (Storyboard18)."
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3JVaU1pWllxMWJUbWxpMU5wVkJMV2dPQUx4Vll3dUZieWlQc0FKelZFRVFvaXNBQ2NzN3U0TUxuOGg4aDNyOGhvYkphNWJydTc4elhkaWdQRWk2b3Q1TFM5RzdiTndEeFNZTUVqSzZmc0UyRDFjV05ZMjlSelJFZE9uQ0U1a1hZeENQUVhzZmRxeVc2T1NEaTY0a1JXNW5vc3ZwQVM0b2hKVERZNThnLW41c0d5ZUdidVJxZnZkMHNrM1VIZFHSAcsBQVVfeXFMTjlBc204bTQ4XzUwX3oxZE8xU1hQSEdqLVdYNGtGUTk2THdDa3MxQnl2OEpFdGFqN3dMeEZGRkNib0MyNk81SEtyaFpHN1F6aVp4clpjVnFLNzN4dlhJZU40aGdpbDlLbV83ZTVKNE45MFBXejlVVG5Va1VTcW5iU21tZWhXbTJDdU8tbGxwV2hnbzlzZXNoWWtEbUNUcUlGU1N4VUt4TGFtYnFmYk9GalY1RU5ORGI4ZFBILXdQRHFsZzgxYU1KYlBXaFk?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Dec 2026: \"Two Helmets, Yellow Plates, Commercial Permits: Karnataka Tightens Bike Taxi Rules\" (News18)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObGtQMGd3ZXpicy1VRGl0dmkxSXFSelVYVUJVUW52N3ZQMk1JSFg4eTdHZ1Zkb2RKODZBUFU2cWlwTHRuNEhCMGY0UnVHaXk1QmRhZ3NTUkhxbUFtUm5ZdHJjOEl5dlU4UG95cWtXdWJmSzM5ZzJ6Q2tYYlRsSC0tUndid05jdlRiTk1zOEd5a0hGZ25meEx0ZmZDU3czOWZRT3lqdjQtZHV4T1pOV1dybFo5SzA2SWt3bngyd3RBTWoyZElQRVJYUkpFNGhFU0d6LVk3ZGRITWQ2X1VkWmfSAd4BQVVfeXFMTmxrUDBnd2V6YnMtVURpdHZpMUlxUnpVWFVCVVFudjd2UDJNSUhYOHk3R2dWZG9kSjg2QVBVNnFpcEx0bjRIQjBmNFJ1R2l5NUJkYWdzU1JIcW1BbVJuWXRyYzhJeXZVOFBveXFrV3ViZkszOWcyekNrWGJUbEgtLVJ3YndOY3ZUYk5NczhHeWtIRmduZnhMdGZmQ1N3MzlmUU95anY0LWR1eE9aTldXcmxaOUswNklrd254Mnd0QU1qMmRJUEVSWFJKRTRoRVNHei1ZN2RkSE1kNl9VZFpn?oc=5",
-   "n": 4,
-   "text": "Regulation headline, May 2026: \"Maharashtra Reworks Bike Taxi Rules After Uber, Ola and Rapido App Ban U-Turn\" (TICE News)."
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFFhbHk1S2ZrMlE5S21tMkVUVVFKSkUtS0JXbWlpc29wdWtVMTc4bmJZdk91eHFneEI3cnhXNmp0b2R1X2VfVHZEanBON0Q0NG1uWUR4Mzc1d3RoVG5ySE5MUWFpTVZqbGgycTY3Q2hqM3FSTWFVVlpwTnRydEFkdi14TktnN0NGcjZYQzZpM3U3Qy1hdmFaR0FBWTdIa3JXNzFHSVljLXJUckNxaDF1VkZtOGQwZmcxa2l4elp3M2w1QkpGcFNUT3NheUdzWjJt?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Dec 2026: \"Karnataka Bike Taxi Battle Shifts To Rules As Unions Seek Parity\" (BW Businessworld)."
   },
   {
    "link": "#entrants",
-   "n": 5,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bike taxis."
   }
  ],
- "facts_hash": "4c6bcd284847",
+ "facts_hash": "d0dc2e50629b",
  "id": "bike_taxis",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -36,19 +46,33 @@
    "facts": [
     1
    ],
-   "text": "In the last 12 months, Uber (2) and Rapido (1) are the companies named most often in business headlines regarding bike taxis."
+   "text": "Research on Indian consumers of bike taxis includes three papers published since 2024."
   },
   {
    "facts": [
-    4
+    2
    ],
-   "text": "Maharashtra reworked bike taxi rules in May 2026 after Uber, Ola and Rapido App Ban U-Turn (TICE News)."
+   "text": "Drivers of buying identified in these studies are income, age and demographics; price and affordability; health and safety; and convenience and availability."
   },
   {
    "facts": [
-    5
+    3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bike taxis."
+   "text": "Companies named most often in business headlines in the last 12 months are Uber and Rapido."
+  },
+  {
+   "facts": [
+    4,
+    5,
+    6
+   ],
+   "text": "Recent activity includes a launch headline from Oct 2026 stating 'Rapido rolls out 'bike lift' option amid Karnataka bike taxi row' and regulation headlines from Dec 2026 regarding Karnataka tightening rules and unions seeking parity."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for bike taxis."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:15:11+00:00",
+ "at": "2026-12-16T16:51:39+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Cakes and bakery are in the database; 0 were published since 2024."
+   "text": "19 research papers on Indian consumers of Cakes and bakery are in the database; 7 were published since 2024. Research output on the topic changed +16% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); perceived risk, privacy and security (1 papers); habit and familiarity (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (4 papers); appearance, self-image and status (4 papers); price and affordability (3 papers); packaging and labelling (3 papers)."
   },
   {
    "link": "#players",
@@ -53,39 +53,39 @@
    "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 3 new brands named for Cakes and bakery."
   }
  ],
- "facts_hash": "da1d8e0ed0bc",
+ "facts_hash": "0a37829b47b3",
  "id": "cakes_bakery",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "In the last 12 months, readership of the English Wikipedia article 'Cake' was 211,190, which is -19% vs the 12 months before."
+   "text": "Research output on Cakes and bakery increased by 16% in the last 3 years compared to the previous 3 years."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research papers name health and safety (1 papers), perceived risk, privacy and security (1 papers), and habit and familiarity (1 papers) as drivers of buying."
+   "text": "The most frequent drivers of buying identified in research are income, age and demographics, appearance, self-image and status, price and affordability, and packaging and labelling."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Ziggy (3), Awsum (3), JIO (1), WonderWorks (1), Mother Dairy (1), and Archies Online (1)."
+   "text": "Companies named most often in business headlines include Ziggy, Awsum, JIO, WonderWorks, Mother Dairy, and Archies Online."
   },
   {
    "facts": [
     5
    ],
-   "text": "Brands the news calls new in the last 12 months are JIO (Oct 2026), Archies Online (Jul 2026), and Zimero (Jul 2026)."
+   "text": "New brands called out by news sources are JIO, Archies Online, and Zimero."
   },
   {
    "facts": [
     10
    ],
-   "text": "The database holds 3 funding, M&A or IPO headlines and 3 new brands named for Cakes and bakery in the last 12 months."
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 3 new brands named for Cakes and bakery."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:36:48+00:00",
+ "at": "2026-12-16T17:38:26+00:00",
  "dropped": 1,
  "facts": [
   {
@@ -8,37 +8,47 @@
    "text": "Readers of the English Wikipedia article 'Talc': 146,706 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Talcum and prickly-heat powder did 2 points better than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "3 research papers on Indian consumers of Talcum and prickly-heat powder are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: appearance, self-image and status (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
    "text": "Companies named most often in business headlines in the last 12 months: Yardley London (1), Wondrlab (1), Dhawans (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Talcum and prickly-heat powder."
   }
  ],
- "facts_hash": "1fab48f25ab1",
+ "facts_hash": "4da464bd3a9e",
  "id": "talc",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4
    ],
-   "text": "The median product changed -27%, so Talcum and prickly-heat powder did 2 points better than a typical product."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include Yardley London (1), Wondrlab (1), and Dhawans (1)."
+   "text": "Companies named most often in business headlines include Yardley London, Wondrlab, and Dhawans."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Talcum and prickly-heat powder."
+   "text": "Research findings name appearance, self-image and status as the most often cited drivers of buying."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Talcum and prickly-heat powder in the last 12 months."
   }
  ]
 }

@@ -1,55 +1,124 @@
 {
- "at": "2026-12-05T15:39:38+00:00",
+ "at": "2026-12-16T17:45:30+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Yoga': 504,336 in the last 12 months, -27% vs the 12 months before; the median product changed -27%, so Yoga and meditation did 0 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Yoga': 504,336 in the last 12 months, -27% vs the 12 months before; the median product changed -27%, so Yoga and meditation did 0 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "17 research papers on Indian consumers of Yoga and meditation are in the database; 12 were published since 2024."
+   "text": "143 research papers on Indian consumers of Yoga and meditation are in the database; 67 were published since 2024. Research output on the topic changed +75% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (7 papers); price and affordability (4 papers); income, age and demographics (3 papers); health and safety (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (34 papers); quality and performance (28 papers); income, age and demographics (18 papers); sustainability and ethics (16 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Lenovo (6), ITC (4), Sproutlife Foods (3), IdeaPad (3), Puma (2), NVIDIA RTX Spark (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Yoga and meditation."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Lenovo IdeaPad 5 2-in-1 Laptop (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMm5IZ1hOY0RybDZ1Q2lIYVhJNVZsRkV6Z3UxQ1I4QklSaGN5UWhadmNkT3N0Q0QtckFjYkVMWlJPQXRlYmtQakhULVprcF9UNW9kZVNlWGgzVGVEeTlyal9oWHRPbmxYSDdBNDlnazFwQ1ljb0VNN0tadVNBQTNZbEI5T1hmU2p2cTloRk16LUtpTnVpMmprOEUwOWNRa2JlX1R3U01IZ2NXa1ZReG1QMUxVVy1sbEdENFpjSXg5dW90NmkwdnhTWENiN2RiZmw1TXhiR1BjemM2WUQ4Qy1qY0dYTmNEczlDRnhtYg?oc=5",
+   "n": 6,
+   "text": "M&A headline, Nov 2026: \"ITC clears Yoga Bar maker Sproutlife Foods merger as it sharpens packaged foods play\" (food.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hUWVNb3VOSXpyYUUzMEJhUENteGxhN1l4NFJPMGpzeE02X0JrUm9kSTA5Tk5lR0diQkIyeW1Pa0JoLVFnUm1WNmI4aThzSEplVXc?oc=5",
+   "n": 7,
+   "text": "M&A headline, Oct 2026: \"ITC Limited has acquired the remaining 52.5% stake in Sproutlife Foods Private Limited, the company behind healthy foods brand Yoga Bar, for about Rs 645 crore, completing its acquisition of the business. The FMCG company acquired 13,445 equity shares\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeEdEM2RLNUVVdWswQWtDZUdlemNKeUFTSWNRNWQ4RV9CbzRnX3ZDTjhLTkwwamNYYTB4cGdmZkRENnpuc1N0SER5bHhHZ3V2R0lwc1Z2djNiZVEwUl82b1MzVkRuQW9OT25OWXM2alM4b1l2MFM5cHI2eGJ4RzY0R29zMFpVV3FHb3JCVWU3dEhLX0pIbTRNRHNwRmVOVDBHZ1ZYcTBKMWFnQXdMWUZR?oc=5",
+   "n": 8,
+   "text": "M&A headline, Sep 2026: \"ITC completes 100% acquisition of Yoga Bar parent Sproutlife Foods for ₹645 crore\" (India Retailing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjBWQzh5THBDY0dkbnJfY3hsSXQ4UVZZRkgwb0dXY2dwODE0cEJOSnBWcmpYVGh5c1pwODdIQ3FfWHNxakpRUDRLZlZySm5weE5vRUVWNlRGc0tFZW9DWEJTSkZWaG9Md1l0UU9qR1lZcmlhbjFsbTZJMjMwdXR2NHhfM05FS3J0TmNzM3hTQUk4Ym5Zc2lyRFk5RHVuck1tNnpRdzBibFJRc3dfYVRQVk9qOU5SZkhJend4NTg4TFZRN0tpMy1xZXI5LUxxVHRZNmc00gHYAUFVX3lxTE50UG8tZHpoYXdfZkljWFVRamRweGNOLS1BaWtnRlVJZHRwdGpQZmRaMG0wWlJJQ1JDc2g3bzRiYXA2RGNzT3Zjc3dZeDhhXzBCY25kWDFLN3diWDlUaDBjVDRtMXlHbVpMdFpLbm5PXy1ITENXUFZnRTl6eTlsU05QS245UkVMaFZOT0owTW04U2pIOEVQWmRFMHR0bEZCSVdwUnNqNXhfZVJ3eGhvRk5TYjlWNXJGX1c2bDFxeDhxN19qQzNDYkdSS3QyRFRNbGExT1V1QWtPcA?oc=5",
+   "n": 9,
+   "text": "Funding headline, Sep 2026: \"YOGa Clean Air raises ₹20 Cr funding led by Info Edge Ventures\" (ET Entrepreneur)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHFuV19VVThpYnVvOFZ3WDFBaFVhOS1tX0UweWszZnJSTEVrRTNQZzFieVVtSmxKZVp6UzJjZVVZaExFb1FXZWdURXhFcHlkbVZoSlhoYktfLVRWdmVKWGFjWWtLNHo1Zm9NdkJkQzc3emhlWGU4S2dOcExIU0k5MjhtTkdmQ2s3VnBGN2RBNVFuMVBBN2FvVEZ5dmQ5dGZLRnBhMG9pRnM4OHhGU0JCdGFQbWV0cjA1STNDOEhLbDJnUEJkVUs00gHMAUFVX3lxTE51Q1lCVi1Lazd6a2ZWZHF1TFlVYXhZdFJFR2ZkQVZNYTJ6dlhWY013OTNGdk1nVjNQOS1FUlYzSUNyRUVyeWl3X0UtdTE5emNyRjEwU2xPWmdXS1Jpa3ZoakZLREd5Zk9XU1QxSlU4VHh4bldBUjJac0cwWnYxYkE5TUpONW9vVjBfbHdLT3pOYXJjaEtZM0NpU0xkVktNUmxjeVp2SGM2bjYyRWRqeU1qNFNJY2lKSUhyZDk1WnJqMUVLOUVxcDVYdUtTTw?oc=5",
+   "n": 10,
+   "text": "M&A headline, Jun 2026: \"Anushka Sharma buys stake in Agilitas as One8 expands into yoga and wellness\" (Storyboard18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPYmpvVHE3dURlbE9ZOGgtZmh2dE9SSGJaWU9YZWszU1FpYmVlWHJPanhiOU92OFFER0tUUFQ1QXJCMVRsNFVfMzBKOWh0QnFnX0pZNXFFcVpGOUZCZHBCQkJJd0IxekdaaXcxR204NXltcWlKbG5lZGQ2T3BGQjVoQkY3TFdXMzZUNlVSdWJHZ1pDOVBieER0dXlIeHRqS0hkeUplR1Q1Zk9oUzBHdTNJUEFyTXNFN0lKTEZDM0lnd1NtV3kySm5tY0I2Q1lYYVRiLVZCbXhlcmJEeDVMaXNmRWtQWEZzWENYUzBrMEl6VUhWLTJXbWlRR2xWd0NhNWVKLTlLZtIBigJBVV95cUxQN1hoWlFNTDN3S1Q3SFJrTi16dm1yNGZNWUpzblhzVzBNSlhvU3dfYnRaNmNSUVoyZjBGanctcWJWbmdpNnFKT19VZUhsRVJQNnhPM0F2QjZIbW5DWG5Uczlnbm5fU243UmhlZmJ3ZkxJeVFad1VRdXYxS0hQQ0VLZTByWGVJM3kzTE5lcDhEQmtob3VqVnVlblNFVlJGUTI4RGg0Q0R2MjhxTFlGYkJQTzNEYWJqd3NKbldPRmtwY1lMQjIyRzBFQ3lwQ3FSOWtGVnRXWnU1UXQwOF92VjFFeDRIVlB4SlR2cV8zSmh1M3BEeHhJZ0pSVHEwV253cXA5blkwdXFFakk0dw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Lenovo Yoga Tab Gen 2 with 4K display and 11,000mAh battery launched in India at Rs 69,999\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeHVadDZ6R1JkMFR2U2xDYll5YmhKZkFzZTctNG44ekxkdkpjOEJSRDM3T1R2ckVHdUtwTnJ5M082N05fdnROcnpVUDhVWW5ORm9nalBZdlprQ2pTVGpBY2VTbHRTM1NYU1d1ZGttNERrRHVOTVBvQkhZMTdvTldsb2s4TUFuTUo0WmhNRi1uM2tfQ0xNQTZlVXVxZTl3TFHSAawBQVVfeXFMTmtvWml1MjFaeVktbF85Y01uRjJ5RVNXNGloYjVLQnU4QWMtejNkbVkwQV8wR3dPZVJ0OUhiNzd2X1NoUXZ1cUlXeFBZM1U5Nm9TalQ5TEJ3a1hoSTdHWEVVU19IM3NhMnJ2NHZFXzRyR0hLeEp3ZDdjWXV1RUtZLUZPNmh5R0JITjVvZ0hvSlBaajlGZWZQWVBaTWdKX3paZG9KaWlnZjBWaEdxRA?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Lenovo to Launch Yoga Tab Gen 2 in India on December 18 at ₹69,999\" (digital terminal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcUFQRmtQUUs3R2xiSG5nWnA0bS1KWndDNnV4ajVlT19Wa1NuOHFmaHNtS1dJYVBwdGRpQkFCam9FY1Vna2dUOVYtUkRHdnBIU1gtMko1WS1uU2l1Y1NpN3FJNVliek5NZXZyZ25pMk8xMU1HV1RvMzdXaC03ckNTOXJQQWwtM0pkTVN2OHk1aVg4NWRFUHdUakMxMER1Z2d1M081d1FLMzZQb25xbHVsdGMzM1RLTFZzaXZIYjFoWjBDdXUtXzNuQ2FYbTBZc0I2bmZ4ekNuZlpRdw?oc=5",
+   "n": 13,
+   "text": "Launch headline, Nov 2026: \"Akshar Yoga Kendraa Launches ‘Bharath Yoga Kranti’, a National Mission to Train One Million Yoga Teachers by 2030\" (India Education Diary)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNLVVQWFlVX3Mwd3NnakNMaEdtazFXc1dkSFQzQXlDS0hFVVQ2b0FjeWJIQTdLV19ENnRpb3hOT2kzTnpISGQ4dEJDRl9iVV9xN0tlVWFzM3hyRjJDa29YMHBqdkE1U0JfR2h5TklzYTFFS19LUjhfY19mQUpqeDV4Y04tMjBaakt2Xy1vMTNsSzZPTjNkWjE1U2NNczBfNWhkSjRvYl9BTU5ycDFpMWtjeDdCSmo0Nmt4d1hkS2NfdUZrQzh6WlRGV25fcW5wb0FKVWtPeGEyWEdqaEh0TWZ6YnNKbkVqUm9WUFdKcmpTNWZFaU53c21aV0pPN0ExTERhY3A3bVZHRksxbFdpcGZHVl9mU2hQUm_SAZwCQVVfeXFMTkZXV0duVVZiUWlLdjktMVlZdTB1a3h1Um9OZ2RjcnZQbEdRQU52WmhzS2duMDFmelJoV2c1RDRqYUF5LU01UmxTcFNDbnJHNlBrbXBzc1M0eDVVME9lbWxEdjFLamVQSE1CNm8zUThLV1pKaDJwbE1WTEpqeGJvTmZzYXZ4TXEyUENuMDlrcjFTR1FnNTZnRXhFYmNRZXFEOGkwY2dNblQwQUptQVVxc252bEF6bmFPbTdVN2FZaXlGZ3hoRF9kdWd5MVEyWENKQXdsVFdONVZPRWJsVkZwNS1SRy16VjlYNmdRSmVudWYwTkJqZ1NnZlRUY2xGRHpHYURUd2VBbURNUXlDbGhyWldRTHZoUWVwbG5rSFI?oc=5",
+   "n": 14,
+   "text": "Launch headline, Oct 2026: \"Lenovo Yoga Pro 9n and Yoga 9n 2-in-1 launched with NVIDIA RTX Spark in India: Price, availability and mo\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 15,
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 1 new brands named for Yoga and meditation."
   }
  ],
- "facts_hash": "28b7722c8cc6",
+ "facts_hash": "26cb50788708",
  "id": "yoga",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of English Wikipedia content on 'Yoga' totaled 504,336 in the last 12 months, representing a -27% change versus the previous 12 months."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "The database contains 17 research papers on Indian consumers of Yoga and meditation, with 12 published since 2024."
+   "text": "Research output on Indian consumers of Yoga and meditation changed +75% in the last 3 years vs the 3 before, with 67 papers published since 2024 out of a total of 143 research papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings most often name sustainability and ethics (7 papers), price and affordability (4 papers), income, age and demographics (3 papers), and health and safety (2 papers) as drivers of buying."
+   "text": "According to research findings, health and safety (34 papers) and quality and performance (28 papers) are the factors named most often as drivers of buying."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Yoga and meditation."
+   "text": "Companies named most often in business headlines in the last 12 months include Lenovo (6), ITC (4), Sproutlife Foods (3), IdeaPad (3), Puma (2), and NVIDIA RTX Spark (1)."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "Recent activity includes ITC completing 100% acquisition of Yoga Bar parent Sproutlife Foods for ₹645 crore, YOGa Clean Air raising ₹20 Cr funding led by Info Edge Ventures, and Anushka Sharma buying stake in Agilitas as One8 expands into yoga and wellness."
+  },
+  {
+   "facts": [
+    5,
+    11,
+    12,
+    14,
+    13
+   ],
+   "text": "New launches include the Lenovo IdeaPad 5 2-in-1 Laptop (Apr 2026), Lenovo Yoga Tab Gen 2 with 4K display and 11,000mAh battery launched in India at Rs 69,999, Lenovo Yoga Pro 9n and Yoga 9n 2-in-1 launched with NVIDIA RTX Spark in India, and Akshar Yoga Kendraa Launches 'Bharath Yoga Kranti', a National Mission to Train One Million Yoga Teachers by 2030."
   }
  ]
 }

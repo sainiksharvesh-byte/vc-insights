@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:22:33+00:00",
+ "at": "2026-12-16T17:17:31+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Oteria (1), La Pink (1), Mamaearth (1), Annapoora Hotel (1), Deconstruct Skincare (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Oteria (1), La Pink (1), Mamaearth (1), Annapoora Hotel (1)."
   },
   {
    "link": "#entrants",
@@ -18,7 +18,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Lip care."
   }
  ],
- "facts_hash": "c0734c51ed70",
+ "facts_hash": "4b7c86e4948e",
  "id": "lip_care",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -32,7 +32,7 @@
    "facts": [
     2
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Oteria, La Pink, Mamaearth, Annapoora Hotel, and Deconstruct Skincare."
+   "text": "Companies named most often in business headlines in the last 12 months include Oteria, La Pink, Mamaearth, and Annapoora Hotel."
   },
   {
    "facts": [

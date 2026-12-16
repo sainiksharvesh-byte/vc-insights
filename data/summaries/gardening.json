@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:52:06+00:00",
+ "at": "2026-12-16T17:07:27+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Plants and gardening are in the database; 3 were published since 2024."
+   "text": "16 research papers on Indian consumers of Plants and gardening are in the database; 12 were published since 2024. Research output on the topic changed -18% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (3 papers); income, age and demographics (2 papers); quality and performance (2 papers); ingredients, natural and chemical-free (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); quality and performance (5 papers); price and affordability (4 papers); sustainability and ethics (3 papers)."
   },
   {
    "link": "#players",
@@ -38,7 +38,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plants and gardening."
   }
  ],
- "facts_hash": "2d1d1f7ac72e",
+ "facts_hash": "e3ae59acdf1f",
  "id": "gardening",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -50,28 +50,15 @@
   },
   {
    "facts": [
-    1
+    2
    ],
-   "text": "This category performed 67 points better than a typical product while the median product changed -27%."
+   "text": "Research output on the topic changed -18% in the last 3 years vs the 3 before, with 16 research papers on Indian consumers of Plants and gardening in the database where 12 were published since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name price and affordability (3 papers), income, age and demographics (2 papers), quality and performance (2 papers), and ingredients, natural and chemical-free (1 papers) as drivers of buying."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include LG Electronics (1)."
-  },
-  {
-   "facts": [
-    5,
-    6
-   ],
-   "text": "Launch headlines from Dec 2026 mention 'LG Electronics Expands Indoor Gardening Range with Bonsai' (siliconindiahomes.com) and Sep 2026 mentions 'Rubber Board to launch digital platform for rubber planters' (The Hindu)."
+   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (5 papers), quality and performance (5 papers), price and affordability (4 papers), and sustainability and ethics (3 papers)."
   },
   {
    "facts": [

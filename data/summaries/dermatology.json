@@ -1,44 +1,85 @@
 {
- "at": "2026-12-05T15:20:35+00:00",
+ "at": "2026-12-16T16:57:52+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "2 research papers on Indian consumers of Dermatology and hair clinics are in the database; 1 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Hair transplantation': 48,013 in the last 12 months, -51% vs the 12 months before; the median product changed -27%, so Dermatology and hair clinics did 24 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "17 research papers on Indian consumers of Dermatology and hair clinics are in the database; 7 were published since 2024. Research output on the topic changed +32% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); price and affordability (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (5 papers); income, age and demographics (3 papers); price and affordability (2 papers); ingredients, natural and chemical-free (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: ALF NOVA (1), KorinMi (1), Lotus Herbal (1), Eugenix Hair Sciences (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUtEckFLbkh5THlYaGI5T2dzdmdGQVJpaEdyQ1hDZnlISGU3cTBpS2pobVFZX01ON3VjUURZcVBOMmtiVFBVd3ExekNGaUgxRFFUS3dsMHE0aUVrSVYwaER3OFdueWJUQzFyYWhqU25HYVA3a2Z3M1pDSVBuUVNOMVlrMmRWMElkUzgxdGpGdEU1LVUyQW10Q3hDVEJST1gwRVJHV2JCbDFTUdIBqgFBVV95cUxQUUtEckFLbkh5THlYaGI5T2dzdmdGQVJpaEdyQ1hDZnlISGU3cTBpS2pobVFZX01ON3VjUURZcVBOMmtiVFBVd3ExekNGaUgxRFFUS3dsMHE0aUVrSVYwaER3OFdueWJUQzFyYWhqU25HYVA3a2Z3M1pDSVBuUVNOMVlrMmRWMElkUzgxdGpGdEU1LVUyQW10Q3hDVEJST1gwRVJHV2JCbDFTUQ?oc=5",
+   "n": 5,
+   "text": "Funding headline, Jun 2026: \"Skin clinic KorinMi raises 10 Cr from Lotus Herbal's Innovation Fund\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUkJ6bjZ0aUYwN3FJQ0RtVTlzT19YTXczdHVxSUJ6OUVCLWlmRnBxbjBSMkM2MkxfYnptcG1PVUJmeTBTS3hiMEZFZXpYTGpUeXUtcTV4QlNsYkszSE5WejZya0dKT1RQM0lhb3o3RFlmSFppMy1rWXBMZFJ0Tmc0TENfUHUtS08zZjI4aGhxZHlXOVpqbU5kSTNMWDF5RFk4anVfakxONWJHbXFBVmhkVkgzeWNEYjlKckFNOUdyMzZWc2Vld3liRlRveTRKM0x10gHWAUFVX3lxTE5US1JQOHFaajFPR1NON2JZV0xDVElVQ0xnU0gzQjZ6R0hoU0M5VHRkTzdEamR2ZGs1cjN6X09aUVlNVlcxc3JLV01oRXpGNFdVN3Jhcm5JT3NCNzB5cWJINmFldXVmQnB3QzFjdUlSS0lYNE1BR2hfY2dRYjJtNFFlNER1VXBlV212MTJGelpxa3MzNnRjS0IxYXItWC1DWXlzY2llcDJvVzBFRWdzbzlrZjVDa3ZiYVVMNkM5ZlhnMUVzRFNVanJteU5NOXc3SURvRVg4d3c?oc=5",
+   "n": 6,
+   "text": "Launch headline, Oct 2026: \"Layers Skin & Hair Clinic Announces the Grand Launch of its 23rd Branch in Vanasthalipuram, Hyderabad\" (Sangri Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFNidjI1bXlMVXJGalE4N0JJa3d2MENhV01LdDY5T005VFJiWUdXUTI5SDFDd2JrNWV1N3llX3RXeDNkRTRqLUQ2Mnl6NC1jODRTbTBBZlBmVjc3alM4M1BQUTRUV2JtRnUwWHV4WUZHUEZvS3c2Z2t1b3RSdG5nZllXYXp4bnJQbUdUT2U4dndkUGVBWXRhbGFEZ1NBNV9NV2pLZURXUDduMWR6?oc=5",
+   "n": 7,
+   "text": "Launch headline, Sep 2026: \"Dr. Alifiya Rizvi Launches ALF NOVA Aesthetic Skin Clinic in Powai\" (Mid-Day)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbmJEVmtGQmJaejhWeVk1cFd2UDY5elVfSDA4NlBwTXdpVkRKNy1DMVZIdkRVU1JER3d2MERMOFdJZkdsVlFKQ1NmTFdfbDVtbkZlNjFnYXQ3TDFxNGVYcWVpT0s3NnpiSkFycUtlQVgzamN5RF95WGx6N0J5SjRQeXNQVjEweEJfa1h1TkxJM1d0UGpsRGYtSEo2cXUyem5BZG9oMHpoc1Vyb1pvdmY3Q21Cc2k5NEFyUkt2bGdVN3NGX3hWbEE0V1BRRUswUm5sTDRkckh1bHNQTGRSYmdmX18zbFloRmpGSzZCWVZHc1NuVlV3M0hadzFUWl90QdIBgwJBVV95cUxQQjJkQmFVZjV2ZUpBTzFlb1ZPUWFYdXJqTXVtbGVObklldEc1WVBzSm05NzdIeG5TVG11ZWE3OUYyZVRwei1aTGNObWZFLXUxR1NleGpVWlI4SHFYeWpsTUlvWlRXM2F1VWx6NGhoM3hocjdKeTBUOGJTZnZUcnpBdVNSZ2xwcE9HWlpSakVobHJCenp4U29ZTkxmQTJYdHlyS2piOFVWd1c0VkFybXg3ZTdNTk1WV3plTWU5MkhUZk8xZkM5TVRoeVpvTC0zeHRSTE5wd0lEd05ZYlozb1gzNnVrLXVaM2VqbzBXcVNTd1BydXBsRGZ6YnpUcEJXSWZjUnlj?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Mar 2026: \"Days after TN order, doctors seek similar rules nationwide as hair transplant boom raises safety alarm\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWEtdUlVWkpDeFNZZ1c5M0IwY1ZXRUpYQ2FYS2FFNklseUcyMjQwNEZGV05BdWQtUW9RYk5iNnkycFJqcXExU19SV3htcFFkejk1RWJGTm5QQWRsVkh0NjJWdHNNcDRKTm8tN3VtekFJajFGR01RX1EyaWdzVVFpWTlfM2ZsQUdtY19xcmtXTjRNaXJISUZKdEZDdDc0UQ?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Jan 2026: \"No GST on Dermatological or Skin Clinic Treatment: AAR Kerala\" (TaxGuru)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dermatology and hair clinics."
+   "n": 10,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Dermatology and hair clinics."
   }
  ],
- "facts_hash": "1c543df39b65",
+ "facts_hash": "d9d7eadf895c",
  "id": "dermatology",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Two research papers on Indian consumers of Dermatology and hair clinics are in the database; 1 were published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying include health and safety (2 papers); quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); price and affordability (1 papers)."
+   "text": "Research output on Indian consumers of Dermatology and hair clinics changed +32% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dermatology and hair clinics."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (5 papers), income, age and demographics (3 papers), price and affordability (2 papers), and ingredients, natural and chemical-free (2 papers)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Dermatology and hair clinics."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are ALF NOVA (1), KorinMi (1), Lotus Herbal (1), and Eugenix Hair Sciences (1)."
   }
  ]
 }

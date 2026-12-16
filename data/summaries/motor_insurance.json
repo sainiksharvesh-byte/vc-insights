@@ -1,44 +1,104 @@
 {
- "at": "2026-12-05T04:49:23+00:00",
+ "at": "2026-12-16T17:24:08+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Motor and general insurance are in the database; 9 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Vehicle insurance': 40,169 in the last 12 months, -48% vs the 12 months before; the median product changed -27%, so Motor and general insurance did 21 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "29 research papers on Indian consumers of Motor and general insurance are in the database; 17 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (4 papers); quality and performance (3 papers); usefulness and ease (technology) (3 papers); innovation and new features (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (8 papers); quality and performance (7 papers); price and affordability (4 papers); innovation and new features (4 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Blackstone (2), New India Assurance (1), IFCI (1), ProShield (1), Patanjali (1), DS Group (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Motor and general insurance."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Eco Assure (Mar 2026), NRInsure (Feb 2026), Fetal Flourish (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTUp4VTZZS3Jud1E2RnA3OGZtbmdHNzFBTWx0TzJUdGFTRDZKWThkd2x4OV82SnFMWF92bjkxVVRENV8yQkpycnNfZDhxdHJBS25vU1BOLW4zY3hYUXFCZGI5OWlsdENLUWxoaF9kbEJqU09NOWxFR2lPN0JsSEVXZjBBb09LUlljUXZfbnVVb3NicWU0VnhwNC14Y0xDcWRwYXdPLU5tRmNndXBkcjlFcFBPdTBiZXFJQk9NSW5BWjNUMFZuVGtOZ1dnbW1hdlc4cGt3eExXQ285c21reDMyVnkwNUdDak5DaDdoLUNzSDU?oc=5",
+   "n": 6,
+   "text": "IPO headline, Sep 2026: \"NSE IPO impact: New India Assurance, General Insurance, IFCI, other NSE shareholder stocks surge up to 9%\" (Upstox)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbUtMOUlIZjdkUC1QZnZqOE1iQ2hMUmVjWXRYY2Y0bDMtZFVBS28tU1RhaWE1alVuMmM2a3RoUk9fUUtVNE5IRkZyakdKbXI1UW53aGRWbEZQQzF6VXVFc3NmZDQtMmt1SHhZMFN1bzI4TFVpRFlCYWhvOXNBbzQ3NlZzUG5VMkxZZjM2UWxhYmp2N3BuVm9aS1FKWW1jc05sd3p5MkVHWVZTaGM5eUZPRGdCa1lYWHpSUTFudW5FZlBkcEtIRy1QeHpRMEczNGVLR25aalZfaGxiMzFJUjRvZlNtNE5OaGQ0bnQwWGQ2WTPSAfYBQVVfeXFMT1hFRk1KVkNQZXh1SzBYUEV0NVI3TEJpNDEteTFrbUtJNVhXQUQ2b0R5MmZzcGxaY1dBcm15Wlc5M19xUFBlTkxoOVJ1Tm5VQnFBSGctUEs4TUF3R1p2RHlUNHBRS21USmRpRk1DdlZ4Q2R5X2EtOHMyNENBSlZNSGwxMkJmNlJCM3d5NW9SYm96Q2RMeDZZTjVNalhHeWljWGp5b0YxdG80M3FqTTQ5dGM0R1djWmhaQWpLUlFZVlU0RVptVHFQeGdod3JMQWowY3g2d193LTNoSXFxQk1PeG5fU19qQWh5UDZ1cDhDbWdFU2h3WW1R?oc=5",
+   "n": 7,
+   "text": "M&A headline, Jul 2026: \"Patanjali insurance? IRDAI approves Patanjali, DS Group's acquisition of Magma General Insurance\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc052dVZ0NFlEdVZzaWMzODBoWE1DUm5PckZ0ajM5aU9yUlBTQldNa0xzRmozRTEwTDFqT2Y0enY1R2VKOTBrSFdWeFBsSVBRMXNKdTJVUEh5VjQ3U0pvanBDNEt4eGN1MXM1NzZReFdjR3ZkWFpFNm9PRzRmRjh2RHJFd3lzUEFfME9ac3RLV2JBWXFPdDNHSXR1bEhuS3BQYklPSXpwNlJyQzY2bVJ6MzNlQl9MNGEtc3V5bG5hZw?oc=5",
+   "n": 8,
+   "text": "M&A headline, Jul 2026: \"Bain Capital in talks to acquire minority stake in India’s IndusInd General Insurance: report\" (InsuranceAsia News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0sxRVRyS0tTNmxudHJYUVZYbF9icUZyTzVITTBWOEpkalhqMklVd0REWlRrMjlncVRPMm41dVNJM2luRjlLSDNQVjEtZkNsbWV3b2w1eFlPUk9WSTgwSmdCQ01ZcUIwOEtOekVTMGJUVWI3dEIwdG9JT2JhajhCdTJHQWRDN1lzNWpPRHdPekVBbVFpWjB3LVYzaVZBQXBaU1NWY0JXTXl4S201UmUyWQ?oc=5",
+   "n": 9,
+   "text": "IPO headline, Jun 2026: \"SBI to list SBI General Insurance following ₹13,000 crore AMC IPO in 2026\" (Sahi)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ2FKV0dCbVVTZmpuZ2U4YURyMnZhSDlNY2dwOWZuZG90TFFZWVZaZDdGaHVLR1dreTVqSUtwOUF6Y1NtbGE2WFJUT3JHelczQk83S0l6QlI4bVdzZGExUWxMMnB0ay1vZjJpcTRrbGQ0TzRpVEJIb3ZZcTdpYWZQTGQxWkRXcV83YUw5c2YyaVhzdTNaV2JWa0JtOFI0RWl6ZmFxLTA5VWpnSmc?oc=5",
+   "n": 10,
+   "text": "M&A headline, May 2026: \"Liberty Mutual raises stake in India’s Liberty General Insurance to 74%\" (Insurance Asia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQjZleV9jLU14ZDZZdi1uMjN1dFA5NHR4QlpjVWVZYWhfUDhpUnRNUFg0eW1vamVOTjRiT1dXeG11aFNrSkdsN0lvaTZKdDBvRF9tYi1oSDVVV2VadllYVUtBNHRrdHcwWWlZejA5aGJ1aWpBcDRObEMxZzR3LTd2VlBwU1J1V0YzVWkwTkpjR0FiTU1ZdHE3ckZETzJRTkZaeGg0Sm9MVk81T0xaX28wa1pGbS1LWjd4RDZJWVBNcGdscl9rbGUya3F6cTlZQk5uOGQ1ZWtxVUpOcGxJclQ0Z0pteEx6M0lPdGtR?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Nov 2026: \"IRDAI and General Insurance Council along with ICICI Lombard General Insurance concludes Grievance Resolution Camp in Patna\" (India Education Diary)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSFpLT2dlLWNyZk53RE5rZk40bkpQT1NSTGZLYk5oQzVpelQwMXN6SFltcjFpVzA3UUJ5a2JjMnFXWC00dEpXRl9Tc19BcDZyVlpFSUI4OWhhN1JhZ2taQlhhV01JVnBkaDJibW1Hd243c3VNYVF0cUpoMm02bHc2bl9zemxZNHp0Mlc2bmVPdUpOb3U3TXZvQjZoNjhRZjFfT1RsejRJQTBVRjZ4SENpZF9mT3dRXy1BWjNhUllrR0llcDQ1N1BSdmR0dk03ZENhSDQ3b3hSWmh1aEEzSUpiM0RNTTdJUdIB6wFBVV95cUxOSm8wTHZwNVVwR0RxQU1pbXAxN3lHYl90eURvdkZCNWpRZEZIUEZBZHlPR3FCRkdfWGlxS25pZlNxMWtQSUhqMTQtZzZJYjYwa05CR01FenNIYk9ZU2RjNVNlUkFQSWk2dU1GcUxjTGxjbEhvQWZrRW4zRlFwZWMtSUkzRXllWGNxZVZQWFVXRGt5QXFrZm96WU9QYlZ4UHlSMmNmWXpJUVBxMVE3VS1BN25FY3ZDdzdvYXl1RS1XSkJfeGVxRUtqTmc5Wjd6Y0hVTmxzenpYcVREMmJsWEd1ZzBoOEFXVWVGaXRV?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Nov 2026: \"New motor insurance norms: Know mandatory covers and optional protections\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 3 new brands named for Motor and general insurance."
   }
  ],
- "facts_hash": "23e018a79c74",
+ "facts_hash": "41fa2400cff8",
  "id": "motor_insurance",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "The database contains 15 research papers on Indian consumers of Motor and general insurance, with 9 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Research findings most often name brand image, trust and loyalty (4 papers), quality and performance (3 papers), usefulness and ease (technology) (3 papers), and innovation and new features (3 papers) as drivers of buying."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Motor and general insurance."
+   "text": "Research on Indian consumers identifies brand image, trust and loyalty as the most frequent drivers of buying, followed by quality and performance."
+  },
+  {
+   "facts": [
+    5,
+    7,
+    8,
+    10
+   ],
+   "text": "Recent activity includes new brands Eco Assure, NRInsure, and Fetal Flourish alongside M&A deals involving Patanjali, DS Group, Liberty Mutual, and Bain Capital."
+  },
+  {
+   "facts": [
+    6,
+    9
+   ],
+   "text": "Headlines also note an IPO for SBI General Insurance and a surge in New India Assurance, IFCI, and other NSE shareholder stocks."
+  },
+  {
+   "facts": [
+    13
+   ],
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 3 new brands named for Motor and general insurance."
   }
  ]
 }

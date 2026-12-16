@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:37:59+00:00",
+ "at": "2026-12-16T17:25:35+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,27 +8,37 @@
    "text": "Readers of the English Wikipedia article 'Omega−3 fatty acid': 98,238 in the last 12 months, +128% vs the 12 months before; the median product changed -27%, so Omega-3 and fish oil did 155 points better than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "6 research papers on Indian consumers of Omega-3 and fish oil are in the database; 2 were published since 2024. Research output on the topic changed +48% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); social media and influencers (1 papers); convenience and availability (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
    "text": "Companies named most often in business headlines in the last 12 months: MuscleKart (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbUFqMmNVcnl3VDFFb2JfRFZUZmJYcFdfbndRMWJXeDh4TFBDRVd4UzktTVQyZHZlbUd3emxSdnRDZmRIamFKeGw4a0tVQzdCd2dYQ0Q3Z09fVmZ3cUV1YzJ4cTNGZ2RZb2lrQlNEcWlxcXduMmwtN1F6dzJaQWVucw?oc=5",
-   "n": 3,
+   "n": 5,
    "text": "Launch headline, Nov 2026: \"MuscleKart launches Sunline Alaska Gold TG Fish Oil in India\" (Stack3d)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSkczQ2QtQ2hzOWxDckx5ZDRxR25xZVBWS2NsUFhxU283Z0s5eE9tSTEyc1lqN2piU0JiTDFDQUNHS1NsZ1dNRTE4VjBMNlZaRHlJT0p2Nm8tYm5sQS1NSmhBV0JzUXo5LXNkNmdqd3U5c194MktxalpjV3dINFhnVjhrWUlyVmJpZGtPb01ibDJ6ZHZ6NkozdHFSbUM1STZxcVNEYkMxU3pDV0h1VkVRaGh6RkVfdTItWTJWOXJIX0F1UFhlTXY3RGxKbFZ0MnRsc043OHdMNVBLUENlUUhPVU1ubW5UOV9VSkNrbnhMVVJBQdIB9wFBVV95cUxNTmwyaUlMc3dPMUpqUXkydGVtY0laUVcxX2dVUU1xbkVYTmg4ZGNBc0F2S090THRaYnU2NXd5SFVGLVhoQkpjX0FJS0lvWkpMdHBROXEtUlBBTEhzTENORl94U25rN3RVdklOMzRXWGJMVm1rS0g3T1pYOU1aZjJDNm8zeFRQZk1KeUszOHdGVU42MGVRcjlvc2c4d2lTcldwd2dQTDFiMF90a2hSTjRCUjFQZkwzR1Z4SUp5U3FqTlpFM0dIVDdaVUR4dkduY2JtN0hWRS1uRzBkT002OHYyOGlHOGwtY0lUYUR0amhleE5xVHd5Z0ZR?oc=5",
-   "n": 4,
+   "n": 6,
    "text": "Regulation headline, Sep 2025: \"Best fish oil supplements: Top 8 picks to regulate blood pressure and support overall health | Health\" (Hindustan Times)."
   },
   {
    "link": "#entrants",
-   "n": 5,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Omega-3 and fish oil."
   }
  ],
- "facts_hash": "3b54e0edc836",
+ "facts_hash": "111a6a3d513d",
  "id": "omega3",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -36,26 +46,32 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Omega−3 fatty acid' reached 98,238 in the last 12 months, representing a +128% increase versus the previous 12 months."
+   "text": "Interest in Omega-3 and fish oil is rising relative to other products, as Wikipedia readership grew by 128% while the median product declined by 27 points."
   },
   {
    "facts": [
-    2,
+    2
+   ],
+   "text": "Research output on Indian consumers changed +48% in the last 3 years, with two papers published since 2024."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "MuscleKart is the company named most often in business headlines in the last 12 months and launched Sunline Alaska Gold TG Fish Oil in India in Nov 2026."
+   "text": "Buying drivers identified in research include health and safety (2 papers), social media and influencers (1 papers), convenience and availability (1 papers), and sustainability and ethics (1 papers)."
   },
   {
    "facts": [
-    4
-   ],
-   "text": "A Sep 2025 headline from Hindustan Times lists best fish oil supplements that regulate blood pressure and support overall health."
-  },
-  {
-   "facts": [
+    4,
     5
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Omega-3 and fish oil."
+   "text": "MuscleKart is the company named most often in business headlines, having launched Sunline Alaska Gold TG Fish Oil in India in Nov 2026."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Omega-3 and fish oil in the last 12 months."
   }
  ]
 }

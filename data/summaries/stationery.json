@@ -1,55 +1,98 @@
 {
- "at": "2026-12-05T15:36:02+00:00",
+ "at": "2026-12-16T17:37:30+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Stationery': 48,662 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Stationery and school supplies did 5 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Stationery': 48,662 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Stationery and school supplies did 6 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Stationery and school supplies are in the database; 2 were published since 2024."
+   "text": "9 research papers on Indian consumers of Stationery and school supplies are in the database; 6 were published since 2024. Research output on the topic changed +49% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); brand image, trust and loyalty (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (3 papers); price and affordability (3 papers); income, age and demographics (2 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: DOMS Industries (2), XECH Everyday Organisers (1), Hindustan Times (1), Iconic (1), Luxor (1), Crayola (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNTl3VzNuVFpReVFyZ2U5cUNjQS1kMmhHUGlLRnNLa0hPOXRONWpKZkRTT2YySWdMVlg4NDMwQmpJYTd6YnNDRWJHUFlEN2d5WWtIQlRiVUpiSDktenRZZFRCT190aWFaRUw5MVcyMUpFT2hHLUw5c3dSa0JsQ0NZZXB5VHZldHpncTRNS0tfUk5ZY2xpbzNpOVV3bXJRdnFjUkYzSTZfdWcwaEZHNFNMY1p5bjRhdFNMMHJldFVsYnpQTnFjWVN0T29ueDhrZnR6Z0ctWnZ4V0NuRFNfdVNLZUIwbFLSAeoBQVVfeXFMT2syUFUtMlRkS3VpOGc4OGMwVS0yTDFjRzdOdGg0SnU4UnIxZDdwWG15WkZ5bFlQWUtiMFFLOHpDeFBXb0M3MkJ6REdaaXNlV2JHcXE2WVp3QnYtQ3czNVdEaVp5LVpJY1QxUHlGY3hCckxjS2FORkdFd2Rfc2tWM245LUZIRG9NVGVoU2tveHQ3RmkyTGg0c2tVQmZGQlp6RDM0cDZhZXBVdEQxMVdKZ2N2U0dGQWxvY0VBR2cwVnlXWFRCOGpIakJGQ2MtM2xqLXZJT1Y2YjNCV2J3N0h6dE5zU2pzRkZMSG5B?oc=5",
+   "n": 5,
+   "text": "M&A headline, Jun 2026: \"Reynolds Pens India: DOMS Industries acquires 'Iconic' brand's assets, stock zooms 6%\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0ppdE13YUlDZkZYM1lkenBya0JPTWlzanl6RHY4RWthNVUzZV9hVGFwa3JiRENoUWM5cTNyZzA3Nmltc094TFN2cGFPTEFMbGxwSEpSalQwandFZXhsLXN2ZXVlTzRJQXVkaE00WS1mZXlneWl4ckl3STZXU21WVWtTTkpNajlBUXFQUThMX3A2bnhwdlRDUGZ4b0U1amo1T3haSmZrMTZJcXBRRVpiNmV1ajFiNWtzRi1KSlJOR2M3dmFVZmJhQUw4RkNPeHVCN2lvNEZYTVotczJQeVBXMlFUVXBzSUhx?oc=5",
+   "n": 6,
+   "text": "M&A headline, Mar 2026: \"DOMS Industries Completes Additional 6.5% Stake Acquisition in Pioneer Stationery for ₹5.54 Crores\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFhxMXlfTXFHRFVYRzVLNVZ4R0JZWlhub3oyNGh6OFlpVndoTjZoNXNfbUZRbjBhdm1Na0JGM3hBT0dHaHBJWExJNWVPQy1YcEZFQVFJRzZaNm1vZVFDekJmMFFGa3hSZFh1cnJGV2RDdEpzeVljalpQOU5mUHlQYlctNFIxRzR1Tm9HS1JsMXIxZHIwbS1vV1pnSDJGR2wwYXlSUjhDRzdvME56c1B3aU01ek1mU1lLdVltQTB3emw?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"XECH Everyday Organisers Launches Prakriti Stationery and Rice Husk Desk Accessories in India\" (PC-Tablet)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE9lUDREd3ZNeFhuOXpQM1hobjQwRzZodkd2U19pVS1aQ1BRWmpmazBmZFl4WXdCUXpSVHFhMEhPdl92TXFaa0h1R0dVTnk1bDUzcUZyblFIOW56dnh5NEd1RUZVZVVNMXgzRVhRaDVuekNIVURqUnlkbEhwMDh4ZER5XzFleEhZQTdWLXVBT1dzTjE5b0tmZGxMUmw2YlNZXzFOei00a0NiM2MxQnNMNXlzTUUyMGs?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Jan 2026: \"Dr Reddy's gets regulatory nod to sell generic Ozempic in India, targets 12 million pens in first year\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhVFZDZ09HZFpJM3k5QWgxbThja19PVEQ3Q0Qtdy1zaXVjVHFvWV9Dd2ppSWRYUTFZVV91T3ctNWFtVk1tLVlxcjhBYUxMQU90YXlfNnIxRXhyUQ?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Sep 2025: \"GST: India makes ACs, tea, school supplies cheaper to mitigate shock of US tariffs\" (BBC)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Stationery and school supplies."
+   "n": 10,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Stationery and school supplies."
   }
  ],
- "facts_hash": "7a2b49d9ca42",
+ "facts_hash": "e5cd24dfa046",
  "id": "stationery",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Stationery' was 48,662 in the last 12 months, which is -33% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Stationery and school supplies did 5 points worse than a typical product."
+   "text": "Research output on Indian consumers of Stationery and school supplies changed +49% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (1 papers) and brand image, trust and loyalty (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying are sustainability and ethics (3 papers), price and affordability (3 papers), income, age and demographics (2 papers), and brand image, trust and loyalty (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Stationery and school supplies."
+   "text": "Companies named most often in business headlines in the last 12 months include DOMS Industries (2), XECH Everyday Organisers (1), Hindustan Times (1), Iconic (1), Luxor (1), and Crayola (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "M&A headlines from Jun 2026 state 'Reynolds Pens India: DOMS Industries acquires 'Iconic' brand's assets, stock zooms 6%' and Mar 2026 states 'DOMS Industries Completes Additional 6.5% Stake Acquisition in Pioneer Stationery for ₹5.54 Crores'."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "A launch headline from Oct 2026 states 'XECH Everyday Organisers Launches Prakriti Stationery and Rice Husk Desk Accessories in India'."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Stationery and school supplies."
   }
  ]
 }

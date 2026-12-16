@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:32:17+00:00",
+ "at": "2026-12-16T17:22:48+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "21 research papers on Indian consumers of Millets are in the database; 19 were published since 2024."
+   "text": "133 research papers on Indian consumers of Millets are in the database; 83 were published since 2024. Research output on the topic changed +217% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (9 papers); health and safety (9 papers); convenience and availability (7 papers); sustainability and ethics (7 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (46 papers); income, age and demographics (35 papers); price and affordability (32 papers); convenience and availability (23 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: MAHARISHI (1), Wipro Brahmins (1), Millwize (1), WellBe Foods (1), RiteBite Max Protein (1), HETC Foods (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: MAHARISHI (1), Wipro Brahmins (1), Millwize (1), WellBe Foods (1), RiteBite Max Protein (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGxIbmlLaGZVeWE5WXlPY3ozXzJxN01UMHVSVGJxN0lwamJia181WlJ6SkplRFdGbjdfMnBvcjViNTMtRkx6VzBRRnE4QVBUVnVUR1dITXVSLS1tazhrQ2UtbE9kd2tHUVYxSHNxOHdmTmV2bFVEU2czMEw4dVNCRmNtcjNsQUJfWTMwX0ZvZkRyeHV1UmZBcWZiZW1vdXdmbmNyTXdfa1E2Y0I4N2trNXE2SXZHY1d4SUE?oc=5",
@@ -33,27 +33,27 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Millets."
   }
  ],
- "facts_hash": "52824830cc31",
+ "facts_hash": "6973c641585b",
  "id": "millets",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Millet' was 379,561 in the last 12 months, which is -18% vs the 12 months before."
+   "text": "Research output on Millets changed +217% in the last 3 years vs the 3 before, with 83 of 133 research papers published since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name price and affordability (9 papers), health and safety (9 papers), convenience and availability (7 papers), and sustainability and ethics (7 papers) as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (46 papers), income, age and demographics (35 papers), price and affordability (32 papers), and convenience and availability (23 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include MAHARISHI (1), Wipro Brahmins (1), Millwize (1), WellBe Foods (1), RiteBite Max Protein (1), and HETC Foods (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include MAHARISHI, Wipro Brahmins, Millwize, WellBe Foods, and RiteBite Max Protein."
   },
   {
    "facts": [

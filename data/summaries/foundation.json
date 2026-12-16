@@ -1,60 +1,110 @@
 {
- "at": "2026-12-05T04:30:20+00:00",
+ "at": "2026-12-16T17:06:06+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU3VhdXB6cDY5aEFXSF9GbTZUcnZvdFR3SlR6MkVKY3E1OWw1MDUtM0hDcnUwb3NZRUNjMnM1amhFdERwc21ITzdMcDYweHRjaDVzRlRGSG9yRXhBWWJNR3BqYTFKbjdIQ0dJNjJ2QW1YcnFBbkhDTGpLd1V6NTZYMEstSU5QVVEtRHNRNDdrTjFZNXM3cmhxa3VxN3lZQUJIOEFURzFFb0NvS2haaFd4NEhmRkFFMm9LN1NrZU10aUJYWUV2ZmMySWZjRmwtdG0tMDdrSGRORTNTZVQxS3hDMTN3?oc=5",
+   "link": "#trends",
    "n": 1,
+   "text": "Readers of the English Wikipedia article 'Foundation (cosmetics)': 26,544 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Foundation, compact and base did 3 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "38 research papers on Indian consumers of Foundation, compact and base are in the database; 19 were published since 2024. Research output on the topic changed +96% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (10 papers); brand image, trust and loyalty (5 papers); sustainability and ethics (5 papers); health and safety (4 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Razorpay (4), Vulcan (3), JioBLAST (3), Chariot-1 (2), ISB (2), SCALE (2)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Chariot-1 (Nov 2026), SCALE (Sep 2026), MC²+ Ignite (Aug 2026), Vulcan (Aug 2026), Razorpay (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU3VhdXB6cDY5aEFXSF9GbTZUcnZvdFR3SlR6MkVKY3E1OWw1MDUtM0hDcnUwb3NZRUNjMnM1amhFdERwc21ITzdMcDYweHRjaDVzRlRGSG9yRXhBWWJNR3BqYTFKbjdIQ0dJNjJ2QW1YcnFBbkhDTGpLd1V6NTZYMEstSU5QVVEtRHNRNDdrTjFZNXM3cmhxa3VxN3lZQUJIOEFURzFFb0NvS2haaFd4NEhmRkFFMm9LN1NrZU10aUJYWUV2ZmMySWZjRmwtdG0tMDdrSGRORTNTZVQxS3hDMTN3?oc=5",
+   "n": 6,
    "text": "Funding headline, Dec 2026: \"India's Soket AI raises USD 27 million to develop AI foundation models, releases 26-billion-parameter EKA-1\" (Telecompaper)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWDhGMEhYTDZ1Z0lRYUx6amxYeVE4dThyeWp6X19xV3JlUjRxZW0zbmdXcTUxRHIyeE1ZWXEtT2NJMlNqaC1QM3ZMTnBKWU1LdFdtcE5WSWdaNmk1SzhpZGhIZThMSVFiVVdQeFNwQ3hpRUswaktQNzkyVWhIWTBXY2szN3NReks4UllBbzhuYWhrUEFUY3p1d2dXazhNQVNzUV9iTWI0Qmhaczd5TEhuLXNWT2g2QXRqdm54dHRhaFlseTQzclBWamh3Mi16LWRfSF9WRXNCLXozOUJSX2c?oc=5",
-   "n": 2,
-   "text": "Funding headline, Nov 2026: \"Vidyakul Raises ₹10 Crore Debt Funding from Dell Foundation to Expand Hindi-Learning Platform\" (Entrepreneur India)."
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYk9hVlBPN1RPc1VFSEQ5cFBaLVlQbGdXMzg3ZGhPQnJNZEtVVWI5TzRhNkpqbEtHRjIzdkFiQmdBQ1RNLTh1TktUSjJRUEpMbk56eVNGMUhXLUw4LTl5S1Z0SGNMRXNGUTRtTlZQbUZIVmFHV2VVTEd3MFdLTVlRNWxpOEx2NEJYQ0o2WVN0X1U2SThFNllNUFplZzktWXBKTUtSTElzV1pUM3pkZXZLYllIc2dmRnpGN2FhRE1VT1dLUXVDQnkw?oc=5",
+   "n": 7,
+   "text": "Funding headline, Nov 2026: \"Vidyakul Announces ₹10 Crore in Debt Funding from Michael & Susan Dell Foundation\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXZhQ2F1a2hTbksya2hEMklUVWs0c29uYk5fNzBKYkRhNGk3dGJnNjAtTF9DQlVjNy1US0FTOG5rajUwUmQxNURUaGFiMXNyUUZieUJTYzFiMzdhNWNtUkRhSmcySktXX2JOYnZVZkJDMXdIenVHOTVQTjFBWktyQmZMZ2NsWlJ5TnFxZ0JYZ20zR3pkM3kzUVpYSkxDbWtJUE9aYS1LYmYtN3NROWtvZHVOb21OVEVyMURUMnhESGo2dE1mMUxzZm15eDdIZ9IB0wFBVV95cUxQOTgtWDY3eWUwMUM2WlZNVTB1RXNlWmNSOThhMXpGTmtjeG9LU3JzRkNYNWlqem1NdVRudmFGeURWU3FRYm9mQ3RiRlZrM3JQNlVQelI1UVFQS0tUVlFJNlhMbl82cU9wWFJRSm05b3JwTGlpSlVKSTRaY0wtMS0xM24yYy1ScWRCZmRjUDRYTE5sdkJaTEd0Yk1yNXYzOHJNdTE0Y0prNzNEN2lYRTNoeEpjY1poUmxTVkdaejRDSVJHMlNkTERGTmQ4OUhnYzQ1RHVV?oc=5",
+   "n": 8,
+   "text": "Funding headline, Nov 2026: \"Rajiv Gandhi Foundation sustained by foreign funding: BJP chief Nitin Nabin\" (The Hans India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTBfVEZaRmJJSFZmY3U1WVpNRE9fMjB3VUhjTWtPSjJpdlgySVZJQzJaNnBYeWxUcW80VnNJTTdwX0NDQVU5MWFuUEdYMjBWSFNJZVR3SHRSWG9fU01sQllHMTdaNEZFU2xhTndjRi1WQ3NGRFhRSnVZUnVwbzdiNks3N3hhNDdNUzZSNGp1ODZPQ2lMTGVuQWZjTWN3YVVENTlMdkxBQkY4Nm5jRTV5ckdyLTdHajV0M2FiQmJGSU5OVHBPakQwVjl3?oc=5",
-   "n": 3,
+   "n": 9,
    "text": "IPO headline, Oct 2026: \"boAt's Aman Gupta cheers Zetwerk's IPO, says India's manufacturing foundation is finally being built\" (Indian Television Dot Com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcVVXeWhRRm1NY0YwcjhoRHl4Ni1GSnotRkZzYnp3cFRyNlhZSWtUNktMU0NNZUF3U3lCQ3ZWam56QzV2QWUwTmowYXFaOGhiQWtfVDJvYUhXbElUQXZVX1BYdE5QTGdlOVdCQXhFTGVCN29tSmRscmxqYXFSLTFVcURRcXl1MjhTSEpxeVV2akl1T3V5Y09KWlh3VURhSDl6S1RQQkhpNndxcl8xM081eVc1YW9hTjNrMnltZ01jSXN3SEhXZ04xYUhPMTVuMFNFT2xUc3RhZmtZQzR4RUNtTWFPczE1dWl5TlgxRktyQWhTTWpS?oc=5",
-   "n": 4,
+   "n": 10,
    "text": "Funding headline, Jun 2026: \"American India Foundation Raises Record $3.8 Million at Annual New York Gala, Celebrating 25 Years of Impact\" (PR Newswire)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2NTSGdwMkJEREZMeXBJVW1WakRSUndHWmdHNWlzdm9mTHVsUUQybVF2RzVyTUFBdmE1S1BqMDJXclJ3QmtLVl9QTGN4eGU1dlFRa25PbzNlNVI0Y2M0LUxQTy1EdGxWZmNhUmNqaHo3TGFyUmpSWV93b0VfMEU5Mk44a0VCRENfODkxeWhBelVJSE9iZUVGbTVCS1hTVF85Ql9CZVRjalJXek5mR0ptWm0yR1laU1ZVcW5RNi13?oc=5",
-   "n": 5,
-   "text": "Funding headline, Apr 2026: \"American India Foundation raises $2.6 million for development in India\" (The American Bazaar)."
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd0tsanByYXRPaTJnRGlLcHZucGx0VklfczFUVndvcTVyS0RRTXljS05JNGpyOXBKajl0UUlrQU5kNzN1TGdBMDAyemI0OWtnVG9DRS1GTmN1MmVuVWs4SUdNQm95M1RtUVUtRXhwckxmTjlpQWIyY29TT2RXeUNTckdMYjRvTXlvQldzY0FhWk1WLVc3dmY3U0hGcDRPX2xHUVlXaFlmcmx1Skd0MlV5UzNOOXNTbHMxN1VwQUR2NEkzakhxUkJ1QnlB?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"World Gold Council collaborates with Pahle India Foundation to launch ‘Gold Mining in India’ report\" (The Retail Jeweller India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSnhET19DdG9rbFkxOEY3ME0zSkRBa0FLcll5VnE2MWVERURFNTNSVE9WYU9wbTlUMkNHeVEzc0JCLTVWY0V6ZFJnSHJ6cE5SZmliZVlHS1BQT0VGOGhXMVhWd1U1dld5S1l3UVZ6WFh6RDdmVDZOZ2NQYl9MaDR0YnU3OHNUcElzVWRBZ0wxdXNlZjU4TDhGM2xWVXo0aDJuYk9lX29pZ19vOEtnRXJSWHROM1ZMcFJpdlRfTERqTXVrMy1pUUN3cGl2Ni14X3hzY3BwVEhodkZrNFdJSjM3RdIB5gFBVV95cUxONGNiMmY5Zk9MUzlHTDV3Vi10S0Z1R09fN0tnNTdXX2gzc0lkMDZNSEkxNG1LakpyVklORVktMjlnSW1WUFNzR2dKUGJwMlM4cWZGZWw4em80MkgxM0xHZEw5MzF5ejdFSHlPVGhqX3ZSSU1jT2dId2VvWFJWSFROT2xMNjlFUHV0em1ULTVkTW5kVnlneGZQV1hsRzhmY3d4QmY3dHN2ZEdkWTZ5d3dMRXEzdlZEalF0VEFUNG53N0RjejhWWk5pYXZDS1d2SUU3YUdZSDRKQXAtNGFXamxFWXVCc0lNQQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Mehta Foundation launches Ireland-India PhD scholarship for medical research\" (ET Education)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPX3hST2dTQzZqejFNY1VYeFZGaDJPWmJIaFNBWVNoTnlSMzlhdW9FZExBQlpQbjVNaUJYcHl4MWNrejdyVlFhdlRSaUx4Y2VEQWpBYko1LTJ2U1REd19LWnNmaGpTNG83R3JTdEhVb2hkdkh1ZTZ2NFMwWDY4VFo5d1VyUlFfZFV5VVFqN0gybmJEbmNyOTZnOUgyZ1BKY3BlVFIta29rN0g1TEVrUk5xbGYyMzc0clhQUXhFV3N5NERVd1JwVmhXOXpWa0ZmUmxEaVRsSVJEWUpkQVdrNGY2cnpHYXhLS0RDTWpZYUhiOU9YSXk2dDVfNHBYc3JZRGRveDF0NzlYQnVBd9IBigJBVV95cUxPX3hST2dTQzZqejFNY1VYeFZGaDJPWmJIaFNBWVNoTnlSMzlhdW9FZExBQlpQbjVNaUJYcHl4MWNrejdyVlFhdlRSaUx4Y2VEQWpBYko1LTJ2U1REd19LWnNmaGpTNG83R3JTdEhVb2hkdkh1ZTZ2NFMwWDY4VFo5d1VyUlFfZFV5VVFqN0gybmJEbmNyOTZnOUgyZ1BKY3BlVFIta29rN0g1TEVrUk5xbGYyMzc0clhQUXhFV3N5NERVd1JwVmhXOXpWa0ZmUmxEaVRsSVJEWUpkQVdrNGY2cnpHYXhLS0RDTWpZYUhiOU9YSXk2dDVfNHBYc3JZRGRveDF0NzlYQnVBdw?oc=5",
-   "n": 6,
+   "n": 13,
    "text": "Launch headline, Dec 2026: \"AssisTech Foundation, NIEPID Join Hands to Launch India’s First SensATe Centre\" (Deccan Chronicle)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3NZTkVYRzhhSk1rdWU0Q0VkcXd1UHRlWEpBd0xjcWZLSFV3cmxSc01NbW9rRVFDaFdmSV9zWGZ0MmRjRTZqU3E2Qm9XaXZxeXJKVHUxNFVCdEMzXzNhMTc5d0l3emFwczZnTC1yNmtISFdxMnF1NGZxYzNKS3JjMVBVMG5FVVFrWmRncFhGM0Z6aFJRLThaSllENklwNXpWY0RTMzRPY2FaWE9mcWhYOXJQUUJtcmtqTWNXeFVhb9IBvwFBVV95cUxPX3NZTkVYRzhhSk1rdWU0Q0VkcXd1UHRlWEpBd0xjcWZLSFV3cmxSc01NbW9rRVFDaFdmSV9zWGZ0MmRjRTZqU3E2Qm9XaXZxeXJKVHUxNFVCdEMzXzNhMTc5d0l3emFwczZnTC1yNmtISFdxMnF1NGZxYzNKS3JjMVBVMG5FVVFrWmRncFhGM0Z6aFJRLThaSllENklwNXpWY0RTMzRPY2FaWE9mcWhYOXJQUUJtcmtqTWNXeFVhbw?oc=5",
-   "n": 7,
-   "text": "Launch headline, Dec 2026: \"GSFC University launches foundation course\" (The Times of India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajJYMXh0UG5Ca2RSZ0lXWmluSm80QjloQTBueGliNEhGZDVzRkI2UnZxeTZpTllaWVBEY1d1clNZMExJcHotYW5SWTVDWC0yZ0pzVmdhOEVFa3dtU09IdlB2RXdFMHU5eVlPTXdhaFVibm1McUc0M3dXMEJJVGktb194ZUJKSnFJem9KNDFqRldVYnJzZGVMQjBuTXRjd3E2Wll6aUJOVU5JaklFaG1GTkc4cHZCeC1NamVIMThFNnJHdWdud2pxN0IweUFlZw?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"India’s Push For Sovereign AI: The Launch Of Three Indigenous Foundation Models, 2026\" (IMPRI Impact and Policy Research Institute)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWC0wcTlzd1lubHl5U0h2b1JBMjRyYnJyVXEySXc4anExSGtwb1VOVTZFQmgzZTdUSlFLOXkzbFdjRDBISVVvUXpBYWlpRkhXdllBeEVoVUdCUW1HM0FkVVNCQUdJcFJ4cjVDSXRRZW5meFJKNkpEVkVnUWFLcEt0ZUpsdlNvc0w4Zmgyb1FoZGJ2RnBHQVhEUHcyTUpoNURmbng3emNwdWo3QUZYQnByODY5cklOekJVZ2FzSE9PQ3lFbnVQU1ZiY0F3?oc=5",
-   "n": 9,
-   "text": "Launch headline, Nov 2026: \"India launches indigenous Chariot-1 Foundation Models to strengthen sovereign AI capabilities\" (The Indian EYE)."
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNVW1nZ3QzODh5aTZKdGpsdVE4Q3RHTGJiNVN3ZHhVdnA5S3dLSmtYQlBKU0E2U0hBd3JfbWREZUYtNmVmX2ZFUW9YV0dySzFxU3c5WXA4bHUxbDBKWjF6Yy1jcXNFREozMXBWd0lhcXBCQ0c5a2o3MkpCQlFRSl9LcjJxYXprUzd6UzMxbTA5ZzRHUS13V2tHMTZBcUY1azhTTjNCV3U5Q0J0VDJlSlcxZTZmSmNKM3dhWTdueGxqQzBhMXRiZlFMR0JmbXA4TUpQY1RzdDUzb182OUdsZE1mRFVxMFFyb1pJb05NazBnOW8xamRlNXdjbTFZMFpOOGFZYUl0bXBxUFRiNGptYnNmT21DNVZEYk5jZW1yOTU5Z2t2X2JUQlc2WEFIVWU2U1NIWFlkLTdmZFhsV2tmWW4zZnFIUUJnRFV4Tjhpa3ZQSmVyRS1ic3dMRkZXZU5PcTlLX3pucDhtR084WTNnbTJHVUh3bFk0NGtnb3JuQ0xqN3dUN0FzdDloblFkQ2xRZFFwaTVSMGR30gGbA0FVX3lxTE1vTDVmeFQ4QVl1M1JMdUVfOXNtT0VJUWJVMkdhczJLN3h2bTMtNEgtM2xRdHNhUm1MMUp0QU9xTExjOGxLbnpzY0xtanYwZzFCcUVtdlA2S21IeVVZX3c4TWhNWUlvMEJmdm04N25nQXZZN2RjY0NKbjJTeDQzaXpGaU9ESnhGTXpDall5bXlURkk1Ym9UUHMydTFjT0NiTnZEeE1PNEpqYmxWUnYxcm9jYmh3OEN1RUZPTHJtUTJfS0o1TTkzVVRRY3VZY3lrX0xTZVRUc29VSnRkV0RCeUhxa1ZXbWZ6TjRMMHRuWlpLbFQ4MGtsUDhoREpRZUdCaWtyZEx3Y0dpcGFxSEd4VWdRRlFFUHViVGE2RlJnTDBFRmJWLW83cVRIZHlBYy16RmpWaG5LSWlVbDhjZUV1V3pyZV9aNFRNM0RDMDlYTElMOThFcDRLU1BhdjdwYjZPVzhvazBZdTdCT3FKMjNkQVBpWW5rSC1zUDJUbmZpQ21wWEVGY0hlbktER2JmZm9JY1JnMHBFa29haXpjaw?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"In 1993, basketball coach Jim Valvano helped launch a cancer research foundation with ESPN; 33 years late\" (The Times of India)."
   },
   {
    "link": "#entrants",
-   "n": 10,
-   "text": "In the last 12 months the database holds 8 funding, M&A or IPO headlines and 0 new brands named for Foundation, compact and base."
+   "n": 15,
+   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 5 new brands named for Foundation, compact and base."
   }
  ],
- "facts_hash": "808711b733b7",
+ "facts_hash": "62ca4910b1a5",
  "id": "foundation",
  "model": "qwen3.5:9b",
- "sentences": []
+ "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on Indian consumers of Foundation, compact and base changed +96% in the last 3 years vs the 3 before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (10 papers), brand image, trust and loyalty (5 papers), sustainability and ethics (5 papers), and health and safety (4 papers)."
+  },
+  {
+   "facts": [
+    15
+   ],
+   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 5 new brands named for Foundation, compact and base."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Foundation (cosmetics)' were 26,544 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Foundation, compact and base did 3 points better than a typical product."
+  }
+ ]
 }

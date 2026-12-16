@@ -1,113 +1,152 @@
 {
- "at": "2026-12-05T04:14:30+00:00",
- "dropped": 1,
+ "at": "2026-12-16T16:49:23+00:00",
+ "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "30 research papers on Indian consumers of Banking are in the database; 8 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Bank': 194,108 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Banking did 9 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "1439 research papers on Indian consumers of Banking are in the database; 683 were published since 2024. Research output on the topic changed +107% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (15 papers); perceived risk, privacy and security (12 papers); usefulness and ease (technology) (11 papers); brand image, trust and loyalty (8 papers)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNnB0MDdwZ1cxVlVpSTJCejFacGNCTERmVkpRNXpzeWt1LXdyeW9IUWtySnV6Nnc2ZmVZdU1hNXloTXRfNkFYbGFuYmV2RUJpQTlhY0U2NkdUc1ExUmZnaHNuMjFHTTFMYXNTODdiQm9NS3RxMTVzYXJyU0ItZ2FQWDlXdkpyQ1M1Y3dBaVpPSWRvMkJtSGZOUE9XVENheVotUU9tQUlBdVVTbGI5czA3bExUd3J1aHFvR0dGbHUwYmdFSEtLa1dRc1FfSThPVUxoRG1XTVhMVktzYnpRYmdNcFhzelFUQnMxSWhQMWhETkEyV0dzRjhSYUxsQmJqdEtXak80SHN30gGLAkFVX3lxTE9VYUczZ1I3Q05hSXRJUFhaNnZSYzJrUG9TOFhSb2JxSVBVVXpDQXBqUWNHR2pUUEpoWlB2RHUtNVRnRnFsOEtTOEx5WEV0SzQ1WWxtSmVocTJJem5YMjNWbTZCYlIzOUlHdW5lLV9IYnJWVjBuN3d1UFRxU3FkZzhlSVlhTDVGWS0xUndOc1o5MGFOZGlkeTgyWDc1c3BycWpXb09IZ1VCUkt6NENSSWdPazJHUkQzNDVLYmNRMlNIT0s5ZzJXdFhEZXpsYTJGc01DRW9fTVEweER1RExEbmJ3WVE2OWxlMDQtM19yY1l4LWYyUGJqZHFYTkJOcFFHa25yQUViMmN1bGlmZw?oc=5",
    "n": 3,
-   "text": "M&A headline, Nov 2026: \"Kotak Mahindra Bank gets CCI nod to acquire Deutsche Bank India's retail, private banking businesses\" (ETLegalWorld)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (326 papers); convenience and availability (300 papers); perceived risk, privacy and security (288 papers); income, age and demographics (288 papers)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQURKQXZabXFCWFJ4RTZ0bEpIUS1XcDYwd3plb0ZPbjVrOWpuZS00X0o3Y05ndEcwaTh5QkNyTzE0b09GcWFCZGZsSkVBM3ZaZE82UDE1ckVtS0NMUmZBb0JHQ08tM0o0TXc3REJwRzZaY2Z6MHRCdmU4Sk1xRllSWVctcThjNFdGU2pTRXFqRmVnY09CYndPdVhId1pmSlMtdWZMS29EWkROaElVTy1tck5GODBmR1dxOGxJNzdFWlVrR3REUm9oWGxwMmJScmc2TFFobEhUMzVZVHRGcmtxQ0dwV3FOMHBmSElYZVpWTC1DVlXSAfoBQVVfeXFMTU1EUHVPRWhaZ3NyRGgwZVBkSHdFbk9mcnhUd2xzdDdkbVctcjNfOWVTZmhVVko2cFdsbFQzVVBoYlJNQ0hzelUwemNXaV9sZmhoLXMwRnAteFR1OGNZTHEzMlBiRUVyOHFXd2ZqR0x6VHR0YnVST3VDbEhQaVhWaFZUUEhLV3kyY00xVHJ1NFFKMjhIM1BRRzd5TXZPenF4Nm9nakI1TWdOZVFCRjJkVUdBU2RBWkU4VmJqN01CMzFNWTdybEcwc0RDUWNocjd1OElzM1N5TjNtVVQ1dWpVNzJDZU85aHo1N3JBSm16SFhEYVhqRTNvLW5CUQ?oc=5",
+   "link": "#players",
    "n": 4,
-   "text": "M&A headline, Nov 2026: \"Kotak Mahindra Bank gets CCI nod to acquire Deutsche Bank India's retail, private banking businesses\" (The Hindu)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmEtVXRZdWpTdmFKeDRJMWhPWXgxcVNjMk1jQUxfcjF1Zks4bTJ3M1dIOFdzaXZIMGRPZ29xaDh1RE9tM1hTOVROazhTeGJ5WDNZVVpoT0hBdjJOUnYydlhyYTVLY1JZWDUtMGozUWFIVGxOekpVSC1IZlFxS3pOZmJZeU9Iei1ZVWlMRmN5eDQ2Y0lROGJGNzhmZVNfWEZLMGZES3VyQmZjWVdZN2FVNURMYXNfQQ?oc=5",
-   "n": 5,
-   "text": "IPO headline, Oct 2026: \"Barclays Bolsters India Investment Banking in IPO Boom\" (Bloomberg.com)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHFRenl1NUNKdTc5SElBZFphV2lSdEk0c2t6WjNFUVY5NVhGdmZyLXlLbDVacFkwQlpObDRWTy1TYTNBUXpLUVFwUHlmSXQ3bEUzOE80LTRYUkdqQVhfS1lEMWdDWmtrMllXRkNicXVKeHJtNzltaU1NUk5LQUJ1d3Q2QmdadW5SS3VOVXFqTWttZEpHRUJTU0VFam9YREotbmtnVVRIVkxmN09UTGh2S2NTcFhrTG1MUFByUGdnZkZZS3RPdjN0bXRWX3BHYzZwQXBUd2wyT0RfUdIB5wFBVV95cUxOd08xNTkxY0xQVnVnTzZSZmg5SFgzaXd5SkJteFZvVTZ1T1gzVzRLcy1aeWxGWC1zd1RVZGNjb01Nbm9xRDNRb3VOVlFqWlJWcFJmbFd2X0F1SlUxMUlPdUVaX1lwZzQxU1ZrbFRLSWozNWxrRXBhNE14RXNRUjZ3aWFaYnZhMTNFa0FRSWNqTXlsbVVWRlFIR01xcnF5dnYtZGdCbTJJeWFPaE9Jd0FBU2E2NnVJLWFCQnJ6bEo2TS1rRm1pcG9HbVRRaXpETkpXOXBNQ3VDNlBxQjR3bnZwaFRZVXNDUkU?oc=5",
-   "n": 6,
-   "text": "IPO headline, Oct 2026: \"India investment banking fees hit record $1.1 bn in 9M 2026, led by NSE IPO, LIC stake sale\" (Fortune India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXNvdFJKNVl2TFg4SlV2N0ZHVEFaNDRUY0RXRmxMRmR6YTdGWDBrU0xpVi0wSnhOaDhzc1JTSm1KaHk1N2FuYlFyQ0dLVjlEUVNxMmNVUnBwemc3SmNpT3ZZZ2ZXLVJ3c0lmMkNmS1JtU3hOMXdMcUJtRHhvaEtHR1BzN3BWWmxsRDFoTXRhd0xOaXM0NFJGakRHMjc0S2t6V1YzRzd4eWFYenRXUnNvc1ozb0FoQQ?oc=5",
-   "n": 7,
-   "text": "IPO headline, Sep 2026: \"India’s Zerodha Gets Merchant Banking Permit as IPO Market Booms\" (Bloomberg.com)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3FKVXlpMEp4SlVmZjJ6RFBhSUJDMEEwc0NHbXdDc29XMWFDMFJpQ3h6X2dNbGN5VmtPQVUwbXRuejA0V1RnMDlpVWZucDE5ZTZBVF93a3NyTG5ILXMxR2E2NWNlX2hNOVFLbW84c3VpSjJmZjBVQ24taTRjYkh2c3RkVmxsckVjeE1xVU9FTFg4bU5x?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"Societe Generale plans India ECM launch as Asia investment banking push expands\" (Traders Union)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQTlOWGlNWVNwZUg4WkVObzZGZHcxYWdmMjBmSHJNTFNZOUZ6ZWVMU2g1MHVEd0w5RHVyQk9PS3hKS1FMaVVPVFZ0OGFhcmpGTUFkRGptaXVLa3VRVjhITEQxalBqVGpYY21XTEJjUEh3QjFsUkN0RlpNcUhoMkIweGNta3plcjFDNFNJYTctc0ZYVzQ0U3Y5SDc2OEZ1MjRhRExn0gGoAUFVX3lxTFBjZVlYZjRtU3Z5T1BaaDM2T1laMmxwWGdwTEVDaEFjdHdPR2dzWjYwWXEzbkNZYnFkRGlWV0Nid0VodlFadXE0TUN3RWdySDI0WG9CNkdYcm12SmdmMlNycU93dFRxQnJrUk9hQVRQZm1laUwycjBvOVFhcWNIN19WcGRvRVdET0tQQW9USDkzcGNCeTRWRUNDMEh2TGlWOGhfV1h0MzVMdQ?oc=5",
-   "n": 9,
-   "text": "Launch headline, Sep 2026: \"IndusInd Bank Launches Dedicated Banking for GCCs\" (Rediff MoneyWiz)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFBSbC1oelBIYzZFWGNSYTBBMUJRclBia3ROSG9LYllJelJ0TjBuZUtOS25DVzFqV1ZqcjBBWmNFMlFkamxJLUJsNjBTbExVb3UxQjkxVmdYaGRMOUI4X05zM2duUmxRYWRPdkJRLUpHYVVqQ1JSdmZPTTdQSWVfdVRjbUY5Vi1La0lmS0tJazJWSmdNLVM2aGM1X3BfaGhYRzVMX2E1UkVUVzM5MHpDQWM1cnRXaVhN?oc=5",
-   "n": 10,
-   "text": "Launch headline, Sep 2026: \"IndusInd bank launches dedicated banking vertical for India’s growing Global Capability Centres\" (The Covai Mail)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1dScWp5X1Q2R3pqX3JxbFMxWjZsTThwSE5LYjRMWjBHUklrQnFCaF9JeWhEVnNKNl9EcXZ5QmZaLUgtamZoNGtjaDJEUm0wdEtseDc5aEtjWDdzbFhRelhuaGpHOUctcnRzRWloZkdPZWxSUnRja3U5bXpIVzZhdE4yQkV2TmpNSjhjd1lZVzNtVE9DRjdSeFh0YUt4Xzh5SHVJUGhIWUFkOEZiT2dJMExHNEVNSEJVLTNmLVdES3FiM1hob3c?oc=5",
-   "n": 11,
-   "text": "Launch headline, Sep 2026: \"Bank of Baroda Launches bob World 2.0 – Powered by AI Its Next-Generation Mobile Banking Platform\" (India Education Diary)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSEZ4c2dvNEc4dkRHczhOd1RpMzRNMlpBc3pDN0pjTHFoMWRwZFFOVHpSUkpQMU03WWxNSVl0RE1Vaks4RDJwdTZTNVFPd3Vnb0xQUW01UHRNZlBQZlhXMXBjTUdtVTVxdzIzeE1nVHVZNUxPT3Iza2poSzU0ZUFpd2dsd0gtY3lTN2ZTb0ZuRERZbEpEc2k5R19sWEhCV25JOFppcFNUVnZ1Mm5VNTlfZ3A0MklTdw?oc=5",
-   "n": 12,
-   "text": "Regulation headline, Sep 2026: \"RBI Drains 500 Billion Rupees of Banking Cash Through Debt Sales\" (Bloomberg.com)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNY1dsZW03YXUyczZZZTVhcC0taUtZaW9YWDBWSnVnS2NXRDZKc0VMaGh4N0ZGQmVXUVhoWWpFZUh2Wm0yNWZwdjVwaDBjNVRLS1FxdUhlQXBPdFRJV09jWmNLc0M1UThfTlRRWDlEU056NmZFVjVIM1A5Q1BwdHUybkVHRXcxOUlZQWJhRnJXcGJzUk54eGZPTFRyY2tkNjZMM0xIclVya09NekRvOFk3bXVkVUxTVncxVkNIUllNTEtsbGc4Rmc5WFBib1NGMEpZanNablBwaVpBSHRxREpvakVZaWZ3RHc4?oc=5",
-   "n": 13,
-   "text": "Regulation headline, Jan 2026: \"5 Days Banking Demand: Chhattisgarh Gramin Bank Unions Issue Strike Notice for All India Bank Strike on January 27\" (Thekanal)."
+   "text": "Companies named most often in business headlines in the last 12 months: AU Small Finance Bank (15), Airtel Payments Bank (13), Jana Small Finance Bank (10), Utkarsh Small Finance Bank (8), Ujjivan Small Finance Bank (7), India Post (7)."
   },
   {
    "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Turtlemint (Jun 2026), atom (Jun 2026), TransBnk (May 2026), NCMC Cards (May 2026), Freo (May 2026), India Post Payments Bank (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zWkdQQVNxNzRlYjhEbTBtZGNpQ3BvSUVwQ3VvcmJZbUpNSmpqVU0tX3BETFlxWWxOcmVsQjZieW9uSUxRaWlocHFnZzdaT0FsM0ZweERUMUc3dzM2M0JjQTBhbkg2Z0hUbkdWckUxTDFWZmRB?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"Bank Loans Up 20.3%, Deposits Up Just 16.8%: Is India’s Banking System Under Funding Pressure?\" (NiftyTrader)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnFZQ0R3Uk1USWI1LXJOZlFpeVJtakk0amh6aVFVVTVIX091b0RTM1prQW9JN3lyOXVkOGN5ZGxXZURMVDBrYzBhX1hiRGxmTjZPNHU0VGRVbVJ0bDE3WFRJcWVSbGFGaFZnV2tBV1BCLTBNMWZ6NjZMREtuTjhSWXV3ck9YaHVMWHdBeVJNSTNBUFNZZGhDLWVWUEFiejh6ZXNfVjhkQlJwRDBsYnJFcmF6VQ?oc=5",
+   "n": 7,
+   "text": "Funding headline, Dec 2026: \"Ujjivan Small Finance Bank Allots Shares, Raises ₹409.04 Crore\" (Multibagg AI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ3RCSi1GNDMxVVktWU1wbTg4bkpySjZLU1VpaG1HVFlQOTJnMHRTNTkyQUFseFBMRTFJa1VrVlhpN2pKaWZ2UGZPTDBweGdkTnp1S0p5c1NnUVF2TkZnYVdqQkNwT2hGUF9MVlpFSEJfSHZFVnJqMFJYY192d0VlbGUyYzB5OHFmTkxIUzVSMXZld2hlRmVFTUdJNmN1MmNpRDF2eVVnZXdUWXpZX2lhNWRuZUFyd9IBzwFBVV95cUxQbl84ZzRtMFptY09iVVd2cndsaUgxT1NqRkVNZWtJY3V2bG5jZnF6SGhYN19FUGFDQWJvSHYzdk51ZmhxYml1MlRUcS0zcHlxWjBKWnpqa3BHTWlZc3RRM3Z5MWdMNktCQUdmM0hLOHJmX3dhNlJ5RHpqa0JqNUxwTkVvR205WVRIY3hxYmZ5WHZNeGZfZmkyTWZFWEJPTXgtVTBsNGdpMmVmNFlja09oVEZJNGh3RGtSNGQtTDMxVFEtV1hrMFJOSE5ZZWtaNEU?oc=5",
+   "n": 8,
+   "text": "Funding headline, Dec 2026: \"Slice Small Finance Bank raises $100mn for AI\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWtTbUxQNEEtMjlGck5jLUpEbjVybVkxMnhLZ0VsSnFvaXBocTltSlIyckh5UzRkZ0VwT0NDYS1kREtrQjI1MHVvR1hiZ1FkU2cxNWMyNHZ4MDFCRmozOHZTSXZIMFRUdlZCaXM1TnNBZ2hza25BTW0zeDRMMV9rOXFfUlVCOGtRTmxjajBuLVVxWkw2VnhoYi1GdHhJcmFqT3pF?oc=5",
+   "n": 9,
+   "text": "Funding headline, Dec 2026: \"AU Small Finance Bank to raise Rs.6,000-Cr via QIP\" (Venture Intelligence News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcXJJOVhDMlpSZTFOV2FvcmlFMG1SbVRPRFRINnByVV9NZDU3eVNJVFNyQjY0Q3l4dEV5eGUxeUQtMWY2VnpsQ3hIaWliMXlreUQtZzZOYUNyTlRWRVNZU3dxUS1ZOUVRN1otQ0xsV2N1OUFmUE5GS1BGSzVQRGRSeld2VmNvZHk3YnZQLXlCQ2wyMWlBdzU2YXphQmY1c291cXFOSlBZSDRnek54UmxNQVNYYzRNdXVEcUVLSU9JbFJGQ014TnR0VHNsZ1lJaDd4bTI1dHNvTmZfQdIB3wFBVV95cUxNbk1lWlRQQkJSVVpWRE1fMnpndUVjSHUxV2RzTVE5by1qVUVtS2laT3BtYVpVZUxGWnhCYW1IQW9jc0loOWdkcFRsQk5KdXZyQjNVLUN2ZjhTV01NckdyNVh3N2RGU2pUb1pJV0tPLTZnUERlSHo2Z0U2bUZYcnFNMUFtTzlJNE9peEVMd2pHdTRuTFNXakZjYmhaSkZMTkJPazZ4OGhJN3ZVMkdiVWVEYXQ2Q3l3U1hmME5KU3BpVC1QQkJYUWNtZnlTNVpFYndVXzRYYUUya3E5SzhybDVj?oc=5",
+   "n": 10,
+   "text": "Funding headline, Dec 2026: \"AU Small Finance Bank raises $100 mn from AIIB for small solar, EV projects\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTkhpT1hNSjAwTVVlTGhpMXFKdFBfTTRILUxoNGpRUFBzSXoza1VnTDl3MkhGN291UFQ5SldYSE9RNVNiUk1rbVFoeXRTclotVUhyNnFJTFUwcElrV2E0SmlsSjNNQ0ZvUDh5TnlVNXo1dVBmaU01UnA5OXpuZmppNzNpVzRQM0hRWUJtd1hYNlVLcWZqY21LakJ1bTNFOUhDZVZ6UkJzQzlQUnlwbmlwWW13cUJoVVdHbjZodkxfcmoxZm0yVlBmYVV4eHpuQUY0bzRDd1duR25SUjFWanFDdw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"NatWest Group India and FUEL Launch Future Finance Academy to Train First-Generation Students in AI for Banking\" (The CSR Universe)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX3I2cFIwOFBOVDcxVm5HWnI5bW9oa1RlZUxDXzZGVTM0MllwVHpxYXE3Rkd1WnRTVFJUZnJxMVB4Mk5hbFBPM09DQ01VV2JVTWtCeXVPOTUtRFNfZGpqVjRNT0hkSnpWZEVsdnNSUWlqLXZSbzZtU0hDODJhaVhYTUx2cGFWSWNleEdLbklISm1kMklfczd5S2kwYmhmbVlFWEZwMU1JR3ZOQmtabU1fR212TEJHQnN5LUZqMUFTMlM0MV9Q?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"LVPEI launches Dr Chigurupati Centre of Excellence for Cell and Tissue Banking\" (BioSpectrum India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFpQZVZmRVpDQXBzNHBXYmR3VktUQ1d6aEF0V0gwMzlMUlgzMmlsc0VrZFRfUEhiTjFnTHMzUUF6TWV4WFFCV19WcGhybk5IVy1leXJDak9YOF9mVGZZbkw0dmozWm9tUFVXZWhVU3kxUW5lYzYtMlp3OS13Q1NQQmpYYWhkbTVwbUl6Ym1jSjA4N3RVV3RVLXBWekhXd2J5RkRrQmM4aXV0dngyVzN0czBiV0R3NWY1czZUQmtkc1B4bTRqZlVLYkt1VXhPQkU?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"India Post Payments Bank launches zero-balance SHG savings account to boost rural women’s financial inclusion\" (DD News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWc3YkRBZkFmR2FBNFVlSTVnQUxxaGxaeFNmQmpOQ3gwc09xWV9pUDU4TzRxMDF1UzdCV2RXNU85R2NDT3dpWVpIOUgwS0ozekFhUVBNV1o1MVNwczVuWW9pUEg4a1RmVHNlNUxsbk1oMmE2djVPTE9DVndXaFhtaFVyeUlYS040ZUFpZ2xFN2hWc1p2LWdNcDRacUFSYXAxVE9aYkREeFpuRkRTajNub0dIOGUzUGNKdUhnd3JxN3XSAcYBQVVfeXFMUGl1dF9aaTZVUlB1Vm9BZ3dDR1M2TkVfT3N3TkM4QXRaX2EzeXlmZF9ValEwbGcxQXJDRHZOVmdaY0l2WHdlZ0R3ak1qZEM1eU1GSHR2RUpfZGI4dHNILUNHLW5sQXNwNFdfRjU4WWptSDVWcDN4WExxX2U1VHdoanM5T19Xc1Y2TVlKSEl0UkpNdEpCTTBHTFpYZ0JTZnZpRmtWWm9Hc1RfN3lCenJfYnFQVGNuN0tVU3MxaV9EZzJXYUhUdkRn?oc=5",
    "n": 14,
-   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 0 new brands named for Banking."
+   "text": "Launch headline, Dec 2026: \"RBI guv launches financial inclusion drive in Raj\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kcGJVSjU4UnpiQWlibFQxX0RscjdPN0ZqRllNbEdpQjZDaEpwOEU5ZW9mdnZndWJjZkJYS3Z1UEN2MVhKcHhNX1gyOHZiZEVKZzBISk9SZ3FPYUwtX21PcmZGT3N1MkkwTEptd1Z1c2FnYmRSWVRzcXVPVmVaUQ?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Quantum Technology in Banking: RBI Survey Highlights India’s Preparedness Gap\" (Vajiram & Ravi)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1ZPQ0FLMUZZbmoweUlLUEhBQWF6V1NXSjVVUFM4RHFsc2szQTVIdHZGLXFLc0dCVERvV01tX3JydkVyMTYxendHWVdCV25aYk1kMks0NDdrNkluVV9tbzlNUm9lNWg2SkFueWk3aVY5alJLSVg0N1ExUGpUSkRTXzRqelRkV1Nrb0ZrQnpR?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"RBI Panel Proposes 2029 Target to Make Indian Banking Quantum-Safe\" (The 420.in)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 36 funding, M&A or IPO headlines and 9 new brands named for Banking."
   }
  ],
- "facts_hash": "e7266bdc8a55",
+ "facts_hash": "15c65fb72eb4",
  "id": "banking",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Research on Indian banking consumers includes 30 papers in the database with 8 published since 2024."
-  },
-  {
-   "facts": [
+    1,
     2
    ],
-   "text": "Drivers of buying most often named are convenience and availability (15 papers), perceived risk, privacy and security (12 papers), usefulness and ease (technology) (11 papers), and brand image, trust and loyalty (8 papers)."
+   "text": "Research output on Indian consumers of Banking changed +107% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Bank' dropped -37%."
   },
   {
    "facts": [
-    14
+    3
    ],
-   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 0 new brands named for Banking."
+   "text": "Factors research findings name most often as drivers of buying include quality and performance (326 papers), convenience and availability (300 papers), perceived risk, privacy and security (288 papers), and income, age and demographics (288 papers)."
   },
   {
    "facts": [
-    3,
     4
    ],
-   "text": "M&A activity includes Kotak Mahindra Bank getting CCI nod to acquire Deutsche Bank India's retail, private banking businesses in Nov 2026."
+   "text": "Companies named most often in business headlines in the last 12 months are AU Small Finance Bank (15), Airtel Payments Bank (13), Jana Small Finance Bank (10), Utkarsh Small Finance Bank (8), Ujjivan Small Finance Bank (7), and India Post (7)."
   },
   {
    "facts": [
-    12,
-    13
+    5
    ],
-   "text": "Regulation headlines include RBI Drains 500 Billion Rupees of Banking Cash Through Debt Sales in Sep 2026 and 5 Days Banking Demand: Chhattisgarh Gramin Bank Unions Issue Strike Notice for All India Bank Strike on January 27 in Jan 2026."
+   "text": "Brands the news calls new in the last 12 months include Turtlemint (Jun 2026), atom (Jun 2026), TransBnk (May 2026), NCMC Cards (May 2026), Freo (May 2026), and India Post Payments Bank (May 2026)."
+  },
+  {
+   "facts": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "Funding headlines from Dec 2026 mention Ujjivan Small Finance Bank Allots Shares, Raises ₹409.04 Crore, Slice Small Finance Bank raises $100mn for AI, AU Small Finance Bank to raise Rs.6,000-Cr via QIP, and AU Small Finance Bank raises $100 mn from AIIB for small solar, EV projects."
+  },
+  {
+   "facts": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": "Launch headlines from Dec 2026 include NatWest Group India and FUEL Launch Future Finance Academy to Train First-Generation Students in AI for Banking, LVPEI launches Dr Chigurupati Centre of Excellence for Cell and Tissue Banking, India Post Payments Bank launches zero-balance SHG savings account to boost rural women's financial inclusion, and RBI guv launches financial inclusion drive in Raj."
+  },
+  {
+   "facts": [
+    15,
+    16
+   ],
+   "text": "Regulation headlines from Dec 2026 cover Quantum Technology in Banking: RBI Survey Highlights India's Preparedness Gap and RBI Panel Proposes 2029 Target to Make Indian Banking Quantum-Safe."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 36 funding, M&A or IPO headlines and 9 new brands named for Banking."
   }
  ]
 }

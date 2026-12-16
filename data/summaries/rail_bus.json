@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:35:24+00:00",
+ "at": "2026-12-16T17:31:51+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,52 +10,85 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Bus and rail travel are in the database; 1 were published since 2024."
+   "text": "4 research papers on Indian consumers of Bus and rail travel are in the database; 3 were published since 2024. Research output on the topic changed +71% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (2 papers); perceived risk, privacy and security (2 papers); family, friends and social influence (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Uber (3), FlixBus (2), Green Drive Mobility (2), NexoBus (1), SWITCH Mobility (1), Purple Bus (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bus and rail travel."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: NexoBus (Oct 2026), Okara Express (Oct 2026), NOVA (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXZ1UwRVRUQk5wdW1VVkx6ZEJMc0xPdVpkemhEZXN1blFNVWJXWEc2eFJJMWlkOXFmaGJlcWRsLUZHUllubDZFSWs1S1dXUVNIWUYtem9uYTNBWGVpS2RFdFYzNzF4YnYwUzBoX1VHeXcyYmloOTk4?oc=5",
+   "n": 6,
+   "text": "Launch headline, Oct 2026: \"NexoBus Enters Intercity Bus Market With Technology-Led Platform, Aims for 100+ Buses in 12 Months\" (Coach Builders India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hSXk0dlJ0cHpaaVB2aXEycVUwUDA2Nm43NjBEX3ZmaWQ4Qjd1SnhsdmVYRUlzYlpMa0VrQVE2SE5UMmZGNEMwY2dUbzY1OTRoeTM5QzRrV3NtNDFCWmNIQ0YyOS12V0cxN2hrV3RJZGl1dXRDQnBUU2Rn?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"SWITCH Mobility and Purple Bus launch electric bus service on Nagpur–Chandrapur route\" (Manufacturing Today India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGFvSF85QnpxcHpQMVIwX3NtOE9mNnlQTmpGbnpKak5qbXlSX1pBSjh2bDREZGQyc3l2anNBZDdVeEpjMDJHOEFMTXpvamtqdVVjT0szOUlzMGxOSGdGLUF6MWVVOGJCV0RGZkNwZEtOSGJON2F1d1JnaWhldTNjNVlsZ1gzVUlRaFRhdU9EVWJENkRNMkdTYUtNNmRBMTVzYW1NS0VObmdHcHZabXBxc05NUHZNVUN5aVZpN2otblBWdW55UlY1b1V3aXgyVVhURzYtV0F3U2ZONHZ1QWlF?oc=5",
+   "n": 8,
+   "text": "Launch headline, Oct 2026: \"redBus Launches ‘Bus Travel Ka Tareeka Badal Raha Hai’ to Spotlight How Technology Is Transforming Bus Travel\" (Passionate In Marketing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoWHBmR2Z2V0kyRUJnQUpsMERIellRUEpnTHdKSG5DV09nLVZIdnR6VVkzN2c1U29lUUxRejNpRnZzNUVZMU96ZTNMakRSMW03ODhjaTJoSFZkYkR1UHRrd1o3RWpEeFJST09pYVZZSlhtVGl2TEo2Nw?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"Okara Express Enters Bihar’s Intercity Bus Market With 110 Buses, Partners With Synaty Automotive\" (Coach Builders India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 10,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Bus and rail travel."
   }
  ],
- "facts_hash": "f3786b15ab1b",
+ "facts_hash": "7b37e16a0ac4",
  "id": "rail_bus",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Intercity bus service' was 17,663 in the last 12 months, representing a -37% decline versus the previous 12 months."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Bus and rail travel performed 10 points worse than a typical product while the median product changed -27%."
+   "text": "Research output on Indian consumers of Bus and rail travel changed +71% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Intercity bus service' dropped -37%."
   },
   {
    "facts": [
     4
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bus and rail travel in the last 12 months."
+   "text": "Companies named most often in business headlines are Uber (3), FlixBus (2), Green Drive Mobility (2), NexoBus (1), SWITCH Mobility (1), and Purple Bus (1)."
   },
   {
    "facts": [
-    2
+    5,
+    6,
+    9
    ],
-   "text": "Only 1 research paper on Indian consumers of Bus and rail travel is in the database, with 1 published since 2024."
+   "text": "New brands include NexoBus (Oct 2026), Okara Express (Oct 2026), and NOVA (Jan 2026), with launches such as NexoBus entering the market with a technology-led platform and Okara Express entering Bihar's intercity bus market with 110 buses."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (2 papers), perceived risk, privacy and security (2 papers), family, friends and social influence (1 papers), and income, age and demographics (1 papers)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Bus and rail travel."
   }
  ]
 }

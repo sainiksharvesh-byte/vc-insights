@@ -1,44 +1,93 @@
 {
- "at": "2026-12-05T15:17:36+00:00",
+ "at": "2026-12-16T16:56:44+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "3 research papers on Indian consumers of Credit scores and credit health are in the database; 3 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Credit score': 75,132 in the last 12 months, -58% vs the 12 months before; the median product changed -27%, so Credit scores and credit health did 31 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "5 research papers on Indian consumers of Credit scores and credit health are in the database; 5 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (1 papers); income, age and demographics (1 papers); habit and familiarity (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (1 papers); habit and familiarity (1 papers); perceived risk, privacy and security (1 papers); appearance, self-image and status (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: PhonePe (2), Paisabazaar (2), YONO app (2), KGIL (1), BestScore (1), Praxis Global Alliance (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Credit scores and credit health."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: PhonePe (Dec 2026), KGIL (Dec 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVCazh3OGdlaWplSmptTF9nYUdrRTRBUmVHT2dWVTZwWVpkeURfdy04bFR6TmNSbnJ0ZWsyMlE0VEpuWkl6dFVXR29MNWFnY3BHcWYxRVJaOEhNTWRJUkVxM2NvSUV1OTZsaV9ZbzVUdEpkSFRXa08yQWo3SEZRay1McWJPR0JfOE5JMEw1dmtGRXhETjl1QXowdlR2UQ?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"PhonePe launches a Rs 99-a-month credit score subscription\" (Business Upturn)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONzcxcWlCWmxiYzFKRlcyMXZySk9zYXVORzd6QWJlUVAyU0VZUEZ4UldYSlZobVItQW1yYlN3ZTRVUlhOSWMtME1nQW9MNXZLdndpZjU3a0xFM2JHNmVrcDl0NkR0aEptQmxWZ1ZoYlhsbVVpcUwyZFBGV2VJcEhMdGhHZHBMdDZld2Z5cDZKQk5OU3hGajVQVkpzeVlmQ2lBSllzV05LcDNWTDRUNElMclFqY0hkdTlnT1M0UkZKMzNBUVQtc2NQOU9Hb1ZOVk91SE1pM045cmtTOWRSeENUVGNvVVFoT3o5U0lsMnRnNV9UdUg4OTU5aVg4NnhoaGNCcHRTNE1mS0ZRQkJqb2tyZ3puNFAtc1NESFhCSllhb3R5NXpkY0VhNkNpakZQU1Q4Y0pOanlYT21LdUpRTjJEcGsyWUY2d9IBywJBVV95cUxNOGd1aEJuRFhuY2Nqc1ptZ3lpdEZ4TkNhSXE3LWllYlNQV0xVMjhLQkNTbW93MUFZQXM2T1RiV0kzTC1XYUlCLTEwVEYwVXZka3J5eVVuQXozc3hjMEx0Zmlmbk1zY1p0Xzc4TEJZWXhENUIzUVlXbjlUUHc5WkczUGxKQVhrZm5WbGNBa1NQcGhDNGJSc1FUOENVSUVIUW5uaWc5aUpFdGYzaEtjSlVOVVNtZ1h1MUtpeHJZTS1mZ1dLSmJlRVRTTng0S3RoUHR5MTlzTkZyaF83UUdOc0NVcURHRzlvVEtUa2RuVy14ZU5tczFaQUhaS2FSbGFFR0VHRTlGQlZPMWNsX3QwaEN6QzVNWW1MS2xRUnlueWEteEtUVEpSNUZPSUpSWVFpcEZvMkNNU2FNN1h6MUZvMmJGNzQyTmxSdnpFQW5j?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"PhonePe launches Credit Score Pro subscription with personalised plans, daily tracking and AI-powered gui\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQUVLSjVWWFM5RzQ3ZWtfR21DdEp4SEF1WHhtQTRiR3JHZnJHbEd0bjFBWnp6alJoMUFhN1JFb2lwN05md0dLNldWLXJHX3JXTWp0b3pQR1o3dzI1YnBBZzRfM083NDVqeThrY1l0dHZLM0V3S0lSdXYwLWdtQTFNMjRNT1ZaS2Nmc1pUckVQWjJOZDRhMDVPdnpsTldROFhWbmw1UnFVbTA2MldEWFVwamE2Q1FSenBBdHJPbXJsSUwyRWpsak9Rc293c3lha2c5MEpzbEF4N0xYTWE4RTY0U2I2UEQ4WHdVd1E?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Pune's KGIL Launches BestScore – A Credit Score Monitoring Platform To Help Users Manage Their Credit Health\" (Startup Pedia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0RBb0FzZXhHX29ZbVNIaVY3WU9uYXBHVnFIRGdackVySlVEN2ZhZ2ZjZTNOSkp3UkctUE9xOFhtM0dVX1ZZaS1SOXowbjRoMnJxYkhXQUhqbHlNTEZKcUR1R2NwSml6ZjVhNnhsMUZHVXRSOFVOTXFZSlMxQ19SdA?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"3.9 Crore Credit-Ready Entrepreneurs Remain Invisible to Enterprise Lenders, Reveals TransUnion CIBIL-NSIC Study\" (Indianweb2.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDV0RnR2Y09yNFVMb21MNFIzYVlWRWI5UjR0eW1McDFmZ0ZBMUQyOEowNU9NRUZDVkF3SC1nUFFRX25vdVoydTBSb1o3WUZwOXFjV05XTkhjWlRaVVcyM3ZZRjBnRFBnLWtRdW1YZThLSC1RcWdYU1liZ3R3Y0tvRTBSdThWTnVtUlVjRUVwbm5mSGczd3pGeXJ1Y2J4MDlEZEVmWHpjM3l4QTFOTUU4dThZMTA0Sy16cmE4V3FtajZtNnpqalhiR05PanlLRGNQ0gHWAUFVX3lxTE1kbVc0WkpfUmFaLUZwT2YwQlZicEFvWjg2eFNLTGt2UHJjZjdxLTdFbGZBLWVBaVdzZ3p3VGdCZDNMUnZQWTQ3OGpPREs5QllfTHhMazR4OXo0WmFVbl9wdmUyb3JIanZXVjRCUG5sRzY0RDV1Nm5YUlUwNnZaS1Q3WUh5MF9QVHNhOFc4M3R5eWZzczlXQThiWDdxbDkyV255LUtsTGY5STBTWC1JT0JUQ09vT19HLUFQXzgzdGRQY0gwLWxJSHlqTERSU1ZBUjJ2bnkzeFE?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Jan 2024: \"RBI flags use of credit bureau data for analytics\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Credit scores and credit health."
   }
  ],
- "facts_hash": "989e1cd0aa44",
+ "facts_hash": "b1593ee8eb79",
  "id": "credit_score",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    5,
+    6,
+    7,
+    8
    ],
-   "text": "Three research papers on Indian consumers of Credit scores and credit health are in the database; 3 were published since 2024."
+   "text": "In the last 12 months, PhonePe launched a Rs 99-a-month credit score subscription with personalised plans and AI-powered gui, while KGIL launched BestScore as a credit health monitoring platform."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "Factors research findings name most often as drivers of buying include perceived risk, privacy and security (1 papers); income, age and demographics (1 papers); habit and familiarity (1 papers)."
+   "text": "Business headlines in the last 12 months also named Paisabazaar, YONO app, KGIL, BestScore, and Praxis Global Alliance as active companies in this space."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Credit scores and credit health."
+   "text": "Research findings name income, age, demographics, habit, familiarity, perceived risk, privacy, security, appearance, self-image, and status as drivers of buying for Indian consumers."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 2 new brands named for Credit scores and credit health in the last 12 months."
   }
  ]
 }

@@ -1,44 +1,135 @@
 {
- "at": "2026-12-05T04:28:36+00:00",
+ "at": "2026-12-16T17:04:46+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Financial inclusion and small finance banks are in the database; 8 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Financial inclusion': 13,082 in the last 12 months, -56% vs the 12 months before; the median product changed -27%, so Financial inclusion and small finance banks did 29 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "415 research papers on Indian consumers of Financial inclusion and small finance banks are in the database; 280 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (7 papers); income, age and demographics (5 papers); perceived risk, privacy and security (4 papers); brand image, trust and loyalty (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (149 papers); convenience and availability (83 papers); perceived risk, privacy and security (77 papers); quality and performance (56 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Paytm (2), RuPay (2), ICICI Prudential AMC (2), CheQ (2), Ather Energy (1), Bharti Airtel (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Financial inclusion and small finance banks."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: NCMC Cards (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnFZQ0R3Uk1USWI1LXJOZlFpeVJtakk0amh6aVFVVTVIX091b0RTM1prQW9JN3lyOXVkOGN5ZGxXZURMVDBrYzBhX1hiRGxmTjZPNHU0VGRVbVJ0bDE3WFRJcWVSbGFGaFZnV2tBV1BCLTBNMWZ6NjZMREtuTjhSWXV3ck9YaHVMWHdBeVJNSTNBUFNZZGhDLWVWUEFiejh6ZXNfVjhkQlJwRDBsYnJFcmF6VQ?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"Ujjivan Small Finance Bank Allots Shares, Raises ₹409.04 Crore\" (Multibagg AI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ3RCSi1GNDMxVVktWU1wbTg4bkpySjZLU1VpaG1HVFlQOTJnMHRTNTkyQUFseFBMRTFJa1VrVlhpN2pKaWZ2UGZPTDBweGdkTnp1S0p5c1NnUVF2TkZnYVdqQkNwT2hGUF9MVlpFSEJfSHZFVnJqMFJYY192d0VlbGUyYzB5OHFmTkxIUzVSMXZld2hlRmVFTUdJNmN1MmNpRDF2eVVnZXdUWXpZX2lhNWRuZUFyd9IBzwFBVV95cUxQbl84ZzRtMFptY09iVVd2cndsaUgxT1NqRkVNZWtJY3V2bG5jZnF6SGhYN19FUGFDQWJvSHYzdk51ZmhxYml1MlRUcS0zcHlxWjBKWnpqa3BHTWlZc3RRM3Z5MWdMNktCQUdmM0hLOHJmX3dhNlJ5RHpqa0JqNUxwTkVvR205WVRIY3hxYmZ5WHZNeGZfZmkyTWZFWEJPTXgtVTBsNGdpMmVmNFlja09oVEZJNGh3RGtSNGQtTDMxVFEtV1hrMFJOSE5ZZWtaNEU?oc=5",
+   "n": 7,
+   "text": "Funding headline, Dec 2026: \"Slice Small Finance Bank raises $100mn for AI\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWtTbUxQNEEtMjlGck5jLUpEbjVybVkxMnhLZ0VsSnFvaXBocTltSlIyckh5UzRkZ0VwT0NDYS1kREtrQjI1MHVvR1hiZ1FkU2cxNWMyNHZ4MDFCRmozOHZTSXZIMFRUdlZCaXM1TnNBZ2hza25BTW0zeDRMMV9rOXFfUlVCOGtRTmxjajBuLVVxWkw2VnhoYi1GdHhJcmFqT3pF?oc=5",
+   "n": 8,
+   "text": "Funding headline, Dec 2026: \"AU Small Finance Bank to raise Rs.6,000-Cr via QIP\" (Venture Intelligence News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcXJJOVhDMlpSZTFOV2FvcmlFMG1SbVRPRFRINnByVV9NZDU3eVNJVFNyQjY0Q3l4dEV5eGUxeUQtMWY2VnpsQ3hIaWliMXlreUQtZzZOYUNyTlRWRVNZU3dxUS1ZOUVRN1otQ0xsV2N1OUFmUE5GS1BGSzVQRGRSeld2VmNvZHk3YnZQLXlCQ2wyMWlBdzU2YXphQmY1c291cXFOSlBZSDRnek54UmxNQVNYYzRNdXVEcUVLSU9JbFJGQ014TnR0VHNsZ1lJaDd4bTI1dHNvTmZfQdIB3wFBVV95cUxNbk1lWlRQQkJSVVpWRE1fMnpndUVjSHUxV2RzTVE5by1qVUVtS2laT3BtYVpVZUxGWnhCYW1IQW9jc0loOWdkcFRsQk5KdXZyQjNVLUN2ZjhTV01NckdyNVh3N2RGU2pUb1pJV0tPLTZnUERlSHo2Z0U2bUZYcnFNMUFtTzlJNE9peEVMd2pHdTRuTFNXakZjYmhaSkZMTkJPazZ4OGhJN3ZVMkdiVWVEYXQ2Q3l3U1hmME5KU3BpVC1QQkJYUWNtZnlTNVpFYndVXzRYYUUya3E5SzhybDVj?oc=5",
+   "n": 9,
+   "text": "Funding headline, Dec 2026: \"AU Small Finance Bank raises $100 mn from AIIB for small solar, EV projects\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTEduT2gwUnZ6Q0ZzelFIMTZyaTUwX09KOUhGejhhcDlOSkV3Xzc3VG9HZUhUbUNSM2lzdENDTncwc3VYSlV0bV9rZGo5VTBtVjRZdUxRWDRRckxuVGZwV3NSWnZTM1hKbWVzSlpDb0pZdnBTSzFTUEFEckNQSXdkRy1EOG5HR2t2bk1SWWloRndTZDRVQlpna1hnM2ZKN0NLbEdOOWZac2N5MUZhdk15dURzZktidzY1OTBXUDg2RV9Bang3UzdNbXZJSVdpSWhJZ1VObjZUY0llQlFSTmlkb1RwQ3p3MVBLbnFpRGhqXzkzSlXSAfgBQVVfeXFMTWhQQUdEZHJtTWZpcWMzWHhLNmpFa0RfajNRNnZ6UG92QURlV3g5R1BhUWNwcUh1VF9HT1JEUFlhSzFDQU52Q1BLN2pSanBSajFGbW9QczFJUjV2aFR2ZExSTVJ5dy03ZGlpVE42NVpjU2NFVVRVR1BDZk9nNHhyTTlGMm4ta2xkYk5KRnlaWGZwMURzR2V4Ym85N0ZJVTRmdm9UNDUwOHdQcENmRGxXYTJ6cFFNX1h1SGcta0VraklQV29wLUxuOVhiY2xXaFprMnUyVFNKR2dtd3AtaGxZSzVHS3dsdFo4WC01SWtvTEZWMGUtdENZNHE?oc=5",
+   "n": 10,
+   "text": "IPO headline, Nov 2026: \"Airtel Payments Bank IPO In 3-4 Years? Sunil Mittal Reveals Rs 10,000 Crore Growth Ambition\" (Times Now)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFpQZVZmRVpDQXBzNHBXYmR3VktUQ1d6aEF0V0gwMzlMUlgzMmlsc0VrZFRfUEhiTjFnTHMzUUF6TWV4WFFCV19WcGhybk5IVy1leXJDak9YOF9mVGZZbkw0dmozWm9tUFVXZWhVU3kxUW5lYzYtMlp3OS13Q1NQQmpYYWhkbTVwbUl6Ym1jSjA4N3RVV3RVLXBWekhXd2J5RkRrQmM4aXV0dngyVzN0czBiV0R3NWY1czZUQmtkc1B4bTRqZlVLYkt1VXhPQkU?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"India Post Payments Bank launches zero-balance SHG savings account to boost rural women’s financial inclusion\" (DD News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWc3YkRBZkFmR2FBNFVlSTVnQUxxaGxaeFNmQmpOQ3gwc09xWV9pUDU4TzRxMDF1UzdCV2RXNU85R2NDT3dpWVpIOUgwS0ozekFhUVBNV1o1MVNwczVuWW9pUEg4a1RmVHNlNUxsbk1oMmE2djVPTE9DVndXaFhtaFVyeUlYS040ZUFpZ2xFN2hWc1p2LWdNcDRacUFSYXAxVE9aYkREeFpuRkRTajNub0dIOGUzUGNKdUhnd3JxN3XSAcYBQVVfeXFMUGl1dF9aaTZVUlB1Vm9BZ3dDR1M2TkVfT3N3TkM4QXRaX2EzeXlmZF9ValEwbGcxQXJDRHZOVmdaY0l2WHdlZ0R3ak1qZEM1eU1GSHR2RUpfZGI4dHNILUNHLW5sQXNwNFdfRjU4WWptSDVWcDN4WExxX2U1VHdoanM5T19Xc1Y2TVlKSEl0UkpNdEpCTTBHTFpYZ0JTZnZpRmtWWm9Hc1RfN3lCenJfYnFQVGNuN0tVU3MxaV9EZzJXYUhUdkRn?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"RBI guv launches financial inclusion drive in Raj\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZWFYRXk4OVRxZkNvOVBYVFJYQjR6ZDlOVXV1WWtWemhFbzRCZUpjN2NrSlM3T3AzSTQzYTFUT0VvUHNvV3NUM2wxWU5vOHNGcGVsSDRfa1RVS1RpNDNyalZFeXZNUXRrMF9Cd3k3QTNqNHJNNmFaSWJuWXlJODFYVGxwZ3hLemljSzRLUDNLclBpSDE2aTVaeGIzVlh2TVk3bWM2c2JLQXJfWUdwc1plTzBzb0lqcDdRQjdKaA?oc=5",
+   "n": 13,
+   "text": "Launch headline, Nov 2026: \"Emerald Finance enters DSA agreement with Utkarsh Small Finance Bank\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnRsU2FSN0o1MFJOSW9Pal8wY183SHh6VG1LalhoVHExdm9kMkFDWUdYQlU1a0lTUGxxODdGOUktbWV5RUtuSVZNcENMSDZDQ29YTEgtSXR3T20xdHVESnBPTXdyUnBsSEtXWC1xeWtSalVBRmhSTk1SamR6bDhablZ6TUpXQVdmNHZiZ051b3JuRTdrY0tZMmNjSXJRM0p3eENGRVlaRmY?oc=5",
+   "n": 14,
+   "text": "Launch headline, Nov 2026: \"Ujjivan Small Finance Bank introduces WhatsApp Banking\" (https://www.metroindia.net/)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdFA1TzdrNGg1MXdRZnpoLTh1UXhMRDlrdHZucG1QdWpBZGg4SHJaaVNSWW9paTFqbWVzamFIaGVPUk1xeXQ2S1RtbVRJRHJMT2ZNcDhqQzFtV0cyWXVodkhvXzZUR1hyTmt0WDZMME8weW4tZ0ladnFqSklXYTBqYzBSV0taYkItazEwR3FNSWxzTkIybEs3S3QzdG92NkZTeHE5cXpzWXEyRnROLTNIdUxwa1MtRDk5SnpmLUVMdw?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Financial inclusion is rising, but investor awareness remains low: SEBI survey\" (The Federal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd09FbEJteTFLNEVIckVPUFRHWHh5bjMyRk5YUy1vNGM2NUdKWGhDT2VTQTVxekhjMTNQT2dtNDNaT2VBWUxjZGJTejFqa2loczJET1oxNnNfRjZ3OWJON21jell6dWZRWTdMMk1zcWlJanhETmxzc290XzB5WHFrODVacHFWMkZ1QWthWVVySWZDdXNiQzJ2aGwtMTQ4VS1qQ3I3d2UtdXdoZG5XWmlRU2tnQlh3X1BoaS1oZml2Q0I2c1VNTkNHZzZLTExwUjduVHdac9IB2gFBVV95cUxQeGNqMUxuZTVqOGNvT0tVNk44VF9qc3JKRWduM1V3em1fMUdYNlhVdUg1VVY4MjItVVhxak1rMHpmS3lYSDdfRkF5R3lGUXdoQ0ZFVDVTOW1ET2E4THU2RTlsZm5qRXBHcU5ITkpBa2s2NFFuYnpad01JZHVyT1dPclEyVVBJWnY2dnJFQ0xfTVJNMElybWhmZThLTDFQZGdTNDFfOWotV2tHRHZkekRJUXdRZjBkckhySldoeHRDU0NlNzBoTzBxYzlNM1pDZExDYWo5eTVZU01tQQ?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Nov 2026: \"Equitas Small Finance Bank to submit two CEO names to RBI by December-end\" (CNBC TV18)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 18 funding, M&A or IPO headlines and 1 new brands named for Financial inclusion and small finance banks."
   }
  ],
- "facts_hash": "5c0507b1a0dc",
+ "facts_hash": "d99832ee65b1",
  "id": "financial_inclusion",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14
    ],
-   "text": "The database contains 15 research papers on Indian consumers of Financial inclusion and small finance banks, with 8 published since 2024."
+   "text": "Recent activity includes Ujjivan Small Finance Bank allotting shares to raise ₹409.04 Crore, Slice Small Finance Bank raising $100mn for AI, AU Small Finance Bank raising Rs.6,000-Cr via QIP and $100 mn from AIIB for small solar, EV projects, India Post Payments Bank launching a zero-balance SHG savings account, RBI guv launching a financial inclusion drive in Raj, Emerald Finance entering a DSA agreement with Utkarsh Small Finance Bank, and Ujjivan Small Finance Bank introducing WhatsApp Banking."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "Research findings name convenience and availability (7 papers), income, age and demographics (5 papers), perceived risk, privacy and security (4 papers), and brand image, trust and loyalty (2 papers) as the most often cited drivers of buying."
+   "text": "Paytm, RuPay, ICICI Prudential AMC, CheQ, Ather Energy, and Bharti Airtel are the companies named most often in business headlines."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Financial inclusion and small finance banks."
+   "text": "Research findings name income, age and demographics as the most frequent drivers of buying, followed by convenience and availability, perceived risk, privacy and security, and quality and performance."
+  },
+  {
+   "facts": [
+    1,
+    5,
+    17
+   ],
+   "text": "While 18 funding, M&A or IPO headlines and one new brand named NCMC Cards appear in the last 12 months, Wikipedia readership for Financial inclusion dropped -56% and performed 29 points worse than a typical product."
+  },
+  {
+   "facts": [
+    15
+   ],
+   "text": "A SEBI survey notes that financial inclusion is rising, but investor awareness remains low."
   }
  ]
 }

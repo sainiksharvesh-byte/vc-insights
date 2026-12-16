@@ -1,44 +1,114 @@
 {
- "at": "2026-12-05T04:56:13+00:00",
+ "at": "2026-12-16T17:28:47+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
+   "text": "Readers of the English Wikipedia article 'Pet food': 18,328 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Pet food (dog and cat) did 1 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
    "text": "7 research papers on Indian consumers of Pet food (dog and cat) are in the database; 4 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
+   "n": 3,
    "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); quality and performance (2 papers); advertising and promotion (2 papers); income, age and demographics (2 papers)."
   },
   {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Drools (5), Lickicious (3), Wipro (3), Godrej (3), Zoomies (3), Snuggles (2)."
+  },
+  {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet food (dog and cat)."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: TailBlaze Longevity (Oct 2026), Lickicious (Sep 2026), Drools (Apr 2026), Zoomies (Mar 2026), Right4Paws (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmxBWG9ZWm9Tc2JNZW81ZDV6RS0wM1FnbmVfQl9ReXpzWUM5SGVWQVJ0XzNtNV9MU29TeUthNWNHbXQxM25ZaUlWMUlFSEFEWnJ1Q1kxN3dlZWEwOTNheFBhN2gyZi14SjVVb3BCTGNURl9BVHF4SzdFSFh1dU9OaXQ1dFRNM0twNWE1Q0RUY280S2dwU0tHSXVWWi03NFdp0gGgAUFVX3lxTE42bEFYb1lab1NzYk1lbzVkNXpFLTAzUWduZV9CX1F5enNZQzlIZVZBUnRfM201X0xTb1N5S2E1Y0dtdDEzbllpSVYxSUVIQURacnVDWTE3d2VlYTA5M2F4UGE3aDJmLXhKNVVvcEJMY1RGX0FUcXhLN0VIWHV1T05pdDV0VE0zS3A1YTVDRFRjbzRLZ3BTS0dJdVZaLTc0V2k?oc=5",
+   "n": 6,
+   "text": "Funding headline, Oct 2026: \"Pet food startup TailBlaze Longevity raises pre-seed funding\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY1VJT0had2RSbzRLbDNWVXZwdVFETGFNWVB4SWdLd2xJY2NHRGQwX09mUDdnS0cxRVEtRVJOb1ZtOHgyZmdNR1FkTzhzdWhKNHo2VEpNVXZXaU1JbndHS1oxUEQ0QVlwdy00WlN4SUVXQ190TVRreV9heEJnZkEtc1ZmYjBkc0RCdmk1ZVFqeGJxWUxJY285a0NVclJQQ28?oc=5",
+   "n": 7,
+   "text": "Funding headline, Sep 2026: \"D2C Pet Food Startup Lickicious Raises ₹19 Cr To Expand Operations\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSUhKV0xuRGNibWV1VzNBaTZMaTZlWHdLczZwN05mc2JaRmlGZDE2aW5hZVkyOHRZTjJFMUo2eXE1eERlYzhaV1ctSG1Nb3Q2Y1VVcHdwRF9jeXViRDM5cnBOUTM3eXBibFp1d1MwZ0xvd1E1b0FYa1dXREFHTmJ1RmJrSmQteVdrWVZQUGtmcGp6SmlQRnFvNWxIOFVmYkRWZ05SbFBHQ2trd0RieVFwNHpacmNCMVFpOUJuOE9maUVJNGthN3BmNU5CT1lNRXhGaGc3MUZfVTN6V0dWQWFiY2RnVHh2aEJV0gHoAUFVX3lxTE1JSEpXTG5EY2JtZXVXM0FpNkxpNmVYd0tzNnA3TmZzYlpGaUZkMTZpbmFlWTI4dFlOMkUxSjZ5cTV4RGVjOFpXVy1IbU1vdDZjVVVwd3BEX2N5dWJEMzlycE5RMzd5cGJsWnV3UzBnTG93UTVvQVhrV1dEQUdOYnVGYmtKZC15V2tZVlBQa2ZwanpKaVBGcW81bEg4VWZiRFZnTlJsUEdDa2t3RGJ5UXA0elpyY0IxUWk5Qm44T2ZpRUk0a2E3cGY1TkJPWU1FeEZoZzcxRl9VM3pXR1ZBYWJjZGdUeHZoQlU?oc=5",
+   "n": 8,
+   "text": "Funding headline, Sep 2026: \"Digital-first pet food brand Lickicious raises Rs 19 crore in debt and equity, targets Rs 100 crore revenue\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ05zVHIyQmZ4bEdEQjF1VmtRd3pVZUxQRXpaU0traXVIN3Q1TTU1NlV6dW9VUUUybk5WamI1d1dLYTd1amgwZ0RDRWtsUFh4cTJkVUNJWTRNdmhtdkZQTGVlZjN4QVI3THJmdFlUbVNBZGRDbElzR3czLWJFSGE2V2EtSEt1YXZJWTdjUDRTWDE5NDQyYW95SkxVcDFEaHIxSUl6MWNXU05UVThXd0kzS1plZlp4cUnSAbcBQVVfeXFMUENOc1RyMkJmeGxHREIxdVZrUXd6VWVMUEV6WlNLa2l1SDd0NU01NTZVenVvVVFFMm5OVmpiNXdXS2E3dWpoMGdEQ0VrbFBYeHEyZFVDSVk0TXZobXZGUExlZWYzeEFSN0xyZnRZVG1TQWRkQ2xJc0d3My1iRUhhNldhLUhLdWF2SVk3Y1A0U1gxOTQ0MmFveUpMVXAxRGhyMUlJejFjV1NOVFU4V3dJM0taZWZaeHFJ?oc=5",
+   "n": 9,
+   "text": "Funding headline, Sep 2026: \"Pet food and nutrition brand Lickicious raises Rs 19 Cr led by Prath Ventures\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQekpvbTdSOE9JUlVuZE1DaUg3c2pZN2ZiM3hPVXNiU3ZzcjFfV2lZN0o1Um9BbDVMYjJZcXVDSlJPREtza1RiUEVYSkdBWEtfeW90YjZvNTBlX05qQ1UxYmtJcnFhZjZYTDBMckRWeFpEVkpjUVZHVEw2ZEgzMkJTN25TUS1laHVXTE5kR3RBWkFCajhmZEFsQjVqMnhZQ01rdFQ1YmQzdUJKcU9uT0c4ZEJ1dFpZZkpyMGljYmMwcUtpbkZEY1BOeVdCbG5KRXRKcUpuaFZPVnlNbWMwb0NrajhVUmg?oc=5",
+   "n": 10,
+   "text": "Funding headline, Apr 2026: \"Nestle-Backed India’s Pet Food Unicorn Drools Reports Rs 932 Cr Revenue in FY25; Loss at Rs 50 Cr\" (Startup Pedia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMm1QX0RxR1N6Snp6ZmRyOU0zaVZkVjV4RzRQQmJJX0N2N0d6VWRfZUQxejhLVkl5UHl5RUNDb2JPNDllNGFlWkprajEtRnFGTHIteWRPZE1LOGwweUJhTk1DaTV5S3FUb19sTVUxcnRMa3JaODVpOWhibzFFNHkwQ2tCTTJSUmozX0xZS2xrYkFnQUctSEFILUlKNC1QcVVyWlRnX0pLRjE4V3Q0TDhBeDNweHNjTlFtb1F1TDBHVUJiREpiZkxYbEpzcHhuVFNLdEtqUzdFVGtIUnRRMFF1a2ZxT1JYZ9IB5gFBVV95cUxOMm1QX0RxR1N6Snp6ZmRyOU0zaVZkVjV4RzRQQmJJX0N2N0d6VWRfZUQxejhLVkl5UHl5RUNDb2JPNDllNGFlWkprajEtRnFGTHIteWRPZE1LOGwweUJhTk1DaTV5S3FUb19sTVUxcnRMa3JaODVpOWhibzFFNHkwQ2tCTTJSUmozX0xZS2xrYkFnQUctSEFILUlKNC1QcVVyWlRnX0pLRjE4V3Q0TDhBeDNweHNjTlFtb1F1TDBHVUJiREpiZkxYbEpzcHhuVFNLdEtqUzdFVGtIUnRRMFF1a2ZxT1JYZw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Instamart 2026 report: iPhone 18 Pro on launch day, first LPG delivery and Rs 3.59 lakh on cat food\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVjFfSlFyS2pteFphWF9ySlBDQzU2SzllYURDWVJ1ZXI2Q2hvdUFrNzFlV0tFbFBPUGRBWl80bVhxb3h4MEc3cW1yYkZRY2ZMUUpJaDlEdXBXYWltdHJmZUwzd2RrTjMtSXFNaHktSVdNT19KZmh0OEJPeGdJMmxFS21pMGRYb2dTTzFwOHNaRXdfWnluenZUeVJOdmItUDgwc1RqTlhReGUxdm11VUNveUh2QTNGRXplS24yc29YTkZLdFR5enFDQ1hwdFltVy1GZFczaERFZXg0dUFrQnRvN09B0gHoAUFVX3lxTFBCcm1icmNqcTJpNGpPamdrdzhnT0JTVVAxajRrdHpCVDFEdXJya19qVHdYM3pZOTI4N3ZvXzlDOExlaWNKd3dTdVB2eVNXbUc3eVpReVQ1QjVkOHpaUTg1VU5xcXRETDJ5OHFkT0Z6QVdzbGhQTTZLQk9QcDFQVkpNd1JyaHc5SHBha1EwSHo3cWJCX0k5TktLTUN5NGJHVlpPVXlLU2hSdVRZWmp0LWZmcmlFazNBQ2VEaW9ZSS11UDBSVFZRRmZrakRSMUVYalVxRlhvMVZfMldQVEJTQmJtbDJwSFFBa3g?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Aug 2026: \"Used clothes to Thai pet food: What fine print of India’s import bill tells about its economy\" (The Financial Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNVpJM2pYcF9MN0liU1NSZExBbmxwYy0tWlhpZl9SUlp0THZWUWdyR3JWRVNzdExLTXhZdVFPZGlldmxpSWJ0R1JhQTdhT3Z2UnpsUWhoRXpJQmQ0ZGE5RUFRQ055ZGJLOFVfdXRiWl93VzhPalNUMUV4MFBVem5HZlV6aUM4Ri1UVWFsT3V5TE9xcHJ6dEtQcGs4NUlVU3ptNkN5UzlxRFFieFRCbHVHRW5DZF9kOUNKQVRhQkpybnh0bXhpM1lBQnlOQVpCMDZrampsR0ZKWlRuSjRzS2U2R0NhMjQzbVVlUkhxdjI3SlUwN2pVeElFcnR4b09Ea2Y5N0ZYdWxzcGc1REdpUEpueHdpRDY4VnhrdmEyQXk1NFNoVjZhNEgtdlVIeXNHYlRtSS1CZzBib192WmZiNXfSAcMCQVVfeXFMT3VPTk9zMjYzQWVYV0gzeVZjMVlONTUxejRSWHBBbWRHWlVGcW8wY0hDVjRsS3YxUWxPMjc5U2p5NnFwbWZETVdZSzFSM1Y1aUpNVWhnWnhFREhud3IxdzgyQzBfZDdBamN5amZ5V0RvRGJZX0k5dkd3TnpaSVpWajVpVjNNNThTRFlqaE9hYV93LWFvb2ZCWWUtenhzUDRlMkNFV0ZmSElRRzR6NkYxLUdaWUd4c2FEcDdRREN1ZTNCZk5rX3VlTDl4WW9FdzhHRkl3YS1HZ09iZkVQRzd1UVlIckhjRWVXUVJyZnBxczRBem53UEJnaWo0dEk3VmYxZ1Y3TE5TRG83SDRsTW5sMUpwUkRUaFJMdGZTbkZwNzhsYkk5cWxyTUUwS2d1dVJJNnl0N2FiNGVGRGhCd1puQ0dZeDg?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Jan 2026: \"Shark Tank India 5: Namita Thapar questions pet food brand founder about his opinion on the Supreme Court\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 10 funding, M&A or IPO headlines and 5 new brands named for Pet food (dog and cat)."
   }
  ],
- "facts_hash": "6c67229c17dd",
+ "facts_hash": "b1548977c408",
  "id": "pet_food",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    14
    ],
-   "text": "Seven research papers on Indian consumers of Pet food (dog and cat) are in the database; 4 were published since 2024."
+   "text": "In the last 12 months, the database holds 10 funding, M&A or IPO headlines and 5 new brands named for Pet food (dog and cat)."
   },
   {
    "facts": [
-    2
+    6,
+    7,
+    8,
+    9
    ],
-   "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); quality and performance (2 papers); advertising and promotion (2 papers); income, age and demographics (2 papers)."
+   "text": "Funding activity includes TailBlaze Longevity raising pre-seed funding in Oct 2026 and Lickicious raising ₹19 Cr led by Prath Ventures in Sep 2026."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Business headlines most often name Drools (5), Lickicious (3), Wipro (3), Godrej (3), Zoomies (3), and Snuggles (2) as active companies."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet food (dog and cat)."
+   "text": "Research findings name health and safety (3 papers), quality and performance (2 papers), advertising and promotion (2 papers), and income, age and demographics (2 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership for the English Wikipedia article 'Pet food' was 18,328 in the last 12 months, -29% vs the 12 months before."
   }
  ]
 }

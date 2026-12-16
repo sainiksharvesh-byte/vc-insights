@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:06:06+00:00",
+ "at": "2026-12-16T17:27:11+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Pain relief balms and sprays are in the database; 0 were published since 2024."
+   "text": "5 research papers on Indian consumers of Pain relief balms and sprays are in the database; 3 were published since 2024. Research output on the topic changed +53% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); convenience and availability (1 papers); health and safety (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (2 papers); taste, smell and sensory appeal (1 papers); quality and performance (1 papers); health and safety (1 papers)."
   },
   {
    "link": "#players",
@@ -33,33 +33,35 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Pain relief balms and sprays."
   }
  ],
- "facts_hash": "e72cfb89cdf6",
+ "facts_hash": "279b3c46c3f2",
  "id": "pain_relief",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4
+    1,
+    2
    ],
-   "text": "In the last 12 months, news headlines mention Curapod (2), Zandu Balm (1), Flexiora Solutions Private Limited (1), Arthagone™ (1), Neurobion (1), and Dhurandhar (1) as active companies."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "The news identifies Arthagone™ (Jun 2026) and Curapod (Dec 2025) as new brands launched in the last 12 months."
+   "text": "Research output on Indian consumers of Pain relief balms and sprays changed +53% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Pain management' was 25,512 in the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research papers name quality and performance (1 papers), convenience and availability (1 papers), and health and safety (1 papers) as the most often cited drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are convenience and availability (2 papers), taste, smell and sensory appeal (1 papers), quality and performance (1 papers), and health and safety (1 papers)."
   },
   {
    "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Curapod (2), Zandu Balm (1), Flexiora Solutions Private Limited (1), Arthagone™ (1), Neurobion (1), and Dhurandhar (1)."
+  },
+  {
+   "facts": [
+    5,
     6
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 2 new brands named for Pain relief balms and sprays in the last 12 months."
+   "text": "Brands the news calls new in the last 12 months are Arthagone™ (Jun 2026) and Curapod (Dec 2025), though the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Pain relief balms and sprays."
   }
  ]
 }
