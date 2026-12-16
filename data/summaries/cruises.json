@@ -1,45 +1,111 @@
 {
- "at": "2026-12-05T15:14:32+00:00",
+ "at": "2026-12-16T02:07:51+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Cruises are in the database; 0 were published since 2024."
+   "text": "8 research papers on Indian consumers of Cruises are in the database; 1 were published since 2024. Research output on the topic changed -41% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); advertising and promotion (1 papers); sustainability and ethics (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); innovation and new features (1 papers); convenience and availability (1 papers); advertising and promotion (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Waterways Leisure (4), Cordelia Sky (3), BrahMos (2), Scenic (2), STIC (2), Zee Business (2)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cruises."
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Cordelia Sky (Sep 2026), Indian deeptech startup (Jul 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMUhHQjVSNVRyYl9QNHdDNkxkUnNMZ1VnNXp1eFNYbUZPQkRCejhERUxtNXFJMFRZcUtYTTZCeFl0YVNVb1o2NElGQ0syMFFMS2U2VGdzTmFtZnBNcWt4NWRaTEFVbW4xZXJFTE1YYVhscjlqeFktR0dCMXZ5V3EzQjRjdGVyNzV4MGk2dk1oaDloM2ZMTVBwNDRwSXdmUjkzNm5yU1lFdkJxNmQ0bVluUUlnWFRvXzVlcjIxRWoxZERPM0tjVzNV0gG6AUFVX3lxTFByWm1SWEI3NXJQN1hMd1FEOElWdzlZNkJSUVR6U3U3WTBRUG5sZlBybURDdC05ZTJ3dlpfRzl3WlR4azhCZmtENzlPUWtZMDNSdUppNkd6M3NCSm1BdUt1N3diM1hxd3FfWDI4akdnTTV6VzlNeV8xSlZ1ZHJ6VmJCUWJZc2xfMnJJS1JueVhkV1BIeDNveHRqV1F1dEVwRnMycjVkcUd0NmlMRExRZ3JwblRMQ2h0Z2hpZw?oc=5",
+   "n": 5,
+   "text": "M&A headline, Sep 2026: \"Malaysia mulls acquisition of India's BrahMos cruise missile system\" (NST Online)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkJSVENDaVo5a1g5UWhiMGM3WkN2emVhREw3MkhvWngxVzJhd0JGa05Valo0NC1xZUNJUEdNbHFMMGt6c09qbXo4eUk0WUhEamxxdlE3VE80YV9CbzhfVWlwYk41emlYbmptNi00ZlNOendOeGowSFp6dUUxZmxpaEZja0xNWWFXMFpqMS1zZV96ZW9JS2c3bG9JU2lrSXgtaUZXR0lyMG9MWFpDeEw3Y3VwcnZSVXFEazk1MNIBxAFBVV95cUxOMWphTkNrNmRBVnpZOW9iUl90eTZiOHZBQlByaEFvQUNWRk5pcnpmaTF0OUUzQkUzdjhySWhmekRVeDdRUW1lWE5UTzEyLVV1aUMyZ040VGlpenQ2dVllVnNvMVZ2eUlnVHdaUG1DcFBJWkVoQ1MyMGs4LU1sQ3ZaR1BZREN1Uy1Qb3NQR202UUdGZ0pGQ3FSWFA0MzN5UUJTMlhLeXliaU5lOVpNQWxZdkxWdnA2MXVWN1RqRUctYjgyTlpP?oc=5",
+   "n": 6,
+   "text": "IPO headline, Jul 2026: \"Cordelia Cruises Operator Waterways Leisure Tourism Lists 16% Below IPO Price\" (NDTV Profit)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPb1dyUFg0NmZMTFE0dDMtendZZWVvVVZpTVlVOFA0OWhlTkdPWkEyT0NlRFF4QUZtOXJBUkc4UVRKU00xdDhDYmRmNi1wRDhsbDRFWThSVlpZMGE4OTFJU3ptRTJrV3pDeVNwaVVGeGRSWXFsN3BuelkzclZEYk1vdXZvRVczSk14eWxaRzUxaVdHaEJfYjBvX2xJOTI1eWYydENKYjk1NVJiVm1nelI5NmItTHduZHNBajNrSkdydFBLLUFJRmVHWTVzdDBkaWZfaldteWNqbkRlZ3Z6bDZPQkx1SWFNVVdnV0M4ZE53cC1ZYlFtNkY4cTJFRXo?oc=5",
+   "n": 7,
+   "text": "IPO headline, Jun 2026: \"Waterways Leisure Tourism IPO: Status finalised; how to check Cordelia Cruises allotment online on MUFG Intime India, NSE, BSE\" (Upstox)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmJKZGhneXROSERsUURTSUtvaWoxbUZVNmlpNFBDMUdYYVFXRkZnWllmV1lIT0xQY28tR0JnTzlacWIzTy14WjgzNHVFbXJnVzM0Sl9qQ2U5VldGbDlKcW5ZS2k2ZzRGamo1djVQYjMtNC0wNUdJdFVEb3lDTFMyeTdfR0dLTkxFeHVyMnpwSmhlRFFlS1J2RVcxaDBaWW1uYUJ2d01mTy05UDAtU0dkRXd0MTVRRUtGekhLQXY2SS1XdFpCZTNSSUt0SFktOG_SAdcBQVVfeXFMUFJZcGZDUHA3LW1FbndkaDhRYlJLZk1IQ2k0XzFFcnpkMkJ1TWp3bEV2eHRzbDhsQmxPYnVQazJzckg5X1d4ZzdCZldKczhodWMzTmNtRnpicHBZdVNMT0gwTlFkWEtLcGNNSVI3S09ib1B4QXJreUNWazk1Tmx2ajEtWVQ0Z0dfc2YyVUhLUTVvTjU5a2lzV0xfR2pBOFhCUUtnajNQS1lTUGZlT3RXbW9EVG4wcmlyT2F0REp3Wm5BQVlpMjRnc1c2dGNWUG1UbWFhQno3dW8?oc=5",
+   "n": 8,
+   "text": "IPO headline, Jun 2026: \"Waterways Leisure (Cordelia Cruises) IPO: What Does GMP Signal Ahead Of Opening Today?\" (NDTV Profit)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYXVCeVZkWjB6Wmk0X2ZiZklZUGVLRDhiR3JZaXhuajlSVEVXeFVoRzItVDNQaG5LLWlrSHpXR1NRSmtFdVRxSE5Cd3J3STlrUEhOTVpaVUluMFJaUi1nUXhFNGVSR3RhbXBzd0hvMlV0aXFmdENoRXBFNkFHeUxEbWRhRlgzZG9aa1ItdkpSYS13ZC1DZFlOQjEwemFzMm9kTjNuMFZtZkZVZmFnQVliNWtCQzN2dkIzVk5mTThBNzF5Sk9YNXIwQWtHUlFvQUZYM0E4X2pkVDhCSkViYzRucUdR?oc=5",
+   "n": 9,
+   "text": "Funding headline, Jun 2026: \"Zee Business. . #ZBizExclusive | India’s Cruise Growth Story Unfolds Cordelia Eyes Massive Expansion Ahead IPO set to fuel Cordelia Cruises expansion Strong growth backed by IPO funding plans IPO expected to accelerate fleet expansion Exclusive: Cordelia Management on Zee Business #CordeliaCruises #CordeliaIPO #CruiseTourism #IndiaCruiseIndustry #CruiseGrowth #IndiaTourism\" (Facebook)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GSTNMY2hOSklwRzRTU2lCZTk3T1VJa3QtVGhMUl9jejgtN3FCZVRZeF9DcTBXSGcyWUxnMVZrZEFRdmdFLVJZZXVmcExOamhhOW1qaXM0WUJhR3VpbU1qX3RBYnpFTlJXaVdnd2VkMlBRckVk?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Antara Cruises Launches Private Catamaran in Bhitarkanika\" (safariindia.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlFYZjN5b2hrM2FGZjJHRlV3eWhpdENMeUdsNUV1V1duT05zZ3l1Z055b1JGTkJKNGJYZWZjOTJjLUZIQTlJeTN5ZkNnbjl5Qm1MdFFoWmxwSlZDeHk3RExjODZraVliRGExd3M1RldYUlREX0cxS21lc1VrTXp2VkZ1aUNWMF84TXFoM3N30gGSAUFVX3lxTE5hX1ZGV1BVZ1hWUUZ1VGxmcVdIN0JpM3o5cHhrOFdSNVVOMjZLOWdaVXR6NGdvbUdod3R6UGlMaFlLWWVMVXV0U01tRjk4RHhSZDRBcUNVdGxNdmllZTNJREZleVhNT3dlQWFMR0pPaXVxeVE2Q1BZMWQxRC1HQVFRNjR4SS0xQXoteUhhUW92REtR?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"Delhi launches first Yamuna river cruise service\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNW9QTHBiRC1NQ2d5Y3dRaV9odVY4SjBTTTh2M1FkOXRNYXA3Y3l1ZnVNc1Y1VGFxa1NWZkZ1V1g2X1NkVTlRQjBWR1BYa1dqdFpka1RKbGtfMllVZFlFZHhiTlczYWdNTHRTeFJoZV81c1VaTS0wYldSWG1maVdCWUxFNnJ2bGJYcWtjNHYtSmZnSDd2aXY5V29aN0ZzN1JFRnhJYkNvTTFRYmFmNEpSZWJkZmUydS1uU0xueFF5VXdSVHpLb2VIeTZtMlloaFJrUlJzczRlYnl0SU1ma2fSAeMBQVVfeXFMT2RSZVRlcmRmZDA1SVJsV0NUR0ZWLV9xTldlSVdaZlE0a01qYkdXWVE0T3MyNlc2NHloNEFJUmE1VUxIUGpFS0NfX0xMMXhUMHRsSDZyYTZMYkNkTEpfeTJYaFlFeVVncXNZQXh3aVZDblYzdUxTZHprcjc4aEhKa2pNNVBlVFN0UmpvMXcyakx4cWhjcFlXenB3TW03TW9sR1pQd0J1aFdJUUlxVm5BMVp1ek9mdnFhbEtobHJ1RFJCaHNoOFZPZUVlc2M1YXJwS2JFZWdKUEFXMk9CTTV0SmpMdEU?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"PM Launches Ekta Cruise in Kevadia, Pays Tribute to Patel as Nation Marks Ekta Diwas - India Today\" (India Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd25LRWw2UlBSXzVoWWw2WVJ4WnRZQ0YtQ0Q0eVBlb2hGYlprbnREV0syMmpFOFlPcVdBY1NnUDh2T3lhdDR1MUhOM3VwNE0wUXRraEwydS1CbUowVlQ5RnZjb2NZajc5a2JBT1BVbW1STzdFQWRlSzQ1cGhtMzN4NENZQzRKai1jWmJDazNFTExXY2VwZFFCcDBzRVE3emdMc2R5bzBfbnFxV25jRE9DYUg0dHdjSC0yT0tWR0pOcjdlbnE2MV9uc0VvdXpGTllWRzNsTmh4bHVsQQ?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"Mumbai Lights Up for the Launch of Cordelia Sky! Mumbai witnessed a spectacular sight as 1500 drones lit up the night sky above Mahalaxmi Racecourse to celebrate the launch of Cordelia Sky! From stunning aerial formations to a larger-than-life display of the ship, the evening marked a special milestone in Cordelia Cruises’ journey. With a second ship joining the fleet, more destinations and exciting cruise experiences are now on the horizon. Explore more: https://www.cordeliacruises.com/cordelia-sky #CordeliaSky #DroneShow #Mumbai #CordeliaCruises #HolidayOnSea\" (Facebook)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 13 funding, M&A or IPO headlines and 2 new brands named for Cruises."
   }
  ],
- "facts_hash": "ad48640a11c0",
+ "facts_hash": "5310f61d74f6",
  "id": "cruises",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
+    1
+   ],
+   "text": "Research output on Indian cruise consumers changed -41% in the last 3 years vs the 3 before, with only 1 paper published since 2024 out of 8 total papers."
+  },
+  {
+   "facts": [
     2
    ],
-   "text": "Research on Indian cruise consumers shows that convenience, availability, advertising, promotion, sustainability, and ethics are cited as buying drivers across one paper."
+   "text": "Most often cited drivers for buying are price and affordability (1 papers), innovation and new features (1 papers), convenience and availability (1 papers), and advertising and promotion (1 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "No funding, M&A, IPO headlines, or new brands have been recorded for cruises in the last 12 months."
+   "text": "Companies named most often in business headlines in the last 12 months include Waterways Leisure (4), Cordelia Sky (3), BrahMos (2), Scenic (2), STIC (2), and Zee Business (2)."
   },
   {
    "facts": [
-    1
+    4
    ],
-   "text": "Only one research paper on Indian cruise consumers exists in the database, and none were published since 2024."
+   "text": "New brands called out by news in the last 12 months are Cordelia Sky (Sep 2026) and an Indian deeptech startup (Jul 2026)."
+  },
+  {
+   "facts": [
+    14
+   ],
+   "text": "In the last 12 months the database holds 13 funding, M&A or IPO headlines and 2 new brands named for Cruises."
   }
  ]
 }

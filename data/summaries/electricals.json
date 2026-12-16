@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:49:10+00:00",
+ "at": "2026-12-16T02:12:48+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Bulbs, batteries and electricals are in the database; 0 were published since 2024."
+   "text": "3 research papers on Indian consumers of Bulbs, batteries and electricals are in the database; 1 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); convenience and availability (1 papers); sustainability and ethics (1 papers); habit and familiarity (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (2 papers); price and affordability (1 papers); convenience and availability (1 papers); habit and familiarity (1 papers)."
   },
   {
    "link": "#players",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Bulbs, batteries and electricals."
   }
  ],
- "facts_hash": "4137e615fe50",
+ "facts_hash": "59c92b5b9f18",
  "id": "electricals",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,34 +51,33 @@
    "facts": [
     1
    ],
-   "text": "Interest in Bulbs, batteries and electricals is falling relative to other products, as Wikipedia readership dropped 37% and the category performed 9 points worse than a typical product."
+   "text": "Interest in Bulbs, batteries and electricals is falling relative to other products, as Wikipedia readership dropped 37% over the last 12 months while the median product changed -27%, meaning this category did 9 points worse than a typical product."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and only 1 new brands named for Bulbs, batteries and electricals in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name sustainability and ethics (2 papers), price and affordability (1 papers), convenience and availability (1 papers), and habit and familiarity (1 papers) as the most often cited drivers of buying."
   },
   {
    "facts": [
     4,
     5
    ],
-   "text": "The only new brand activity noted in headlines involves Uno Minda, which was named in news from Aug 2026."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Research identifies price and affordability, convenience and availability, sustainability and ethics, and habit and familiarity as the most often cited drivers of buying."
+   "text": "Uno Minda is the company named most often in business headlines in the last 12 months, with news calling it a new brand in Aug 2026."
   },
   {
    "facts": [
     6,
     7
    ],
-   "text": "Regulatory headlines include a Feb 2026 penalty for Jaquar regarding misleading LED bulb claims and a Jul 2017 note on uniform GST rates."
-  },
-  {
-   "facts": [
-    2,
-    8
-   ],
-   "text": "The database holds 0 funding, M&A or IPO headlines in the last 12 months, and only 2 research papers exist with 0 published since 2024."
+   "text": "Regulatory activity includes a Feb 2026 headline about Jaquar receiving a ₹5 lakh penalty for false advertising and a Jul 2017 headline regarding uniform GST rates for LED bulbs and tubelights."
   }
  ]
 }

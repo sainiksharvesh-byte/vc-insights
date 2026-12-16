@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:43:52+00:00",
+ "at": "2026-12-16T02:50:35+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,17 +8,27 @@
    "text": "Readers of the English Wikipedia article 'Toilet cleaner': 5,436 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Toilet and bathroom cleaners did 4 points worse than a typical product."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFZYdGtJOGU4OU5CVVhlcGtXZExZYlVQWUY0ZTZ4eDJNYzBxNU5reTQ1M3BtU0thNFJFb1RKZWo3bW5fai1JVktkOUZaWVJrenJwSHo0Z3pQalB0ZDZwT3E2OTlVcV9vcXQxdENRR3pSSHhOTlZ3cW0zdUxrRHBvYzFUTXNWTVhFSVVfQllVRzctV2Z3Znk4cFhWRmFRTmswOHFReVAxSWlya3BJRFN6YnJKV1FWUG1pMTdVamJvdDZ2YmVGYVVWYngyZkludnRNOHpfS2Y2dDBtek53VVow0gHkAUFVX3lxTE9GR3ZWX244TU0wR3BMbGp0bmozX2Rmcjk1S3Nwa0lkbVhXYmM0T2c0TWFCY1B4bmhZVVpoZ2VGbUpPQVlxMU1WRGdCUnhHSWtGRlBXd0doMEIyM2VDLTlQci1RSkxTaW1EVExuZG5XYWVHQ3QyeGM4YVhYWDRKU3B5NGVWNDVuTlFRY0xvRFBxZ0NnVVlsTm1UUTVJQmJjSU1JOWp4UnRFNjAtTHBCMWN0TVNDV0lhOEhZYUp2dHVfd2hqUUp1TlpBQldXY1FGTlZ3NlJWSWZaaFhBVFo3M01XZjNVcQ?oc=5",
+   "link": "#players",
    "n": 2,
-   "text": "Regulation headline, Sep 2026: \"'Rarest Of Rare': Man Used Toilet Cleaner To Destroy Evidence After Raping 6-Year-Old, Gets Death Penalty\" (News18)."
+   "text": "Companies named most often in business headlines in the last 12 months: Lizol (1), Harpic (1)."
   },
   {
    "link": "#entrants",
    "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Toilet and bathroom cleaners."
+   "text": "Brands the news calls new in the last 12 months: Lizol (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZFZYdGtJOGU4OU5CVVhlcGtXZExZYlVQWUY0ZTZ4eDJNYzBxNU5reTQ1M3BtU0thNFJFb1RKZWo3bW5fai1JVktkOUZaWVJrenJwSHo0Z3pQalB0ZDZwT3E2OTlVcV9vcXQxdENRR3pSSHhOTlZ3cW0zdUxrRHBvYzFUTXNWTVhFSVVfQllVRzctV2Z3Znk4cFhWRmFRTmswOHFReVAxSWlya3BJRFN6YnJKV1FWUG1pMTdVamJvdDZ2YmVGYVVWYngyZkludnRNOHpfS2Y2dDBtek53VVow0gHkAUFVX3lxTE9GR3ZWX244TU0wR3BMbGp0bmozX2Rmcjk1S3Nwa0lkbVhXYmM0T2c0TWFCY1B4bmhZVVpoZ2VGbUpPQVlxMU1WRGdCUnhHSWtGRlBXd0doMEIyM2VDLTlQci1RSkxTaW1EVExuZG5XYWVHQ3QyeGM4YVhYWDRKU3B5NGVWNDVuTlFRY0xvRFBxZ0NnVVlsTm1UUTVJQmJjSU1JOWp4UnRFNjAtTHBCMWN0TVNDV0lhOEhZYUp2dHVfd2hqUUp1TlpBQldXY1FGTlZ3NlJWSWZaaFhBVFo3M01XZjNVcQ?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Sep 2026: \"'Rarest Of Rare': Man Used Toilet Cleaner To Destroy Evidence After Raping 6-Year-Old, Gets Death Penalty\" (News18)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Toilet and bathroom cleaners."
   }
  ],
- "facts_hash": "d92749e9f8ab",
+ "facts_hash": "1535333d7fec",
  "id": "toilet_cleaner",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,25 +36,26 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Toilet cleaner' was 5,436 in the last 12 months, -32% vs the 12 months before."
+   "text": "Readership of the English Wikipedia article 'Toilet cleaner' fell by 32% in the last 12 months, performing 4 points worse than a typical product."
   },
   {
    "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Toilet and bathroom cleaners did 4 points worse than a typical product."
-  },
-  {
-   "facts": [
+    2,
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Toilet and bathroom cleaners."
+   "text": "The companies named most often in business headlines are Lizol and Harpic, with Lizol launching a new brand in Mar 2026."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "A regulation headline from Sep 2026 states: \"'Rarest Of Rare': Man Used Toilet Cleaner To Destroy Evidence After Raping 6-Year-Old, Gets Death Penalty\" (News18)."
+   "text": "A regulation headline from Sep 2026 mentions a case where a man used Toilet Cleaner to destroy evidence after raping a 6-Year-Old."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Toilet and bathroom cleaners."
   }
  ]
 }

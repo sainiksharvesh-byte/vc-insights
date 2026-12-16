@@ -1,53 +1,87 @@
 {
- "at": "2026-12-06T15:31:47+00:00",
- "dropped": 1,
+ "at": "2026-12-16T02:19:30+00:00",
+ "dropped": 0,
  "facts": [
   {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekNFM21hTXBiTkxua3R2R185dW5LbXo1QTdDenZkR0VHVk11UW5lbUk5V01VbFZ3bVVfZUdhUzdtZk8yMjlfNF9wT3BsR194MXVmNDUxYUVOMnZsMFhxYWpkVi1IdTcxd2xmSmo0NHZsb1pSeHNDNXhjRi1qRWFGbHdXSTdZdXh2NWpKRHNwVGpWR1VkR2c?oc=5",
+   "link": "#players",
    "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Stockal (1), Mochatrade (1), GE Aerospace (1), Zerodha (1), Bumble (1), Marvell (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 2,
+   "text": "Brands the news calls new in the last 12 months: Mochatrade (Oct 2026), smallcase (Sep 2026), MIDASX (Jul 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekNFM21hTXBiTkxua3R2R185dW5LbXo1QTdDenZkR0VHVk11UW5lbUk5V01VbFZ3bVVfZUdhUzdtZk8yMjlfNF9wT3BsR194MXVmNDUxYUVOMnZsMFhxYWpkVi1IdTcxd2xmSmo0NHZsb1pSeHNDNXhjRi1qRWFGbHdXSTdZdXh2NWpKRHNwVGpWR1VkR2c?oc=5",
+   "n": 3,
    "text": "Funding headline, Oct 2026: \"Mochatrade raises $6m to open US stocks to Indian traders\" (FinTech Global)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpVSDh5ZmxpSTd4TlloRUM3R1JySjEzQmNJdGRWQWNDclJfVFV6YnhIb0E1Q1ZmMjhhUjhrcWdkaDduSVJJUGE5VEhhT2VfdHZkaE1DMHlCd0FLQlc4eWNHQ1NoUlBKM1ZKa2ZTMGkwTlZpazNSNkJaMnEwYmNOSmVoRTlBY0hMSDRuU2toZGRnOTRiOVNNczZieHZNRjktNTZrSHNIUEVBZFotQzQ3OGtiMmdCNHV0WU1oV1JTR2owTFVveTU5QnRjcnpFMFhGaXRFUHhvTEcwT3ljbHdpQzJLeGRRQWgw0gHvAUFVX3lxTFBpRVBjVi1PVm5PVFlFSFB1QUdpanF3SDFjVHVyMjBJRGFfQ0RxRUNRREV6TDNUeGtaU280XzBrZzF0dFFDek43WHZTR2JyYjlGTTBMVXp5bDVmWWxlckN5MlIzS193cUJQOHNockJRS2NtVG9kMFRzQkRkRTFQXzlxRjgwUENQdFBDWHQyUzNaMGtSOUhoTkNQNERJTy04TzNTT0piclpqdXI5T0poT2VVU0N2bE95SUV3eURjT01YbUIzRXltVkZiUGdsWW56cXgzLWRmRVcxNFVZQlpqWkk1Y1Jka0VpdzMyeGZ6U1hj?oc=5",
+   "n": 4,
+   "text": "M&A headline, Oct 2026: \"Investing in US stocks from India: How much does it cost Indians to buy shares?\" (The Financial Express)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYngxZ2ZJTV9JbXZFeXJHczlnbDh5Q3pkbEx4UlJlRkp5a3Btb2EyZmhkRktzcldES3FzQU5iZ0dOdFQtc3NYdHdObXhLdUNVVmtkLUUyVzdWNWRnRC1zUjZRTW9UUkJLRXpRbmhFVlBxeFhQNlFJenpzUS1lblhfSWhpMzZfQzFqWnc0djFMRWthYUpkQ1VFa1NLNU5QNW5yT3NUeXU0OFFRSTlnM3FnQWhMLVNaMWdoZldnczdDUC00dllwVDRVUEhzOGpIcTk2WWJiRGZkYWNvSFk0UXdJQ2lGVW56cll2NUJaMEN5d1pFeDJoNXhDSWpZNm5OVTFaS0RF0gGIAkFVX3lxTE5ia0ZLdDBDNm1ZMWY0SVhVXzQyMHcyN2l2VktOaEE3S2pndXpRbEhLYVdDZERySThzUjl5dHJmbEt1SElfcUVVSGV4MEk3QVZjdnVQYkJrRlRER3ZKdjhZTEQ3b1NFTXZfRTkxYTNjMWNPenA4WDJSaUxmbFh3cFdDaklaeHhyZFctcVhwLUFlT1lCRE1ORmhGeFppODhVcENLUlpFbXhFclc5VHVobGpoeFlxdnBReVBMb2x0VzlBTUROQ0laeFlMZXR5ODZqY1A0VHVwbE8wVllkU3NLTnFDQ002RWRwQ2xZajBhMzZoUThuMUJMbmQ5T1F5S2Fva0hBckx1Z0N1YQ?oc=5",
-   "n": 2,
+   "n": 5,
    "text": "Funding headline, Oct 2026: \"US Stocks: Dating app Bumble shares surge 52% on talks to go private at $1 billion valuation\" (The Economic Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNmdoZ0lYYmNhYlFzOUtLcHBNSWUyTWNkVXZlWEZCX2xzZWdSV2VwSFNyY29tSzFieGVaeW5PMmxFcTJsdllzMkRzZks5OUUtVGhNM2ZKYjhKQm1jblMtLWRoZW00Z2syR0hNMWZKOUJjMzF0QjFRUWNMMzQ3bEpGMDNUaUFHWWo0ZWhVcEZsam1PQkJMSEE4SlEwN1gtMlViNDR4dXhIaGthaFVpVW9YYXZhZDNwcm1ZeTZiMzlwRXF2dDZBTk9XLUcxUWRYMndRZVdxZWE1cDY0dzFkV3N6Z3pRcGd6UjlKRzBDT1dGWHBYT2Vlc3czNnNJSdIBgAJBVV95cUxORnE0WGdDZldrR0FnWTdHTFNyZE5CWU9RMXh2M3BLcUZBX0EzQUFueFRZN1cwZWU2NTV0b05HdzFUa096V3c2ZWlmTjV3SG5rYzFGUkNUN3ZzdUtaQ0ZjR3Itd2lpajkxZzRpUlVqNDJWV09vcFl0WGY1ZVZHYURINnl0MVE2UFRlVlFpRjlpSS16aF9xdG50RVFJMHliV2gwX0Y2blZyeWhEQzF4bkZKLXBiYlkySUs2Y1NsRUFpZDA4SWRwQi01YkZFdE1taS1WNTIwV0FMMlp4Y0hVYzBGMDBJOERkMEQ4SzFHUzNqMWVKdS15djI5UElfNXpvVzVD?oc=5",
-   "n": 3,
+   "n": 6,
    "text": "Launch headline, Oct 2026: \"Zerodha launches international investing facility; Know costs, eligibility and investment rules\" (Moneycontrol.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVjJQT3d0bElaNXBRS040NXRkWWZEUEFYcFA2WTRFX3hnTUFSNDc1bWxWeDVON2NSVnVsamQ0TUtobmc0SUxNbUZUb2dBeXYwTGlSaU1uSXc4RUNHendFRnA5M0dYZmhQUndUTnV0MHJ4a001QVFJZEN4WnF1ZDRjLS13ZlZ1cGV0bHJIclJOYWJmN1BXUWIwVnV0TnBGVGtqNmdpaThaTzBMVW5kWWFaRFdZZFFfdlB5bURfWVlIMGp1OFRWYUtpLU1nVGM5c1Fjc3dYeEpGNE0xMU1yUHBzN3dEYUwtaWo4bTVWX2NYU0swaGpOU2dKVV9GSmRzWVFqZ19xWGstcWt3SFBzWFE?oc=5",
-   "n": 4,
-   "text": "Launch headline, Sep 2026: \"Tech3 | Under 18? India may tighten social media access; Groww rolls out US stocks to tap AI, chip boom; and more\" (Moneycontrol.com)."
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeW9TeDB3Qy1vSDdvV0RlOHJhbENKMklzdGpRNnZzVnFkclhFcDB4WWZRZ3JpcnZiOVVBbFpTVGctdW5mOXFPZVpHajdZRngwalRETmlkYnhQMl9NSFVoeG9weWZsNmZMTHhqRzhQalp2MU1qemlrSi1OR0pURDg2VEFyM3NmVWhFMjhuZTVIUzJIXzUtR0NGczJBdG96dw?oc=5",
+   "n": 7,
+   "text": "Launch headline, Sep 2026: \"MCTech3 | Under 18? India may tighten social media access; Groww rolls out US stocks to tap AI, chip boom; and more\" (LinkedIn)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WYUkwSmpCcmRmb3NFT0hmWVhVSFNYakIyYzRqaGx4NDhUZEJVcWloaDBtUm5xdDdOeHE4ZmtGX3JBaTFJTDBRWWFnaXYyVHppMVdnay0tMWdIVl9wRnp4WmhUXzRkb2dHYnFhUGFTZ1pNLWc?oc=5",
-   "n": 5,
-   "text": "Launch headline, Sep 2026: \"Upstox launches US stocks investing\" (YourStory.com)."
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQlcxek1JRk41R0xqeXN1dl9HYVhmSzBSSGhfbXlRU054eUkwNXNndDlZLThWa3pyR01OSUlSVDBGN0JPMllnUU1pWDB6eGNoMzcxRFNjZHd6a1ZYX3dJRlJ1QVBIVGRBd29CRkYyNGlvUzBIMWRYeUQ3N2pPc29xa0FaZWRoNTFZM2FVRC1iRTZ5VEM1dHdyaXIzWmNFMTV4RU1aWmNFN0w1c3NUY3dTMllxTFNZUnRpWlpPYzRTSk9iUkdDb3fSAcwBQVVfeXFMTVJPbk42WDdmVTJXaHpvSFBJbjhKUm5WOW5WUW9nMjBMVFlVZ2Fic1hRN19wS0VUTEYtbW15bmx1cVZEa2I4b2NhT1JnZUI0YUdqT2NMVDdnN1ZmWUJyWHRfMHdTeVNwd09Fb3VNZHl2S3dvSGxEY3BXdWhhV2Rmemp3YlkwSHctYkJQRVdVT0F5M0JOWVUwUnlHUGRWT1M0TmNIYl9WVmllX2tFLUN6aFVCMW5ZYjBySTFFU0NoaF9qR0lxVnpVNDhEVWZw?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Sep 2026: \"Rs 50 lakh in US stocks, tax paid in full, yet I-T notice arrives. What went wrong?\" (The Financial Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOXy1hSjRuVXJ3RDRwTWloUk9pYWltOVlIOFFQLTRjV3NaY0cyeVBQYmYxSzg4NDg2NncxLVpoUVdyTjRmWFU4N0VtYnBQRmFVMnlabzlIVXdxY0Y1M183SWs3Rnd1bGNJV2NJMEIyMmRtaG9aVDVRX3NTM0UzTkRLdlZwWnpvVlc4UTlsUUo5NDQ4ZGRKUTlkaXpWMWlnbWxtUVEyU0NiUTMxZFNULUZIRktEenBXV2pXZ2ZZMG1vSlg2ejVBU2dCb1hKZ255UdIB1AFBVV95cUxQWW9ESHZqZUp1d24wT2tFZVN6U1dndEg5Mk9qRmR0aTU4dDNJb2ozQzlTMzBFckliOGlKSEs2MjhlM1FYYUd5VWdqaEU1ZmlEZWRLZTdZSlIydnpBWFhZYlpucWFveVFQRnZZODR6T0dHeEEyaWFTRGtvSUVleUExdjVvNWxWWmFCWlhKWWc3aFhtS1pGdlJvSmdOcm0yemd3MlE0SHhubTA0Yk1sZU5fRU10NWY4VEJpaUxNTTFCR0JvMzF3WmEzSzJPQ0pzU0M4QklvUw?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Sep 2026: \"Man pays tax on US stocks abroad, faces Income Tax demand in India; here’s what happened\" (The Financial Express)."
   },
   {
    "link": "#entrants",
-   "n": 6,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for US stocks and global investing."
+   "n": 10,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 3 new brands named for US stocks and global investing."
   }
  ],
- "facts_hash": "5a537e6c094b",
+ "facts_hash": "e78ee272f4ac",
  "id": "global_investing",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    3,
+    6
    ],
-   "text": "Mochatrade raised $6m in Oct 2026 to open US stocks to Indian traders."
+   "text": "In October 2026, Mochatrade raised $6m to open US stocks to Indian traders while Zerodha launched an international investing facility."
   },
   {
    "facts": [
-    6
+    2
    ],
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for US stocks and global investing."
+   "text": "New brands named in the news include Mochatrade (Oct 2026), smallcase (Sep 2026), and MIDASX (Jul 2026)."
+  },
+  {
+   "facts": [
+    8,
+    9
+   ],
+   "text": "Regulatory headlines from September 2026 discuss tax notices for investors holding Rs 50 lakh in US stocks."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "The database holds 3 funding, M&A or IPO headlines and 3 new brands named for US stocks and global investing in the last 12 months."
   }
  ]
 }

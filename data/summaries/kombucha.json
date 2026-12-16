@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:33:26+00:00",
+ "at": "2026-12-16T02:27:50+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,17 +8,32 @@
    "text": "Readers of the English Wikipedia article 'Kombucha': 641,535 in the last 12 months, -54% vs the 12 months before; the median product changed -27%, so Kombucha and fermented drinks did 26 points worse than a typical product."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmQ5V3NROU82aVNPNnBxM1FKakVuOW8yV3RTN19TWUJyZU5HUnRvSzh4N1RTMEE0amoxdHlCa3Fabm9WeDM4TXJYT3NTTHpSb1lWZ2l0WkRBeUpscVJCcVQ2Snhma1I5OXI5Vld5MVF2MFY0cExDdkpRbE9mR1dUdTNxYw?oc=5",
+   "link": "#research",
    "n": 2,
+   "text": "3 research papers on Indian consumers of Kombucha and fermented drinks are in the database; 2 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); price and affordability (1 papers); ingredients, natural and chemical-free (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Karigari (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmQ5V3NROU82aVNPNnBxM1FKakVuOW8yV3RTN19TWUJyZU5HUnRvSzh4N1RTMEE0amoxdHlCa3Fabm9WeDM4TXJYT3NTTHpSb1lWZ2l0WkRBeUpscVJCcVQ2Snhma1I5OXI5Vld5MVF2MFY0cExDdkpRbE9mR1dUdTNxYw?oc=5",
+   "n": 5,
    "text": "Funding headline, Mar 2026: \"Indian startups raised $1.4B in February; Brewing authentic kombucha\" (YourStory.com)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 6,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Kombucha and fermented drinks."
   }
  ],
- "facts_hash": "1ee9e7288cd2",
+ "facts_hash": "fe80d26c1865",
  "id": "kombucha",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -30,21 +45,21 @@
   },
   {
    "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Kombucha and fermented drinks did 26 points worse than a typical product."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "A funding headline from Mar 2026 on YourStory.com noted that Indian startups raised $1.4B in February with the theme 'Brewing authentic kombucha'."
-  },
-  {
-   "facts": [
     3
    ],
+   "text": "Research findings name health and safety (2 papers), price and affordability (1 papers), and ingredients, natural and chemical-free (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    6
+   ],
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Kombucha and fermented drinks."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The company Karigari is named most often in business headlines in the last 12 months."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:51:29+00:00",
+ "at": "2026-12-16T02:46:13+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,101 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "9 research papers on Indian consumers of Smart home devices and security cameras are in the database; 6 were published since 2024."
+   "text": "19 research papers on Indian consumers of Smart home devices and security cameras are in the database; 12 were published since 2024. Research output on the topic changed +82% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (4 papers); price and affordability (2 papers); income, age and demographics (2 papers); sustainability and ethics (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (6 papers); convenience and availability (4 papers); perceived risk, privacy and security (4 papers); price and affordability (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Apple (4), Mijia (4), Xiaomi (3), Panasonic (2), Amazon (2), Artifax (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Smart home devices and security cameras."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Apple HomeView (Oct 2026), TP-Link (Aug 2026), Echo Studio (May 2026), Amazon Echo Dot Max (May 2026), MagicBox (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNlJrcUstN3hpSlNFdUt3eUZJYXhZNkEwdnFkTF9pTjVuZVJ5emM3WE5WUzVxSWlDbi1VbDVYMnBfeXNfLVc0MkRvSXpWQ1hvSWpHOEJaSjFLY0s0RXI0emlfZHBnLUxVaGloTnZtR2ZncUVmMXhfSC1wOWotbXFmX1BzTlRZR255MnczTjF3M0lsc1hoYXNOZGpKU3ZvcWItNWhxTzQ1ZEdlWkM5VEs4SkxUX215bmtIQWh6NGJoeUM2SDI1NF9QZHBnRzFjNXBKWHRyMGx0aXpYS0VmNDJ2azlmTFpDZ3ZVemhONnJKbzYwcFd1c09fUDdwM0RMUEtFbWE2dGpJbnRWWm5tUmdMRFdn0gGXAkFVX3lxTE0tVktGWV9LUmhaOWlSWDdtSjlSWWZ3ZmxoNExwMC1VTnRHVnhJWVp2MUl6Y1dPNzFMb0lCY21xLWFITVE5aDFpbkxUMDlsOWxxc19tY2h2OUhYandTcThCMDF1cFJVTnJqbnVrM2k1Qk9vUnJzOW9YcktGeHUyWVpQeDBtMFpqOU9RdzFKc3B3LWdrMmFpRUFqdjR4VUlyZzktNFNoMmNvUjE1RDVNRFVqdW5LYkQwdzFPdkt3YjdGbEVDYTVHcDVvcFI0YUFVcFZUa0JZcDIzbF9xUWlQQ3o0cXJ5U3dSc0FNV1ZzVlkwX20zNjdjLVZGbU11cFplMUNSNXlVckNnMEpsS1o0Wm50SDlBYUxJWQ?oc=5",
+   "n": 6,
+   "text": "M&A headline, Mar 2026: \"Planning to buy a CCTV camera? India is banning some Chinese companies starting April 1. Here's what you s\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnFzcEF5T3dDWjNPdXpyeGJ0VWE5M2JoUTRsQ0xsWFNTLWt4cXNldE1ER0t6Vjk1eTNkLVBWbktYTHlpZHkyTTBlODc1ZnBsNUFmaG9hdkhuRnlVWE43dTFqdVZYSDBCNWtBdjNtcjcwdW5zOHpaU3lKcDhwb2djcndFOHVNdWtoM2J5azdOQXV6eW5PdG1zRWVBMXpWWjJoUzVuQjZMb0ozRzNUWUxqT2V4bl9OUlhDU3QtWEhBSER6M1c5Mzl5Yzk1SdIB0AFBVV95cUxPX3lrZUFHZ0hGbC10UjdkOTBRWlZUSGsxci1Lajkwb25BYl8xRVk5RnYzZ3ptUkVZVGtoMnNsUXlTakc2dGxoV3VBQWszTHJyajlTSnd5WjYwamQtUWVCUFBVVjhvV3hYNHp2RkctZms1MnEyMmRRclRzbEx5NE1USkpFQzhxc2xnM09MaHpVTFUxM1VWbnBFeDhYVWlVWU43Rk82U2QzMkxkVm5iUnFUdWpORXBldDl0OEc5dUVrYUFJdXdSbDRJZXlyVS1Tdjl1?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Panasonic launches made in India CCTV solutions\" (electronics.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR29ic3Zkc0NHZFpQZXN6VFVoYzd1U0pIMk5RaVdGVjcwNXBlbm55YllGaTBCeVV1RVNyakZvNG5HdFFvUjNpaHJPSkx6U3o4MHJQNi1RQUxEOVgyRG5WX1Z3NU1hN01HSnBGRGFyQi1ZaWo0V3lnNGo3Tlg2THZpcjFjXzVZSUloaWRoSFp5aTJ5bFJKbWpUQWVLdFFfakxfcFdTTjY3Zkc3RnhTUmozeFFKWUFHd9IBuwFBVV95cUxORFE0eUhFN0F4d2psOWpTZEl5M2FYZzFCVklfRV9lMVJ2MlB1QXRlLThPT193MVN6WUdZSEY5T0JQTXRsdVBOanRQUzRqaWhkUGxkd2EwYTM5R3JIQW1jN2tpd0h1WkFvQWl3Znl0QUF1dlBRYXlyMGIzWTJuX29zSXE5MUJMN01OUTB4ejh1TzVyS0lSclliNU5xWk01emo4T2g0di1Yb1FlbXZBUmxxNnEzUXdnbGx1RjM4?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Panasonic launches ‘Make in India’ CCTV cameras at IFSEC India 2026\" (News9live)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS0FPSkZKNldDVnQtOXhMY3ExRXhwLWRkRkI1TGRuSkE3MlNERmJZcnNvcGY3RmFNNVJLNUJHbDMwZXdZdFAwVGZneHhURnRVRXlVbUtHdWdGUGFQNFhueHVMUWdVZ0dlTlRsX1J1UU50Y0NON3o2OUE4dmotTGZkYzZXZmxRNjlwTFMtbEFva0dVWlVkbTNFeGRCMzYybm1Bci1WWUlpalhPZHVqS1pTYUQ0YjUxX1ZNbXBaakZIenI0NzlrWmh5N0NaN0p4dFps0gHWAUFVX3lxTFBxalQ4RVhDbTFwd0xoZ3lnQkF3cm9OX3hpbVk2SWxQNTRzUzVNYkJnS0J6TDU0emlCdUZqdC10WmtrX1p5NjJiTTZWS0dWZVQ4Wm5WMlF4T3hJMlUwLVFxYk1JVkVUSTZpVzFDSmZFUktVM3p3Wk90R3diQXdLOXdOTmtYUmxJSm5CNEt2VVBjSjJyS0NleFV4eTFCMFU2U0I3UjFNalo2LUtCbmt1YWNZeG9wcVl1b2lNUUtuVE5SM09ldmVnU2xFclE2dGVfYjBIMHR3NFE?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Artifax Launches STQC-Certified, Made-in-India CCTV Camera Range, Entering the Surveillance Market\" (TheWire.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZUlUWkdkWGJDU1ZQQjJyS19fd2MzUEN3S2ctSk9wdG1NM3JfZVZadTdoUnI3QVp5OUdHek5YZzNXODc0eVE4cGctQ091SDF4Y21fZF9lSmNDQjh5cXNHSUdZQ3c4cFNVWXhKVHMxOU5IaDI4N3lZVTFocXg0OVdrM2tB?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Apple HomeView Launches in India and Other Select Markets with Siri AI-Powered Smart Home Features\" (Indianweb2.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWVFbjBQVTBsbUZ3b01ZWTRTQ3pwOWdFVVM4M1pEWGVaTThWTlNldVhkQlVSbGRhNHhQaDF1QkU0dTFlZFdwVmFLcHlpWUJ1eWJucnZqODFwQ0tHdnRQVjBOSVBGVTdPMmR0VUR1OVBLVWRKb1BleTJGSGUzQzZEdjFB?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"NDPS CCTV Footage Vanishes: Rajasthan High Court Weighs CBI Probe In Dec 10 Order\" (LawChakra)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2VaRFA2MTZUQnd3OGJ4VjZqR09YSXZ1a1RvbjVMOEh0b0ZKYkl1dmZlYmRiTjdfdFQtRWlUaTdwX0o2V0NicE51WVhuYTE1QS1obUQ4NHFTMUdhV09OelNMeUJxcWZ5VVFiWkZpSDFpLVdhdVpGSE5LOTlFOE5BM21LR1hCanh5MjByVUNvQzBHU3A4aGNuVGVURWk3WUZ3YTk3UGJVUFpyanI3dmtBVmZjc3RiNVlUbWJNa2dJSkFGdklpdEpvY21yQ2V4anN2NW9IYlBJUGJzd9IB2gFBVV95cUxPM2VaRFA2MTZUQnd3OGJ4VjZqR09YSXZ1a1RvbjVMOEh0b0ZKYkl1dmZlYmRiTjdfdFQtRWlUaTdwX0o2V0NicE51WVhuYTE1QS1obUQ4NHFTMUdhV09OelNMeUJxcWZ5VVFiWkZpSDFpLVdhdVpGSE5LOTlFOE5BM21LR1hCanh5MjByVUNvQzBHU3A4aGNuVGVURWk3WUZ3YTk3UGJVUFpyanI3dmtBVmZjc3RiNVlUbWJNa2dJSkFGdklpdEpvY21yQ2V4anN2NW9IYlBJUGJzdw?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Dec 2026: \"Govt eases CCTV hardware rules as memory chip shortages hit manufacturers\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 5 new brands named for Smart home devices and security cameras."
   }
  ],
- "facts_hash": "b66fa1225f1d",
+ "facts_hash": "641d1398b654",
  "id": "smart_home",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Home automation' fell by 39% in the last 12 months, with Smart home devices and security cameras performing 11 points worse than a typical product."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Smart home devices and security cameras in the last 12 months."
+   "text": "Research output on Indian consumers of Smart home devices and security cameras changed +82% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Home automation' dropped -39%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name quality and performance (4 papers), price and affordability (2 papers), income, age and demographics (2 papers), and sustainability and ethics (1 papers) as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying include quality and performance (6 papers), convenience and availability (4 papers), perceived risk, privacy and security (4 papers), and price and affordability (3 papers)."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "There are 9 research papers on Indian consumers of Smart home devices and security cameras in the database, with 6 published since 2024."
+   "text": "Companies named most often in business headlines in the last 12 months are Apple (4), Mijia (4), Xiaomi (3), Panasonic (2), Amazon (2), and Artifax (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands launched in the last 12 months include Apple HomeView (Oct 2026), TP-Link (Aug 2026), Echo Studio (May 2026), Amazon Echo Dot Max (May 2026), and MagicBox (May 2026)."
+  },
+  {
+   "facts": [
+    7,
+    8,
+    9,
+    12
+   ],
+   "text": "Recent headlines mention Panasonic launches made in India CCTV solutions (Dec 2026), Artifax Launches STQC-Certified, Made-in-India CCTV Camera Range (Nov 2026), and a government easing CCTV hardware rules as memory chip shortages hit manufacturers (Dec 2026)."
   }
  ]
 }

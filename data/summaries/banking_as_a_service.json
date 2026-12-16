@@ -1,44 +1,96 @@
 {
- "at": "2026-12-05T15:13:05+00:00",
+ "at": "2026-12-16T02:00:12+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "2 research papers on Indian consumers of Banking-as-a-service are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Banking as a service': 6,853 in the last 12 months, -43% vs the 12 months before; the median product changed -27%, so Banking-as-a-service did 15 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "3 research papers on Indian consumers of Banking-as-a-service are in the database; 3 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); price and affordability (1 papers); usefulness and ease (technology) (1 papers); quality and performance (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); quality and performance (1 papers); perceived risk, privacy and security (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Kia (4), Citroen (4), Honda (3), Inflection Point Ventures (2), Hyundai (2), Creta Electric (2)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Banking-as-a-service."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Citroen (Jun 2026), Citroen eC3X (Jun 2026), Tata Tiago EV (May 2026), Kia Carens Clavis EV (May 2026), TVS Motor (Mar 2026), Maruti e Vitara (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlltVDhUTGNXX0R5cFNGMkRBbXJGb2dDdDVLNndaS19yM1dJb19DUkRTcjVkOHhlQXNyNkhnckY4N2FQeUN2NmdvZmVZWWQ0T2EyZExtUjRuODhLYjhGbGhVZVhnS3BkdHI3VjJEZ1kwMDUxcTFmRFVLMEl4U0w2UzF5b09FNFM1S21IZnhCSFowZlNIQ2ZJUTRXX1JaeVdxa2NFVWlMeGtkZV91M202QTEyMUsyZ2YwYlRGcXJjVlJmZDN6X0cteEFVZnNsUdIB0wFBVV95cUxPYUJ1a2ctTG5LR0N4TEktaDJ5VTNPNkZMbkxBV2xtWHBnVVFwRVB0SzY2WERSRUF2d3UzdHVrYWxHQXNROVRhakNmWk1TajA1TXVVX0FNdnIwOTNicVFzR3pwYmkxZFJyMnpWN09kTHdaSGNlcGtuNmVQUUJwTWNZNmtWeTVSbXNRM0NHLXdQUnpGOFJvWUVvRDM4X0VzdFpsZzdfVU1KT3lxTy1nMk5Zek9kSWhOcV9Sc3dNNnhOd2I4dGRGMlliLUhpa3RiYkJhQUR3?oc=5",
+   "n": 6,
+   "text": "M&A headline, Jul 2026: \"5 most affordable electric cars to buy in India under BaaS\" (HT Auto)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPemtfbkZCaHVMV0VyM1RFajM4V2hKenB6SWF5cXp2RHRrXzhQNzlvOUJqcXpZS19XbWNVTXE1cUtYYjBhOGJuZW5lNzJnWkhESnNvdEVDMEJqSldQcTY0SFlSZEpyaHRYZ1FoU19TZGt2ZTAtZUluTXpPaVN5enlDREJ0emwwaHlDdE9VbU1pSHpiV2lpY011VUdIVGFCSUN0dkVaTDRYaDlQVEdPN3F3dV80SHBRdXhNNUxOaHlrZGRrN3JGTUtzaDQtMmxjelNURU4xUFgyQVZmYW5ZQTBQWA?oc=5",
+   "n": 7,
+   "text": "Funding headline, Jul 2026: \"Indian Space Tech Startup BAAS Technologies Raises ₹5 Cr in Pre-Seed Round Led by Inflection Point Ventures\" (India Technology News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWxISF9TVGp3QzA4bDhHUmdPbmtnWTdxc0VMemFXU1hSamgxWnFSS2ZpRlIyZmVVT2w3dUpxNGtib1ZtVnBRV05tZDhQWTJ6WV9TblRINTF3R19xZEFsX2FweUk4aW5Dam43V25OYlc5cFhQeng3TE4wS01Oc3U2OEgtWm5fZFlBWjJvd01aSkt4d2JGYWJaTWZCV09BRUQ3MVRvOGFUanBWZHd1NXhmTjZvS0xlX2M?oc=5",
+   "n": 8,
+   "text": "Funding headline, Jul 2026: \"BAAS Technologies Raises ₹5 Crore to Build Reusable Launch Vehicle Platform\" (CXO Digitalpulse)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lMHNiVGJUd2o2bXdnSEtxOTdHWmdqVGpsQ1RINk5jYzJLbXBrb3B0MC1CZG5BSnhtLWQzTG1WY1dMWGNCbUZfLWdaMUVEQkdmWEVYWExveVYtQXZYbzlWaEx4R3BacUVvRl9FbEtrTXY2Yzc4cEdnMA?oc=5",
+   "n": 9,
+   "text": "Funding headline, Jul 2026: \"Indian Space Tech Startup BAAS Technologies Raises ₹5 Cr in Pre-Seed Round Led by Inflection Point Ventures\" (SugerMint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS1h0RVlxdi16U2xhMV9wR1lvOF9yYlFRV0d1UHFIZko0LU1ncjFkcElPeEZnWnFCR010TktNRi1qbm5NMzRMOEwxTXZSOWQ1bWN4VEN1NTh2VFQxMmo5RmZGWkU3bGdaazhXTTJFM2J0UHpaMGdMdlV5WGM2NE4wbjI4d0tEdm0tYWl0ajRnT1IySDU4WVJRUDFlWjdycWQ4MVRrb1RUZGdKdk5YbDU5ckZmbHhjWlFpRWxDUk56cnVRRkJpTFVaYnUya2tlX2J4bUVz0gHYAUFVX3lxTE9Na0tvSnR6SDBPV084bVJ3bm91U1YzaTFlT3NTWG9TR3hTODNhTS1OWlN4d2ZSS0xEX3VFLVk4RXo1NG1tWVpLMnhTczNfX2VYTGhwWlFGVHdqbmZuU18tQUlidHZ4MERHVVVHbHR1MFhIeWdlQ1lKei1DSmhyV2ZNVmVGV1NvMzE4MnlIWndUQ0ROSmRTZ0pwQktYNDExTFFBR1MwaXpucFU4WVExNGFGWUtxUm5DNmRkQy14M0dwTnE5TXFEaUtsb2lWVkdzQjZmOGpoalJ2WQ?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Honda launches Alpha EV at ₹18.99 lakh; BaaS option from ₹10.89 lakh\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOEYtSV9FNk9qcF83Nld2LWVvSGx6c1d4ZVpCY0pmMUtjM080QjdwQjJtOUpQREU0ODNqSTFjZVpBczNhVmQ0QUJyYUVCS2VMdFAwQ21xRFdGelc0U1JmRVgyVGJXa19WRlJoT0V4U25XU2dUX1NkeTBiN1hfZll0MGxtV2pfSFNDZEJTSmhSUGZjVDBRYXhHenFzOTh2TEMweGhfelFGRmJrLTJ5aG91NFZpUFNxUmc1X3dkSHlBelQtVWfSAcMBQVVfeXFMTzhGLUlfRTZPanBfNzZXdi1lb0hsenNXeGVaQmNKZjFLYzNPNEI3cEIybTlKUERFNDgzakkxY2VaQXMzYVZkNEFCcmFFQktlTHRQMENtcURXRnpXNFNSZkVYMlRiV2tfVkZSaE9FeFNuV1NnVF9TZHkwYjdYX2ZZdDBsbVdqX0hTQ2RCU0poUlBmY1QwUWF4R3pxczk4dkxDMHhoX3pRRkZiay0yeWhvdTRWaVBTcVJnNV93ZEh5QXpULVVn?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Honda Alpha Electric SUV Launch Price Rs 18.99 L, Baas Rs 10.89 L - 51.3 kWh, 502 km Range\" (RushLane)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3c3cllJUklNMnRzcjdUa1piaG8xa2lSOXV3amhuaDJLaWtvRnd0LXg2QXBtdk5zUE00NGJSX3U2UUlUbHA3V2p0SVBDXzNkcWdjSGQwRW4wNWlCRkFQM19YWUQ4WWhkY1VleTFoQVEtRGRUeXJ2bVJidllrb3ZlN3dIZEJlN2duVFNUS2tITjNpQ3ZVSm9yNGdjQkJUT1o4MnNHdklrNDFyMHEzT3hQY2lRRQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Honda Alpha Electric SUV Launched in India at Rs. 19.00 lakh\" (CarWale)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 8 new brands named for Banking-as-a-service."
   }
  ],
- "facts_hash": "0ab12e7da650",
+ "facts_hash": "83090ee3da80",
  "id": "banking_as_a_service",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    13
    ],
-   "text": "Two research papers on Indian consumers of Banking-as-a-service are in the database; 2 were published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); price and affordability (1 papers); usefulness and ease (technology) (1 papers); quality and performance (1 papers)."
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 8 new brands named for Banking-as-a-service."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Banking-as-a-service."
+   "text": "Research findings name brand image, trust and loyalty as drivers of buying in 2 papers, while quality and performance are cited in 1 paper."
+  },
+  {
+   "facts": [
+    10,
+    11,
+    12
+   ],
+   "text": "Honda launches Alpha EV at ₹18.99 lakh with a BaaS option from ₹10.89 lakh in Dec 2026."
   }
  ]
 }

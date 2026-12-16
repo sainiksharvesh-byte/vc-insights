@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:14:03+00:00",
+ "at": "2026-12-16T02:02:10+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "8 research papers on Indian consumers of Biscuits and cookies are in the database; 2 were published since 2024."
+   "text": "42 research papers on Indian consumers of Biscuits and cookies are in the database; 7 were published since 2024. Research output on the topic changed +56% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (4 papers); habit and familiarity (3 papers); quality and performance (3 papers); price and affordability (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (10 papers); brand image, trust and loyalty (9 papers); health and safety (8 papers); price and affordability (8 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: DS Group (7), OREO (3), Anmol Industries (2), Parle (2), Reliance Consumer (1), Amicus Capital (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: DS Group (8), Britannia (3), OREO (3), Reliance (2), Anmol Industries (2), Parle (2)."
   },
   {
    "link": "#entrants",
@@ -38,62 +38,67 @@
    "text": "IPO headline, Sep 2026: \"Biscuit maker Anmol Industries files ₹1,800-crore IPO; makes second attempt after 2018\" (Fortune India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOSGlEcVEwNmZOLXctWEkyS1hSMGlOMFU0M19Eem5tbzd4UWZid0JhTVhrdzJGb2JHUlpWNTlwTk5WTWNUWnUxYVQ0eUpnS2xnMUNsVjNTNnVZNzVNOUdEWGNFVVBrTkpfQUpDRXJjcEt6MEYwNkpHSGVjcUlZS3ZqbUtCenVRSEtBUHJLRnBqRHlaUmtETFQzb29wcXBlLW9MdVlkY3FOLUdBNzNEYTIwSlhEX1hISkdIYnNxV2tLMmVzZmQ5UWhBU2NNeHlYQUZkaEdrNnZWdWVSLUhKUDl6eEdha0RXWDRmWGE0dXUyZGxpQjF0WkNQbGpReWo0T2hjVlhDMW9HcHBEN3RRQXJnenFtXy16UdIBmwJBVV95cUxOYTV2UGZvMTV6ajRZWDZZRmI3MmhYaWdyZDNJbHI2aG43d3VzOHQ3OGJwWlJ4NXRlV0tkWThnc2hCY21WR2NfNFZKRnQ2UGtadHJFdk1OOG1peW1sQXgxcTFmVlYwMTJuTU1Za0d5VGFlYVpGNnhNcmFqblJ1WXJ2OVJyRzZ5MUdoSDN6cVFBdndKLUZ0TGpnNzJlUmM2SXgwbkNQblJYQWZfWTFhSll5Vk1BVmx6WUxQSHVRSWlKRGxCTlpGUjNRbzFuamxGdDNBMnlTWDQtMnNuZ21xZmxwOW5VTG5ZM284Ukh3UGVoVml3OHVxZDgzVVY0MFUxMGNwLS01dzA4NlNYUmx4Z2FZVERNUmplUzMzd0tn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmNZYmp3N0pMSmdTaGdNNS1PekZhaEo2Q0EzOGFvMWcyVEZTQnVENTUxREZnMTNMc2RxOW9hVEMwWS1uOXlBZmFPOGxSdWlwdXRzUmVMYm9WWksydGU4YXRBcmRObndxR3pXZG5mR0N6enNucU4wVF9zTnNxUE9yQk81RDJzU1lpYmR6aktvQ3pIUnhuSFJ6UlRIQXJ3QXVQY0VNNlZLWlB4LTVCMm9wZFBIN2kwVnPSAcQBQVVfeXFMTXhhM1VnM0lrMXJQd2xaU2xnMm5yZ18wME5wS0M4OGJjd0pidFZneTFUWmFPdktiWnF2VDd5X29HMkVaNldEcDlfMEVlQ0NNWkFFX1JHb0pReUtKZXBtTDFsMzh6MG9ZUUtDSEVCaUtZd3l2blZpbEVqMmZZYUJIa2ZGazZsZEd3U1lfT2VfUmhvbU8tUVRoa19fMTlJMzBOTWRENnBCb2ZvLVdKVnl1S3FZTEEyZ2V0eG82MkFzd2pKZ2ZQbg?oc=5",
    "n": 8,
+   "text": "Launch headline, Nov 2026: \"Why Britannia isn't losing sleep over Reliance's entry into biscuits\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOSGlEcVEwNmZOLXctWEkyS1hSMGlOMFU0M19Eem5tbzd4UWZid0JhTVhrdzJGb2JHUlpWNTlwTk5WTWNUWnUxYVQ0eUpnS2xnMUNsVjNTNnVZNzVNOUdEWGNFVVBrTkpfQUpDRXJjcEt6MEYwNkpHSGVjcUlZS3ZqbUtCenVRSEtBUHJLRnBqRHlaUmtETFQzb29wcXBlLW9MdVlkY3FOLUdBNzNEYTIwSlhEX1hISkdIYnNxV2tLMmVzZmQ5UWhBU2NNeHlYQUZkaEdrNnZWdWVSLUhKUDl6eEdha0RXWDRmWGE0dXUyZGxpQjF0WkNQbGpReWo0T2hjVlhDMW9HcHBEN3RRQXJnenFtXy16UdIBmwJBVV95cUxOYTV2UGZvMTV6ajRZWDZZRmI3MmhYaWdyZDNJbHI2aG43d3VzOHQ3OGJwWlJ4NXRlV0tkWThnc2hCY21WR2NfNFZKRnQ2UGtadHJFdk1OOG1peW1sQXgxcTFmVlYwMTJuTU1Za0d5VGFlYVpGNnhNcmFqblJ1WXJ2OVJyRzZ5MUdoSDN6cVFBdndKLUZ0TGpnNzJlUmM2SXgwbkNQblJYQWZfWTFhSll5Vk1BVmx6WUxQSHVRSWlKRGxCTlpGUjNRbzFuamxGdDNBMnlTWDQtMnNuZ21xZmxwOW5VTG5ZM284Ukh3UGVoVml3OHVxZDgzVVY0MFUxMGNwLS01dzA4NlNYUmx4Z2FZVERNUmplUzMzd0tn?oc=5",
+   "n": 9,
    "text": "Launch headline, Nov 2026: \"Reliance Consumer expands Independence biscuit portfolio with nine variants\" (ET Retail)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakl3aG43QkZteUtpRzMxcXlJWG80elY5U1QwUkxCdFRLTFVBQmcxSkx0SUJiRmRDRlV0dGJpQ1BnXzRVdENhWDgtVk5hQTlybmh6VXdIYnRxaTFpQTBvLXFUaEU4QkpJbGphVlFvN0t5QlMxbVVmUUhGQUpka1EwVzdMeTRfNUlEWDkwUFduQzAxOGpuSWNFcGhZdlNLN0ZncmpJZUlLeXZucXNaVWNXRWItMVpBTWVtY1ItRXFNakhCc0FMVGhhUmZUTEVXX1pNeldZN0d6Nm1JaU5UTFUzMTBHVE91c2VVSFduNlowaXhUMHIyOFNv0gH8AUFVX3lxTE9yZ250ZndQZGgzOWNyeXVvSWdWSjlwUG10RERnZlNpczY4Q3MxTGJnRXhoeTVwbnJDalNwQ2tfY0hoSUxZaEVLWWZPUDRrbmI0U3RaeEstSEJwTWxHX0lGbHZjcnV0blJ6RndPVVdTejhidE1ybFlHdGFsSWRqODh0aTVmQjJKd3hkRVpZdjBOTGFFb0VRYnk2ZllIT1lRbEVwemZETDU3TzExNWxaQ3FfdHZPSXBwcW1kSDlDdjM4THhGN09wbUtWRGk2WElmRVJac20yekdpUjNoSTlXVkp2Qzl4Wjh2V1lsTXRkd2NOdVlmRVdHc2tLSEg3Tw?oc=5",
-   "n": 9,
+   "n": 10,
    "text": "Regulation headline, Oct 2026: \"Priyagold biscuits ban: Why did Nepal ban popular Indian cookies after FSSAI crackdown? What is the main issue?\" (Livemint)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV3d0ZGU3a1B6NGw3Unp2WlBwa1BkcWhIVUpHUDR3YjJNcVNiY0dLNnNrTDYxMF92alhFSE5RNmNkQzdHczZjVVlvTVQyNXRQbFkzZ2d2eE5sT2FVZmFHTTNHbnRKc2NPeEs0dUxsWHVyM2l2dk12NFdITFZRVFBCX0lvTUdOTEtQcDdlLVc3NTBHQ1FLUll2YmMyS0w2d3FjcnFINUtWX28xSVlOMGl3Nk1sbG9IVXJRS3Nj0gHCAUFVX3lxTE1ndjZPZjIwYXJCRFVrVUFxQ25ldG8yeVY4ME1QYUh3YkpvN1B5VGR6MW51RENLSVo5ZmxEcWQ3YTJNdlIyeHh0SE43RmNnTnNNc3NmMGhFWDREVHF5N3dHdzQ2S0paOVRDV2ZuYlc0dHVkdmI0V29rNTdpQld1enhMREpPdnVHRWE3YlFqYUZWYm4yTFFHOXlyWHlfY1gxOS15Q1pmaUdpMWg4TVhvcG5nbmFnc1oweDJ5V25kSWlGUUZR?oc=5",
-   "n": 10,
+   "n": 11,
    "text": "Regulation headline, Oct 2026: \"Why Nepal banned Indian biscuit brand after emergency meeting\" (The Indian Express)."
   },
   {
    "link": "#entrants",
-   "n": 11,
+   "n": 12,
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Biscuits and cookies."
   }
  ],
- "facts_hash": "fd748e8408d3",
+ "facts_hash": "1057fc54d19f",
  "id": "biscuits",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    5
+    1,
+    2
    ],
-   "text": "In the last 12 months, the category saw two new brands named in news headlines: Anmol Industries (Sep 2026) and OREO (Jun 2026)."
-  },
-  {
-   "facts": [
-    8,
-    6
-   ],
-   "text": "Reliance Consumer expanded its Independence biscuit portfolio with nine variants in Nov 2026, while Amicus Capital is in talks to pick up a stake in an eastern India biscuits maker in Oct 2026."
+   "text": "Research output on Indian consumers of Biscuits and cookies changed +56% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Biscuit' dropped -28%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name brand image, trust and loyalty (4 papers), habit and familiarity (3 papers), quality and performance (3 papers), and price and affordability (2 papers) as the most often cited drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (10 papers), brand image, trust and loyalty (9 papers), health and safety (8 papers), and price and affordability (8 papers)."
   },
   {
    "facts": [
-    2,
-    1
+    4
    ],
-   "text": "The database holds 8 research papers on Indian consumers, with 2 published since 2024, but readership for the English Wikipedia article 'Biscuit' dropped -28% in the last 12 months."
+   "text": "Companies named most often in business headlines in the last 12 months are DS Group (8), Britannia (3), OREO (3), Reliance (2), Anmol Industries (2), and Parle (2)."
   },
   {
    "facts": [
-    7,
+    5,
     9
    ],
-   "text": "Additionally, headlines covered Anmol Industries filing a ₹1,800-crore IPO in Sep 2026 and a Priyagold biscuits ban involving Nepal in Oct 2026."
+   "text": "New brands named in the last 12 months include Anmol Industries (Sep 2026) and OREO (Jun 2026), alongside a Reliance Consumer expansion of its Independence biscuit portfolio with nine variants in Nov 2026."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Recent headlines mention an Amicus Capital stake talk for an eastern India biscuits maker in Oct 2026 and Anmol Industries filing a ₹1,800-crore IPO in Sep 2026."
   }
  ]
 }

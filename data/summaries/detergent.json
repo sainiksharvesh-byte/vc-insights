@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:18:24+00:00",
+ "at": "2026-12-16T02:09:02+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,44 +10,54 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Laundry detergent are in the database; 1 were published since 2024."
+   "text": "34 research papers on Indian consumers of Laundry detergent are in the database; 7 were published since 2024. Research output on the topic changed +14% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (1 papers); price and affordability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (12 papers); advertising and promotion (10 papers); income, age and demographics (8 papers); convenience and availability (4 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: RSPL Group (2), Vishwas Ki Pariksha (1), Ghadi Rapid Wash (1), Wheel India (1), Behtareen Safai aur Khushboo (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVXlGUUwzWl9jdnNkelVUSGlSQ2o3akN5Tm80NDZLUWZUb1d5YWxhcld1VU1QMmZGOWNta0VsXzJlM0V3NVJOaHhhVTZ5dWFwZVZabVdJc0JpWEpDMDZyWnphdk9LZHRpSDQ2c0x2UExVemIwZ09OZkpab083MTN4WkVHdm1pNHVOMFMtd0lsa2Vwd2doaHRrZm02UnlqTG5zUU93ZW4zSjl6QUE0NHp4NVBrM19VdzVo0gHGAUFVX3lxTE5NbUQtOWhHYWxxSjQ4VDkzNENNVloxV0hMRmxKSjBDZG1mdFZqTDNuTk9RbkVpdGtmc3lzLU1rMWV0bkNEekpfTmNzZUswSmtad0R6VC1DNGVka3VwOHREZ3Y0a1duTURsWXNFRkNrZGZhSTFTLVdWclNKN2lrMHBraVI2a3VFTW9sRHhkWGxfUkJDRmIxTjlpT1dteDJTVWJUYlg5d1Ntdzk1NHlieURfLUttQTNOcDktQUtkeldETk83d040QQ?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Feb 2026: \"From Detergents to Noodles: Why Your Grocery Bill May Go Up Despite GST Cuts\" (Outlook Business)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 6,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laundry detergent."
   }
  ],
- "facts_hash": "7f05dcacbd80",
+ "facts_hash": "e570723b5a84",
  "id": "detergent",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Laundry detergent' was 35,695 in the last 12 months, which is -28% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Laundry detergent did 1 points worse than a typical product."
+   "text": "Research output on Indian consumers of Laundry detergent changed +14% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (1 papers) and price and affordability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying are sustainability and ethics (12 papers), advertising and promotion (10 papers), income, age and demographics (8 papers), and convenience and availability (4 papers)."
   },
   {
    "facts": [
     4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include RSPL Group (2), Vishwas Ki Pariksha (1), Ghadi Rapid Wash (1), Wheel India (1), and Behtareen Safai aur Khushboo (1)."
+  },
+  {
+   "facts": [
+    6
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laundry detergent."
   }

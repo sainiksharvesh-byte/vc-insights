@@ -1,35 +1,128 @@
 {
- "at": "2026-12-05T04:22:54+00:00",
- "dropped": 3,
+ "at": "2026-12-16T02:06:15+00:00",
+ "dropped": 0,
  "facts": [
   {
-   "link": "#players",
+   "link": "#trends",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: APAG (1), Cremica Foods (1), KFC (1)."
+   "text": "Readers of the English Wikipedia article 'Condiment': 74,750 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Sauces, spreads and condiments did 0 points worse than a typical product."
   },
   {
-   "link": "#entrants",
+   "link": "#research",
    "n": 2,
-   "text": "Brands the news calls new in the last 12 months: Cremica Foods (Oct 2026)."
+   "text": "27 research papers on Indian consumers of Sauces, spreads and condiments are in the database; 6 were published since 2024. Research output on the topic changed +10% in the last 3 years vs the 3 before."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdUc1R3o1LTV6dDlvekszdWlSaGNlN2RzYUtLSFRwYzdXQ2F3bGhURVBId0xkY0ptcS1LQm5wT0MtZHdHN2xvZ25JVTViU0VrWFQtbmlBNk1zOGdfSlVOdGY1U3R2bnlHRlNXRzQ1empyQTRDQzA3OEdVa1dSQWZ4TnluWC00TE5tc3gtTkVJUVlsQ3ZNRC1Qal82RVFtUW4zSTVFbFN3YktILWFGV0NFclVfMWhvSll0MjJXeWdSdkFkMUNnTjhBLXItaTFvREZvVXd3S1Bsa1bSAeYBQVVfeXFMT1VqUS1mWkhSWVJpcVE4dm9ZRHlZamtYQzltbDdRSzFEYW1rZjhyUmR1R2hRZVdPQkhvb2pQVnNmb2swN08tZVpuQnZOc3V0SFROc1FXR3I0NEsxMFpBLU9uN0JRWVR1SFBKcGw3NDdUazlVTl9mbS1YZmZjVXFtekhZZ1JZWk5JYVFQb1FrNEE5clVpOG1kaGV0eEhJNmE1bno1TmRxTkN3QVZ5WEkxb2NkNVBacGV4Uy04enFyVm9oaUNlVzRsM1owZlhLSmowbXVRa1pEZHd5VmtOb2k3dlRDb2lWOUE?oc=5",
+   "link": "#buying",
    "n": 3,
-   "text": "IPO headline, Oct 2026: \"Cremica Foods plans ₹600-700 crore IPO; targets global expansion, new products beyond condiments\" (Fortune India)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (4 papers); brand image, trust and loyalty (4 papers); quality and performance (4 papers); packaging and labelling (3 papers)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOW1xakFMRnpJRVFlOERubmdieDNtQU1DZjkxcGRZNVJSMGZhcVlJRFV3X285TjlOSGFXZWpVSldlTGpULU5yY3FWenlLMG8wUmpQdUZJb3VMQU55M1B0clhHWllpWExBVXpyZGxULVItOUpGYWNCbjZWUkVVQTVyNzZsdW1zVV9uT1NDbnNJbjAwQlU1T1hwZHpWdnpOSzTSAVZBVV95cUxNVWtOd1BTTzBHUEZQVTY5X2p5Tk8yM3J6cmZ0dHBNMDgyU2FXMkJMVDVad0pEejUtLUV3MkJIZm9FbDJ2a0xSNHFqMklGa3BVR2k5OS01Zw?oc=5",
+   "link": "#players",
    "n": 4,
-   "text": "Launch headline, Nov 2026: \"APAG launches premium Soya Supreme sauces, mayonnaise range\" (Business Recorder)."
+   "text": "Companies named most often in business headlines in the last 12 months: Marmalade (9), Sauce (9), EDT (2), Brightside Craft Whiskey (2), KFC (2), CavinKare (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Sauces, spreads and condiments."
+   "text": "Brands the news calls new in the last 12 months: The Whole Truth (Feb 2026), CHACHA'S Pickle (Jan 2026), Dunked Range (Jan 2026), Ruchi Pickle (Jan 2026), Loopie (Dec 2025), EDT (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUdCOUltQW5Pd0Z2bFpvcnM0bEh4UkdibkRZLVhNQU0tRUh4SkxqU0ZWSkVNMUdqWndralhLQnF2ei0wc0hzRjI2Mk5vY21XdzU2UENITFc5VzQ4UEZGdEVrN0RGREtJcmZ4am1ZNTctcUpodVcxY1BiY25UZzE5ZWtTUU9KaTBIS3RacjIxaVhORUs2U0xSWlEtMDZEaXR5SzRIdEFHVGsyRDBRdFVRTlBhMXdTdkZiQVBrY3ZPRG8zQQ?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"Marmalade secures fresh funding to scale India drinks play\" (food.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVlVBNkhvd2lhenhKR2VvdEUwemdRSlBxejk0VTluM2NNN0VJRV9ZeGFuT2ZCRlpUQXNXZ2FLVGYwN21lOWtDRmFCOE5LVVZnamE5ZEVZaG4yS0o4WGgzd0xINWFJaE1yODZmR016a1NLdmw3UjVOeERiN043Uno1QlhaZEZXMDdWbWRyNmlNdXdVZw?oc=5",
+   "n": 7,
+   "text": "Funding headline, Nov 2026: \"Hyeglo Beauty raises ₹7 crore in seed funding led by Sauce\" (India Retailing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQYzB5T09fNjJzVXhiNWZiamxCTjFIV2t3eEVJa2xDYW1XcEp1MjRjM1hhSUtCX1RoazNDY1FHYTE1VHNuRGd5WHhyOU5zOGJUWGl4dWQ4WENaZmFzTGR0MEpHSEZrRjVpSFo1X014RU5ZVnFuNmJPMFFOMEhrT2g0S2hwYy1BMGpHOFVBSWxuWGNaZE15VFdrVjBxOW14V09yUy1fUFlONzNYTlhkME5admhRYl9fbmdEZWZJMlZia19wQzd1c3VSVUJhUjB3SC1jek5vcDNWUXhYUU1KdDVVNnJMM1hKb0dtUmU1eUR2Q1YzU3BtVURlNnFJNlFzWW9pVzVjeEhMWk83WXFkallGWWxtQnlWREhYdGpJTXMwVHZhUk5yTnY2ZjlGZm01eHlkbWxXUHQyVUtZbnpqb084MTVwS2ZVUjVxWWppcUhGYVPSAdYCQVVfeXFMTVZRakJ3b19LWnNQd1pMMk9IVUVRdkRUbUlFcEo2UGgxd3U1OUlrcHZqXzVQWlZoQjlfWnFNZ25NbjE3cHdHX0Z1NmRKQVdRZTMxZjlUM3VqSUVUdHBJQUZtU2ZBMWZmczhSd2lmNjhQYzRsT2NXdTJpTjJLeVVONHVFYnFNa0pvS2txSzludXJIWDc3WWFiYWdualFkcUFXUkpqYnB5a2NqcXdFNnppUUdGUWVnbDJjVkw5UnI3OURDTS1MVldralNTTVRlSWJCRmRnZjNaZEp0MDN2MjZZbHFOZEhNUWtwaUR5bElKNFEtZi1fQ2dOam11bHc4dzdfRURlT2RGcHl5enZXTVA3M3NRXzNnM0RVUWRwMGdRa21MbGNMZWN0WklhUndXRnluNXVuVm4wN1BnZmVEZkxBM3F0ZldFczVTa3FoTVpDUWJQSFNPSER3?oc=5",
+   "n": 8,
+   "text": "Funding headline, Oct 2026: \"Two sisters turned their mother’s Afghan green chutney into a national grocery brand as Maazah raises $2\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVE5ORDZwV29CTmlzSHhXTUxwZjUwbmJ2V2Z5a1d2ZWYxSE1MRGFSang3bEhuSHhxS0UzdmR5cmRkYVVuV2taTEMxdF9EOVhKM3p3aXpXZkVDOUhqMDZWZi1aa0NxNUowMHFmQUxwWmNTX3M2OTViM0hEdXRTdFk2RFpnMzl3VkEtUDUzVEJlOExrc3kzcmplVG5XSjlqVGdweS1uRWNFMUhSUms5c2l2bWhIdllGNDNsRWFCSlhnQUlYMHdSdnpocEVRSHQ2WkRpckFRYtIB1AFBVV95cUxPVE5ORDZwV29CTmlzSHhXTUxwZjUwbmJ2V2Z5a1d2ZWYxSE1MRGFSang3bEhuSHhxS0UzdmR5cmRkYVVuV2taTEMxdF9EOVhKM3p3aXpXZkVDOUhqMDZWZi1aa0NxNUowMHFmQUxwWmNTX3M2OTViM0hEdXRTdFk2RFpnMzl3VkEtUDUzVEJlOExrc3kzcmplVG5XSjlqVGdweS1uRWNFMUhSUms5c2l2bWhIdllGNDNsRWFCSlhnQUlYMHdSdnpocEVRSHQ2WkRpckFRYg?oc=5",
+   "n": 9,
+   "text": "Funding headline, Oct 2026: \"Lab-grown diamond jewellery startup So/Facet raises Rs 10 crore in Seed funding led by Sauce\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQXdROFBkellFQ281STdrMnJPcHcydTZNVU1SdFo1UmYwNVZXYnBDbnlYN25ORUozTjhWYVBXNVB6MmRpaDRkRVhNLUVYS3I2RVZzRFFpOEw2eUc1TnRTa1NnaEc2VE82ZlBmaG55WWV4QmhKV0lKX0xROHNfTThHc0E0aW01RklzLTYtTGZtajcyNE0yazRrdWhWOXkyazdNemNzbS0wZjE1UWVjVEpMRUdrNUhLc3ZwbTdDTEx0SHcyNUU5dlkwWU1pZXpFZFg5bnF0aA?oc=5",
+   "n": 10,
+   "text": "Funding headline, Oct 2026: \"The Stack Raises Rs 21.5 Crore in Seed Funding Led by Sauce and Others\" (Siliconindia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOc2dkY2I3RzZWQUQ1eVBtOURHTjdkbnN4b3FnWWpqbVBuWWhUMnhVZkFUNTZqMkhrZWhFQ3pxSTEzNVU2UU5ocTZRQldVSnpILWtvM0xsOGxyNWJQN2Q4OWVpcV9ZNTZ3Z1NhZzRGUmxJSVVBMFV2Z0d3bVBfdlI0bDZxa2FVcGgzXzJaOTlGUzJqR3VJT1VaUGRzNm5HSzdTVWpLTktENWFNakxZTnNnNTNnUTJsTWx6VUd5bUdDQmRvWU5rUUZrMUJRdl9sQ2dMZFc0T21RdW56VmFJZ0Jabm9QdkN1OXBjQ3I4ei13MlNSckU4YTBxLUJGbHVkSHhrYUNCdkNEM3VJTVJMLXU2am81ZHhINnV4dVNkQ1g1X3k4Wm0zbmJZMFNRd09aS3FOSkZkQmdZTFlPZlMyUEVCTGJIVWI2Sk5KZmU4TW4yeXAzd3Q5TmM5NG9pazQ4R0xPTW54N0EyYndVeXFnenRvNkJRdlFfSjTSAfwCQVVfeXFMUFdRSDhac1ktVEUyZmFkbC1HZEZSRl9fcHUxTmFRSUZIMTd2WWZGeEtVNGF4UHBXdmpfTUdNUFFUTVNNRjdSbHdKNVZPOU5lcGNFSS1OYWpYRmJpTUl0aVg3TEtQajhMNF9kc0hDV0hlVHFSNTJ1SHpmem44STUtNkRON1NlcHF4OWh6RjlfdFVyZnItS2xwc3NmZmg2RkFyZnc4VE5UMFBnanJ0Rm5uZ1ZwNHZTaXFpcVYwV0NZd3FZNTk1SmNkejJwWXdDVWtKXzNLQlFNemJpN0Z6cS1GVHlvSGZhWVBrU2xqRXF1NVRJbmNqQ0Z3bmR3cXg4QmtkOVBkQnpSSnh1bnJaYXowNkNpSGxlQ2VEaExmZEhaNmt3MzZMQ2RrOWNVTGJVRXBxdXowSFZqVjF1THVwZllYWS1QSGtBZG5WQU5wS3d1S3ZvVkxZQ1J4b0N1SXhBVGpXZjYySU1Qa3c5Tm44ZEdhZHVsOHQxYVdmWlVxalY?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"What's Adani's secret sauce? It never stops at the business it enters\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVEpkUW5sdE5GMWxyMlExN1QyRHF0Sy0wY1hGNmlQRTVZbVp4dE9wXzJnWWpSak5wS2R3WUVlRzU1QWJhTjc4WG00S3d2c2Q1N1Zyb083RE13aW8tYjhQenFuSXNuRjhrSDVWZjlJdWV5aFlSQUJqUngxVEFpbVM0ejR4Nk14RUdYZkZabFRqRmEzYmcyQmpQeUVHRDVIUHN0ZGRIWEtUN3JKUXgtZWVRamQzeWxiUEFrY2c?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"Venky's brings a spicy twist to mealtimes with the launch of Chicken Pickles\" (indiagazette.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZWnZLNzFTX3ZxekRRUzJJUHdGQzdVT25oRENzcU1vN1RXajBfNmQ3bjdkMEFZRU1sdkIzVF85ekV2eGxlcjBDNWRJdVRwWVRxcTIydVk1ZHZXeTlIOHZ4M0VEaGdReVNIa1hKeHhQb213NHlwZ29teVlTTQ?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"Popeyes launches limited-edition Halloween menu with black Haunted Sauce in India\" (MediaBrief)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcFctNFdKMk9ybjR5QktGbDkzaHhjMkVzOVJGcUdFem5jVFp6MEZ2anlQZTQ2aTJkb0tpRzl6MGdSWjdwTm9NSVdYRkNmblVUZUZXblhyejBwZkU1MTNlMzRPUWVEN3VXQWQ5NkNzNjJIcldLVHo2ZXcwWk5CaTFrMG9Xa2pDTzU1QjdZdnVWX0lnSkQyMHgtM2ZadGpZRllTVDVJRjNic1V5MFU5RzJBUmNfeEtDTEpYVjhHZDN3eW5YY21jV1lkd1F2TDBoV1ByNHpKY2wzdnp2QVdlSndpTUZoVVU0N2hm0gHuAUFVX3lxTE00Q1gzMjBBNzcwVy12Q0ppZHc1Y29rSXRoM0FCWnlLTlVFNE0zRm4ySjh0dVllU29nbFdzeUU3SDB6bEpwaVFBVWFScUYyaUlTNHdHTTJjcGJSUFdmVTJvNTQzQ3drZm42SmJERE82RnZLb1ZicEE0WTZnd1BKQnhjdUxzU0d6YnRrMldvRTV5d2VySkdTaE5HRWZwS3BBZl9OQWtxVkpsdy0tM1oxUmRYQ2c0cEU3ZHExVTlPT1BNUko1aElEaTB3ODFwSUdpWDQzR2lPcWNRZmk2NVRlQURQazdBWVQ0TVF5VmFYVkE?oc=5",
+   "n": 14,
+   "text": "Launch headline, Oct 2026: \"Beyond papads and pickles: How rural women are building a new enterprise economy\" (ET Government)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQTgtcVduVW8tWGtEdGJLbzQ2QUpBMkp2R2R1bXNWb3hGeHFHRG04eUx1VXRZUGhTLTk5QS1SR1lVdnR6dUNtellPcXlNWHlKU0VLX1k4ek1oXzlFVXFVNmFhTUV1bDM0RHotZ21HbVNGcHZ2cU9mWUkzWHBtYm13MFY5MU5qTjZFT2pSSlh4MzJRZGdzNHpFZFJKR3Zza3Y1aDBoTHNrX2VZMHJoWVFBWG41UzR1T2pmMTdaQ3ZuZGwwWERva3RmQVdwc2Ffa1cxcjRtYkVuMEFBUWx5YmZvX01iTm9nb0dGY3dlNlNFXy02ZHp4Zl96OVdtZmXSAYICQVVfeXFMTlAyUmxNMkdTaVhPMUx1dVZuamJlNEZJbTJ4dm9zUmNtY1FJTnZLOE00WFRwdWNPN2VvV3FxWG9EU2hnZkdscjRPLU5WcHd0RzdVZ0E3SU9Ra0NXV3pBRUxGUlFfRXg0Sl9yY09Uekt3YmpwOU5lQV9rUlRXcUJreG1tVjRhWjJUUWhqeGxuZXgzcUpkT21GVlR4ZE5wRzh0YW9kQ0NOWXFSN3Z0NFZYTzBQWWR1eWZmd1FpTUFiaFRaUWZHTHNiSmJJSXJmcHJJdmFUejF0WWdqU0x6NUFTcmdxcUJQRUFCTUpwMGlRUVB0VERTaFQ0bUpDZzhGSXg2QWRB?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Oct 2026: \"Uttar Pradesh bans artificial food colours in Samosa & Momo Chutney; what consumers and vendors need to k\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOWZLMENxOGY2YnZDRmdXdjNyWjZucFpCcHN0RF9nTU9ZNFh3LXQzSUFUaXd5bDBxeVNDaG9IQ0FfZ0taZnd4RDE0V3ZaTnNfeUJPZWo1cEJrcnV0T0RJd2xSSGRKNW5GQ1JmelI1Zm4tSWJjRGZ6UE42dV9xaVMwSHdpVGU3SF9WZkhreG1iOEZhUW00UmNhdVVpdkJuV3gxb2FVMHBBbDBtSUpnUnIwdng0RW03aG1aaXJpTnB3aEpmbFZXZWZlM0ZOLTNiaXpSc2lsS3NhWjVzTlZPdjNaLS02LUtrS05IZFZHSENubG13N2RX0gH6AUFVX3lxTFBKNTFZckVIUDk0My1KbThTQVBzUGhmazhQdXhmZTl5Y2JrODJQdVdVS3prX3l5aEc5U0lTRDM0VHRFWkM1MDVaWC1vUlFvNWxfcFBkbldOTUdCQjN5N3VRbVVrY2VQR3V5VC0zajJnRnpzM2dvb2h0aUZDaDVUNFgtc1RnbWtBUjRBV1pfUUhZUGxIQ2prWUhZMHlqZ0FjUjVxcV8tS3Y3RGpvaXlUZ3AxdmZTV200T0k2YUF6aFFyR3NvWjNxdUhkVi1xejQyTlhpT0FIVUE3Tzc5WW5xT3czNzRRRTJpa1RIaDZtUHVFUjM4MVYyMjhYbkE?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Oct 2026: \"Sauce's Manu Chandra on consumer exits; Physical AI's regulation push\" (The Economic Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 25 funding, M&A or IPO headlines and 15 new brands named for Sauces, spreads and condiments."
   }
  ],
- "facts_hash": "332f19ad7f18",
+ "facts_hash": "54164841fabf",
  "id": "condiments",
  "model": "qwen3.5:9b",
- "sentences": []
+ "sentences": [
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months, 25 funding, M&A or IPO headlines and 15 new brands were recorded for Sauces, spreads and condiments."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands named in news include The Whole Truth, CHACHA'S Pickle, Dunked Range, Ruchi Pickle, Loopie, and EDT."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    10
+   ],
+   "text": "Funding activity involves Sauce leading deals for Hyeglo Beauty and The Stack, while Marmalade secured fresh funding to scale its India drinks play."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on Indian consumers of Sauces, spreads and condiments changed +10% in the last 3 years vs the 3 before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are health and safety, brand image trust and loyalty, quality and performance, and packaging and labelling."
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:24:39+00:00",
+ "at": "2026-12-16T02:33:05+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,52 +10,57 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: nailinit (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: MEROO (1), Nailinit (1)."
   },
   {
    "link": "#entrants",
    "n": 3,
-   "text": "Brands the news calls new in the last 12 months: nailinit (Feb 2026)."
+   "text": "Brands the news calls new in the last 12 months: Nailinit (Feb 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmhwQWJ1ZFpYWDNLekdQUWJyYXctZzFEclVDbE1aRk13MDVyWkpKR2RQZktoQmNiWkJkVjktWW5uTWJ6UnBWWGN4QUtZb09wUzVSMzBkbVIzWF9rX1psNWhRUE40bGdDMGNqUENvVDFlUGc1SGV4SGhiSWlraWNtNnlrZy01T1JfLVhIWnVOdVJkaWFGMDBmZFF2VFQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGhrSWl4ang2LVF1TzZzREZpWFpSWGNMbDd3bjZfaVE5NGpJeHA2YVl4ZUJWTE15eDFjcmJOdVZXRTFLNzVUaldGWmVPckppU1RmX1Bpdk13MVpqV0xKWHYyMzRFRnZuVzVqY0VvZ2p0SlFFaUtQY01iZVpSU1k5bHUwZGlrdmhrS3phNmh30gGOAUFVX3lxTE5QaGtJaXhqeDYtUXVPNnNERmlYWlJYY0xsN3duNl9pUTk0akl4cDZhWXhlQlZMTXl4MWNyYk51VldFMUs3NVRqV0ZaZU9ySmlTVGZfUGl2TXcxWmpXTEpYdjIzNEVGdm5XNWpjRW9nanRKUUVpS1BjTWJlWlJTWTlsdTBkaWt2aGtLemE2aHc?oc=5",
    "n": 4,
-   "text": "Funding headline, Feb 2026: \"Pre-seed funding fuels nailinit, India’s new-age nail care brand\" (Indian Television Dot Com)."
+   "text": "Funding headline, Feb 2026: \"Nail care brand Nailinit raises pre-seed round\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWXl5MDhTNEJmQm9lTjIwaVFyQVBwRG96akNjWEtqZ1NpbGFXWHFnTTBsU1duOEpicGMzRXBPMWNVUEtQZ3NtNkZZYnpiZy1iVVVIbE5VT3pTVEVpWEtVeERWU1Nka3Nza1hHVWw1cFE4V0VnY29EQXhtejhEUEgtS1NLdFhfMWc1bVRnQ3ZDZDRLNjJ0MVRzWWZNeDdVQkNqMlVfVXZRX1gyU2l1Y1loN1hVU1ZOanYwQlJTZlNvZ1ZiS3hyTzlueHBkT3ZUTGU1M2oxNGM2VVUzX2NpbVE1U1B5ekpnamE4cUFpajgtY2xYX1oxZERIaHl1XznSAYICQVVfeXFMTk5TclZvX0xoSHBmT3EzR2d3RXltTDVCbE1ua2NHY2xyRFNzZVZldVFzV0dUdGk2OG5XVk5CcXlGRm9WOVl5dEx4QmkyNDVocDRoa2hhTm1GTTgxeWVhMTNta3FpaWYwbjVxVVAxaDJBNEJ0cThDOVh3ZVQxUFQ2aFZTanNrbGhZRnVnYzMycGtfODd2emtmWWxSbmNtWDRDa3FaaTZvcHJQaF9wcllDTThtd2JOaHRzR1NTNVdVampDQnZrYVZ5T3Nxa3ExR1lMdEdDa1FRX0NmTEZTWTlJVzh6d29Yak9iU3J0Z05CZmROcmxlVWJycHd6b29SVVhOeGNn?oc=5",
+   "n": 5,
+   "text": "Launch headline, Oct 2026: \"MEROO Launches Professional Nail Care Products in Bengaluru, Bringing Four Years of Research and Development to the Salon Industry\" (TheWire.in)."
   },
   {
    "link": "#entrants",
-   "n": 5,
+   "n": 6,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Nail polish and nail care."
   }
  ],
- "facts_hash": "6c4c4c1026ec",
+ "facts_hash": "52093f093150",
  "id": "nail_care",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    3,
-    4
+    4,
+    3
    ],
-   "text": "In the last 12 months, one company named nailinit received pre-seed funding and was identified as a new brand in February 2026."
+   "text": "Nailinit raised a pre-seed round in February 2026 and launched as a new brand that same month."
   },
   {
    "facts": [
     5
    ],
-   "text": "The database records exactly one funding headline and one new brand for Nail polish and nail care during this period."
+   "text": "MEROO launched professional nail care products in Bengaluru in October 2026 after four years of research and development."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months, only one funding headline, one M&A or IPO headline, and one new brand were recorded for this category."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Nail polish' fell by 24% in the last 12 months, yet Nail polish and nail care performed 3 points better than a typical product which saw a median change of -27%."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Among companies named most often in business headlines, nailinit appears once."
+   "text": "Readership for Nail polish on English Wikipedia was 76,197 in the last 12 months, which is -24% versus the previous 12 months."
   }
  ]
 }

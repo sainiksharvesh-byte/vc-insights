@@ -1,44 +1,105 @@
 {
- "at": "2026-12-05T04:37:39+00:00",
+ "at": "2026-12-16T02:52:44+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Wine are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Wine': 247,004 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Wine did 1 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "30 research papers on Indian consumers of Wine are in the database; 5 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (4 papers); brand image, trust and loyalty (2 papers); taste, smell and sensory appeal (2 papers); perceived risk, privacy and security (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (8 papers); taste, smell and sensory appeal (7 papers); income, age and demographics (4 papers); brand image, trust and loyalty (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Sula Vineyards (9), Game On (1), Grover Zampa Vineyards (1), Tipsy Tabby (1), Chandon (1), The Source Chardonnay Reserve (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Wine."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Tipsy Tabby (Jul 2026), BuzzBallz (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ21VbTlxeElNbEozZ1MwN2RLQ2xKZElJOWdkVzcxR3RCcFJ2OHFCMmh3STRDRVA2eXBxdjFDbEZXM05OM0oxR3p3dk9YQnFka1gxeUkxWUlVTDRQWDR1YjNxRFFGbFl1TFV2Nm9ZRjFReGtITllSMTNrc1VDZ0l1c3ZOTk9DT1ZRUFNYSkhVR21HVUdmRUR0UjBVM1dyY2UtMk80YU1XQ29RRVdsc09iY1g0Z3RvU3VUa2FnWEV0ZEM3NzFtNmRMSlZKc9IB0AFBVV95cUxNaXpnZ3FPRm5QR3JVRmVSbG9TTTR5aGZveVY5MWk2YnZnNDdoZ0tvTFlFdjJ1MHRZVEJ5TDdPTWZ1SUpwd1NqMzQ1Sy1HSnpxVi10RzZtcHNrVGNadHE1VjhYaHNsQ1Q5UnYwbjVoSWxkeUlOZjg3V21ab0ZBY2JMSU9QSFJUb2tUWDNMdjhNZVljbEdoaWdoYkdMWkFQQXhLTTdEZHN5TE15VnFnUDhYekhaZTB0emM1Ti1haThKNFFPaFVwamRvTEw1YklCSGk2?oc=5",
+   "n": 6,
+   "text": "M&A headline, Mar 2026: \"Sula Vineyards acquires Chandon's wine facility, estate in Nashik\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNmVzWTFFZDF5MnQyejhkdDg2QVU5M3VSY19BSUp2WlJjN0RNUmlxbThMdmNLeDBUemQyVGh3QlZsS0RtaEl5dDNRcS1VaVhCMWdUSUhxWVpzZUxRVkJ2Sy1sZXN1XzEtUmZqV3VCTnBUQ0FUV2stUVZSYW11eEtEZXBWQmpVTk1GRWdETjlPNFdXUDFRV0lDakh6TDEyRzBFMjdWSVFueTBVTHVxY0tDcHZUSFVoQktxdUJXcldxcVNKZnNYaHkybFNGWjEtSzFaM3RldjAxbjY0UmVDeEtXaXdUWEVGZWNQWWpFeA?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Journey from orchard to wine glass: Can dragon fruit fermentation open new chapter for Vidarbha’s farmers?\" (AgroSpectrum India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFZ6VWRJM1VnOFVUTjJLRUJsOWJ2R2pHNnJKazhqWXluZVo2NzdDNVkwVHpJY1Q1WGdNMWZKaXpTSEMyVFk5bmJZeFU4T3UyTkRqQTFiekg4bjBrOWgyM09vOTdQVnA4c1dCUVY1UXhfemhTbGpxRGl3Z1FsbjlzbU94aEl5TEtGR0NTaVp1d20zQWpSR0F2UFRZdno0V1NkSEl0a2czRHRtWjFKZ1RVdEdSQUUyVS1ucklR0gHAAUFVX3lxTE5EMTJsUXVrNmc5U3ZJV2J0aDV3cEQtX0FXd2FYbTlfNG9QckRjd1N0OWlXaC1Sc2N4cEFnREZSSHI4T0daX1oxbUlOQWdPQ1E5WXZZVldZb2k3bEFqVDJJM1JMVWFhbUdyMWhoTUs1MUltVjlmcEFBbnhONjhDaFF4SHpYUDFoOXlocUJCSWExdVpma09VNTdiV25GZXc0V1JnTl9IT0RkeU5TazZWUUk0cnRYVVBjTnlEU05zekJrVg?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Sula Vineyards Shares Surge 14% After Launch Of Wine-Based Ready-To-Drink Brand\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXFNbWVEd3FabkxXNmtEcS0yOVFIaHUyRy1rajRvekJqdzV3ODZvdDRrQjh3Sl9TSWYwSnZxRGdrMnZ0RW95QmV3TGpFZjdwbF93M0taY3NyTnl2a3F0dTcyTmF1d0ltWnBjWnhqTlFNeC13bk1CZzdmUTNEbGZEVlpsRkZVekJFbTVncjdZbGYyQ25lWDhmWlYzSzFJZGt5Z1NZTDZRd2dJRUZDbzVEV1FPR3VRdjBFSURGcWxlaGd2X0Z0Vms0OUVjMTdHMFltaGFmODBRZkM?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Sula Vineyards Shares Rally After New RTD Launch; Company Looks Beyond Its Core Premium Wine Business\" (Kotak Neo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcW9TYWJWMlVxU21PS0VBdFRCaXRPbDdJOGZfSWdjR1NhT1hpSjFiUlJ5d1JnYVZpMDhiSVVjR1FrSk5ud21jSEhPbTFZTmhOcGhHTldkWmhPbHZxZ2pQNC1DbmJnSGtVRm93ZlNHODNPX2NGaHdNT3pNZ2FlS2hKTVEtdElZY3FnQUZqaXJOZEtTQVpOUjctdHg0UDA3MktnaVlKQWZSclU3WXFKeWtSNkstOFZRR1Z5WWd4X2lGQTRMSms?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Sula Vineyards NSE:SULA Launches Game On RTD Wine Brand\" (Kalkine India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZWVtenZVYXcxVTdwNF9kYWd4YV9lY0dsbzFXMWZvdEttendKUFQ3eVVzLW1GMnZEc2FiczBDeW1wRjJSNzc0VUtFeGtsZEdINVByMlk3MkZkWEhob0ZscGtFQng0T0VqeVFGU2VNdXA4bkFKWXg5c2FnZ1phUlhLRTZ0X2NpTEx3NU93VUFSaW5sSldKeUtweDAtRFgzc2J4b283V01aLUpXQQ?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Sep 2024: \"CEO of India’s Largest Wine Importer Granted Bail Amid Alcohol Tax Scandal\" (Vino Joy News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXhTc3pqYU5Wa3J5ZTltS2pPbVdqVmpaanNmZEE5dEY4U0FpQ3lIQ1J3Rjd1X3VBRzF0LVlhRWEwX0x2SmRaX3lGbnk5Q0c0T1FtTzVQbFdoT0ZRV05pdHREQkNaalhQV0plSHAtTjdfNkdEeDdnTlB4R1p6a1hsRHNURVBFV0tkTnVZaGxHbGd3Y1NCQzhwOFZRT29BZGh6WnlBTmVVclAzcHhNZlU2eHE1Q2RDS29YZVROM2ZQSmE4azZkQXMzUUFiaFZfM3h6bzZTNdIB2gFBVV95cUxQZDl6Q3dtR25sbEtvaEFXV3diS2FFNUQ4RTRsSW1oUng3NXItX1RxanZabkZRcjhmYXRhdUR3T29hNElkeWZaU0xVNTI3V3RmMUZ3VzlJQ1lfZ04zeUF5WE9YcHRyRjB0emJqazJma1QzVUVYRHdUcHpyYW1Pb2NpdzF4d0h4U2E1c2hJWVpRQUtzMWVfNjBZUGFuaEUxS2ZQbnRhQkJMUXFyWHo2TmFHUDZlS3NySWtsQU55bDE4bmZMa3R6V2dUZGw2YkFjLXZLR2N2ekNMLXRydw?oc=5",
+   "n": 12,
+   "text": "Regulation headline, May 2017: \"Beer, whiskey and wine to cost 20% more after GST kicks in\" (ET BrandEquity)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Wine."
   }
  ],
- "facts_hash": "03358240ac09",
+ "facts_hash": "16f69126cd29",
  "id": "wine",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4,
+    5
    ],
-   "text": "Research on Indian wine consumers includes 15 papers in the database, with 2 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Most cited drivers of buying are price and affordability (4 papers), brand image, trust and loyalty (2 papers), taste, smell and sensory appeal (2 papers), and perceived risk, privacy and security (2 papers)."
+   "text": "In the last 12 months, Sula Vineyards is the most active company with nine business headlines, while Tipsy Tabby and BuzzBallz are named as new brands launched in July 2026 and December 2025 respectively."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Wine."
+   "text": "Research findings name price and affordability as the most often cited drivers of buying, followed by taste, smell and sensory appeal."
+  },
+  {
+   "facts": [
+    6,
+    8,
+    9,
+    10
+   ],
+   "text": "Recent headlines include a March 2026 M&A where Sula Vineyards acquires Chandon's wine facility, estate in Nashik, and a December 2026 launch of the Game On RTD Wine Brand by Sula Vineyards."
+  },
+  {
+   "facts": [
+    1,
+    13
+   ],
+   "text": "The database holds one funding, M&A or IPO headline and two new brands named for Wine in the last 12 months, with readership down 29% compared to the previous year."
   }
  ]
 }

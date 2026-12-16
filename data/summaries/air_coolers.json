@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:12:56+00:00",
+ "at": "2026-12-16T01:57:26+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,17 +8,32 @@
    "text": "Readers of the English Wikipedia article 'Evaporative cooler': 117,718 in the last 12 months, -9% vs the 12 months before; the median product changed -27%, so Air coolers did 19 points better than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Symphony (1), Surya Roshni (1), Breezo (1), Chill (1), V-Guard (1), RR Kabel (1)."
+   "text": "2 research papers on Indian consumers of Air coolers are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); quality and performance (1 papers); income, age and demographics (1 papers); advertising and promotion (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Summercool Appliances (1), Luxury Pro 27 (1), Symphony (1), Surya Roshni (1), Breezo (1), Chill (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObnFJcWlCTWNGMkJjZWRNeG9KTmpqYzRremM5ajQ5dklPODdleHhUb1N3Mi1XUDh4OVZMVXRqMjB0X0NLT09KUW9sVk9zUnREZ2tLVnFfSzdJNlQzWUp3ZGc5MUlPOFJ5eGFNMnNGRDZnMFFVNF9IR2pZTFhIdHM2ZVBWUEdwamdPSmF5Tm1faXEwLVluT3VhdDJfRjFxNXl1YXhSZzM2MWtVaHNDbUhfa01YdzV5ZzN6SktnMW9NNldxYXpCRDV1WmVHb3A0MVBBX3pCZE5pZWZ4c3JrbUdr?oc=5",
+   "n": 5,
+   "text": "Launch headline, Oct 2026: \"Summercool Appliances Expands Cooling Portfolio with 18 New Air Cooler Models Under the ‘Luxury Pro 27’ Range\" (Passionate In Marketing)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 6,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air coolers."
   }
  ],
- "facts_hash": "80b88de25950",
+ "facts_hash": "42f353c9b1e5",
  "id": "air_coolers",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,23 +41,29 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Evaporative cooler' was 117,718 in the last 12 months, showing a -9% change versus the previous 12 months."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Air coolers did 19 points better than a typical product."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include Symphony (1), Surya Roshni (1), Breezo (1), Chill (1), V-Guard (1), and RR Kabel (1)."
+   "text": "Readership of the English Wikipedia article 'Evaporative cooler' was 117,718 in the last 12 months, showing a -9% change versus the previous year."
   },
   {
    "facts": [
     3
+   ],
+   "text": "Research findings name price and affordability (1 papers), quality and performance (1 papers), income, age and demographics (1 papers), and advertising and promotion (1 papers) as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines include Summercool Appliances (1), Luxury Pro 27 (1), Symphony (1), Surya Roshni (1), Breezo (1), and Chill (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A launch headline from Oct 2026 states: 'Summercool Appliances Expands Cooling Portfolio with 18 New Air Cooler Models Under the 'Luxury Pro 27' Range'."
+  },
+  {
+   "facts": [
+    6
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air coolers."
   }

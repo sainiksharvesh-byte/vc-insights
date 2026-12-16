@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:46:55+00:00",
+ "at": "2026-12-16T02:42:01+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,96 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "11 research papers on Indian consumers of Resale and recommerce are in the database; 8 were published since 2024."
+   "text": "53 research papers on Indian consumers of Resale and recommerce are in the database; 27 were published since 2024. Research output on the topic changed +84% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (4 papers); perceived risk, privacy and security (4 papers); family, friends and social influence (3 papers); sustainability and ethics (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (14 papers); sustainability and ethics (10 papers); quality and performance (9 papers); brand image, trust and loyalty (9 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Vingo (2), Truva (2), Circle (1), SonicWall (1), Porsche India (1), Spinny (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Resale and recommerce."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Circle (Nov 2026), Vingo (Aug 2026), Recello (Jun 2026), Rhone (Jan 2026), Truva (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGVCdXZxSGd4d01YZFBQVmZmQnBxd1pXMVlsZ08yXzVsQ0ZHVUFmTXN4U0NXQjdLNFZQYjFQR05HdHFIY2ZDbTd3eElkRlFBeE9qZ1Nuc0RnTEtqS0tOd2lCeEJ6SVgzRmFiSUktOXVPeE40d2U3OFBuLVpBcDVXVjA0LWNBTWh4V1FlVTVPX3pOaUpZX296THppbHZWM2M0WWJfT3BhVWNtaVE?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"Circle raises $2.62M seed to build India's AI-driven pre-owned marketplace\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHJuYWtsektTbm1TMTFtRVNzWi15TzMzUllTbTQzZmEweHcwX250bkItUGVFRjRZa25WYjRCUUJDczk1MFRMNVRiMjR2OTVDUEY1SXBaT1UyMnBUcVd6dVRoRG9WenBJQ1VCU1hGdXJxUjBmaWhqTTBHSDdtdXFZYkVWRUF5NS1Sb2pMRGNtazdwVHVXM1dCNDFB?oc=5",
+   "n": 7,
+   "text": "Funding headline, Aug 2026: \"India's Vingo raises ₹10 crore seed round for recommerce push\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZFlJbWNTUFhuQ1gyRWRYZmdqQ1BramtXY3paSnpibTlIRk9lSFZ0bmVUY0s0aG8zQm5sVmtoSHhvRGlQakpwb04ya3NKTS1yQWtLNjdMMUZ2NDI1dlVBd05fWjdGSGtEXy1tclhiZjRlVk5zcWxoZHA5T3NCS2h4Mzl4WHhfaTVBaHhJSVoyYTlNMWp3QzhqUDRhRTA5UTVzU0c5cHlXU3FsUXhybkV4d0ZUTmxOZG1hcThIV2MwT0F5REpqbDZYR2RWZzNPc1phQ3lIeUl0d1hjTk1UQU9UdmluLW5jSDM3dTBkOEQxQnVMZ9IB9wFBVV95cUxNaWxSSFdsdDNpWE53ZF9RMjFrSEhpZHA1cWtOY3pDaHl2aDFiX0VWdXQ3d3dJMUxIVTU4MnBDdy1FRERuX19LSExIeXVzalhhV3JMNE01bGVPUTd6Z1JiX084VVUxTTZGS1RreldfcWtIMHdzaER0QjQ4QkwtUFlIU2xhQkFNWWl6YmlwQ00wZjdHMlFxcW42OHByN1RVYkR1c1lDelQtT0xZR2ZPNEZIM3hDSjNMb1lJam9odndOOUF0dEJOUjl5TndlbVdad0FNZFZoU3lWWFVvbVFmZ2FzbXgzbUJ5anFkblVjUUJwWkFjNzVfMS1z?oc=5",
+   "n": 8,
+   "text": "Funding headline, Aug 2026: \"Vingo raises Rs 10 crore seed funding to build India’s pre-owned goods marketplace\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOW80OWNBYlpneWdtZ3V1YXRxQ2I2NnpzRFBOVzFfVnEya3FYVGZrQjVWWHR4b1B6WW1pcFhlOFV2U0toUGM5VnVScldrQWNGUFY3UUFkb2xwZ0ZNRTA1cTNSdFNrMlFpTVFtZG9RYUpKOWh3M3FaMGxYOVFVZU1xWmNzOWZPX1FHYkZ6RkQ4NDBkSDVUaFZWTzYxTEZlVUd2a1VVTDBGaE1IZDRvN3c?oc=5",
+   "n": 9,
+   "text": "Funding headline, Jan 2026: \"Truva Raises $9 Million to Rethink How Indians Buy Resale Homes\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc0dPZFRZY0dqc1FIZ2x5ZjZ1NVVteHZHSVFoMGY5d0o4clBQVkd4T3VKZzl4ZXQ0cTduclZMUFRMTi04Und5SFZXbHRVVkZOSmFTdE1od2pMOVNRempqeVoybk5YS283ZUtTc3YyaWNnRUlkMGNpd0JaTmV1YU1aRnF6RGlMb3Z1UkxQS2NrR3FTOUhNbGtkRnROdG1yUFZQSl9QZ2hnQXd5Y2FkYldaWFJB?oc=5",
+   "n": 10,
+   "text": "Funding headline, Jan 2026: \"Truva Raises $9M to Scale Resale Homes Platform in India\" (Asia Business Outlook)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQSzNYZWJlM3ViU3RxMzR5Y0hfLTVHNlhxVUYyczNYckthOTd2WWRRa1p6bGpiOS0yOGZoVFk4UVQtMDNZWTVoblVaVFotUjN5bVJPZTBJbkxwN2RzVTl3ZDlLSGpKdkFkRXZvZjBCNnBoSlluTTRlNklOUUYzOWt5TV94WEwySkl0YktrRkNOSjd3T2FqbWx3ZDZfb2tNcVFOOHRjQXI2ZUpWNGY4YnJPQlFqRDU2Z2ZISnJZc1piTFppZUtFS01kY1MtR3hGRUx0UnplRVJVTEFIOWdiMXN1RkRoY3hZNi03WDBFNTRpdFpEVXN1SlVnaVYtaUpSREMtT213VTNTaW5GZ2liZ05KbGxCaW5CTDJTY2JLWnczblFqT3Zxdkk1MHQ5NGp0UdIBswJBVV95cUxPcFBQdUZjYTJZWmxEMG1FdTVzT3lNRXV0cDhvTE9naGx2R1d5YUFaODZtUTAySkRYNDJJTEZ4QncyRmlZdWZHNlcwbkhGUlRoUFlQQ25nOUVrakZvVWN3MVV3WGVpdEhGVDV6bl9wbnIwR0Q1bFRoaTRvZVNUd3V5VjJNNjZKSVUxd1dQSC1jTGhRckdhSVRac2JFU1lieFF2NkthV3ZDSGl4TGplZ21UVUtuOU9MR3cxbHZPdjZvWGlyRnZzSTFuS2cxVU1rWk1nU2dtYkRkcVF5UGlITThzN0hOMmRFMTlQcUJHRjFSWFhtU09HMWgzazBOSUVuZ3hsSHJjTjdtTHNhNFdRMnFCOElSWXNGdW9HaTJUWmRNWTVLOFBqbEg4SDhIMzZGUnJnODA0?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Feb 2026: \"Dubai’s new property resale rule 2026: What UAE residents, expats should know about tokenised assets, sec\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 5 new brands named for Resale and recommerce."
   }
  ],
- "facts_hash": "7a131061f195",
+ "facts_hash": "bfc35051c2e0",
  "id": "resale",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Reseller' fell by 32% in the last 12 months, performing 5 points worse than a typical product."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Resale and recommerce in the last 12 months."
+   "text": "Research output on Indian consumers of Resale and recommerce changed +84% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name brand image, trust and loyalty (4 papers), perceived risk, privacy and security (4 papers), family, friends and social influence (3 papers), and sustainability and ethics (3 papers) as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (14 papers), sustainability and ethics (10 papers), quality and performance (9 papers), and brand image, trust and loyalty (9 papers)."
   },
   {
    "facts": [
-    2
+    5
    ],
-   "text": "There are 11 research papers on Indian consumers of Resale and recommerce in the database, with 8 published since 2024."
+   "text": "Brands the news calls new in the last 12 months include Circle (Nov 2026), Vingo (Aug 2026), Recello (Jun 2026), Rhone (Jan 2026), and Truva (Jan 2026)."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "Funding headlines from Jan 2026 to Nov 2026 mention Circle raising $2.62M seed, Vingo raising ₹10 crore seed round, and Truva raising $9 Million."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 5 new brands named for Resale and recommerce."
   }
  ]
 }

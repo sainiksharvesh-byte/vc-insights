@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:54:21+00:00",
+ "at": "2026-12-16T02:49:35+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,44 +10,66 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Floor, toilet and surface cleaners are in the database; 1 were published since 2024."
+   "text": "2 research papers on Indian consumers of Floor, toilet and surface cleaners are in the database; 2 were published since 2024. Research output on the topic changed -52% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); sustainability and ethics (1 papers); price and affordability (1 papers); brand image, trust and loyalty (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); sustainability and ethics (2 papers); price and affordability (2 papers); brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Jyothy Labs (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHRWNWVxT0EwNzh3d0liRGowdFdWVlNaTVZyc1dPVGI5ZjZoQTNKWnF0NzN1RGZzT0tKczEwdTJPZHhjUFRMSkE5ajQtUVk1dXJoQ1dZNHJSLVRfOEU0NUMtYlpsODBuTWFUQmFRdk5rSE9uZG01a1lIWVFhbnBQMlpmVm1mQUNDWS15SlpSRTFSWm5pWmlhcmVyYWRnYzB3WWtaTFJrSXZXcnNKUzhrV0VR?oc=5",
+   "n": 5,
+   "text": "Launch headline, Dec 2026: \"Jyothy Labs WOZ Toilet Disinfectant Cleaner Launch 2026\" (Kalkine India)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 6,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Floor, toilet and surface cleaners."
   }
  ],
- "facts_hash": "5396210e6d01",
+ "facts_hash": "a5b8df4d6056",
  "id": "surface_cleaners",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Cleaning agent' was 21,202 in the last 12 months, representing a -43% decline versus the previous 12 months."
+   "text": "Research output on Indian consumers of Floor, toilet and surface cleaners changed -52% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     1
    ],
-   "text": "Floor, toilet and surface cleaners performed 16 points worse than a typical product while the median product changed -27%."
+   "text": "Readership for the English Wikipedia article 'Cleaning agent' was 21,202 in the last 12 months, which is -43% vs the 12 months before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name health and safety (1 papers), sustainability and ethics (1 papers), price and affordability (1 papers), and brand image, trust and loyalty (1 papers) as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying include health and safety (2 papers), sustainability and ethics (2 papers), price and affordability (2 papers), and brand image, trust and loyalty (2 papers)."
   },
   {
    "facts": [
     4
+   ],
+   "text": "The only company named most often in business headlines in the last 12 months is Jyothy Labs (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A launch headline from Dec 2026 mentions 'Jyothy Labs WOZ Toilet Disinfectant Cleaner Launch 2026' (Kalkine India)."
+  },
+  {
+   "facts": [
+    6
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Floor, toilet and surface cleaners."
   }

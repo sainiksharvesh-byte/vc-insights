@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:45:00+00:00",
+ "at": "2026-12-16T02:38:08+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "5 research papers on Indian consumers of Pickles and chutneys are in the database; 0 were published since 2024."
+   "text": "12 research papers on Indian consumers of Pickles and chutneys are in the database; 2 were published since 2024. Research output on the topic changed +69% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); habit and familiarity (2 papers); quality and performance (2 papers); taste, smell and sensory appeal (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: taste, smell and sensory appeal (3 papers); quality and performance (3 papers); income, age and demographics (3 papers); health and safety (2 papers)."
   },
   {
    "link": "#players",
@@ -58,21 +58,28 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Pickles and chutneys."
   }
  ],
- "facts_hash": "d1e7be3a5650",
+ "facts_hash": "73e22b0693d2",
  "id": "pickles",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    11
+    1,
+    2
    ],
-   "text": "In the last 12 months, the database holds 1 funding, M&A or IPO headline and 1 new brand named for Pickles and chutneys."
+   "text": "Research output on Indian consumers of Pickles and chutneys changed +69% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'South Asian pickle' was 51,682 in the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include taste, smell and sensory appeal (3 papers), quality and performance (3 papers), income, age and demographics (3 papers), and health and safety (2 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines are CavinKare (2), Maazah (1), Venky's (1), peppers (1), Veeba (1), and Anmol (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are CavinKare (2), Maazah (1), Venky's (1), peppers (1), Veeba (1), and Anmol (1)."
   },
   {
    "facts": [
@@ -81,20 +88,20 @@
     7,
     8
    ],
-   "text": "New activity includes Maazah raising $ in Oct 2026, Venky's launching Chicken Pickles in Oct 2026, and a new enterprise economy built by rural women."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Research findings name brand image, trust and loyalty; habit and familiarity; quality and performance; and taste, smell and sensory appeal as drivers of buying."
+   "text": "New brands and launches include Maazah (Oct 2026) which raised $, Venky's Chicken Pickles (Oct 2026), and rural women building a new enterprise economy (Oct 2026)."
   },
   {
    "facts": [
     9,
     10
    ],
-   "text": "Regulatory headlines note that Uttar Pradesh bans artificial food colours in Samosa & Momo Chutney and FSSAI seizes 1,600 kg of toxic pickles."
+   "text": "Regulatory headlines mention Uttar Pradesh banning artificial food colours in Samosa & Momo Chutney (Oct 2026) and FSSAI seizing and dumping 1,600 kg of toxic pickles (Jan 2026)."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Pickles and chutneys."
   }
  ]
 }

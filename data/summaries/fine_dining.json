@@ -1,44 +1,101 @@
 {
- "at": "2026-12-05T15:22:40+00:00",
+ "at": "2026-12-16T02:16:10+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "6 research papers on Indian consumers of Fine dining are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Fine dining': 40,693 in the last 12 months, -38% vs the 12 months before; the median product changed -27%, so Fine dining did 10 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "11 research papers on Indian consumers of Fine dining are in the database; 2 were published since 2024. Research output on the topic changed +9% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); income, age and demographics (1 papers); sustainability and ethics (1 papers); price and affordability (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (4 papers); brand image, trust and loyalty (3 papers); price and affordability (3 papers); income, age and demographics (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Air India (5), Karigari (1), AnnYatra (1), Amrut Distilleries (1), 50th Single Malt (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fine dining."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: AnnYatra (Mar 2026), 50th Single Malt (Jan 2026), Amrut Distilleries (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXktbDRtdi1SSmhJWmIxMEFhbHdZTTZFQThMUEFqWmJwZEkxX0JlWV83SjdON3JNcndHOE9abDRRZW1fSmYxaW1LdHU5WTd3bl84TjlleWpScUtVZTRVQjFJQVpuYnJacTQwUDd0ODEtOXBRaUhIYy1wT2JvUXZ2UFdlRGNHd1FyaFE1elJuLVU?oc=5",
+   "n": 6,
+   "text": "Launch headline, Oct 2026: \"Air India introduces fine dining on long-haul flights\" (Travel Daily Media)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMklUd0JBdTZjcGNZU19YaXlxM3NqcDVIaTlncWVTZFRqYk1NaWh6QkIwT3JGNTN4OVBMWlRKbHdJRHFmZTBBeTJ3U3BpSE5aeUJ5TmpxMUNYb3Y4Qy1TUE1Tc29aYmNPck1CMkVIRXlUTTgwR205X1p4eU5oeUx0R3doYVI0cXFXalZDZW9zdEVYUlY0REowclNtZWw0UEw2QU5MVFBZQm5vRlFBbXZubzZWZEJjd9IBuwFBVV95cUxPYmZvbHhaTktsUF9ua2xhQ2lWU3p0dFI2VmU2Y09keVpxa1hxZS0tc3JXUHdrNzMtVGxzUXZfNjc2a19ubWpvWjM1MGs3ZFh3b0tGcEJsdVl5ODdWMm1DVHhzVl9QLXBxY1JGTmF0ZlFnS1N6TTZ0dDBjVjJmWEVuM1JwNG42UUFxV19FbUhMTG1Zdi1iODd2WEZQTHZyOXBzZzQzZEZMaXRxZDBsY1BMR01NbGtFaU9uRXVR?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"Air India Launches Fine Dining In Business Class: Here's What To Expect\" (Travel and Leisure Asia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeFU0UDFkRWFwZ0FsRFRHMkhTSWpmLXhYTlZVdUFQSXZxUUdsSU5CZndlcXJfOXdlc2Q0MWNXVUdWcGxTSXRrQlhFX0ttbDFRMm9sVUtkSmt2OTA0XzNGd2pkYUoyWktYaEs2ejd0Q1RFcjVnb3IxWDdjZjhva1FiRVc1U2t2V1h2amN4Uy13RndVSnRXVTFOTHdiMC1Pd1RK?oc=5",
+   "n": 8,
+   "text": "Launch headline, Oct 2026: \"Air India Introduces Restaurant-Style Dining on Business Class Flights\" (IndianEagle)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOc1I2QTdpblE4NGdUeVRvVkh1VGgyNmZhUm5lOVUyQnZlbVJqalltdFpCNHVlOEw5cVdzZExleTZXdEJfY3g2NHJkNnVBMEhMMlBjSDJaSWpIeERjMXdSNFFieUpHTXRRWFBkemRjSXNfNFhGX2NlanpLak5jUUxzRjNTWVVBaUQ5NGRHUl95Qm5lYUZfcFktN0VnLWpEVUQzTk84c1BRUTZ3ekpDZ016dEJ2ZkwweXBxVEZUeVdEcV85NjJqLU1OOFBDcWNKQS05aF9oYXFSVHNoQnZGNEJsMkwzRE1zckNUUmE0X3NiMVUtQjVOUWNxSGdXX3p4ZUXSAYQCQVVfeXFMUHkyQ1hyV2VtTnZ0ZjQxMFpOdzA3MWJ2ZzJXREVYQXZ6YVppRlJBT3ZueWl5WXMwT1ZiUFVwSWZuWU8wcnFvcEp4NkJQNGY1WWJYckVKcmZKQzA4R2l4NDNHRTNNZWhINUdIblZqdVZnV2xYOHJVdGt5ZkxGOXJLY2R5WFpDYjdpZEJseFhndUhuWDhFcjA2S1lWR0lQaHJBeWg4bndFcVdmLW9TZVU2d3JFMEphU1JzWUs0RkRLelZ0QXh0bDUwMkRrZ2d0Mk5MWk9FWE9yZ3pjRS1GN3VCaHAtZlJoNU94XzQ4b2J3TERudXBKam9zNllEQ1pZWXVMb0Nta2Y?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"Fine-dining at 35,000 ft: Air India introduces premium offering in business class on long-haul flights\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZGE0MTB5Z3l1ZWp1WGZCQVZEb243R1ItVkE5TXJCX0dUZmhPb2lJZ3FKQ0RWU0kzcUdLZ1JVSVk2eXNTdHU2X0lPUUNJazBBR3N2Q1FMN0h6V2ZueHM0R2lHamJ1ZlNlSFpyeWFkN1Bpd2o4eUI0VjZnSlBtS1NjRlU0ekZISTZ2REUwdUJ2cXZHTEh3STNETHhuWTl0NXRPOXFKR1JlNFhDQmdxQjFOaXhkWE1fcmdJM1NvTkFHWUQwWXJPbC1USFZuN1VfU0xTbGN2RTJn?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Nov 2026: \"India’s fine dining boom is being powered by chef-led experiences\" (food.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFp2Y0R3QlNMTjFWaDVlanB1U0hxaHRrQjJTRFdZMkZ4cDBqSG9Ga1N5U29MeXdrS1FtV21qeV8wNFpNYm9xN29uNjZDN1VpLWRONlFFT2ZiUTd2Wl83cHplRXN3ZUZtb2M4MVE4ZElBSlBHck1oc0RiUXF2NUFXMzduREhpQmpfUmlHelZRTV81NDhqVk13WlFock5Dd3c3NEE?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Oct 2026: \"Fine-dining sector growing: India stirs up its gastronomy with French cooking schools\" (RTL Today)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Fine dining."
   }
  ],
- "facts_hash": "9d6d0fe0c0e3",
+ "facts_hash": "f4c33ed6478c",
  "id": "fine_dining",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Six research papers on Indian consumers of Fine dining are in the database; 2 were published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying include quality and performance (2 papers); income, age and demographics (1 papers); sustainability and ethics (1 papers); price and affordability (1 papers)."
+   "text": "Research output on Indian consumers of Fine dining changed +9% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fine dining."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (4 papers), brand image, trust and loyalty (3 papers), price and affordability (3 papers), and income, age and demographics (2 papers)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Fine dining."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Air India (5), Karigari (1), AnnYatra (1), Amrut Distilleries (1), and 50th Single Malt (1)."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Fine dining' were 40,693 in the last 12 months, -38% vs the 12 months before; the median product changed -27%, so Fine dining did 10 points worse than a typical product."
   }
  ]
 }

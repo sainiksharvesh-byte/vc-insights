@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:00:02+00:00",
+ "at": "2026-12-16T02:28:53+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: The Pink Foundry (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: The Pink Foundry (2), Melt to Foam™Technology (1)."
   },
   {
    "link": "#entrants",
@@ -18,7 +18,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Makeup removers and micellar water."
   }
  ],
- "facts_hash": "e42d802eaff1",
+ "facts_hash": "d177370c28d0",
  "id": "makeup_remover",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -38,7 +38,7 @@
    "facts": [
     2
    ],
-   "text": "Companies named most often in business headlines in the last 12 months: The Pink Foundry (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are The Pink Foundry (2) and Melt to Foam™Technology (1)."
   },
   {
    "facts": [

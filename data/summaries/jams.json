@@ -1,44 +1,97 @@
 {
- "at": "2026-12-05T15:24:25+00:00",
+ "at": "2026-12-16T02:26:48+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
+   "text": "Readers of the English Wikipedia article 'Marmalade': 149,454 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Jams and fruit spreads did 5 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
    "text": "1 research papers on Indian consumers of Jams and fruit spreads are in the database; 0 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
+   "n": 3,
    "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); habit and familiarity (1 papers); quality and performance (1 papers); taste, smell and sensory appeal (1 papers)."
   },
   {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Brightside Craft Whiskey (2)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUdCOUltQW5Pd0Z2bFpvcnM0bEh4UkdibkRZLVhNQU0tRUh4SkxqU0ZWSkVNMUdqWndralhLQnF2ei0wc0hzRjI2Mk5vY21XdzU2UENITFc5VzQ4UEZGdEVrN0RGREtJcmZ4am1ZNTctcUpodVcxY1BiY25UZzE5ZWtTUU9KaTBIS3RacjIxaVhORUs2U0xSWlEtMDZEaXR5SzRIdEFHVGsyRDBRdFVRTlBhMXdTdkZiQVBrY3ZPRG8zQQ?oc=5",
+   "n": 5,
+   "text": "Funding headline, Nov 2026: \"Marmalade secures fresh funding to scale India drinks play\" (food.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM3dYNmVXZjdKV2FEMEYzVU44NzRVbTFpTWR6dzU2c01tN3VTY25IMDgzd2VfZXpKSGJFUmUzMDBUTkI0UExuUjdqeUxGRTVDWVg0cmVwWHJyY3hrNE1MX1F1SFhjMHBaRlc4ejE0dG1oV1Q2bEwtUkIwblE4bU9YZk1STUFLeUkxSkZZb1dXXy1UQmhLaWZTVWRwRm1TaXlCdlJoVk1DcE1aQVBq?oc=5",
+   "n": 6,
+   "text": "Funding headline, Sep 2026: \"Marmalade Raises ₹6 Crore to Scale Brightside Craft Whiskey Across India\" (Aabkari Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcGZZaEtDUFdBMERlOEdRamNCemdmNi01LWpvMVd0SktUQXNaUHppcFh1RnFlRkMyTVYxREpqRUpUblo4aVdUTllZeHhBem1ad1JGN3huc1Y5RzJBdzRDeUNvZTA2dkRUWmZmalQ2NnhWTFpXOGtIWS1UY1ZRanVxYWNyaVJGSzdiU0Z2cHQxaGhKeU44UTg2UkR3OWxHV3JzQ0VJbWtsbG5jQllVVkEwUGNYbVlrOEdxTmpPVWpoXzRJOTRFcU1xOHJvSEY2aW5FNHlldkFEVy1aYmFSUWlKck81ONIB6AFBVV95cUxQV0pHQ1NoWU50X0ZpcUxvR0NPOUpnLTJLaERtdXZzLWtzUGpqVS1uTTRhcTZlcFY3TFpNaTA5TnRic2ZYb3QwemRKZTBKZWIxR1hSR3JjTXVsbDIyeDdGX01wWkJEU2p1NDIxanpKaXYxdXJrMmNxVFNRN3VQbnladUM4cXVYa3ZJR3IzYkJoekdjZUNrRElncmdodDlLbTVCRTdNS01PdU8wQkRReE1HMlZQM2t0NW5rVEZXZV9pTUNzYzZOLVZ4Ql9KTzZRY05EQjQ2NVkzNDFGaHpWTGFiZm5pOEZBRVBh?oc=5",
+   "n": 7,
+   "text": "Funding headline, Sep 2026: \"Marmalade raises Rs 6 crore, targets Rs 15 crore ARR by December\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSS1lNVF6aEtma1BoNzJmMXhBZUZSaUJZdWFhQl8wOF9Ec0NOVTRNblp4RFdKQ0FLUElRd3JmcUU4c3kxU0FLa1lKdWgxX1UwUWpPNW5IbVUzVGx2b3VPQWZvanZidlJKYzVldFEyLWtUQ1NtMl9uSE00akZQMkF3UlhoTXUxM2Y3RmxyMWYtTmd2REVWSmN2Z0ZqQXc3V1ZKZ3VzWW9ndVZhd3Z2aHFVLTBET01nLU9ERG9jQ0VoTGNiT0hmdWc?oc=5",
+   "n": 8,
+   "text": "Funding headline, Sep 2026: \"Marmalade Raises Rs 6 Crore Seed Round to Scale Operations\" (Siliconindia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkxoWTdJd0tHS3R3MjMyT1NrMVA2T3d3YllPM3N0a3YwWEpWdzdHOVVoR2NLYzlRMi1abXc2ZmlpX2J6SC1XaWtMcTVDQTdaUTFBOW1RbWhvVGphTXo5ZUZjX251a2JDTDFmUTF5WGZRN0JrWFNEYzMzaG01N2FDUVJsWVFIRWxqU3N30gGLAUFVX3lxTE1iTGhZN0l3S0dLdHcyMzJPU2sxUDZPd3diWU8zc3RrdjBYSlZ3N0c5VWhHY0tjOVEyLVptdzZmaWlfYnpILVdpa0xxNUNBN1pRMUE5bVFtaG9UamFNejllRmNfbnVrYkNMMWZRMXlYZlE3QmtYU0RjMzNobTU3YUNRUmxZUUhFbGpTc3c?oc=5",
+   "n": 9,
+   "text": "Funding headline, Sep 2026: \"Alco-bev startup Marmalade raises seed round\" (Entrackr)."
+  },
+  {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Jams and fruit spreads."
+   "n": 10,
+   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 0 new brands named for Jams and fruit spreads."
   }
  ],
- "facts_hash": "de30cc1261a2",
+ "facts_hash": "198dfe31e9e9",
  "id": "jams",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
+    10
    ],
-   "text": "Research indicates that brand image, trust and loyalty, habit and familiarity, quality and performance, and taste, smell and sensory appeal are the most often named drivers of buying for jams and fruit spreads."
+   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 0 new brands named for Jams and fruit spreads."
   },
   {
    "facts": [
-    3
+    5
    ],
-   "text": "In the last 12 months, there have been 0 funding, M&A or IPO headlines and 0 new brands named for jams and fruit spreads."
+   "text": "Funding headline, Nov 2026: \"Marmalade secures fresh funding to scale India drinks play\" (food.economictimes.indiatimes.com)."
   },
   {
    "facts": [
-    1
+    6
    ],
-   "text": "Only 1 research paper on Indian consumers of jams and fruit spreads is in the database, and 0 were published since 2024."
+   "text": "Funding headline, Sep 2026: \"Marmalade Raises ₹6 Crore to Scale Brightside Craft Whiskey Across India\" (Aabkari Times)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "Funding headline, Sep 2026: \"Marmalade raises Rs 6 crore, targets Rs 15 crore ARR by December\" (ET Retail)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "Funding headline, Sep 2026: \"Marmalade Raises Rs 6 Crore Seed Round to Scale Operations\" (Siliconindia)."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "Funding headline, Sep 2026: \"Alco-bev startup Marmalade raises seed round\" (Entrackr)."
   }
  ]
 }

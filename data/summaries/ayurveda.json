@@ -1,61 +1,121 @@
 {
- "at": "2026-12-05T04:15:24+00:00",
+ "at": "2026-12-16T01:59:14+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#players",
+   "link": "#trends",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: All India Institute of Ayurveda (1)."
+   "text": "Readers of the English Wikipedia article 'Ayurveda': 368,711 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Ayurveda and traditional wellness did 5 points worse than a typical product."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHBZZlJsVnNsYnhSNTJsd2RMMGVqWHZwZUx6SVNpbmJfbDU2TS12UG50WXAyTExhcTN6Vm51Q2RHUTRGMWFrVGk5ak9ialJ4TEtheFI5MWQ2MFhLd3pUdlFJcW9CN0hqenRRUWFtS2d5ZWc5MmZNUWxGN3FTdUxNYlhTZTFYTXhyYkRxNkU1dzdoMHY2MWtKS2xXT0JGNktab2lFbWFoR3NsTi1pMnM5NnBMZ2Q?oc=5",
+   "link": "#research",
    "n": 2,
-   "text": "Funding headline, Dec 2025: \"WHO Traditional Medicine Summit In India To Make A Case For More Research Funding\" (Health Policy Watch)."
+   "text": "211 research papers on Indian consumers of Ayurveda and traditional wellness are in the database; 91 were published since 2024. Research output on the topic changed +52% in the last 3 years vs the 3 before."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnRRWlBlcG5CTE1nU0pQVnNJV3d5cXF3eUhEMHQtaVFBRmNpSnJ2ZXlYVGJGU0pNYl91cHZadnhpcXVnWjR6Ymt4MEk0M3BvYm5nY0ZOZktVbTFPc1lLNmFScWZubS1haXBIdGZ1NFVjSEMySmtjUVg1YVp6aUR2dnlqMk0yc2p6QkptUVFyYjNZVXFLS1RSeTRicjFaZnBKR2F4ZUJ1RHlKRDA4SXVuWmR4dVFQTC1wYXF1SFBPX1g2NlJxUHpuUjBTaURXNkw2RzItdGlseXRMUFpoTHE0UXIxYXFZQQ?oc=5",
+   "link": "#buying",
    "n": 3,
-   "text": "Launch headline, Oct 2026: \"Vice-President inaugurates KAUMARACON-2026 and launches digital initiatives of the All India Institute of Ayurveda\" (vicepresidentofindia.nic.in)."
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (80 papers); health and safety (56 papers); income, age and demographics (32 papers); brand image, trust and loyalty (23 papers)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OUzhldTlPUFVaa3NicDRrVUVGcENCSFJxTDQxZFE2cUNrSDhWWjJEamFaWjRUaWN1MDlZUThZOUJUX1F1TlVWZ0xfc200WTZYWTVLc2FsUUZ5VUM5bFd5cm9CMUlIU0NY?oc=5",
+   "link": "#players",
    "n": 4,
-   "text": "Launch headline, Oct 2026: \"Vice-President inaugurates KAUMARACON-2026 and launches digital initiatives of the All India Institute of Ayurveda\" (www.pib.gov.in)."
+   "text": "Companies named most often in business headlines in the last 12 months: Forest Essentials (4), Dabur Chyawanprash (4), AIIA (4), ACE Veda (2), EBG Group (2), Amway India (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Ayurveda and traditional wellness."
+   "text": "Brands the news calls new in the last 12 months: AAROGYAVIND WELLNESS PRIVATE LIMITED (Nov 2026), Ayush Vision 2030 (Sep 2026), AIIA (Sep 2026), Amma Living (Mar 2026), Nat Habit (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQXl4dm9KZHE0OGVZYTNoYVptOGRyem8ySTdBS0hFczFUVTU0aHk2dHI4dU82QkxWZk5XUGNGOFo5RllUNVNkLVdpSE53SmZDc2JyN0lwMlBqZWhPbXhEeDAwZ3VLUXRkNkxqWXhhbFJZVW5jMEZSem0xc2UtVWh4SXU3UQ?oc=5",
+   "n": 6,
+   "text": "Funding headline, Oct 2026: \"Kama Ayurveda Startup Deep Dive: Funding, Model, Risks\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONTlUd2pUcHFwQ0dUd0hLVW9KaW9qQTFlX0lCY0IyRHlSdHhyeEJfNUVDdV9LUzBRQVloZ3lzQk1hR1hWT0MxOElwRW0yT0kxZWJNUnJIOV9Jak5NaU1XMTEyVXhRY0h4djJ5U3Q3TkYzVGRBenpCVkxxeWliRlUwakxSdm9BWkhzbHlydmttMUVWazZZNnRhNDcydjRZNmN5eDU1QVBZWjBmaERFQlhNNG51U2tTNXNQbTM40gHCAUFVX3lxTE5JeWpUVjl4ZUszTlF3b2V2LUZfNVlxMWN2UU5sWnVZSXR2c21tbVFYSDV4V3JId0t3blFYZGJiaEloLUZybGo5MjRiNGNKZ2xoWGdValRIZUt3Zl9QWmdtNW91ZGxGMDR6ZUotNG1vX2F2TkJ6OE1aaVo0TGFNNllJYzRCY3JCcTZWaWdEWFJXVVFkREdNR1N1RTFfSWZZOFB4RTBKaTk5UF9uWGR3UGZONHhiTHlockdlc1A4Mm9rd1V3?oc=5",
+   "n": 7,
+   "text": "M&A headline, Jul 2026: \"Marksans Pharma acquires German OTC distributor ABCnow GmbH for €892,384\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOEVmSWFGak9nTmR5ZjBaeV8yNGVuWlRSSzNzaFVTUmlqZzBjZnhlbnlaZEpPZjQtcTlqY2dNWXk3YWNHTmhReGViMWNwMERhbk1JNTc2aHhHREg0SmlqT01MQk0zMjRfd0dDajR5czJDczhnUWNzOHhQc1RzU21VY3U5WktUa2FtM0lTX1JCdEdJTW1CaU8waEZFZkNVZVk3bVZTQW0wOWQ3SERjSXViS1l5V0FQTWtv0gG-AUFVX3lxTE1kblFkc21sSmRHMnd6RWdBZTFQVVRURFIwakttNXpfQjc5RFJOOE9acEZhdjlIOHJHaTdZZ05td0plaTk2bjlGVW5UOWZrYkR3N2pNM1RxQkNPQ1NUeThUNmR0dlU4TnY4RXBQV1ZweHhjbGtWRzkxbDE1U0hIN196d3hSb2NWN3IxMjNMdUt4eC1udkFMQ08zUEJITms4dkF1S3p5RlFleDBGRW9iai1IZXQyVzg1YzA2Rzc0THc?oc=5",
+   "n": 8,
+   "text": "M&A headline, Apr 2026: \"Emami acquires 100% stake in Axiom Ayurveda\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNkV2alE4QXRCNG15Ny1uWDBNaVFDZVkxS3c4Z0psdTNkaGFrMW54anEyQTVwQWEzTzdINWR4QU5RNDhXa2xrZzhlLURTT1NTbldWOWdvVWFzZDA3ajR5R2xvT1pDa0lqaUZFRll3Ql9oTW12djJNUVhBb2hDcktENVpaRVlfNmwzV1pRUXZPeHltd09FM0sxSkNKUnFFWTJLbEt5S2Y3bTE2YU5rMmwzLU5MaHhDcDlWblUxQ3JRbW9oUTAzRkhLREt6bnJ1V2YzUkJGMEMxaElINE04U1pacGx2NTdtVElSU1YyTGR0RmXSAfYBQVVfeXFMTWJxWEZDOUhiNGN4aTA0SmxzT2pkcVExR2pMVEZBUGNqQmQzeDlJaG9ia01nb0NXZU9EX3N6aUhFNmQwbXU2ck1iOGhnRmJORnU0WFF4RkpBMm93WFlfVVYydC1kQmZUY05jVWI5cWVqQUlaWkY5ZTU5ZVZBXzdvNmRjZUJXOVNBSkdHeUlFclhnc0F4OGxKLVVXTVZkazM3WktJUEl3Y2pFVEhlZER6ZXdpVTR3eU0wZnhhM1JQXzQ3bWEwMjVCMVd5V01Na0JSS09xYkRzenVLQ3d4ZVRrdkdNRXpubDBJM0RYeW1IX0JsdlhvX1NB?oc=5",
+   "n": 9,
+   "text": "M&A headline, Mar 2026: \"US beauty major Estee Lauder to acquire Ayurveda brand Forest Essentials\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaFdVQTMxUDhVWDl5MHlXdnJENUxiZXpPZy0ybVhkRUJ0S2lnZjFObmtibFBJN1VTNy02QldXVlFXeVp2T1VZeXM2X3NlLVE1Wlp0TzdtSHVGSGUwMHUxaUEzYldWMHNxOTRjbWNZaHFUM21wMFNEZmNkZlBTNV85OGNTRm9LVTliQW9QRUNqNkN2NXcyRWJhMjgzWQ?oc=5",
+   "n": 10,
+   "text": "M&A headline, Mar 2026: \"Estée Lauder Acquires Indian Ayurveda Brand Forest Essentials\" (BeautyMatter)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNF8yejlHUVBPdFRyTnhudGszcnFmbEV0a0VRN3BqaWh6SGpfNUNKaTN2eXpIcFZMdGRwbEVNYl9sTFdsd0RHOVo5N25pckNEdVdVcEUwX0xXbG8zUXR2MnZXOWt3OHhwTThuQS1NcG85MzlzdXU0QmRkcEpzUmU2dkZuYnJOVlBRaTg0QmlZYjVHSGU2TnhoZEtvaWt0czRWNkVET1ZYRllDZkRJcVlnbzhwM3Q?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"India launches first global clinical study integrating Ayurveda with modern TB treatment\" (DD News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVEZUUVNva1lQbzVaOGk4ZzBSaE5rbnNjNFdoRi1QLWtheXREY2lwUlA0ZkdXejJxbG51WmZMZkhQQVFobzJaRXAtM0d3T2l4RTVhaWUzOUdrVTN6b0pMVGFVZWF6S25GeDZqRjNrUnBZUm45ekZ4bkMyUnhzYnYxamlWbjFHU0hiSEtaWU9FRXdjbW50MGVXZzZWMHFMZUZ2Vi14SGxXWTVSOVB6RXVXSFB6NHlaZG9vTWJVcmZMMWRqUXhVaTdSX2FiY1Y2QkVUZGdtU0pwaUFRNjZkb0E0ZlhEdTdzbEtWR1BGaFJyUWJnNFU?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"AAROGYAVIND WELLNESS PRIVATE LIMITED Announces Upcoming Launch of Premium Ayurvedic and Herbal Wellness Brand\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnFJWGhNVFhiYVhYYUpNN3I2VDJweUUzZG1aQTRvSXhNQ0p0YkJ0WVRTYW1PSkVFby1SZ2tIYzczMDRjcW82ZEplb01vRlExSDJLMm5Tb2R4UjJxcFpJc2NIaHFPOFRSTDVwWFBGNmV4NUlnZUZnVEJhWXA0dE1OeUVxY2d5NGY4cEFuUlZVUHJoYnAxNFNMblExNmF0THZOS3JYWGFqZm5hQ1E?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"AIIA-iCAINE Launches National Ayurveda AI Challenge with Techfest, IIT Bombay\" (DD India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnRRWlBlcG5CTE1nU0pQVnNJV3d5cXF3eUhEMHQtaVFBRmNpSnJ2ZXlYVGJGU0pNYl91cHZadnhpcXVnWjR6Ymt4MEk0M3BvYm5nY0ZOZktVbTFPc1lLNmFScWZubS1haXBIdGZ1NFVjSEMySmtjUVg1YVp6aUR2dnlqMk0yc2p6QkptUVFyYjNZVXFLS1RSeTRicjFaZnBKR2F4ZUJ1RHlKRDA4SXVuWmR4dVFQTC1wYXF1SFBPX1g2NlJxUHpuUjBTaURXNkw2RzItdGlseXRMUFpoTHE0UXIxYXFZQQ?oc=5",
+   "n": 14,
+   "text": "Launch headline, Oct 2026: \"Vice-President inaugurates KAUMARACON-2026 and launches digital initiatives of the All India Institute of Ayurveda\" (vicepresidentofindia.nic.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSjRtNkltZkc3OVJyLUJNd19aU1oxRDE4akJwclNIS1FSSnJhdVE4SzJSY0RRUEpqa21BTU5qeENFODVkOVdGSEEtWWhUa2c0NmFSWGxmNWRhX0owTHhGVlhVcE5COGxDbnJEZFM1T2tpS092MXB1R3d1bkpKa3I2bFJNa0JyVXFycFB1emhqYW45UDNhWVFpV1ZUaXJRY293U2JVTWQwUnVmSzM1aGIyR2kxemhHUjdWcEhpY2R0a3EwUlVRajVpQ9IBzgFBVV95cUxQT1VMcWN3WDkta3F5SEliZXhvOTZtQlNHd3Nsckw4Vl9XX2c4SWtVT1J0WWl6R01VSWZVcDA2cVd0Znh4SGEwV240SjhpWWxHVWlHUXZWeG4ycmVIMHVRai1IVzRMUVFQWFBrUWQ1bGdlNS1zSVdhOGRZaWRUVEtySGkxU2V1MlB4NGlnZUFxQzJHbWdyUEtDME1sdlphQmxJa1RETEFXMFBvRGFVVFBvYmNVajl5MUp3Z0lRcm94Y0IzSEdNdHpCWjNnYmN3QQ?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Homoeopathy, Ayurveda drugmakers eye gains from changes in sale rules\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0w4eXVzUXZKS04yYUxNQU5DNnNsS3pWczRqZUt4X1ZsbmN0aGFBUE5KS0oxbWtDWnpndGYtVmNsRjJaNGJOcnRqQmVoN2F2VTlDaFZCWm1zNnZ0LTdzQ29yNHBwZUY4R214R3VKMFRybHlfbnp0cXhWOExTODBmaS1nazNucmNmbHF3QWd3R3piRGlBWmNoeXVLWGh4Y2Uwbmx6aHlWNDR0Z3hT?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Sep 2026: \"India's Dabur wins court nod to absorb Ayurvedic hair care brand Sesa Care\" (Dealroom)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 5 new brands named for Ayurveda and traditional wellness."
   }
  ],
- "facts_hash": "63b61a6b665c",
+ "facts_hash": "25148b4e92af",
  "id": "ayurveda",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "The All India Institute of Ayurveda is the company most often named in business headlines over the last 12 months."
-  },
-  {
-   "facts": [
+    1,
     2
    ],
-   "text": "A funding headline from Dec 2025 notes a WHO Traditional Medicine Summit In India To Make A Case For More Research Funding."
+   "text": "Research output on Ayurveda and traditional wellness changed +52% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Ayurveda' was 368,711 in the last 12 months."
   },
   {
    "facts": [
-    3,
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are ingredients, natural and chemical-free (80 papers), health and safety (56 papers), income, age and demographics (32 papers), and brand image, trust and loyalty (23 papers)."
+  },
+  {
+   "facts": [
     4
    ],
-   "text": "In Oct 2026, the Vice-President inaugurated KAUMARACON-2026 and launched digital initiatives of the All India Institute of Ayurveda."
+   "text": "Companies named most often in business headlines in the last 12 months include Forest Essentials (4), Dabur Chyawanprash (4), AIIA (4), ACE Veda (2), EBG Group (2), and Amway India (2)."
   },
   {
    "facts": [
-    5
+    17
    ],
-   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for Ayurveda and traditional wellness in the last 12 months."
+   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 5 new brands named for Ayurveda and traditional wellness."
   }
  ]
 }

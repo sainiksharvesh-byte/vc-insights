@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:42:52+00:00",
+ "at": "2026-12-16T02:48:02+00:00",
  "dropped": 1,
  "facts": [
   {
@@ -10,22 +10,22 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "9 research papers on Indian consumers of Spices and masalas are in the database; 7 were published since 2024."
+   "text": "59 research papers on Indian consumers of Spices and masalas are in the database; 25 were published since 2024. Research output on the topic changed +29% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (4 papers); brand image, trust and loyalty (4 papers); price and affordability (3 papers); social media and influencers (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (15 papers); quality and performance (10 papers); brand image, trust and loyalty (8 papers); health and safety (8 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: McCain (3), CIARI-DASD (1), McCann India (1), McDonald's (1), Spicy Patakha (1), Khetika (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: McCain (3), Kedia Advisory (2), Apis India (2), Misk (2), MasterChef India (2), ASILI (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Bombay Banta (May 2026), Spice St (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: ASILI FARM FRESH (Dec 2026), Bombay Banta (May 2026), Nissin (Apr 2026), Misk (Mar 2026), Spice St (Dec 2025)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZU1MRFE3WlBQcHpuMUxvVmZuNS1aTG8yZ290TkNBYUVRa2J0T3hEbFNSTlJJdV9SY2FwUmtpTDFrWXl5SnRCT0tycjJIcnlfLWJiMmh6dy12dnVMYmtVYjg3LTgzRFp2VlB6aDNKU2tuQWRfcW1PWHJEd0k5TmNYMEUzaDN2Z3hpWS1QeFc3QXpBcm9KbC1pT19xRVF3NTdvMkhkdHpwb0NrRjVMNjhfT3p3d1BDRndpZ1RQajRwSXJOUUttZDlmNVlIZDdEelJPUm0w0gHYAUFVX3lxTFB4ZW4xXzl2Z3dCM2NQN2hnRU4yb1FLZXlqNUczNkdpRFBHbGZKdkRjbmdwVXFEQkVIanFhZkI0MktUd1ZPdXhjbzltSE5tMXdTZHE0c1FsQzdNS3Bqcl9yaldTOUxtN2NJN3M0TTd5Yl8wVGQ5SzJqNGtxRmhMVUdUYU1mbDRNdUt5N3pJc1BwZXZlWGZ3bGg3OHVuYzdCVFBxeHk4TVBlUzhZaTg4enZRUC1Dc1o5Tlg1RUoxdWtSMVAyN0IybzdoLTBzbTZXMlBBN3FOOHVhNw?oc=5",
@@ -48,59 +48,70 @@
    "text": "IPO headline, Dec 2025: \"Jaipur masala company’s ₹38.5 crore issue draws ₹25,000 crore bids, becomes 2025’s most subscribed SME IPO\" (Fortune India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPM3M2eXBCLUswOXJPb0w4dGo5UHpVUXcwVklZV2dyampTZlEyWVE5Z1AtWGwySGtIUWtjRWhjTTlZc3phTXhuZmZqVlFpU0U1WEw3enNnTHc0aGY5RmFhbGFzZFAzSXhOMk5NaEpDWEE1OUhsNFlUTzFrc2g5ZUE4NWR5RnFfMW5NN3RhblRiUE5ZV2hQMTEtR0hLb2d2T1ZPcWw1MlBxV1J3YUxodW9NTEh0alNWZ2YxTGNraXFoRWJfLXkxRDNLNzAtTTRQZGRldGh2d1A4dTNVdGZPOUNKWEtENk5peDdMVUpaenZUQ2hwVG1IdnFhOEtnQ3Zsd0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUkFNMnQ0YnpVcG9rQUVKanNvV0lscFdkdnJYekprbFhoOUtza2FycEFCM1VzLW1tTFdCNW1FdVZKalNqMHpPeVA0S25xZmVTdi1veXQ3eVlqNUh0ejZRN2ZHSlQyRmtoTkJBdXdodS13WjMzOGtCanNMTVEydEdkcmV0QUJLNjROeU1pQ1MxUWNPMndldUt3MjNHc0dmNTFKaUJmS3B4Z3dvRkw0VFpWaTh5TWZhUWRTZkhZWURCTEpfV0VrS0U5bHhiOTVQUzAwNzZsNVRKYVVFWWFJMG8yQnlzaWdYeF9hYmtZSjZKclo1bS0ybWfSAfoBQVVfeXFMT21GRTlfTW5ZdDh0U1FzWUdZM0dyUEhfVlp4ZUt2dGZFZ3NLMTdpc0w4ek9GM3dnWElyZk1GMTRLYTZlN20xbFVUZnlxdlFmWGt2dUwta0FOVjJWMEdOM1BuYnpxalRxMFNSdWRad2dKd0RKdldFRWdvUTVFamJYZEc0RVBGSFNJa1hZb2RJTFdvQ0tXVkVQVFpKQnlkM2pGU1ZoOVBaMXFPUkJJRFNjeENWcGJUNUJ6TnlyRzE3X192UFZ5a1R4Q2RFYXJsdVVfUEt6MkxBVENrNF9JUnJSZUU5bUowZnlKckJ1RVRGX2xLQ29TRGZ4Qkl0dw?oc=5",
    "n": 10,
+   "text": "Launch headline, Dec 2026: \"ASILI Launches ‘ASILI FARM FRESH’ to Bring Pure Groceries, Authentic Spices, and Natural Edible Oils Directly to Households\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTTdhN3BXVXF0M0pnQmc1SDE5NC1jYV9maTFNUThGMVV4VlU0bDBtRzZBanJsN2Y2dWx4WG5SeWxjZ0ltZVlJUXFtWmZuUmYzdTBtY1FYQUhZRzMwanZETzVGTEJEMmFTMUdEaVJTNFI5V2tybHd0TXI2QTBPdmJHYXlFWFA1aXB6cldOdUk4c2NHbWdkcWd1WkgtWFpoVEQ4U2FheDhRdW1TU1JpbEJYWWVOejhhcTE5UGFsdXFOc2hOWm84NzI5cnFsbE5hRklTOWVESHNaVU92NWI0aHFCZUx5UmNZSVhxSmhqcURyQkc3SDlTZFQ3VGwtbFd6NVRnMmQ0VWRR0gGMAkFVX3lxTE92Qml4OURCM3dpWWF5OHVpYl9QTmQ1RHBBeWRYR0tSQWQ3U1ZRSWwxVGdVdUNqNHpDUm9TOXFWdFpnamNyMFVBdjBlbHZjcGh2YWcwRlAyR3lXOUxsSGdCT0RwOG5zMjlmT3k2YVUwenFiMEd3dUFKTl9Bb1ctV1c4NjZCQ0JaQTlnNy1MV3ZUUDFEMml5MkxTb2c1U09FUHhSY2FGTnZOSmtHaGFEcUE5TkVoMmdUbnVGR0tzZVo0RzJYU08xUXJfNzZLOVNrTXlaNllUY2Jtd1JhR3RWZ21ZYjM0alA0emV0REVVanZEd2R5RXVGS3VEVjZ2WmZaS2N5Y3B6cUJmNGxEUFc?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Food brand Khetki launches sustainable agri and training hub for turmeric growers in Maharashtra\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkI2YTdjQTlvWWRUV25ENjV5bjg3NE54VTB1NFpydnhLSjNPaXdCMENNZjlwbXhyRHcxSU5XVUliWDlaZzd4UXJ3ZHkxWHRtZFk0dU51T0NkY1M1Nnd6SXJzTkRMcjBTRUJZa3F1T2U0WUxrUXdGVUZLZDdYV3dnbkpqZE8zcVp4ZlNMMFN3YTk3R3JMVWNick1yTkI4MTlLYUJVSkhmdEV6em5sUXdkaEVBR0FRZEU?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Marico’s Saffola Masala Oats Launches ‘Kuch Light Sa’ Micro-Drama Series\" (NUFFOODS Spectrum)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPM3M2eXBCLUswOXJPb0w4dGo5UHpVUXcwVklZV2dyampTZlEyWVE5Z1AtWGwySGtIUWtjRWhjTTlZc3phTXhuZmZqVlFpU0U1WEw3enNnTHc0aGY5RmFhbGFzZFAzSXhOMk5NaEpDWEE1OUhsNFlUTzFrc2g5ZUE4NWR5RnFfMW5NN3RhblRiUE5ZV2hQMTEtR0hLb2d2T1ZPcWw1MlBxV1J3YUxodW9NTEh0alNWZ2YxTGNraXFoRWJfLXkxRDNLNzAtTTRQZGRldGh2d1A4dTNVdGZPOUNKWEtENk5peDdMVUpaenZUQ2hwVG1IdnFhOEtnQ3Zsd0E?oc=5",
+   "n": 13,
    "text": "Launch headline, Nov 2026: \"CIARI-DASD launches incubation facility for extraction of essential oil from spices and aromatic plants for Island farmers\" (AgroSpectrum India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTll1LXY5OVhNQVdoZkpYb2VTM0Z2VUI0c1NHeUd6YVdYaHRpQi0yN21IYVBnUmcxMjd3c3gtTy1Uc2ltdVp2VlpyNmM2RHNxeUxrU01xRThtMWRnTHZBVmw2YnNkTUZRaHBGSVZ2cjlfdHJMN3VsRk5PM0FhTzVsQUVLZmxxWXJ6QVA3NjlHTENGbUtuRWktcUNhOUlkTmtydjlaMkY3YU12dW1uV3BFX2s4dm5SNlIyS1dzUw?oc=5",
-   "n": 11,
-   "text": "Launch headline, Oct 2026: \"McCann India spices up festive preparations for McDonald’s Spicy Patakha launch\" (Campaign Brief Asia)."
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQSFJBTDZYS0tjN1RXbXRSQU9jeGsxZnRnUEpsbHNBNS11NVVpLWc3TGl3TGVfNWhWckpFNGZhLWZndlY1d0pNVVBkRVNHd0hhOVF2bjRneVRQb2JNMG9BTkl1ak5lbk1SaXphLUJhQWxVeGNvYWwxM3VfVVVOcy1NamVlVlNwVDZEMzBCejNad0dQQ1pOaEdyUldicDdWTU5ScjVYRU5sOXVKZ3Z0bDJCYUxGYlBqVDdiUjFCX25XYkVtT3J3NDRlbzVuYm5nQjlYaFBOTGtGQ0F6YXMwb2RwZ0JqY3k5Y2d1d1BhUVN3T05RWUJTaElpUndtd1F6T0VDMzRiVDlpTFhkREZpZTVyOXd5Y3VtVU5BclBmQXZiVnFJLUktaE1aRzYtc0JuRWPSAa8CQVVfeXFMUEhSQUw2WEtLYzdUV210UkFPY3hrMWZ0Z1BKbGxzQTUtdTVVaS1nN0xpd0xlXzVoVnJKRTRmYS1mZ3ZWNXdKTVVQZEVTR3dIYTlRdm40Z3lUUG9iTTBvQU5JdWpOZW5NUml6YS1CYUFsVXhjb2FsMTN1X1VVTnMtTWplZVZTcFQ2RDMwQnozWndHUENaTmhHclJXYnA3Vk1OUnI1WEVObDl1Smd2dGwyQmFMRmJQalQ3YlIxQl9uV2JFbU9ydzQ0ZW81bmJuZ0I5WGhQTkxrRkNBemFzMG9kcGdCamN5OWNndXdQYVFTd09OUVlCU2hJaVJ3bXdRek9FQzM0YlQ5aUxYZERGaWU1cjl3eWN1bVVOQXJQZkF2YlZxSS1JLWhNWkc2LXNCbkVj?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Dec 2026: \"Allahabad High Court pushes for speedy probe into Bollywood actors promoting pan masala; directs consumer authority to submit findings in 3 months | Bollywood\" (Hindustan Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNHBnTXRGQ0ZQbTA5UVpVYUIxcnZ6a0tuTU9vV21QVnpjZURvblFPSkh1T1ZQQzBzcmNVVWJyZDE4R2tFLWM3bVpYMkxjcGN0SF9kYnZhTzBOckdxbm1Yb2NtdUJOcU84R3o3dlF1angzR2ctMThJbUdjMjJiOE1lS1EtWWIyRHNrdjktZDZjTVg4bkFsOXJyU2dRanFqZEtUQjdYZlpIbWVJb1UwRDdsTXJ5NjhEUDdqUW5VYXdkZVNUOElyTS1IZHExWGFFdDluZEE?oc=5",
-   "n": 12,
+   "n": 15,
    "text": "Regulation headline, Sep 2026: \"India Spices Board Issues Advisory on Thailand Pesticide Residue Rules for Spice Exports — CMB News\" (CMB News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUtYS2thSmE1MWxXTzRhYXhNcG9XVzQwazNDaUs0VEFnRlZzbTNMaWhRVHVzeTNBSXUzcmNZYnFyMUk0RElMaUUwSHhlZktjQ09lM2RjWklSMjBoLWJtUUJsQTItbjdXLVpYWkRRYnkyMzdLbl9iMTdzQ0RYR1lwNnZNakoyaVplM093b29xX1dLU3JFS2wyUlNuQzJQdGVWem1KcUlVZVdLYURsM3JrRHRHejhLaHFfZWNjYVRDMnA4TG56VWVkUDV0QlEySk5nVjBJeVExbVPSAd4BQVVfeXFMUEtSdkJXYm1aRkpKY0E2M19MMXJXRjFiMy1scHFLeS1jRFM5NXY2akgzTHNoeFp2UzVGY25RNmFobnZXSjRVdE9BNVdQSTZ1Y1I2dnRXTFJ0dVpJdjROYTQyeFNJYU5yQS1wVllsd0kwQ3hyYnFEM2d5WXVPdFg4ajl1RXFTM0hpb29Ld1ZnYWNxaktCNVlfV1hfSGNBMjBONi1TX0QzY2lLeFdaVS1WeUFiUnEyR25PWXR0Zk9lYV9wN1FyRS1OTlN6QWdXcTZyZkFUMHF6S29rVmJ0NG1R?oc=5",
-   "n": 13,
-   "text": "Regulation headline, Aug 2026: \"Karnataka imposes 1-year ban on gutkha, pan masala containing tobacco or nicotine\" (India Today)."
-  },
-  {
    "link": "#entrants",
-   "n": 14,
-   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 2 new brands named for Spices and masalas."
+   "n": 16,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 5 new brands named for Spices and masalas."
   }
  ],
- "facts_hash": "c072cc090f16",
+ "facts_hash": "3e8bf5ee5217",
  "id": "spices",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    14
+    1,
+    2
    ],
-   "text": "In the last 12 months, the database holds four funding, M&A or IPO headlines and two new brands named for spices and masalas."
+   "text": "Research output on Indian consumers of Spices and masalas changed +29% in the last 3 years vs the 3 before, while Wikipedia readership fell -37%."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Buyers are driven by price and affordability (15 papers), quality and performance (10 papers), brand image, trust and loyalty (8 papers), and health and safety (8 papers)."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands include Bombay Banta in May 2026 and Spice St in December 2025."
+   "text": "New brands include ASILI FARM FRESH (Dec 2026), Bombay Banta (May 2026), Nissin (Apr 2026), Misk (Mar 2026), and Spice St (Dec 2025)."
   },
   {
    "facts": [
     6,
     7
    ],
-   "text": "Funding activity includes Bombay Banta raising Rs 8 Crore in May 2026 and Leo Dryfruits & Spices securing RS.750+ Cr revenue visibility with Haldiram in March 2026."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Research identifies quality and performance, brand image, trust and loyalty, price and affordability, and social media and influencers as the most often named drivers of buying."
+   "text": "Funding headlines mention Bombay Banta raising Rs 8 Crore in May 2026 and Leo Dryfruits & Spices securing RS.750+ Cr revenue visibility with Haldiram in Mar 2026."
   }
  ]
 }
