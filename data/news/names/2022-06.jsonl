@@ -1,3 +1,4 @@
+{"at": "2026-12-16T15:12:16+00:00", "id": "0a243c8c0494a8d5", "model": "qwen3.5:9b", "names": [], "published": "2022-06-04T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:47:29+00:00", "id": "0b356378fd41065f", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Fitmint", "new": true, "parent": "", "role": "subject"}], "published": "2022-06-29T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:45:58+00:00", "id": "10635185248c3654", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Zouk", "new": false, "parent": "", "role": "subject"}], "published": "2022-06-23T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:32:47+00:00", "id": "109af7536e22fc4e", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Porsche India", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Porsche Approved", "new": true, "parent": "Porsche India", "role": "subject"}], "published": "2022-06-09T07:00:00+00:00", "v": 2}

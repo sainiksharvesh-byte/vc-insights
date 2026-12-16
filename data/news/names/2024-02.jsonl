@@ -5,6 +5,7 @@
 {"at": "2026-12-05T13:13:12+00:00", "id": "1ad9227bcc635867", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Dal & Atta", "new": false, "parent": "", "role": "subject"}], "published": "2024-02-06T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T13:13:56+00:00", "id": "1b6ec5591812baeb", "model": "qwen3.5:9b", "names": [], "published": "2024-02-19T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:37:22+00:00", "id": "1f1e5cbd2fb52028", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Aether Mindtech", "new": true, "parent": "", "role": "subject"}, {"kind": "brand", "name": "evolv28", "new": false, "parent": "", "role": "other"}], "published": "2024-02-20T08:00:00+00:00", "v": 2}
+{"at": "2026-12-16T14:59:02+00:00", "id": "226c9fa5a19a81cc", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Ghost Kitchens India", "new": true, "parent": "", "role": "subject"}], "published": "2024-02-23T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T13:13:56+00:00", "id": "26a9c6b979a45b2e", "model": "qwen3.5:9b", "names": [], "published": "2024-02-07T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:18:56+00:00", "id": "2a1ba7ff8f155c3c", "model": "qwen3.5:9b", "names": [], "published": "2024-02-02T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:12:46+00:00", "id": "2b92b1f4d359d7ff", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Byju's", "new": false, "parent": "", "role": "subject"}], "published": "2024-02-05T08:00:00+00:00", "v": 2}
