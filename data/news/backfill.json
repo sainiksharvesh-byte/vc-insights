@@ -241,6 +241,9 @@
  "brand:acko general insurance": [
   "1y"
  ],
+ "brand:adani wilmar (fortune)": [
+  "1y"
+ ],
  "brand:adidas": [
   "1y"
  ],
@@ -316,6 +319,9 @@
  "brand:biba": [
   "1y"
  ],
+ "brand:bikaji foods": [
+  "1y"
+ ],
  "brand:billdesk": [
   "1y"
  ],
@@ -364,6 +370,9 @@
  "brand:cholamandalam finance": [
   "1y"
  ],
+ "brand:coca-cola india": [
+  "1y"
+ ],
  "brand:comet": [
   "1y"
  ],
@@ -374,6 +383,9 @@
   "1y"
  ],
  "brand:crocs": [
+  "1y"
+ ],
+ "brand:dabur foods (real)": [
   "1y"
  ],
  "brand:dbs bank india": [
@@ -397,6 +409,9 @@
  "brand:easebuzz": [
   "1y"
  ],
+ "brand:epigamia": [
+  "1y"
+ ],
  "brand:equitas small finance bank": [
   "1y"
  ],
@@ -410,6 +425,9 @@
   "1y"
  ],
  "brand:fampay": [
+  "1y"
+ ],
+ "brand:farmley": [
   "1y"
  ],
  "brand:fastrack": [
@@ -466,6 +484,12 @@
  "brand:h&m": [
   "1y"
  ],
+ "brand:haldiram's": [
+  "1y"
+ ],
+ "brand:happilo": [
+  "1y"
+ ],
  "brand:hdfc amc": [
   "1y"
  ],
@@ -508,6 +532,9 @@
  "brand:icici prudential life": [
   "1y"
  ],
+ "brand:id fresh food": [
+  "1y"
+ ],
  "brand:idfc first bank": [
   "1y"
  ],
@@ -524,6 +551,9 @@
   "1y"
  ],
  "brand:intellect design arena": [
+  "1y"
+ ],
+ "brand:itc foods": [
   "1y"
  ],
  "brand:jana small finance bank": [
@@ -649,10 +679,16 @@
  "brand:mokobara": [
   "1y"
  ],
+ "brand:mondelez india": [
+  "1y"
+ ],
  "brand:moneyview": [
   "1y"
  ],
  "brand:motilal oswal": [
+  "1y"
+ ],
+ "brand:mtr foods": [
   "1y"
  ],
  "brand:muthoot finance": [
@@ -662,6 +698,9 @@
   "1y"
  ],
  "brand:neeman's": [
+  "1y"
+ ],
+ "brand:nestlé india": [
   "1y"
  ],
  "brand:neutrogena": [
@@ -700,6 +739,9 @@
  "brand:palmonas": [
   "1y"
  ],
+ "brand:paper boat": [
+  "1y"
+ ],
  "brand:paragon": [
   "1y"
  ],
@@ -713,6 +755,9 @@
   "1y"
  ],
  "brand:payu india": [
+  "1y"
+ ],
+ "brand:pepsico india": [
   "1y"
  ],
  "brand:perfios": [
@@ -758,6 +803,9 @@
   "1y"
  ],
  "brand:razorpay": [
+  "1y"
+ ],
+ "brand:red bull india": [
   "1y"
  ],
  "brand:red tape": [
@@ -808,6 +856,9 @@
  "brand:slice": [
   "1y"
  ],
+ "brand:slurrp farm": [
+  "1y"
+ ],
  "brand:smallcase": [
   "1y"
  ],
@@ -838,6 +889,9 @@
  "brand:tata capital": [
   "1y"
  ],
+ "brand:tata consumer products": [
+  "1y"
+ ],
  "brand:tcs bancs": [
   "1y"
  ],
@@ -845,6 +899,9 @@
   "1y"
  ],
  "brand:the souled store": [
+  "1y"
+ ],
+ "brand:the whole truth": [
   "1y"
  ],
  "brand:titan eye+": [
@@ -902,6 +959,9 @@
   "1y"
  ],
  "brand:yes bank": [
+  "1y"
+ ],
+ "brand:yogabar": [
   "1y"
  ],
  "brand:yubi (credavenue)": [
@@ -1548,115 +1608,152 @@
   "biz:2026-06"
  ],
  "hair_serum": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hair_tools": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "haircare": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hand_sanitiser": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hand_wash": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "handbags": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "handloom": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hardware_tools": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "headphones": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "health_devices": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "health_drinks": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "health_insurance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "healthcare": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "healthy_food": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "healthy_snacks": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "herbal_supplements": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "herbal_tea": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "high_protein": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_appliances": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_cooked_pet_food": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_decor": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_essentials": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_fragrance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_health": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_healthcare": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "home_textiles": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "homestays": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "honey": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hospitals": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hot_beverages": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hotels": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "housing_finance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hydroponic": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "ice_cream": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "induction_cooktop": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "innerwear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "instant_noodles": [
   "biz:2026-09"
