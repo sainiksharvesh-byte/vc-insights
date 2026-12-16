@@ -1,0 +1,1 @@
+{"at": "2026-12-15T23:56:58+00:00", "id": "26f0ba6818b18a05", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Whirlpool", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Non-Cfc Refrigerator", "new": true, "parent": "Whirlpool", "role": "subject"}], "published": "1998-02-27T08:00:00+00:00", "v": 2}

@@ -47,6 +47,7 @@
 {"at": "2026-12-07T14:29:31+00:00", "id": "abb10c3076084a25", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Dr. MGR Educational and Research Institute", "new": false, "parent": "", "role": "subject"}], "published": "2021-06-08T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:01:21+00:00", "id": "ae5670f5db52e3d2", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Parle Products", "new": false, "parent": "", "role": "subject"}], "published": "2021-06-07T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T14:58:48+00:00", "id": "af2041a8d37374b1", "model": "qwen3.5:9b", "names": [], "published": "2021-06-18T07:00:00+00:00", "v": 2}
+{"at": "2026-12-15T23:55:39+00:00", "id": "b0701792aeb93811", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "HOP Electric Mobility", "new": false, "parent": "", "role": "subject"}], "published": "2021-06-15T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:01:21+00:00", "id": "b43e7e773e7a6343", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Manna iStrong", "new": true, "parent": "Southern Health Foods", "role": "subject"}], "published": "2021-06-08T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:37:52+00:00", "id": "b505c7896faf955f", "model": "qwen3.5:9b", "names": [], "published": "2021-06-18T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:36:51+00:00", "id": "b7330d7a57a419ad", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Happenstance", "new": false, "parent": "", "role": "subject"}], "published": "2021-06-26T07:00:00+00:00", "v": 2}
