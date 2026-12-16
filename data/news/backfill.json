@@ -247,6 +247,9 @@
  "brand:airtel payments bank": [
   "1y"
  ],
+ "brand:alcon": [
+  "1y"
+ ],
  "brand:allen solly": [
   "1y"
  ],
@@ -257,6 +260,9 @@
   "1y"
  ],
  "brand:american tourister": [
+  "1y"
+ ],
+ "brand:amul": [
   "1y"
  ],
  "brand:angel one": [
@@ -292,6 +298,9 @@
  "brand:bata india": [
   "1y"
  ],
+ "brand:bausch + lomb": [
+  "1y"
+ ],
  "brand:beardo": [
   "1y"
  ],
@@ -320,6 +329,9 @@
   "1y"
  ],
  "brand:bombay shaving company": [
+  "1y"
+ ],
+ "brand:britannia industries": [
   "1y"
  ],
  "brand:campus activewear": [
@@ -388,6 +400,9 @@
  "brand:equitas small finance bank": [
   "1y"
  ],
+ "brand:essilor (crizal)": [
+  "1y"
+ ],
  "brand:et money": [
   "1y"
  ],
@@ -398,6 +413,9 @@
   "1y"
  ],
  "brand:fastrack": [
+  "1y"
+ ],
+ "brand:fastrack eyewear": [
   "1y"
  ],
  "brand:federal bank": [
@@ -431,6 +449,9 @@
   "1y"
  ],
  "brand:giva": [
+  "1y"
+ ],
+ "brand:gkb opticals": [
   "1y"
  ],
  "brand:go digit insurance": [
@@ -514,6 +535,9 @@
  "brand:jockey india": [
   "1y"
  ],
+ "brand:john jacobs": [
+  "1y"
+ ],
  "brand:joyalukkas": [
   "1y"
  ],
@@ -556,7 +580,13 @@
  "brand:lakmé": [
   "1y"
  ],
+ "brand:lawrence & mayo": [
+  "1y"
+ ],
  "brand:lendingkart": [
+  "1y"
+ ],
+ "brand:lenskart": [
   "1y"
  ],
  "brand:lentra": [
@@ -610,6 +640,9 @@
  "brand:minimalist": [
   "1y"
  ],
+ "brand:miraggio": [
+  "1y"
+ ],
  "brand:mobikwik": [
   "1y"
  ],
@@ -658,6 +691,9 @@
  "brand:nykaa cosmetics": [
   "1y"
  ],
+ "brand:oakley": [
+  "1y"
+ ],
  "brand:onsurity": [
   "1y"
  ],
@@ -665,6 +701,9 @@
   "1y"
  ],
  "brand:paragon": [
+  "1y"
+ ],
+ "brand:parle products": [
   "1y"
  ],
  "brand:paytm": [
@@ -697,6 +736,9 @@
  "brand:plum goodness": [
   "1y"
  ],
+ "brand:polaroid eyewear": [
+  "1y"
+ ],
  "brand:policybazaar": [
   "1y"
  ],
@@ -710,6 +752,9 @@
   "1y"
  ],
  "brand:rare rabbit": [
+  "1y"
+ ],
+ "brand:ray-ban": [
   "1y"
  ],
  "brand:razorpay": [
@@ -746,6 +791,9 @@
   "1y"
  ],
  "brand:setu": [
+  "1y"
+ ],
+ "brand:shining diva": [
   "1y"
  ],
  "brand:shriram finance": [
@@ -799,6 +847,9 @@
  "brand:the souled store": [
   "1y"
  ],
+ "brand:titan eye+": [
+  "1y"
+ ],
  "brand:titan watches": [
   "1y"
  ],
@@ -823,7 +874,16 @@
  "brand:van heusen": [
   "1y"
  ],
+ "brand:vincent chase": [
+  "1y"
+ ],
  "brand:vip industries": [
+  "1y"
+ ],
+ "brand:vogue eyewear": [
+  "1y"
+ ],
+ "brand:voyage eyewear": [
   "1y"
  ],
  "brand:w for woman": [
@@ -1328,124 +1388,164 @@
   "biz:2026-06"
  ],
  "fitness_apps": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fitness_band": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fitness_centres": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fixed_deposits": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "flavoured_milk": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "flowers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "food_delivery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "food_service": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "footwear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "formal_shoes": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "foundation": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fragrance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fraud_prevention": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "frozen_food": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "frozen_snacks": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fruit_juice": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "fruits_vegetables": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "functional_beverages": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "furniture": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "furniture_decor": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "furniture_rental": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "gaming_consoles": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "garbage_bags": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "gardening": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "gelato_parlours": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "geysers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "ghee_butter": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "gift_hampers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "global_investing": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "gluten_free": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "gold_jewellery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "gold_loans": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "green_tea": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "gummies": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hair_accessories": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hair_colour": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hair_fall": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hair_mask": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hair_oil": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hair_removal": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "hair_serum": [
   "biz:2026-09"
