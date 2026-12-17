@@ -1,0 +1,26 @@
+{
+ "fetched_at": "2026-12-17T07:39:18+00:00",
+ "found": 53,
+ "full_at": "2026-12-17T07:39:18+00:00",
+ "id": "merchant_payments",
+ "papers": [
+  "W4390170514",
+  "W7125677942",
+  "W7163059480"
+ ],
+ "query": "(soundbox OR \"payment soundbox\" OR \"POS terminal\" OR \"merchant payments\" OR \"QR payments\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W4390170514": 1.44,
+  "W7125677942": 1.0699,
+  "W7163059480": 1.0306
+ },
+ "years": {
+  "2016": 1,
+  "2020": 1,
+  "2022": 1,
+  "2023": 5,
+  "2024": 3,
+  "2025": 10,
+  "2026": 32
+ }
+}

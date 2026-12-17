@@ -1,0 +1,10 @@
+{
+ "fetched_at": "2026-12-17T07:39:51+00:00",
+ "found": 0,
+ "full_at": "2026-12-17T07:39:51+00:00",
+ "id": "loan_against_securities",
+ "papers": [],
+ "query": "(\"loan against mutual funds\" OR \"loan against shares\" OR \"loan against securities\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {},
+ "years": {}
+}

@@ -1,0 +1,41 @@
+{
+ "fetched_at": "2026-12-17T07:39:30+00:00",
+ "found": 32,
+ "full_at": "2026-12-17T07:39:30+00:00",
+ "id": "prepaid_gift_cards",
+ "papers": [
+  "W7125612733",
+  "W2255199466",
+  "W7217839528",
+  "W2304929498",
+  "W1556017200",
+  "W3207106563",
+  "W2471959198"
+ ],
+ "query": "(\"prepaid card\" OR \"gift card\" OR \"gift cards\" OR \"prepaid cards\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W1556017200": 0.5042,
+  "W2255199466": 1.1536,
+  "W2304929498": 0.5991,
+  "W2471959198": 0.1811,
+  "W3207106563": 0.4437,
+  "W7125612733": 1.6,
+  "W7217839528": 0.8971
+ },
+ "years": {
+  "2011": 2,
+  "2013": 3,
+  "2014": 2,
+  "2015": 3,
+  "2016": 1,
+  "2017": 1,
+  "2018": 3,
+  "2020": 3,
+  "2021": 1,
+  "2022": 2,
+  "2023": 1,
+  "2024": 2,
+  "2025": 4,
+  "2026": 4
+ }
+}

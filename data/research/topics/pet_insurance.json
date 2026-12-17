@@ -1,0 +1,17 @@
+{
+ "fetched_at": "2026-12-17T07:40:31+00:00",
+ "found": 2,
+ "full_at": "2026-12-17T07:40:31+00:00",
+ "id": "pet_insurance",
+ "papers": [
+  "W7225591303"
+ ],
+ "query": "(\"pet insurance\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W7225591303": 1.3
+ },
+ "years": {
+  "2023": 1,
+  "2026": 1
+ }
+}

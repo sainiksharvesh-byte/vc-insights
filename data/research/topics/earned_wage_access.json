@@ -1,0 +1,19 @@
+{
+ "fetched_at": "2026-12-17T07:40:03+00:00",
+ "found": 13,
+ "full_at": "2026-12-17T07:40:03+00:00",
+ "id": "earned_wage_access",
+ "papers": [],
+ "query": "(\"earned wage access\" OR \"salary advance\" OR EWA) AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {},
+ "years": {
+  "2011": 1,
+  "2014": 1,
+  "2019": 2,
+  "2021": 3,
+  "2022": 1,
+  "2023": 1,
+  "2025": 1,
+  "2026": 3
+ }
+}

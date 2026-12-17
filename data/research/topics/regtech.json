@@ -1,0 +1,25 @@
+{
+ "fetched_at": "2026-12-17T07:41:54+00:00",
+ "found": 40,
+ "full_at": "2026-12-17T07:41:54+00:00",
+ "id": "regtech",
+ "papers": [
+  "W4410011432",
+  "W7115695174",
+  "W7223409244"
+ ],
+ "query": "(regtech OR \"compliance tech\" OR \"compliance software\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W4410011432": 1.6,
+  "W7115695174": 1.3534,
+  "W7223409244": 1.2485
+ },
+ "years": {
+  "2018": 1,
+  "2022": 2,
+  "2023": 3,
+  "2024": 2,
+  "2025": 14,
+  "2026": 18
+ }
+}

@@ -1,22 +1,51 @@
 {
- "fetched_at": "2026-12-04T17:46:24+00:00",
- "found": 173,
- "full_at": "",
+ "fetched_at": "2026-12-17T07:42:05+00:00",
+ "found": 197,
+ "full_at": "2026-12-17T07:42:05+00:00",
  "id": "beer",
  "papers": [
-  "W2971721477",
   "W4388419793",
-  "W4414173700",
+  "W2971721477",
   "W4399050641",
-  "W2997071730"
+  "W4414173700",
+  "W2997071730",
+  "W7212758985",
+  "W1504361273",
+  "W2128063330"
  ],
- "query": "(beer OR \"craft beer\" OR lager OR microbrewery) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "query": "(beer OR lager OR beers) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
  "scores": {
-  "W2971721477": 1.0,
-  "W2997071730": 0.96,
-  "W4388419793": 0.99,
-  "W4399050641": 0.97,
-  "W4414173700": 0.98
+  "W1504361273": 0.504,
+  "W2128063330": 0.2629,
+  "W2971721477": 1.5682,
+  "W2997071730": 0.5732,
+  "W4388419793": 1.5962,
+  "W4399050641": 1.2381,
+  "W4414173700": 1.1431,
+  "W7212758985": 0.5494
  },
- "years": {}
+ "years": {
+  "2005": 1,
+  "2006": 1,
+  "2007": 5,
+  "2008": 7,
+  "2009": 6,
+  "2010": 5,
+  "2011": 6,
+  "2012": 12,
+  "2013": 7,
+  "2014": 10,
+  "2015": 11,
+  "2016": 7,
+  "2017": 7,
+  "2018": 8,
+  "2019": 9,
+  "2020": 12,
+  "2021": 14,
+  "2022": 11,
+  "2023": 14,
+  "2024": 12,
+  "2025": 12,
+  "2026": 20
+ }
 }

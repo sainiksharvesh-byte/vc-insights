@@ -1,0 +1,19 @@
+{
+ "fetched_at": "2026-12-17T07:40:20+00:00",
+ "found": 9,
+ "full_at": "2026-12-17T07:40:20+00:00",
+ "id": "travel_insurance",
+ "papers": [
+  "W4411422520"
+ ],
+ "query": "(\"travel insurance\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W4411422520": 1.6
+ },
+ "years": {
+  "2007": 1,
+  "2021": 1,
+  "2025": 2,
+  "2026": 5
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "fetched_at": "2026-12-17T07:39:40+00:00",
+ "found": 42,
+ "full_at": "2026-12-17T07:39:40+00:00",
+ "id": "vehicle_loans",
+ "papers": [
+  "W2993507389",
+  "W7234579211",
+  "W4410606946",
+  "W4244094363",
+  "W2195669961"
+ ],
+ "query": "(\"vehicle loan\" OR \"two-wheeler loan\" OR \"car loan\" OR \"vehicle finance\" OR \"auto loan\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2195669961": 0.1255,
+  "W2993507389": 1.5157,
+  "W4244094363": 1.0105,
+  "W4410606946": 1.0346,
+  "W7234579211": 1.3
+ },
+ "years": {
+  "2005": 1,
+  "2010": 2,
+  "2011": 2,
+  "2012": 4,
+  "2014": 1,
+  "2015": 1,
+  "2016": 2,
+  "2017": 1,
+  "2018": 1,
+  "2019": 2,
+  "2020": 1,
+  "2021": 2,
+  "2022": 3,
+  "2023": 2,
+  "2024": 2,
+  "2025": 5,
+  "2026": 10
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "fetched_at": "2026-12-17T07:41:22+00:00",
+ "found": 57,
+ "full_at": "2026-12-17T07:41:22+00:00",
+ "id": "bonds",
+ "papers": [
+  "W2979683485",
+  "W4213230294",
+  "W3088529274",
+  "W7171619502"
+ ],
+ "query": "(\"bond platform\" OR \"online bond\" OR \"corporate bonds\" OR \"bonds platform\" OR \"fixed income\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W2979683485": 0.9546,
+  "W3088529274": 0.6126,
+  "W4213230294": 0.761,
+  "W7171619502": 0.1891
+ },
+ "years": {
+  "2009": 1,
+  "2010": 1,
+  "2012": 1,
+  "2014": 2,
+  "2015": 3,
+  "2016": 1,
+  "2017": 4,
+  "2018": 4,
+  "2019": 2,
+  "2020": 4,
+  "2021": 2,
+  "2022": 2,
+  "2023": 6,
+  "2024": 4,
+  "2025": 8,
+  "2026": 12
+ }
+}

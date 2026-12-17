@@ -1,0 +1,23 @@
+{
+ "fetched_at": "2026-12-17T07:41:35+00:00",
+ "found": 23,
+ "full_at": "2026-12-17T07:41:35+00:00",
+ "id": "pms_aif",
+ "papers": [
+  "W7215094377",
+  "W7118668895"
+ ],
+ "query": "(\"alternative investment fund\" OR \"alternative investment funds\" OR AIF OR \"fractional real estate\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W7118668895": 0.5207,
+  "W7215094377": 1.3
+ },
+ "years": {
+  "2012": 1,
+  "2014": 1,
+  "2020": 2,
+  "2024": 1,
+  "2025": 3,
+  "2026": 15
+ }
+}

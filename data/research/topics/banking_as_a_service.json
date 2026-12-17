@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-17T07:41:52+00:00",
+ "found": 51,
+ "full_at": "2026-12-17T07:41:52+00:00",
+ "id": "banking_as_a_service",
+ "papers": [
+  "W7217347784",
+  "W7134909941",
+  "W7170182886",
+  "W7208744176"
+ ],
+ "query": "(\"banking-as-a-service\" OR \"banking as a service\" OR BaaS OR \"embedded finance\") AND (India OR Indian) AND (adoption OR intention OR usage OR trust OR consumer OR consumers OR customer OR customers OR behaviour OR behavior OR users)",
+ "scores": {
+  "W7134909941": 1.0778,
+  "W7170182886": 1.0275,
+  "W7208744176": 1.0161,
+  "W7217347784": 1.3084
+ },
+ "years": {
+  "2008": 1,
+  "2012": 1,
+  "2023": 1,
+  "2024": 3,
+  "2025": 20,
+  "2026": 25
+ }
+}
