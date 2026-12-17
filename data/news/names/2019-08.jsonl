@@ -16,6 +16,7 @@
 {"at": "2026-12-08T15:47:25+00:00", "id": "5b8f431566114c0b", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Licious", "new": false, "parent": "", "role": "subject"}], "published": "2019-08-20T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:05:29+00:00", "id": "6edd3bc04dbae6e6", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "DBS Bank", "new": false, "parent": "", "role": "subject"}], "published": "2019-08-21T07:00:00+00:00", "v": 2}
 {"at": "2026-12-10T18:14:20+00:00", "id": "73b6d9e17f687886", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Tala", "new": true, "parent": "", "role": "subject"}], "published": "2019-08-21T07:00:00+00:00", "v": 2}
+{"at": "2026-12-17T09:49:45+00:00", "id": "78e0ddfd571cef04", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Maruti Suzuki", "new": false, "parent": "", "role": "subject"}], "published": "2019-08-19T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:33:15+00:00", "id": "89042ec04c77f926", "model": "qwen3.5:9b", "names": [], "published": "2019-08-23T07:00:00+00:00", "v": 2}
 {"at": "2026-12-09T17:13:05+00:00", "id": "8b5f3d3bbe371d13", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Hajmola", "new": false, "parent": "", "role": "subject"}], "published": "2019-08-16T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:48:27+00:00", "id": "98d8cf6274dc4b9b", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Lord Shiva", "new": false, "parent": "", "role": "other"}], "published": "2019-08-28T07:00:00+00:00", "v": 2}
