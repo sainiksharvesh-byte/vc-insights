@@ -280,6 +280,9 @@
  "brand:amul": [
   "1y"
  ],
+ "brand:amway nutrilite": [
+  "1y"
+ ],
  "brand:angel one": [
   "1y"
  ],
@@ -299,6 +302,9 @@
   "1y"
  ],
  "brand:axis bank cards": [
+  "1y"
+ ],
+ "brand:bacardi india": [
   "1y"
  ],
  "brand:bajaj allianz general": [
@@ -364,6 +370,9 @@
  "brand:caratlane": [
   "1y"
  ],
+ "brand:carbamide forte": [
+  "1y"
+ ],
  "brand:care health insurance": [
   "1y"
  ],
@@ -406,6 +415,9 @@
  "brand:dabur foods (real)": [
   "1y"
  ],
+ "brand:dabur india": [
+  "1y"
+ ],
  "brand:dbs bank india": [
   "1y"
  ],
@@ -446,6 +458,9 @@
   "1y"
  ],
  "brand:farmley": [
+  "1y"
+ ],
+ "brand:fast&up": [
   "1y"
  ],
  "brand:fastrack": [
@@ -502,6 +517,9 @@
  "brand:google pay": [
   "1y"
  ],
+ "brand:grover zampa vineyards": [
+  "1y"
+ ],
  "brand:groww": [
   "1y"
  ],
@@ -530,6 +548,15 @@
   "1y"
  ],
  "brand:hdfc securities": [
+  "1y"
+ ],
+ "brand:herbalife nutrition": [
+  "1y"
+ ],
+ "brand:himalaya wellness": [
+  "1y"
+ ],
+ "brand:hk vitals": [
   "1y"
  ],
  "brand:hrx by hrithik roshan": [
@@ -605,6 +632,9 @@
   "1y"
  ],
  "brand:kama ayurveda": [
+  "1y"
+ ],
+ "brand:kapiva": [
   "1y"
  ],
  "brand:karza technologies": [
@@ -721,7 +751,16 @@
  "brand:mtr foods": [
   "1y"
  ],
+ "brand:muscleblaze": [
+  "1y"
+ ],
  "brand:muthoot finance": [
+  "1y"
+ ],
+ "brand:myprotein": [
+  "1y"
+ ],
+ "brand:nao spirits (greater than)": [
   "1y"
  ],
  "brand:navi": [
@@ -766,6 +805,12 @@
  "brand:onsurity": [
   "1y"
  ],
+ "brand:optimum nutrition (on)": [
+  "1y"
+ ],
+ "brand:oziva": [
+  "1y"
+ ],
  "brand:palmonas": [
   "1y"
  ],
@@ -776,6 +821,9 @@
   "1y"
  ],
  "brand:parle products": [
+  "1y"
+ ],
+ "brand:patanjali ayurved": [
   "1y"
  ],
  "brand:paytm": [
@@ -889,6 +937,9 @@
  "brand:signzy": [
   "1y"
  ],
+ "brand:simba craft beer": [
+  "1y"
+ ],
  "brand:skechers india": [
   "1y"
  ],
@@ -914,6 +965,9 @@
   "1y"
  ],
  "brand:sula vineyards": [
+  "1y"
+ ],
+ "brand:suntory global spirits": [
   "1y"
  ],
  "brand:super.money": [
@@ -944,6 +998,9 @@
   "1y"
  ],
  "brand:the whole truth": [
+  "1y"
+ ],
+ "brand:third eye distillery": [
   "1y"
  ],
  "brand:titan eye+": [
@@ -992,6 +1049,9 @@
   "1y"
  ],
  "brand:w for woman": [
+  "1y"
+ ],
+ "brand:wellbeing nutrition": [
   "1y"
  ],
  "brand:westside": [
@@ -1804,61 +1864,80 @@
   "biz:2026-06"
  ],
  "instant_noodles": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "insurance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "intimate_hygiene": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "intimate_wellness": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "inverters_batteries": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "investing": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "jaggery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "jams": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "jewellery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "k12_edtech": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "k_beauty": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "keto_food": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "khakhra_regional": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kids": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kids_books": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kids_footwear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kids_nutrition": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kids_wear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kirana": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kitchen": [
   "biz:2026-09"
