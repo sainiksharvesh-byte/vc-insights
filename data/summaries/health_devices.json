@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:55:00+00:00",
+ "at": "2026-12-17T12:41:49+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,22 +8,27 @@
    "text": "Readers of the English Wikipedia article 'Sphygmomanometer': 116,077 in the last 12 months, -21% vs the 12 months before; the median product changed -27%, so Home health devices did 7 points better than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "4 research papers on Indian consumers of Home health devices are in the database; 2 were published since 2024. Research output on the topic changed -27% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#players",
+   "n": 3,
    "text": "Companies named most often in business headlines in the last 12 months: Omron (2), HUAWEI Watch D3 (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OOXNyZFJnMmZHbTVmeTRjWFQ5cUMyX2JUWDJLMTlhNWJieG5vbXFpcWw2Tk5vSjBQd3lGX3E1WVkxbHdOeUw5RzNuUnVrWDZoWXNlNURLam01d0xITjg2NVhFc0k3a0Z0ZGFn?oc=5",
-   "n": 3,
+   "n": 4,
    "text": "Launch headline, Nov 2026: \"Japanese med-tech giant Omron unveils blood pressure monitor production plant near Chennai\" (Pharmabiz.com)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home health devices."
   }
  ],
- "facts_hash": "071550ed7916",
+ "facts_hash": "f25573553efb",
  "id": "health_devices",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,29 +36,29 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Sphygmomanometer' was 116,077 in the last 12 months, representing -21% vs the 12 months before."
+   "text": "Readership of the English Wikipedia article 'Sphygmomanometer' was 116,077 in the last 12 months, showing a -21% decline versus the previous year."
   },
   {
    "facts": [
     1
    ],
-   "text": "The median product changed -27%, so Home health devices did 7 points better than a typical product."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include Omron (2) and HUAWEI Watch D3 (1)."
+   "text": "Home health devices performed 7 points better than a typical product while the median product changed -27%."
   },
   {
    "facts": [
     3
    ],
-   "text": "A launch headline from Nov 2026 states that 'Japanese med-tech giant Omron unveils blood pressure monitor production plant near Chennai'."
+   "text": "Companies named most often in business headlines in the last 12 months are Omron (2) and HUAWEI Watch D3 (1)."
   },
   {
    "facts": [
     4
+   ],
+   "text": "A launch headline from Nov 2026 states that 'Japanese med-tech giant Omron unveils blood pressure monitor production plant near Chennai'."
+  },
+  {
+   "facts": [
+    5
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home health devices."
   }

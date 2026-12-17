@@ -1,24 +1,49 @@
 {
- "at": "2026-12-05T05:01:19+00:00",
+ "at": "2026-12-17T12:59:25+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Social commerce and influencer selling are in the database; 12 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Social commerce': 20,090 in the last 12 months, +71% vs the 12 months before; the median product changed -27%, so Social commerce and influencer selling did 98 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "265 research papers on Indian consumers of Social commerce and influencer selling are in the database; 234 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (13 papers); social media and influencers (13 papers); quality and performance (4 papers); perceived risk, privacy and security (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: social media and influencers (193 papers); brand image, trust and loyalty (141 papers); advertising and promotion (64 papers); quality and performance (62 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Flipkart (3), Chtrbox (2), Unikqo (1), Naar (1), L'Oréal India (1), Omnicom Media India (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Social commerce and influencer selling."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Naar (Dec 2026), WondrAgents (Sep 2026), KLICC (Apr 2026), Adintors app (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTG9oc1dTcy1OQ0w2ZHRiLTAzU0tUSEpUSjQ1cmxFWk52VmRQM2sxUTdXdVZ4WE1ILUpvNjJfYTNmZk5nM3pZU01RdlNFQlhoMWFDNDVOT0I0YXVkQ0lRZmhiV0RVdnVfWDJhM1N6NVRyZmdWMHJuYklfZklvRzZ3cUJFODFsZDdQbnZLS0luVWhqX1AwN3FPY2ZCSWhPSTFLakVIWG9n?oc=5",
+   "n": 6,
+   "text": "Funding headline, Feb 2026: \"Creator commerce platform Wishlink raises $17.5M in Series B funding\" (YourStory.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb3AyZnFabk8tVXBwN3BPYk5FTEhxRmZMSE9zcVVueGVyUmh1YUtId0E3ZjllQnBpblh4TWRxZW5DaWdUaHN5WUI3LVY1TlJ1RXdrbTBMM1FaVVV0dVpMT3hVVGF1RHJpR3hOWEpnb2F4eWJCeVdJMUllN1FvYVYzenZCQzRCSThULVZHRkY2WEFLQW5GWG1JQzBBeDdIUkotazJDN1o4bi1McHNDdjdWaDYzemVWWEtubXdBRGlQbw?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Naar Launches Video-Led Social Commerce Platform with Global Ambitions\" (ANI News)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 4 new brands named for Social commerce and influencer selling."
   }
  ],
- "facts_hash": "13e53375d4d3",
+ "facts_hash": "956977aede1f",
  "id": "social_commerce",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +51,29 @@
    "facts": [
     1
    ],
-   "text": "The database contains 15 research papers on Indian consumers of Social commerce and influencer selling, with 12 published since 2024."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Research findings name brand image, trust and loyalty as drivers in 13 papers, social media and influencers in 13 papers, quality and performance in 4 papers, and perceived risk, privacy and security in 2 papers."
+   "text": "Research indicates that social commerce and influencer selling outperformed a typical product by 98 points while seeing a 71% increase in Wikipedia readership compared to the previous year."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Social commerce and influencer selling."
+   "text": "The most frequent drivers of buying identified in research are social media and influencers, followed by brand image, trust and loyalty."
+  },
+  {
+   "facts": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "text": "Recent activity includes funding for Wishlink, new brands like Naar and WondrAgents, and launches such as the Naar Video-Led Social Commerce Platform."
+  },
+  {
+   "facts": [
+    8,
+    2
+   ],
+   "text": "In the last 12 months, the database holds one funding headline, four new brands named, and 234 research papers published since 2024."
   }
  ]
 }

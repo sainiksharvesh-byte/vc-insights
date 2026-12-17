@@ -1,24 +1,29 @@
 {
- "at": "2026-12-07T18:25:33+00:00",
+ "at": "2026-12-17T12:46:26+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Live and video commerce are in the database; 1 were published since 2024."
+   "text": "3 research papers on Indian consumers of Live and video commerce are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); quality and performance (1 papers); convenience and availability (1 papers)."
   },
   {
    "link": "#players",
-   "n": 2,
+   "n": 3,
    "text": "Companies named most often in business headlines in the last 12 months: StockX (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 4,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Live and video commerce."
   }
  ],
- "facts_hash": "27baa9b7a3b0",
+ "facts_hash": "11ccd5d26853",
  "id": "live_commerce",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,17 +31,23 @@
    "facts": [
     1
    ],
-   "text": "One research paper on Indian consumers of Live and video commerce is in the database, with one published since 2024."
+   "text": "Three research papers on Indian consumers of Live and video commerce are in the database; 3 were published since 2024."
   },
   {
    "facts": [
     2
    ],
-   "text": "StockX is the company named most often in business headlines in the last 12 months."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); quality and performance (1 papers); convenience and availability (1 papers)."
   },
   {
    "facts": [
     3
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months: StockX (1)."
+  },
+  {
+   "facts": [
+    4
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Live and video commerce."
   }

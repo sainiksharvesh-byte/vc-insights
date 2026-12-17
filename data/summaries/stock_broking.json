@@ -1,44 +1,125 @@
 {
- "at": "2026-12-05T05:02:01+00:00",
+ "at": "2026-12-17T13:01:18+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "14 research papers on Indian consumers of Stock broking and trading apps are in the database; 6 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Stockbroker': 72,976 in the last 12 months, -35% vs the 12 months before; the median product changed -27%, so Stock broking and trading apps did 8 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "311 research papers on Indian consumers of Stock broking and trading apps are in the database; 257 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); brand image, trust and loyalty (3 papers); quality and performance (2 papers); innovation and new features (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (100 papers); income, age and demographics (74 papers); quality and performance (43 papers); price and affordability (38 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Sahi (3), Groww (2), BHIM App (2), Dream11 (2), Dream Sports (2), DreamStreet (2)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Stock broking and trading apps."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Monomark Engineering (Dec 2026), Trackk (May 2026), Dream Sports (May 2026), Sahi (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRkxuNWVVMGoyUlM2OHJZNUdGZ2dITnowUGIxZzFPTWY2T2d0STBMeHFJSktXcXExSkNCMloxZjJyQlowaWU2a2NNSTZ5dFNZNDJKTEFqNzd1ZlhBMlhpS0dlWmJTVnFHN3lvc3Y1UjV6Tm1JZkNzR1NXZ1pld1BjZnVxRldnRWJDRERKenhCbjNRcTlyeFVjaVRHRlJ5ckF5bkZ1dHNQaE0ydFRkSHBfdUpHd3VNcDUxR0E5MmpYNXgxZ2JsdVlLMDlXcDVXOGpL0gHXAUFVX3lxTFBKUHJHYlNuOWxaU2lWdGRvZWtJV2ZfNTlmZTlpVVBSSDNDUTdzRl9NdkNWUUw0WkxnU3o0eERwQmo4a21nWlB3c194aTR6eFBxVTZydC1STkU2MnRHazhoTlpiX1prTHhNUkFubnhhMXRMSko5a25iVTJwQ2g4YldpZ1VYdlJIYXExWVNFQTdpN1dGVjVTaDNGdGx5ZHJKV0F0cThqOC1ETmxYQS1IUlNUUVo1dXNNMEdaWE9IUVh2MjBwQWRpZjJtVHpQYjZFNDhjTmhxZ3NB?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Monomark Engineering IPO subscribed over 30x on Day 2; NII, retail investor demand soars\" (The Financial Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlFKaEVJVUw1eGhsOUE2OG44Q3lmeUN2LTl4SlVRZ19RUWwtQTE1S1VKYlVmRTZRMGRRSlYtU2Z3dVpBNGVGOXdyU2VvLWk2eTZlVDRrSzAxcmgzTXo1OXdzRkY2dFpxV0lLWDFHVnV1V09TOVFoTGc4WGRjOGJxSWtVakZMM09RNEpsd0stWXRRbzlOb25QQWVwSkNKWFFZWkl5dXVXRFRsYTduaWZ2WjhqQjNBNnJ1MmVkalNjSG9TMGlLWDY3TnJfZ1lVT2R4TkJFZQ?oc=5",
+   "n": 7,
+   "text": "M&A headline, Nov 2026: \"Indian Retail Investors Rush To Buy Anthropic Shares After Nasdaq Debut; Mudrex, INDmoney See Surge\" (bwdisrupt)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxOZklmdkdMeEJ6TlRzaVdsYngzY2NUQkxhYXFjcnNvVHkza0l4ekJrY0F2ZEFOV2RTOUxtWVRfTXZON2JOM1ZGR3pmRU9qZjJraTdDQ2NqanB1UXNtNm4wbEQ5QkJEaWRUSHpnM3NJV05jeS12U0VRYkJzb2plNTF3SFF0dlJ4MHpITzlkcHZLbHAyanRyRnh4T2xaZTNZRTFBa1llaWpvaDV4eFczbHoxb3Y0Y19oQVkwSlVvMGxoR1FQS181Ty15Zk1YaHBHR2d5Rk9kVkVZekQ4Q0ZRVTdmcktqMnNLMVVVZ2dEVElVbkNxU0FUa1puNW44MERMZFh0aEdyY3VTSGd6aHpZTktrVVNkRllQOFZURUZZbDhkUWlNbC00blhNM2FleTVkMmlVeHBwS3ZQck1DbWVxTGdEaUlrOFhUMXlaMUJiUTNNSkdsblRvZERaYl9kM1IzSzlJTUtBN09yNTF4cTNMZmNWUVY5dXQxNkZkUVV3WmFmU3ZoU1Rvd3NmWkhzUXNsYk1JdlV1SjExODdxSlozb0s2V0RWU1lkTERNQUJPRUZlSlpjYjRoYTBZa1JwSFJENTZHY0lzQVp4UEEwYUNGaUVoZUhTWHd1MmVqVGtPR0doNVI4Vko5bEM2MDhJTjJfbjlzUFUxc054ZWpmTm4zS2pKcXpKcUxwanl5MDJV?oc=5",
+   "n": 8,
+   "text": "IPO headline, Sep 2026: \"Zee Business. . #IPOScan Steamhouse India IPO में पैसा लगाएं या नहीं? IPO में क्या हैं Positive Points? किन बातों को लेकर रहना होगा सावधान?⚠️ जानिए अनिल सिंघवी की राय... #IPOScan #SteamhouseIndiaIPO #IPO #IPOReview #IPOAnalysis IPO में निवेश करना अब बहुत आसान हो गया है। भारत के अपने पेमेंट ऐप, BHIM App के जरिए आप आसानी से IPO में पैसे लगा सकते हैं। बस अपने Demat अकाउंट से IPO चुनें, पेमेंट मैनडेट सेट करें, BHIM App का UPI ID डालें और हो गया निवेश आसान!\" (Facebook)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPTVZaTklVVWxna212WWNXQzVlUFIxUVZiWGlPY2lvQ2czdnh6TXAwY1Nfam1ORjB5UHgzNHRCeEI1NTlIT01zSnVFcWVVUm4xbmxZYXVrZjVES2RVOWEyMnRVbFJfWWduQ1RSTGJTdWJiaHdzN1Fua3cwLVY0Vnlfak0yV05Sa0t2YWdSeFB6YVJEbmRNUUM2M3QwVUxoMzh2TWt6RHVUaUdpM1d6bW4xY05Edlh1UzZmOGdsbHZBeXZuekFUdVpjVGg4VS1tNzJrVTFXbW9ZcmNoTlUtX09zTDBEd3YySnBpVGxaZUFpSHpsMk5kUTdFLXRNNjZUZjBlVTZCa3B1bUtEeGVwRXhocEo0MWVZWU5vYjhUVEJEWGgwUzc3YUVPVHBTWVVhUnpxb3RFNFNjZXJKV3JtTDE1ZGJwR2I5Mk9VYndYN054RXN3QmFLb1YwUWwwSGI5OWt4STFXZnRFa0dPMk1UNFF6eXJGeEJYRnNpOFBoaUUzQUVscGhnUVhmYUdPUm9wc2ZzVy1mclNIbGhLMS1Mak9LR3dPa3NMbW1wTkI0S0hrTE9aQmlRRklYQTh4UFRBSmY4NnlEVkJjcTg3dFFHYkkwYU5nc3FYQkRIYkY4Unl4ZEhCcnRMdFNyRGZVT01aSjZhUl9Ea3lrcFBNdjA5ZkV3VnFLODRRcll5QjdqVHFFNWhXSUM2cVBuR0FzY1NCa2lJcnl4SGFUd0JMWmlMSXVtVUJGRF9nQVRqdDlPSFNiY2lZLWRLaVNlaEloQmNGS1dlSm9KTkVmVlVVODI0X0FLcVVEMXBZVUhqR2NSLXZn?oc=5",
+   "n": 9,
+   "text": "IPO headline, Aug 2026: \"Zee Business. . IPO Scan | LEAP India IPO अच्छे रिस्पॉन्स के साथ 8 गुना भरा ₹170-175 की रेंज में लिस्टिंग का अनुमान, इश्यू प्राइस ₹159 जानिए अनिल सिंघवी की राय.. #IPOSCan #LEAPIndiaIPO #LEAPIndia #LEAPIndiaListing #LEAPIndiaIPOReview IPO में निवेश करना अब बहुत आसान हो गया है। भारत के अपने पेमेंट ऐप, BHIM App के जरिए आप आसानी से IPO में पैसे लगा सकते हैं। बस अपने Demat अकाउंट से IPO चुनें, पेमेंट मैनडेट से\" (Facebook)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZDlYeVJKcDBHYnhQczJLRFAxS0ZfbEpNVlY5SUY1cldDNUhNaUNwYmp4XzNMMUZKRXA3eWp5dHhSQ0VBdl9XTlRnR1EzUXFsMnlNX2s2R3dQUG5kZ1lCRm5VeXZIdTNLa3JRdVRuVHh0N2lCcEZVSlpOZFJYcXhHOVpMajlTMEV4S2lrTzBnU21sV1Vud0psWTJ4T0xJdktTMVRIUE9tNUdndzZ2R096c1ZZNXZoUzkya1M0ZVNPOWJtSzc5dHUwRFYwdWMzbFB4RTYwczMwSENWZkhDZUdONnQ5MTM?oc=5",
+   "n": 10,
+   "text": "IPO headline, Aug 2026: \"Temasek-backed Shiprocket's India IPO fully subscribed on retail investor demand\" (TradingView)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON1Qwai14RVNUSC1YRzR4YXVKTU8zd29Ea3R2b3Q5Sld6SG5hQU5BYnlES2M2aElNb3lNZGZSSU1wd3VPdnZNWlhveUVWNmhiRHpHYkJnTmxGYXJyTUF1R0padWZ3Vl8tSkFPbkZXcHMyVDFtQWViaUhic0NxNVVOTUFEOFNtUEpvUEpMclF5eC1kS3BFQmQ2ZXpCamVCcEU5SUdrUUEtMmRQWWJ0M09uR2lvOUMyR1dnQjhGSnBQNE5mU2xpWkNVaGE5anUzLTRZckh2aQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"NSE to introduce F&O contracts in Cupid, Groww, Lenskart and 4 other stocks\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KN2xfQWhVTVJRWVA0SVhtbFgtdXBFeFFDR2xHcHhUcHYtbUVNZHFhcUEtOHdpMmxMV05oNl9FSlk3N2l1cjVMU0VjaEI3ZXlMQTJuaFc5d3JfUnBzVEktVGFXTmVCeVFsSXFVYXhEUkpCQzJIakE?oc=5",
+   "n": 12,
+   "text": "Launch headline, Sep 2026: \"HSBC to Re-enter India Stock Broking After Decade-long Hiatus, Targeting Wealthy Clients\" (BigGo Finance)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdWVMOGxBSkVpdllSZExIMDZONGFhOFNiNHdZT2FUaURMT21ydVNKcDFuSU85VTZwMkxjelF6VThvRXVjMnlaQmxsMWFrcWswQ0xqRTg4aUNYWWFYUmhlblNoRm9TeEtCY1VsX2FVUnhmdXZrdHJ6ZWtGcFRhRWdkSlg4eVE3NkVYOTFDbDZUa0JPVHQ4Qms4LXJVS2xwNUFqRUd0Tm1UX01mNWMxN1VqZg?oc=5",
+   "n": 13,
+   "text": "Launch headline, Sep 2026: \"HSBC to re-enter India's stock broking business after 13 years\" (NewsBytes)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS3l1enFpRF9JMWpod2Z3MzVwaWJfbldYQmJsYldDQlNyeTdBTV80aGJkaEUxanlVZHY1cWFkamxWM3ZnWnRjN1NLUmg2eVZHeEhoc3BzeXBUR2E2Rm51NERENWgtMVJ0cm1EejhtQmoxNlVfSUN0REpxTGpKS0x6MWUwN0E2Z2NESDJGZDZDbGpFVXBqb293NzNaZVpLWDJDdklTcU1ZZFNUdnIwU2g3eDMwNGNFZlA2M2l2TlVMOWM0aWpYYVdvVk1ieE9oX3NDbWpkOHAydm5BbWNJOFFvRA?oc=5",
+   "n": 14,
+   "text": "Launch headline, Sep 2026: \"Stock Of The Day 📌 -Sell Voltas Futures: SL 1145 Tgt 1090, 1080, 1070 Weak outlook by company on its analyst day Margin pressure to continue. EPS cut expected -Buy Tata Capital (Cash): SL 335 Tgt 345, 348, 355 Citi initiates coverage with buy rating, Target 450 Stock has been in consolidation from long time, ready for an up move -Patanjali: Strong report by Jefferies with 560 target -Kaynes Tech: Stock entered F&O Ban Fell 6.5% yesterday, don’t buy at any level We always advised to Sell on rise -Bandhan Bank: Stock was up 2.5% yesterday One of the cheapest private sector bank Buy on Dips #StockOfTheDay #Voltas #VoltasFutures #TataCapital #Patanjali\" (Facebook)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZmNhczkxRkc0LWFrREQ4NHZFU1BJQkpwVDdvVWlaenZnTW90MGpveHBCdmlvc2FKVXZBTTRRYW5qUExVN285NWZvV1d0TE5jaVR4MC1PQUZQSzhraWNib2lMbXRLREVQOXhNLWJtUS1wNzhkQ01ZTEVTNzMzWXdEV1p1Wll3N1F6U0l3NktBc1lGNG9aaXJfN05iUWpaUlZaSUZRNi1BYlcxWkdoVFE4cGdhNnRhYnRXVXZ6OE1jTFdLLXBLM05PN3hXZDFySnJjbWtPOVh0R0pkSEdwVVRBZWlfbWlVUW5JMElpb1BVTXNrZHhfdU42eE5LRnl2Zw?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Service Tax: Demand on delayed payment charges under stock broking and demat services as declared service - CESTAT Hyderabad\" (CAclubindia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSkxLS0tBR090dXkycTRERjN6NVBVNWp5V2JLQm8tWWR1eE54TllqdXk1YWlmeE9fUXd0SW94M0t6V1FKLUtQTXYwVGtIT2dEeVJYV3R1MzlKUEV2RUR2RldabmZOU0hFMGhOWFF1cWk5ZzZnTjI5N3RHSDZZdWlKMnlpQ0hQOVpXN2cwdnRNd1lzUTNEVGZIWTJoY3FtTFpsejU1OXBuc3ZiSDdzdmFibjNyOVQ4RHJJVjJwRFdHQmpFVDhyejE5ZGlB?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Nov 2026: \"F&O ban list 25 November 2026: Stocks in ban and MWPL watchlist, LIC of India at 98.64%\" (scanx.trade)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 13 funding, M&A or IPO headlines and 4 new brands named for Stock broking and trading apps."
   }
  ],
- "facts_hash": "119aebb908e8",
+ "facts_hash": "5fb5b031a69d",
  "id": "stock_broking",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    17
    ],
-   "text": "Fourteen research papers on Indian consumers of Stock broking and trading apps are in the database; 6 were published since 2024."
+   "text": "Interest in stock broking and trading apps is rising compared with other products, evidenced by 13 funding, M&A or IPO headlines and 4 new brands named for this category in the last 12 months."
   },
   {
    "facts": [
-    2
+    4,
+    5,
+    12,
+    13
    ],
-   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (3 papers); brand image, trust and loyalty (3 papers); quality and performance (2 papers); innovation and new features (2 papers)."
+   "text": "The most active companies include Sahi, Groww, BHIM App, Dream11, Dream Sports, and DreamStreet, with HSBC re-entering India's stock broking business after 13 years."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Stock broking and trading apps."
+   "text": "Research findings name perceived risk, privacy and security as the most often cited drivers of buying, followed by income, age and demographics, quality and performance, and price and affordability."
+  },
+  {
+   "facts": [
+    6,
+    10,
+    11
+   ],
+   "text": "Recent headlines mention Monomark Engineering IPO subscribed over 30x on Day 2, Temasek-backed Shiprocket's India IPO fully subscribed on retail investor demand, and NSE introducing F&O contracts in Cupid, Groww, Lenskart and 4 other stocks."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:21:46+00:00",
+ "at": "2026-12-17T12:38:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,81 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "23 research papers on Indian consumers of Fixed deposits and savings are in the database; 18 were published since 2024."
+   "text": "54 research papers on Indian consumers of Fixed deposits and savings are in the database; 37 were published since 2024. Research output on the topic changed +231% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (13 papers); income, age and demographics (9 papers); quality and performance (4 papers); family, friends and social influence (4 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (20 papers); perceived risk, privacy and security (18 papers); family, friends and social influence (6 papers); quality and performance (5 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: India Post (6), Amazon Pay (4), Bank of India (1), SBI Card (1), YONO (1), slice (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fixed deposits and savings."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: atom (Jun 2026), Amazon Pay (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFpQZVZmRVpDQXBzNHBXYmR3VktUQ1d6aEF0V0gwMzlMUlgzMmlsc0VrZFRfUEhiTjFnTHMzUUF6TWV4WFFCV19WcGhybk5IVy1leXJDak9YOF9mVGZZbkw0dmozWm9tUFVXZWhVU3kxUW5lYzYtMlp3OS13Q1NQQmpYYWhkbTVwbUl6Ym1jSjA4N3RVV3RVLXBWekhXd2J5RkRrQmM4aXV0dngyVzN0czBiV0R3NWY1czZUQmtkc1B4bTRqZlVLYkt1VXhPQkU?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"India Post Payments Bank launches zero-balance SHG savings account to boost rural women’s financial inclusion\" (DD News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORGdfMGpXYWMtUnFjYjZ5UXdQQWNYdUxEaEluVWtPbXBrQnh5WGlfM2tQYWVPUGJIVkJCMXI2c0c1a09JVzh1RE1fRUdleUFocXZpSlBETzVJcC1TUmZ5dDl0ck81WTN4R1o0V3puc0NpX3Z5NzY2X291Y25Va0RwT1I5aDh0dmtxZUk0cUczRmQ1WWZlRmc2dWh6VTY3UUlHREF6Q2lzck9QSEZBTzBENnpxZHZ5WTNUOHktanM2MkxwSGxndnJDOTRwdjBBcHpJeUU0OWVNTUU2YkpoSjlmQ3NjcXpFWng4RDQ4ME1VMmJYMlE0YmxZWWZfb2tyaVEycUxjUU9QX25RREFrYnlZMUpZdUluWF9uN2QtVmNSWjBEejDSAagCQVVfeXFMTWMtc0RraW93aGxBY1hkTzlUM1d5V3NwQWxuSWc3Vk1TVUZ5dVFSYUVaUUs0Q0tCSHJnR2dQWEZLLV9CSzVEVmNwd3g4V1MyZ2hCOXJuZXo4b1ZRd1NBWmlXNFV2TktxS3ZJaDYyRXpod3ZVOUZTNlAxXzlmdUJicmtPMGFlZkpUYnpLeldJSWVpeUc2bEdpaUJkZHB2YVBMeklhYzJZdHVqTm5QUlhoS3JtYWNvLUZ6M2trZnAzYnNGWU0xUHVMWmtOZ0dUZHJQb05PeTRyZk1tbDd2emtWUE1LamNOYy15WjREblNMZjR0T3ZNeDhvaWMzZHR5ZXgtbzZ3YW4zVkp3MGlvSTF1N1lqN2Y3azhadGRuM3ZuUkpoSUU1WWFSaG0?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Bank of India revises FD interest rates: Launches 500-day fixed deposit offering 7.35% rate to senior citi\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRzNmZDBNbHpUMlI4R2Z1dk9oTllEeDc4enI1dkJ5c0tDcUIwc0xTRVB6eERFdFFYQjU0UjRXQ1o0SmV0OTUzVjRJeGNLWnZ6Zl96M2UyQ3JLTFkxNjZ4enA2UWM2UENhUkNfLWxTWDFSQnZpejFzS3hfcGpabl9YRnRhV0lHTnRsZGNlYTM2a0d1NHpTOFpjdUpWXzNOMXNJdm5NeWRqTXBaVHl3MDFNLUhSWk5yLXBRS18zZUN1NNIBxAFBVV95cUxPY0IxdFNaSmJobndrdmU5VnlkajRPb3AzbHplN3hmS2t6eTFwT1F5amt4UHRZTWhyXzJnOWQ4YndGN09uUkt6YTA3N1dGWG1hbC10aUNJXzVTTXpEVUR0Z25nRWZKa2p6WTdOZkhYU19hWlN0aE1JbGJzTmFwS0lqWEFQX2NqbXJaTWdBeGRPZDJFT2FwYnBjUTRUWXhKS2RBWWhOVEQ1eWVkeWkyeGk3RFg4Um1nd0hHbDNQUjBuLUtXY0xC?oc=5",
+   "n": 8,
+   "text": "Launch headline, Sep 2026: \"SBI Card launches fixed deposit-backed secured credit cards on YONO\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTWpxbTNKb3B1VHdGVkhKaDZxZk45WFp5UTNSNFdDc182SHMzckVNQTN4REs4VHpfMWZvOGNRR3c5N0ZONkxwUFp3VXdVNjJzNlI4aUlKNHlMS3h0QThocVIxMVl2d1ZkSFg5YzN6SHVyV3dNZzFqMzZDRTJTN2dQVE1zbU5CX3VJaHNVd3dQeFhZUFVSckVtSE1DcXBPclgxOGZISzhWZkhyVnBsbzZoR1B4eWI3RFRXcXllVDRkS3Z2S0wzaTNlSXhZUjY3Z1ByQ3VOYzNSTkJiZWNPUmfSAeMBQVVfeXFMUDZQVGxVNFBlcWlkcGt5LU5xMTN1RlRKbU9wUEw5NmlPR0d1VzdsSmR4WGlFVnBVMWNYdDg5eldPbm4yZnBUM3dlSVctdDJfMk53MDVLdEJfTGR1RHRqM0lwWmxRVTlqc0NRNjNWZTEwQUhqaTJGUHNCS25td0JqRDNBZ0xTcnNmTERoZ0hES2FCSnBBNmsybzdUMlozWXk1YjE5dUlWNVVUU3p4cXBkbjYxR3kwcmxLZnl1SUZHVTVYNlBnTEFjSWQ2MnUzNDI3QXhDa0lTZHZsU2U5WkZKLUhQalU?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Dec 2026: \"UCO Bank, Canara Bank revise fixed deposit rates after RBI's repo rate hike\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE84VGZKWHFmMmJsTThLM2VkNkNfSWJhVUJtM081cGU0aWpwUjZLVDNibnRPeUtlU3RRU1hESmJGUFBqNlA4N2NjWFVwY2dVTEFJaUxBaTZEMWF2UmpTbl9wam9pNWZBRG1YT1JjWHVVMW5URm02VG1JcTBrcHM2b2tDR0pGXzFMNUZGZld5TzMxUF9oSjVQcXpqcUNlVEp0U3hvYTEzN1g4SXRqZWJXVlUyMUc0QWPSAb8BQVVfeXFMUHVzdHo0cmg1bVVOZ2liYm5qeFBkcHlpdkxGM2VOQ0MyNldoZ2U5WF9uTnR1Q0tpYmZXbk9yRFF1a3Nnam5XQWNjUXJXRUtBX3ktbTZaU0x1djBZUndkN2VySEhjbWdRWW1ybEVKR0k5cWcxUGJlS3ROU2U1Q25wcUc1LTBaeGJnSkJvTFoydmFXN1dacnI3RHlpaDUtRVlyY3pkdFVOT0d5Vi13akh1Yl9lbzVzMmFFMHhZMjdpTk0?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Dec 2026: \"RBI's Rate Hike Shock: Home Loan, Fixed Deposits And Stocks Face A New Test\" (NDTV)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Fixed deposits and savings."
   }
  ],
- "facts_hash": "39e46f0d9e3d",
+ "facts_hash": "16daff33316b",
  "id": "fixed_deposits",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Fixed deposit' was 21,841 in the last 12 months, representing -51% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Fixed deposits and savings did 23 points worse than a typical product."
+   "text": "Research output on Indian consumers of Fixed deposits and savings changed +231% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include perceived risk, privacy and security (13 papers), income, age and demographics (9 papers), quality and performance (4 papers), and family, friends and social influence (4 papers)."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (20 papers); perceived risk, privacy and security (18 papers); family, friends and social influence (6 papers); quality and performance (5 papers)."
   },
   {
    "facts": [
-    4
+    5
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fixed deposits and savings."
+   "text": "Brands the news calls new in the last 12 months include atom (Jun 2026) and Amazon Pay (Jan 2026)."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Fixed deposits and savings."
   }
  ]
 }

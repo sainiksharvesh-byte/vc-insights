@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:20:50+00:00",
+ "at": "2026-12-17T12:34:03+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,71 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Education loans are in the database; 1 were published since 2024."
+   "text": "8 research papers on Indian consumers of Education loans are in the database; 3 were published since 2024. Research output on the topic changed +83% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); income, age and demographics (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); quality and performance (2 papers); convenience and availability (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Avanse Financial Services (1), Scienaptic AI (1), CJP (1), TVS (1), Home Credit (1), Crisil (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMEJ6TzhhcTZKWXRzMl9kVG5SS2Zkem1HYUdOS0R4OVZPbXBWSTU2dHY5eGhlZkd5cXJFYmVVakZEb3ZvU3JGc0xyeHBtandfR3lKRGFFNEVsR0VZX1hZWDNYTGszSlZwNm15Yy1MaXBMNUpOVmdCdzEtTDNQYmhiMUJZb2NST0M0dTIzMVVNYllTWVpBcjJDX3RLdnZwMU1OeWFvMnpwUDBaZk82RjQ4VjhlSU9lTGZNSE5ZVVVNaW9DTTBTNHVkVUpFYmkzLTRZRjZudkJ30gHbAUFVX3lxTFBvdXZmdU1kYXg2SE0zQUhjQnFHZnpPTmZRMXZSQloxdFZFa3ZqcXB2T2JUWmhOM0F0UGNzQURKb1VyLXR1Z3o0U1pDd0hQaVJrcnFpeGhHY0lZS2FIOEZZTFJOdE5tMEVzanBqaF9YQWJVNE9IeDRwZ3R6SjNybGNrOS1telhqSUQwbHJKMGd5LVQ5TXVTRzh6VjBRTzl6UUt6Vm5tTExFRnA2cEhGY3cyWWtWMGZsOTNvYzRGaG5DeFpjMDgtaVp1eUE1SnpZQzFNcVRWMDFxREVSbw?oc=5",
+   "n": 5,
+   "text": "Funding headline, Aug 2026: \"'Got a scholarship, took an education loan': CJP's Abhijeet Dipke on US education funding\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNlFXSE5GN3ZYeUNieHdRVXJad3h1RXFzLXZTSGNQLXY0OFRNNG5GQkQwZ0pXOTVEWENXVDNyTm9iQ1E3dTJMb0FUSnJ4SHBJZ292b1l3LXVtaDM3X1hyM2RzOWN1MFRYbHFlWUw1djRrbmpqN0NJajF4Q2VWZ0hBdXluVUF0clBoZ1dpZUFxWjhVc3V2QUl0TFFoZVR0d0c3Q3hiWDJZalB0T2l1Q3FWeFVvcENVVEp0NFBGb3JjRzdZMV9DVEUxcVJ6c1dLTG_SAdQBQVVfeXFMTV9YUUFkSnZCbHdPVjVhdGswRklOWEZQQjZ2dkpIcWxsVlhPQktFV0JYeXltM2VsNVBkX2VLU05NX1ZkUFdjOE0ybnM2MTJaOUVHLXhiMXpPeThsbjZSZmJzTmZaVHlyUURrUHRTUmc3b2ZUaUdXdDc4aFNNdE41S2IzV3ZHbmc5TE1iYjJiaGNveGhjRVI2cW5aQmxYNWFCXzhxdTNfTkdGbGZwVkJXYWU0dUtldW9Zd25XSjRBMC1zOG1qbXAtUnNSYV9tUFhIQmE3Q2k?oc=5",
+   "n": 6,
+   "text": "M&A headline, Jul 2026: \"TVS arm Home Credit to buy education loan company for Rs 967 crore\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSXpFdkxtbm9YSUxDVmE3YnRVR2lpQkdSLU80STFHcUZaNjB1cTdFNjNjbW90MDdkeFdfUUE2TloyRjNQUHZQREtiQTFOLXRMWEFRN0U5S1J2cUw0cHlJZWlqeW05MnM5RXM5ZFlZajlvUTE0dm04eTlMWlZuaVo1ak94YjgxT05Kd0ZwUGVFTkViWWRTS00xTkQwVnNhREdLMGJlRDh0RXJISGZNbW1XWHp6QVR0VDlhRlF1aDloQ0plRnY0cXpFTUp4dmNrdWREWjJMT2s4Vl8tUWZSMktYVXh5V0Q3blJrbUHSAe8BQVVfeXFMT2N6RW1XUnpzaldYYVpjUE16c2ZRU1hmeHM2WGZyOU1lREhadFBUaE5tNHJQSGoyWkVnWEZmLVpTXzE4cmdVTTBkQnIydmlOcUwxcWVwY3VHUVZTdG82cXdzMzg0WnNrUmRVSldlazhNTG5YY084eWVwcE1Iamw1MW1mcmRiX0tITkpRczZXLW9qVENETHBYMk1ZUzRTVlJ4QkxYbEZkTTNOUW5NM0lUMmZFOGhPamc0ZjNaMlB3LXBzS1l1b294amZNV1NycVZtZzgxekJoa1A2ZW1XMXZyY0xIU1JJeEhfb3FxNlF4UkE?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Dec 2026: \"House panel asks RBI, finance ministry to revise ₹4 lakh collateral-free education loan limit | India News\" (Hindustan Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdVFXQlU0ZXVXYzl0dUREU09Hd2RxbGxrdkNDXzZiZEdrenpvUUcyaS12a0d1MjVBX2RYXy1HY1h3Q1hEeDZHeUlIVHJRcG9yNlZyMzhqTVRsVWozQ3VnMW8xYWtPaXNaU01sa2hpVUxqY1ZfRUVqQWtSd1pCbWl6MzdnMUEwOUVpUno2Mmw2ZFpWLVF5ejRJcjhYcFJ0VEpOcWtXc29BMUstanRZTXJVRlhCZnlVbXNqZ3JjdkN6OVZuOVk5ZllSbW5aWWpXR3htdUlxOHBUblIyRklnZU9kWmVZTlE4ZEVZZ2lkajN6VWdNWk80ZXFYZlJfbUdjbE0?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Dec 2026: \"RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist\" (ANI News)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Education loans."
+   "n": 9,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Education loans."
   }
  ],
- "facts_hash": "294588af23e8",
+ "facts_hash": "0241993114b7",
  "id": "education_loans",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Student loan' reached 28,436 in the last 12 months, representing an increase of +8% versus the previous year."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Education loans did 35 points better than a typical product."
+   "text": "Research output on Indian education loans changed +83% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name quality and performance (1 papers) and income, age and demographics (1 papers) as the most often cited drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (3 papers), quality and performance (2 papers), and convenience and availability (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Education loans."
+   "text": "Companies named most often in business headlines in the last 12 months include Avanse Financial Services (1), Scienaptic AI (1), CJP (1), TVS (1), Home Credit (1), and Crisil (1)."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Education loans."
   }
  ]
 }

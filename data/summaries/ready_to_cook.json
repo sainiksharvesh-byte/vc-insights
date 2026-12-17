@@ -1,16 +1,16 @@
 {
- "at": "2026-12-05T15:37:25+00:00",
+ "at": "2026-12-17T12:56:01+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "4 research papers on Indian consumers of Ready-to-cook mixes and batters are in the database; 4 were published since 2024."
+   "text": "19 research papers on Indian consumers of Ready-to-cook mixes and batters are in the database; 10 were published since 2024. Research output on the topic changed +47% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (3 papers); income, age and demographics (2 papers); convenience and availability (2 papers); family, friends and social influence (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (10 papers); convenience and availability (8 papers); health and safety (7 papers); quality and performance (6 papers)."
   },
   {
    "link": "#players",
@@ -28,9 +28,9 @@
    "text": "M&A headline, Jan 2026: \"iD Fresh scores big as Apax Partners bets Rs 1,300 crore for quarter stake in ready-to-cook breakfast bran\" (The Economic Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM3UyU0pyeEFVU3hxTlZuMUR6T1gyeWt6TUgwQzNzaXVabUI1ekpxUjYzYm5wMVpoVDBUay0zeV9oZlRoLXRhTDhuUndKS2UtLVJRZUxLTjIzdG5XUExVX3p5SGVDblVIRG11b2xkTzlmWWl6TlN5V1BUWXYwNDUtTnl3dmtrZmJaZlFhWnVUcXNIaXc1MmtCZTJjci13ZWZjcVNRTlhjNUQzR2piRHNKZWR1Zm9qWTV0dDNIWWNOY2RDQ3JDaExic04zcUR4OThpejI3cjVOQThnbVQ1b0M0eA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnBhM21FX09XcHdPUDVmZjU3TWxnd0diZHgzTHJuc1ViTFM5TjFGSWN5YUxob1NvakZRZ19yOUhmdXQ4VjViVmItSGVpZnRhSVprSDVWQTNCaDA5TV9qZWx1SHVwWFo3SHVKbk5lU2FwamgzaDFXcU9NdmRNYi1CaHV6OEhGWWQwV2hoUXVSeDhtT2lUVVlCdXJSdWx3Um1jMjBFb1RkVXRrUzZoUFRqc2dIVVh3UVpvYmJ4RDFTVG5iTXFuU3JxclNWQU5YNDl1T1M4LVAyOTZSd9IB2gFBVV95cUxNZnBhM21FX09XcHdPUDVmZjU3TWxnd0diZHgzTHJuc1ViTFM5TjFGSWN5YUxob1NvakZRZ19yOUhmdXQ4VjViVmItSGVpZnRhSVprSDVWQTNCaDA5TV9qZWx1SHVwWFo3SHVKbk5lU2FwamgzaDFXcU9NdmRNYi1CaHV6OEhGWWQwV2hoUXVSeDhtT2lUVVlCdXJSdWx3Um1jMjBFb1RkVXRrUzZoUFRqc2dIVVh3UVpvYmJ4RDFTVG5iTXFuU3JxclNWQU5YNDl1T1M4LVAyOTZSdw?oc=5",
    "n": 6,
-   "text": "Launch headline, Dec 2026: \"No adjustments at breakfast: MTR Foods launches micro-drama series celebrating separate Idli and Dosa Batters\" (Passionate In Marketing)."
+   "text": "Launch headline, Dec 2026: \"MTR Foods enters micro-drama with 10-part series for its separate idli and dosa batters\" (Buzzincontent)."
   },
   {
    "link": "#entrants",
@@ -38,7 +38,7 @@
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Ready-to-cook mixes and batters."
   }
  ],
- "facts_hash": "9fa9024df50b",
+ "facts_hash": "520597a4c433",
  "id": "ready_to_cook",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -46,38 +46,38 @@
    "facts": [
     1
    ],
-   "text": "Four research papers on Indian consumers of Ready-to-cook mixes and batters are in the database, with four published since 2024."
+   "text": "Research output on ready-to-cook mixes and batters changed +47% in the last 3 years vs the 3 before, with 19 research papers in the database and 10 published since 2024."
   },
   {
    "facts": [
     2
    ],
-   "text": "Research findings name price and affordability as drivers of buying in three papers, while income, age and demographics appear in two papers, convenience and availability in two papers, and family, friends and social influence in one paper."
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (10 papers), convenience and availability (8 papers), health and safety (7 papers), and quality and performance (6 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "Apax Partners appears most often in business headlines with three mentions, followed by iD Fresh with three mentions and MTR Foods with one mention."
+   "text": "Companies named most often in business headlines in the last 12 months are Apax Partners (3), iD Fresh (3), and MTR Foods (1)."
   },
   {
    "facts": [
     4,
     5
    ],
-   "text": "In January 2026 Apax Partners acquired a minority stake in iD Fresh Food for Rs 1,300 crore according to The Economic Times."
+   "text": "M&A headline, Jan 2026: \"Apax Partners makes strategic bet, acquires minority stake in iD Fresh Food\" (Business Standard) and \"iD Fresh scores big as Apax Partners bets Rs 1,300 crore for quarter stake in ready-to-cook breakfast bran\" (The Economic Times)."
   },
   {
    "facts": [
     6
    ],
-   "text": "In December 2026 MTR Foods launched micro-drama series celebrating separate Idli and Dosa Batters."
+   "text": "Launch headline, Dec 2026: \"MTR Foods enters micro-drama with 10-part series for its separate idli and dosa batters\" (Buzzincontent)."
   },
   {
    "facts": [
     7
    ],
-   "text": "The database holds two funding, M&A or IPO headlines and zero new brands named for Ready-to-cook mixes and batters in the last 12 months."
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Ready-to-cook mixes and batters."
   }
  ]
 }

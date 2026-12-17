@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:14:12+00:00",
+ "at": "2026-12-17T12:27:22+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Breakfast cereals, oats and muesli are in the database; 1 were published since 2024."
+   "text": "4 research papers on Indian consumers of Breakfast cereals, oats and muesli are in the database; 1 were published since 2024. Research output on the topic changed +26% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); brand image, trust and loyalty (2 papers); price and affordability (1 papers); packaging and labelling (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); quality and performance (2 papers); price and affordability (2 papers); packaging and labelling (1 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Alpino (3), Parle G (1), Doctor's Choice (1), Goat Life (1), pitcher (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Alpino (3), Marico (1), Saffola (1), Parle G (1), Doctor's Choice (1), Goat Life (1)."
   },
   {
    "link": "#entrants",
@@ -33,50 +33,61 @@
    "text": "Funding headline, Jan 2026: \"{Funding Alert} High-Protein Oats Brand Goat Life Raises Rs 2 Cr on Shark Tank India\" (Indian Retailer)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1JuTXFXTldJb0VfQ1JDNUF2a1RkaUJvcHFoMEhKZzlTWXpxZnJrejJhZnRpRVluaFJmeFRhOTZOQ0RiaGhrcmlDcXBXV01GaEVLVHFTN3F4VzNBU2h0b0xTSmJET2x4U0FTQzdtUGlrQUtpRXliRDY5SG1BOWlQRUJwOGE1TzBqTGVfbEUtaC1FeFpkbXdVckRFRlVpSVNFNjF6Vi15OFk1UWJxa3kzV1hGU21XNmxOWHRxOFEtZDZreXVHWEtyYjE4VHEwUVgtdHVDSk14OVVjWk1uWmEw0gHkAUFVX3lxTE5ud3Bza2dLUUpzc2tFV285SzVmZ05VN1RZbm91Xzcza2lZVzh1OFpqWnNFLURVbFAwUG5ydXZyUVFWLUNDeVVha2ZIWEkycG1aSVpDTmJrSDUyZnFGRHNaX2VpbTFKWlZwd1ZteVJEWGtjVFdJNXFlRTBWb1VVal9Fa3g3bzdIMUs5bUg0bG42bzgtNFZlbWpMYW1JcmNqN2hzOUdKTl9RbmN5Y2s0QzRKUVk5bzlibFYwSDljS294WVl3MlJLejk5V3Y5YlU1M1lGWEtrUDFwbFZiNjh6UG5wVlIzUw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkI2YTdjQTlvWWRUV25ENjV5bjg3NE54VTB1NFpydnhLSjNPaXdCMENNZjlwbXhyRHcxSU5XVUliWDlaZzd4UXJ3ZHkxWHRtZFk0dU51T0NkY1M1Nnd6SXJzTkRMcjBTRUJZa3F1T2U0WUxrUXdGVUZLZDdYV3dnbkpqZE8zcVp4ZlNMMFN3YTk3R3JMVWNick1yTkI4MTlLYUJVSkhmdEV6em5sUXdkaEVBR0FRZEU?oc=5",
    "n": 7,
+   "text": "Launch headline, Dec 2026: \"Marico’s Saffola Masala Oats Launches ‘Kuch Light Sa’ Micro-Drama Series\" (NUFFOODS Spectrum)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1JuTXFXTldJb0VfQ1JDNUF2a1RkaUJvcHFoMEhKZzlTWXpxZnJrejJhZnRpRVluaFJmeFRhOTZOQ0RiaGhrcmlDcXBXV01GaEVLVHFTN3F4VzNBU2h0b0xTSmJET2x4U0FTQzdtUGlrQUtpRXliRDY5SG1BOWlQRUJwOGE1TzBqTGVfbEUtaC1FeFpkbXdVckRFRlVpSVNFNjF6Vi15OFk1UWJxa3kzV1hGU21XNmxOWHRxOFEtZDZreXVHWEtyYjE4VHEwUVgtdHVDSk14OVVjWk1uWmEw0gHkAUFVX3lxTE5ud3Bza2dLUUpzc2tFV285SzVmZ05VN1RZbm91Xzcza2lZVzh1OFpqWnNFLURVbFAwUG5ydXZyUVFWLUNDeVVha2ZIWEkycG1aSVpDTmJrSDUyZnFGRHNaX2VpbTFKWlZwd1ZteVJEWGtjVFdJNXFlRTBWb1VVal9Fa3g3bzdIMUs5bUg0bG42bzgtNFZlbWpMYW1JcmNqN2hzOUdKTl9RbmN5Y2s0QzRKUVk5bzlibFYwSDljS294WVl3MlJLejk5V3Y5YlU1M1lGWEtrUDFwbFZiNjh6UG5wVlIzUw?oc=5",
+   "n": 8,
    "text": "Launch headline, Dec 2026: \"Saffola Masala Oats launches micro-drama series ‘Kuch Light Sa’\" (ET BrandEquity)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdTRWUWhjRWotQkpVcWc4WS1VYVV2SUMzcTVqa1RLTWlCZlJqNURDM2QzWFlxX1NUaFVfSVVyQ3lXVXJYWWZMZklrTTZOUzFnMnFaellzYmJrTUZBREtucXdseUJiZ2ljV2x0VHRQbklKR1c0czAyczZpM25pVUVtM0VMUEJGNWtPd3dHSzRtSkJ1NzhyVGxMWmtJU0RSTF96RkNZaVJCQXE3WWx3NGpTNVdrMWpDRjFoSDhj0gHAAUFVX3lxTE5SMnZEaUlUZGRfUTJQek90VUpjNzBBenB5amJqVW9URkZOcW15SFVsRFFFTHplZlhZUDNjWDJTOTlxZ01fLVlUT3dSMzJ3ZFFTeEZGWFRNOEpjUFVhYzF5UlVNOUtCMXppNk1UN1phM2FZMzVCdGljVGQyYlgyOGZxRTl0YkRhZVhjLVJDSUJRM0ZjeGJTNzBocVZhNUZMcjhEXzBWekI3NFFsRkpLd3hyV2xQRk1JS1BhdEprY3lEdA?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Aug 2026: \"JSA Represents PepsiCo India Before Supreme Court On VAT Exemption For Quaker Oats\" (LawBeat)."
+  },
+  {
    "link": "#entrants",
-   "n": 8,
+   "n": 10,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Breakfast cereals, oats and muesli."
   }
  ],
- "facts_hash": "ea685d10c4fb",
+ "facts_hash": "71784c0da3fc",
  "id": "breakfast_cereal",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    8
+    2
    ],
-   "text": "In the last 12 months, the database holds 1 funding, M&A or IPO headline and 1 new brand named for Breakfast cereals, oats and muesli."
-  },
-  {
-   "facts": [
-    5,
-    6
-   ],
-   "text": "The only new brand called in news is Goat Life (Jan 2026), which raised Rs 2 Cr on Shark Tank India in Jan 2026."
-  },
-  {
-   "facts": [
-    7
-   ],
-   "text": "Saffola Masala Oats launched a micro-drama series 'Kuch Light Sa' in Dec 2026."
+   "text": "Research output on Indian consumers of Breakfast cereals, oats and muesli changed +26% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research papers name quality and performance (2 papers), brand image, trust and loyalty (2 papers), price and affordability (1 papers), and packaging and labelling (1 papers) as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are brand image, trust and loyalty (3 papers), quality and performance (2 papers), price and affordability (2 papers), and packaging and labelling (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines are Alpino (3), Parle G (1), Doctor's Choice (1), Goat Life (1), and pitcher (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Alpino (3), Marico (1), Saffola (1), Parle G (1), Doctor's Choice (1), and Goat Life (1)."
+  },
+  {
+   "facts": [
+    5,
+    7,
+    8
+   ],
+   "text": "New brands and launches in the last 12 months include Goat Life (Jan 2026) and Marico's Saffola Masala Oats launching 'Kuch Light Sa' micro-drama series (Dec 2026)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Breakfast cereals, oats and muesli."
   }
  ]
 }

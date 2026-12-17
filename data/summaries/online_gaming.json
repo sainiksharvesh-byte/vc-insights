@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:40:46+00:00",
+ "at": "2026-12-17T12:50:49+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,23 +10,54 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "6 research papers on Indian consumers of Online and mobile gaming are in the database; 4 were published since 2024."
+   "text": "30 research papers on Indian consumers of Online and mobile gaming are in the database; 21 were published since 2024. Research output on the topic changed +98% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (3 papers); quality and performance (2 papers); advertising and promotion (2 papers); social media and influencers (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (6 papers); income, age and demographics (5 papers); price and affordability (4 papers); perceived risk, privacy and security (4 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Spill Games (1), MIXI (1), STRIKE WORLD (1), Outlook Respawn (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online and mobile gaming."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Spill Games (Apr 2026), STRIKE WORLD (Apr 2026), MIXI (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOVRFNWNKYjlxQkk4MEFKTVhsdWZBVXc3dmc0VVh0bXhYZ0NzaDZKY2d2ck5NM2s0bWt4ZXZhd3NQSkI0N0RjQ3A0c1Byc0ZtTkdzQ0hrclAxQkhaQWZqTTJTTXRmZXlBMWwzQkMwZ0F6NzJrVGZqbW42SzQ5Q21BY0NrSG1GbnhKa1NhTEM4V1NzMFc4cGZ2YXh0dXh4cElUN1BmMnM1SWt5djZyTGdjcWhNVmE5M2tQM0hJeWViWUZFWnVEM3BOUVpJbXh4QjBFZF80SVhwTnlqNDZDTVhFa0E0a9IB6AFBVV95cUxOM2NXenNHdlBuNFFNTE5vZW1pLVByZXpmYTRzRXd5ZzhtRHVqaXdlRnpucWlDMDlNU3JHZTctRExCaUVDeUhzOE1JcE9SWEFvdmdmcmI0SWpuNm81THNhSlotcUVBd1FjZUtiaXRJbGxiSkZ1Q1gtRTVSZkFMSS1LSUhXVEZfNFJySWxaYUI3UmpwdG1MZm1BRWVTU3hXV2FacUdiZUwtMFp0c2lVTUlHWTlRbDZ1ZGM3ZlppNVlGZUtJd2piUzVsYmhYZVlYVldOYTk5ZEdkQ21BU0p5bzlUSmhWbTB2YWpM?oc=5",
+   "n": 6,
+   "text": "Funding headline, Apr 2026: \"Spill Games raises $3.1 million to build a systems-led global mobile gaming company from India\" (Storyboard18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUdnS0ZaU2o5SU8wODNHOHFyTXZNcHVaNF85dHNEazJQSlI2ajA4V1R3SjVpdF9MajdfQmlsYXlCc2RhVnNybG1oaFdzVFpDZ2I2VkFTeHBoaUtfc0hRR3J5bG1DOERacUNWOVllWUc2ZXpxRDhwLWx4YVJIMHVTYm4ta2J1WVBuOFNILXRONVdPVV9pWUFPYmRiaWNGZG9FVG9qNXNB?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Dec 2026: \"India Redefines Online Gaming: Ban and Challenges for 2027 | Analysis - SoloAzar International\" (www.soloazar.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVGFLZy1MYXNyMkxuNjFqUXd1VlF0bEo3TDhuV2pDWjlDLWYzQi1keVM2V3RpQy1oR09oRjMxdElMOWZoODNsWFUwc1ZLNmppZVlwRG8wX1dScXB4UHpuVENrMmItek1xbF8xeGhNdVFhZ05OaGFzaTNBdzJsZ1FINWtPVjg0b0ZZZ0ZLakVxLXFuWldwcWMzYjkyT0IyRERNZklTYi04MjNUR1JFT3VvQnQ2dndtM1plSjQyRFhkS0UwT3hrTmNlMktwcTN4ZmxQckVSWWhraVJJX1dndzFMX2syaG96b0hHWWJWbzVjbFFEMzh40gH6AUFVX3lxTE1fMkloLWluWktISWZiRUNTbVJMMGs5Tm92N2pKUXVFWlNycGZZY2t2TEUxQndkUko1TFRmM000TGJCeDRscmRTbS1sTEoxamxTdHVFdk5xcFhnS2RtTFFwV1FyRzVTLU14Tm5ud2R6UG1xczBFQXo4RlozNUx3UEJDYnZZQVZrdUZsanVCWEpXT3JvXzlBZnJGTWtjVVpfYmI5cXRwYnMtbF8zamFKNi14MDRWdzh5OTdBYXZVblBEQXd6T3RES292eFgtMjAwUlZDOGE5cm1FRUxRc2dKQUR3eEVYcXdWTVhEZXcxTm9PUGJNSWVsNWtpNWc?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Oct 2026: \"‘Big relief’ for online gaming: Sanjit Bangar flags sharp GST demand cuts, no director penalties\" (Business Today)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Online and mobile gaming."
   }
  ],
- "facts_hash": "e978fe946726",
+ "facts_hash": "390374c3d862",
  "id": "online_gaming",
  "model": "qwen3.5:9b",
  "sentences": [
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on Online and mobile gaming changed +98% in the last 3 years vs the 3 before."
+  },
   {
    "facts": [
     1
@@ -37,19 +68,19 @@
    "facts": [
     1
    ],
-   "text": "Online and mobile gaming did 10 points better than a typical product while the median product changed -27%."
+   "text": "The median product changed -27%, so Online and mobile gaming did 10 points better than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (3 papers), quality and performance (2 papers), advertising and promotion (2 papers), and social media and influencers (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (6 papers), income, age and demographics (5 papers), price and affordability (4 papers), perceived risk, privacy and security (4 papers)."
   },
   {
    "facts": [
-    4
+    9
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online and mobile gaming."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Online and mobile gaming."
   }
  ]
 }

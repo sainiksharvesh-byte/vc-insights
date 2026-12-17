@@ -1,11 +1,11 @@
 {
- "at": "2026-12-07T18:22:44+00:00",
+ "at": "2026-12-17T12:42:23+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#players",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: Drools (2), Tetra Pak (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Drools (3), Tetra Pak (1)."
   },
   {
    "link": "#entrants",
@@ -18,34 +18,27 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Fresh and home-cooked pet food."
   }
  ],
- "facts_hash": "217f848c553d",
+ "facts_hash": "f4945e05fd30",
  "id": "home_cooked_pet_food",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
-    2
-   ],
-   "text": "In the last 12 months, Drools is the company most often named in business headlines and launched a new brand in April 2026."
-  },
-  {
-   "facts": [
     1
    ],
-   "text": "Tetra Pak was also named once in business headlines during this period."
+   "text": "In the last 12 months, Drools is the company most often named in business headlines with three mentions, while Tetra Pak has one mention."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Drools launched a new brand in April 2026 according to news reports."
   },
   {
    "facts": [
     3
    ],
-   "text": "The database holds zero funding, M&A or IPO headlines for Fresh and home-cooked pet food in the last 12 months."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Only one new brand was named for this category in the last 12 months."
+   "text": "The database holds zero funding, M&A or IPO headlines and only one new brand named for Fresh and home-cooked pet food in the last 12 months."
   }
  ]
 }

@@ -1,24 +1,89 @@
 {
- "at": "2026-12-05T04:23:48+00:00",
+ "at": "2026-12-17T12:43:45+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#players",
+   "link": "#research",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: Biscoff (2), Tata Consumer (1)."
+   "text": "160 research papers on Indian consumers of Tea, coffee and health drinks are in the database; 52 were published since 2024. Research output on the topic changed +44% in the last 3 years vs the 3 before."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOWVdRZjZMLUxJUnZyODRDcHB2eU5uOGthbkdmM0pFOWxMV0dfU1RqTHRBVEJ0cDR0Q1lkbkVPaktIdTBtY05XRXdFaXVqZFBRUWNvbVZZOWlialNkbG9TQXVoUF83TXdRTzgwTkZSRUlhd0F1ZWVmMjVjNlRVVE10UDZXODdTQzFaSno0djZtbW4waUFIZWpxSVJESXJzUzZrdTFYbGg2U1Fhdl9NeUc2UUFUMHd0SUpteDVreTNldkVxd044RkZLYXRjSlVOZmJOc2x2WWt2dVhEUFJlcy1mMlFxbmpFUkFWTGllZlpxWUZsWVNsMEtNZ3dYaEdJcFNCVHVjMTVieHBOSUVfZmhxVkRtZUpyd9IBmwJBVV95cUxQM3I5SUQ1R3lRYVc3dDNlX0thOC1oaGx0Y2tPcE41VjhPYWpZRGJYemozYlpGSFptamdWb3RUYTRxWTdxSk9VM1I5OVVtSng0YXRnOWd0QWdwX0NZR01lanhKSnY5eEpQemlURWF6STg4SnBuSW12aVBJdUkxZHFmeWZZbmlJMk13b1JJd0FLYTFXZHA3elJDZTNkYnhPdTIzVjEzakd0RmlLQ2dyZzk2WWVlcktzYmI0M1NOMlM2SFRBQTFSVnlVTUtUcS1icWZCMEtjZlE2MUVxeGJTeXo4bXM4N1dNejVDNnZYRVRkUERzSjRIYk4xVHJyTFRIN1VlTG5UakNFRW1qTTJpWFFnUDQwaFR0aFpPSXRr?oc=5",
+   "link": "#buying",
    "n": 2,
-   "text": "Regulation headline, May 2024: \"ICMR says avoid milk tea; suggests when to drink tea and coffee, raises concern over excess consumption in new guideline | Health\" (Hindustan Times)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (36 papers); quality and performance (29 papers); brand image, trust and loyalty (23 papers); price and affordability (22 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Horlicks (10), Third Wave Coffee (7), Blue Tokai (5), ITC (4), Vahdam (4), First Coffee (4)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tea, coffee and health drinks."
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: easyGym (May 2026), PappaRoti (Apr 2026), Boba Bhai (Mar 2026), BOBAKAT (Feb 2026), Prada (Jan 2026), The Secret of Tea (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai1VZXR2VUhyTjVrVjlxVnNBQUdHeEtSdGhXczROaWFoUGlraGJTTzliWlhON2Jtbk1xOU5mbVhYM1hNRnVSTWQ4bmV3S0RCQjVYSkxMZEIwU1hOSXhFRkRfaVJoVEQ5bDZpMmRmejVxT1JULWJ3NlVwQzNUOFJaWHk1X0Y0MGxtY2c2TldmdWRSMmJqM1dMT1FyZzlCVUs0QjdlWm1FeExkUzdidTJDRkJPZHZKMmVGVW5YQXZEYmpiY2tjQnVPbUdmMUlqb3d0RkhySkVR0gHWAUFVX3lxTE9qLVVldHZVSHJONWtWOXFWc0FBR0d4S1J0aFdzNE5pYWhQaWtoYlNPOWJaWE43Ym1uTXE5TmZtWFgzWE1GdVJNZDhuZXdLREJCNVhKTExkQjBTWE5JeEVGRF9pUmhURDlsNmkyZGZ6NXFPUlQtYnc2VXBDM1Q4UlpYeTVfRjQwbG1jZzZOV2Z1ZFIyYmozV0xPUXJnOUJVSzRCN2VabUV4TGRTN2J1MkNGQk9kdkoyZUZVblhBdkRiamJja2NCdU9tR2YxSWpvd3RGSHJKRVE?oc=5",
+   "n": 5,
+   "text": "Funding headline, Dec 2026: \"Ludhiana's tea brand Freshleaf Tea raises funding to expand range of blends and grow its team\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmxYVzFaZnlNZTJOX2ZTYVpOaFprbklncU5xbUpKc3FoNjZ1M1RvZ1VHQVpnalVFS1BKcThCUkJWa0pzNlZWN2JJemNRMkZfWld1NExiWkYzVWs3T2VWSGlEbXZ2ekRYWm9CM1NBOXg2RnItUzNCSlVaTnNMUUpXQl9tWFZkSUUyWkEweXYyckc0RU1S?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"Freshleaf raises ₹1 crore seed round for all-day tea push\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMVRuRWh0dG16X2o1dmJUb2xMc0FaLVdyMzZxVjVUY3dsX1JHT29COEJ0VWpHcEdPUFhVOGRabzVzTmFWRnowajM0OE1hUTBKaWpKclA4djkwdUZGSEhJXzU2QXZickdteFI2U1I4VXhLYTQ4aHhld0MtWFdCbldpc3FvZkZLVm56VTB2SUdiTFU0WXRhWnc3bWJUYTRmZWVGMVkxMlRrX0NEVGN6R1Jad09QYUZBdHFBN1RhUUhIblplaGktNjlHazNlRWN6UVpWUXVqYy15NlQ?oc=5",
+   "n": 7,
+   "text": "Funding headline, Dec 2026: \"Freshleaf Tea raises funding in a seed round from Mount Judi India Micro Fund, Inflection Point Ventures & Growth 91\" (Newspatrolling.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZlhPUVIyUmF5RC1EOWFuSl9SQk5zMUtmdHAtTDdjcUEwdzJ2aHcweDNZQjM2TmNWV1pzX3FOa0ZnRFU3WDd3ejZad2s3YkQyVWE3NUdsMFNmQ3g2RnRONW5zZ1pESTUxZElxQ0tfYnhseGE2cHhZbTlNT3c4N21XQnBtY2F6TXE3WkdCc05ma1hqMl9JTVJOcDY1bWNnc19KQ0cxM3NRT0hkMTVxRWJZWkk4NldlZUU1YmZ6U0Q4UF9GNFpVcGdld1RmMG41SWpCMVpwa21pVVdsUnJGMlMtU3U4ZmlEc0g1eEVZWjFvRGp6bTJyTnl4MkVTYWhMbng2VGR3bdIBigJBVV95cUxQbnlRVzExQmlVU3paWEh3My12YlVCQ0VzM2dQcmVPWlJfYWZBcVdhYnRtUk03N2VwUGxHTUtLTThGOWYyMXBmY0NYaTVSSVlURWY1ckRiUE92OHBmTHd6djR2aW9FMjhVS0Jwbm9HU3FRVXh4Nm56bjczanNjaHhpSHRkLVJEWE9oaldEQzAxTmdYUUJ1UHNjZXRmUFNVU29vLTlwWHEycnBMZ0o1Rk5PWWJhaE8xZ0I2X3hUUGxsSjZjNm1FWFJDY1BTOHZIeVptaUdEYnpPYUp0dEFGd3ZCZHVEQl9EQjRMdjliYTktNWFJM3I4QkJZSDZvLXZUY1JUcnBZcmEwTUFzZw?oc=5",
+   "n": 8,
+   "text": "M&A headline, Dec 2026: \"ITC in advanced talks to acquire Vahdam for ₹1,200 crore: Here’s all you need to know about the premium tea brand\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzJpa3JSVndwendmZmRoYUtqdk9vMDBaaGxoc2xnVkhHdFo5SW5pWFVsa0pZd3V0RzZWMjlsX3VEZ3hJbmNUeFdha1pBdm9VZ0tnR3lYRXV5dFE1NU5NVFZLVDN3d3AxN1hNdVpFUElDVnNpOHdnemhMZXAybEw4Znk0R3A2MXJ0TTVjbDNWdFZJSWJkT3hBNE50d3pSZEhqTkpNM1lMV0xNY1k?oc=5",
+   "n": 9,
+   "text": "M&A headline, Dec 2026: \"ITC In Advanced Talks To Acquire Tea & Wellness Startup Vahdam India\" (BW Disrupt)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLUhweC1PR3JvUFlmSEdaTXlWVk9xSXJMdndHaUZqR1RmV1FFdDFHOHEtUEpEczcxNlZyUFlLU0dNMGtZd3I4bllRQlVYNmVkMHlzSTNyS3lhQWZxVWtreEdDeWltUDBvTHlOaWVsWTE5aVI3ZWlIU2REUnBCVTI1bFlhamNMaTN4dG0ySlpIaV9XQTlvTkdkSTBvOHByTWMteE5LVm9Pc0dSNWYzckpIbklyS2I3dXhzNFNKUy1TQ25JQ2s?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Innisfree Expands Green Tea Ceramide Range With New Hydrating Mist\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXpUdjBOOFM0V1BLM04xcTJnekRqQ01XMFV5TFZ6RGtqT2QxQl9UTThGNXF6RVBCZFVfdUdzYmQ1NDF5Q3RyRVZsMzI2Tks3UmRrWFRiWnlSNkx0ZjY0SlVrU2QzcXVHRW9wT3RpREZubFpqd2xuLXRRNFNtWUt1T1g0a2c0XzNIUEp2RzJGT1h1bTRYcjNQX3V2VUVqVUxvSGUzamVhN1FaQldOV3o0c19aT3LSAboBQVVfeXFMT2R6amEtUHN4cHVsRDRxang2MWpmQXVIR2ZtUXppbXRkNnZ3UTB2Z3lDZXZMWVpIM2tWNXhUSjRrYUp6QWlJZUpDcFl3V1JZQmUzQl8xVzFJVkpJVVZNeGRHTm1mOFd1QVZDbjhVSVJXN1pjeU9fZkhfT1BLOTd4T0JLM01tZ28teTJ5eEdVbi1VelRXdXVSM1Z2N0dweWdkV05lTUVJQTIzaGFCY190RXZyMlhacFNfYnBR?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Weather-index insurance launched for small tea growers to cover climate risks\" (ThePrint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZU1UMWR1Sk1YRnJsNklRX1BLcjNpTlRwN3VBaUVMMFJyc2xJTEE0TjhROFF0a2RTc3h3VjI5dkFiNVdEQlhwVmx3TjJrTWhkSXctNHM3SUd4d0pGeGY4XzM3UmdUUGJwQ1l2YlhuMk9uOUZUY1pMQlRpdng0VzhSSTZmbXlEVTM2TVZMZC1uMTF5d3ltdDgwd2FHX2xuVmdDVWlfenU4a2JMblVXYTBoc0VKNHBVM2pMQkNhNHBLWV9DX3paTHFWbjlRZDR0Z9IBzgFBVV95cUxOZU1UMWR1Sk1YRnJsNklRX1BLcjNpTlRwN3VBaUVMMFJyc2xJTEE0TjhROFF0a2RTc3h3VjI5dkFiNVdEQlhwVmx3TjJrTWhkSXctNHM3SUd4d0pGeGY4XzM3UmdUUGJwQ1l2YlhuMk9uOUZUY1pMQlRpdng0VzhSSTZmbXlEVTM2TVZMZC1uMTF5d3ltdDgwd2FHX2xuVmdDVWlfenU4a2JMblVXYTBoc0VKNHBVM2pMQkNhNHBLWV9DX3paTHFWbjlRZDR0Zw?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola introduces Fuze Tea in India through McDonald’s partnership\" (BMI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcnBlVE5wNlU3Q1loR1YySVVuV2tEZ1hPOWh4OXhNX2g5STZqWHYwNmRHWkk4OWFWUGdFbXhGaF9TVTJGTWJXZGVZcUdMaXB5bHVqVk9aYm9yNTRnZEN2dEdmVVgwNExpbkJNaURQNnlUN0Vaa2cxbll5LWp2R05ObkVSR0pjWFhDdmFVVDFnRnE2cFdXUGt6dzV1M2stVjlrUkJhT191TDl2bzdnVWk0TFFvb25HMzBYXzFvUzZ3Rkg3V3M1cDVrcmJDaUxjallwaDFfRdIB2gFBVV95cUxPQmREWnY4djFUeUdGQmVUZVAtUVdBdDU2ZXlXNEhXU1dGb2hXLVdyUnkzZ19xempoblZLWk9tWWZGUWxCMWU0WGN4TjdkVHJ2SWRSV1psclVLVGwyd3NiYkNGZnc1RUVSUU9MZUNFN2ExYXc1TmozTFhkT0ZwbG5zMGZMVE40MjZJOV9wMHdacVNvTU1kdWZXcWhRYVB2TE9KUkZRSFBfMGlkR2o5ZE1JVDRWUEZORU1HU3IzaVV4LXYyZUw4RE4zQ0pLelprOWMtVzhPZmphUkdOQQ?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"From Raipur to Hamburg: Chhattisgarh's organic chamomile makes its German debut\" (India TV News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWNKanVPR3lIMTcweHFWUzZiUUJVMVA2V0lTMDdWMUZDSG9KTExrczBYdnpYZzNvcGtUZ2Z3YzdUbkp5OVU5dFI3eDRZck9FbHJMcHBHeVRabkNfM3lndEZoSnZwVnRBWXpkUkJlZFQ3ZWNTMWdIZDBLZ3JWVFp6Z243YkpEWGFzc3M5aEIxU2Rxd3FTTlZpbFdleDZQSDlvV1dQUmJwQTFOZm1ILUNIZEN6WkRWQ01zUkhUb2VTTDZZb2FTN2lEMW96V2tKUGJuVFFZWGxGV1h3NC1ESG5UTTh2UjhzOGY0?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Dec 2026: \"Service Tax: Commission on sale of tea exempted and demand on foreign remittances set aside - CESTAT Kolkata\" (CAclubindia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOR2Rza0pwX2h0eWsySmN1NV9zTTJhdHNzY21LYUF3LWE4U2RxR0tRVlBzN0FfQ2htWmpXWGVzRGxwUy1YRGtBTGw5c3UtZWJmTzEtUEM5Q3FiQXR5RkFCbnpIUGFCY2ZkeGpUbktRMG5CaC1vSnFrQjFkQmh0aV9NRFBTcHYtaGFaQWg0ZjF0SGxVQjZLdVBRN1Nzc2hNTGdWNXJSbGpoaC1taTdwOXZlX2hSM1k5LUo0MlVUVjZCTFhWcjV5Z0ppZF9lT1pJYWM?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Tea exporters warn tougher Ceylon Tea blending rules could threaten Rs.46.6 billion re-export trade\" (Hiru News)."
+  },
+  {
+   "link": "#entrants",
+   "n": 16,
+   "text": "In the last 12 months the database holds 23 funding, M&A or IPO headlines and 17 new brands named for Tea, coffee and health drinks."
   }
  ],
- "facts_hash": "deddcaf0312f",
+ "facts_hash": "58ca376e7b96",
  "id": "hot_beverages",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +91,25 @@
    "facts": [
     1
    ],
-   "text": "In the last 12 months, Biscoff (2) and Tata Consumer (1) are the companies named most often in business headlines."
+   "text": "Research output on Indian consumers of Tea, coffee and health drinks changed +44% in the last 3 years vs the 3 before, with 52 papers published since 2024 out of a total of 160 research papers."
   },
   {
    "facts": [
     2
    ],
-   "text": "A regulation headline from May 2024 notes that ICMR says avoid milk tea and suggests when to drink tea and coffee."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (36 papers), quality and performance (29 papers), brand image, trust and loyalty (23 papers), and price and affordability (22 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tea, coffee and health drinks."
+   "text": "Companies named most often in business headlines in the last 12 months include Horlicks (10), Third Wave Coffee (7), Blue Tokai (5), ITC (4), Vahdam (4), and First Coffee (4)."
+  },
+  {
+   "facts": [
+    16
+   ],
+   "text": "In the last 12 months the database holds 23 funding, M&A or IPO headlines and 17 new brands named for Tea, coffee and health drinks."
   }
  ]
 }

@@ -1,55 +1,114 @@
 {
- "at": "2026-12-05T15:25:50+00:00",
+ "at": "2026-12-17T12:53:18+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Veterinary medicine': 52,340 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Pet grooming, vets and services did 2 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Veterinary medicine': 52,340 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Pet grooming, vets and services did 1 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Pet grooming, vets and services are in the database; 1 were published since 2024."
+   "text": "25 research papers on Indian consumers of Pet grooming, vets and services are in the database; 6 were published since 2024. Research output on the topic changed +79% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); health and safety (1 papers); convenience and availability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); health and safety (4 papers); family, friends and social influence (3 papers); quality and performance (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Zigly (2), Supertails (2), Alkem Wellness (1), Alkem Vet (1), Royal Canin India (1), PPAM (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet grooming, vets and services."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Alkem Vet (Dec 2026), Freossi (Jul 2026), Vantara (Apr 2026), Supertails (Feb 2026), Rodec Pharma (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWgtN3pDR0tOY081Sk9vRWFEUnVuVHE4RjFQcFNCaFlyMWZacGdUX3JXeWEwZXlKYUNfbks5VXJYVzNLaUxqTzU1Zk55aU9icVhmVU01WW9MMzczTmZ5c3pqOEo4OXBHUlNMRUFWQWtKSmN6ZXlfaEJURXZGenEtQ3dSa2hXTlpvbUdmNHNQOFdVOFJINGRIYjYxZFB1WVY1cDN4UVB2NFRFXzBWZGRNSkVR?oc=5",
+   "n": 6,
+   "text": "M&A headline, Sep 2026: \"Zigly Pet Care Acquires Prolife Speciality Vet Clinic to Expand Mumbai Presence\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYXpnVFh2QnNXRU5kd3BXMnlMT09GcC1qVmJCc0xhR1dkaE9CY09NNTBYYlhDMWdUZGY3WmNtNURGckdYS0cxajlWYjhsdEstc2JrYUZTRDYxajZ3eVRpTUZTTXFTTjAtelpDWE9pZlk4bmQ3d1hFa2lKS2RzVVZVZWl0WXotSkNqNThPYThma0ZCMFpxNVhqTEtGQzkwVlpyTmp0Mk9LRzdwNnZ0bjYyZGRMR0E3ZURkV0dj?oc=5",
+   "n": 7,
+   "text": "M&A headline, Sep 2026: \"Cosmo First's Zigly acquires Prolife Vet Clinic with ₹4.36 crore ARR\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONnNNb2FtSUJJTzg0SkJNbWxCal8xRlZjNGNZV3VwNDBfQXV6c2lnSllwU3NHVnozYmZBWmp5NGdpSWtESG5Ib2RQMFEwSTVmZkh4NEFJYkZOZU5xNHdDMjZlZnYzTFpSdURpMzg2R0dMSTROcmROem5zU21RWUxIZHJqUWdGUndpaDhTdFcyeDVON0R2R1FmSmc3RGJ0aDZ6ZDFqU2lXeTJnODlPUGxDdnRsWXhOMTFwb3duRHVHeG5yT3ZjMVJpNExkWjZSbENkX0RLLXVDdFg0dHRGVnM2WTl1bm9qQdIB6wFBVV95cUxPMXV1TWQtTzdoY0Y3Unl0N2NvXzB5VHFnbHVMQ3dJQ2VmQUhvWjBoNXE4bzZ2d25kNWo4eTBDMHVnMzJxdW9jYXR3dGNscmMwb2RDYi1zSnlYazRFeS0ySzFQVTRHN09UdzBZRzRTRi0zY25hM3JYRkdkSEdGR3VYWDdLU3NiMXdvZjYzdnhvR0hrdDdidXdLVlUzWC1qR1Z1V3FfZmFHcDM3elpCUWhZMVNsVDJjcGl2Z1BVX1E1ZkxiNXZSZjNxMGlFZ29lS2c0dVd5N3NNNFB3dS0wZUpQVU1kTXZvMjgzOUtZ?oc=5",
+   "n": 8,
+   "text": "M&A headline, Aug 2026: \"Looking to buy pet insurance? Here's all you need to check before finalising a policy\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdl8xdTZMT003X3VvWkdlQnBjS1RzcE1VZHFJM0pEclNXV2RtanRsV3k3ME5pdmt2TkFVRS1GZHFwamd4cVRmNTM4a0xxX3ljeF9uRWMwMzF4WUIzU1pZMHRXM2VfWkluRmlBeEdMbWRtdFVGMEhkam5xektOb0RISllySlM0a2x3clNnQUVOWmptOTZYQ0w3eW05dXZHTTN5ZmRWT0pQTXF1dGcyaVHSAbMBQVVfeXFMT1VmLVc0VUpaWllNbWZ4SU1PVHZLWm1WWXpFSkkzdjkyTEFTeEE3X0swNkQ2TUtLNEJCUkExMU10VGE2X1JDWnFrUWNLemJaXzN2ZEtjLUFmM0JGa21FZVJUVjFySkxhcGd3Q3dHWnBmenY1Y2c4LV9rZC1tQ2EwUnZrQi1YdENBUE1LV000QkFLcUk1eXQ3V0xPeGJqdEJIOWh3WjVUanl6eU5VVzhRdko5Ync?oc=5",
+   "n": 9,
+   "text": "Funding headline, Feb 2026: \"Supertails raises $30 million to bring 30-minute pet deliveries, more veterinary clinics across India\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1lqOUo1eU16bFFDVXVfN2JxVnY2V25RUTFYMUQyY0NudGp2ZUxpcTNoYVVKc2NWOV9NblFMcGY1UzVBcjBWb3VpaGlsWTJENzlkdDFVajBxQ1MxdUJHanV2bEFHUVpsdmh5MW1QczQ3dTRyVm9fZFpid0RmS3VCU2FYZkpGRGNfX0xmUC1WQmJXeHdzS2FRcU1QdnVYblZiRHVjS0pycl9rbjdlWXB6RXg3YXdXU2ZGRUhRZDdScjQzXy1wZ0ww0gHMAUFVX3lxTE5aSFlPWWtGWGR5LTQ0WjAyek85eVBHY1N4U1dXelF1eG9yWGYzM2JpanNFYnFNZF8xU2VPbUtvdlFRMjktemxkY09ZUHo2dWdyd3AyeXBZMFZzQjdTMEtnRHhZaUJSWGJnaUZNQnczaEhyaFZVYlNjak9FUTRWMGVhOVZMc2VCUnZNeXhCV1VQM19iTGdjNktTSG8tSGExdGtfZkZxTUsyQlRkamJtM2JJX3JUbkJaTzhaMkZ6SVlrLUk5YVNXTVRSRUFHMQ?oc=5",
+   "n": 10,
+   "text": "Funding headline, Feb 2026: \"Pet care startup Supertails raises $30 million in Series C funding round\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS2xoTHhWcW40UTJCQnJaN0ZRbGIxOU9wc0lJLVZZa3p6cnpnSXdlSVNvZ1pnLW5PTE1oLUV3cUZPcGxOaUp1di1aWmZLU2pHN01xamgzdk5hWGY0WGxMdUpIRjFfanZtVU5RQ0MxdFg0bGh1QUxveVVoV2Z4QWpoVVZhcVpkd1VJdXN5a2hNbHpxQV9mT1owSndXbmZoTVBueF9KWjc3UWZjeVpETXdoWElCYU10NUlSa2pTZzVhX2xSdmZ3dUFmbEZpbjNpU2lDWnN2TzlsVnFQdE3SAeABQVVfeXFMTk0xb1lKSkhVLWhBbzN5N1Z4LW1yd0dDNUt3Sk1ZdV9sazhjOTItZDZXbjhIVEVnS2pLYlBYM3lJZlRYTzNSM0NXTmYzUTdMRzRZZWxxNE5oVVFrYkw1TTRTOUY3VVZDX3FQRk5jQkg1ZHc0bkxvMExlVVFaZHRJdkxZWmVzQkZ6QWZOVnZIVy1kdWZQQ2MxcEY2VVR3U3NWNXEtMzZtQ1R3WVFPUF9CelN2VXcyMTJYSVp5NjBUU0lRWl9EelBsR1dBVFpUWjUwdlJkSzFORDRJemM4Xzg0REQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Alkem Wellness Launches Alkem Vet, Enters India's Veterinary and Animal Healthcare Market\" (Medical Dialogues)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQamU5Mkp0VDBaSFNnMktUREtXa1ZFUk5wM2w1SVlEakl0OXRQRkdVWWJDWDE1bmoxQnkwZTlQbEZCYzdHZ1VGN0JWMGw4N0VnUHRTYWVyOVRRekp6SHd6X2JTbmVjLUtDMHJKU1BIUEstRG9nYlVMVFJkQjRMYmV1TWlKT25mY2pvN24wYXFTM3p5X2hwRnp0bGFvUlAzc3REbjNGSldrSjJocEVCYUFpZjFYbE5wc1FVMnpIY19JWXBVNGdlZldRdUxSb3hyZ3RnakFIbWFUdW1qNjVPRDBRcVNqcnI4TDRqdjhTZTJnejVQVG1UUjdUNVhpc01TVjVTNWg4WHZzTQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Royal Canin India Partners with PPAM and Brihad Veterinary Academy to Launch Milestone Animal Care Assistant Training Program\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZVRjWHRnVW13bUpPWF9nR3VaMUh2MVRNc3BPdkZfY0QzZ0dlQmJhSHlNZGtsamE2eUJQOTRTT0NncWhZdnFhcS16T0FPWHJrdDhMTVdkLV9hTm54c2tZWlRaejRjcDdQYWZUemRad0ZUc3VxalBsdnI1Q3VvZUt2R0RtQ2lISVRsQ1lTeF9sNG5sTGQ4X2w5YlZRbFl1QjFfSFg5LW80NEVfTnNJNm16NWVrbVhlOGl0Vld3czNYRk01emFvWnd6Z29VUDRQQUFDdkpicFRadGNuUdIB5wFBVV95cUxNSUdyNWhncEYwZ1ZfVVN1dkt1NV8teEZSN181OEVLa3g1ZC1TdVYxR203NXRmT2FGUERkVGhVY3YyaFEzSGhxRFhLZGd4OFNDdEZxX2h0VDhKNUFubnpUYUxKR1o5Y21mSm5xVjV5WkRKMVlQZEgtTTktOUdkSVdFQlE1Y3dQZTBsN1hkamRXamNkNDRkWmg4UWdJcHFqck5SWnJyeVo2Ymt1RXNkV1hpQmRaWFFHNEYzS2Fsa1lUTjJRN203d3BIaUJFR1FpV0M2bEdPZUd5WUxfZFlTQVEwamlycGlEdzg?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Sep 2026: \"Who regulates Bengaluru’s veterinary clinics? Doddakannelli case raises questions\" (Deccan Herald)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 5 new brands named for Pet grooming, vets and services."
   }
  ],
- "facts_hash": "eeedbb156837",
+ "facts_hash": "1594e6b26945",
  "id": "pet_services",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Veterinary medicine' was 52,340 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Pet grooming, vets and services did 2 points better than a typical product."
+   "text": "Research output on Pet grooming, vets and services changed +79% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
-    4
+    9,
+    10
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Pet grooming, vets and services."
+   "text": "Supertails raised $30 million to bring 30-minute pet deliveries and more veterinary clinics across India."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Zigly Pet Care Acquires Prolife Speciality Vet Clinic to Expand Mumbai Presence in Sep 2026."
+  },
+  {
+   "facts": [
+    5,
+    11
+   ],
+   "text": "Alkem Wellness Launches Alkem Vet in Dec 2026 and Supertails is named a new brand in Feb 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are brand image, trust and loyalty (1 papers); health and safety (1 papers); convenience and availability (1 papers)."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "2 research papers on Indian consumers of Pet grooming, vets and services are in the database; 1 were published since 2024."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (5 papers), health and safety (4 papers), family, friends and social influence (3 papers), and quality and performance (3 papers)."
   }
  ]
 }

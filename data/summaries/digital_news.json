@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:18:59+00:00",
+ "at": "2026-12-17T12:33:08+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,78 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Digital news and subscriptions are in the database; 1 were published since 2024."
+   "text": "6 research papers on Indian consumers of Digital news and subscriptions are in the database; 3 were published since 2024. Research output on the topic changed +129% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); usefulness and ease (technology) (2 papers); habit and familiarity (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (3 papers); habit and familiarity (3 papers); usefulness and ease (technology) (2 papers); brand image, trust and loyalty (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Dabur (1), Bloomberg Media (1), FELA (1), JioHotstar (1), Tak Network (1), Tak 360 (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital news and subscriptions."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Bloomberg Media (Sep 2026), FELA (Feb 2026), Tak 360 (Jan 2026), Tak Network (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGxGMDVudHg2YUJQSVNUWjlRaVJfc3NOZnh1aEpmakVqT3BUT3ZKRldnQUVyYTJkSlk5dy1ENkxMUExPUXB5emJWdnJ3V0J1d1IxLUV4LV84b1hzb29KVlhYZ05Ecmw5X2dUam5oVlQ0emx1OHA0NlA3T0FkOGtzVUVXWmpnNngwRWlvTzRIRWJwYnQ0aGxQQlNFUzd3SXM?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"CEO Bharat Launches as an Indian Digital News Platform Focused on Business, Startups and Entrepreneurship\" (openPR.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS3lEOURMRndqLWtDd0NrYmdFTlE0dzE2aVc1a0lDa2t6ZjdiamZKMTBXLTk5aGdQX3ZDc0FyVlF4RkZ4WnNYeEtkQW9mbmF4emRGa1ZVY1NuazRibUsyNXJOUnl1VWtWaFZOZ2owbkc3R1gxWWttWkRlMDNqNFN6cVRmcWtyWnVLVTVDMU9GT2FNNzFsd1FUWFZ3LUlsSWtvdlozWXp5QXN6M0ptRnVHQ2pZZ01DeVQyMEZVX0U3UEJsc3dZcHM3WU5PTzdYOWtmbmlPZUpMZlhXV3pYWVhN0gHkAUFVX3lxTE5lMEZERl9xMEtwaklreE5rRVBRN2x2UWFpdDFLcE9ONnVVTUlHTlhaSDJPTFJ0T1dNd3BTd1NJMlBjZ25KVTh4OURoZHA3LUNfSG9VY2h2dWhXMkFiQjVKZWxuaFNYSG9CUVNhRzM0YU1FQXE0bUlZSTNKc0wtSFNzUFB5NV93M3ZENnNQQ01wR1hmT3dfX2RjOF9iTW5zN0Z2UTR5OW5FVkdZWHpidWxsdTFRZ2phMTI0RzJFNVljNTZUMGVVbjRTYng5aDBlb1JXaC0tLWhMUXhrYTRPb0J2UHk5Rw?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Jan 2026: \"After ban threat, X locks Grok image edits behind paywall to curb deepfake abuse\" (India Today)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 4 new brands named for Digital news and subscriptions."
   }
  ],
- "facts_hash": "57daaadb14f8",
+ "facts_hash": "51ce6a25e246",
  "id": "digital_news",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of English Wikipedia articles on online newspapers totaled 33,965 in the last 12 months, showing a -19% change versus the previous year."
+   "text": "Research output on Indian consumers of Digital news and subscriptions changed +129% in the last 3 years vs the 3 before, with 6 research papers in the database and 3 published since 2024."
   },
   {
    "facts": [
     1
    ],
-   "text": "Digital news and subscriptions performed 8 points better than a typical product while the median product changed -27%."
+   "text": "Readership for this category did 8 points better than a typical product, recording -19% vs the 12 months before while the median product changed -27%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings most often name quality and performance, usefulness and ease (technology), and habit and familiarity as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying include quality and performance (3 papers), habit and familiarity (3 papers), usefulness and ease (technology) (2 papers), and brand image, trust and loyalty (2 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital news and subscriptions in the last 12 months."
+   "text": "Companies named most often in business headlines in the last 12 months are Dabur (1), Bloomberg Media (1), FELA (1), JioHotstar (1), Tak Network (1), and Tak 360 (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months include Bloomberg Media (Sep 2026), FELA (Feb 2026), Tak 360 (Jan 2026), and Tak Network (Jan 2026)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 4 new brands named for Digital news and subscriptions."
   }
  ]
 }
