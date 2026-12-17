@@ -241,6 +241,9 @@
  "brand:ab inbev india": [
   "1y"
  ],
+ "brand:abbott nutrition (ensure)": [
+  "1y"
+ ],
  "brand:acko general insurance": [
   "1y"
  ],
@@ -307,6 +310,9 @@
  "brand:bacardi india": [
   "1y"
  ],
+ "brand:baidyanath": [
+  "1y"
+ ],
  "brand:bajaj allianz general": [
   "1y"
  ],
@@ -355,7 +361,13 @@
  "brand:bluestone": [
   "1y"
  ],
+ "brand:boldfit": [
+  "1y"
+ ],
  "brand:bombay shaving company": [
+  "1y"
+ ],
+ "brand:borosil": [
   "1y"
  ],
  "brand:britannia industries": [
@@ -389,6 +401,9 @@
   "1y"
  ],
  "brand:ccavenue": [
+  "1y"
+ ],
+ "brand:cello world": [
   "1y"
  ],
  "brand:cetaphil": [
@@ -434,6 +449,9 @@
   "1y"
  ],
  "brand:dove": [
+  "1y"
+ ],
+ "brand:duroflex": [
   "1y"
  ],
  "brand:easebuzz": [
@@ -511,7 +529,13 @@
  "brand:gkb opticals": [
   "1y"
  ],
+ "brand:gnc india": [
+  "1y"
+ ],
  "brand:go digit insurance": [
+  "1y"
+ ],
+ "brand:godrej interio": [
   "1y"
  ],
  "brand:google pay": [
@@ -530,6 +554,9 @@
   "1y"
  ],
  "brand:happilo": [
+  "1y"
+ ],
+ "brand:hawkins cookers": [
   "1y"
  ],
  "brand:hdfc amc": [
@@ -590,6 +617,9 @@
   "1y"
  ],
  "brand:iifl finance": [
+  "1y"
+ ],
+ "brand:ikea india": [
   "1y"
  ],
  "brand:indmoney": [
@@ -724,6 +754,9 @@
  "brand:metro brands": [
   "1y"
  ],
+ "brand:milton": [
+  "1y"
+ ],
  "brand:minimalist": [
   "1y"
  ],
@@ -784,6 +817,9 @@
  "brand:nike": [
   "1y"
  ],
+ "brand:nilkamal": [
+  "1y"
+ ],
  "brand:nippon india mf": [
   "1y"
  ],
@@ -833,6 +869,9 @@
   "1y"
  ],
  "brand:payu india": [
+  "1y"
+ ],
+ "brand:pepperfry": [
   "1y"
  ],
  "brand:pepsico india": [
@@ -943,6 +982,9 @@
  "brand:skechers india": [
   "1y"
  ],
+ "brand:sleepwell": [
+  "1y"
+ ],
  "brand:slice": [
   "1y"
  ],
@@ -965,6 +1007,9 @@
   "1y"
  ],
  "brand:sula vineyards": [
+  "1y"
+ ],
+ "brand:sun pharma (revital h)": [
   "1y"
  ],
  "brand:suntory global spirits": [
@@ -994,6 +1039,9 @@
  "brand:the derma co": [
   "1y"
  ],
+ "brand:the sleep company": [
+  "1y"
+ ],
  "brand:the souled store": [
   "1y"
  ],
@@ -1007,6 +1055,9 @@
   "1y"
  ],
  "brand:titan watches": [
+  "1y"
+ ],
+ "brand:ttk prestige": [
   "1y"
  ],
  "brand:turtlemint": [
@@ -1030,6 +1081,9 @@
  "brand:upstox": [
   "1y"
  ],
+ "brand:urban ladder": [
+  "1y"
+ ],
  "brand:utkarsh small finance bank": [
   "1y"
  ],
@@ -1049,6 +1103,9 @@
   "1y"
  ],
  "brand:w for woman": [
+  "1y"
+ ],
+ "brand:wakefit": [
   "1y"
  ],
  "brand:wellbeing nutrition": [
@@ -1073,6 +1130,9 @@
   "1y"
  ],
  "brand:yubi (credavenue)": [
+  "1y"
+ ],
+ "brand:zandu care": [
   "1y"
  ],
  "brand:zara": [
@@ -1940,124 +2000,164 @@
   "biz:2026-06"
  ],
  "kitchen": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kitchen_disposables": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kitchen_storage": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "kombucha": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "lab_grown_diamonds": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "language_learning": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "laptops": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "lassi_buttermilk": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "laundry_services": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "lending": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "life_insurance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "lip_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "lipstick": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "live_commerce": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "loan_against_securities": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "luggage": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "luxury_fashion": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "makeup": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "makeup_remover": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "makeup_tools": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "makhana": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "marketplaces": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mattresses": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mayonnaise": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "meat_seafood": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "media": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "menopause": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mens_grooming": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mens_jewellery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mens_skincare": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mens_wear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "menstrual_cups": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mental_health": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "merchant_payments": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "micro_dramas": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "micro_insurance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "microfinance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "microwave_otg": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "milk": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "millets": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mithai": [
   "biz:2026-09"
