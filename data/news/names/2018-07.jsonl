@@ -1,4 +1,5 @@
 {"at": "2026-12-17T09:51:24+00:00", "id": "1ab6f4acf509a10c", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Duolingo", "new": false, "parent": "", "role": "subject"}], "published": "2018-07-26T07:00:00+00:00", "v": 2}
+{"at": "2026-12-18T10:02:00+00:00", "id": "1f353d83e624e8ee", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Kaamastra", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "ItsPleaZure", "new": false, "parent": "", "role": "other"}], "published": "2018-07-15T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:24:03+00:00", "id": "266d674ffeead75b", "model": "qwen3.5:9b", "names": [], "published": "2018-07-21T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:25:20+00:00", "id": "5bb3cbab974bacfa", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Nutralite", "new": false, "parent": "", "role": "subject"}], "published": "2018-07-25T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:09:41+00:00", "id": "6ee68ae36d54603e", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "LifCare", "new": true, "parent": "", "role": "subject"}], "published": "2018-07-24T07:00:00+00:00", "v": 2}

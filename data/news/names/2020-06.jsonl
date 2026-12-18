@@ -7,6 +7,7 @@
 {"at": "2026-12-06T13:02:08+00:00", "id": "1dba87c279111bd2", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Pee Safe", "new": false, "parent": "", "role": "subject"}], "published": "2020-06-11T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T09:32:56+00:00", "id": "25fb936055ba9148", "model": "qwen3.5:9b", "names": [], "published": "2020-06-04T04:08:19+00:00", "v": 2}
 {"at": "2026-12-06T13:02:08+00:00", "id": "29e7741fc257d5e0", "model": "qwen3.5:9b", "names": [], "published": "2020-06-26T07:00:00+00:00", "v": 2}
+{"at": "2026-12-18T10:58:54+00:00", "id": "3134c128f48f6c2e", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Coca-Cola", "new": false, "parent": "", "role": "subject"}], "published": "2020-06-15T07:00:00+00:00", "v": 2}
 {"at": "2026-12-09T16:49:53+00:00", "id": "31ec856500ac7104", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Times Internet", "new": false, "parent": "", "role": "subject"}], "published": "2020-06-29T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:33:46+00:00", "id": "3d54e4caf9367cfd", "model": "qwen3.5:9b", "names": [], "published": "2020-06-02T18:03:38+00:00", "v": 2}
 {"at": "2026-12-05T08:45:59+00:00", "id": "4078be0f04186ea2", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Shoppers Stop", "new": false, "parent": "", "role": "subject"}], "published": "2020-06-01T07:00:00+00:00", "v": 2}
@@ -20,6 +21,7 @@
 {"at": "2026-12-05T07:55:58+00:00", "id": "7440177312e694f8", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Ulka Gear", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Hakkit", "new": false, "parent": "Ulka Gear", "role": "subject"}], "published": "2020-06-30T07:00:00+00:00", "v": 2}
 {"at": "2026-12-17T09:55:13+00:00", "id": "76f899e36b0a266c", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Volkswagen", "new": false, "parent": "", "role": "subject"}, {"kind": "company", "name": "Europcar", "new": false, "parent": "", "role": "other"}], "published": "2020-06-24T02:20:32+00:00", "v": 2}
 {"at": "2026-12-05T08:45:59+00:00", "id": "7cba1a3b40d22778", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Epigamia", "new": false, "parent": "", "role": "subject"}], "published": "2020-06-22T07:00:00+00:00", "v": 2}
+{"at": "2026-12-18T09:57:10+00:00", "id": "8ac11f778eae004e", "model": "qwen3.5:9b", "names": [], "published": "2020-06-29T07:00:00+00:00", "v": 2}
 {"at": "2026-12-10T18:14:20+00:00", "id": "8ba7c99602372846", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Xiaomi", "new": false, "parent": "", "role": "subject"}], "published": "2020-06-09T07:00:00+00:00", "v": 2}
 {"at": "2026-12-11T19:59:06+00:00", "id": "8c831c16edf06964", "model": "qwen3.5:9b", "names": [], "published": "2020-06-15T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:18:09+00:00", "id": "9cfa4a139760e4f2", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Turtle Wax", "new": false, "parent": "", "role": "subject"}], "published": "2020-06-19T07:00:00+00:00", "v": 2}

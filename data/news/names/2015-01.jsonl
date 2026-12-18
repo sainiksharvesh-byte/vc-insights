@@ -1,3 +1,4 @@
 {"at": "2026-12-17T09:57:53+00:00", "id": "447a261d44a1dde7", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "BridgeU", "new": true, "parent": "", "role": "subject"}], "published": "2015-01-27T08:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:10:00+00:00", "id": "4b3abc64eda6934a", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Hi-Bird", "new": true, "parent": "", "role": "subject"}], "published": "2015-01-05T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:01:25+00:00", "id": "817991eb5bea9f28", "model": "qwen3.5:9b", "names": [], "published": "2015-01-15T08:00:00+00:00", "v": 2}
+{"at": "2026-12-18T09:57:53+00:00", "id": "f68888ffb079d9a4", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Emami", "new": false, "parent": "", "role": "subject"}], "published": "2015-01-27T08:00:00+00:00", "v": 2}

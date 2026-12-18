@@ -4,6 +4,7 @@
 {"at": "2026-12-06T12:38:59+00:00", "id": "067436d5ff7d38ff", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Killer Jeans", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-31T07:00:00+00:00", "v": 2}
 {"at": "2026-12-17T09:51:35+00:00", "id": "092364af14693fe3", "model": "qwen3.5:9b", "names": [], "published": "2023-08-18T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:42:13+00:00", "id": "0a588bad2e68bf02", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "SuperBottoms", "new": true, "parent": "", "role": "subject"}], "published": "2023-08-24T07:00:00+00:00", "v": 2}
+{"at": "2026-12-18T10:52:32+00:00", "id": "0cf0e68da9cbc98b", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "YES BANK", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "iris", "new": true, "parent": "YES BANK", "role": "other"}], "published": "2023-08-18T07:00:00+00:00", "v": 2}
 {"at": "2026-12-17T11:04:34+00:00", "id": "0f21e701e1672f6c", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Amity Jaipur", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-17T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:18:56+00:00", "id": "132e7d77c53e99d6", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Quench EV Chargers", "new": false, "parent": "", "role": "subject"}], "published": "2023-08-16T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T14:45:49+00:00", "id": "14ccbdf608527ffc", "model": "qwen3.5:9b", "names": [], "published": "2023-08-31T07:00:00+00:00", "v": 2}
