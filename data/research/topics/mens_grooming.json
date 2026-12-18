@@ -1,28 +1,33 @@
 {
- "fetched_at": "2026-12-04T17:47:33+00:00",
- "found": 102,
- "full_at": "",
+ "fetched_at": "2026-12-18T07:03:08+00:00",
+ "found": 17,
+ "full_at": "2026-12-18T07:03:08+00:00",
  "id": "mens_grooming",
  "papers": [
   "W2234953103",
   "W3000628546",
   "W4411065470",
   "W2181784963",
-  "W4397039867",
-  "W2238852677",
-  "W7151504791",
-  "W2288418741"
+  "W4397039867"
  ],
- "query": "(\"men's grooming\" OR \"male grooming\" OR \"male cosmetics\" OR beard OR shaving) AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
+ "query": "(\"men's grooming\" OR \"male grooming\" OR \"men's personal care\" OR \"male cosmetics\") AND (India OR Indian) AND (consumer OR consumers OR purchase OR buying OR preference OR preferences OR behaviour OR behavior OR customer OR customers OR intention OR loyalty OR demand)",
  "scores": {
-  "W2181784963": 0.97,
-  "W2234953103": 1.0,
-  "W2238852677": 0.95,
-  "W2288418741": 0.93,
-  "W3000628546": 0.99,
-  "W4397039867": 0.96,
-  "W4411065470": 0.98,
-  "W7151504791": 0.94
+  "W2181784963": 0.8083,
+  "W2234953103": 1.7268,
+  "W3000628546": 1.2205,
+  "W4397039867": 0.7088,
+  "W4411065470": 1.1282
  },
- "years": {}
+ "years": {
+  "2011": 1,
+  "2013": 1,
+  "2014": 1,
+  "2017": 1,
+  "2018": 1,
+  "2019": 2,
+  "2022": 2,
+  "2024": 3,
+  "2025": 2,
+  "2026": 3
+ }
 }
