@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:16:47+00:00",
+ "at": "2026-12-18T12:15:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,54 +8,64 @@
    "text": "Readers of the English Wikipedia article 'Craft beer': 38,287 in the last 12 months, -44% vs the 12 months before; the median product changed -27%, so Craft beer and microbreweries did 16 points worse than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "2 research papers on Indian consumers of Craft beer and microbreweries are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
    "text": "Companies named most often in business headlines in the last 12 months: Simba Beer (1), Japanese Brewery (1), TGI Fridays (1), Effingut Breweries (1), Ironhill India (1), SMOOR (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlphMmRFU3ZYRjZQTVFid0RQQ3VkaUpqdzB4UFUyMmpORWZCbVNJMDRvdG1JRjg0bVBBcmZoMTI0d05EVkEzWnVKc3F4bWhoWU04d2hwX2ViYy1kOVoyUUZMQm1nLXJudUtGbWRMMzJPR0ZuckthQ3B1RmdwS2pSczhxTzFFdXJPdkx3ZDNkVGxKYmlPeTRQMEZMVmcwY1pqQ0ViMl9n?oc=5",
-   "n": 3,
+   "n": 5,
    "text": "Launch headline, Oct 2026: \"Simba Beer Launches Simba Wild to Expand Premium Craft Beer Portfolio in India\" (Aabkari Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNenRwNG5jX2puNXp3dF9yVUxqcXJ1WmdGakplTUpHZWQ2ZEk0UERCblVrMmpkdEtBNXo1N194akdXSmYya1VVcHY1bXM1Uk9PTlRBRE5KOWxSbThFVWdJckpXZjZXcjhTSno3LVF6U0VuREdDWGJnQzRYTVFiVGgzMW5WUkVWbmVCaXZnREFGVHJETms0c0thVVowRVVPRE1qSzB5TGx2REZyUQ?oc=5",
-   "n": 4,
+   "n": 6,
    "text": "Launch headline, Oct 2026: \"Japanese Brewery Launches Craft Beer Production in India, Aims to Elevate Local Beer Quality\" (Aabkari Times)."
   },
   {
    "link": "#entrants",
-   "n": 5,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Craft beer and microbreweries."
   }
  ],
- "facts_hash": "1b84782148d7",
+ "facts_hash": "079f68aa3cc2",
  "id": "craft_beer",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
-   ],
-   "text": "Simba Beer, Japanese Brewery, TGI Fridays, Effingut Breweries, Ironhill India, and SMOOR are the companies most often named in business headlines."
-  },
-  {
-   "facts": [
-    3,
-    4
-   ],
-   "text": "In October 2026, Simba Beer launched Simba Wild to expand its premium craft beer portfolio while Japanese Brewery began craft beer production in India."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for Craft beer and microbreweries in the last 12 months."
-  },
-  {
-   "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Craft beer' fell by 44% compared to the previous 12 months, performing 16 points worse than a typical product."
+   "text": "Readership of the English Wikipedia article 'Craft beer' fell by 44% in the last 12 months, performing 16 points worse than a typical product."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Craft beer and microbreweries in the last 12 months."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Launch headlines from Oct 2026 mention Simba Beer launching Simba Wild and Japanese Brewery starting craft beer production in India."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research papers name brand image, trust and loyalty as drivers of buying, while other factors include income, age and demographics."
   }
  ]
 }

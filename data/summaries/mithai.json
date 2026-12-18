@@ -1,61 +1,112 @@
 {
- "at": "2026-12-05T15:24:06+00:00",
+ "at": "2026-12-18T12:47:29+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Confectionery store': 128,134 in the last 12 months, +625% vs the 12 months before; the median product changed -27%, so Sweets (mithai) and Indian snacks chains did 653 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Confectionery store': 128,134 in the last 12 months, +625% vs the 12 months before; the median product changed -27%, so Sweets (mithai) and Indian snacks chains did 652 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Sweets (mithai) and Indian snacks chains are in the database; 3 were published since 2024."
+   "text": "11 research papers on Indian consumers of Sweets (mithai) and Indian snacks chains are in the database; 7 were published since 2024. Research output on the topic changed +250% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: innovation and new features (2 papers); brand image, trust and loyalty (2 papers); advertising and promotion (2 papers); health and safety (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); advertising and promotion (3 papers); taste, smell and sensory appeal (2 papers); health and safety (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: L Catterton (4), Maybelline New York (3), Atelier Expressions (3), Khoya (3), Temasek (2), The Flavourverse (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sweets (mithai) and Indian snacks chains."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Mewaz (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVh6c0lFSWNrRGYzMDZ3OUR0bWViU2Ntdm43Nl9DNVNRVHlxcF9tYnFSX25xeWVTZHdpY2ZYZUN4cmNqOWxsTWtQWXE0U0h5R1hqMzUzR2d5RDhRQlJncDkzR3BuaDZQNU9BNlh0MUhzenN1MFdFaDVWaFR4dEEwNVlOc2d5RDJNSGtsVkJGOWxaVTdWcnc?oc=5",
+   "n": 6,
+   "text": "IPO headline, Nov 2026: \"India Digest: Haldiram Snacks plans IPO; InCred Capital buys Quintessentially India\" (DealStreetAsia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRWg5QWQ3RFAtdXJ0eDByeW0zTG9fZ2Fkdjc5RFAxS1ZMUHdrSDRZRGtMSThweUJwN1hQTTliWVNnTDYzMUMxYmtMUzY3YmpWSHRDb2ZPODVvWjJITzhLaWg2Z29EbVU3MUFuSVNsZ1dqU0NDQk1YNWY5OFEyQjcyZnJHeHI0TnZ5RURVckZTdzl1ZjJlUWJ3OG90QTFUanZ2VHlEd3YwVnVRRGpUTTFEclpkckQxcWV5NGxyM0pjM1d5R0xCSDNyQUhSSGhPd3lISVdPcDEzejV3TWd2SEUtN1ZR0gHnAUFVX3lxTFBJSGR4YlpGS2Z4S2RmTzZBWUs2SkdFdU15WG91cE1FTzBVOHN6ZTN0dFlUUGZGbTNVR1htb21UUmpFY0FVUEVBX3pVZE8xZGQwMnk2d05sS010d0d1N09lb2NZRy1wektyLVJUR1M3RHNSWUp4M0g0S0N6UVlMQVd2SXBoaU9rV09kd2FRMllrbTdxbE9TaHpIelBtQzdEVVB3NTN6RGhtbGJoVVc0UFl0T0laaVh3WHV2LXQ0UjI4Y0RQcjlZMUhuM1FWUnpwNjlRTDVmZkVRR2U2aFpEblQtRFVHMkx3MA?oc=5",
+   "n": 7,
+   "text": "IPO headline, Nov 2026: \"Haldiram kicks off IPO process, eyes $1 billion public float in 2027\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZzc1N2xWamJaVE1lNEdLQTNJbzd3Y2F3QWlUcG1xbjdiOXdxeWw3TEdUWVNqa1pQZm1OWERYalMxLXBtRWVFTVUxWkx4WFBJNWpBNVRrbUpVTkR1LVQwcGFGWlJYMjdUYlRIWEVoeEFFUXZ3NDk4T3NTV1VKVERnUFdUZGdOTTA4bWxieGtkMDVBeEpvZ3lzS2k0UlpYTFMzdFRpSmV2RWlVZEV5djFlMGs2alBiT2E3UVM4eDg2SFZ4cEhOd2JaaEFMU3JkVE9UZGl0cU0tbnhNZ0V5d2ZKZjNkdV80MDVs0gHuAUFVX3lxTE1SclVobUZPZENtM2RFcGxGZHJUdUt0NjdQZmgtZnNQMWQ5a0tsbS1qT0pBR2ttaUVYWjlXellNRGR4cnJZdmpFNVRDMnBSekMzWllhaU1hbERRdnBMYnVXcExic1NuUTJZNmJ4X1VWb2VzYXNZNExvQjJrd0VCN0FlM2YzNkRETl9MYnVNM2E2a0RBRGlGaTZkT0MyVUJfSkFFMlZrUHNQNUlDY1JzOGlRWGNFdzdxcm9iM3lWd0JPLXpQei1DZDFQRjAyc1hHVm5oelVRaXJnQ3RiVVE4ZVhiNHRiY21nY3pXdnJPZlE?oc=5",
+   "n": 8,
+   "text": "Funding headline, Nov 2026: \"Haldiram targets ₹10,000 crore IPO in late 2027, eyes valuation above ₹1 lakh crore\" (Storyboard18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2pKT3NfOHFHbEpJeGllTmkybHVzd3gwUEVBM3ZCaFp6QWJMTWc2aVdnc1lYeUVWREJJSEpETWxFU2dwTE9PUnRMQ0QwNWxINkRSV1R4U2FzNC1nMXdtUDZSanhCQWZkUWRSZTlFUWNOcHlPaEF2UDRGOHg0dDU1VUNoc1l1WUk?oc=5",
+   "n": 9,
+   "text": "IPO headline, Nov 2026: \"Haldiram IPO 2027: Company Begins Preparations for ₹10,000 Crore Listing\" (Marksmen Daily)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa1ZXZHR4WkpHWENtUmdkYUo4Q2tGUmo1VGtTNVFLVkowRHdLWjgybDQtQjdUZmxmcmFzNFpoOUd6azFFM01WNlF0dkZfaFZHVWlOM1hNWU8tcFdwTDBselhmd3F3ZU52OXA5WS1OSkR6cTdwSjM1WUwwYnVGREpVNURjYmVtOGZIUUhQam03ZnBuRFpGRXU1dzRsTDUyallEQnV3eG5Pd2p5OWtjNXhUdHBQQlZnSzVOcDd3V1hhWU1oRUYxTGdhdFhYODFZaWpqbnpNWGE1OXlJOUpzWWcxdlI1TdIB6AFBVV95cUxNaXAtZ0UzUkFhT3JtRnBPOXZPUlNRR2xlQy1YeWJ4M1NfUnRUY211SV8wR3lsX2dfUzNQcjEwclNBWkFiSG1PZ0UtQjVteXZMUXdEU1I2RVJqVktpM1BOVFRPQ216VkRhQ0FmN3ZoZW5Fam1ZR19OZFZRb01PMURHRElJNzRnSWREZkx0b1hjN1A4R0FmSjQzWU1Eb2V0QzBXUjU0a0dXaWJkOWdGMzBEcG5EU01PRlhfRy1WYzY3SWVlVk9TSEZhcXZvTWg5SE9yXzYzQTVhN1VyN0ZIbTdRWENqVGV4R3FU?oc=5",
+   "n": 10,
+   "text": "Funding headline, Jul 2026: \"Haldiram’s and Lakshmi Mittal’s space bet: The investors behind India’s rocket unicorn\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWkVlWHJ2RUFyZVgzczU0OU12UFc3QXg3M1E2dG9qemItRGlaYWt0UVBJYlFGZVBRWmRRaEMtNVFjYWpXUXRFYUpIV0hFdmlxTTFfTG00WEM1cndRRk5GMDRGNFhTejBFcFB5YnoxN2RPQjRmdzdOV2FVcGI5Q2hka2VSMEUtSU1sdFlhOVZaZEFTMWlZU2ZIdE5sRWRQZXhYekMyNElhdzY5ZzNValdBRl9vZjNZUHFVSTlRSnBUSlhQNmhJLXJEcjR5Ry1hZkls0gHWAUFVX3lxTE5fS2R2MHFDRWh4UkM5NWg0MXVnN2NsdnZFamRONVlWcEc0Y3d1aXVMd0d5N2pGc0p2cmh2d25TeFpoN0tsYURIZ0lHdXE5Vmk3XzJ3TTVQVndFUEE0eE4zMGN5bkN1cmlQWUNBc2dBLWZ1NDBZaG80REMySE92TWg5U3kzVVpSVFJVNjkyMkJ5YWg5bmR3ek50aFRNOFpqeFYtN1hzSFJfaHdQWlotOEE4cGpWbEM3WWozMUhaTjB1RmZCd0wwSkhiTHNjektUUTRZWFY3dkE?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"₹24,000/kg gold-plated mithai raises questions, Maharashtra FDA launches probe\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSy1hUGhLdm9kbGwwOU5CaF8ydjZEZnFuclhMaTc1ZXhWcS1yWXJqYTh0MlNwTVNUNkZRMGQ0OEwxWVhoR2RpbXdoRE9ydWVVTlhacWptYUFZOTNlV2FRUlFMTkUwLUxYVXA3QS13dGNLRHhpaHk2dHQ5bU16WWlfby1FZGhNaHhCMFBPZkRweFJ5NTdENjN4TkI3OHUzcHA0bGlTRXdiNWd4U0R2LS05LXFWeks3dGZJU2RIYTVIa3FqV1RxQU93NkNqRncybHhTSC0yc1lGX1dxQUtXVVotd1RQcnpNNnFhM1ZkVE9OdFVFbjk40gH6AUFVX3lxTFBkNjU1Y0Q3QzRPYnhYZTV6MDJQbEhBWkdtamQyZVIwUkhDMHBqY1FDWl9fVXFqeWdvc05hYVdYNTVjd0FZdFpVSFRodjM4VThiN05qbVdQSzlITV9BZlI0bjRSMXhXcmlMcHdiVm56aW5IQzdJRTFna2Qta29rX3RmUlhSVG13YnY3a0VzQXJpWHVZZGpBdzRHZlhZbEZnVFl1ajlLbjRtREM2MFV2T3pkaGZwU3NndnVjamZnLURFbTlIVVJ5ZVZVOGRLNllzTlRFRmNOcGhRaWl1NUxHWVY4TlBfcEdpNFFOcFc5NmJqMHZxUFdCcG9oRWc?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Jaipur sweet shop rolls out gold and silver-infused Diwali sweets, priced up to Rs 1.11 lakh per kg\" (India TV News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbHBIdGoxX1RPSjlTdXphOHlnR0pvSUpnYjNmUXhHTGF1Q0NRVGdTcjNIVzhaZDNDT1ZKSjFvSFFraXNzQjJPcFFhakFxb3FUdFRiSjZlUFJyWXVsTEhBLWlnM3ZoRVpFNF9uRXpSdGNyTnhhREJkclVrVi1UcXBjTld6WVpwUDBXNldMbmFGLThnVWF0VlVRTHFLTlpiVFBBNkREUmtRRmR1ZDFxeENEemJPS1BGMmwxNzNBdGt1dmhQdVNVemt2dHh4Q2xoakwycDlUc3BB?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"Maybelline New York Introduces India-Exclusive Mithai-Inspired Festive Collection - Brand License\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jZDJWbTJzV3VMQmwybnBsQXpPNmJwSm02RG85bWpoQVZ3OWU3WDA1ZWdOby01Sk0zd2xRMFFRR2hSTExiQ0lQcURIOVhJcDQ4eXJNa0ZreGtLSDJraC1ZTnNzZ0lodw?oc=5",
+   "n": 14,
+   "text": "Launch headline, Oct 2026: \"Maybelline New York Launches India-exclusive Super Stay Vinyl Ink Mithai Collection\" (IFAB MEDIA)."
+  },
+  {
+   "link": "#entrants",
+   "n": 15,
+   "text": "In the last 12 months the database holds 17 funding, M&A or IPO headlines and 1 new brands named for Sweets (mithai) and Indian snacks chains."
   }
  ],
- "facts_hash": "d55945e827c9",
+ "facts_hash": "07e08c713207",
  "id": "mithai",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Confectionery store' reached 128,134 in the last 12 months, representing a +625% increase versus the previous year."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "During this period, Sweets (mithai) and Indian snacks chains performed 653 points better than a typical product while the median product changed -27%."
+   "text": "Research output on Sweets (mithai) and Indian snacks chains changed +250% in the last 3 years vs the 3 before, while readers of the English Wikipedia article 'Confectionery store' reached 128,134 in the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name innovation and new features, brand image, trust and loyalty, advertising and promotion, and health and safety as drivers of buying."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "The database holds 4 research papers on Indian consumers of Sweets (mithai) and Indian snacks chains, with 3 published since 2024."
+   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (3 papers), advertising and promotion (3 papers), taste, smell and sensory appeal (2 papers), and health and safety (2 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sweets (mithai) and Indian snacks chains."
+   "text": "Companies named most often in business headlines in the last 12 months are L Catterton (4), Maybelline New York (3), Atelier Expressions (3), Khoya (3), Temasek (2), and The Flavourverse (1)."
+  },
+  {
+   "facts": [
+    5,
+    15
+   ],
+   "text": "In the last 12 months the database holds 17 funding, M&A or IPO headlines and 1 new brands named for Sweets (mithai) and Indian snacks chains."
   }
  ]
 }

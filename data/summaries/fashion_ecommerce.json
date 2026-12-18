@@ -1,16 +1,16 @@
 {
- "at": "2026-12-11T23:21:17+00:00",
- "dropped": 1,
+ "at": "2026-12-18T12:24:37+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "24 research papers on Indian consumers of Fashion e-commerce are in the database; 21 were published since 2024."
+   "text": "36 research papers on Indian consumers of Fashion e-commerce are in the database; 26 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (8 papers); social media and influencers (8 papers); quality and performance (7 papers); advertising and promotion (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: social media and influencers (10 papers); brand image, trust and loyalty (10 papers); quality and performance (9 papers); advertising and promotion (6 papers)."
   },
   {
    "link": "#players",
@@ -28,7 +28,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fashion e-commerce."
   }
  ],
- "facts_hash": "64a2e1900da1",
+ "facts_hash": "f1a3b7bef505",
  "id": "fashion_ecommerce",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -36,20 +36,25 @@
    "facts": [
     1
    ],
-   "text": "Twenty-four research papers on Indian consumers of Fashion e-commerce are in the database, with 21 published since 2024."
+   "text": "Research on Indian consumers of Fashion e-commerce includes 36 papers in the database, with 26 published since 2024."
   },
   {
    "facts": [
     2
    ],
-   "text": "Research findings name brand image, trust and loyalty (8 papers), social media and influencers (8 papers), quality and performance (7 papers), and advertising and promotion (5 papers) as the most often cited drivers of buying."
+   "text": "The most frequent drivers of buying identified in research are social media and influencers (10 papers), brand image, trust and loyalty (10 papers), quality and performance (9 papers), and advertising and promotion (6 papers)."
   },
   {
    "facts": [
-    3,
+    3
+   ],
+   "text": "Ajio is the only company named most often in business headlines in the last 12 months."
+  },
+  {
+   "facts": [
     5
    ],
-   "text": "Ajio is the company named most often in business headlines in the last 12 months, while the database holds 0 funding, M&A or IPO headlines and 0 new brands for Fashion e-commerce in that same period."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fashion e-commerce."
   }
  ]
 }

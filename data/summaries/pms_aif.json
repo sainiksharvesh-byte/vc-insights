@@ -1,44 +1,129 @@
 {
- "at": "2026-12-05T15:36:00+00:00",
+ "at": "2026-12-18T12:56:27+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Alternative investment funds are in the database; 1 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Alternative investment': 56,531 in the last 12 months, -35% vs the 12 months before; the median product changed -27%, so Alternative investment funds did 8 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "2 research papers on Indian consumers of Alternative investment funds are in the database; 2 were published since 2024."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); perceived risk, privacy and security (1 papers); quality and performance (1 papers); income, age and demographics (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (2 papers); brand image, trust and loyalty (1 papers); quality and performance (1 papers); income, age and demographics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Olyv (3), Areion (3), GARUDA (3), GEMS Education (2), Arihant Capital (2), Alchemy Capital (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Alternative investment funds."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Arihant Capital (Apr 2026), Equitree Capital (Apr 2026), Auraska Ventures (Apr 2026), JM Financial Asset Management (Feb 2026), BetterInvest (Jan 2026), Namdev Finvest (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1kzTmxtM08yOUhDMUQ0ODJSZ0I1M2RHTXN0ZEdRcExMSHRETHl2dzFnZ0RKVEZlVmR0bEdDZXdCUlpLdWFCRklicUUyejNlVmY2ejJCcFBqUGNsX2FVdjM1VUtUMlA1aG9XX0Y4SlJWTXdVTW52ampPZGlpdjVSZVo1dXdJOUJGYmo5XzM0eEZabEhiVWZ4V0dwSWVadl85a2NfaHJlRnJMb2x1WW5CU2UwWnk5TVV2RE9aUGtHNFJrMmpXMEc1Ukx5R0p6cEExR3hxSjMwU08wUFdya3Mza3VVUXRHRXhMbDBn0gHwAUFVX3lxTE5yM2hyMWhYTGRpUmcyd0s5ZUlnSm9vWmZ4QUVQUWxldktjNnNNRzJUTnppOXRnbnNJb1Q0YXlKdEw0NjB1enlkLUZueHBaQTd3QmdhLUkwWEJ4TXpDQ1pRMWNWUEdzRVVoQks2d3dkS0s5RUtWUzhNaDR1WHB0WDRNU1IwZVpJYjBtNGJXT2t0dUZ3b3o1Qjc1ZjdpZE5DTmsyNVhvX1dfWXZrU2tGRjZtWlVSYnREWldHR2NYZ3JuZVEzeDN1aEpFdVEwUDQ3V1p5dXVpWUlwckU4MWVUeERJWU9RbXlMWm5KSU0wQjQxYw?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"Alchemy Capital launches new small and midcap AIF, targets to raise over Rs 2,000 crore\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVVGNXZLM0RYVWRsYXV0Uk5JSXdtVVlLOWdoYXlMRExkWThGOWVXMjZKVlg5ejI1T0tVVlZPSTZsaWt6c2lEdjNoUkpjYXE4TUtaNVJyWXNtSDZ3RC1fUGJUSmR2Zkc0bWVKekJScFptU0IxV24xZzRrRFNMbDdTWHY3eEd2Yjh2?oc=5",
+   "n": 7,
+   "text": "Funding headline, Nov 2026: \"Indian lending app Olyv raises $6m from Nippon India AIF\" (Tech in Asia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmY1Y3FVT2V4TXlhcGlSbmhRZFk2dEgzUHZkaDBYbVJSUDVYRmhfNDAtQmtyemx4RVlxR3BYZ3hPRTlNNFBZMVExSFhTMHNic2otV051S3RLVS1LczFhbDEwMVBFMExYaFhId1VGbGxmeURJQUVGb2xTNGVPckJJc1BoTWFnREpFelFsUlRoN1d0ZFRNS1BaOENnU2pWZHJ5OEJROHgtblpFanhkajBWdWktZUk5MWtXYnZXMGZZblNxVHFWQ3Y2OXBENTBELTZhY010NTU0ZVpGbVk?oc=5",
+   "n": 8,
+   "text": "Funding headline, Nov 2026: \"Olyv Fortifies Series B to ~$30 Million with Additional Investment from Nippon Life India AIF Management Limited\" (CXO Digitalpulse)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcWFseWlGZW5sUEdreV9zWEd5TE1MZEVObElaOE1kV0VkNzVkYmVBRTMxT19tV29Yb0RZb1FRYWxCSERuMDMwT2xhWjhSQ2ZBYzZGUjJ1M285b0xWSjBTZ21iVTN1VzhTTlQ0Y1lPY0ZDRkxnOUxrUUtTb0xUU2h2UjZOOEZwMmhjdWZBVGpNSkJhQ3hQY1E1Ty1FbGxRS2pieGdPVjZNRXdjZTg1NHVvcG85Rl9qWjBDVGhRTWV2RjU0VDR4NHNUT2NteWthZmJOUHhjSGlnaUx0dVRMb0o3SjBYRmHSAeoBQVVfeXFMUFBhMFNBTDc1b0NaNmFNSDBHS0ZsZ0lrT21OQzRxX2NGVzU0eE4zb05SY2VXa2pFdU5wQkZSOF95RTV3QzBBckZINGpTM2QxaWtZTU00amFWR2JNMExqV2k1REd6UlBPWm5pWTdJWEpNV2JhX2NLQkdOcFhyWG1aZVkxZGxLMkllUTNlSHpZek5EY1FsLUFCclEyWUpfTnhRVG45c0o1Qm9Xa0FFdDhjNHJSaXhRQ0pMVGNEak1xalFwVUdfRnM3OXp0dFViNDZLallpR29iRVRpcmYzY3FXbUd1QXdPVW9WN2pB?oc=5",
+   "n": 9,
+   "text": "Funding headline, Nov 2026: \"Olyv raises USD 6 mn from Nippon Life India AIF others Series B funding reaches USD 30 mn\" (The Week)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlB1R0NFel9IaVg3WW10akdfMUtSUVB5VWFTSFl2Qko0Wms3a0pBeFI3OHc0Z0hGTkFaNFFpclRCcTJTUjQzeEU3Z2tNSnF0Wk5sdGpzdXNWWVR4X2VDV2FJODBWbG5vbXdjc25CWjcwMzAzY3pYWTJ1YXAybnBhWThsOHVjZjBmNVhOWXZWU1g0NGVvaTdxVVhYZDNvVy1WUHNrSEp5ZWlIZGV4Qy1lcHpjV3R2eHRhczJWbzV6OFllNlU3aUg1NmVBSjdoS3JWdWfSAdcBQVVfeXFMT0xSS2NiQ3dqajhUWGliTktZMlVQczJsRFN6Y3lDM1RremdHamNSZVllLXJ3U0wzaVdnVXA5TGpMdUVEYW8zQXRfMkN1ME5XQVRWQTlyZmo1bTliMzdIWlp4TVRlcGtVSGVHTk9vc01hY0tzZDUtTGk5c05aaUY5dUdLbV9nMVlLZF9QdDliZXRlMTE4YkFaUFM3VGtqQ2dycVB4RDdMX0h0Nl9jeVFTQzc0aXBpdmpiLXRVS1BTSTBuOGlSQ3lMdFhGWFdiVE9tLTlpTDl3bGM?oc=5",
+   "n": 10,
+   "text": "Funding headline, Aug 2026: \"Areion Group’s maiden GIFT City AIF raises $30 million in first close\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNjgzZnJxMlJpV3BPaXg0MEZ6SkdxYUhveXZGcDBxTmt2T284dURFVTRKRlp3Q3U2TVFLNHU3dHAxSnR1Q1h0djN1dzhWRjB6d29FRlpWTUVIVnNXSVRzNVVqVE5BOWh5VnFPelU3WU15eU9DTDZEMTItVHVibGdOaVQ2RjcwZTNaZ0VCamNlWk9WazQ3TzkycTREUm9KeHBlLU1oN1ZVeUVzX1NRVmxBb1VVQjAySzJvaXVvMWRwd21tUDA0WmdkNndjeU9LNjVmcVdRZ0dESdIB3AFBVV95cUxOZG1TLTY5RXN5dnBrTnRSMW5WaVdKQ0tJUmVxYzlGZkExa1ZiY3NHaFdkY3BHVnpCbmpPNHhZdXlGVU92MGRkMVRiQ0U0cXVlOWRPNUpWcjQyTXhad2pZb25MZjRLOEpsb3laSlRscDNmQ0daQ1JwQjZpUDJpdFJoZU1zbGxJZElPTGlLY2JqeWJiTVluOGFxUURSWnowR3pCdEp4ZUFzdU96cXNIMTNhOU5XX1lHYWtlSVJpdWsyM2xITWJEMERmTHFDaE5WcTg3WnQ1Q0JSbHc0d1lJ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"New Category II AIF launched with ₹1,000-crore target to back 30 startups\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONHIxQUFOempncUR0NVVfaWZHQzNZTEplSzhkZ21nZlREc1NBUUFxZDJnMGt6TjRMUC1lbU00YVBuRnZ2SVpIT01MVHZuRUVYWHZ3TXRkYVlCTEJNMUxfOWVWcWJka1Y2c2xXSHpwSVhPMmU4aHhTM3lFRExoM2dpNHZsb2hGTzBGUkg4UlNiMFVhTG5lVEN0MGRoaDVlTnVOQkJKTkRWeWR5ZUY1SVdRcC11Ui1mOWVnWjEwakx5QTExQUJ4R19OaUE3bktMQllzYzlzaDVNSy1QTkRDdGpwb3c1MDlieHV5ZXhnUnRwWdIB9AFBVV95cUxOQnlYSS16MTV0ODZNX1ZsVGhqTDRQbnkxNGd1VEFFN1h3cl90S1drZ2p5N0pYelV3ZlJqYjF2b2ZzV2FFQTlvZVJ1WlFreXF4Y3VPQUpRUlVUWW5TalZKRFRNa0lGazN0N0dFdVgtWWxLbHZaU3g2THp0dFBUTzNGVC1TcjNPMjZ1TjFyTFhVaTNONDVqZ3o5QTFnRUt5X19aTDExdEFtQlZqeS1hVjd1YTRjbEV2VGN1STV6d2VOSGZhdzNQbzNMTXNTNGRJOHpJSU55cy1ya1RDU2s1Ulp1YVZrUEdWakFJME03cnItV3RZVFJI?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"InvestoXpert, SKI Capital launch Rs 500-crore real estate AIF to fund early-stage projects\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWdvdzhCQV85cVV6YTdFN2tlU0sxVU1lYW15YTMxYzBGVWRlcnNRaDlhNW44OVNFUk9GZFU4ZUVZTXZjUjVqSkk5YUlMVDdBY3ZYQUxTcHdHdmdDcTJJMXNpcUtBbGdaMkI2LVNxaTk4cWtteWU0bnlJc3ZCODR4d0k3eG5jT1dPV25Jd9IBlAFBVV95cUxOLURjZWZWQU1Ga3hhY2V1cXdiTWhGSUV1bGhscG8zS0FNSHZGNWlMb2tDUGJBeWFVMU80aEt3bHFEWGJTbTRYSlRfTTlzZ0ExdU1DNEFpcWdPR3AzZUdLSlFsbVl3c3JBbW9oT2k0M3BTU25XM3l2OGhGaDBXWWlWYmo4eTR3cGtZOWlEM3FSWmNVbXpl?oc=5",
+   "n": 13,
+   "text": "Launch headline, Nov 2026: \"Atom Group plans India AMC operations, eyes maiden AIF launch\" (VCCircle)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjl1U2FVdGhPbTFaTWRTNkhIRVNXVGxzTmxCR3Y0SXlidEtQZ3VVV2JPcWg1XzItRE9RZVJmNW0zdWJDc1hRMUVRSktOb0RsTnAyTW1BaURsOXRIS29OTzNubUtFT2NTZVZtZ2ZsNXRtZ1Btd2E3cktrZVB1eFBjeDRrcUJybEZQVEhacTJqamlzcUV0U3lNQmNtV1pJYlFoWDBsdDFfTk1JeDlQMVQ0UUdZRdIBtwFBVV95cUxOejV6VVlva3dodnVIMHBJY2dweHJoSk9TVnpaYXUtbVR1N1A1cmVyTURXRjQwd2g0by1wZzNlYmROWXZjajRxc1ZIcjBEWFhBdUl3cjRSSmdTNFoyQjFrWndLS0FBZEgwMm9FWklSRmtuZXZQZjRNQzJuaDhkeTUzbHVINlo1aWYyQjBSb0htWVA0OWxNc3Z5cnlOYUdvQnNLQkFPUTRweU05bERxdU5NN0swbnpvNEE?oc=5",
+   "n": 14,
+   "text": "Launch headline, Nov 2026: \"HiLITE Group to Launch Rs. 200 Crore Shariah-Certified Category II AIF\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWFwVnVBcVVQQUgzejVPUnB4cVNpc1BOcTk0RTVWM211RUVXOEJtNFFQajFlemR1T2kxR05hZWdBTXUzQmJFZUVRSlNnMnVWZ0FJRzdYbEx1c0t0RlJZU3dZOVFTZDZYVHdjRDFKNDFFajFyUG5MTWRBZVNTeHVEZ3VRV0NDMWJpczh6ZnlDT0hHR19oSzhVb1NONUVGYVpzVDluN3lZa2VpUnUwYldFOWRiaEZJTVQxT3Y3cg?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"360 ONE WAM AIF Business Transfer: SEBI Approves AAM Move\" (Kalkine India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmswdXdOUEdaMkpINnZ5a0E3b1dnQl9RRGlrWTNLRHR3VUc3TWVLQWlQY2xZZ29EMHZWa3loZERvcHB4WmFoS1A5QXZFbTBvSlRaYjJ6R3RSTFRwRkZ6ZmV2andubkxra2daNm1IRUFvdHNQbnllNFllZzRpMl9JcUZVcFRJQWpRRm0zUlZLdDJOVW1Tc0xfLW90bmNfZEJicFA0aThzTmVvMFJoLW9HTWczcW_SAboBQVVfeXFMUF9VVEVmemwxWldzTF85bXZQTjROU2lhVUFaSmxzdEZ0UzA0YkR6NjdHLUdjSGd1MW56Ukt3STZEX0RTWjFIQWtFTS01dTJjSWVVeGdEWGlta1Y2bmNvNGFYNXFuVW9sRUFNOUdQMnU0bTVCUXJsczM4NUsyM2FtSm1wNmlqMTN2TlhkZWQ0OVExTVFkVTVsLXBwbDdfWFNNZjIybnJ0YjEyU1lpWWtCLTU1Z3BWdE1WZ3pR?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"Sebi weighs shifting AIF oversight from funds to fund managers\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 13 funding, M&A or IPO headlines and 18 new brands named for Alternative investment funds."
   }
  ],
- "facts_hash": "bf52a066ecaf",
+ "facts_hash": "aa2789ebf85a",
  "id": "pms_aif",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
+    17
    ],
-   "text": "Research on Indian consumers of Alternative investment funds shows that brand image, trust and loyalty are primary drivers alongside perceived risk, privacy and security, quality and performance, as well as income, age and demographics."
+   "text": "In the last 12 months the database holds 13 funding, M&A or IPO headlines and 18 new brands named for Alternative investment funds."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "Funding activity includes Alchemy Capital launching a new small and midcap AIF targeting over Rs 2,000 crore in Dec 2026."
+  },
+  {
+   "facts": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "Olyv raised $6m from Nippon India AIF in Nov 2026 and Areion Group's maiden GIFT City AIF raised $30 million in Aug 2026."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands include Arihant Capital (Apr 2026), Equitree Capital (Apr 2026), Auraska Ventures (Apr 2026), JM Financial Asset Management (Feb 2026), BetterInvest (Jan 2026), and Namdev Finvest (Jan 2026)."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months, there have been 0 funding, M&A or IPO headlines and 0 new brands named for Alternative investment funds."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Only 1 research paper on Indian consumers of Alternative investment funds is in the database, with 1 published since 2024."
+   "text": "Research findings name perceived risk, privacy and security most often as drivers of buying across 2 papers."
   }
  ]
 }

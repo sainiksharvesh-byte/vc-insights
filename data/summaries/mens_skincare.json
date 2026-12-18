@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-18T12:53:58+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#players",
+   "n": 1,
+   "text": "Companies named most often in business headlines in the last 12 months: Fixderma (3), H.I.M (1), Macros (1), FOR MEN (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM3hORkdSWXlnUHZ5b0RfcDhTbDN2cUhpWmhOTndZWnE0SGZ6M01IamJOMFU0TWpVbmlrVmZNd3BFczk1SWU4NXhGRTN5NVJKOTFtaUhpRVNqeFhSakJQOFN3Qmp3THFqUkpKRXJtNmtYcVVJMDBqeTRIbXFfd1N1WXZpZDEtXzdzMnU3TW1EQldiN1NrelFoUFNIRlJ1RkQ1VGRfV3BzUVRXeTJjV2RGOUE2bXQ4UE3SAb8BQVVfeXFMT1JIV0ZYNGZOMXBvb29PVjFDbmlsWHpqQXY2M3dkbEZTRVFaTjlnbXAtSHFSSVpLN0tRZkFsQ2JWeVI3dlNSVGxrb3M0Tm5CZnBTZjR6Y1Npc0xZMWE5MkU2cEtDaXExMnY3amlMd3BfOExvb2JRdTBVaVA0U3VSd3RidnN3WWVpaE5wc3RxbkZIZ19DczVTRVJldXB4ZTByQ2ZvcVdENk5SdG1wQmE5SzFjTkhZRVBTcjUxNVpvems?oc=5",
+   "n": 2,
+   "text": "Launch headline, Nov 2026: \"Ranveer Singh Launches Men's Skincare Brand H.I.M: 5 Experts Decode Its Claims\" (NDTV)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Men's skincare."
+  }
+ ],
+ "facts_hash": "d3fdcd0e2704",
+ "id": "mens_skincare",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "In the last 12 months, Fixderma appears most often in business headlines, followed by H.I.M, Macros, and FOR MEN."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "A launch headline from November 2026 reports that Ranveer Singh launched men's skincare brand H.I.M."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for men's skincare in the last 12 months."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:50:04+00:00",
+ "at": "2026-12-18T12:23:22+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,51 +10,83 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Exotic and imported fruits are in the database; 1 were published since 2024."
+   "text": "9 research papers on Indian consumers of Exotic and imported fruits are in the database; 5 were published since 2024. Research output on the topic changed +148% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); health and safety (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (6 papers); price and affordability (4 papers); taste, smell and sensory appeal (3 papers); income, age and demographics (2 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Prosus (1), Oolka (1), Westfalia Fruit (1), Yes Bank (1), Deep Dive (1), Westbridge (1)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONk9JU1hPYlZ4TmhNLWFSelE3aV9idndEOEFQNFpJZ2Y2YzhQLU1PQTU4NFdHdWtxbFdwcW9mb0NFcTl4aVdFVFJfcy1nVU1zbFQ5QTdqSFFYMWZTUTZLWW1OTS1sRnRETTlYT3JfNldsLXBBY3lSVktWdm5SVGRYd0xfMk12SjdNTVJueDdDaUt3XzViQ2t6UTJFbUZyREw5dUtWWDRjeDhFbUZ1ZUxZMDVRYTMtWGZvdW45YU5KeTdCX19yM0xOcEF4aDDSAdIBQVVfeXFMUFpTUFBQVHdoMUwwMC1SMGk5dG9naGVHUG9xSnB2WkJTQXdLV0VLSWtjVUl0RVFHUl9Bc1BZTXZHTzc5SXV0NHNMeld0azFFem5NTUpCZ0NSUXB2RFpndmlXZmtHRUxuZXJMaEdkcE9QS0FTVHFOYjFQTl9ZVjM1Vmt0ZElSX0RsVVlWZExfN1UwNzRmWmdTRWhUeTNOSGRhMUVYOUtOdFhRRjNMZ1pHa3Z6RE9ncHZYeC1GM1FqeVZTOUdsaXVmWm5kcEpvZEpFLUF3?oc=5",
-   "n": 5,
-   "text": "Funding headline, Oct 2026: \"Prosus steps up India fintech bets with Kiwi, Oolka funding talks\" (The Economic Times)."
+   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (2), Deep Dive (1), Prosus (1), Oolka (1), Westfalia Fruit (1), Yes Bank (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HM0lZSG9CWUZrUzVTRGppRGE1YWl4V0N5SzE3WV92ak9MRmZKRmxOa0VfR3VJY0FDNUF3VkF1dFR5LU9HYjVaemtuZHRTbEx1LXdDWkU0Z1puRElOQWw2RDhRRTJ4aUNFUmNPbU5hQ1ItZUJrNi1B?oc=5",
-   "n": 6,
-   "text": "Funding headline, Jul 2026: \"Kiwi Startup Deep Dive: Business Model, Funding, Risks\" (Indian Startup Times)."
+   "n": 5,
+   "text": "Funding headline, Nov 2026: \"Kiwi Startup Deep Dive: Business Model, Funding, Risks\" (Indian Startup Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV25aVC1CbjFBOW5sTC1CNy1jMmFESElYdEdJOWs0X3V4c1Q1ZFg5bnNRSk5mYmljdWxtOEszMUFnbUhtdWhQSHBucURHV3RYXzJOeDN5NmJWZWdhSWNqZlpmQm5Wa19YYzVSU0xiOV9kRmk0al8xMllNb1I0R1pMQmpDa1lFQlNvXzVHWWtUZnZ5cGRDQ1hyNlhhNVRVSmxUbTJPQTRyZlBZTlJoRHlpMk5Cdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONk9JU1hPYlZ4TmhNLWFSelE3aV9idndEOEFQNFpJZ2Y2YzhQLU1PQTU4NFdHdWtxbFdwcW9mb0NFcTl4aVdFVFJfcy1nVU1zbFQ5QTdqSFFYMWZTUTZLWW1OTS1sRnRETTlYT3JfNldsLXBBY3lSVktWdm5SVGRYd0xfMk12SjdNTVJueDdDaUt3XzViQ2t6UTJFbUZyREw5dUtWWDRjeDhFbUZ1ZUxZMDVRYTMtWGZvdW45YU5KeTdCX19yM0xOcEF4aDDSAdIBQVVfeXFMUFpTUFBQVHdoMUwwMC1SMGk5dG9naGVHUG9xSnB2WkJTQXdLV0VLSWtjVUl0RVFHUl9Bc1BZTXZHTzc5SXV0NHNMeld0azFFem5NTUpCZ0NSUXB2RFpndmlXZmtHRUxuZXJMaEdkcE9QS0FTVHFOYjFQTl9ZVjM1Vmt0ZElSX0RsVVlWZExfN1UwNzRmWmdTRWhUeTNOSGRhMUVYOUtOdFhRRjNMZ1pHa3Z6RE9ncHZYeC1GM1FqeVZTOUdsaXVmWm5kcEpvZEpFLUF3?oc=5",
+   "n": 6,
+   "text": "Funding headline, Oct 2026: \"Prosus steps up India fintech bets with Kiwi, Oolka funding talks\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPYXdhZmlPVEtrNnotY3VtdFJuNDU1WkgzSXpCdUQ1R2ppbUdMOWljUk56aVpKeTJoZEEzdjhDbVJ5aFNnNVJYUFNudVd6cHJoamExLWFfUW9FQk1ZQmxiYWMtZFpLbUhhbW9LRkRUMmczelAtcnlIbzNYTEdaWUJzQmRvLVJFQzQwV0YtUlctWkNWOVppUFA3MDVYdUtjTEJpNWtSM0xGYVdIcjVaREZZRndSOHZiOGNXdFhMNTZrUDh1UlZwTnZmU3NJcDBqV1U2WDdHZWxoaGE2c3lEUzljRDVjaXRIa1lKNXZzNWRwR0xvUE9VbE9uSUxGYzF6Q0pGNnh3NllaRXY1WXZNdFVWbHkybGJCZGhXZDRLYUJwaDdZWkFz0gGkAkFVX3lxTE9hd2FmaU9US2s2ei1jdW10Um40NTVaSDNJekJ1RDVHamltR0w5aWNSTnppWkp5MmhkQTN2OENtUnloU2c1UlhQU251V3pwcmhqYTEtYV9Rb0VCTVlCbGJhYy1kWkttSGFtb0tGRFQyZzN6UC1yeUhvM1hMR1pZQnNCZG8tUkVDNDBXRi1SVy1aQ1Y5WmlQUDcwNVh1S2NMQmk1a1IzTEZhV0hyNVpERllGd1I4dmI4Y1d0WEw1NmtQOHVSVnBOdmZTc0lwMGpXVTZYN0dlbGhoYTZzeURTOWNENWNpdEhrWUo1dnM1ZHBHTG9QT1VsT25JTEZjMXpDSkY2eHc2WVpFdjVZdk10VVZseTJsYkJkaFdkNEthQnBoN1laQXM?oc=5",
    "n": 7,
-   "text": "Launch headline, Sep 2026: \"Avocado ripeness indicators introduced across five Indian cities\" (FreshPlaza)."
+   "text": "Launch headline, Dec 2026: \"From Licence to Complex Commercial Risk in its First Year: Kiwi General Insurance Launches Nine Products Across Four Business Lines\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjRSMXNvdWEwUVpRbG1mUTRwNE00X1RmM1BmZmhMTjhUaXhuM2dHbVROVUtfN1A0SlYxd2JPT2h5eFNSNWJmNmFRM25wV0FKUm1zMGZUb2hkenpyNDZ0aFlJdHN5am5aaHMzTUh2Q2IzZDRQQTRPNmFaR0tENW5yT0dleUxlZw?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"World Avocado Organisation partners with Sanjeev Kapoor to launch recipe book for Indian kitchens\" (MediaBrief)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR3ozQS1MYlZiU0NjWmVQeFRKMEdZcFNOUTV6dnBNY2dFWVJLVTBlRkZpM0ZRZUt4N2d3bGlMTVYwQUh4eDZWdmswZGFoRS04NnBoZnc5eUlxOHpYSWZFa2szV3U5eHh0QlJ5alN3VVI4QVE1TmhkMWZSS09iNGFIZjJWdVJaSjBWM25aR0pJYWdOWHd4WnVHU1lmVWpIOFdpNjBDWmhLVUdRLVJsMU1uZ1BUc3V1em9pYWVSUjNGMVZ3a3dmNHVkQ3RzSXJTbnB1UG1qY2tZeHZUWkF4SjlaZDdpdDVFWXM?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"World Avocado Organisation Unveils a Special Collection of Indian Recipes by Celebrity Chef Sanjeev Kapoor\" (Big News Network.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeEl5b09zeTNRVTNiWDZ1ZFJybWNoSURwd24tSnlqeEdzQ0VpcjJqU05ad25ObHBiMF84d1FQYlZOOFEycmNBSHRlRnl2M0tVMnkzeXlqVEpjVlgtenRfZTA4Qm1ZcjBiWkNzY1NLTGQ5Z0szUmJldXcwZW5saFFBc0R3a01uOXJDc0dCcE4ta3VyYzNjQjFOVU5oWTAyLVRmdE83X3B6N3RuWVFvWmxTMDdpTWJQbU9lYzNWU2o4S3FqSVhYQjRMbEtUd2JLMWVDVFhSX0JYdWdtTnF1UFRmaWlnUlh2cm83OWfSAe8BQVVfeXFMTVR2Y3ZSTUtGeFp5RWFVaHlHTHlTYU5wRjRSNUhFUmVBS1ZuTXctYjBEczlEWTQzUFh2X05GSGJOaEtYbnp2cEUxU2h2S2VpYk1PcDNadmVWaXFKSHhrU0JaS19TWHJVMUQxaEN4YTNDbDhzUFlQZHBrd1FrczFDd2phWnRLOG1HSUtjbEpWN2VYZkFBdDRDc1FEZERRSDM5Yy13QWRxdC1xcUlIS2wxNmNBUVM3UWlPZFUwLUFKaWlLbzlDTWM5VVFYU0d2a1R5a1RCbS1YelY1OFBoSXN3dG1wREhMNm9NOVVLMGNHREU?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"Arunachal Pradesh kiwi enters Dubai market, opening export opportunities for growers\" (ET Government)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1RCQ1FpUWRjMTVxNWJMcmxHVUw3SGZCZWoxLWJFTkNZSE1TNTBWVmdMbmoyT093RUtmS2xHSGw3M0Yzd3Y4cDNXckZmcG9CWXgyME43OXFmUVU0am1DV3dqOHJOLV9hOFdmQnlWTno3X29VeFVEMkdJQzNmUEE5T1BTeTFXUHVnUUtTc01nbC0xZw?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Mar 2026: \"IRDAI approves Allianz Jio Reinsurance and Kiwi General Insurance\" (Life Insurance International)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPekIzOU1yRVFLaFVkUFVyTjZ6RGNWdXhiREgwSjZ4dFUxcUI0VFRpbXhIQmlVQm9sTzFlZ21RME41MERiVWNyUVNRTEZTdHQxdVpkbmFGSTM0V25BM1BGVTQ4NkRlaU52QS1MOVV6Zk9NSzBTX21JQU8xLWZvU1NKVkdiU3gzQU1FWnNsTmdVNVJjM0lRN2RuYlZZOGlpT1F3Z0lEckhPQW5xdjItaUxoMDg2RjQzSWlXTnhTeGlQS3hoZzZmNGxsZ0lJVHFKLThwQUQ5QWU4Y3ROQzTSAeABQVVfeXFMT013MGM0dkt3d3ZBS1FZR2ZVTm1SOVhhVUFrRVF1aTMycUs1WTRQLWlNajB1QWdsRTgyLXlHSUZvbVNwNjhSc081WU9uRk1ScnFxSlZsTGZ5YWtmVWZwQUNHNmJRVnhidWNpVV96bGtXNmk4eEVxRF91akgxd0lmVnJIVXZlWHk0VUpUYUVIc250cWNSckp6VVdyUmlVR0tQS0FQc2tJV1hPa2hiRTRpNEtzc3RoRXpocXNrdDZ2VWhUbWdEcUc4QXFOeWtFSks1OU1YQXFjckRGb2dxemZvb1Y?oc=5",
-   "n": 8,
+   "n": 12,
    "text": "Regulation headline, Jul 2025: \"Irdai may curb Kiwi Insurance's retail health plans over promoter links\" (Business Standard)."
   },
   {
    "link": "#entrants",
-   "n": 9,
+   "n": 13,
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Exotic and imported fruits."
   }
  ],
- "facts_hash": "3c3f5a5aed6c",
+ "facts_hash": "e6611c2ff4d6",
  "id": "exotic_fruits",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    9
+    2
+   ],
+   "text": "Research output on Exotic and imported fruits changed +148% in the last 3 years vs the 3 before."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying are health and safety (6 papers), price and affordability (4 papers), taste, smell and sensory appeal (3 papers), income, age and demographics (2 papers)."
+  },
+  {
+   "facts": [
+    13
    ],
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Exotic and imported fruits."
   },
@@ -62,20 +94,7 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Prosus, Oolka, Westfalia Fruit, Yes Bank, Deep Dive, and Westbridge."
-  },
-  {
-   "facts": [
-    5,
-    6
-   ],
-   "text": "A funding headline from Oct 2026 mentions 'Prosus steps up India fintech bets with Kiwi, Oolka funding talks' while another from Jul 2026 covers 'Kiwi Startup Deep Dive: Business Model, Funding, Risks'."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability and health and safety."
+   "text": "Companies named most often in business headlines in the last 12 months are Dot & Key (2), Deep Dive (1), Prosus (1), Oolka (1), Westfalia Fruit (1), Yes Bank (1)."
   }
  ]
 }

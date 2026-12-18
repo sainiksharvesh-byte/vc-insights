@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:34:31+00:00",
+ "at": "2026-12-18T12:45:12+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,48 +8,71 @@
    "text": "Readers of the English Wikipedia article 'Menopause': 176,145 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Menopause care did 10 points worse than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "2 research papers on Indian consumers of Menopause care are in the database; 1 were published since 2024. Research output on the topic changed +66% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); appearance, self-image and status (1 papers); health and safety (1 papers); family, friends and social influence (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
    "text": "Companies named most often in business headlines in the last 12 months: Sirona (1), Ruthu Thare (1), Justhuman (1), Riitara Wellness (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 5,
    "text": "Brands the news calls new in the last 12 months: Ruthu Thare (Aug 2026), Riitara Wellness (Apr 2026)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaUJDaWVub2tOV3VCVkJLQUE0S0tiaUZRME9WejNIaUlJNVBaU01NamtTNm5aNGtfSDI3MHR0QUdLVk5RZTl4aDBLQUs1Y0RWamU4UmxGdzd5WjJTZjh0VlhzdWpKWTJkZFpxQm9fYkxDZVNhektmamxuWHVOSVJTaWRhUExVZTlsVXFwNWs1QkhRUWk3SElDcTRsWWE4cnlienV0Z0pTaXZ5blR4dDJpeEdiY3pxMldXdUt3R3lhRUlQUXhUVjNMMGI1QnhmUHdvY1VIbXNJYkU5THo4VEMwYzBvVFFRZWRHNDNuUnRyUWQ5czdCZEHSAfsBQVVfeXFMTVFmbTR5aVctSzNhdXlpVktqdFhjSUJaTC1CTHhxWjZDcEdaSDB3QkpNVl9LWkdEWDlSVFhmaUFuTEdOdzcyT0gyRHcwX29CZDlpcXR3V3FYTFRBUmlQMkNnR3ZpZnR3dndYXzRXNElEYVBFWENxb2E2WER3TXQ0RF9TLUVaYTBkY3pKX19JeWJvT3F0Z0ZFcHVna0d6ZndCLXE3b3o3b05YN29CM25NQV80R19seUxhdDVib2d1eEkzZTA1a0V3dUJNTkxiN01wRTFWN0FOWXlFMzlNTzN0SVAxanAtY0xaR0Jtbl9sX2ZoVXlVdDh2amprTzA?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Karnataka launches three-month pilot of menopause health programme in Dakshina Kannada\" (The Times of India)."
+  },
+  {
    "link": "#entrants",
-   "n": 4,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Menopause care."
   }
  ],
- "facts_hash": "3701e01f1c1a",
+ "facts_hash": "97ba4bd924a3",
  "id": "menopause",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1,
     2
    ],
-   "text": "In the last 12 months, companies named most often in business headlines include Sirona, Ruthu Thare, Justhuman, and Riitara Wellness."
+   "text": "Research output on Indian consumers of Menopause care changed +66% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Menopause' was 176,145 in the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "The news calls Ruthu Thare new in Aug 2026 and Riitara Wellness new in Apr 2026."
+   "text": "Drivers of buying named most often by research findings are income, age and demographics (2 papers), appearance, self-image and status (1 papers), health and safety (1 papers), and family, friends and social influence (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Menopause care."
+   "text": "Companies named most often in business headlines in the last 12 months are Sirona (1), Ruthu Thare (1), Justhuman (1), and Riitara Wellness (1)."
   },
   {
    "facts": [
-    1
+    5,
+    6
    ],
-   "text": "Readers of the English Wikipedia article 'Menopause' numbered 176,145 in the last 12 months, which is -37% vs the 12 months before."
+   "text": "Brands the news calls new in the last 12 months are Ruthu Thare (Aug 2026) and Riitara Wellness (Apr 2026), with a launch headline in Nov 2026 stating 'Karnataka launches three-month pilot of menopause health programme in Dakshina Kannada'."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Menopause care."
   }
  ]
 }

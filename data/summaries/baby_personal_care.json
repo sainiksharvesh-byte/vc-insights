@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:14:04+00:00",
+ "at": "2026-12-18T12:07:03+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,22 +8,37 @@
    "text": "Readers of the English Wikipedia article 'Baby oil': 51,141 in the last 12 months, -38% vs the 12 months before; the median product changed -27%, so Baby skin and hair care did 11 points worse than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Aveeno Baby (1)."
+   "text": "2 research papers on Indian consumers of Baby skin and hair care are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Aveeno Baby (1), Himalaya BabyCare (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjMxeW9ESXhXZlk4UEZJUGJzU185M3AwUWRfMFJQQWlNYUpwS0FFcXF4RDgtQV9vOFBDeTMtaFF6NTBOeW1FOFU4X3JLRGhrX3BnM3ZxWnZPN0FqbXlfc3NMWlVfMmJZV2pXckFZSmlTLW5GbEtqMVBxQUx3RnlqUVRuZU1jd2JQUzhFdTdIY0V3WlhpUjZZSWRQaGEyRVN0T0pPTjNwdENQYVZZSEM2WUJZOA?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Jun 2019: \"India’s child protection agency orders Johnson & Johnson to recall baby shampoo\" (Global Cosmetics News)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnc4RTFIbzVmazQ0ekFwV3VlN0FHdTU0b1NkVUN1LWNPVURyWGVSaGRaY0JYQ0E5aFB6Q2c1WnBfXzNKREFXanBuR01XNTJUR1J3Znk1VmwzLXZNNHVQZ2VWcE55UXRieWxaOGR2ajd3T20xN004YTdsUFhsTHZzRi1Lc3RpcV8ydm1ZSjAyVkxPcXN6eXRucGpzUWJaRnl0V3huaC1UVWtkYUQ3LWxJNDFqaFRQUWxlSVBsVmd30gHDAUFVX3lxTE1xMGVZQzRod0V3SlRGcU1weFFHZjBXajY1cFV2djBOLTFnMkMwck9JOTZQQ0h1NzdSc09jNUIzeWh1T2l5MDRZSWJOUkpTbGp1NGNtdkR4d3MycGVGSm9KT0hOZHJnaXltUGFJR2lPN1RhSUxSSTNnQ0I5bXZsbEFkTDZvYndCMVNhU2VUZDlaT2RoblV2YVZnakN5TDBQcnpxalJNaWtWcEhLOS1jR0pvcGs1M2huWFdTUnFjVVlQWTJEMA?oc=5",
-   "n": 3,
+   "n": 6,
    "text": "Regulation headline, Feb 2013: \"J&J in talks with FDA over baby oil label changes\" (Business Standard)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Baby skin and hair care."
   }
  ],
- "facts_hash": "6f80da782861",
+ "facts_hash": "8b9648a11ca7",
  "id": "baby_personal_care",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,7 +46,7 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Baby oil' was 51,141 in the last 12 months, representing a -38% decline versus the previous 12 months."
+   "text": "Readership of the English Wikipedia article 'Baby oil' dropped to 51,141 in the last 12 months, which is -38% vs the 12 months before."
   },
   {
    "facts": [
@@ -41,13 +56,19 @@
   },
   {
    "facts": [
-    2
+    3
    ],
-   "text": "Aveeno Baby was the company named most often in business headlines in the last 12 months."
+   "text": "Factors research findings name most often as drivers of buying are ingredients, natural and chemical-free (1 papers)."
   },
   {
    "facts": [
     4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Aveeno Baby (1) and Himalaya BabyCare (1)."
+  },
+  {
+   "facts": [
+    7
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Baby skin and hair care."
   }

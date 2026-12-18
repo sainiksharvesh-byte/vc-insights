@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:27:38+00:00",
+ "at": "2026-12-18T12:36:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,121 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "61 research papers on Indian consumers of Hospitals are in the database; 20 were published since 2024."
+   "text": "815 research papers on Indian consumers of Hospitals are in the database; 229 were published since 2024. Research output on the topic changed +16% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (24 papers); health and safety (17 papers); brand image, trust and loyalty (12 papers); income, age and demographics (7 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (216 papers); health and safety (213 papers); quality and performance (145 papers); convenience and availability (64 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: KKR (5), Apollo (4), Manipal (4), Max (3), Medicover (3), Blackstone (2)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hospitals."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Mulk Technology (Oct 2026), Prodoc AI (Oct 2026), Always Open, Always Here (Sep 2026), smart ambulances (Sep 2026), Manipal Health (Aug 2026), PB Health (Jul 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY2tyb2VfMVpsemlOa29lcDVnVXFyb0tRVVBFbVl2TDRBUFRZdlFVeEgxQUtCNm9HRmNfWG9Gbmp2SGRlS3VsM3FnQkVFWTE1ekc1UFVJRDVncnQ3VWE4a0xRcEJ4RmpyRnI2RGtzNGxDdEtyWVE1cDB5TVdxWFJvOGVhNHkwTzRud3VZWDhxcVRCNTBPdldXVVIxYkMwMmdVZkY4RFo1VHJ3RmlwN01fY2RRR0g0ZHRxT19vclBRTGhyVkJkWmFac0hYQ0x3VEY4YlJVNlNvdErSAd4BQVVfeXFMT1E0cUVwbXJkdlo1Z1Z0T2p5RkQtT1Z2RXpGSUJCd3hVU01kanVmZEZ6aVItNDVzMXBCbTRJSjBVVUo0VzJfZ1pHQk5wRWtuT3NGNWtkb1IxZ0pmMl9vY2FUaEd1N0gwSmhzVEdKSmdnanVPdFBMVE9EMkNLbUJGQzVMQ1YxX0JnYjRheU91aUhZVEpwLXpZTUtEXzZqRFdQRnA5MlZSaTNRdEkxb1dIN0JUTlVSaVlCeGVSYkRZcU4xVF9ucHZMQjdRZEs1blcxekNRM3FuZl8xaFdoQ2F3?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Kauvery Hospitals engages bankers for $200 million IPO\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmdhSVVDdFE4ZnJtcndsSVBFSXJudE1fYVVzZ3QtanhyOXFNVWlVYVY0U3Q4N3I0cHA0T3ZscUhrT1o4dVpDZ1dDaTJ1endxR0E1Q2R1LXhxZnNtb2ZQbUp6OHNNdG5GYll3c0UybkNZVzRhclFfTW8telNJNDlNa1NKemxCelZWRnpPSTFwcTZlUXF4ZUhXM3ROYms5Q0NVdG5IbkJEV1U4VVNNcm1qcGdJVG5ZRlEySnhBVHZMd2k?oc=5",
+   "n": 7,
+   "text": "M&A headline, Dec 2026: \"Apollo Hospitals Acquires Coimbatore Land for Proposed 500-Bed Hospital\" (TipRanks)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVGhRRkVrNzBZOUJvMnVSTXNnelBKRDAyUDN6eWJ5Z0tqOHV2ZVpaZ1lMdDljamVGQUZpYTV6Y2N2bm5Rb1lpekF2SXI2X2hsNnVaNDJWcUZNUlVtYjh1VzlXQ3p5dTFFTmlpcU1ac1k3bk5nSnNkQ0Q3R21jb1JKUFd3TTFsdWxtNS1YUS1iMVpnOENGUmkwc2p1ZlZmeFRkN2xqd1pLM1p4U1BZZG01U3J4TjJLckRCZVd1N2ZPamtTZ2M1UDZEMnhnWnNGNHM?oc=5",
+   "n": 8,
+   "text": "M&A headline, Dec 2026: \"Apollo Hospitals Coimbatore Land Acquisition Rs 72.25 Crore\" (Kalkine India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd2hjbFpVSXREV09VTEJIeXNQd1N2aDdYTmlYWUxOWTI4cExMbkpyZ1R3TFBJcHBJT0pGSzcyQUNacU5pekV0Tnp3ZUxVMFA2TVJsMVZMbDh2a2Ryc1MycjhUMFF1RDVsZjNXVWxPdWhVXzllZjZzaHA1cG41eFNBb18xSmpvSzRpNHoyMmlnQlN1TzZfOVZTel9RX1AtRE1WYk5DTTFHVmtKZnVFaG5keHRGU2VXUmtKSklyRTByWC0xTGRrRTFqT3lDNXljNXZQdFRZQ0tR0gHbAUFVX3lxTE9PMkwtNVdJa2Fud2JEZnVjRnNwZFRpZXJCa0hSc3VycDFHLVRWMDJmbm1fcUR2bkllcmxxcGVEZ3BoZjRGLTdzNlA1aWNiN1hzYUdleTBXbDJ0bUI3WkJudkxOTHBsM3o4RFJqeUNoUTBJMzhKOFpTaGtZRUZ6T2I0TmdmNXI4M3ZRNkRCWWJNNHo1ZHhIYjVWbHJudkJjczN0bkpfaG9EbnZQUlF4V1otS0xxbV9wcjdKUkNhTFNnNEJ6QjNGSkRuNXRvQzlJQmJtT2FHX1piU0RPSQ?oc=5",
+   "n": 9,
+   "text": "M&A headline, Dec 2026: \"India's largest hospital chain Manipal eyes fresh acquisitions, 2,600-bed expansion\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ0FEVTZaM0Q2cmxfQWNZTmNTdVRpV2tQUTNnTkp4VG5tampLNGxkeXJQQUFweUxBRVhzS1BEUHFhU1hrdU4wVWdvdE5NZzFnT0hPTzV0QzRycHpDUDZ3YjgxbWl1dlpMMzRucEM4SlA2bzl3VHNiY194VE9BcTVVMkFuZVJTcUVJaFhpdmF3bjVWZU1jTndBLWUzck1JX1lrX3VkUmRxTUZ1dkk0TWxkd2xvQm5xVDZVMXplWGtfNzN6UQ?oc=5",
+   "n": 10,
+   "text": "M&A headline, Dec 2026: \"KIMS (NSE:KIMS): Why Is Its Subsidiary Acquiring a 30% Stake in Aurevia Hospitals?\" (Kalkine India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXpSVU42Sk55R1ZNVC1VVzdnNGN6cGJ5ekpPUUhMYTBPSTBiTlZJOUNsbmpvR3N0VU9KaHF0d3oxTmlQdkVDUk5felZha0szeEFvZm5lOWZIRGpXZzRuOHY2TkZJaVBuZmlGZlVSei1VUDFHajZMblptU1REWmcyakRoY3RNZV9kakFCemVITzgwV2dLTS12RHBZSzlJVkZPaHZneWZXTE_SAawBQVVfeXFMTXFpOHFzZW5zWDR4TXFFUHBCZjFIb2tzRENvbUpodkMxUGhZZDBlUnJVbE9QMVlyV2lZQlA4elZVOExIRDZFanBINmJoemhtdlVNdHcwQXNQakVIVTBnTlMxOGNhYTNrYTh2Ykw0ejYxRWlTUjUxazdpb3B1Z3FhRjRZQ2FkT245bmFTODNlVV9QaUgzT2hkQU1yWW92dzhHdGJXaWo3TUQwLUw2ZQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Sanjivani Hospital Launches Advanced Surgical Centre in Aundh\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeGNDMlJ4OWk5am45WV9qSXIwX0dmaktMSm9ZaEM3T2ZOeGdDNElUY28zeE9fdHhtVTZfRkNvMU51QVRVdDhhd0FfTE45M0FlVUxtVy1ldnh1Z0FZby1Ic05PUkQzMmdZMlJTSTNxSEp6VXFKWGVWUmRqT0JramdWZXcwRkJMYktNRV9tQmg5OGszNkZyQnJJY3BnY0hPZ1lYOXFXdjRJblAzZVJZNDhTanNzODZaeDlPN0tkcU9pdmVRM3Nfa2Y4NDJFMFdVNFZ2cDFRc0Zsek94MDNETGcwakNLdG5yUTZjcVpVaURBcw?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Apollo Hospitals and JointGlow Launch RADIANT, Bringing Low-Dose Radiotherapy for Arthritis to India\" (PR Newswire)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzAwYkZpclZNN0hXX2ZRcTgwSjQ0YmlMMGZ6WjJOaURpSG05bUkyQ09RTnhuTjhUVjIzV1IzSWk5OWhDNFNfUWZTRVJPLURmQ1ByRUxJNHE4UFgtNWdKMXRxNjFvcGtEaUo1QnhQelhjTUM1MmMxRDA4QTI4dWJoTngxR3U0NVAycEQ5bTAyUV9kS0RFbGxCZnR4eW9CZmc?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Apollo Hospitals and Joint Glow launch Radiation Oncologists meet\" (https://www.metroindia.net/)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZnVxUDMxMm1oOElnbXNNZkxBTmZoRXZzbVRwdXprUXBpd1JTNUZGQTRQTmdIRVc4anZGRzBybklielhkaHJBWVFhY1hWNGFJVXoxZVFpX1YzanhpalJlSk1fNU1sTjFQOFBxcWZFYUlsMDl5RDZGSGV0T1dSM0lOTVV2QjZ5OGwxZGhpeVRXWkMxVUhOSGl2ZG9DT2xTc3N6MXdvQVBOcG9JYzhBTWpzSkJRQTljYWV4Sk0zVG1B?oc=5",
+   "n": 14,
+   "text": "Launch headline, Nov 2026: \"SPARSH Hospital on Sarjapur Road Launches Specialized Epilepsy Clinic to Advance Seizure Care\" (This Week India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbWg2Vi1jRkRDOXVFUkNocEwzYWM1aUk5TWtKaHl4SThIU1dDZFdoLUFIZTBCN3RDNVBsWDFpYWlSdkRBRGp2ekcxejNfX0N6Z0dQN3MxeUNjbUNDZW16eU1rdzIzUFBlT0l1Wm8tN3R0OTBvdUUyR3VrWFQxbTZfTldyS25tM210UjhCYUJsVkZ3Zk8yLXMwRjVtSnNXa2Zza0R3S3puWHFFLVRqZ0s0TWFTTENId9IBvgFBVV95cUxORFFLekthTGFWeXJBemVtN1JHcU9SS2NlSGFiQWxraGIwUnU4TVdJa1hCek8zSTlyMUZTalVRdHhWaWJlYWJsbURBRzZWX3VGNnpnaGk1RDJGNlFIa1pYYTNuWi1LTnJ0U2J2eU9vQ0JxMHVtSWg1WmFyN3pzT3hGdWJJMzVqNFpUUHprQms1ckVIYlJtXzMxOEpnZVE4bUYwakwzSnBSNVNlcDQ0eEJoOGppTDRia1hwQzk2RHh3?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"In RG Kar Case, High Court Seeks Records, Meeting Minutes On Hospital Repair\" (NDTV)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWUFrTWZKTkNBUno0a05EbTRnZnVtTGU0aFo5M0RnUHg1Y1Nwb1RyVThnR0hBQTl1SUhESm92MlpRbnNpeDZJejlKMENfX2gtX2d3QnZvMkIxZHFrQ19xQ2taRkgwdTU5eHdQdXRkb1lZRzZxbkc0U3lyX09iazd1bXB0SjVtNFVFd203ck5WUnlPa2JVT3lXeVJ2ejlydWgwWUtCSXk4SlhOcnpSekF4WlFfYUFJVkFQaGhFYXdyMlpIekJhQUdWUFlOSXkyTFZ6X2pOX3djMXo4WW93RDFtQ1RVTE5qVkxmNVo2NG03WGxDa1B0TkZGNkJR0gH_AUFVX3lxTE10Nk9Fa1F5ckZsNndVZUdxX2NScnR2amxrdkd6cUo5QzZkVkN0TTVHOG1zTlM5UTc5ZjVKWnItUzNpdkFtSDIyLU1xRmlneERxcWw2Tl9VTTJWOEs4aWZSaGdjQlJEZ2wwQ1A2anpjUF9yajVrZUh5WFN5MEpuMXoxYVBjaWZRcFFYU2xVOUdfckt0OFpzRU1RRTNLMDRGQnRqQ0VGZUQ3SG40U0FXY1hKWDRyeFZ0OTNXNTJYXzdoNHdNMndYckNtdUhQaFk5UmNIRjk4emJJWE53bTJnUHoyVXRPSDlUWUtVZXF6c0lKQ3lWWFpCTlpsVzhsRGtJYw?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Oct 2026: \"I-T surveys Omega Hospitals premises in 2 Telugu states over suspected tax irregularities\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 34 funding, M&A or IPO headlines and 8 new brands named for Hospitals."
   }
  ],
- "facts_hash": "a2cc43c652f9",
+ "facts_hash": "98e242d966cb",
  "id": "hospitals",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Hospital' was 167,156 in the last 12 months, which is -21% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Hospitals did 6 points better than a typical product."
+   "text": "Research output on Indian consumers of Hospitals increased +16% in the last 3 years vs the 3 before, while Wikipedia readership declined -21%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are quality and performance (24 papers), health and safety (17 papers), brand image, trust and loyalty (12 papers), and income, age and demographics (7 papers)."
+   "text": "Drivers of buying identified in research are income, age and demographics (216 papers), health and safety (213 papers), quality and performance (145 papers), and convenience and availability (64 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hospitals."
+   "text": "Companies named most often in business headlines are KKR (5), Apollo (4), Manipal (4), Max (3), Medicover (3), and Blackstone (2)."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8,
+    11
+   ],
+   "text": "Recent activity includes IPO headlines like Kauvery Hospitals engaging bankers for $200 million, M&A such as Apollo Hospitals acquiring Coimbatore Land for a 500-Bed Hospital, and launches including Sanjivani Hospital launching an Advanced Surgical Centre in Aundh."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 34 funding, M&A or IPO headlines and 8 new brands named for Hospitals."
   }
  ]
 }

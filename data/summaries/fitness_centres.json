@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:28:18+00:00",
+ "at": "2026-12-18T12:26:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,52 +10,84 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Gyms and fitness centres are in the database; 3 were published since 2024."
+   "text": "18 research papers on Indian consumers of Gyms and fitness centres are in the database; 13 were published since 2024. Research output on the topic changed -3% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); price and affordability (1 papers); health and safety (1 papers); family, friends and social influence (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (11 papers); quality and performance (10 papers); convenience and availability (4 papers); brand image, trust and loyalty (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: AS-IT-IS Nutrition (1), Cult Neo (1), Kapiva (1), Sony MAX (1), Myntra (1), Flipkart (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNellIZ1ZTd3lPSW52OUozWU13NDRzTDNhd1cxNHNuZmpvdGtkTUhEeWVDYk1ZTVd2OFhMN01mSC01WHhBSHF5RXlQcmtobjM3cXQ2aXZZRzlBMDVWTVFjLXJvRE1fQnFIRmZuWlRyWlFKTVhOV1BVZXdOcXF0QnZ3VWxzcGlFN1dqX2ZmanEyejdSVTVvR3lNRlp0cWcza3NC?oc=5",
+   "n": 5,
+   "text": "IPO headline, Oct 2026: \"Indian fitness firm Cult.fit gets regulatory nod for IPO\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWi1fUHRDR0ZwcElsQ1NqeUN2OWEwZXdjU05IMlUwa2xCQ3hHV2E0cno4aC1TZG53QkRBVjAyUG9BMnpZRFFRbUtoVnBPcVFrQTRpRVlrcWpZUmNIZ2pIUXdRQUlNTmFJU0N1R0I1ZFUzTk56SEl2X193bjFZWWctTkJJdllQZk9fSzVsa19CeUY3MS1oa2VBeWl1aGkwTU5vRUVrM1F3SEdRZHpqUHc2QWktLXRDLVNQUEtwTk9uLS1mbFQ5aGE2bTZOUi1ad0dDZ1RDRkNSNGxVRnI3Y0lVTmo5NEo2enJGMTg40gHwAUFVX3lxTE90dE5WZWJSSC1TZTc3NkxiQ01xaW5vbWZ4Zjk0TFdCNUZFUWhUSDNKdDJHbktuVURZeVlzUFNYWEtPY3dmMnA2NU5aZThQQVJrY015SHF5RVNoUk5xelJjWUtZLW1xbmlYY0x1bC0tSURTQy1qZEZzYmQzMUxYSFNCQkFxOUdjZGJQN1VsSVNCVENoTDlyMHJDNEhwWXN5eHNYdXRUZDZVc0hSSm0yVjQ1cVRUei1jRjBYd1lTcEVacGl3dG15aE1fZlBobWR5Wm5STVhSV01OYnA2Y1loNmtrTTFneUhUcnlEODNVSHY5Qg?oc=5",
+   "n": 6,
+   "text": "IPO headline, Jul 2026: \"Cult.Fit IPO: can India's gym leader flex its way to sustained profits?\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1ZidkxxcVFLY1pDVnFCTldQSXFqWDU3SEI2ckc0azg1RzNNWnE3bEVXTnEzdXhma2M5aW9UTTZTY2ZWdFNMZ0hnSmVhcFRvOXJwZFV6Nm5tUm5EY3BhRDdwZUZNZzNHQUhxYk1nbGVkOWhBN3pUdHFaeVdaaGtONHRsTnJWMk5yaUktYnBQSlowQ09DWFBmUy1nc3E0WkloWWlfQU1adnpXcjRFY0E?oc=5",
+   "n": 7,
+   "text": "Funding headline, Jul 2026: \"Mukesh Bansal’s Cult.fit files for IPO to raise Rs 950 cr\" (The Arc Web)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzTEdEUndfS2NYdF92aEVkU3VEbjEzMGFTb2RDRVcxUDRYN1hfTWJHUTVmcDgxcFN6Q0RXWG9hVkhXcUExcjRHMzhDa3VtTkZ0TXc?oc=5",
+   "n": 8,
+   "text": "IPO headline, Jul 2026: \"Bengaluru-based Cult.fit, founded by Myntra founder Mukesh Bansal and former Flipkart executive Ankit Nagori, filed its Draft Red Herring Prospectus (DRHP) with SEBI, marking what the company called its \"first step into the public markets.\" The issue consists\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaVViVC1WZFVoT3JiZkJGWEdzcTJhbXlULWMzaFQ3WVN1WXRGR2xza2J6SjQzRVZrNFlSQUVPVS1kc0xjQTFYbWI5UDFoSDY4RHk2b2o4YnMwdHRVMEQ2N19acmJKSWFTQkI0aG5VSGdNSXhIX05DdndBYVRSOHNhU0lDWmZ0dHVhZzBUZEpCZXJfa2R2U29wR2lZSGRwNFV2SWs5OEdyRXFuOVA0SkhZc2pxLWM?oc=5",
+   "n": 9,
+   "text": "IPO headline, Jul 2026: \"Temasek-Backed Gym Chain Cult.Fit Files Paperwork for India IPO\" (Bloomberg)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQlY5RFlVSGNzOVFPY0daNnhjRlg2R3BqdXRQNmZHcWdhcUloSmUxbzNaN2l0cnJvbHFLN2lFY2ZFWkdsR0Z4NUZNR0VJRXM2MEFNVkotMzZEWl90WlJ0dXNHbEo0NDAzVVlFVDJiWWFVN0QyVW1nUFh1cVJTcnJBWmNHMldCUWl6Q1NjZXh1OGJUYXBnZ0ozRXVna00wb3FQNjFmNm5WVjYwbFo0dmZ3RXROMHhSeTNBY09xWFBiOVdpWldaclZUdXhvZ09SaVQyV0FkVnJFNks0MVE?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Jun 2026: \"This Rs 30,000 'brain gym' sends electricity to your brain. Regulators don't oversee it\" (The Ken)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gyms and fitness centres."
+   "n": 11,
+   "text": "In the last 12 months the database holds 7 funding, M&A or IPO headlines and 0 new brands named for Gyms and fitness centres."
   }
  ],
- "facts_hash": "afcd3fe2c211",
+ "facts_hash": "a62844ababa5",
  "id": "fitness_centres",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4,
+    7,
+    8,
+    9
    ],
-   "text": "Readership of the English Wikipedia article 'Gym' was 73,013 in the last 12 months, which is -26% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Gyms and fitness centres did 2 points better than a typical product."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "4 research papers on Indian consumers of Gyms and fitness centres are in the database; 3 were published since 2024."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); price and affordability (1 papers); health and safety (1 papers); family, friends and social influence (1 papers)."
+   "text": "Cult.fit is the most active company in business headlines, with multiple reports on its July 2026 IPO filing to raise Rs 950 cr."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Gyms and fitness centres."
+   "text": "Other companies named in headlines include AS-IT-IS Nutrition, Cult Neo, Kapiva, Sony MAX, Myntra, and Flipkart."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies health and safety as the most frequent driver of buying, followed by quality and performance."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "In the last 12 months, the database holds 7 funding, M&A or IPO headlines and 0 new brands named for Gyms and fitness centres."
   }
  ]
 }

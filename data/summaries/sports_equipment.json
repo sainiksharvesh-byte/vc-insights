@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:15:01+00:00",
+ "at": "2026-12-18T13:08:29+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Sports and fitness equipment are in the database; 1 were published since 2024."
+   "text": "5 research papers on Indian consumers of Sports and fitness equipment are in the database; 3 were published since 2024. Research output on the topic changed -14% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); family, friends and social influence (2 papers); usefulness and ease (technology) (2 papers); brand image, trust and loyalty (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); family, friends and social influence (2 papers); usefulness and ease (technology) (2 papers); habit and familiarity (1 papers)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR3h1Q0ZxZi1Va1Z5emxFWEFOaFhVNEJhVW5nMGRrYzlEcU9qdXJTcTFwR1FQUlFHUWMyVzFlYVBEeE4wa3dxYlplaGhTZk9XQ1B3Q2loNmQwdVFtOHh3SndoVWpPT2ZuQUtnbGhUN19NTGZBTG9WeFM5YXpYRDFVZTdCVHdrcjVfSFpRLTJxNUxfQ1dkLTlGR0p1dFBlR1EzemdaOGtzaEtKRTYtajkzWmQwUDRGVURibU9FMm13d3p5aUJMVUhZRTRNdzNfczlKalZNRGd6QnFvNVZCWHc0WVhvSk15Tmwya3F1Y1phOWNIR1XSAfgBQVVfeXFMTWlhX0t3Q2tsdjdxamJXN3NBYk0zVDJiMUJmd0tROW5oNWxqWHBwbHBtQ1dZU1pBaDdFVy02SGFpX3FWQ0hoNjhvUWw4NmlVa2VtZ2xmZTBpekdUcmRvV1A2RUZoQXB6am1MYU5hbWl2bDJxQmNNOS10YXI5bVgtUlhvUFg4OElRb1ROM1pFUUtNQXVUWDRxRF9jSlIyMVlYd2pWNnF1eEMwRG1DWERoa3lhLVpRaTZQLW9JOFoxT1dLVG9PU0V1ZmR6NTA4QktLX0dya2pISW5DTnZNTUl5Um4wakU4YUphOHR2d2tpR3MxaEFJeFB0dDM?oc=5",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sports and fitness equipment."
   }
  ],
- "facts_hash": "e3c71cf6ce4b",
+ "facts_hash": "09d2788a569a",
  "id": "sports_equipment",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,19 +41,19 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Sports equipment' fell to 37,424 in the last 12 months, representing a -36% decline versus the previous year."
+   "text": "Readership of the English Wikipedia article 'Sports equipment' fell to 37,424 in the last 12 months, which is -36% vs the 12 months before."
   },
   {
    "facts": [
-    1
+    2
    ],
-   "text": "The median product changed -27%, so Sports and fitness equipment did 8 points worse than a typical product."
+   "text": "Research output on the topic changed -14% in the last 3 years vs the 3 before, with 5 research papers on Indian consumers of Sports and fitness equipment in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name quality and performance (2 papers), family, friends and social influence (2 papers), usefulness and ease (technology) (2 papers), and brand image, trust and loyalty (1 papers) as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying include quality and performance (2 papers), family, friends and social influence (2 papers), usefulness and ease (technology) (2 papers), and habit and familiarity (1 papers)."
   },
   {
    "facts": [

@@ -1,50 +1,55 @@
 {
- "at": "2026-12-06T15:18:36+00:00",
+ "at": "2026-12-18T12:10:19+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Brandy': 426,969 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Brandy did 6 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Brandy': 426,969 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Brandy did 5 points better than a typical product."
   },
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Minnal Magic (1), BEVCO (1), Malabar Mystery (1), John Distilleries (1), Paul John XO (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Radico Khaitan (1), Morpheus (1), 8PM (1), Minnal Magic (1), BEVCO (1), Malabar Mystery (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDBub2h2QWtyUWpmSXlXREZxVlIwQi1xaEtQcENnNmo1S3lQRWJETDdmNDg1bC1udm5Hc0pMMnpqWnhxb3l6bmNVQUxha3ZIQW5zeVNOX0ZneXBfRVkteUhGMk9NWE5TMGFCTHpHdTQxdEpabUpSUV9MMWJjTkRrNzZPMWVIdnk4T2hiRmlWS0RwMms3amZKazZ0R0JZdGdzZDBUYURVNHotQQ?oc=5",
+   "n": 3,
+   "text": "Launch headline, Dec 2026: \"Radico Khaitan Introduces Festive Packs Across Morpheus and 8PM Brands\" (Indian Retailer)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 4,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Brandy."
   }
  ],
- "facts_hash": "653620b4283d",
+ "facts_hash": "5b71fe701cc9",
  "id": "brandy",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Brandy' was 426,969 in the last 12 months, which is -22% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Brandy did 6 points better than a typical product."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Minnal Magic (1), BEVCO (1), Malabar Mystery (1), John Distilleries (1), and Paul John XO (1)."
+   "text": "Radico Khaitan, Morpheus, 8PM, Minnal Magic, BEVCO, and Malabar Mystery are the companies most often named in business headlines regarding this category."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Brandy."
+   "text": "In December 2026, Radico Khaitan introduced festive packs across its Morpheus and 8PM brands."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The database holds zero funding, M&A, or IPO headlines and zero new brands named for Brandy in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Brandy' was 426,969 in the last 12 months, which is -22% versus the previous 12 months."
   }
  ]
 }

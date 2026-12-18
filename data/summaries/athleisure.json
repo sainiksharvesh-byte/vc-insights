@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:14:10+00:00",
+ "at": "2026-12-18T12:05:29+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "6 research papers on Indian consumers of Athleisure and sportswear are in the database; 6 were published since 2024."
+   "text": "18 research papers on Indian consumers of Athleisure and sportswear are in the database; 13 were published since 2024. Research output on the topic changed +86% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (4 papers); quality and performance (3 papers); social media and influencers (2 papers); advertising and promotion (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (9 papers); social media and influencers (7 papers); quality and performance (5 papers); price and affordability (4 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Fabletics (3), TechnoSport (2), Jockey (2), Campus (2), Reliance Brands (2), Agilitas (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Agilitas (5), Fabletics (3), TechnoSport (2), Rugged Rush (2), Campus (2), Reliance Brands (2)."
   },
   {
    "link": "#entrants",
@@ -28,90 +28,118 @@
    "text": "Brands the news calls new in the last 12 months: BlissClub (Aug 2026), Élan (Jul 2026), Zone (Jun 2026), Agilitas Sports (Jun 2026), Poetrique (Mar 2026), Ten x You (Jan 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXdXWHFub0pzcHh5OHQ1akZPLTNrUS1mMHlKQWIwN3ByY0xZUUIxLWRNYklpd19vVGNKV2NvTFY4VVc0ejJUdmcwUkY3SjVibmxuMTBZUDBVeVRyZXRWRmNUZ3Q5Mm9fLXVBd0xaaldZRWpWS0hGS1I2SGtnTnBtZks2RXVHSlEzVFhvdWhFVlA3bFN3TGFlYlNuZXdVN3RJX3dkWTlGU1ktc2o5MXh5M0QzdEhqOFVnVmJqckk1OA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOT2FZNXlJd0puNkdWTjR2REtNTkl6RTFBR0dDQ1NJWTE2YWg5VlV2aU9OcElycEEzc21hV3NqVmhXbEQ5UFAyem5yX0Q4cjJ6ZnM4Vy1nQ2lLMjRGb1JodXBxRFpXVy1QZUFEWTNETkU0SjNDbVBYMnBKT093Z0FZTjhzRU1lZzBSYkpDZW9wVTFWTkxwbTgyV3I3S3hrNl9Jc0tlOEFRVlp3ZzgzXzdaXzZRTGdSbF90bHByTTBETDVuVzJheUUxdmdGd0F3dlJxcEFrT2t1OUVmd0RUd1lsTllLNkU5SGljcU1DcnNfeVdQc3FNM0k1ci1HbnhsMzFvQnpveTd6b3FfS0Nr0gGSAkFVX3lxTE9EOWZmTmxUS1hOM1V0NXBlMU5RTXU4Zks5Tk5xcmN0X3EzR3UzSUhBa2dsRER5MGxyZTlLOWMtU2dsdUNIVG5EdkROT1pFTkVwWTlsVW45aWI3NUJ6XzNnOGgyOS1tMFJTU1hRZlZQV2Q3b04tU1ZPcmsxdlg3X21LaHlzUWVPbmhaTkxiVGg4VkRDdmcyQ2s4MHd3RFFPRHdGQ0F4UndzZU0yNUMyR1JYZmJZb3ZhZmd2XzktQmxVcE5LUXhHM0szUThIYnIzOTJxZnJYM20zczlldnp1dExrdGZ1RnN2bHdMRlc4MjNSM1hpVkdjZENPREtLcW5JZzVqOEhDWGlzSm5DNTNVY2Vlemc?oc=5",
    "n": 6,
+   "text": "M&A headline, Oct 2026: \"Retail stocks to buy before Q2 results: Metro Brands, Campus Activewear, Vishal Mega Mart shares — Elara recommends\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXdXWHFub0pzcHh5OHQ1akZPLTNrUS1mMHlKQWIwN3ByY0xZUUIxLWRNYklpd19vVGNKV2NvTFY4VVc0ejJUdmcwUkY3SjVibmxuMTBZUDBVeVRyZXRWRmNUZ3Q5Mm9fLXVBd0xaaldZRWpWS0hGS1I2SGtnTnBtZks2RXVHSlEzVFhvdWhFVlA3bFN3TGFlYlNuZXdVN3RJX3dkWTlGU1ktc2o5MXh5M0QzdEhqOFVnVmJqckk1OA?oc=5",
+   "n": 7,
    "text": "Funding headline, Aug 2026: \"BlissClub Closes $16.8M Series B to Scale India Women’s Athleisure Stores\" (Tech Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNFZDTmFTR1N0RHJhdVZ4UmhHcFZTNUlnSTg4MDFSNEg5aWEydHd3SWJDbllhc05wX0lLNHdsX2Q3MlRmTFVMVkwzclFzLTloN0F3eUsxR29ISzNFakFsdGNKS0Y5dEVEZjhsRGQ3RHFlWEZuYXFISHN2eEtybU1mY24zNEUzSWVsUlFJWktNOWR3Ynk1bk53UXF1Vm9CSnFXOG1qR25XekRST1FidmhlcnZaOUxyMElMWXItaUYyQTlwTHJZbkNHckFCa0luMkRPRlgzNGdodUxrOUZuWUlkZERTRV9ZeHo3ak9iNV9fQmFpdkFMcGM5VENPektJQnNwNVFrSlhEa3o2QkXSAY8CQVVfeXFMUFlPLWVoYlpKcHNDaTRncDA5ZVVxTjh0WDNkY052S3ZEWmNhUTBxNGEzT3Q4TEFQNUUySndzQ1B0Mm5MVTA0SklOT2Nlb3QzOGRSVnRmQUlzVmYwaUZzeE9YcVN3Mzk4SWwtV1VuSU1wZjJJbUdia2s2LVBOdVNLMV92TnZ3UVJNOGxfUnp1UmNmcl9fU3FnbXhFV1prXzRSR1FTaUFPVi1UZ1JDTmJsbHFRQ3BkemhnQkYwanBhN25FaDktTnRVYURCUkxXWjFySUNnRkZZaFA3bnNsd2RIRHN4VUxJcWxaS1RqSU15ZzBOb3NSb0xCNmlDeFlJZm14eFJEV1AycHphc0VNa1hxcw?oc=5",
-   "n": 7,
+   "n": 8,
    "text": "M&A headline, Jul 2026: \"Iris clothings to acquire 51% stake in infinia, expands into India's fast-growing athleisure market\" (ET Retail)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTm15UGZqOGNMZzExUGlJNmtydE5EbWxYOWxPMnBocVhPUnFESHJWV2RiUHRaZ0NnSTVBOElQOEFNNXFOOEpTSW1JbUJhVzRJaDNtdjhoRE1DRC1HYUNhYnpUX09aRkg1WTlubUdiTjdNNHhsS056V0s4bjFPTUt0VFY5QWczclBzd2ZwMmI4Q0ljS2VzaF9XYlNHb0E3VzNqeGZiRTBpN0REbkZMQ0ZwcFhjZzVLRW1wQ1E?oc=5",
-   "n": 8,
+   "n": 9,
    "text": "M&A headline, Jul 2026: \"Iris Clothing Expands into Athleisure segment with Infinia Acquisition\" (Apparel Resources)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTldhVE9uMkhCN2dzb0VJSXI1ZTRHOHV4SjAtY3AtUUxWTlZSVU1iVnpsZ1FtM08tRW9LbDhGRm11Y3Q0T2dZckRrZlhkc0VJTzdkYWVZOEN6blRnd3ZmVm5VTkFDR3doYUVOOXBrUWZSUk55TTVVQ3VEb1ZxeXpuRlJFcUx0RXprMDRXbkJQeUFUR1lRZUdnZWJUZWo?oc=5",
-   "n": 9,
+   "n": 10,
    "text": "Funding headline, Jun 2026: \"Agilitas Sports Raises Rs 225 Crore as Abhishek Ganguly Builds a Full-Stack Sportswear Play in India\" (ascendants.in)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEJpZGFGeHliUDNTV1lhRGQwQnptaUpFN1hNeXB2Um1lckhzM2ZCeDhKS255STlPNUVpZi1jUTQ5ZGdEWUpkRnRydEVvMmdqRk9qbW9nNXZhdXNYMXMzZ3R6WmZHdDI4Z2x4OU0ya0psUXR2OF8xb3NJZ1ZCd3ZFeEdVaW1yUWJWZzVzUzF1UXY2ZldVXzNUZVRFMzBfS2FMM3ZCakVSc0htMjg?oc=5",
-   "n": 10,
-   "text": "M&A headline, May 2026: \"Anushka Sharma Picks Stake in Sportswear Firm Agilitas\" (Entrepreneur India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDVjeV9iNW1VQ3E5blc5OGlUUXIyZzRqYjRySG92Q0NCem5KLWNmT1RzS09OX1lGZlZBYzN4WVZuMFFyRkRyN2Y0ZmZ0M1dXS2s1aHVXcHdLU1lxQm1sZThyQ3RnV1RkRE5NZkttYW95MFk5X1RzazlNNVBSOHQ5d3hETzE0blB0MXhCR2UweFJwVHo1MEF6dzZB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkF2c19jQzhiZE9RdmNuSzVEMGFHMVhwc0wyVEJ2UXc3d1czanQtSzhWTV9nOVd1NmZtU2JLREFOZEwtNXFjQXdjUU1LRktfS1A2MndIalJ3U05DT3ZiNWE2cmVhYUtXOHdBV1hCRDF6bGRIa3d0aDNtcnE3WGRkVW1pZEtmV2pLTkE5RW9SWVo1V0FsS1Y2UjRkTlhUZ2ZrZGhrakhQc1lWNzQ1T19URVhkQ3M4d9IBuwFBVV95cUxOb1Z1Y3N5bVNRSXRiTFVpSTU4cUh5dGhRQm0wTUZCX2h6c1FSVjRuNGFqUzdXeWxjd2FlcUh0RU8wS3RYZm5xRlRrRU9Gb082bG0yRFdtVHhIV3lUR29lNXhXZFRpLWxYSzZUcEtLOG83a0U4T0ptd3VDeHI5czFHMEFWZ3JaQ0dMN091VjlDQ0VDV2hyMG5pUndBNWpLejNuWjVzNHQ2M3VoSGd6T2kyYVczYmFVcnVLQlFj?oc=5",
    "n": 11,
-   "text": "Launch headline, Nov 2026: \"Clarks launches first Cloudsteppers activewear\" (FashionNetwork India)."
+   "text": "Launch headline, Dec 2026: \"Campus Activewear Expands its Apparel Portfolio with a New Winter Collection\" (TheWire.in)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeTQxNnhRNUVqOC1UY05OY2pyR3ZiOS1IZWhtMXN4WHZjaFptRlFIckQtSTNoS2pZckNYcGhiMEotZkNPMXEwMUxvZEZUMUl4dmlCblpkRk1UM1lFS3d1ME5zS3dYRW1OWTR3elZpeE1TM2xCeDNkNWEyNTUzbGJwTkl6WU85cm9lWGVzOWFmTmw0Smd3UnNpSzhUak5JTGo0VHlNVkVtdWx0bFJyT2lWS20wNHRqTzEtOTRwOGhjUUpwdUZkV2FxRmdIYVJkekxya3kzV1U5T3NYZUdCWTA1bjR5OGpEOFBW0gHuAUFVX3lxTE1sYndIeGxMamtIbkhiUnMzU2owMktVZER1dnFnUE1NNG8tbXJXbVFpUEoxNnE5MUpaSUtsU1VLQjFjNTVxSVcxZGFLZk0wcUJJdjdocmVQOGJ5bTgwQ0lheDlreFV2WkJXMjcyaHJVYUtPU1R3SllxSkt1bjkxSDBNWi1oTUQyTDhTQ0RTaFFWWG9UVzJXNjhmZFNZdWNNSXBCNzl6SC03ZHp0azNHQnR6Q1dNdTRoeDRwMmxXdzlOZkRIbGlua2gwdHRCRUlBT3QzRy14a1FjbVZvOHg4Q0tTQWRSSEZfSkxPRTdaNlE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmtDaTdPRmdURWpQRGdlRVdxd2RRNGdhd0J6Tk1mVTJ1YzRWU3J6cFNnWjZ2X0wxcWxxUDRna3F3UGxHd2RNOGg1cXFqV2J4MG5pT3ItQmotY0l3YXV2SjFyNy1VWWdTaUZGcWRVcnNuWVlMN3hmeFZjUmJfSEhwMjB6TnJpbDFRQU9vWndkaEdsQ1ZGTmswOVk2Y2R1MThPZnMyOUJJN1pyRm9hWFhDeERPeFZTLXI4dnB0T1d0VGJVVHlSX3hn0gHUAUFVX3lxTE9wMmdtX2JIYUd3UUllT1NJOHl5d0tKQkloV2ZmalJjR2w2YXBXc1RWWVdHcVZjRTkyLTZFSHRZN2I0eEVjU1huMnAzY3kxaFFxWHl1dHlGaWZtbmt5WWdqUzdTXzlzN0RKc0ROaFc3bTI3VHotcjA2RkxvNFZBQVJkdUlDMGtsMmFnYUZMWnUzRFdnMkQ3Z1MzX0F1YlRjaFlEVkxQQ2JMOEF1dHdwV3laRVZvSEZQb1dtZll5eU1SWGtPZzIxTk5Ga1RiSHJEMlZGeXYx?oc=5",
    "n": 12,
-   "text": "Launch headline, Sep 2026: \"Campus Activewear Unveils its First Reimagined Store in New Delhi, Extending its Move Your Way Philosophy to Retail\" (TheWire.in)."
+   "text": "Launch headline, Dec 2026: \"Agilitas Sports to launch The KIT, its high-end multi-brand sportswear retail brand\" (Fortune India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlh1QU5PRXM3ckU2RUMwSU15elZydjJPVXNOU3l4OWtvVWdwZTNUZUhjU3JRZnBJWUx5TnR5UU80MTZEaFB5MExrTzdtVVlZdWRuS3pad3VBZnZCQWNOeURZM0VfWi16djZDd0w1dk5ZN3JkMm5feUd0X0VYOHBNN2VoVTJ2VVJMTG9wV1hMbXNwUm5oTjdkMkp3RQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHBuQ2JYY0VESjZIQ1lFbG9Nb2xrQW5NMXhRdDhHQW84bmZuUWs5bDF2UTZFakFhV05HUnI0VENmMHJkLXpoc2hHTkt1d0ZXNWdKOEI2NVRtZzNNVTZsVFVHS1QyTklENno2XzBQVzJMWDlNb0ZrMmZEc1NRcC1TMXA1Q2Z1WjR2UTQyNWR3Nnc3ZUZBel81WTBMUVBWTHl5VmtnaWFPMUF1eWlO?oc=5",
    "n": 13,
-   "text": "Launch headline, Sep 2026: \"Campus Activewear unveils its first reimagined store in New Delhi\" (Apparel Views)."
+   "text": "Launch headline, Dec 2026: \"HOKA Taps Agilitas to Enter India’s Growing Sportswear Market\" (Apparel Resources)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VcXM3UDkxVU14SHp5YzNEMWxOREpvN1BSaTA0UVdzcDgtTy1idzFuLTAxektzV0hFVVRZakk4bThURFZkVzRtTmxsRG9mY3pCRENacXNESVpBVEdEQmdaX1BUT2l2Zw?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"Campus Activewear Expands Lifestyle Portfolio With New Winter Apparel Collection\" (IFAB MEDIA)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODE5N3FmMjdSb080Q2FuWl84TG9SZWo0cUR2dWpiSjY2LUlUNzdYMHFadkUwUnc4REIzNFZmVEpTNVJiVG5FRUtmNmE2LVZrQVBWTGVMRXZOZ1dxcC14ZUE4ZTlQRDJpMnkwVElpUEN5Q3RoRmpEVnlieEM3V1lqMDIxY2J3enROZGtJcnJvOE4yNkN2R0EyRFdmbkwzTXotZ0ktTlZ0Y05yWXoyOFpYWmlNZUM4ZnhEM3JWVW85WjVZUQ?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Nov 2026: \"Campus Activewear challenges office norms with Vicky Kaushal\" (Campaign India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWkVyeTFQejRHQ1Q3a2hLSUg5OGpROVZvanp5YkxqUXRDcTl5cHhqbFg1bUN2anNxeXlPWGVBTDMzaUZXUWFzZ0JxcnEyejV1YTVCcFI1ZVBDT1k2RDk5eVNqbi05UjF4b19LRmRxdE5KNmVVVFRXYndfXzl0N2ZwRzVOd1FEbUNrLVBOUG1FWTZSdzFSb0YtRW1yMi14bEQ5Y1ZqSGZsN0FIQk1kZ195TG1OY2piUVZBY3ByVkpXZk41eTRYN3RVN0JaS2RfWTdlVlp1cDlPOEN2bDk3TFJOMG9wbTR5Q0VDUGVUUFN2bGdnNGfSAYACQVVfeXFMTXhtUHZwVWwyclg2YjEtZmFNYlFrdlJOcjhPc0ctNER1T3Y4c0p2ck93RjJPR0gyYkdIWUVQUnZ1Q01FcDdsNWpmWlJxbVQ3YkRTd1NYV1ZoT2tDNU5tLUlsa0NuaTlOQmxvaTZqZEQ5eDNlQWVLZWVtV0U1S3A0UDB4UjQ2SkRscUlBOVZlbF96dF9hVHBIZjdaRmszd1JRdDlaZjBfWklXRzlBMlVhMkRIVTI5N1BfVHp5andOVGtYZzJ6U1ZzUmhhYVFHZ1d2eEQ0S1VMeDhHczFBalhxblh4TGNUUWtpZVhZTDFpV2VQN2EzT3NHY0psZkxEUERHcw?oc=5",
-   "n": 14,
+   "n": 16,
    "text": "Regulation headline, Aug 2026: \"How Indian Activewear Labels Are Shaping Athleisure and Wellness\" (The Hollywood Reporter India)."
   },
   {
    "link": "#entrants",
-   "n": 15,
-   "text": "In the last 12 months the database holds 8 funding, M&A or IPO headlines and 6 new brands named for Athleisure and sportswear."
+   "n": 17,
+   "text": "In the last 12 months the database holds 10 funding, M&A or IPO headlines and 7 new brands named for Athleisure and sportswear."
   }
  ],
- "facts_hash": "165319bdfca4",
+ "facts_hash": "78b8227473e7",
  "id": "athleisure",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    15
+    1,
+    2
    ],
-   "text": "In the last 12 months, the database holds 8 funding, M&A or IPO headlines and 6 new brands named for Athleisure and sportswear."
-  },
-  {
-   "facts": [
-    6,
-    9
-   ],
-   "text": "Funding activity includes BlissClub Closes $16.8M Series B to Scale India Women's Athleisure Stores in Aug 2026 and Agilitas Sports Raises Rs 225 Crore as Abhishek Ganguly Builds a Full-Stack Sportswear Play in India in Jun 2026."
-  },
-  {
-   "facts": [
-    7
-   ],
-   "text": "M&A activity includes Iris clothings to acquire 51% stake in infinia, expands into India's fast-growing athleisure market in Jul 2026."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "New brand launches include BlissClub (Aug 2026), Élan (Jul 2026), Zone (Jun 2026), Agilitas Sports (Jun 2026), Poetrique (Mar 2026), and Ten x You (Jan 2026)."
+   "text": "Research output on Indian consumers of Athleisure and sportswear changed +86% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Athleisure' did 14 points better than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name brand image, trust and loyalty (4 papers); quality and performance (3 papers); social media and influencers (2 papers); advertising and promotion (1 papers) as drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are brand image, trust and loyalty (9 papers), social media and influencers (7 papers), quality and performance (5 papers), and price and affordability (4 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Agilitas (5), Fabletics (3), TechnoSport (2), Rugged Rush (2), Campus (2), and Reliance Brands (2)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands named for Athleisure and sportswear in the last 12 months are BlissClub (Aug 2026), Élan (Jul 2026), Zone (Jun 2026), Agilitas Sports (Jun 2026), Poetrique (Mar 2026), and Ten x You (Jan 2026)."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "text": "Recent headlines mention Metro Brands, Campus Activewear, Vishal Mega Mart shares in an M&A context from Oct 2026, BlissClub closing $16.8M Series B in Aug 2026, and Iris Clothing acquiring 51% stake in infinia in Jul 2026."
+  },
+  {
+   "facts": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": "Launch headlines from Dec 2026 note Campus Activewear expanding its Apparel Portfolio with a New Winter Collection, Agilitas Sports launching The KIT, and HOKA tapping Agilitas to Enter India's Growing Sportswear Market."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "The database holds 10 funding, M&A or IPO headlines and 7 new brands named for Athleisure and sportswear in the last 12 months."
   }
  ]
 }
