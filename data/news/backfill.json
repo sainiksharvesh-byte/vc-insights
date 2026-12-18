@@ -253,6 +253,9 @@
  "brand:adidas": [
   "1y"
  ],
+ "brand:agaro": [
+  "1y"
+ ],
  "brand:airtel payments bank": [
   "1y"
  ],
@@ -266,6 +269,9 @@
   "1y"
  ],
  "brand:amazon pay": [
+  "1y"
+ ],
+ "brand:amazon solimo / presto!": [
   "1y"
  ],
  "brand:amazon vedaka": [
@@ -287,6 +293,9 @@
   "1y"
  ],
  "brand:angel one": [
+  "1y"
+ ],
+ "brand:apple india": [
   "1y"
  ],
  "brand:aqualogica": [
@@ -356,6 +365,9 @@
   "1y"
  ],
  "brand:birkenstock": [
+  "1y"
+ ],
+ "brand:blue star": [
   "1y"
  ],
  "brand:bluestone": [
@@ -433,6 +445,9 @@
  "brand:dabur india": [
   "1y"
  ],
+ "brand:daikin india": [
+  "1y"
+ ],
  "brand:dbs bank india": [
   "1y"
  ],
@@ -452,6 +467,9 @@
   "1y"
  ],
  "brand:duroflex": [
+  "1y"
+ ],
+ "brand:dyson india": [
   "1y"
  ],
  "brand:easebuzz": [
@@ -500,6 +518,9 @@
   "1y"
  ],
  "brand:flipkart pay later": [
+  "1y"
+ ],
+ "brand:flipkart perfect homes": [
   "1y"
  ],
  "brand:forest essentials": [
@@ -712,6 +733,9 @@
  "brand:levi's": [
   "1y"
  ],
+ "brand:lg electronics india": [
+  "1y"
+ ],
  "brand:libas": [
   "1y"
  ],
@@ -781,6 +805,9 @@
  "brand:motilal oswal": [
   "1y"
  ],
+ "brand:motorola india": [
+  "1y"
+ ],
  "brand:mtr foods": [
   "1y"
  ],
@@ -829,6 +856,9 @@
  "brand:nivea": [
   "1y"
  ],
+ "brand:nothing / cmf": [
+  "1y"
+ ],
  "brand:nuvama wealth": [
   "1y"
  ],
@@ -838,7 +868,13 @@
  "brand:oakley": [
   "1y"
  ],
+ "brand:oneplus": [
+  "1y"
+ ],
  "brand:onsurity": [
+  "1y"
+ ],
+ "brand:oppo india": [
   "1y"
  ],
  "brand:optimum nutrition (on)": [
@@ -892,6 +928,9 @@
  "brand:piccadily agro (indri)": [
   "1y"
  ],
+ "brand:pigeon": [
+  "1y"
+ ],
  "brand:pilgrim": [
   "1y"
  ],
@@ -931,6 +970,9 @@
  "brand:razorpay": [
   "1y"
  ],
+ "brand:realme": [
+  "1y"
+ ],
  "brand:red bull india": [
   "1y"
  ],
@@ -950,6 +992,9 @@
   "1y"
  ],
  "brand:safari industries": [
+  "1y"
+ ],
+ "brand:samsung india": [
   "1y"
  ],
  "brand:sbi card": [
@@ -995,6 +1040,9 @@
   "1y"
  ],
  "brand:snitch": [
+  "1y"
+ ],
+ "brand:sony india": [
   "1y"
  ],
  "brand:star health insurance": [
@@ -1096,7 +1144,13 @@
  "brand:vip industries": [
   "1y"
  ],
+ "brand:vivo / iqoo": [
+  "1y"
+ ],
  "brand:vogue eyewear": [
+  "1y"
+ ],
+ "brand:voltas": [
   "1y"
  ],
  "brand:voyage eyewear": [
@@ -1120,7 +1174,13 @@
  "brand:wishcare": [
   "1y"
  ],
+ "brand:wonderchef": [
+  "1y"
+ ],
  "brand:woodland": [
+  "1y"
+ ],
+ "brand:xiaomi / redmi": [
   "1y"
  ],
  "brand:yes bank": [
@@ -2160,7 +2220,8 @@
   "biz:2026-06"
  ],
  "mithai": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mixer_grinder": [
   "biz:2026-09"
