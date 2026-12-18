@@ -268,6 +268,9 @@
  "brand:allied blenders (abd)": [
   "1y"
  ],
+ "brand:amazon basics": [
+  "1y"
+ ],
  "brand:amazon pay": [
   "1y"
  ],
@@ -304,6 +307,9 @@
  "brand:asics india": [
   "1y"
  ],
+ "brand:atomberg technologies": [
+  "1y"
+ ],
  "brand:au small finance bank": [
   "1y"
  ],
@@ -314,6 +320,9 @@
   "1y"
  ],
  "brand:axis bank cards": [
+  "1y"
+ ],
+ "brand:babyhug": [
   "1y"
  ],
  "brand:bacardi india": [
@@ -371,6 +380,9 @@
   "1y"
  ],
  "brand:bluestone": [
+  "1y"
+ ],
+ "brand:boat lifestyle": [
   "1y"
  ],
  "brand:boldfit": [
@@ -451,6 +463,9 @@
  "brand:dbs bank india": [
   "1y"
  ],
+ "brand:dell technologies": [
+  "1y"
+ ],
  "brand:dhan": [
   "1y"
  ],
@@ -512,6 +527,9 @@
   "1y"
  ],
  "brand:fibe (earlysalary)": [
+  "1y"
+ ],
+ "brand:firstcry": [
   "1y"
  ],
  "brand:flexiloans": [
@@ -577,6 +595,9 @@
  "brand:happilo": [
   "1y"
  ],
+ "brand:havells india": [
+  "1y"
+ ],
  "brand:hawkins cookers": [
   "1y"
  ],
@@ -601,13 +622,22 @@
  "brand:herbalife nutrition": [
   "1y"
  ],
+ "brand:himalaya babycare": [
+  "1y"
+ ],
  "brand:himalaya wellness": [
   "1y"
  ],
  "brand:hk vitals": [
   "1y"
  ],
+ "brand:hp india": [
+  "1y"
+ ],
  "brand:hrx by hrithik roshan": [
+  "1y"
+ ],
+ "brand:huggies": [
   "1y"
  ],
  "brand:hyperverge": [
@@ -661,6 +691,9 @@
  "brand:jana small finance bank": [
   "1y"
  ],
+ "brand:jbl / harman": [
+  "1y"
+ ],
  "brand:jiopay": [
   "1y"
  ],
@@ -671,6 +704,9 @@
   "1y"
  ],
  "brand:john jacobs": [
+  "1y"
+ ],
+ "brand:johnson's baby": [
   "1y"
  ],
  "brand:joyalukkas": [
@@ -724,6 +760,9 @@
  "brand:lendingkart": [
   "1y"
  ],
+ "brand:lenovo india": [
+  "1y"
+ ],
  "brand:lenskart": [
   "1y"
  ],
@@ -755,6 +794,9 @@
   "1y"
  ],
  "brand:mamaearth": [
+  "1y"
+ ],
+ "brand:mamypoko": [
   "1y"
  ],
  "brand:manappuram finance": [
@@ -829,6 +871,9 @@
  "brand:neeman's": [
   "1y"
  ],
+ "brand:nestlé cerelac / nan": [
+  "1y"
+ ],
  "brand:nestlé india": [
   "1y"
  ],
@@ -854,6 +899,9 @@
   "1y"
  ],
  "brand:nivea": [
+  "1y"
+ ],
+ "brand:noise": [
   "1y"
  ],
  "brand:nothing / cmf": [
@@ -884,6 +932,9 @@
   "1y"
  ],
  "brand:palmonas": [
+  "1y"
+ ],
+ "brand:pampers": [
   "1y"
  ],
  "brand:paper boat": [
@@ -952,10 +1003,16 @@
  "brand:poonawalla fincorp": [
   "1y"
  ],
+ "brand:portronics": [
+  "1y"
+ ],
  "brand:puma india": [
   "1y"
  ],
  "brand:punjab national bank (pnb)": [
+  "1y"
+ ],
+ "brand:r for rabbit": [
   "1y"
  ],
  "brand:radico khaitan": [
@@ -1004,6 +1061,9 @@
   "1y"
  ],
  "brand:sbi mutual fund": [
+  "1y"
+ ],
+ "brand:sebamed baby": [
   "1y"
  ],
  "brand:senco gold & diamonds": [
@@ -2227,28 +2287,36 @@
   "biz:2026-06"
  ],
  "mixer_grinder": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mixers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mobile_accessories": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mobile_computing": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mobility": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "modern_retail": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "modest_wear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "modular_kitchen": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "moisturiser": [
   "biz:2026-09"
