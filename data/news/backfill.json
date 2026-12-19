@@ -340,6 +340,9 @@
  "brand:bank of baroda": [
   "1y"
  ],
+ "brand:barbeque nation": [
+  "1y"
+ ],
  "brand:bata india": [
   "1y"
  ],
@@ -379,6 +382,9 @@
  "brand:blue star": [
   "1y"
  ],
+ "brand:blue tokai coffee": [
+  "1y"
+ ],
  "brand:bluestone": [
   "1y"
  ],
@@ -395,6 +401,12 @@
   "1y"
  ],
  "brand:britannia industries": [
+  "1y"
+ ],
+ "brand:burger king india": [
+  "1y"
+ ],
+ "brand:café coffee day (ccd)": [
   "1y"
  ],
  "brand:campus activewear": [
@@ -433,10 +445,19 @@
  "brand:cetaphil": [
   "1y"
  ],
+ "brand:chaayos": [
+  "1y"
+ ],
+ "brand:chai point": [
+  "1y"
+ ],
  "brand:chicco india": [
   "1y"
  ],
  "brand:cholamandalam finance": [
+  "1y"
+ ],
+ "brand:choostix": [
   "1y"
  ],
  "brand:coca-cola india": [
@@ -476,6 +497,12 @@
   "1y"
  ],
  "brand:dnmx / netplay": [
+  "1y"
+ ],
+ "brand:dogsee chew": [
+  "1y"
+ ],
+ "brand:domino's pizza india": [
   "1y"
  ],
  "brand:dot & key": [
@@ -640,6 +667,9 @@
  "brand:himalaya babycare": [
   "1y"
  ],
+ "brand:himalaya pet care": [
+  "1y"
+ ],
  "brand:himalaya wellness": [
   "1y"
  ],
@@ -748,6 +778,9 @@
  "brand:kay beauty": [
   "1y"
  ],
+ "brand:kfc india": [
+  "1y"
+ ],
  "brand:kidzee": [
   "1y"
  ],
@@ -842,6 +875,9 @@
   "1y"
  ],
  "brand:maybelline new york": [
+  "1y"
+ ],
+ "brand:mcdonald's india": [
   "1y"
  ],
  "brand:meat up": [
@@ -1030,6 +1066,9 @@
  "brand:pine labs": [
   "1y"
  ],
+ "brand:pizza hut india": [
+  "1y"
+ ],
  "brand:plum": [
   "1y"
  ],
@@ -1073,6 +1112,9 @@
   "1y"
  ],
  "brand:realme": [
+  "1y"
+ ],
+ "brand:rebel foods (eatsure)": [
   "1y"
  ],
  "brand:red bull india": [
@@ -1162,6 +1204,9 @@
  "brand:state bank of india (sbi)": [
   "1y"
  ],
+ "brand:subway india": [
+  "1y"
+ ],
  "brand:sugar cosmetics": [
   "1y"
  ],
@@ -1195,6 +1240,9 @@
  "brand:tata consumer products": [
   "1y"
  ],
+ "brand:tata starbucks": [
+  "1y"
+ ],
  "brand:tcs bancs": [
   "1y"
  ],
@@ -1214,6 +1262,9 @@
   "1y"
  ],
  "brand:third eye distillery": [
+  "1y"
+ ],
+ "brand:third wave coffee": [
   "1y"
  ],
  "brand:titan eye+": [
@@ -1255,6 +1306,9 @@
  "brand:van heusen": [
   "1y"
  ],
+ "brand:vetic": [
+  "1y"
+ ],
  "brand:vincent chase": [
   "1y"
  ],
@@ -1291,6 +1345,9 @@
  "brand:whiskas": [
   "1y"
  ],
+ "brand:wiggles": [
+  "1y"
+ ],
  "brand:wint wealth": [
   "1y"
  ],
@@ -1301,6 +1358,9 @@
   "1y"
  ],
  "brand:woodland": [
+  "1y"
+ ],
+ "brand:wow! momo": [
   "1y"
  ],
  "brand:xiaomi / redmi": [
@@ -2539,31 +2599,40 @@
   "biz:2026-06"
  ],
  "pensions": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "perfume": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "period_panties": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "personal_care_accessories": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "personal_loans": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pest_control": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pet_accessories": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pet_adoption": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pet_beds_apparel": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pet_boarding": [
   "biz:2026-09"
