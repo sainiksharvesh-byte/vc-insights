@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:29:46+00:00",
+ "at": "2026-12-19T11:59:42+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,130 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of IVF and fertility are in the database; 2 were published since 2024."
+   "text": "14 research papers on Indian consumers of IVF and fertility are in the database; 6 were published since 2024. Research output on the topic changed +63% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); perceived risk, privacy and security (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); quality and performance (2 papers); perceived risk, privacy and security (2 papers); convenience and availability (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Sabine (1), Cognizant (1), Akasa (1), Nexus Venture Partners (1), Kotak Mahindra MF (1), Rossell Techsys (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for IVF and fertility."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Iswarya (Jul 2026), Oval Fertility (Jun 2026), JM Financial AIF (Feb 2026), Aye Finance (Feb 2026), Fractal Analytics (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNHA3VnhVQ0lzQ0kzTVBuNG4zanR4MV9vUnNlUnprSHNqRk9GMjhJaWpuRWN2NEdmeldlYXlac3BGMldoQ1NmaTFwS2UxbV9xNXlqTTFEcl84a0VKU1ZsYWdSZVR0MVdueU50RHJTalVtRWZuR1FhWHhZTHJvaVN3VHJEdllDTzZXaV9pcXpWZnJ1eVlvZEU4cGVvcy1fVWhNeVFSR3VvczhBWkhpbzlkTzJaRFZMSVFJckYyUVZvVkViM0MtdWJTZlJfUmNicTBDaXNwZ3RGemtpSUVmbVHSAeMBQVVfeXFMT2dJZm9aUUxia2t6UmRpX1JuWDRvX2VDTXJhOGhxR2psZ3ZObXZQQndoeWh2WEZncXJ1Yjd6ZzdWLVJCa0JnUW5uNGNzdTJ3c0hTSkZIRTl2Q0tDREx6R1JjakZwbmNOWTZ4dmNFcGU5VURCMEdQSHBBRFhmTDNwalVOdkg1ZF9GUVZmWDcxaDFRYU5xc3c1TU5tcGlhTmFaWEZOMERLSFNuM2ZZcEZsSjhWX2FyUG5DMWZEWDVpNEg4T3VoYjFRU1UxemxWc1R2SjA5T0FkdUNpXzlzdWtOMW5ROHM?oc=5",
+   "n": 6,
+   "text": "M&A headline, Oct 2026: \"Indira IVF in talks to acquire Sabine in nearly Rs 1,300 crore deal\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNFpoSzhaaVhzTVdOMzktUjA2dUVReF9NWXFjOXFNaWtJZTFwVzJkaVFlUkttRGltNFdMaFQtNzdnNEpsaW5ndmZZUnJsNTRPbGhpZ0VLSlJrbm5xMFhxS3RuZWk4cDRLdFJHRnJKazNCOU96UXcwVF90TVVMX1d6NmtGcDNvMzRfZjdRZ2NBU0VMZVJDV2NaTTB5MVZrR2hSVDVuekw3T3h1TEpmRm9CRkNTcVNrTVlKVzdmNlRDdFN4SjhHWHRlNUtkdUl1eG5WUXROYlNwZV9md2lQZ1puRGo3Mm55TUkwbnEzaWJLYjVyd9IB9wFBVV95cUxOZ05ucURpQ3pkSWJSenY1Vms5aDBqelVhMHJma1BzVjRiNnFibTBqUWJmWUNzYjc0dmVyU0k5OEFJY0pOUmlZSjNSUGN0ZlpqRWRJYjdyRXFxRXBtbnBOQlp1OGhSamlhU2djSDJQNENLWW9YWXBMSkFOUEdMVmF6UFpvV0h1c1lTaFN5eVlOTWtNMXFzZi1tOTVrcFlyU2Q3YzQwZE9qMVF1NUItVnlVZGJCR081UjBLZndOU2MxY1RZOTk3ZXhWcVJjZ2dXcWx6RFo4Mk8yNUpYSTIzS2F3bElqSVcwSDRjbkVUZzBPSTF2RkE1dFJv?oc=5",
+   "n": 7,
+   "text": "M&A headline, Aug 2026: \"Kotak Mahindra MF acquires 5% stake in Rossell Techsys, Carnelian sells 0.7% shares in Gaudium IVF\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa2pONTFjV2NGQ05rTTJTRVpvNlk4ZkxPTUkzNWNrNktOcktpQkkzYlZjeGo0T0FnRl9uYXVadDdEWUhFTUZHb1ZBSE9JM3NoWWpBd2J3a0xCWDVCUG9WenhKSjJKWlZWNlVQdExkckZVbmN1SVp0d294Z2VUbWZLdC0xaG9hbk9QaE5RT2hjZFBRS1lqR00wTzlzTlRRTW1kNmNJaDRkZ2kzVUpQWUJlU0poYUllaEpfMmRJTDc3c2pWX3lPeXhuZkp0aHZWQQ?oc=5",
+   "n": 8,
+   "text": "IPO headline, Jul 2026: \"Gaudium IVF Launches AI Signature Labs to Accelerate ₹50 Cr IPO-Backed 19-Centre Expansion Plan\" (Sahi)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSkVGUm96UExMVFdrMXVJYWFqYlhVVmg4U1pXRU10ZDUteTd0WUUtZXJzcThyUDloTUM4TlY2Y2c4UzNjaUlHQk5PZkcyYnRkODNrR2dreEg1OXc3aGlaQXUzNGVXSFA0ME4tOW84RkxEN2RsN1o5ZnltQm1NX2FpZEFFWXRWS1YxUTgtazBUZnRQUGJNX1dsRdIBoAFBVV95cUxPT3NneWExRVRYdFhoOWw1MU9ydHliMnlxTlgyUnpBVlJtd25pdndZa0dpMHpidnV2OEVuNDVBc3BqWmd1aHU0eTFDcjlKU0pOaHctUS14OWcyRVByN1MyT2ZsVU5WVWNZSVVfU1hEQWRoeXZWdDhscDFJY1JBYW5lNWgyODVvcGZ2MGtjak50MHM5aTlOc0J5OVdsU1ZJaWM3?oc=5",
+   "n": 9,
+   "text": "Funding headline, Jul 2026: \"IVF chain Iswarya snags funding from OrbiMed in maiden external round\" (VCCircle)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWG4yeGdfNGgzbE1aX3NjbHdXVFVFNVo0M0VQLV9ib0FjQjh5NVRScW9qR2RqZzUySFdNWTBrTWNpeHJER1dmdmRFRkJUOVBXekNjRDk2ckQzeVZTWk9wWnhnZl95RC0weEJ2blFpMEhiNmdjRUJVQ1YwVUJkbW9lX2FRZG9rQ3FoNFBzaWdVOTdlX2ZHN1VSdi1iSXJ4SHA3NDBnQVVyQUlFR2V3eG9EZllGYUVCZHhmZzZJ?oc=5",
+   "n": 10,
+   "text": "M&A headline, Mar 2026: \"Nova IVF Buys Majority Stake in Kerala’s CRAFT Hospitals\" (Voice of Healthcare)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0cwdW9hZS14QXpQb3F5dGF2RTBhV3ZaQVp2MTBvbVQ0NVNmRVliQzMwZmtvR2xFSlhUWkdQcU9NMEV3TVJ0MzlWZ2Roci1jN1hwV09PcUZySGNCcXFXRjJlLUZmX0NTMXE3c0lQUzlMamdJWU1HbnpHLXpac2RDajJNTWtlbEVYcGg4MW12WkZyby00dlVWb0tNQ0ZVdw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Nova IVF Fertility Enters Jaipur With New Clinic\" (BW Healthcare World)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY3lQSHBmVXhPYVJkUEY4MHRKT09tQTFzZlA2Zm9hWGpWMFJJZGJCRWE3S2hjNlJCUHk2SENFUWhZWGJLRkdsdjBBeGVNRURnc29xcGRGOGxJb1VyYmluaHRnNmhjTXk2b1dkaHZMQ1MxV0tzTU81ZUhNVnRpVWNNY1FESlFHZWRhWFdZY1p3WTdFSlo3cWhmeXBxZlBXRHZzcTNzWkQtbjNHRm56UzNvV1IzajJ6MzEydEN4engxalg5R1HSAcgBQVVfeXFMUGUwNzZ1ZmhwMG1FdE1iazZrY2cycUJzNTBwNE85YVlSTDZiT2tFSE1ZLWN4N0VjTFhxeVRIcnB0VUdlS2JYUW1CUldGWU9mcFg3blVjVVdpT2pxZnJmYzIxQ3dTSnZ6RF9rZFc1Q1czSVBBUnNPb2lQOVlWeUN5cGdQU0FHTnlvc0JrYjIyeFpwWEdVZmo5OHVVV3NnM290ZTBLWFhPZk9wVkxwcjZnQ3pBWHVYNUxSVzNsTktTMmxxSlY5cERDNFk?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Jul 2026: \"India’s push to regulate IVF and protect patients | Hindustan Times\" (Hindustan Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3RnUUNVYXpBZWJzNGZQODRCdVRjWWFOdFRlY05zUklCN0VtRzRBZDh4Vnd4ZkRQVlA1RHRnLTFVT3FDVGJkMXEyWS1SZUxFMUlOY0IwS2xkcUUwMXB1cGJva2FOQklZdGl2aFFIUExaQ3N3VjVpZHlwampGYUVDamhPek1jUmM3dXhQSlhnYkJaUXQwRk1ZbG45RmdyajBXbUZlWjZrOXI2ai1USDQ3d0MzMVJTc2RoLW1vcHlR0gHDAUFVX3lxTE1pUEdXdlpkZzN0NFgtMFVhalh2NC0zNWR6T1J1VnJHZEpobm5zSEdpN2tRWFlaM3cxaWsxT2VFQXB1VHVFRC04S09faEZDZkFWU094UVhXYlhTT2I5TFRqa1dpQmVhV0ZQTFhZTU1IUnpIY1BuenJFVXVOODhGb05GYkNHWWRCOTlrR3NJZ2hwSEJBRG9NN0Q2d2FDSVdEcnJnbTMtYURmU2N3TEtERmdUN2pDMk5OaklhVEJsdkF1a1Q0bw?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Jul 2026: \"IVF, surrogacy clinics must renew licences under new rules\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 24 funding, M&A or IPO headlines and 5 new brands named for IVF and fertility."
   }
  ],
- "facts_hash": "16c9f8dea77c",
+ "facts_hash": "6f534781d188",
  "id": "fertility",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of English Wikipedia content on in vitro fertilisation fell by 46% in the last 12 months, performing 19 points worse than a typical product."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for IVF and fertility in the last 12 months."
+   "text": "Research output on Indian IVF and fertility increased by 63% in the last 3 years compared to the previous 3 years."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name quality and performance as drivers of buying in 1 paper, while perceived risk, privacy and security are cited in another."
+   "text": "Buyers are most often driven by income, age and demographics according to 5 papers, while quality and performance drive buying in 2 papers."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "Only 2 research papers on Indian consumers of IVF and fertility are in the database, with 2 published since 2024."
+   "text": "Sabine, Cognizant, Akasa, Nexus Venture Partners, Kotak Mahindra MF and Rossell Techsys were the companies named most often in business headlines in the last 12 months."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands include Iswarya from Jul 2026, Oval Fertility from Jun 2026, JM Financial AIF from Feb 2026, Aye Finance from Feb 2026 and Fractal Analytics from Feb 2026."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    10
+   ],
+   "text": "M&A activity includes Indira IVF in talks to acquire Sabine in nearly Rs 1,300 crore deal in Oct 2026, Kotak Mahindra MF acquires 5% stake in Rossell Techsys and Carnelian sells 0.7% shares in Gaudium IVF in Aug 2026, and Nova IVF Buys Majority Stake in Kerala's CRAFT Hospitals in Mar 2026."
+  },
+  {
+   "facts": [
+    8,
+    11
+   ],
+   "text": "Gaudium IVF Launches AI Signature Labs to Accelerate ₹50 Cr IPO-Backed 19-Centre Expansion Plan in Jul 2026 and Nova IVF Fertility Enters Jaipur With New Clinic in Dec 2026."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "Iswarya snags funding from OrbiMed in maiden external round in Jul 2026."
+  },
+  {
+   "facts": [
+    12,
+    13
+   ],
+   "text": "Regulation headlines include India's push to regulate IVF and protect patients and IVF, surrogacy clinics must renew licences under new rules both in Jul 2026."
+  },
+  {
+   "facts": [
+    14
+   ],
+   "text": "In the last 12 months the database holds 24 funding, M&A or IPO headlines and 5 new brands named for IVF and fertility."
   }
  ]
 }

@@ -1,66 +1,121 @@
 {
- "at": "2026-12-05T04:21:40+00:00",
+ "at": "2026-12-19T11:40:23+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#players",
+   "link": "#trends",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: AAHAR (1), Nestle India (1), Annapurna (1), Andri Agro (1)."
+   "text": "Readers of the English Wikipedia article 'Convenience food': 37,079 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Breakfast and convenience food did 1 points worse than a typical product."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORGpfNW92Y05iOU1hUEF2ZE9XVDF4TDl5ak1EQnpQNkJnMTJ4bU1VaWpiVmNTbEttOHl0Zk8yaGRFaHkybWEyTG9WMFR6UG5hZ3hoeHRTc0dueDZiMzU4NW9BTzk5UDItOGQ2VzViVVBuVzg0eFJuTXlGNlI2OFdZOHgzQzBJakRsNm1SeUNzcmVYRnRCclF4S25NTFRlSWlUWldiVFJn0gGrAUFVX3lxTFBCQy1YSl9QV3JaNWg0dnlDWmpTYlpCeTZUV2wyWDVXajJpOVpabVRtMjNvQUNORFBmUm0tZWREODlQSHpGekVMUzZfUVd0R3FXMTlQRUYyQmRfanN6QnBoRy1FVzhDbXN2bFBIRy1KbWY5TzN1N3VWNDlWellRbFozUVRlT2ZnbDlDZ1NvcHdaTVFzRF9IaWh6bHR3bXBIY3ZaVzZyZHJQUkpJYw?oc=5",
+   "link": "#research",
    "n": 2,
-   "text": "M&A headline, Jan 2026: \"Packaged food maker Annapurna to acquire 75 pc stake in Andri Agro\" (ThePrint)."
+   "text": "192 research papers on Indian consumers of Breakfast and convenience food are in the database; 67 were published since 2024. Research output on the topic changed +78% in the last 3 years vs the 3 before."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc3V2MWVYajZYXy04eWJUWXNtcWJxT2NBanNySlBVTkU4Z2R0TVR0elRoelVRSG40LTdmd0RMQ0tRcGdPVjBRVVVuQUp4MTJXSXBxSS05YzM1V1pQWmNXQjdEd2hMajBfT3BySXRvMWhYS2d4QUE0dXRKTmhVLWttYlltT3hNTDhJQXpoMzJoTEhvMXFGSEhQaklXVnJjbDdaUUh0cWM2VGpTblJacDdCb2RIbTNRRU1Zb281N3J6RW1ET0txckZ6SU9lT0FJX2V4aEtrYndiYjRJZ2M1aF9r0gHkAUFVX3lxTE5rYXltMktUeDVvNDhCYTJqYkhSSHdzME5HM2tlYjkxTDBXYUgyQXJDSXlIcFJtZUdFM09JdHlRZUk5TldqRGFpaEJhZ21IWWo5UGN2dXNRMEVSSllLdndNQWgycFZYeDg2OFF1dkRHZ0dxV0JhTVpQdmJUdmFCQ0ljVXhRZjkyeEVPbzBIWS1yVFdILTV4dUxlT1lnaDBxS3VJYk9MbVROQ3I2NWhpenI4UThfcEZwSVZWaWtydjV0dmdYR2dzanlNdTJyZDd3V0dhU1VYbGhtYTNFazhlZjRNRy0tNg?oc=5",
+   "link": "#buying",
    "n": 3,
-   "text": "Regulation headline, Nov 2026: \"SC orders separate warning labels for high sugar, salt and fat in packaged food\" (The Times of India)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (55 papers); packaging and labelling (47 papers); income, age and demographics (42 papers); price and affordability (40 papers)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOem1OLTJlQmlQRFJSX1JiMnJtZ2NJOXMxUXlhM2N2dnJGd1FNTmhHcFZYRFFMWEpSeTlENXJyY0pvX0lLZjFCUlZLRVlqZVlnekxkUFAwaFg0VzY5YTVlaFRTOWpxbUl1S1VzLTNuZnhUaHBaNWtOTUV6Vm1jX3pkY2dybHRzbVI3bmZMZG1nUTQwSVNjT3pSNFlndmptQnNpa1p1QTBWeEk0ZTB3alJvNk9lME5oM211SWhvel93LWkwdmd1NjVDbWxoMVpVUmpVM1F5bmNRalJaSUhYemN3aUpvTi1NMDRVWnY2X3ZROHJyM3U3SDRzYmdyMTFPZUlwWTZNczBHWU1PUdIBjwJBVV95cUxOVnh0cWhUSm0wdC11Y0FnZGlTekpib25yM1hlM0swcFViR1A2YzNaYzVRZGd6T0h2clFvX3lmMnlQOFl6a3dDSmE0ZmdhRkhBNnFEQjBIbUVQd0pUWmZZc1VUbzZ1RUVvblU2U2RiLUdXNS1yR0x4ZFZQR2laN3BGdnB0VXVuazNYU0llSjNGR2dpaEdzN0lVMk1NbUhKVEMwYlpIaE9KaHpqczRPNE9PTWpIRi1XUk8xN0w2N1BKYWpGbTNMRDl6SGFQVHZVazJYdkZUN01BQXFiNnYtU1VhaWZWYldWTUVQSWg3TzBHNnJlY0xYRUszWkZMN3NPSHk1aTlNOGpzR0R3MVVsM21j?oc=5",
+   "link": "#players",
    "n": 4,
-   "text": "Regulation headline, Nov 2026: \"Hexagon makeover: SC directs FSSAI to implement new front-of-pack warning labels for packaged food\" (The Economic Times)."
+   "text": "Companies named most often in business headlines in the last 12 months: Maggi (11), Rasna (5), Saffola (3), Protein Pantry (3), Alpino (3), Apax Partners (3)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Breakfast and convenience food."
+   "text": "Brands the news calls new in the last 12 months: Licious (Aug 2026), WeMe (Aug 2026), HyFun Foods (May 2026), Waterful Zero (May 2026), Rasna (Mar 2026), Goat Life (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTJvSG5vbTFKNlp5ZDRIMXRNenhwUUNEeG5iQmJqaXc5a3N5YU9MUjBkX0s0dGJnQ1lWeW9OVHo2TWlsLUVVMVVuMFVqSWJ1R0Q5SHRYX19ZelpOSFNiUzB4cUxOeXVrcnN5Um5vbjFuRE9waVplRjk5UWtWWk1hRG16VERiSmVpcHk3NkE0TUFUZUhmVjhvU2hMVWZRMUY4YjAzQmhIcmc?oc=5",
+   "n": 6,
+   "text": "Funding headline, Oct 2026: \"Protein Pantry Raises Rs 9 Cr To Scale Frozen Food Brand\" (BW Healthcare World)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWThCaW9EVDZUaFU0eTJDbzk4S1RTWW1VOVhwUm9tREp3dWVHR00yYndRU0pEU3JXTjVKcjBqNU53VjNWaGQzNVFDYnNyWTJyeTlvQmV5c01CbnptUktVTkJ4bjZlRTd6cEcwYVk3RHdCWUhUbG9OaVYxQmtXcUIyYW5HbDJDRkt0M3k0Mm04SlFvWnB4dDlaMzhBbWRjZjF1NDZtOVc5c1VhaXZCOHZfOFdfNU1IQms?oc=5",
+   "n": 7,
+   "text": "M&A headline, Oct 2026: \"McCain Foods acquires Indian frozen food company as relations with Canada thaw\" (The Globe and Mail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNXzhuSXNrZWxlUWEtOGJ2UUhCdW5OemZ6V2VFQ1hydm5IUlNxSmdyRDFmQ1FfRWVaa0VSRVdodjlpQm96MEVId3l3M3VlTkRhby1SZUx4Z3JyVkM0VlowU2ZVQWhSYkltTkU0Q3k5cmpSOXVKN0NSVU1JVjZBLUlPbjJPbTlsQnBqNFZ3OWhmUkFnY0dsc1FGWFpWdjN6cnlzT1V6WGkzV0VOUEZUM0N4V3hUUXpEU1J1dW9MS01iUURNVk1lRjR3N3YxNmVsankzQlc4QXl6WGZRWGRfRVZz0gHfAUFVX3lxTE1fOG5Jc2tlbGVRYS04YnZRSEJ1bk56ZnpXZUVDWHJ2bkhSU3FKZ3JEMWZDUV9FZVprRVJFV2h2OWlCb3owRUh3eXczdWVORGFvLVJlTHhncnJWQzRWWjBTZlVBaFJiSW1ORTRDeTlyalI5dUo3Q1JVTUlWNkEtSU9uMk9tOWxCcGo0Vnc5aGZSQWdjR2xzUUZYWlZ2M3pyeXNPVXpYaTNXRU5QRlQzQ3hXeFRRekRTUnV1b0xLTWJRRE1WTWVGNHc3djE2ZWxqeTNCVzhBeXpYZlFYZF9FVnM?oc=5",
+   "n": 8,
+   "text": "Funding headline, Sep 2026: \"Delhi-based frozen food brand Protein Pantry raises Rs 9 crore from Sharrp Ventures, other investors\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmdDMWo1SlZ5dzIza0E5RFlMOHRHSXJCTG52a0tMSndhd25FSXZzbzJ2ME5pM2dzeFZrX2N3NnBuVGZLX2V4b28tRUg4WkFON0dmZlR4ZW0wYjNMSkhVVldvcXVEWm5tNGN0UENBU01GdmJKQjNvbEtjZWhib0FYOTZYYTd2c1FBNXpOcnozbDhlYkVFUkhKWVBWRHk3MVgzYnQ5SFppNENXVy1vemNYU0YzT2huM1oyMFMtSGgxMWw?oc=5",
+   "n": 9,
+   "text": "Funding headline, Sep 2026: \"Protein Pantry Raises Rs 9 Cr Seed Funding to Scale In-House Frozen Food Manufacturing\" (https://ascendants.in/)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmNSTVIwa3RTVndmeXpFN1czLTVNcjlYZ2l6ZVJpbXhZY1A3WGc3c21uSlptN25qMklxWElzRVVSQ3hJcjBYYUhBa3FUak9rNEpraFZ3TlpVTHExQWRvNGllRnpkbGxXRXZDVnF2VXZIR1B3ZGFaSGh4V0U4OU8yNFVlNE0tQzdNWUVGa01wUnUydHNOQWhJ?oc=5",
+   "n": 10,
+   "text": "IPO headline, May 2026: \"HyFun Foods Eyes 2028 IPO Amid India’s Frozen Food Boom\" (Kotak Neo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWkI2YTdjQTlvWWRUV25ENjV5bjg3NE54VTB1NFpydnhLSjNPaXdCMENNZjlwbXhyRHcxSU5XVUliWDlaZzd4UXJ3ZHkxWHRtZFk0dU51T0NkY1M1Nnd6SXJzTkRMcjBTRUJZa3F1T2U0WUxrUXdGVUZLZDdYV3dnbkpqZE8zcVp4ZlNMMFN3YTk3R3JMVWNick1yTkI4MTlLYUJVSkhmdEV6em5sUXdkaEVBR0FRZEU?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Marico’s Saffola Masala Oats Launches ‘Kuch Light Sa’ Micro-Drama Series\" (NUFFOODS Spectrum)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1JuTXFXTldJb0VfQ1JDNUF2a1RkaUJvcHFoMEhKZzlTWXpxZnJrejJhZnRpRVluaFJmeFRhOTZOQ0RiaGhrcmlDcXBXV01GaEVLVHFTN3F4VzNBU2h0b0xTSmJET2x4U0FTQzdtUGlrQUtpRXliRDY5SG1BOWlQRUJwOGE1TzBqTGVfbEUtaC1FeFpkbXdVckRFRlVpSVNFNjF6Vi15OFk1UWJxa3kzV1hGU21XNmxOWHRxOFEtZDZreXVHWEtyYjE4VHEwUVgtdHVDSk14OVVjWk1uWmEw0gHkAUFVX3lxTE5ud3Bza2dLUUpzc2tFV285SzVmZ05VN1RZbm91Xzcza2lZVzh1OFpqWnNFLURVbFAwUG5ydXZyUVFWLUNDeVVha2ZIWEkycG1aSVpDTmJrSDUyZnFGRHNaX2VpbTFKWlZwd1ZteVJEWGtjVFdJNXFlRTBWb1VVal9Fa3g3bzdIMUs5bUg0bG42bzgtNFZlbWpMYW1JcmNqN2hzOUdKTl9RbmN5Y2s0QzRKUVk5bzlibFYwSDljS294WVl3MlJLejk5V3Y5YlU1M1lGWEtrUDFwbFZiNjh6UG5wVlIzUw?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Saffola Masala Oats launches micro-drama series ‘Kuch Light Sa’\" (ET BrandEquity)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnBhM21FX09XcHdPUDVmZjU3TWxnd0diZHgzTHJuc1ViTFM5TjFGSWN5YUxob1NvakZRZ19yOUhmdXQ4VjViVmItSGVpZnRhSVprSDVWQTNCaDA5TV9qZWx1SHVwWFo3SHVKbk5lU2FwamgzaDFXcU9NdmRNYi1CaHV6OEhGWWQwV2hoUXVSeDhtT2lUVVlCdXJSdWx3Um1jMjBFb1RkVXRrUzZoUFRqc2dIVVh3UVpvYmJ4RDFTVG5iTXFuU3JxclNWQU5YNDl1T1M4LVAyOTZSd9IB2gFBVV95cUxNZnBhM21FX09XcHdPUDVmZjU3TWxnd0diZHgzTHJuc1ViTFM5TjFGSWN5YUxob1NvakZRZ19yOUhmdXQ4VjViVmItSGVpZnRhSVprSDVWQTNCaDA5TV9qZWx1SHVwWFo3SHVKbk5lU2FwamgzaDFXcU9NdmRNYi1CaHV6OEhGWWQwV2hoUXVSeDhtT2lUVVlCdXJSdWx3Um1jMjBFb1RkVXRrUzZoUFRqc2dIVVh3UVpvYmJ4RDFTVG5iTXFuU3JxclNWQU5YNDl1T1M4LVAyOTZSdw?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"MTR Foods enters micro-drama with 10-part series for its separate idli and dosa batters\" (Buzzincontent)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdWxoYWMxOC1WOVdYX0xBMGVyRDlBM0Z3T2o5RjdudDBTTU9Vcm1PZEplc0t6UDRyLWZHQUw2c0RtV1ozdk1wV0h4OVpUX2NWdW5yb1d2ZEhjZ3dFY3lXY1RGSVlncTE3TVVyck5WTG1ySEpTc0ZodUxWdjBlbERqUmZvRDdSVkRzbl85cnYtdXJKdE5HU3ZIS2p0X3ozNXRPVmloVGxDb2NXZDU5eGNEUDN3?oc=5",
+   "n": 14,
+   "text": "Launch headline, Nov 2026: \"PepsiCo India launches ready-to-eat snacking kits under Doritos, Kurkure\" (afaqs!)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR25rN2Q1VGJiZmppQkRqRVV3U2JkbTNCZnBYNXAtYkc0RnI4dk83NTVMUDdweDYwRWtZcjBoTDlLSWJ5T0w3MTRHSmxDMGNMdTBIWjhIaEFUTU9KZ21Na25fSXkwTGREczVURkl6aU82MG9wcVJKSWtyYjdxNW5WZWFUNHVzblZvX1E0S2ZxaExwb0k?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"India's Packaged Food Boom Faces a Tougher Label Test\" (Industry Odisha)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHlGZWI5dVNQdWNwcDBxaW4yMGNvWGNZamNtczVYdTlSYjczVDRkb3BrOG5ZQlJVdTlOQnhlUFMtREJ0RTlIblQtZTBNOGVMUFhuckZMa3FUWkRnRDZPV0U5NkdhcmNqVGgzVkMtRDA2RjVqSXhMNzdmanQ1QmtoRC1McjNDWFBNVHZ0U0phSHRGbEg1TXU0N1JnNGQwZFJXOTFHcmFJLWNQdnNYcDd5blo4Y0xxSG9JbjdONjF4dldyTHF6VmwwX9IBzgFBVV95cUxNSjFHeXNLM1hqaFpwUXduWlYweGdyQzhaWU45SE1sZkpPZWFTNlVNZVlkRndlT0pyb2dTb3NaVmluSFE4LTdsbzFob3ZLMnNSSzlmbnhyd2U2WmlwRXF0ZWhCUUhKZDJoU0doWGMwYzhENWhpRXhSUGNndElGQW1RRmJONDRnenJOZndoSF9jNDZySlM0alhyQ08zeHdGNDAxVk5BanhaSVQyR2hOYkpUVVhkanpKSXRhVlZqNHlQaEhQaWVRcHlBNVpSaU1XZw?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"Four Packaged Food Products Face FSSAI Action Over Pesticide And Fungicide Residues\" (Lokmat Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 8 new brands named for Breakfast and convenience food."
   }
  ],
- "facts_hash": "a91b1326c5a6",
+ "facts_hash": "2bda9403000c",
  "id": "breakfast_convenience",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months are AAHAR (1), Nestle India (1), Annapurna (1), Andri Agro (1)."
-  },
-  {
-   "facts": [
+    1,
     2
    ],
-   "text": "In Jan 2026, packaged food maker Annapurna is acquiring a 75 pc stake in Andri Agro."
+   "text": "Research output on Indian consumers of Breakfast and convenience food changed +78% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Convenience food' dropped -28%."
   },
   {
    "facts": [
     3
    ],
-   "text": "In Nov 2026, the SC ordered separate warning labels for high sugar, salt and fat in packaged food."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (55 papers), packaging and labelling (47 papers), income, age and demographics (42 papers), and price and affordability (40 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Also in Nov 2026, the SC directed FSSAI to implement new front-of-pack warning labels for packaged food."
+   "text": "Companies named most often in business headlines in the last 12 months include Maggi (11), Rasna (5), Saffola (3), Protein Pantry (3), Alpino (3), and Apax Partners (3)."
   },
   {
    "facts": [
-    5
+    17
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Breakfast and convenience food."
+   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 8 new brands named for Breakfast and convenience food."
   }
  ]
 }

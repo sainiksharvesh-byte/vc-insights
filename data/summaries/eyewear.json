@@ -1,6 +1,6 @@
 {
- "at": "2026-12-12T22:01:10+00:00",
- "dropped": 2,
+ "at": "2026-12-19T11:56:29+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -10,22 +10,22 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "23 research papers on Indian consumers of Eyewear are in the database; 7 were published since 2024."
+   "text": "24 research papers on Indian consumers of Eyewear are in the database; 9 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (6 papers); health and safety (4 papers); appearance, self-image and status (3 papers); perceived risk, privacy and security (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (6 papers); health and safety (5 papers); quality and performance (3 papers); appearance, self-image and status (3 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Lenskart (11), Sunglass Hut (3), POP MART (3), Rawbare (2), Brookfield (1), Eyewa (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Lenskart (13), Sunglass Hut (3), POP MART (3), Titan (2), Rawbare (2), Brookfield (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: ₹3,327 Privacy-Focused Sunglasses (Aug 2026)."
+   "text": "Brands the news calls new in the last 12 months: Lenskart evolv (Oct 2026), ₹3,327 Privacy-Focused Sunglasses (Aug 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVk0zaUtIX2REWm0yQU1VNTk4Rlk4Wm9waElibVdPeUo5a2p1ZFJaZ3FXSm5rZHN3NXhtZG9qOTdEUVptaFMxYW9NVXhibWFGc2VERVdfQldLS2lmVVRTYVRBb1A5YjNpdUFrdkRRSUd2SjRPVk56S0ppRVR0R2c3MmNFd3FCQ00zMFozdGlPeUY2SnlqbHd0dHFjV1lFZVhLOHphTmN1N1VaSUM1MUIw?oc=5",
@@ -33,74 +33,86 @@
    "text": "M&A headline, Dec 2026: \"Brookfield nears deal for stake in Gulf eyewear retailer Eyewa\" (FashionNetwork India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb1ZnUFJvQk5Pc1ZmRXd6TkFweG5BRHpFYlJfVmFJUTVrYkN2aWVEeDl5RjRSVjMwYk9ZSWZ6TWxOSjFnaEtWLUs4eVlTSHhGYTkyUmpEeEpGQkYzLU5UZlJKc21hU20yQ3hoaE5iLXhuNVVvSWxReF9GejJDSG8xa293aUYzVnp4TjdfYUhLb2l5dUlNUi1MaUZHUGpXbjAzTXdZdDJzR21YeVh3bzVxT25xbUtKUU9hajRESVRoY1hzTVRXNkRjZC1kcVPSAdIBQVVfeXFMTTRrMDhyQUtBbmZUTENuaHJuMVpKcXhZOEFKOG1rNXlNSlN0N25WVW9kUmNoOWlTYzNzU2NaVnJ6X0ZqX2k5NmhQa0Y4YUNES3B2bmdFZ1pzUVVvUkE4Q2tKeXdZSWdsdGU5N0w1VTBqdzY4R0M1d2hmZV9oNVJfQldMcVpjaXNMaEthU1hFa3FhV0w5Y0cxQk93c0hZNjdNLWw3Vm9fdFFMOGNBZGxTNFRzZ1BxSG9lVmI2U1N5Vllvcnl2VjNmaFRscE9nM0t3WGRR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUVV1SS1ETTc1U3NGN0Ruc0tJODRoYW9uTGh6cTVtOEx3c0FBTEJMaVZsRG95cUlDRlpDZ1lGdE5tdkhiSW94Yk1SYjloS29TNFRSRnJDODNWVHlaWC1ncmVidnFVOHRqdUlLZ1QzT216R0hXU3dOZlRHdmhRSmVRNDJuTnFNVVR2aGIyNzI5UGRBalpFeEE?oc=5",
    "n": 7,
+   "text": "IPO headline, Nov 2026: \"‘What we have done is not enough’: Lenskart CEO a year after IPO\" (YourStory.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsemtSSmMzY0xPVVFWbTNkSklPQkZjUWh5cW9SekI2djZvNjVQTWlRZF9EVGlTdy1fVFdUT1JXV3BFeW51MUc1UmZ5MExMNFNaWjBwWVhNR0UxRm9yQ1dPYzd1UnA3dw?oc=5",
+   "n": 8,
+   "text": "IPO headline, Jul 2026: \"Dynamic Eyewear India IPO: Check Issue Date, Price Band, Review, Details\" (Kotak Neo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb1ZnUFJvQk5Pc1ZmRXd6TkFweG5BRHpFYlJfVmFJUTVrYkN2aWVEeDl5RjRSVjMwYk9ZSWZ6TWxOSjFnaEtWLUs4eVlTSHhGYTkyUmpEeEpGQkYzLU5UZlJKc21hU20yQ3hoaE5iLXhuNVVvSWxReF9GejJDSG8xa293aUYzVnp4TjdfYUhLb2l5dUlNUi1MaUZHUGpXbjAzTXdZdDJzR21YeVh3bzVxT25xbUtKUU9hajRESVRoY1hzTVRXNkRjZC1kcVPSAdIBQVVfeXFMTTRrMDhyQUtBbmZUTENuaHJuMVpKcXhZOEFKOG1rNXlNSlN0N25WVW9kUmNoOWlTYzNzU2NaVnJ6X0ZqX2k5NmhQa0Y4YUNES3B2bmdFZ1pzUVVvUkE4Q2tKeXdZSWdsdGU5N0w1VTBqdzY4R0M1d2hmZV9oNVJfQldMcVpjaXNMaEthU1hFa3FhV0w5Y0cxQk93c0hZNjdNLWw3Vm9fdFFMOGNBZGxTNFRzZ1BxSG9lVmI2U1N5Vllvcnl2VjNmaFRscE9nM0t3WGRR?oc=5",
+   "n": 9,
    "text": "Funding headline, Jul 2026: \"D2C eyewear brand Rawbare raises fresh funding from Teamology\" (ET Entrepreneur)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWU3TUNHdnpaQU4wd2N5bHdYRjdxcHhWdnRfY0dPN0dkV1NJaTFkM3BvbDQ5UzdoUFloU1U5U01TM0N1QWpsRGhjdEV1UVh4amtVT2c3VDJGMXNjcVpyMDdwT0pNenVRRFN2X2dCeHBzelBXQWJJNXRtVmxDSGZqUHZBVmZRemNVaHZ6U0NpRDM?oc=5",
-   "n": 8,
+   "n": 10,
    "text": "IPO headline, May 2026: \"Lenskart IPO: India’s ₹1.5 Trillion Eyewear Market Revolution\" (Kotak Neo)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1A2NllOWnRYci1EX24wdmFTYWZTNWpHWVFWVHlLRmZYNVRSdURwVnVQYVNMbkNMRlU0QkZRVDIxbjB0cmk4cHd6c0VlanJYYUNWUElyVnl6OTh0R2xFckxwX3RHVi0xWlloYmxlTzJ6dW51REwyRXNxUzU3S0tYMVBibUlIR1Z2NUV2Y0RNWnJpWVVZRmlYVHM2VjQxRWhiaDZRMW9KaWNycWhNQUphOEg2VkQ?oc=5",
-   "n": 9,
+   "n": 11,
    "text": "Launch headline, Nov 2026: \"Warby Parker Q3 sales climb 10%, prepares intelligent eyewear launch\" (FashionNetwork India)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV3UxdlZINmtJRlotUXhyV3M0OUFVdl9sak1heklWY3M0YldiTnNHZHRqd2pRaWtSZnBLSTZuRTRFZnhSanRla1l0aklPNmt5QkxlQW5tM0V4MTJpZHNDSzhCNVl3Vmt0ZmtJaF9XTVFFaEhQS0NfcDA2SHRINC10VnFKZVY0cUNaZ2tlRk8xY1FMYjFTZURVWGtNMjFJYU5vOVZ1SW9NSk9EdFE?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"Lenskart evolv unveiled in Mumbai, Redefining The Future Of Eyewear Retail\" (India Education Diary)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02aG5Fc2xNWFNON2g4RGdKMXlYS3FhNXVMVWtRclFnNE15cllaWGhaWkRteXN3WUw5aHJTcW16S0Zmdnp3TmlJaEwweG1zQmt4MXFmNTduWlNPQ0ZSNjVfbk9GYTk?oc=5",
-   "n": 10,
+   "n": 13,
    "text": "Launch headline, Oct 2026: \"Aryan Khan and Gauri Khan celebrate D’YAVOL X Eyewear’s entry into India’s luxury retail market\" (IFAB MEDIA)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPS01TZVpVaHMtUmtvRXdmVnFGd2txZThkRHVKVUZTNWtqcW05X1AtMzZHWGMxcTZXVE43NmNMeWJTbWVwZ1l1bkF5aVpFVkZLR3JCRnFUNHowM081WkhtUV82T1dZcy1ncVRaM1haT016dWZUdEcyV0JHMTYxREdWYTZiQzhKSjdzLVQ0eWIzZ0RCandCRkwxYk5iZjBiNkdMME5tSGNVbjZTbUQxOVZ1VVRJVlppNnZGUDFiM1Q0Si1fc2taVEVnNEtya2tGeW52WTZYLXBUNVVtOG5OLXFkS002aHRiTl9CdWN6ajZDZ1E3QdIB9wFBVV95cUxPZmg3MVAydHAtMk5aMTRPYXp6S1FrS0pvenkwRkt6bTNCOUVwZFV1clhQMUlGbEg3VmNHTUdhSGhpVWl0a1RBUUpZRy1oSHRVLXZLczYwR3NHVk9wN2dPQWI3eGxpSjN2UTZpbTE1Q2VmMkhJa1hibDJKeF9vd1V4cVlfS09wcXRObE5zcmhZN2xXQmJsLXVKNUNBSzcyT3lmRW5CVldlRFhneXdaMm1pR3VIeUhlQndka08wcVZ3R3pINksyTzFjdWl2c1lmZGJhcGFVS3A3MTNpUmhfb3FKdEQzV0dqbC1mTDV1TUtSNlFPQ2xIa1hR?oc=5",
-   "n": 11,
+   "n": 14,
    "text": "Launch headline, Oct 2026: \"U&i launches Sonic speaker series, wireless sunglasses, neckband and power banks\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQXNnOHNDdjV2ZzJWd0lpdGluU2p2R2R2QzRnNk1jLW8xT0RlNXpjeDdaNll6SlVMSGtjUHhrZnNwYTdsRVMzMmxHY3R5eXZDelRQMWlnSkc2Vnh5UkhhSVEzc2RjSUd6dUhvYzdOWGpPdzBvUjU4dmtwdkNMQW92Qkpac3ZzWnVFSUdGLWxHd2hHYmozMVJfT1dyeDdzTlE?oc=5",
-   "n": 12,
-   "text": "Launch headline, Oct 2026: \"Sunglass Hut Launches New Store in Bengaluru\" (Indian Retailer)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPODlRTThwdzVaZVd0NzlSSm1qZFBkU3F1V3h4NWRzUWxLRnVHd0ZMQW1CRmRDUDF5eEpNcFhOS2hGd2YxQUN5WUs2RVpJdDFNQ3dGUVl0VlkwTDlWWi1GRl9XaHZaaWhiNkxIOG90R3QySV9waWhGdkRoNnNRVlQ5Q0NnSHVIaHRXaGxGNEJYaXFudGFGdDluUkpDdEZTZVlMZzgtM3lfdU55cHJYZTVhNmFfVUtGd2o0ZTNQVFJma2QwbjRWRktYVGwzQUk5VXhLSGxGaHJ6bG5lNHM5cHQ1NVZXcnNhcmpIYXU3VThYampfRFlhT1F5VzFwcWF4d1RWMlBhdEVUY20zSkJjUnfSAZMCQVVfeXFMTzdfY3NlOGszMEdMaE5iNnpJNm44S1V1TFRiOGVncF8zbEpjTTlQUUNWRlZ5bHg5M3ZrdWJ6MElQcHVBbWc2Z05MLTl1UFg5SFZWbDBkOXVid1ctRGpxQzZvcjZnRnhna3lEaTBKd2x4dkJsbGN1cUIwOTlINmh3N0VwT3JLMUZMWWhHX0FhR2J1REhFNno0V0lqa2dpeEpZX2VPRFhSc0wyVHhZRnFhdThTN20wemI1VnRId093dWMzb0FVdkYwaE1uMUE5WWtlWmNMbUVoN0hZYVYyVkpzZnhxVFRUQmJTU3l5Z2RLS3VJTnRSdm9CYzd6Q0VVS3JzSEdYLVpubWIxSkZPMkxXWk02UWc?oc=5",
-   "n": 13,
+   "n": 15,
    "text": "Regulation headline, Aug 2026: \"Lenskart’s Meller sunglasses are Ray-Ban of the future, says Jefferies. Here’s why Wall Street giant is bu\" (The Economic Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUpZVUludEZhdjBYa1ZsVGRGVHBwWUE3eDV6UmhMZHBRNmJCcEtLNGRNX2VVTzVXc3p6emZheC1nM3hpTHMwdnloanl0V1lWRjNfMkhqbGZrZnp6LV8wcndvVUdJYmROcHpFTlIzbDhHUk9kNmsxeHRFQmhpcWRfZUdQWXk5dFFCdVVUTkdEREpDdVRkXzNpRXpoZWtrWVRydE4yVGZTdWJndXhZamFyWlJsYkd2U2M?oc=5",
-   "n": 14,
+   "n": 16,
    "text": "Regulation headline, Aug 2025: \"Ray-Ban Meta AI Glasses Poised to Accelerate India’s Smart Eyewear Market\" (Counterpoint Research)."
   },
   {
    "link": "#entrants",
-   "n": 15,
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 1 new brands named for Eyewear."
+   "n": 17,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 2 new brands named for Eyewear."
   }
  ],
- "facts_hash": "99515cd136a0",
+ "facts_hash": "a6a11d0efe46",
  "id": "eyewear",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
     5,
-    10
+    11,
+    12,
+    13,
+    14
    ],
-   "text": "Recent activity includes a new brand launch for ₹3,327 Privacy-Focused Sunglasses in Aug 2026 and D'YAVOL X Eyewear's entry into the luxury retail market in Oct 2026."
+   "text": "New brands and launches include Lenskart evolv unveiled in Mumbai, Privacy-Focused Sunglasses priced at ₹3,327, D'YAVOL X Eyewear entering the luxury retail market, U&i launching wireless sunglasses, and Warby Parker preparing an intelligent eyewear launch."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research identifies income, age, demographics, health and safety, appearance, self-image, status, perceived risk, privacy, and security as the most often named drivers of buying across six, four, three, and three papers respectively."
+   "text": "Research identifies income, age, demographics, health and safety, quality and performance, appearance, self-image, and status as the most often named drivers of buying."
   },
   {
    "facts": [
-    2,
-    15
+    17
    ],
-   "text": "The database holds 23 research papers on Indian consumers of Eyewear, with seven published since 2024, while the last 12 months contain three funding, M&A or IPO headlines and one new brand named for Eyewear."
+   "text": "The database holds 5 funding, M&A or IPO headlines and 2 new brands named for Eyewear in the last 12 months."
   }
  ]
 }

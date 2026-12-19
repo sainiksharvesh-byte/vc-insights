@@ -1,44 +1,106 @@
 {
- "at": "2026-12-05T04:50:12+00:00",
+ "at": "2026-12-19T12:25:42+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Digital and neo-banking are in the database; 0 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Neobank': 60,457 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Digital and neo-banking did 5 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "838 research papers on Indian consumers of Digital and neo-banking are in the database; 409 were published since 2024. Research output on the topic changed +153% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: usefulness and ease (technology) (9 papers); convenience and availability (8 papers); perceived risk, privacy and security (8 papers); brand image, trust and loyalty (6 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (228 papers); convenience and availability (207 papers); quality and performance (192 papers); brand image, trust and loyalty (143 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Bank of Baroda (4), Bank of India (2), Reliance Jio (2), JioPhone Prima 4G (2), DBS (1), Union Bank of India (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital and neo-banking."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: OneStack (Nov 2026), Freo (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa2hjcEs2ejJrNDMybGE3cUwzbWNFSnJZMlhlbWJIZlBFSXNsZTRSaVdmNUU3dUdEQ2UxZnhXbDkyN19KSGhsQ1ZiM2xUZ1kwVW01bGZYb1M0b3pyLXc2OEZPQzgxWUxKUHBDcFNNaEFVQktDUk1CZTRMYTg5cHlYRkJhNURVLTkzN0tsanNpa01ubGhLTXhOZzZrdnBiTVNKbUtyZURYZG1maXppLThBRjRPRlh6cnBacFVIYXg3NUt2M0FEWXh5UjhLYTNxSllmbkpENkQ0UjNLQktqc1JzMnJvQQ?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"OneStack Raises ₹12.5 Crore to Expand Digital Banking Infrastructure for Cooperative Banks and NBFCs\" (Indian Startup Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUEtSXIwVkFXS21zdXFsbkpjc0xjUWNsaU1Yc2VLMFRraE9wcEU0QzdETlc0aTh0bXBXcHVMN2YtZ2RHLWk0VXZURGY1ejRSbFRQQTlhVTlRTndNVUNoYjc5czFHNEhFcWtWc1p2aXo4WkxoQjY4aUxEeG8wWWxrUXlwMjRQeEp1eF96MkZKYWVOTncxZXc?oc=5",
+   "n": 7,
+   "text": "M&A headline, May 2026: \"Digital Banking Startup Freo Acquires Credit Marketplace IndiaLends\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Qaml6dlVQRmxkOXNLcHhWbHBzR2dibnZIQkpwWkpKd0wzLUZmUGdJeVBRdTBwejNmdFMzbXNqQ0JFaTNIdEV2VHlZaElCQk5mVlU4cW1mZmtobVh4aUhLUGdtUFh4T3ZLN2I3MjJtdFFGQTZpOW5jWFE5WW8?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"DBS to soft launch mobile banking in India\" (Elets BFSI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa05EWjdRcnVEV0JVNTNtVXlHOHpPdUotY202NTdHamhMQWdJT29pMFoyR2ptRGtPUFIzTUxLSDhsdG5uNnhMVUF3Y2t2MDF3R2tLVG5fOU9WUmxvcXhTeWZtb2RpU05WVXdyb0g1elpGN1N0d1E4M0lwZzV2WDRfZmFKeGRXZTBMN2ZVTFcwUV9MNFl5Ymh5QmpQQmk3WU5VNFRicXFRajFTOEFTS1JHdFRkeVg1Mm8?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Union Bank of India Marks 108th Foundation Day with 108 New Branches and Digital Banking Launches\" (Indian Masterminds)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeWhnTE5tNWRQWUNDZFFmamRZSGlsUVVIdEZldFdoTWd3RkdKLUVOSkg4X2prZ21GaV9WbjFfeFJ2QUFtVV9UWXB3YjRTa0hsXzNaRTRwUm1abEpGbk9mYndmT2ZWbFM3a0VudUYwWGV6TWZkSDVDZ1ZQMmh4T3ZGUTA2VUgtRTFITFZydHBQOHFmaXIzVU1nSE9FWkI4aThEQWJqTWxPWS04RTdVZGRwZjhOc0xyS1RNOWhOY0VBV2piNVU?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"India's RRBs launch cybersecurity operations centers to secure digital banking\" (NewsBytes)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVUdtbUxJNG5Pc1VYTmtsam1zdUVpSWZFOFhvY01zNU9NcHFlekJUamNEUUNxR1AwZFpYR0FSbWpjWlh5S21rUV9PSlkwcFk0dDAtSXFwZjVZZVpuUnE5bllkWHc1bms?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"94% of Users Demand Quick Fraud Protection as RBI Reviews Digital Banking Rules\" (The 420.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ1p6VEVfVlFIcG1sU2R2T0NmMUFlVjNpUEFhN2VoeUJQaTZidGFlVGtBTHVJQm0xcl9ySk5GOFdrRWlHU19BQ09JY1RWZnlvRFVmWU5USFJfYUZBcVpudlhPYWl0bkh1dWdpOE1UdWxCUGptSUUtWTFhZmJYZW05clhZX2c4SkI4cXRIc0hNRFI5OGw2NjRLMEhydFhwZFdVVUxCMVBHdXdsQXczRXRwTkswOU5oRUtVQ1BkeXBvQVdkS3c1SFU5MmZ1SHhJenQ0eVQtRG1XVUJKaUZDWEwyaVB30gHnAUFVX3lxTE40STc4NkVfY19XYVpYSDJ3R3NNWXpHbUtscW12Nld2S0h2WWVPeUw2WUlMbmlKbG5iZUtvNUI3VWxGUHItdkVya25mLUJ5N0ZpY1ctNHZ0S0lGd1ZZNDByZlBoTjYyUjVDblNSNkw1NVFibDRRSkR2SVdQQlhmVUh6bFdKUk15OWxyWDlDZ2FrakUxbXg4ZGRpRWRYS1JDc2pJaDJlYS1kMVhIdWdIWkM3N0E4SlJaRDM0QWYyMGlaTlozc19tcjVZemUzOXZtVmVUUFFzTTY2dzZQMFF5S3FnQWx3TVJWdw?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Nov 2026: \"No more digital banking frauds: RBI proposes 'Stop Switch' for bank customers to immediately block funds onli\" (India.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Digital and neo-banking."
   }
  ],
- "facts_hash": "ab67502cfbd0",
+ "facts_hash": "476a12fe1d4e",
  "id": "neobanking",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "The database contains 15 research papers on Indian consumers of Digital and neo-banking, with 0 published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Research findings name usefulness and ease (technology) as drivers in 9 papers, convenience and availability in 8 papers, perceived risk, privacy and security in 8 papers, and brand image, trust and loyalty in 6 papers."
+   "text": "Research output on Indian consumers of Digital and neo-banking increased +153% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital and neo-banking."
+   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (228 papers), convenience and availability (207 papers), quality and performance (192 papers), and brand image, trust and loyalty (143 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Bank of Baroda (4), Bank of India (2), Reliance Jio (2), JioPhone Prima 4G (2), DBS (1), and Union Bank of India (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are OneStack (Nov 2026) and Freo (May 2026)."
+  },
+  {
+   "facts": [
+    13
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Digital and neo-banking."
   }
  ]
 }

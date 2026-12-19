@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T22:54:02+00:00",
+ "at": "2026-12-19T12:47:26+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "13 research papers on Indian consumers of Upskilling and online higher education are in the database; 3 were published since 2024."
+   "text": "38 research papers on Indian consumers of Upskilling and online higher education are in the database; 11 were published since 2024. Research output on the topic changed +133% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (5 papers); convenience and availability (4 papers); usefulness and ease (technology) (4 papers); family, friends and social influence (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (10 papers); income, age and demographics (8 papers); convenience and availability (8 papers); usefulness and ease (technology) (6 papers)."
   },
   {
    "link": "#players",
@@ -48,39 +48,53 @@
    "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 4 new brands named for Upskilling and online higher education."
   }
  ],
- "facts_hash": "c741cbb37371",
+ "facts_hash": "44b5870a641d",
  "id": "upskilling",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Retraining' reached 6,789 in the last 12 months, showing a +4% increase compared to the previous year."
+   "text": "Research output on this topic changed +133% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     1
    ],
-   "text": "This category performed 32 points better than a typical product while the median product changed -27%."
+   "text": "Readership grew +4% while performance improved 32 points better than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research identifies quality and performance (5 papers), convenience and availability (4 papers), usefulness and ease of technology (4 papers), and family, friends and social influence (2 papers) as the most often named drivers of buying."
+   "text": "Drivers of buying include quality and performance (10 papers), income, age and demographics (8 papers), convenience and availability (8 papers), and usefulness and ease (technology) (6 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines include upGrad (1), D.Y. Patil University Online (1), PW Skills (1), PW Skillshala (1), eCampus Edu (1), and Physics Wallah (1)."
+   "text": "Companies named most often in business headlines are upGrad (1), D.Y. Patil University Online (1), PW Skills (1), PW Skillshala (1), eCampus Edu (1), and Physics Wallah (1)."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands named for Upskilling and online higher education in the last 12 months are upGrad (Sep 2026), Microsoft (Apr 2026), Physics Wallah (Apr 2026), and Emversity (Jan 2026)."
+   "text": "New brands include upGrad (Sep 2026), Microsoft (Apr 2026), Physics Wallah (Apr 2026), and Emversity (Jan 2026)."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8
+   ],
+   "text": "Headlines mention an IPO for upGrad in Sep 2026, funding for Emversity in Jan 2026, and professionals funding their own AI upskilling in Jul 2026."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "The database holds 3 funding, M&A or IPO headlines and 4 new brands named for this category in the last 12 months."
   }
  ]
 }

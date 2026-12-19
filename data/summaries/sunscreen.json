@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:43:51+00:00",
+ "at": "2026-12-19T12:43:19+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,56 +10,73 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Sunscreen are in the database; 2 were published since 2024."
+   "text": "18 research papers on Indian consumers of Sunscreen are in the database; 11 were published since 2024. Research output on the topic changed +75% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (2 papers); quality and performance (1 papers); health and safety (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (5 papers); income, age and demographics (4 papers); ingredients, natural and chemical-free (3 papers); perceived risk, privacy and security (3 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (2), Fixderma (1), Shadow (1), Bluetyga (1), Global Finance & Technology Network (1), Startup Policy Forum (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Foxtale (3), Dot & Key (2), Fixderma (2), Lotus Herbals (2), Pilgrim (2), JungleBerry (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Dot & Key Skincare (Aug 2026)."
+   "text": "Brands the news calls new in the last 12 months: Yuthika (May 2026), Fixderma (Mar 2026), Pilgrim (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmJGc0NiaDVGSUVtZ1JHT0RTRVVWNFdab19hZ0R3SlhlOUszRmRHb1RMSGdHNDhBYUdObTRpd1duSy02azdKRU43UU02RWMyS2dBS3luYlU1LWNCUFc5THB4YjlDaGc1N0hzOVpnOVZuR0FmVy1ZNEFiNHE2dEdJbkdYWVVuTFV5dUZKRGotWE5UenprVHk1LXV0ZnQ0SzJK0gGkAUFVX3lxTE9lNGNUYUUtdnhxeTdCNGRremhoRkN1SzE5MlFQQ3VzLWUyVWRoYzZzWmZHbDFKNzgtNi1mR2VuR0h0XzRkb0xoaHdiYkRLODlMNGFmUWJreVM1Q09PZDBOSkQ1M0RSU3h4OGktbFE3T3pWMkh2bHFSbEJoRXpYbzNIXzU2UDBBTloyZ0Y0Q2xYbWV5SEhXdV90Z3pzdlFTWTVEQzA0?oc=5",
+   "n": 6,
+   "text": "Launch headline, Oct 2026: \"Sunny or Not, Check the UV: JungleBerry Launches Wild SPF\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSElkNkUzZ0J1VkNPUk1DVW9RdW1ybjRVVk9LM2pPU0Q0S3JEbDFORHcwM2JNOGtUYmlrcFE1b1RqQU9vV3VLQXJiaW5yNnlVYVhWNElOVG9RZkJwajNPX1NhdTNLVFFKUlhZU2t1Q0ROaHhfQmZrNmN0RWdtYWM3WXoxZThON2tiMFc0QmJOS096NlhKWjJVUDBXQXpHMUVIOXA2OUFNMEMtODl6UDlua0JyY1pXdy1BdENCMnJ5X21hcWtxNElTMC1lUlJ3b0hvcm9BYlNYRkE5dzVCQnVWSjZxcWdXeGstX3pRV09lZ29RZ0dfblJ0YmltM3ZSUVVVZG43bkV5Y2Y?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Jan 2025: \"Government Is A Big Ally of Startups in India: SPF’s Startup Baithak Pioneers Policy Dialogue With 100+ Founders, Leaders, and Regulators\" (Business Wire India)."
   },
   {
    "link": "#entrants",
-   "n": 6,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sunscreen."
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Sunscreen."
   }
  ],
- "facts_hash": "2fa9a8782537",
+ "facts_hash": "f1aab7b1bce8",
  "id": "sunscreen",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    2
+   ],
+   "text": "Research output on Indian sunscreen consumers increased by 75% in the last three years compared to the previous three, with 18 papers in the database and 11 published since 2024."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "Research on Indian consumers identifies ingredients, natural and chemical-free options, quality and performance, and health and safety as the most often cited drivers of buying."
+   "text": "Buyers are most driven by health and safety according to five research papers, followed by income, age and demographics in four papers, and ingredients, natural and chemical-free in three papers."
   },
   {
    "facts": [
     4
    ],
-   "text": "Business headlines in the last 12 months name Dot & Key (2), Fixderma (1), Shadow (1), Bluetyga (1), Global Finance & Technology Network (1), and Startup Policy Forum (1) as active companies."
+   "text": "Companies named most often in business headlines include Foxtale with three mentions, Dot & Key with two, Fixderma with two, Lotus Herbals with two, Pilgrim with two, and JungleBerry with one."
   },
   {
    "facts": [
-    5
-   ],
-   "text": "News sources call Dot & Key Skincare a new brand launched in Aug 2026."
-  },
-  {
-   "facts": [
+    5,
     6
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sunscreen in the last 12 months."
+   "text": "New brands identified by news sources are Yuthika launched in May 2026, Fixderma in Mar 2026, Pilgrim in Feb 2026, and JungleBerry which launched Wild SPF in Oct 2026."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines for sunscreen in the last 12 months while three new brands were named during that period."
   }
  ]
 }

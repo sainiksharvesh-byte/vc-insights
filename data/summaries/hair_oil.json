@@ -1,65 +1,82 @@
 {
- "at": "2026-12-05T04:22:01+00:00",
+ "at": "2026-12-19T12:05:37+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#players",
+   "link": "#trends",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: Gisou (1), Kiribati (1), Hair Oil Brand (1), Marico (1), Parachute Advansed Aloe Vera (1)."
+   "text": "Readers of the English Wikipedia article 'Hair oil': 7,851 in the last 12 months, -37% vs the 12 months before; the median product changed -27%, so Hair oil did 10 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "5 research papers on Indian consumers of Hair oil are in the database; 1 were published since 2024. Research output on the topic changed +150% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (1 papers); income, age and demographics (1 papers); brand image, trust and loyalty (1 papers); quality and performance (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Gisou (1), Nykaa (1), Kiribati (1), Marico (1), Parachute Advansed Aloe Vera (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEJQSVNmYnNSTVBONVFGM2ZHSEhlVTE3bE5ZUjR6Y3I1T09YVzZUTWZQcjMtVG9pR0pEOVVwYTBXeVRuc3hMWGJSbC1TSGstWlZmeXJreS05SGlXdFFGZUxxMjJONnpSZkZhZnFvOVZvd3FpYkJheHlYRFJrbm5XUm0zT2FENjkxSWNQNk9uSzJ5U05XMWhpZ25IZXplN3BMSS14SWpUX3R2dWEwbEpKQ0s3Rll5N3Q1TzJ3djNUNkdHVW9CQldsLUItQkpHSmZ5Yk9rcDJrR0VwVDBmZW9F?oc=5",
-   "n": 2,
+   "n": 5,
    "text": "Launch headline, Nov 2026: \"Gisou on Nykaa: Everything you need to know about Negin Mirsalehi's honey hair oil India debut\" (t2ONLINE)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUpxdFRVQllMRVZ0T3Y1RDVJQWVNSXE3M2p1bEtFNDYtWmlVREhMWGxsMXRwWHlnT0RmdE16ejBoRVpTbEFhZk54UFB0MUJnSXk5eGlSLXNzSUV2eXZfZHhhVGxYYTk2OWw5MEVtLWR2WGNaZm9fWnRqbVRvTHh2SjlEQnBRRDZfaEJpQXNR?oc=5",
-   "n": 3,
-   "text": "Launch headline, Sep 2026: \"Kiribati Launches India-Backed Coconut Oil Project to Boost Value Addition and Livelihoods\" (The Wave Andaman)."
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbnppWGw0cHExYU1aai1VUHpvaDFQSzRwbk9hVFpkV2FVWkFsMTNKMnB2Vl9va1B3MnZsNDNUWmtORW1WOUZSTXRNaFB0bkhXaDNIYThUdXFra2VHb1NqV3FqaXViWlNNTjRZSXhmb3VJeW0ydGVsNDJSMVpueXZfUWk4bHJXVmVqMUpMVk9PS01VWGdHVWtaNzU4MmNEblJOLWlTTUpHNzZpWWVmSWtDcExUOE9tdmF0LXhiRElwOUhxVk5QQ05RZzVhOXNvbnY3NFdKUktERURDcVEtcW5YVW95dm5wNHh1WmEzeGg0dUJPbFd3VEpBV19ZM3LSAYICQVVfeXFMTUl1RFNoUjZtWjRvbDBXUGQyU1JFSUdkRndZQnE0MnVoOUFZaUlyQ2xKd1V2N0VLQllaVmlNbXdaN0VNM2dkV3Y5SzRtMW85TFNJYWFFTG9HNnJTVjZVM0E1QU5kSjFJcFo0M0ZzekdkcVdsUlNwUVRtekpnR0VSYWZSWmd3RFpFbC1CXzM3c2wzOFNrU05qTnBocm4wd2x6WWFObmt2ckxDU2JOYmI2VEVDUlpQZS1MZjRVWHl5WkJpUy1mTkFwUGotbV9ocHJSUmZxbGtQT2lrMExFOS0tOFZ0MjVwXzFJenpEanVxRWZzV1h5MTlyQWRGNE5iSFVES2pB?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Dec 2026: \"Consumer panel fines e-commerce platform, seller Rs 20 lakh over ‘misleading’ coconut oil ad\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbFU3TldKOWhWZTd1dVp6MmJBUFdUcTJHWFJqMDBGNndhZk5RMGcwSm53bDVtOV9PR0JVckpKemdaMVBoVWk2NFRmelVOMkFqOGgtd1o3Z0Z3MkdPZUVkV1RyM0JvQ0dIY2RWQWtCdUhtWkhERnZMNjRtOENTUktBRndKLWhjYzF5NGtud0JLVnNaWnd3UkFrMVZOUnIya05FRlRQcnNqakw4ZXht?oc=5",
-   "n": 4,
-   "text": "Regulation headline, Feb 2020: \"Kerala bans 42 brands of coconut oil that did not match safety standards\" (The News Minute)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQek5PZGRsZkJnT25VUXVYSFdGalZnaF9sOHBMTl9pSk9tWmg2bm54RkJoeV9zMndxeDFvRkxzVkQzSVUteW1PWDRqTVZGbzNDRmUybFVUelFLeVNvUUdzRnE4OVFGQlVkbkRmenlEQ1E0SnVQaE4wdk8ydWhQYUo5bUtIRVNZM2VBanJNM2JaeUdwLTdwc1VwRHozbVVNOFljY1ZFaE41QmhMTmZ0STZBa01PLVFHMmdfM1HSAb8BQVVfeXFMTXdlTUZsSkt6b290cGdWanRSWDd2SjNuR3dHenByVXAybEszMEE4T3RTWEJUSXJ0T3pTNEduRlpRamYxVDgwQTZ1ejlpUWVRSi1aSExDa0EyQzd4UkczeUc3X2Rrd09UN3AzMExfTkFMYm5RYmtUYVRJRGh6YUIyN054ZVlLa283STBWVWtmM0lIV3hrUnl0S1Q4dDUzREdXdWdFclpqUnZvamo2Tjg5OWV0V3pBUE9ZN0FvRGJyUFU?oc=5",
-   "n": 5,
-   "text": "Regulation headline, Apr 2016: \"One more coconut oil brand banned\" (The Times of India)."
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0w4eXVzUXZKS04yYUxNQU5DNnNsS3pWczRqZUt4X1ZsbmN0aGFBUE5KS0oxbWtDWnpndGYtVmNsRjJaNGJOcnRqQmVoN2F2VTlDaFZCWm1zNnZ0LTdzQ29yNHBwZUY4R214R3VKMFRybHlfbnp0cXhWOExTODBmaS1nazNucmNmbHF3QWd3R3piRGlBWmNoeXVLWGh4Y2Uwbmx6aHlWNDR0Z3hT?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Sep 2026: \"India's Dabur wins court nod to absorb Ayurvedic hair care brand Sesa Care\" (Dealroom)."
   },
   {
    "link": "#entrants",
-   "n": 6,
+   "n": 8,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair oil."
   }
  ],
- "facts_hash": "11597bf428a4",
+ "facts_hash": "57a860b750be",
  "id": "hair_oil",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "In the last 12 months, companies named most often in business headlines include Gisou, Kiribati, Hair Oil Brand, Marico, and Parachute Advansed Aloe Vera."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Gisou is set to debut its honey hair oil in India on Nykaa in November 2026."
+   "text": "Research output on Indian consumers of Hair oil changed +150% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
-    3
+    4
    ],
-   "text": "Kiribati launched an India-backed coconut oil project in September 2026 to boost value addition and livelihoods."
+   "text": "Companies named most often in business headlines in the last 12 months include Gisou, Nykaa, Kiribati, Marico, and Parachute Advansed Aloe Vera."
   },
   {
    "facts": [
-    6
+    5
    ],
-   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair oil."
+   "text": "A launch headline from Nov 2026 mentions Gisou on Nykaa regarding Negin Mirsalehi's honey hair oil India debut."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Regulation headlines from Dec 2026 and Sep 2026 mention a consumer panel fine over a coconut oil ad and Dabur winning court nod to absorb Sesa Care."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair oil."
   }
  ]
 }

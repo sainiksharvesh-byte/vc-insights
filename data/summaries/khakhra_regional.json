@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:58:52+00:00",
+ "at": "2026-12-19T12:15:30+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,38 +18,61 @@
    "text": "Factors research findings name most often as drivers of buying: taste, smell and sensory appeal (1 papers); health and safety (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "#players",
    "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Khakhra and regional snacks."
+   "text": "Companies named most often in business headlines in the last 12 months: Tata Soulfull (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Tata Soulfull (Dec 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmh3Ym1nRGNHUms4dWU3LXl4Qk84dkVxbHY5dTZyQzY5akROa2dXQUlqb0p2alVYekp1THpOa2hxVi16NUI0aGpmZGFVaWRSYk1BTU9Cel9OanJGZG1VbHYtbmJrWmV1d0hQbVVvWDdvdk1MQlZJemZ6cGljSjZyOFFXT25ZX1ZlUHR5R1ZueVluNWlYZTNnQzVnME9tbUU1?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"Tata Soulfull launches ChaBites, millet khari, rusk and khakhra for chai time\" (MediaBrief)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Khakhra and regional snacks."
   }
  ],
- "facts_hash": "6d6ce433445e",
+ "facts_hash": "9265b235da9a",
  "id": "khakhra_regional",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4,
+    5,
+    6
    ],
-   "text": "Readership of the English Wikipedia article 'Khakhra' was 10,004 in the last 12 months, representing -25% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Khakhra and regional snacks did 3 points better than a typical product."
+   "text": "Tata Soulfull is the most active company in this category, with news of a December 2026 launch of ChaBites, millet khari, rusk and khakhra."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are taste, smell and sensory appeal (1 papers) and health and safety (1 papers)."
+   "text": "Research identifies taste, smell, sensory appeal, health and safety as the primary drivers for buyers."
   },
   {
    "facts": [
-    4
+    1
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Khakhra and regional snacks."
+   "text": "Interest in Khakhra and regional snacks is rising relative to other products, showing 3 points better performance than the median product change."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "The database contains only one research paper on Indian consumers of these snacks, with one published since 2024."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "There are no funding, M&A or IPO headlines for this category in the last 12 months."
   }
  ]
 }

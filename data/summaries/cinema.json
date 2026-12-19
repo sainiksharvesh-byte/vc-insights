@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T23:08:13+00:00",
+ "at": "2026-12-19T11:42:15+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,22 +10,22 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "11 research papers on Indian consumers of Cinema and live events are in the database; 5 were published since 2024."
+   "text": "57 research papers on Indian consumers of Cinema and live events are in the database; 31 were published since 2024. Research output on the topic changed +40% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (2 papers); quality and performance (1 papers); perceived risk, privacy and security (1 papers); habit and familiarity (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (7 papers); price and affordability (6 papers); quality and performance (6 papers); health and safety (5 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Spider-Man (4), Sony India (1), FX5 (1), Ramayana (1), Nielsen (1), KKR (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Spider-Man (7), Sony India (4), FX5 (2), Ramayana (2), PVR INOX (2), Avengers: Endgame (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Spider-Man (Aug 2026)."
+   "text": "Brands the news calls new in the last 12 months: Sony India (Nov 2026), Spider-Man (Aug 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHZyX3ZuQlpaV2RjaUhzUkNXMUhUVjVQWUwxSEVHUkdNTnRPNE9CS3hsQk16d29iZkRUZHJaU3JJUHduSkVsc0hrakJIZmhWZ1l0eHdxeDZwUDZzNkF5N0xOSFZOdUppcnFIMi1oY0FUUzdhQ1lweEU1N0Izd0h2YTlDNEZ2bHI0anJLN2U5blktMnJDYjZwMw?oc=5",
@@ -33,64 +33,69 @@
    "text": "IPO headline, Sep 2026: \"NSE IPO gets green light, West Asia changes India's energy map and regional cinema shines -- Editor’s Picks from Moneycontrol\" (LinkedIn)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SaE5MQklMMlRCUTdtWlBJT3d6cFZla2FqNHg0SkIyNkc2SmRZSkF5WWtDZE04UjZGUS1iTUtxWTJWMDFQQzFjNWpvb0hCSmUyazRoMVFUTl81S1cxVG9aU0UzbVRyTGFja1lTSHpTWUVuWGpYRGc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkNCblJfRDJZODJEOTNNWWxVb2pPbzh1X0ZoanFPbEhHd2JvQ1p3a01wMGg5VEZucHpXdVh3MlR3V3F0eGpfbWtSQzRab1hFYVJEd0JQMmtQbnBPdS0zbm9WOUpZT3VVa05MMVBVZEgza0VxRFdmSmcwS2NDdllzNTJ4YV9SUTBxQndCWERxb1lQWHVtN0YtQnFsZ0huWnJJNXU5eEFLc0FTNFFjLTU0RGh4V3kzS2ttcWhUWWhRNm9uNFFDeUd3N1BsR3ExRVhVd2RJdNIB2wFBVV95cUxQc09fa05LQzRMRWdyd0k5cDdPNkJvTUJDcW5fdGhKdUd1MWpJWXBOUko0NGpuUlQzd05Gc1kwYW5MOVBpa2FrRTM2RVRxS1RNN0REeUNWdE11LW15NjV4SnZMdGFLaUdGRi1IZ2lpZnRhclIzUG1jMXNtX2JDT2VOSWk5SVIwcnBPTXlfQ2pCakFGeWxmdzkxeHhTS0pxalplZFRfaV9Bek55TnBJUjhDZFhla2QzM0h1NktzUEtaVWVBTEJzZnQzRWtrd2pXcXdESlJQU1dRankwM2M?oc=5",
    "n": 7,
-   "text": "M&A headline, Aug 2026: \"KKR Takes Minority Stake in India's BookMyShow to Fuel Live Events Expansion\" (finance.biggo.com)."
+   "text": "M&A headline, Aug 2026: \"KKR to buy minority stake in BookMyShow amid India’s live events boom\" (BusinessLine)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JdmJ5QS1ZX1dIbWoxWU1rOVBnVkh6R3pINjVjUndYaXVJVnNubmNuT3lwTTRJbVRjaU1ZWXNadWxmVEN3RjJZNnZ1TnppcXpIaW1FVWVtTWdYdGNlekJNbnY4bUJhMHM5UDJ5T2JIRVhiTjl6bW5aN21XRGE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzZGZVhXSnJjc2ZjMEpSSUlyWW5WaHJUcDFpZV93QS1VbDN5Mi00b3dVYnY1NkFZQlAyU2pNYU1OVEJpWDlRZlNuNnVOdGYwR3Y4LXlRVGNtVm8weEFITnVoUkxwX0dQZjlzWmpqaU1QY0VfVWVmbnZ6RmdvRjRFNm9nNWFFRU5kdm0ya1hacTNkWXhIWUVfV3hzdEprT3JCSmI2dVFVR2dZeGl2aHNKNTNBYVEzWVdER0laYU5QdFpyaGhCWFlNZUxPUUI4MDUtRHg4UmRoMNIB1wFBVV95cUxPQzZGZVhXSnJjc2ZjMEpSSUlyWW5WaHJUcDFpZV93QS1VbDN5Mi00b3dVYnY1NkFZQlAyU2pNYU1OVEJpWDlRZlNuNnVOdGYwR3Y4LXlRVGNtVm8weEFITnVoUkxwX0dQZjlzWmpqaU1QY0VfVWVmbnZ6RmdvRjRFNm9nNWFFRU5kdm0ya1hacTNkWXhIWUVfV3hzdEprT3JCSmI2dVFVR2dZeGl2aHNKNTNBYVEzWVdER0laYU5QdFpyaGhCWFlNZUxPUUI4MDUtRHg4UmRoMA?oc=5",
    "n": 8,
-   "text": "Launch headline, Dec 2026: \"Cinnamon Box Office Launches Colombo’s New Event Calendar\" (safariindia.com)."
+   "text": "Launch headline, Dec 2026: \"Sony India Introduces FX5, a Cinema Line Camera with Internal RAW Recording and Open Gate Shooting\" (TheWire.in)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWd0QUhaZS13OXluN3Fma05WWlE2aWtqQ1oyblgtLVdJTG9CX2w5NEtsSTlzSzg1bWs2TEVXbjY4ZWlLXzFLTUV0ZDNFZC1XR3o2b3JmYURJU0NjWktaT1piNFA1cHpBNG1WQ25YUzIyMFVTZjF0SlZQclY1VVNEWnR3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPams2ZnVJaE84Q3k3bDkxQ2tDb0lZLTFzV2xlcjJPcThjQW5mb3ZNMWtnUnlOQWFrRE82YjZRbDhDTDJpOU9VczhqYzk2aG8tS3hXVEctdFMtRnNZZ05sWk5CZVI4Qkx1bEsyblZFX3FZTVZGNzA1SmMyb2llOEFoWlg0S3JGNmZOaHBIMWhraE1UZy1OTkZVYnh1dGdTSUlZVDBZd3FIc1dZTnpvRmQteWFmRUEtLXRRbHdrS3dsVXlWdi0wRTVIUVBycw?oc=5",
    "n": 9,
-   "text": "Launch headline, Nov 2026: \"Sony India Launches FX5 Cinema Line Camera\" (Machine Maker)."
+   "text": "Launch headline, Dec 2026: \"Ramayana Box Office: Ranbir Kapoor and Yash Starrer Eyes Entry Into India's Exclusive Rs 1,100 Crore Club\" (Sacnilk)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkFjbDV5bU5tMlhlZVkwR0NYTVkwZVpNLXNvanZJRnFlb0tPVG5sdEo2YzVJRVYyZktOT1YyanE1OVNTR3ZyVVpSZDN2RjhIdmd3TTJIbGlEZ3lDOUUtLW1CTjdBWVoyNm9Wd2tQZ3BieTB2Ri04eUZ5Zkx5WktpeFdPeGRZVnBwaG1vbmp4c2tIUFhVcngyVHVUNkc0QllGZ2NpdFNmZ1lBUUIxTGNpWkdLNlRNMDdQZmw0UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaUpQNmZvUkphcnYxZUdvSUJWSFVTTXR1d2l3N3NqYVk0MmxXQ3VaVlJGNnVXYWxMaDF0Wm9Wd3BNN0VOVnNRc0ExNm11OTh6SkZOTkdUVkh0T3pTLWhtUG5nbGF1azNpOWI3YW9EajRnN0JoTE5rS3dvNDh3bHZUTmwzdWVBaXFzeWNJWk5nQzBGcEpXUjJnQVNvMENUN3pIejhfR2xNN3RETHZSdEhsWnpYSnVaZmp2VV9EODBUaXpVQ1FVS05HamR6QzNWSW5SR0V6aDN3bEx6TURiMllSNkswa1AzM1p2bUdPNlpVUGcwUEs2OVE?oc=5",
    "n": 10,
-   "text": "Launch headline, Oct 2026: \"Dolby Cinema Expands Its India Footprint with Keralam Debut at EVM Cinemas in Kochi\" (Dolby)."
+   "text": "Launch headline, Dec 2026: \"Dune 3 India Box Office Day 1 Advance Booking (5 Days To Go): With 40K Sold Tickets - Already Enters Top 10 Hollywood Openers Of 2026!\" (Koimoi)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSV9LM0NKTWItbFBvaDZKMUxiSlpPc3hLa2tzMVFxX3hpMWlCMDIyUHZDOWxRLVJQYVFaSHR3T0JWZzlFOGo2R2VUQkJ0UFhXY2xvbDRkTzNzVFlXTkdFVkVXZVBBWHNmdkJ1LThCbWdEeDVfa0FyMVh0dmo0dU1UTWhEVFpiY3BXMk9DUmp0NnFqR2tSbUM3SER4U25LUTdBZEtNbFJkWGxmY0dP?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"PVR INOX unveils new four-screen multiplex at HSR ARC Mall in Hyderabad\" (Business Upturn)."
   },
   {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 1 new brands named for Cinema and live events."
+   "n": 12,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Cinema and live events."
   }
  ],
- "facts_hash": "67ec911900db",
+ "facts_hash": "dbf541356bf2",
  "id": "cinema",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "In the last 12 months, readership of the English Wikipedia article 'Box office' was 127,485, which is -24% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Cinema and live events did 4 points better than a typical product while the median product changed -27%."
+   "text": "Research output on Indian consumers of Cinema and live events changed +40% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include family, friends and social influence (2 papers), quality and performance (1 papers), perceived risk, privacy and security (1 papers), and habit and familiarity (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (7 papers), price and affordability (6 papers), quality and performance (6 papers), and health and safety (5 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Spider-Man (4), Sony India (1), FX5 (1), Ramayana (1), Nielsen (1), and KKR (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Spider-Man (7), Sony India (4), FX5 (2), Ramayana (2), PVR INOX (2), and Avengers: Endgame (2)."
   },
   {
    "facts": [
-    11
+    5
    ],
-   "text": "The database holds 2 funding, M&A or IPO headlines and 1 new brands named for Cinema and live events in the last 12 months."
+   "text": "Brands the news calls new in the last 12 months are Sony India (Nov 2026) and Spider-Man (Aug 2026)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Cinema and live events."
   }
  ]
 }

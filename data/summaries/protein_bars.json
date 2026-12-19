@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T15:40:19+00:00",
- "dropped": 1,
+ "at": "2026-12-19T12:33:53+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -15,7 +15,7 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Twiddles (2), RiteBite Max Protein (2), Happy Cultures (1), MyBodyBox (1), Cutis Consumer (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Twiddles (3), RiteBite Max Protein (2), Happy Cultures (1), MyBodyBox (1), Cutis Consumer (1)."
   },
   {
    "link": "#entrants",
@@ -28,22 +28,27 @@
    "text": "Launch headline, Dec 2026: \"Former Indian cricketer Yuvraj Singh's Twiddles launches first range of protein bars\" (Moneycontrol.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYi1wTzh2XzlaUzhUSFRjeXVwZ2xZdFRoLURKSHVXcjJrYjhUNTVEOGd2RE9aT3hoaFEyR2h3aFN5ZG5MSzZFTEVBY29DMUw4OFRRdDBId3NkakZSZUNSSklVUy02Q0JZcWtVanFYTndRSlJFS092LTFfeVBXRTZFYVNHUmdIdUtwRF81bS0ydF9UaFNTUmNsUHZzSlFUeklwazFyaQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVVLV01XeDlnVTFNaVlSYzlEcmJ3YklqMXl5VHBkc01fbUIzdGphRWtoaEl0YWJlVEVqNUwzTzJhVWwyTkVDSjVVY3J2YmFOX212T2hLdzYxVm9QMWpFal9KRE82cmFPVmQwdFF4S3NPUVp3Y1NYYmt6TUtFZVM5Zk15TURJNHFRSzFkNmQxN0FMOFpOZnRfTjhQY1lLYXMyeThQOTdB?oc=5",
    "n": 6,
+   "text": "Launch headline, Nov 2026: \"Yuvraj Singh-founded Twiddles launches its first range of protein bars\" (Hotelier India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYi1wTzh2XzlaUzhUSFRjeXVwZ2xZdFRoLURKSHVXcjJrYjhUNTVEOGd2RE9aT3hoaFEyR2h3aFN5ZG5MSzZFTEVBY29DMUw4OFRRdDBId3NkakZSZUNSSklVUy02Q0JZcWtVanFYTndRSlJFS092LTFfeVBXRTZFYVNHUmdIdUtwRF81bS0ydF9UaFNTUmNsUHZzSlFUeklwazFyaQ?oc=5",
+   "n": 7,
    "text": "Launch headline, Nov 2026: \"Yuvraj Singh’s Twiddles Launches its First Range of Protein Bars\" (Passionate In Marketing)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNekJuWVBDUk15OXhmVWk5cW1OMFpGQmhJRng4aVBNZ1EyRnlPS0RLdXZnSGdfUFBQWVlfUnBGVVdfak5KNzhJelUzcHlzRlZkZmNOV2tQVkdTODVIcDd4d0tNS1VKTVNZcnBPVmE4TlhaZXNZR1VFaDFDUkkzd3RfNFpMQXc4SDFuSkRsVE5TNl91WmFlZm5Vd0U0cWJZTVEzY2pvNjFHY0ZsSV9SMkplSUp5Qnc0ZzVNTHZBQ2ZMM1dVbU15cXJLeGFB?oc=5",
-   "n": 7,
+   "n": 8,
    "text": "Launch headline, Oct 2026: \"Happy Cultures Crosses ₹50 Crore Annualised Revenue Run-Rate Launches Yeast Protein Bars\" (Machine Maker)."
   },
   {
    "link": "#entrants",
-   "n": 8,
+   "n": 9,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Protein and energy bars."
   }
  ],
- "facts_hash": "7749bdc23a60",
+ "facts_hash": "0945d2b3bf9b",
  "id": "protein_bars",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,26 +56,35 @@
    "facts": [
     3
    ],
-   "text": "Twiddles and MyBodyBox are the most active companies with two mentions each in business headlines, while Happy Cultures, Cutis Consumer, and RiteBite Max Protein appear once."
+   "text": "Twiddles and MyBodyBox are the most active companies with multiple mentions in business headlines."
   },
   {
    "facts": [
-    7
-   ],
-   "text": "Happy Cultures crossed a ₹50 Crore annualised revenue run-rate by launching yeast protein bars in October 2026."
-  },
-  {
-   "facts": [
-    2,
+    4,
+    5,
+    6,
+    7,
     8
    ],
-   "text": "Research on Indian consumers is limited to one paper published since 2024, and the database holds zero funding, M&A, or IPO headlines for this category."
+   "text": "New launches include Twiddles' first range of protein bars announced in November 2026 and Happy Cultures crossing ₹50 Crore Annualised Revenue Run-Rate while launching Yeast Protein Bars in October 2026."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research activity is minimal with only one research paper on Indian consumers of Protein and energy bars published since 2024."
   },
   {
    "facts": [
     1
    ],
-   "text": "Interest appears falling as Wikipedia readership dropped 35% in the last 12 months, performing 8 points worse than a typical product."
+   "text": "Interest appears to be falling as Wikipedia readership dropped -35% and the median product changed -27%, meaning Protein and energy bars performed 8 points worse than a typical product."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines in the last 12 months alongside just two new brands named for this category."
   }
  ]
 }

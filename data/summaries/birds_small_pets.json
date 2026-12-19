@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:58:38+00:00",
+ "at": "2026-12-19T11:38:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Birds and small pets are in the database; 0 were published since 2024."
+   "text": "2 research papers on Indian consumers of Birds and small pets are in the database; 0 were published since 2024. Research output on the topic changed +0% in the last 3 years vs the 3 before."
   },
   {
    "link": "#entrants",
@@ -18,7 +18,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Birds and small pets."
   }
  ],
- "facts_hash": "9890f6827cc6",
+ "facts_hash": "3a240d21b43a",
  "id": "birds_small_pets",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -38,7 +38,7 @@
    "facts": [
     2
    ],
-   "text": "1 research papers on Indian consumers of Birds and small pets are in the database; 0 were published since 2024."
+   "text": "2 research papers on Indian consumers of Birds and small pets are in the database; 0 were published since 2024."
   }
  ]
 }

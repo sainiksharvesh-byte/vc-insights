@@ -1,44 +1,109 @@
 {
- "at": "2026-12-05T04:24:17+00:00",
+ "at": "2026-12-19T12:14:10+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Innerwear and lingerie are in the database; 5 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Underwear': 176,387 in the last 12 months, -16% vs the 12 months before; the median product changed -27%, so Innerwear and lingerie did 12 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "11 research papers on Indian consumers of Innerwear and lingerie are in the database; 2 were published since 2024. Research output on the topic changed -30% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (8 papers); price and affordability (4 papers); social media and influencers (4 papers); income, age and demographics (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (5 papers); price and affordability (2 papers); social media and influencers (2 papers); taste, smell and sensory appeal (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: SNITCH (2), Zivame (2), Calvin Klein (1), Jockey India (1), UNDERPLAY (1), MHYTH (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Innerwear and lingerie."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: MHYTH (Jun 2026), Krvvy (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbGdvZkszYlpMOXJsMUtwVHVYWVBBdFM5NmRuNjR3azJNV25mM1d0ZmM3em0wWTFkSHZxaWlLNE9aLWtJb1ZvaGZkbDRodDg0TFZYRDFPQ1pSNDNSb2pKZS1MRE5WdnVNUWdNNFdiOWduZlZiZ252cGp6WVZqZDJLb2R1WnEzQnRjN3pibnRzQklWbGpiRmV1eEE1aXA2NzUxRVpuYUxmYVA5Q3RaTmw5ZFhqMlJWSGxKckZTOHBCVGRjZEVRcU54WFVpb0FnUEtrTmY40gHaAUFVX3lxTE0yeU9nYWpqd3V1bTgwUEh5VU94aGtQU0VQYTZRbGlfNzBVMXc3MDlxNWFGbnJGN1p3eGtKQ3lOSHFNSkg5cnR1T2JqQ2RXUVBfNEU5ZXlZcG5vMEVVRUhZeDhjZDRoVUlWQmU4blBVUVIxM2JROVVHeVVBQjlTMld2bFVST0FRR3l6LVowRkQ0MUhMUUF3LTc0QXV1TTVsS2xQOVZUakNnTEd5SDdweXVNNTFSS2gxZE9XRlp0OXdNaUEzSzZjZUxiVExzNUxMZGZEcnNTMmwzcXBB?oc=5",
+   "n": 6,
+   "text": "Funding headline, Sep 2026: \"47% RoE, 4% sales growth: The premium innerwear stock facing a valuation test\" (The Financial Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzg5bUdpX1BXR2tlTGQ2cGFNUkFXVTh6c29keUtwSXdGU3FxdjY4dWZaT2dQMG1vQ09HWno2Y1NlaXdoUU9kTTU0QUllekctNUhsaWZBbktuVmZFUjg2SkVIUmRDR2VVVkRWNEwyeEN1eFFkTTZtUDJHRnQzMHc5THVmVmZ0RE1qcktQTVZNSzluSlp2WVRlZQ?oc=5",
+   "n": 7,
+   "text": "Funding headline, Jun 2026: \"MHYTH raises $600K to build India's premium innerwear market\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb0h6ZURWYVYyM2QxeUhtQ1Z4aHo3dWRMR3BoZTNPMWJKVThrS3IzWExQOEdvZ0lYS1VkdzMzSEt3QkRNRkswR2prVi1vbmh2SGNWbzF1WFNwQUdPa1pDcWRKcWV0ekVhZzJIMlkydHFwOF9VNTV0MWdYSzBwcUdYVVh6UFFoVVlXWlJaOXExMXlyZW9zOFdIbEszUXVOc1lqeExXUVE0ZHpCN2lBRnhxVDUxWkR1NWZtQUFGaGFHMU5hS3pmUHhVS3NKeWFlaWo4a1HSAdcBQVVfeXFMTnU0QWRCT3VjOU1lamxCVUNMMHZFUk52ODJ3OGdPUTU0UXY3X0hlTDVEcWE1Tkp3NlByWUMtRGJoRUJkMzZ3RlNaODJTSWxuNm45VjF0ajVVTWREUVZkNkFWMTdhc0NKc0VkbEk4NmFpWmpJUmlQbUNCY3lRbXBscE1nc0NldWppaWV6WG5ScTFBTFBDNmtDVHZ1TkE1REVnV21oRndBVm13YUNqX3RaSmF4YndhMjFDTW9vUjc5Nlp1SVFnUS1rdm1sczg2U0lzeGZ0TlJqa1E?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"China chip-smuggling accused sold underwear before entering AI business\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb1hxWjJudi11NHJ0QTFYMVF6MWpyWTIzbllXRmNMcGlCTzNfanhGMG9CS1hyLV9lQzBDQXhEV3V3UENMT0l1dVFJYnJMSW9WTF9Vbl9FcTUtWmdkQWdrYTh0elNwSHpPVWwzQ1hyTTVzaE4tV0JHdnlLTHY4bXBvM1Z2TkhmUWczbjZyUjgyd3Q3MkUt?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"SNITCH Expands into Men’s Innerwear with UNDERPLAY\" (Apparel Resources)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGJxMDBjNjg5VmlBMWktTFdBN0xhUXUtdDdHdkNiazlzdUpockpEd01lUmh6dG5kOFRrMXNxZTdoQUZQSkk3c2J6Ukt6TXdUTW81V2hPdUFiMjNHLWxPQ3FHLTFuTG4ycWxmaVU2V0FNMjJXMEl4VWp0cjlqRWU3dnpmNVRDY2ZpLUNNNFRMWDJZemIxT0F4TVNFX0M1OVhBOFE?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"Zivame Launches Kids’ Innerwear Category for Ages 4–14\" (Apparel Resources)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGJxMDBjNjg5VmlBMWktTFdBN0xhUXUtdDdHdkNiazlzdUpockpEd01lUmh6dG5kOFRrMXNxZTdoQUZQSkk3c2J6Ukt6TXdUTW81V2hPdUFiMjNHLWxPQ3FHLTFuTG4ycWxmaVU2V0FNMjJXMEl4VWp0cjlqRWU3dnpmNVRDY2ZpLUNNNFRMWDJZemIxT0F4TVNFX0M1OVhBOFE?oc=5",
+   "n": 11,
+   "text": "Launch headline, Oct 2026: \"Zivame Launches Kids’ Innerwear Category for Ages 4–14 | Retail News India\" (Apparel Resources)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTdybFpRLTlXMHNjV1NfS3NvQkpoZk1HVks3a0VUV0JINk1YQnBDaUM4aFk0T0pKVU8zZ0o5M3hKdXo2ZC0zdGEtMENPWmVhTHVPN0FlZXhtQm1PTGNnV3NNWGdFLVlHUkQzeUVFOGZVR3B3TXU5MjVVXzAtZVdualpjeWk2YW1TUHlYTm5jZ09NU1A4THlUZW13ZTdXX1NNcHdZUU1nZlVobTRGM29HeGM3enhiMjTSAbsBQVVfeXFMT3NzWDNuU2xxTnJ2b202TnhHdGlJeXlnMFdMbVRfS19HcnhiMENodG1EM2dWSFFSU20xWFdsMWxqX3ZxUkxzWi1KdGlYZE1SQ296TUNNNHRGazBjZTFVUW1KRVUtRElVbTRINnVoQ1B5TmlxclR0eHlURlRUNUJ3eGM5Rk11a3p2WFJ1Y3pFbzRwVzNDdFAweE15QUVTdHZGMld4RW84Vllfd2UybFFoYl9CZWE3N0Y0S2p5UQ?oc=5",
+   "n": 12,
+   "text": "Regulation headline, May 2026: \"China bans women from modelling lingerie online, so men are doing it instead\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYVo0VjJucVRwUmNJbWtyQTFwNVN6QlRFSUN2MXRHTDdCV3Bkc0QxVzZ3T3FFaGRYb2R0ZW9YNjI2ZUVZZW4xY0VOZldzVnhGLWFHc194UzM4X04wRDZ0VGFWeF9oXzFDUFY0Z2NMUXBmeDFtT1JWd1o5REFYZmJGVkd3d0k3Tm1WZy1qcy0tbzRfX1NseG5nM2p4XzPSAaoBQVVfeXFMT1dmSHhGQ3NwbFpoQVJrVjllS1A4SWszXzdzWktiOTNYdjh4WS15NjlWcm1mcEhFRW9ZNW5GMmxDR1ZvSFMwVjdQYWNIMGdxNHNJWnRITkNrRUlqOHktOGY1MjZEMjhQSmR4RTFncnhnc1V2QkUzNWk5X3BYaE9RazhLZl9nY0JabGQ2WXdWRnZzaDZtT3hjazhhVUVaeFoxck9QV3Vic25xQmc?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Jun 2021: \"6 Homegrown Labels Reshaping India’s Innerwear Industry\" (Homegrown)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Innerwear and lingerie."
   }
  ],
- "facts_hash": "7b535340028e",
+ "facts_hash": "e292f33be6bf",
  "id": "innerwear",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4,
+    5
    ],
-   "text": "Fifteen research papers on Indian consumers of Innerwear and lingerie are in the database; 5 were published since 2024."
+   "text": "In the last 12 months, two new brands named MHYTH and Krvvy entered the market while companies like SNITCH, Zivame, Calvin Klein, Jockey India, UNDERPLAY, and MHYTH appeared in business headlines."
   },
   {
    "facts": [
-    2
+    7,
+    9,
+    10,
+    11
    ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (8 papers); price and affordability (4 papers); social media and influencers (4 papers); income, age and demographics (3 papers)."
+   "text": "Recent activity includes MHYTH raising $600K to build the premium innerwear market, SNITCH expanding into men's innerwear with UNDERPLAY, and Zivame launching a kids' innerwear category for ages 4–14."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Innerwear and lingerie."
+   "text": "Research identifies brand image, trust and loyalty, price and affordability, social media and influencers, and taste, smell and sensory appeal as the most often named drivers of buying."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Interest relative to other products is rising because Innerwear and lingerie performed 12 points better than a typical product despite a median product change of -27%."
   }
  ]
 }

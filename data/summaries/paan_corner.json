@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:04:33+00:00",
+ "at": "2026-12-19T12:27:45+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "474 research papers on Indian consumers of Paan corner and tobacco are in the database; 124 were published since 2024. Research output on the topic changed +33% in the last 3 years vs the 3 before."
+   "text": "536 research papers on Indian consumers of Paan corner and tobacco are in the database; 146 were published since 2024. Research output on the topic changed +33% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (151 papers); health and safety (114 papers); family, friends and social influence (46 papers); perceived risk, privacy and security (45 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (164 papers); health and safety (126 papers); perceived risk, privacy and security (53 papers); quality and performance (50 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: ITC (6), Philip Morris India (4), ToFEI App (2), Godfrey Phillips (1), VST Industries (1), Nomura (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: ITC (11), Philip Morris India (4), Cigarette Makers (2), ToFEI App (2), HDFC Securities (1), Godfrey Phillips (1)."
   },
   {
    "link": "#entrants",
@@ -28,32 +28,52 @@
    "text": "Brands the news calls new in the last 12 months: ToFEI App (May 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdk9ib25sMXB5YUIxXzdEdFJxNWd4T2NydzJ6andiUGFlcWxMWXFwaFQzZU5pdUluSkxSdlptSk50RVdSemNFOWlrMGFtdmNFUXltZVNoQ050allSYlVlaWE1S0VKZW93dUJtcy14MENYeDdpYmpmTTRkYjZNYUxtMFJsOUtqYUpiVlp2TURYR3B0Ym1BY2RnOVVwV0VxS0NRQXk2MjFTakdMel9wQU8tSU9OTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2t1RmliWVBhMjF3d1hDNFFMUV9QOVBrUDJoZnlLdTZKNzJvczFEbllFaVBVamdPRWZBNVRpMTFfNmVFX2oyV2lseUI3UUdYckt6anBIZzZpQlpWQldnYUZxOU9TdjFyaW5POGJhc0hoMU9NcWtCZDFkUVFyM1JKS2oydHpqQ19yREhDOG91V3BPenFlN040TlNTaXdRVGhqX2VGaV9LbVhtQXdpZThYTVVISVdDOWdTZV94RmNEa0I5VnZ0MXJQZHJBbU5MU29YMkHSAdcBQVVfeXFMTnoxb29qNVQ2Y3lZY0pSakRtbTBpd1gzR05rMENIQ3ZyelNaU2k3c3N5UDdfV2dvcHBhTmRTNlFUUkxBUjNuYkVMS1R2eFdUWnlQWW1VUV85UzYwcVhvWC1ZYzV3VU9NaGlHN3JhblBhVzBaeHkyNkV2RE9rXzB5SHZublJ3dFdLb2swSlRLNTdVTHBZc1M4ZURZLXZxbnlOSmNoQ2VXTFE5THZOQ3JQODFsU1BWSVdpS0h0aTlwaThlekUzWm92dGE4YzNFT0pULUtvcWpraTg?oc=5",
    "n": 6,
+   "text": "M&A headline, Nov 2026: \"Block deal: BAT unit Tobacco Manufacturers set to sell 6.28% stake in ITC Hotels in clean out trade\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2t1RmliWVBhMjF3d1hDNFFMUV9QOVBrUDJoZnlLdTZKNzJvczFEbllFaVBVamdPRWZBNVRpMTFfNmVFX2oyV2lseUI3UUdYckt6anBIZzZpQlpWQldnYUZxOU9TdjFyaW5POGJhc0hoMU9NcWtCZDFkUVFyM1JKS2oydHpqQ19yREhDOG91V3BPenFlN040TlNTaXdRVGhqX2VGaV9LbVhtQXdpZThYTVVISVdDOWdTZV94RmNEa0I5VnZ0MXJQZHJBbU5MU29YMkHSAdcBQVVfeXFMTnoxb29qNVQ2Y3lZY0pSakRtbTBpd1gzR05rMENIQ3ZyelNaU2k3c3N5UDdfV2dvcHBhTmRTNlFUUkxBUjNuYkVMS1R2eFdUWnlQWW1VUV85UzYwcVhvWC1ZYzV3VU9NaGlHN3JhblBhVzBaeHkyNkV2RE9rXzB5SHZublJ3dFdLb2swSlRLNTdVTHBZc1M4ZURZLXZxbnlOSmNoQ2VXTFE5THZOQ3JQODFsU1BWSVdpS0h0aTlwaThlekUzWm92dGE4YzNFT0pULUtvcWpraTg?oc=5",
+   "n": 7,
+   "text": "M&A headline, Nov 2026: \"Block deal: BAT unit Tobacco Manufacturers set to sell 6.28% stake in ITC Hotels in clean out trade\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdk9ib25sMXB5YUIxXzdEdFJxNWd4T2NydzJ6andiUGFlcWxMWXFwaFQzZU5pdUluSkxSdlptSk50RVdSemNFOWlrMGFtdmNFUXltZVNoQ050allSYlVlaWE1S0VKZW93dUJtcy14MENYeDdpYmpmTTRkYjZNYUxtMFJsOUtqYUpiVlp2TURYR3B0Ym1BY2RnOVVwV0VxS0NRQXk2MjFTakdMel9wQU8tSU9OTQ?oc=5",
+   "n": 8,
    "text": "M&A headline, Feb 2026: \"Best 7 Tobacco Stocks To Buy In India 2026: Top Picks For Dividend Income\" (Samco)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFlLbGR5UjR5WktyZmdJZzc2RGZDTkRaREg3T1BDclRuWEYtbWhsZV84WVZWSHpTdjhwOS05ZlJUM2x3RzJvN0F0TlIyS2JpLTNxVUpUbEE0UHVxM0JnLV85bG1xbGxKNzJQOHcyVkt1bjVUN2tYZDVsbXRCQkE1NHdDNjJNd240dXNIZ05DV2ZGTk11aURSdW1vTERCUlh3ZmNwNmt0TXlNQzhCb3lYVzdfbTJ3VURNSjZhdDRUUGlBc08xbkHSAcsBQVVfeXFMT0JHMWhTbjBtQ1RNSV8xNnhBUkxQamNYelR1MFpXbGFmTTlCSVhvWTE1VXlQRFNFT2hGNG01M3JEZGJsanI4MmxlN0pqV0lJeXJOblJYREI3ME1TVy1GeHlVV3hPOFdFQUZyMzZZZlhNc1gxYnBmVjZSMjZZSXd2RFFRbUNVRUVWdzAydC12bmVJekVFaFZoRjV6cFVQb0RRa3NqcWNLQVFwd2MtYllnWkxEczJnRlZ3MHI2SjB2M0lQQWEyeXdtWjBDMFU?oc=5",
-   "n": 7,
+   "n": 9,
    "text": "M&A headline, Feb 2026: \"People asked not to buy oral nicotine pouches online\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdUZVUnVRbzRvR0llZkZPbFl1UnFkM2tFTk12MG16Ry1IcjNYX0I0OFk3bkdkZTNZS1pQWlJHYTZkSXZiNnBiUjJ4WVcxazFCWDEzVnkteFV5LUk1VkY3MFk3TXAtX19fa0NYdUlVZHcybFVUbEI3OE1zdHdzTF9WSml3eFdpY0FjakYxa1dQeTA0WFlwMGg3a2NjQ2I5UlJmMlZUV0lxYWFBNjB0SzY5N3VKLVR5WWRmZ2gybmptRFJzVFZaX3RlNzBaQU44UXJLLVJMZ3V0R0Q2Q3B1OG0xOFF6S01VVm1EUWhlQmlwSG51MGJwS0tvcFRsTdIBgAJBVV95cUxQNnhfZXREN3NPT3FIaXBjd25pam8xR0c4c3JHOGpQWmFPM1M1V0JHczc5MmVhR21JQkVETDBnZTdLN3Q3QjlfeVR0VG5XR1RmRkJ3MDJDaThJZkJUVWR5TnFBRGcwNUM1dEpPbWkyX21uSXpHU2xadTlTd194V3pKT0s3LXc1Rk5fUEJHMkhhOHZiZW5YWnFvRWFpUXdaNjhWal9WTVNYaFRiTTZ6YlR0UUJlMDlJM1VGQWRFdHhnMFdFVUtpNC1fWl9aMUdlSGFsTW5YRUVHNnNiTlkteWlvdTlGLXF2aGxEUkJoa3VCenI3WmtaWU9QN0ZGcFNoUDNE?oc=5",
-   "n": 8,
-   "text": "Regulation headline, Nov 2026: \"10 held as Delhi Police busts banned e-cigarette network supplying products near schools, colleges | Latest News Delhi\" (Hindustan Times)."
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFJfUGVPdHhzLTBLS2dsNmJZbXdIYXdsVmlVSWZYdUlUY3ROdnp3a3ROSWlmcVBsdHpIb0o4X2NybzhWVUowOHo2YkdJS1RTYUljdGE4UEJybmFxRVpQVmktTHZKQ0pWRU5XQmpOdEZmbmM0S0dJY29qRzV2TmtteWxCMGpBLU9sN2N0TERxcUYzSFVZV19ZZWYtRjdmNkZSb19RZnY3V3dSNUduSF9NSw?oc=5",
+   "n": 10,
+   "text": "Funding headline, Jan 2026: \"Analysis of GST Transition to RSP-Based Valuation in India’s Tobacco Sector\" (TaxGuru)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGlfeEVBQXpRNTVfR3o4TUlJcTdwamlidjVpUUFGdmNyYS1oSkVYb18zWE4tb2s5Q3A3ZVU1MFlqSUVKUnBDUld6bjlkMU9XeVpQdjFfM29Fa0NSc0VqNVYxVEI5REVrdGZZek5Nd0V4WG5rOEwtRVBFUUtjLXZtSmRHbkcyc3o5bXFYd0FrMXNhaGt6Vkc4M01xVXlDS0VRYXdIWklkUjR1cUZwUmow?oc=5",
-   "n": 9,
-   "text": "Regulation headline, Nov 2026: \"ITC’s Cigarette Tax Warning Explained: Does Costlier Smoking Fuel Smuggling?\" (Open Magazine)."
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWnBGUHVLX3hNdEV5dTBOTmRQeE50Z2ctaXVYdTZRMHdjZUpEb05vaVpqODFhX1p3STJYam1zcTZMcU9ZbVRoUzlWN0tnb3hDNDNBWkd4a0xPZHluYjRfWlhudjBMS1NwUUFMTzJKenFiWGxLYXB4TzVXODRiWWMtYmdoMmxzb0NWRFpRWDBvTkN3S1NRTFozQ29hanhXTGNLckxadmdWSkJmWVVzU2RENk1jREFTcVdSVDh2NEtmUThWTEptYTF0N2pBLTV2b29xNmtNbE9QSFFwOGlmNFRkVDRmd9IB6AFBVV95cUxOeWg2QjVxZTZDejBJT3NUTU5pNlJRZzlrLTQ1b0FMS0c3MDctZ1BsRXhielRFRTZsUXlNeERZWHlZUEVaNENWT21CZDdKTUFfUDBoYXEyMTlZdGNMOGM5ZjBZZU5ORGFkMGM0TzNiSjB0aEtoYXA0VV9FZ0ttdXdyTS1pMTN2YmZzaVp1cVZqaU9nb3hwbzlkSFpiYVZ0aHV6bk1lcGZVRk8zOThpdDhDRmNneW9XUVIxcGZfSmFEOWpaSnA5eml1VUxqSmo1RFgwNHlNQ21vTkFseGhlSFVNR29vNXFaY2RJ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Sep 2026: \"ITC Outlook: Can premiumisation and new cigarette launches fuel recovery? HDFC Securities weighs in\" (ET Now)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3o0bU95bWQ1eEdmNEFvWXVqVUxHT2p0V20tV2xBUmJ5TTNnVC13WnZQeUlpazZ1RVFQQW9kNHdYbnBYOUJNNndrclowRFdqTXRVLXRzZ2VoSVhkUGVueEZ2a3JtcHp5X2pXai12aGpncGUtQ1A3SUlYZlRCRVJVSEhWV0tRalU0LWlLNldDWHVDR2dYOEQxSE5HbUdmSmNVRnNZUjc0dGNwTXM?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Dec 2026: \"Customs Noida Arrests Proprietor for Smuggling 34,180 Prohibited E-Cigarettes Worth ₹8.20 Crore: Meerut Court Grants 14-Day Judicial Remand\" (Juris Hour)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWjBhUjdZTXdELWpuLU8xZXdxOW9QdFVzWUhyNENfalFxeWcyOW5SU0xzbTEtX3V6OUduNmJOTE1YVWhZaWdwOHhFWE8zXzlOWHhvbmZhZ2RFZDJNVHNjUGM2Uk9aTTZUVHkxNEd6T1NEb2VRY2laUEJvLXJmallOS1BSbFUyaTA3aTEtYlZNLXV1cDNoTU5kNjNsZ1ZHeHladllsUVB5cTVaMUFkdmxEbGp0aW02ejZoV3l1TmtUQQ?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Dec 2026: \"Centre to crack down on paan masala, alcohol ads with nationwide ban: Panel chief\" (Deccan Herald)."
   },
   {
    "link": "#entrants",
-   "n": 10,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 1 new brands named for Paan corner and tobacco."
+   "n": 14,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 1 new brands named for Paan corner and tobacco."
   }
  ],
- "facts_hash": "9c94f54b94e8",
+ "facts_hash": "f771c613ee02",
  "id": "paan_corner",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -68,27 +88,19 @@
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (151 papers), health and safety (114 papers), family, friends and social influence (46 papers), and perceived risk, privacy and security (45 papers)."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (164 papers), health and safety (126 papers), perceived risk, privacy and security (53 papers), and quality and performance (50 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include ITC (6), Philip Morris India (4), ToFEI App (2), Godfrey Phillips (1), VST Industries (1), and Nomura (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include ITC (11), Philip Morris India (4), Cigarette Makers (2), ToFEI App (2), HDFC Securities (1), and Godfrey Phillips (1)."
   },
   {
    "facts": [
-    5,
-    10
+    14
    ],
-   "text": "Brands the news calls new in the last 12 months is ToFEI App (May 2026), and there are 2 funding, M&A or IPO headlines and 1 new brands named for Paan corner and tobacco."
-  },
-  {
-   "facts": [
-    6,
-    9
-   ],
-   "text": "Recent headlines include an M&A headline from Feb 2026 titled 'Best 7 Tobacco Stocks To Buy In India 2026: Top Picks For Dividend Income' (Samco) and a regulation headline from Nov 2026 about ITC's Cigarette Tax Warning."
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 1 new brands named for Paan corner and tobacco."
   }
  ]
 }

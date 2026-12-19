@@ -1,44 +1,119 @@
 {
- "at": "2026-12-05T04:48:20+00:00",
+ "at": "2026-12-19T12:21:50+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Microfinance are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Microfinance': 49,575 in the last 12 months, -51% vs the 12 months before; the median product changed -27%, so Microfinance did 23 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "147 research papers on Indian consumers of Microfinance are in the database; 47 were published since 2024. Research output on the topic changed +107% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (3 papers); income, age and demographics (2 papers); convenience and availability (2 papers); sustainability and ethics (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (46 papers); quality and performance (27 papers); sustainability and ethics (18 papers); convenience and availability (16 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Svatantra Microfin (2), Manappuram Finance (2), Capri Global (1), Hakimo (1), Devyani (1), Sapphire Foods (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Microfinance."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Svatantra Microfin (Dec 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGFEbFV5T2xaaTR5RG4tRXZMcmx0QzlFdXM3bzZITjV3TW5BaE1vVFZ4UkF3WHFpTWRpbDBIbm1pemZ6S3FMOHRMNDdHalFsTnRVOWpXQjdtSFhUY1BiQWJKcTZEZUkzaTRCUF9UeVpjM25kU3U4ZFBud0ZXVnF1aVEybEprMG1id0xLZ3dRN2RQZlZnc3V1UXhlSURORTc5b3pKaEZ6S2VRaGZibjk4LW9SZktxWTlLUEt3RUFyLVVDWkU?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Svatantra Microfin IPO: Building India's Microfinance Giant\" (Smartkarma)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZjlHX2toVENhODN3dWlobDJCUEVmNlhMa0s2d3djVGVTRlBLajliRFVSRDVFcXY2WTd1UnNKWlpKakpkcWNEdzlQVnNTUzFhWjA1aXg4Y3BlSDlkcXpQMVp4RE85YlNyekpFcExMSTZzZV9ONmhlcmtWNlc5c3BoN2RzRVd1S1NaY2dDcTN0QkxwQUNlbnRTa1lUeHZTQS1EZ0tCRGc5MFFuTHdkeWxVdC1CVFZoVGdLdTF5Q2ZXNFZiSTNkcGRCMHFwQ0NtRnMyQ0NOcXRLVWZCX092aGJuOVRyeUlNa3IyaExZSFJlUlp5c2llZWFGX3plQ1NwZGZQMFFTUFpGMFrSAY4CQVVfeXFMT0RqVWFFQ0VpX1FvT05ISUlkMDZWQ1ZYTmhWTDFiVHNicDRPUS1sX29GZDBfcG5IYWFEYnZubXd5cS1SSXhWSWZlQjVPRnN1bTAxUHNMV21zZXROUFBObFM2d3RGb3dhRWQzNWFaVm1ZU1dPVTJRWlFocHJXNDJIc0VtNTl4VmhKUjl2N2ExeUVJUjJ3WWNqcjlVWmhScWoxc2lhbjIzNHZBR080STJlNHd3enZnZnlVcGhCTXBrcUNXcGxvWE0zMVE2LTB3ODQ1cVBieUZwbURyTDR2b09PM0xzOXVaOElURHhGc05LM1hvcVZZYUdZN21oXzA0bS01TGQ2eFdEVmtxaGZHcjRB?oc=5",
+   "n": 7,
+   "text": "IPO headline, Dec 2026: \"Ananya Birla On Svatantra Microfin's ₹2,115 Crore IPO & Big Ambitions Beyond Microfinance\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcjJnU3lWQ3d2NTlOWnlOQzZnY0tDZnIwOVlFaTBaNll4ZE1oQ3AyVHlTUm02NDVPWVdwMm9yS3MxNjhIdURLRWkwSFhaRF91dl9DV3I1WUxXT3FpenhTTnpqUjY5WDBnMTRVaDFXTzVlWFNtN0dSaXBmVmRlbDlkMm5YWHF1R0VkTnppWXBMczRyYVVjRlllR1Z0QmNxcS1G?oc=5",
+   "n": 8,
+   "text": "Funding headline, Nov 2026: \"Capri Global raises $30M in bonds from BlueOrchard Microfinance\" (YourStory.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQNC1USW1hdjhDMU1ES2hhTkk1b0NTa05DYjhTdGE5ajBhZFBETzdwdWlGMnRqRWx1RXcxVlZJMjgzVjdFYy1OZDRSRXRuVjFuRGtGSmxjbG1TTURsNHdCZU9ZbWdiTW13YXBVU014RFFxbFkwMHNuVDRNMzJudmM?oc=5",
+   "n": 9,
+   "text": "IPO headline, Nov 2026: \"Belstar Microfinance Limited IPO GMP Today, Expected Listing Gain & Price Band\" (IndiaIPO)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkNhMHVWM1k4Tmtvb0VDQWdHV1RDUzFRMS1iQmtFeDBSS0pHaDZ6WUwweEZKdmZBcUNBT3UtQWVGak5TSXR3TFd4M1BINzdpSmRhN2V1WXhOWVBxT2FnUDU1TTFYMlEySDFBcTIwNFBxdHV2TnpwRThoU2Fwc1BURC1SYWFLdWNMaVUyb2hwZjE5NlQ4TzZXZnpKNUgzcjJNYnBkWTliLTYxd0tOSW93MkJQLU5ycUFuR0JGNDVn0gHDAUFVX3lxTE9UTUxWdWpYQkRjSzMwRnNIWUpyNlJad2MtbzRZWVRpcUNCdm8wZ1NZejFxODQtd1FIem90UUh6WUZMNXBrMzJMbF9ZbTNIdG1vRUZ4cFZqM0lpcV9FZWR5bmtGNU1JeU9EenM3Wjc5dEx4cFJ4S0gteXBMSHVTTEpZV084SUNHT2pFYXdfVkFiZVBHcFdiS3FoWGlYNEk1TUp4ZEtDc2ZRZURXOWZXRWpyNzE0Ymg1ckNmSkhGMG9FcXN2UQ?oc=5",
+   "n": 10,
+   "text": "Funding headline, Oct 2026: \"Microfinance funding must not dry up when repayment stress rises\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONWMxT3hTZmp4cGxBVkxYbWpLcWNwSkRwTTQtaTBoSlZISmd2NGZJT3pxS0w0WXlQdXQ5TzlGRHQtcXBlczZJUzZkbk8tSkJreXZiWUhMTmM4QUREdkktVG1TYjFWTW81dXVzcnRKNVpWQlYwZ0Q3RTdxdEp1Wlczc2JsQnpmWEIyeUdpeFRsekR0VTN5bGZ2bmhMaThUazBwb1JldUJtZTlPQWZnbVFZMzAwb0NEclNNZW01R3lHaENyMDhaRVVDWllLalAta2w1amVvMTRhcVpnTmo1UnJFT2wtRXpqRE5sQXlDN3NLMkhxZ9IB9wFBVV95cUxQd1VZWUE0MWFPdjVhRlR2eFhINVdxZTN0eG5CWjF2am42by1YY29tM2pfc29jMWp1MW0ybmxLVWtrdG1IZ1hScGV1al9DejViRWh2RGUwTDFJSDEtcFFvcHFqV2ltMHZTeWVyY1RoVnZwZVVHV25RSW1GRGg2MExGSDZkQUxpWllvN25ROHZrVzBrVDkwUlhIS0J4LWM0MU5HZ3Fma1E4Y0hWeEtmbnRjSFU4eEZqMEFONTJqT1U1UDNNcDVSRm5VNlo1aWJ0bHFvUUhFQm9OUG5KZlQ1YkZoam5XajNUNVdqNzFCS1JxbWROLWNWSWRN?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"Maharashtra launches drive against microfinance firms found harassing farmers over loans\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXRjR01JMzRmTEVmcFgzR3VRZ2ctUHFad1RVNnRHX1F0SXY2VS1SclctUVUxb1dGMUlFLTN3dWtZb01aV3JObFJ0VzNpY0pXZUJ1NXhWSXdjLUVTd0xwWHp4UFgyS19GWDg4ejRiYnAxSWotSGZWclVqSG1yNTh4OVU1RWotaXFoZHVGWkx1Q1c1YU5LYVpuWGN6bVJGUG5mM2fSAaYBQVVfeXFMTnExZTJWSjh3TllDLTMwblhqR21kdjNobHdlaHNHWVFwQmFVeVNNZjZrU3hMSEY3ZWNiMC1oTXdyVU5xWjUyUHJNb094U2pGT1lPQ283THE3V1dXZEw1MnNFT1lkOGRWMVBqUmEwZVFSdHVaeUhmbEhtX1lOMkdWR1V3ZTVyZFFnNTFKeUtSdWVadC1RdWJ1VGNpUUZwTmxXcTltbzJuQQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Punjab Govt to launch 100 self-help group managed canteens\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYjRjZ0tzRHFqVXRYaV91QTdoNHFWcF9SOXNkbk9Fd2xxbEtuV3phbURFWUdVdTQ3NHdrSzNQN1Nvc1gzSUhRUXB0ZnhiNk9hNzgzc1ZoVXh4c0JFbEx5UGIzcFBtMVpadlBqOUlTcXRXU0dTd1ZJbVdQVzFpdU1vSy1GSDFRaDIwOWZ4bm1qazJMdmpiaFRGdDNXN2JoQ282eGFxZFVyTmNpdDRwTjgzcTNuNG9KY0M1R1c3elZUSXcwMDZlUFZVeWRBUDlKZFU2ZU5pckRraGc5MVRydXpoNUNYdGp1dE04dkdVZNIB8gFBVV95cUxNMklkNnF6VFg1c01Xei1sbnZfVHYyMHRNWXJFeTJRVm9FZ05yS2dremp3UGt1MFF4ZmlvaXFqY1N5ZzhuT1NhN3VpMlM4eFZjQ2VRQVdyczVJQzJoOV8ycW8wQWlnczkxMzI2ZGNPRkJRZW9wbWZQZDJQM2pfWDVFWHU0QS1LUzZBQmNhR2VENFdSSzlqd1V1ZW41ZnFaaUxaeFM3S0lsQkpjbVQyTzJHZ01mbDlWYmsyaXdibmZMX3ZyRm1fandIVy15RWVycV9SMzJPSXd3Q1RtR0U0cWQwcnZYWkNxQ3FwSWJsbFpuOHFydw?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Nov 2026: \"RBI pushes back on easing microfinance FOIR, flags rising rates and debt risks\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUEM2aDkxLWpZSFZWTXp4VEFibXVCSWlNSmhHcmNrR3pDbEN1Z1VDbVFGcnVDcjJwUldRRjU1dU1GX0dWVVhiODdqa2VGMjVwWDJaR3JWX01wcGZYRjVCb0pRN2E4eHpadEVadWVHSG5UWEtMSjlBeGpSQkVCWHJmbzEzajI3bHd3MXBlcmRDNzZZZGNFUVVoN18yMDFGY0hsdmRkTEQtMmhtWVVUNVVpLWQ4dzI3OHduWVptWmlLME8ybndpWFNPdGFva0XSAdIBQVVfeXFMT1ptVGVMTHZDNDZGdDFDVGpjUkl5V0dOXzhzVzVHS3ZPSVVPSGVLT3UxaklfT1ZGbkZrcGNhLXh6aDMxTmQ1eGN1RGZ6TXJMbnBPTlBxNGI2T2hvTFZydFIyaEotX2NhNjNZbldsRkRhSmdOek04LVRXVDJBUndyZ08tTElXTWFoVm5TeGs5c3hPV2ZHazdEYTZ2N3BMUS13MTc2WWJmSGdlTEUxcUpBVHF6VlZ0UjVoZGswWjVrR05lYU9tT0l0NE9EWDR5aXNMRm1n?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Jun 2026: \"Ten ways MFIs are reshaping lending beyond microfinance after RBI relaxation\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 15,
+   "text": "In the last 12 months the database holds 14 funding, M&A or IPO headlines and 1 new brands named for Microfinance."
   }
  ],
- "facts_hash": "f3e15d19c998",
+ "facts_hash": "dc7a1cb48d72",
  "id": "microfinance",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Research on Indian consumers of Microfinance includes 15 papers in the database, with 2 published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Drivers of buying most often named by research findings are price and affordability (3 papers), income, age and demographics (2 papers), convenience and availability (2 papers), and sustainability and ethics (2 papers)."
+   "text": "Research output on Indian consumers of Microfinance increased by 107% in the last three years compared to the previous three, with 47 papers published since 2024 out of a total of 147 research papers in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Microfinance."
+   "text": "According to research findings, income, age and demographics are named most often as drivers of buying by 46 papers, followed by quality and performance with 27 papers."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months, Svatantra Microfin was named in business headlines twice, while Manappuram Finance was also named twice, alongside Capri Global, Hakimo, Devyani, and Sapphire Foods each appearing once."
+  },
+  {
+   "facts": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "New activity includes Svatantra Microfin being called a new brand in Dec 2026, an IPO headline for Svatantra Microfin in Dec 2026, an IPO headline for Ananya Birla on Svatantra Microfin's ₹2,115 Crore IPO in Dec 2026, and Capri Global raising $30M in bonds from BlueOrchard Microfinance in Nov 2026."
+  },
+  {
+   "facts": [
+    15
+   ],
+   "text": "The database holds 14 funding, M&A or IPO headlines and 1 new brands named for Microfinance in the last 12 months."
   }
  ]
 }

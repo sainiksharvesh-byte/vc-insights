@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T23:10:15+00:00",
+ "at": "2026-12-19T11:44:03+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -25,7 +25,7 @@
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Beast Life Brand (Mar 2026)."
+   "text": "Brands the news calls new in the last 12 months: Crocs India (Apr 2026), Beast Life Brand (Mar 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNbHBoSHFxUXpzWEJFVDZwbnFRbExjd21zYmJtcDhZQ2gzRllvbHBCTkNPN3FkSHNyR3I4S2UxbXBFdzVKdDl0bTFZNS1EV1ZqWW1tMXdyNFlZSXNzYWlncFdObUY2eTJ3WGd3OHp6WUtfTEQ4eTJzY1BkUi1VbnFJYVJlNVFpeEtZWVg2U0pNSlZJX2ZJdkkxVEczZU9zTjdCOHRLVVlsRjlDQmpJbVhlZHpFajBncGZzM1FSdkRSbk8zT1ZVTTFSdXhFVWcwaFFWeFFXR2pmNjFuOUJGYUhiM1VkQVNmODZZZ3Y1VzNndWRTRlpJY2h2aUpObHJpMFVNbHo0cmtWZlJhVzFoOEZoUXk5cFJJbkRaRmk2LTlrS3dCUdIBogJBVV95cUxNbHBoSHFxUXpzWEJFVDZwbnFRbExjd21zYmJtcDhZQ2gzRllvbHBCTkNPN3FkSHNyR3I4S2UxbXBFdzVKdDl0bTFZNS1EV1ZqWW1tMXdyNFlZSXNzYWlncFdObUY2eTJ3WGd3OHp6WUtfTEQ4eTJzY1BkUi1VbnFJYVJlNVFpeEtZWVg2U0pNSlZJX2ZJdkkxVEczZU9zTjdCOHRLVVlsRjlDQmpJbVhlZHpFajBncGZzM1FSdkRSbk8zT1ZVTTFSdXhFVWcwaFFWeFFXR2pmNjFuOUJGYUhiM1VkQVNmODZZZ3Y1VzNndWRTRlpJY2h2aUpObHJpMFVNbHo0cmtWZlJhVzFoOEZoUXk5cFJJbkRaRmk2LTlrS3dCUQ?oc=5",
@@ -45,10 +45,10 @@
   {
    "link": "#entrants",
    "n": 9,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Condoms and contraception."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Condoms and contraception."
   }
  ],
- "facts_hash": "9c3dd8f65145",
+ "facts_hash": "0d0258159218",
  "id": "condoms",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -72,16 +72,15 @@
   },
   {
    "facts": [
-    5,
-    6
+    5
    ],
-   "text": "Brands the news calls new in the last 12 months include Beast Life Brand (Mar 2026) and LOVE LIGHT Condoms launched by Bonne Sai Santé Healthcare with SUGANT SAS Indo-French Healthcare Collaboration in Dec 2026."
+   "text": "Brands the news calls new in the last 12 months are Crocs India (Apr 2026) and Beast Life Brand (Mar 2026)."
   },
   {
    "facts": [
     9
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Condoms and contraception."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Condoms and contraception."
   }
  ]
 }

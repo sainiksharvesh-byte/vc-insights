@@ -1,44 +1,120 @@
 {
- "at": "2026-12-05T04:36:03+00:00",
+ "at": "2026-12-19T12:45:13+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "12 research papers on Indian consumers of Test prep and coaching are in the database; 8 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Coaching': 41,183 in the last 12 months, -47% vs the 12 months before; the median product changed -27%, so Test prep and coaching did 20 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "22 research papers on Indian consumers of Test prep and coaching are in the database; 17 were published since 2024. Research output on the topic changed +183% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (4 papers); health and safety (4 papers); brand image, trust and loyalty (1 papers); advertising and promotion (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); health and safety (5 papers); family, friends and social influence (4 papers); quality and performance (4 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Infinity Learn (3), Google (2), Acer (2), Intel (2), SCOPE (1), ICF (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Test prep and coaching."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Acer Aspire 3 (Jul 2026), Noise REP Smart Band (Jul 2026), Lytmus (Jun 2026), Padhle (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVo0VGViNUZGU1g1LTFfLUYtWk9mbThhS20zY182VmRnemZCZUgxYUZ1UDVhbnZNUnNQZ0xhUmRNYWQ1NV8xTjZ2SU9INU9kWVhvNnhOaUVQT1lBRzJKTVh1MS0xTHdEX1ZIR0p0ZEdjNGRDaU02UUlSOEhDQTdXQmtsNXRmdGJNUkFnektLYWFNT044dzVqVUJOc05Yak5iSHMtcktCOGN3dw?oc=5",
+   "n": 6,
+   "text": "M&A headline, Nov 2026: \"How India’s Early Test Preparation Shows What Is at Stake in New Zealand\" (Open Magazine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQjJtY0hySlRkM2pUR1ZEZzVZcDhKV3JaenQ5ZXBoTFZTbnRkUG11TS1qZmh3WU9rU2g3ODdIb1pQWEVOUk9GamNuZTBrZXNpZFJ4N1Y4cHFVSExhcHp5S2NBbUQzUmRDcWhlcnB1eTNDSXBlRFpSclVock5FUTc0TzdQU09iOGdGeUxpV25ROGJXNkNEaWNFQlFQZU1vQmhrYVlUOVI4V1doWHdyQ3E5RDlycXhwZVphQVYyc3VZMmNWZ2NwRlZ0T2MyNHNqT3ZhTDlCRGdXVFF4SEpCNFpKbURDU2h3YVJIVXJQWNIB8gFBVV95cUxNQ182RWsxUzZBQ3dqMHd1aE9GR1dvOXB4MFBLakhRMEg5SWhqc0tVTERLc3BpQ2JIbGRHWHpSNHNYUGtZalZkN3ViN0hzcjhwZ1pDNHhQU1hlZFQwZVFoM3FxX3hjbGJjYTBkSnFGTnJBdi15bzRucktFbHExeWtiS08xN1ZtWERacDZFWTVYLW16S211NVFhdnFiNDdNNTlmWmZPTEp6ZW5acTNjaXJySlIzZlU2MnhPek9kZTVPYVpmMnhqZlljaUg3VlNNMmlYWExMV0FzSTEyZEt2UHBFdWhmS0txajROVFJxOHQyRmpnUQ?oc=5",
+   "n": 7,
+   "text": "Funding headline, Aug 2026: \"Southern CMs Meet Home Minister, Demand NEET Exemption, Fair Funding And Delimitation Protection – India Today - India Today\" (India Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV2lpTjRBWUxHQ2wtOGQtSWVEWXpSVVQ2bkVXT1NuWU5ZODhZd2JlWnM4bmkzTTZkRkNoUXhkWF9NYUxBRjZfMHc3aDduLTFRZEdWR2RxX3lZUFZPakZtVHVPd0xNbF9mTHFWQVd5S1NCQUtPQzJ2ZWliaGlsNXRYTXpVQ1lISTgyREtiRmRSQnYwNVVYRW12QzhXeXFzaFdseVA2bHBFWERWbC1weHlDWQ?oc=5",
+   "n": 8,
+   "text": "Funding headline, Jun 2026: \"Lytmus raises ₹5 crore pre-seed to build AI mentors for India's NEET aspirants\" (Dealroom)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ0t2TTBBZTA4U3dMQk1sRE5oZGFMM1NHajNJdTdNMmVmN2FCbWZRaVRHRzF5eTBiaHFBQ3VnU09wS25HMU5Tc1R4djF4Ty1pSnpnQWh6WUVfcW1LUnpMdGFROVNGYlBybnhMSF9rX2t3aFlmNW0tMVpKLTA3djEzSVlKaTJQNWdwbUFSbDJrcFo0cENwbFRPWGhSMFZ0YTBWQUNRcERQeUNXWnh3dU9kSDZfeUF3aGNRTDdRV1lCZmdKNjZIeWNfYVRkcUp0WmF2QlZ0Tm9Jd1k4N2hrUWfSAeMBQVVfeXFMUEFfRkNyRlcxRnRYenJNLWN0ZDVJR0xDNHBFdG13czlzSDZEVUtvREdvMnRuTTE5QnFyZkdBbFhYSldqNXlyZFY5ZU01aTNjcW5MN2hfZm5WVmxnNHplSzhhS0oyTHJ1elJPUlFXeU52VVdaYkRKanJCdnVublhIZmNrVkJha2g3MU5xWFhjNUk4V2VmdjU3LXBwbHlCSi14WVU2RzhtWm5qWGhWN3VXbGdyWjF5VUFaVGd4dW4xSFN3NFJpOXo4ZUljYnFMVm1MbUVUR0t6bDFDUmNUZUlTaUlPd00?oc=5",
+   "n": 9,
+   "text": "IPO headline, May 2026: \"Beyond Kota: IPO-bound test prep firm Allen deepens Tier-2 push as coaching model evolves\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSjRDWGJTZG5IT3RvOGR1QWdJUWYxUVd1ZjczRE04S2l0UlM3SXo1MVcxTERVZFVVMzNqUEV1NjllQW5lUUZzOVRKRkdpMEVJY2dxNDhyYkRzVUcxYjNPajlIRVh0TW4zOUR6NHhXOXgxM1lfUWt4NDBySmF4THVsV25qcVJrLTVKdVhaTHNmVm41MW5jbk9qMlZkS2dwa2h6RkYwczloQzh0Y2Y5TXExOWlWUDdjZ2JKcEplUndyMHRYNzYzeFlMVUNLREdqdEZzek4yZy1kRlhhMGVscl9mYURZNC1HLUVRbThPaA?oc=5",
+   "n": 10,
+   "text": "Funding headline, Mar 2026: \"EdTech Startup ‘Padhle’ Gets Global Support: Funding from US-Based ‘Filadd’ to Make NEET Preparation Smarter\" (Entrepreneur India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcjlVTDNvbkFWOXZSWE1RRFhpMXY4LS1FY3hWSm41UEFKLW55dTQ5eWo2eDBOUDRRdS1QUnhZR1BBTWxXV0NHYXQzNF9tUGNSYTMtOWc2YzZ1LWJJTklrN2p4VTAyZzJUSDhQT0tQYW0zNVVFVUVhMmdFWUY5Tm52ai1jV3FHeklOYXVxT0RzOUJJcjN0VGxxT09fVmVyd2g0TE84Zl9mYURXRl9qcmdEV1BWQ3VuN2NXQ18yNmFLTHl2Wkd5MTdpMWNRY9IB0AFBVV95cUxNRUlBMUtib0ZzWTNkU2t2SUNkeEJuVldjeEt6ODNoS3RLVEhTdTd5X1RodHlPQUowN2VmS2hmNGVudmQ0aXdvb3hYdkczcmJDcktMay1VTHprTTh6X3JlVFJyaWVQdXk5c0tNUFBNbzdFdEdnd0E4RndsbHFHMTJmcmh5YVpnSGk0MUZYMEZrcVdtS19sNXc5VUVqRGtQVG1Ma2U3dVFEbGdONWxoTTRETUg0bnh2U2tYcWppd0c1eHdzM2dNaWZfbk1zbjR4UXNM?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"SCOPE, ICF release first-ever study on coaching in public sector enterprises\" (The Hans India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcjNVbDNZUFp0RmpFZk5UVmZPNWl2YTdHdldDQk9yaUR2cVlLQzBXMGU1anhab0NyQXVHWklYalhEWkpWc0tqdkt3MV82Ui1TVkdwVWVDMzNVYVNoTnFFY25KVGtfaUdWQWUyUllnazRMeVpPZHgxMUc3UTgwZ1hRRkNfZVNrSG1scFpLNS1Rc0JDbnhVeHQ2MFpkaWVDeTNCQW5uU0F0Y1UteHNqTUN4bF93YzNHNUJzWGdhZHVmTzVKQ05yelN2bS1nSUxIdEhDM3Ffa19oVTlWaUZYUlhYYg?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"'Exam Prep Karo’: Govt launches free exam coaching portal for JEE, NEET, UGC-NET aspirants - The Times of India\" (Education Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlU4SHhJTUk0Nk1NcTVBb1MySlFNczNneEgtbzFNUFkxN19LSlY1Tkk4U3ZLTmhGWVlibENTTTFHSlNFMmpWVC02ZlJ2QVJmQWRSS1M2aVlMWHh0eldWVTRwQWZGQmgtT1g0UWt1NDA1ZmpVbVF5UGtpOW50QWtWQnpFQmhRZXhFa3pWVWdGWVpxQnZvZmVoRDRIanFBYUlmSDRTTVMtYXIxZHJWRkxGZDRyRUdwS2NtUEdHNUcxcnMwdVpUZDJ4ODJn?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"AI Mentor to Guide Aspirants: Pearson India, Infinity Learn launch smart test series for JEE, NEET\" (The Financial World)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdUpSOXA1cUxWT0xCSnhISWJOaFVMTUp4MTZwNk5FdVlRcTk4YW92bnpxX0IwWXExR2lIcTdqdjllRW51YjlwdTV4VFNBVTNqU25HTGc3TUhwMkxEZGQ5bEdYY2l5NlFmemI1dG5NTThjSDZRU21selAyYXZvcEd1eC1KQUJNS2JnWmY2anFRZFJBaGJVOXJTYUlud1dUaTlIcUNLSHJoOFRVYVAzRGxDa1pPcXd3dHhUTmRWZGprSQ?oc=5",
+   "n": 14,
+   "text": "Launch headline, Oct 2026: \"Aakash Education Services Limited Launches Aakash INVICTUS – Engineering 2.0 to Elevate JEE Prep\" (This Week India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOG9CeENyTUlVaXRWUWxFVVptMUw0M0RnMkpVcy1wamY5UnAzcTVYUVllSy04VGVlQ3JyMlFrTmR4TnZ1cTI0aG1XUGhNTDBaSTVLeC1VZnY5ZEY3cXlzQ0xuLUpYSlpnXzl6MGtIRXM0U182YUdPTVRDdXMyUmVER0VMRHBZSWRDNFdKdEJhZ2xaUXhUX0ZETHJEU3ZzVktkZjdnOGlQclFkejJGRVpFaDJBcE1hTnRSd0xjYUNUMUFMUnlJQ0JMOWtBRUF1ZWfSAdQBQVVfeXFMUDFSbF80eHZrZFFnMU1kRlQ0T3FDTHUySldtQTBnOU15MWNpc2dsWnBrNUh1bEdUbjVGeTB4SWc5bXFjY1pWLXI5QUJnUW5HcTRtUzFoZjVqUUd4Znd1UVFXandma3R6UlhJTnVaclg3QlhFWjViUnRSdmxmSlRLV0NrYWxaR2JsZERoZk1HaTFBWjY1Z0RPYllYVktEdlJmcEdrT1Y5Y3hUQ1ppUGVqTUtEN2VITlVZLWFGdHpnVFlVSW9hamMyLVA2Yjh4b1VTZzlvaWY?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"No IPL, no commentary, no coaching? BCCI considers tough rules for cricketers\" (Business Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazhwWlktVXBpY2VoTWpYT0c1ZTVMQzVSU3BkQTVvWEZwTW1IMTRLZ21WT1pscjlac1pxUC0wM2wteFJTOWJjd2NEbWRZRjdkMWZLQVRRQTMxVmNEdnl5NF9OLVpBVEsyVEZ6X1lTbTZyUlhqYmNZbGFuRTlRZkhGWlBlazBGcDk4YXkwYlpaUVhYSW9ZNFhFMjNPM1ZGZTB4ckZ5ZjEtYTJjUQ?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"NEET-UG 2027 could be online or pen-and-paper, NTA tells Supreme Court\" (Industry Odisha)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 4 new brands named for Test prep and coaching."
   }
  ],
- "facts_hash": "b57f5dfa5b8c",
+ "facts_hash": "d810c40d2a76",
  "id": "test_prep",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Twelve research papers on Indian consumers of Test prep and coaching are in the database; 8 were published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (4 papers); health and safety (4 papers); brand image, trust and loyalty (1 papers); advertising and promotion (1 papers)."
+   "text": "Research output on Test prep and coaching changed +183% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Test prep and coaching."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (5 papers), health and safety (5 papers), family, friends and social influence (4 papers), and quality and performance (4 papers)."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 4 new brands named for Test prep and coaching."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Infinity Learn (3), Google (2), Acer (2), Intel (2), SCOPE (1), and ICF (1)."
   }
  ]
 }

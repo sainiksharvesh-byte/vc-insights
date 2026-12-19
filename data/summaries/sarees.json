@@ -1,44 +1,94 @@
 {
- "at": "2026-12-05T15:28:16+00:00",
+ "at": "2026-12-19T12:37:35+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "3 research papers on Indian consumers of Sarees are in the database; 2 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Sari': 178,240 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Sarees did 3 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "20 research papers on Indian consumers of Sarees are in the database; 10 were published since 2024. Research output on the topic changed +62% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (1 papers); sustainability and ethics (1 papers); income, age and demographics (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); income, age and demographics (3 papers); sustainability and ethics (3 papers); price and affordability (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: consumer brands (1), Peddi (1), Lakmé Fashion Week (1), FDCI (1), Abraham & Thakore (1), L'Atelier 1664 (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sarees."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: consumer brands (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFJuT2d4UzB1SG05amlwZmExeXp3QnlWZ01YVl9rQ09sZ3VVcGpqRkp1aW5PbTNubU1TUDdFVFd6a2lqcFB3c3hYQzViOEo3WmZiRkZEZ3dJTF8ycFNLbUpVLU1VSU9QWTctbGlzT0Qwa0pUWV9FRzgyajJoZ1daeVRlRlFuaDNwREhMd2dHQWlhVHRyODJoYjJCWlVUWUNSTFVMbXpTekZrWXNCRUl0UjlrTlNtRXotZnNMYlpIRExqaEtsbGNkQ1d6UXQ0QdIB0wFBVV95cUxQOW45NVFyU2h6VjZWRUhHQTZDR3IwTDRZdkFWRkhuX2p6TlQ0Wk1Ka3gySTJFUnNPYlhCaW9DM1VyeFVLb0tFMUZVcEhHTldqRzR1bjFqeXpnZUNNbHoxWkdycVNvMk85emlvLUlmbVh4NDhGbGZlaVJWdkwyVzBCVkp6TFZFU3VjcVZ6UUxWWjBXVk8yZmRZV3FEeDdBbkJOWWpEaU53U0tzQVBtdFhvYXo0UEpNTGNBVXIwdXJjQjY0ZW16bXZ2SkZCMzA2RVVTYkhv?oc=5",
+   "n": 6,
+   "text": "M&A headline, Jan 2026: \"Women queue from 4am to buy Mysore silk sarees as supply falls short\" (India Today)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX2VFUVpSZXlVdlVTTEJUUVRUNXNLaUVha3FZTTBUczhNeTFXQUdQRUpNcFljajBteFM5WExXQjkyZHpKeldLeVZzMHNmSGF4MF9xMEpCWDdlZVJINUc4dGNKMWpiQ2EyTU5LdDFqX2pRRG5JV2NBVDdiaDAyS1A2em81Zk91TWJVb0QtekJaXy1RYnA2UUN6a2h0aGF0UUFQX0FCbHpXdkZaSGxjWjItUXRHWjVka0o3bGxZTzRKdDlaTl81bm11X3Vqd1pSbGlSQUtkS9IB2gFBVV95cUxNVWI3bzJkTXlaVTR0dWVzOVBrMWVmT0NLaVVNSVNVS0pFSFlkZkY2RDRIaFZ4TmJKSlZOQXBPU0hEdjEzUFczcjlKakdFbmdnNHFfZ1o1b1RnT1NNYm1LbDc3S3dwNVR6YU5KLTV6Tmt4TUl4SjAxWXJlbnpnUUxCVUlGaF9icS1zel84bnUxcDRXNXhYNDJJVVNjM0dRRzEwQzlpeWp2aEZmZS1tc25EWDhGMVhLTlQ0MlVpcHgzMERHWnE0Y1ZMVDdzVVNRSjhCWThWSG1TVjR5QQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Govt launches drive to revive Tangail sari in Jagatsinghpur\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdnlGTmswbEhPRzU1QVZNOHVIakdpeDlsVTBNZHdmdGlSWTBxZG00RmhpeGZEaFN0VG45SGg3d0ZVN0pDWWl0SEkzZE5XUWxoaHVGV3VVYWZ2aGdkaDFUT0RTSGV5eThqVnJybTBob3NobFpYV2R5bGJES0RZVWdMeG5DcVhSbEVmaFVpdFk1aEdhSnpNQzdnSm4takxUOXdUbnFleDg2RzRXV2pKdjlBYVFfQ3dVTWhmYW5OalQzQU9hNGRIajJjNGVPb0dOOUNQR09jcVNB0gHbAUFVX3lxTFB6V2ZzYkZYWVZrVE9mTE5HNVJ4ckFIaFBUaHdSRXRaQ3lDTWJGVTdTcjFVZWdJeWVFVW1QMVpiT3FPcG1oejBaMlhNQUpnOHl6aGQ5VjlQVzZuZUhZUGNIZy1udFBlOVRjMTNDYWlaX3A5dWtZejZXWDRSdzYzQ0tyblFiRkg2TUhBZjF1UXp4VFJVUnRCYUZmNGR0R3dVYnhFbDRQRGs5RUNYUjY4ejVQbTFGMjR0S1lPMnM2ZC1JMW51MUZlN2Z1dEUyd2prWWhTZWtUVWR2X2I3UQ?oc=5",
+   "n": 8,
+   "text": "Launch headline, Oct 2026: \"From sarees to perfumes, creators launch consumer brands as scaling challenges persist\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWTVfU1JMRHZyeVZOeHdha2ZXZFlDTWl6a3FyT3R3SWZYWTFMX2xSQVRVMFFLR3BieVVWaFJxalVnSzEzWlBkUEh5cVBDUEFkbERSNm5Mc2g3TWd6UVA4aFM2ZEpFczJid1BnWW8yQTI5N1AyOXJ1a3AySG1TejlXRVJSSkdWUlFtelNWOC1tRkdKdkNqVTB4R2thc1pWWlc0aVI3RkwyLWJGODRxb1JfMGVzMDVZbXU4NFlKQ9IBwgFBVV95cUxPZHdjYmU4SVpMQTZxNGZYRkx0eERxeHhwakJHRU9XR0dWT1MyeGJmSERjanZDdnlQQkJhSjNzeXNTRFl5WTlpTTNtYzg3REh0VkJwTUNkWngtaWp5SkRlVFVQVXFMcERtTWY2bFMxM1NBZHlCNHZkUHZ5WWRhYkRYYWZYcG5aLWxCMmlTWmtGYWpOUkNaM0J5TEFDdEVkcEFkb2JpUEpWTXdSdXQ3YjF6ZC1tbnlpNm9Sc0lWYURIUlVPdw?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Sep 2026: \"Sari-clad women climb tower, demand alcohol ban\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 10,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Sarees."
   }
  ],
- "facts_hash": "6ea22a6cd846",
+ "facts_hash": "eeae7f21df97",
  "id": "sarees",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Three research papers on Indian consumers of Sarees are in the database; 2 were published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying include family, friends and social influence (1 papers); sustainability and ethics (1 papers); income, age and demographics (1 papers)."
+   "text": "Research output on Indian consumers of Sarees changed +62% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sarees."
+   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (3 papers), income, age and demographics (3 papers), sustainability and ethics (3 papers), and price and affordability (3 papers)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Sarees."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are consumer brands (1), Peddi (1), Lakmé Fashion Week (1), FDCI (1), Abraham & Thakore (1), and L'Atelier 1664 (1)."
+  },
+  {
+   "facts": [
+    5,
+    7,
+    8,
+    6
+   ],
+   "text": "Launch headlines from Oct 2026 and Nov 2026 mention creators launching consumer brands, a drive to revive Tangail sari in Jagatsinghpur, and Mysore silk sarees facing supply shortages."
   }
  ]
 }

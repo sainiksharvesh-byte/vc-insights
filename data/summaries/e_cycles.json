@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T15:27:39+00:00",
- "dropped": 0,
+ "at": "2026-12-19T11:50:44+00:00",
+ "dropped": 2,
  "facts": [
   {
    "link": "#trends",
@@ -8,47 +8,67 @@
    "text": "Readers of the English Wikipedia article 'E-bike': 11,437 in the last 12 months, +64% vs the 12 months before; the median product changed -27%, so Electric cycles did 91 points better than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: EMotorad (6), Yulu (2), Viper (2), Fit India Initiative (1), Mercedes-AMG PETRONAS (1), Mercedes-Benz India (1)."
+   "text": "13 research papers on Indian consumers of Electric cycles are in the database; 9 were published since 2024. Research output on the topic changed +150% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (7 papers); sustainability and ethics (6 papers); income, age and demographics (4 papers); quality and performance (4 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: EMotorad (7), Mercedes-Benz India (2), Yulu (2), Viper (2), Motovolt (1), URBN X (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "Brands the news calls new in the last 12 months: EMotorad (Sep 2026), Yulu (Aug 2026), Arcus (Apr 2026), Airborne (Apr 2026), Reliance (Jan 2026), Dirt.E K3 (Dec 2025)."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Motovolt (Dec 2026), Yulu (Aug 2026), EMotorad (Apr 2026), Arcus (Apr 2026), Airborne (Apr 2026), Reliance (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFFlWkU2aS0xazhJNU5MVHh5S0FuN1hLSjc2TTJraU1SS3ZZNWhmd2xkYlYwRmxTblpoVGt1dWZncEdRZWdUWXlOdDYtdVRwWGViRG9kSy0wRThqRnZTZjNxa2x2OW5iWGhwWWhweWkzNGtkZWw0YzR4aElySE16bE1WaTJtNFJ1Sk1jamhRTXdlZTJVRk9jZjB3?oc=5",
+   "n": 6,
+   "text": "M&A headline, Oct 2026: \"Best Electric Bicycle To Buy In India 2026: Top E-Cycles For Every Budget\" (E-Vehicle Info)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUpRckkwY0ozRjV1SnFYY3lRWlVuTXhBNjdzZW1UVXdyTTVHQ014REh0VVdwOE9udUlQbmI5S25DRUw0eF9pc3o2RGVMMHB3VDhfS1pFSnRycDNqZDdPMFRfd1dIVXJRYmZYTXFjczFGU09FODN4N3ZERUhKRVZMeXUxcXpJOU1tcENzbnpZYzAwVlF1SGdTWFc3T1JwN29ib2h2bElKVDUtNEx2TjNTSnJxZ18wUQ?oc=5",
-   "n": 4,
+   "n": 7,
    "text": "Funding headline, Aug 2026: \"Indian e-bike rental startup Yulu raises $93 mln to help fund expansion\" (Reuters)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd2JLN3kyb3hveks0aWVTUXJTM2ZBLS1MMV9GTGZuanUxUTdiamRNSWxvS1piVEdFbkFYZG1sRUZEM2tITmlEY3RiVm1yejVVNEplWTlWcHp0N1NfbWdTWVE5Rl8wc2pNZ0s1a2dyTm9UUkM4TVN6d1BnS3lCbklteU1BX1dUQktvVTFJOEJ0MW5KMG42X1U2bkdZNVVJaXEwRmc?oc=5",
-   "n": 5,
+   "n": 8,
    "text": "Funding headline, Aug 2026: \"India’s Yulu raises $93M as quick-commerce boom fuels e-bike demand\" (TechCrunch)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV2FvWWN5cFVPWEI2bzJXTEd4ZENEZEJMaE1oTVpXSnhIbXBJcVFjclBhNVludjVDeEtHa28zNFNPd2xtdXlQalJYbWFvRTd2TzZmd0hheUNudnVVaWUtbTNDTUJvMFdsbmREWTNUMTMzbjNDSmVCMXRRSmh1bVdhMkdrQ2JqVVFQWnVJYnhOaDZfWjVjZXJIRzIzd2hyZ3ZveGRmQUhIY3JCODRrM3FjY3RKdS1vVzA2MXRLdkl4SnpHZEpVTDdqQTNB0gHPAUFVX3lxTE1yd2hWdHoxcm9tSDdFOFQyYzdSZHBDSnZmc19qbWZHRUsyZVlLRkx3aVg5cTl5NTlVSW5OSGctTnVPOUlXenRpd3hvS29UYXlPcEQ5VkROcHc1dVQtV29XX3dSby1iaFZtLWx2dUhlb1N5Mk91Y0taMURoZVlUNHVfODNwS1JSRFFZX19BNHV6c3NZTnk0a3FOSy1YVU9xS3ZYVEZDYnZlTEZVWWZudjFSbE9ENS1SMGFSejJSQWVsQ1lKTm9BV3FueFRCWHItYw?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"EMotorad launches BMX-inspired Terra electric cycle at ₹24,999\" (ET Auto)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0EtX1BHR1NzSFkyMENxbFp5dUFMcWtVN2RuclM3N3k3N29NeDlwN21qVDBJX3o2V1FfVkE5RV9lWDZzWF81dDZwRUZMa3pZamNlY3lEUnFpQVZBLTF1V08zNmppU19oVlQzbUhPRkVVZGNOUk1RODE1RHBKMlVmVGREb3l1dkE1Y3JRSTdPcVkyY09nWDVEYllKTjNtQWR5RUVpVGpfaGt6Ujc2aXBpMzRNYmZXbTl1MW5PZ1diRnFPemtIMEd6eFFReWExMDBZMFJpNTVB0gHbAUFVX3lxTE9iVjZ6Z0J6U05xT3IwMGhzblFTbk0yb3VBLTNNOU12d0ZtQ2MxYW5QR2FJMlRGZFQ2TzJaUmFyNE80aXNjUW0zempPSi1HWmU0dzNNSUJZMkpocXViUGlyUjR2UW5kLXdDSHQ1bU44cE9ldXVXUGJPUmdpWjI1YnRUSHUzaGhQOGdHVEJQVVpSQmF4ZUZSNUZ5eG50SXFiOFVZZnltc3lYVHEzZDNsMEFQcFFCX2xwaDBpaG9DT180SHZCS21oX2JES21WTDNQY0V4ZExFTkJFYW96WQ?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"No licence, no registration: Motovolt launches URBN X e-bike at ₹58,000 with claimed 100 km+ range\" (CNBC TV18)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnRzZ2xsdWRZQ0hjODBOWTZxb29IYmYwVEhzR0QwSlVmVndzdER0RUVHbWIyVWFkQ1haejZDR0Q0dDYyeGkzRmtxeUVvakFGczNMb1dabkV4TVptNU9KSVNFNDJrV1BaWThhbE5KcnViTUo5cy05WE1OWkNTdkFEMlU2dk5mU05odDdGMEU3N1MxNXd1MmNfa1MzLUFsZWRza2FVdWFOY3JSOUFmRm5PYno3aHlwbHJQZy1RcnZMd3JTQQ?oc=5",
-   "n": 6,
+   "n": 11,
    "text": "Launch headline, Nov 2026: \"EMotorad Launches Heritage Electric Cycle: India’s Iconic Cycle Returns in a Modern EV Avatar\" (iamabiker.com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSEtPRU16Qk9YX0JkQ3VHRG9VSDJnNTJnNmFzcXcxdmoxTkM3TnNhSHROVEpQNTJlcEdGX1VmSEJGc2prTXlSNHFUckRNVUpGRUJyanRlVmZmUHlPNUltN3B5cWFCaXFaYzh5TVhBR2taYkFxSEZpd2RRR2xfQktEZWhCb2FjbWJ4b3E5V05tamZKeXlHeURjS3JOVGxzTk5xVkJxdS03Q2EyRXBwTkJaWTRIUGE?oc=5",
-   "n": 7,
+   "n": 12,
    "text": "Launch headline, Nov 2026: \"EMotorad Launches Heritage Electric Cycle With 350W Motor, Up To 35 Km Range\" (BW Auto World)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekRvRnlDNkU4YXE1S3hPVzR2WTdRclVkNkpPTHhfaVFVS0wtc2h5UEhEYjk3WlVpNUp3dkNIZ01NclpYQWk4SDd3QTBaVk8zNVBBQXZxbHRVc2FFNERRYk5KUTgzeHhLcU5tWXhaNnNMbEtZWlZmMU9PYzk4M2p5aEpEOHdHbFE?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"Varanasi Launches E-Bike Sharing Service Under Fit India Initiative\" (Sarkaritel.com)."
-  },
-  {
    "link": "#entrants",
-   "n": 9,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 6 new brands named for Electric cycles."
+   "n": 13,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 7 new brands named for Electric cycles."
   }
  ],
- "facts_hash": "ac03d8291900",
+ "facts_hash": "61e7ea9f5cc0",
  "id": "e_cycles",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,34 +76,19 @@
    "facts": [
     2
    ],
-   "text": "In the last 12 months, EMotorad (6), Yulu (2), Viper (2), Fit India Initiative (1), Mercedes-AMG PETRONAS (1), and Mercedes-Benz India (1) are the companies named most often in business headlines."
+   "text": "Research output on Indian Electric cycles changed +150% in the last 3 years vs the 3 before, with 9 of the 13 research papers published since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "New brands include EMotorad (Sep 2026), Yulu (Aug 2026), Arcus (Apr 2026), Airborne (Apr 2026), Reliance (Jan 2026), and Dirt.E K3 (Dec 2025)."
+   "text": "Buyers are driven most often by price and affordability (7 papers), followed by sustainability and ethics (6 papers) and income, age and demographics (4 papers)."
   },
   {
    "facts": [
-    4,
     5
    ],
-   "text": "Funding headlines from Aug 2026 state that Indian e-bike rental startup Yulu raises $93 mln to help fund expansion."
-  },
-  {
-   "facts": [
-    6,
-    7,
-    8
-   ],
-   "text": "Launch headlines from Nov 2026 report EMotorad Launches Heritage Electric Cycle: India's Iconic Cycle Returns in a Modern EV Avatar and Varanasi Launches E-Bike Sharing Service Under Fit India Initiative."
-  },
-  {
-   "facts": [
-    9
-   ],
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 6 new brands named for Electric cycles."
+   "text": "New brands include Motovolt (Dec 2026), Yulu (Aug 2026), EMotorad (Apr 2026), Arcus (Apr 2026), Airborne (Apr 2026) and Reliance (Jan 2026)."
   }
  ]
 }
