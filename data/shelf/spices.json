@@ -1,0 +1,8374 @@
+{
+ "failed": [],
+ "fetched_at": "2026-12-19T05:46:32+00:00",
+ "packs": [
+  {
+   "brands": [
+    "Maggi",
+    "Maggie"
+   ],
+   "code": "89080153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Maggi masala magic",
+   "owner": "",
+   "quantity": "6g"
+  },
+  {
+   "brands": [
+    "Ching's Secret"
+   ],
+   "code": "8901595972111",
+   "db": "food",
+   "labels": [],
+   "name": "8901595972111",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Chocolove"
+   ],
+   "code": "0716270001660",
+   "db": "food",
+   "labels": [
+    "no-gmos",
+    "rainforest-alliance",
+    "non-gmo-project"
+   ],
+   "name": "Ginger Crystallized In Dark Chocolate",
+   "owner": "Creative Natural Products, Inc.",
+   "quantity": "3.2 g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725123123",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "iodized salt",
+   "owner": "",
+   "quantity": "1kg"
+  },
+  {
+   "brands": [
+    "Chitale"
+   ],
+   "code": "0846203004885",
+   "db": "food",
+   "labels": [
+    "organic",
+    "bio-suisse"
+   ],
+   "name": "BAKARWADI",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058007220",
+   "db": "food",
+   "labels": [],
+   "name": "Maggie masala magic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Neslé",
+    "Neslé india"
+   ],
+   "code": "89080672",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala ae magic",
+   "owner": "",
+   "quantity": "6g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786060504",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chaat Masala",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058007268",
+   "db": "food",
+   "labels": [],
+   "name": "Masala-ae-Magic",
+   "owner": "",
+   "quantity": "20 sachets"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786070503",
+   "db": "food",
+   "labels": [],
+   "name": "Pav bhaji masala",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Haldiram's"
+   ],
+   "code": "8904004400014",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "Bhujia Sev",
+   "owner": "",
+   "quantity": "17g"
+  },
+  {
+   "brands": [
+    "Keyafood"
+   ],
+   "code": "8906066202476",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Piri Piri",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786080502",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everest Sambhar Masala",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662003618",
+   "db": "food",
+   "labels": [],
+   "name": "Ambari Chatpat Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786160501",
+   "db": "food",
+   "labels": [],
+   "name": "EVEREST Chicken Masala",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "L.G"
+   ],
+   "code": "0840222000149",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "LG Hing Powder (asafoetida)",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786120505",
+   "db": "food",
+   "labels": [],
+   "name": "Kitchen King Masala",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786061006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everest Chaat Masala",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662002017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kanda Lasoon Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662036524",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suhana Paneer Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786411009",
+   "db": "food",
+   "labels": [],
+   "name": "Kashmiri Red Chilli Powder Everest",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786240500",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "EVEREST Cumin jeera",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363002181",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Methi",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Ambari",
+    "Suhana"
+   ],
+   "code": "8901662001515",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mirchi Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786150120",
+   "db": "food",
+   "labels": [],
+   "name": "Meat Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167000065",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Chunky Chat Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786161003",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken masala Spice Mix",
+   "owner": "",
+   "quantity": "100gn"
+  },
+  {
+   "brands": [
+    "Vandevi"
+   ],
+   "code": "8906044461048",
+   "db": "food",
+   "labels": [],
+   "name": "Hing",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662025061",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "Chat Masala",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Dmart"
+   ],
+   "code": "8903363002693",
+   "db": "food",
+   "labels": [],
+   "name": "Funnel seeds roasted",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Gharrkul"
+   ],
+   "code": "8906002990153",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gharrkul Mutton Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Haldiram's",
+    "Haldiram's"
+   ],
+   "code": "8904004400069",
+   "db": "food",
+   "labels": [],
+   "name": "Halirams Bhujiya sev 1kg",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192114006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sprinkler Black Pepper",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786410507",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmirilal",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042954721",
+   "db": "food",
+   "labels": [],
+   "name": "Sambar Powder",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002028",
+   "db": "food",
+   "labels": [],
+   "name": "Biryani Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786650071",
+   "db": "food",
+   "labels": [],
+   "name": "Tasteeto Pasta Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725125141",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli powder",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "AM Masale"
+   ],
+   "code": "8906090510349",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tari Gravy Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222517",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ajwain",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Ever Ready"
+   ],
+   "code": "8908022315923",
+   "db": "food",
+   "labels": [],
+   "name": "Ever Ready Fry Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Samadhan"
+   ],
+   "code": "8908010404080",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Samadhan Dhanasaunf",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "RA"
+   ],
+   "code": "8906061982717",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ra Jeera Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yojak"
+   ],
+   "code": "8906190331516",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yojak Konkani Thecha",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066201295",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Pepper Grinder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Rajwadi"
+   ],
+   "code": "8905012345038",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajwadi Haldi Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021121156",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garam Masala",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725125349",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turmeric Powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066206115",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Piri Piri Spice Mix",
+   "owner": "",
+   "quantity": "9g"
+  },
+  {
+   "brands": [
+    "dmart"
+   ],
+   "code": "8903363001382",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "elaichi green eco",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904109465826",
+   "db": "food",
+   "labels": [],
+   "name": "Chyawanprash with Saffron",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Jimri"
+   ],
+   "code": "8906030992099",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chach Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192204110",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Catch Chatpata Chat Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021123105",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "iso-22000",
+    "green-dot-india",
+    "haccp"
+   ],
+   "name": "Turmeric Powder/ Haldi",
+   "owner": "",
+   "quantity": "16 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901231373",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life hing",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8904209304087",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023005903",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Red Chilli",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021120449",
+   "db": "food",
+   "labels": [],
+   "name": "Aachi chicken masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786391011",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "EVEREST Tikhalal Red Chilli Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Snapin"
+   ],
+   "code": "8906033531394",
+   "db": "food",
+   "labels": [],
+   "name": "Snapin Chilli Flakes",
+   "owner": "",
+   "quantity": "7g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192202116",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "SAMBHAR MASALA",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "3948537078321",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Daawat Biryani Kit Hyderabadi",
+   "owner": "",
+   "quantity": "334 g"
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "0000101403187",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ginger",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192104120",
+   "db": "food",
+   "labels": [],
+   "name": "Coriander Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yellow Rai"
+   ],
+   "code": "01245433",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "50Gms"
+  },
+  {
+   "brands": [
+    "Suhana Pravin"
+   ],
+   "code": "8903241230248",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suhana Pravin Panipuri Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786380503",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everest Saffron",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222777",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Jeera",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Jayanti"
+   ],
+   "code": "8908001105446",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "The Only Cinnamon Powder you need",
+   "owner": "",
+   "quantity": "45g"
+  },
+  {
+   "brands": [
+    "Mamta"
+   ],
+   "code": "8906056740025",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chicken Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021121859",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kulambu Chilli Masala",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Tasty"
+   ],
+   "code": "8904238400187",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chicken 65 Masala",
+   "owner": "",
+   "quantity": "20 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021122597",
+   "db": "food",
+   "labels": [],
+   "name": "Sambar Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001052005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spice Mix for Paneer Butter Masala",
+   "owner": "",
+   "quantity": "75g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786260508",
+   "db": "food",
+   "labels": [],
+   "name": "Black pepper powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Nissin"
+   ],
+   "code": "8901014004843",
+   "db": "food",
+   "labels": [],
+   "name": "cup noodles veggi manchow",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042968711",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hing - compounded asafoetida powder",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "On1y"
+   ],
+   "code": "8908001105231",
+   "db": "food",
+   "labels": [
+    "no-colorings",
+    "no-flavour-enhancer",
+    "no-preservatives",
+    "no-msg"
+   ],
+   "name": "On1y Chilli Flakes",
+   "owner": "",
+   "quantity": "34 g"
+  },
+  {
+   "brands": [
+    "aachi"
+   ],
+   "code": "8904209302137",
+   "db": "food",
+   "labels": [
+    "vino-de-la-tierra"
+   ],
+   "name": "aachi",
+   "owner": "",
+   "quantity": "aachi"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021122436",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Pepper Powder",
+   "owner": "",
+   "quantity": "8 g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901222227",
+   "db": "food",
+   "labels": [],
+   "name": "Good life chilli powder",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662037828",
+   "db": "food",
+   "labels": [],
+   "name": "CHICKEN BIRYANI MIX",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066201721",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pizza Seasoning",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167000317",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Pepper Powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Eastern"
+   ],
+   "code": "8901440013099",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Eastern Chicken Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023006047",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Premium Whole Methi (Fenugreek)",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Eastern"
+   ],
+   "code": "8901440023166",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turmeric Powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662033509",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suhana Super garam masala",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8904209322067",
+   "db": "food",
+   "labels": [],
+   "name": "Aachi Mixed Masala Powder",
+   "owner": "",
+   "quantity": "7g"
+  },
+  {
+   "brands": [
+    "Lajawab"
+   ],
+   "code": "9825809935039",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lajawab Panipuri Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Choice",
+    "More"
+   ],
+   "code": "8903023281727",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Choice Chilli Red Long",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Sakthi Masala"
+   ],
+   "code": "8906002080113",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Powder",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222654",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "coriander whole",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042970417",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Special Garam masala",
+   "owner": "",
+   "quantity": "6g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725125370",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turmeric powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042968926",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Spicy Sambar Powder",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192214119",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "CHICKEN MASALA",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Sakthi"
+   ],
+   "code": "8906002080144",
+   "db": "food",
+   "labels": [],
+   "name": "CHILLI POWDER",
+   "owner": "",
+   "quantity": "500"
+  },
+  {
+   "brands": [
+    "Hallmark"
+   ],
+   "code": "8906044920231",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hallmark Byadgi Chilli Stemless",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023003466",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Whole Cumin",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Goldiee"
+   ],
+   "code": "8904053502776",
+   "db": "food",
+   "labels": [],
+   "name": "Sabji Masala",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Popular"
+   ],
+   "code": "8906108302478",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Popular Coriander (Dhaniya Seeds)",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8836473163230",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Keya Pizza Oregano Spice Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Laxmi"
+   ],
+   "code": "8904012501017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Laxmi Compounded Asafoetida Yellow powder",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043927428",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tata Sampann Chaat Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662040125",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suhana Misal Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901065824",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Cardamom (Elaichi)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dehaat",
+    "Honest Farms"
+   ],
+   "code": "8906159660701",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dehaat Honest Farms Black Cardamom (Kali Elaichi) Whole",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725112905",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aashirvaad Shahi Garam Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725014896",
+   "db": "food",
+   "labels": [],
+   "name": "Aashirvaad Pepper powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662042075",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Suhana Veg Biriyani Mix",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Mankind"
+   ],
+   "code": "8906084410532",
+   "db": "food",
+   "labels": [],
+   "name": "Mom fried rice",
+   "owner": "",
+   "quantity": "145g"
+  },
+  {
+   "brands": [
+    "Orika"
+   ],
+   "code": "8906088213092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Orika Special Magic Masala",
+   "owner": "",
+   "quantity": "72 g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8907316006172",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mother's Recipe Panipuri Mix Paste",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Dhani Pure"
+   ],
+   "code": "8906159670571",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dhani Pure Garam Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Dhani Pure"
+   ],
+   "code": "8906159670595",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dhani Pure Chholey Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023003411",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Jeera (Cumin)",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023048016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mustard Seeds (Rai) Small",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Nutraj"
+   ],
+   "code": "8906019777112",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Pepper",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553186554",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kesar Milk Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Laljee Godhoo & Co"
+   ],
+   "code": "0840222000026",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Red Chilli Powder",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "0409132522655",
+   "db": "food",
+   "labels": [
+    "New-improved"
+   ],
+   "name": "Compounded hing",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "MOREX"
+   ],
+   "code": "8910050393002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "IRAANI BROWN FENUGREEK SEEDS",
+   "owner": "",
+   "quantity": "100GM"
+  },
+  {
+   "brands": [
+    "Orika"
+   ],
+   "code": "8906088213047",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Magic Masala",
+   "owner": "",
+   "quantity": "6g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662040002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Meat / Mutton masala",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "J.S. VARAKHWALA"
+   ],
+   "code": "9089898000003",
+   "db": "food",
+   "labels": [],
+   "name": "BOBY SAFFRON",
+   "owner": "",
+   "quantity": "CUSTOMER CARE NO. 9377966680 /"
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188801092",
+   "db": "food",
+   "labels": [],
+   "name": "chilli powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "KitchenFeast The Superb Taste"
+   ],
+   "code": "8939998813984",
+   "db": "food",
+   "labels": [],
+   "name": "KitchenFeast MEAT MASALA",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "KitchenFeast The Superb Taste"
+   ],
+   "code": "8939997630766",
+   "db": "food",
+   "labels": [
+    "vegetarian"
+   ],
+   "name": "CORIANDER POWDER KitchenFeast",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192226150",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hing (Asafoetida)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Jayanti"
+   ],
+   "code": "8908001105415",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "halal",
+    "kosher",
+    "no-artificial-preservatives",
+    "no-colorings",
+    "green-dot-india",
+    "halal-food-authority",
+    "kosher-check"
+   ],
+   "name": "the Only Pizza mix 28g",
+   "owner": "",
+   "quantity": "28g"
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097402081",
+   "db": "food",
+   "labels": [],
+   "name": "Cumin Whole",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Smith and Jones"
+   ],
+   "code": "9007395873258",
+   "db": "food",
+   "labels": [],
+   "name": "Ginger Garlic Paste",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "FlipkartGrocery"
+   ],
+   "code": "8904293709706",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fennel (Saunf)",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725112912",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sambar Masala",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021121408",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097400032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Turmeric Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Ashok"
+   ],
+   "code": "8906017774014",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Thandaai Masala Powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Ruchi"
+   ],
+   "code": "8901748000661",
+   "db": "food",
+   "labels": [],
+   "name": "",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293718203",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Classic Hing",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192105011",
+   "db": "food",
+   "labels": [],
+   "name": "AMCHUR POWDER Catch",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Kitchen treasures"
+   ],
+   "code": "8908003032139",
+   "db": "food",
+   "labels": [],
+   "name": "Kitchen treasures Turmeric Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Nestle la laitiere"
+   ],
+   "code": "8901058005752",
+   "db": "food",
+   "labels": [],
+   "name": "a+ masala millet",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "swastiks"
+   ],
+   "code": "8904103070255",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "swastiks strong hing",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "KitchenFeast The Superb Taste"
+   ],
+   "code": "8939997630902",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KitchenFeast GARAM MASALA",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021120470",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aachi chicken masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192226051",
+   "db": "food",
+   "labels": [],
+   "name": "Hing",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246930515",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garam Masala",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Guru Krupa Products"
+   ],
+   "code": "8906024040058",
+   "db": "food",
+   "labels": [
+    "Fssai"
+   ],
+   "name": "Ginger Chat",
+   "owner": "",
+   "quantity": "70 Ml"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786062003",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chaat Masala",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Only"
+   ],
+   "code": "8908001105460",
+   "db": "food",
+   "labels": [
+    "no-flavour-enhancer",
+    "no-preservatives",
+    "no-msg"
+   ],
+   "name": "Cardamom Seed Powder",
+   "owner": "",
+   "quantity": "1, 52g"
+  },
+  {
+   "brands": [
+    "GRB"
+   ],
+   "code": "8906010369705",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "Agmark"
+   ],
+   "name": "Sambar Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8904132972339",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Cardamom",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "8903023004043",
+   "db": "food",
+   "labels": [],
+   "name": "Chilli Red Long/Guntur",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097402593",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Kala Jeera",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "FlipkartGrocery"
+   ],
+   "code": "8904293701922",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mustard (Rai Big)",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097402180",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Black Pepper",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246930331",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chicken Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Premia"
+   ],
+   "code": "8903363002563",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Brown Hing Powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "0041056003003",
+   "db": "food",
+   "labels": [],
+   "name": "Masala Magic",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042954738",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rasam Powder",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Daawat"
+   ],
+   "code": "8901537078314",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Biryani Kit Lucknowi",
+   "owner": "",
+   "quantity": "334 g"
+  },
+  {
+   "brands": [
+    "Eastern"
+   ],
+   "code": "8901440023395",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Eastern Chilli Powder",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Munshi Panna"
+   ],
+   "code": "8906043520944",
+   "db": "food",
+   "labels": [],
+   "name": "Mirch Powder",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222692",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Big Fennel",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021120425",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aachi Chicken Kabab / 65 Masala Powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Hallmark"
+   ],
+   "code": "8906044920712",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hallmark Byadgi Chilli with stem",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Eastern"
+   ],
+   "code": "8901440013280",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Eastern Meat Masala",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293709959",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Flipkart Grocery Classic Cumin Seeds (Jeera)",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293709232",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Flipkart Grocery Classic Mustard (Rai Small)",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Cookme"
+   ],
+   "code": "8908001487092",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli Powder",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222616",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Chilli Guntur with Stem",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192216113",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garam masala",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066200076",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Travancore Nutmeg Powder",
+   "owner": "",
+   "quantity": "60g"
+  },
+  {
+   "brands": [
+    "Narpa"
+   ],
+   "code": "8906091170290",
+   "db": "food",
+   "labels": [],
+   "name": "Hing (Compound Asafoetida)",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Tripti"
+   ],
+   "code": "8902374908512",
+   "db": "food",
+   "labels": [],
+   "name": "Haldi Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097402562",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "Zoff Clove Whole",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Zoff"
+   ],
+   "code": "8906097402913",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Zoff Cumin Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293709874",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Flipkart Grocery Coriander",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Vedaka"
+   ],
+   "code": "8903023006016",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Vedaka Mustard Seeds Small",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "More"
+   ],
+   "code": "8903023198827",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "More Choice Jeera",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Savour",
+    "Spice Valley"
+   ],
+   "code": "8906020730786",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Savour Spice Valley Green Cardamom",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021122290",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aachi Mutton Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Three Mango"
+   ],
+   "code": "8906003656423",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Three Mango Ginger Pickle",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Rajesh"
+   ],
+   "code": "8906036070470",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rajesh Chole Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "on1y"
+   ],
+   "code": "8908001105347",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "on1y cardamom",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "JK"
+   ],
+   "code": "6982494701059",
+   "db": "food",
+   "labels": [],
+   "name": "Jeera",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786425006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everest Turmeric",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cream Bell"
+   ],
+   "code": "8906023415017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Choco Vanilla",
+   "owner": "",
+   "quantity": "65 ml"
+  },
+  {
+   "brands": [
+    "swastiks"
+   ],
+   "code": "8904103040296",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sabji masala",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Graminway from the roots"
+   ],
+   "code": "0747356051705",
+   "db": "food",
+   "labels": [],
+   "name": "garlic peanut chutney powder",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Swastik"
+   ],
+   "code": "8906003653019",
+   "db": "food",
+   "labels": [],
+   "name": "Coriander powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058847505",
+   "db": "food",
+   "labels": [
+    "100% Suji/Rawa"
+   ],
+   "name": "Maggi Pazzta Masala 65Grm Pc",
+   "owner": "",
+   "quantity": "1 unit"
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188802099",
+   "db": "food",
+   "labels": [],
+   "name": "turmeric powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Maggi",
+    "Nestlé"
+   ],
+   "code": "8901058823844",
+   "db": "food",
+   "labels": [],
+   "name": "Maggie 8pk",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GITAGGED"
+   ],
+   "code": "8905035001898",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "haccp"
+   ],
+   "name": "GITAGGED Waigaon Turmeric",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "BMC"
+   ],
+   "code": "0804883000405",
+   "db": "food",
+   "labels": [],
+   "name": "Chat Masala (Mix spices powder)",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "goodlife"
+   ],
+   "code": "8902901223002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good  life jeera powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222265",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life coriander powder",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "BMC"
+   ],
+   "code": "0800783000088",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Haldi Powder Turmeric Powder",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Classic"
+   ],
+   "code": "8906067330031",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Super Chicken Masala",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901223064",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good  life  pepper powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293709942",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cumin Seeds (Jeera)",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043905129",
+   "db": "food",
+   "labels": [],
+   "name": "Sambar masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Flipkart Grocery"
+   ],
+   "code": "8904293728813",
+   "db": "food",
+   "labels": [],
+   "name": "Saunf",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Parrot"
+   ],
+   "code": "8906027821258",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Achar Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Best Farms"
+   ],
+   "code": "4902907666005",
+   "db": "food",
+   "labels": [],
+   "name": "Pepper",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Kanchana"
+   ],
+   "code": "9017761826474",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Curd Chilly",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Ruchi"
+   ],
+   "code": "8901748003389",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "RUCHI ELAICHI",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786551002",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everest hingraj powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "GITAGGED"
+   ],
+   "code": "8905035001881",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "haccp"
+   ],
+   "name": "GITAGGED Byadgi Chili",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "GITAGGED"
+   ],
+   "code": "8905035001904",
+   "db": "food",
+   "labels": [
+    "haccp"
+   ],
+   "name": "GITAGGED Guntur Chili",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "GITAGGED"
+   ],
+   "code": "8905035001935",
+   "db": "food",
+   "labels": [
+    "haccp"
+   ],
+   "name": "Malabar Black Pepper",
+   "owner": "",
+   "quantity": "1 kg"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222487",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pepper Black",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167000782",
+   "db": "food",
+   "labels": [],
+   "name": "GARAM MASALA",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192214010",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "CHICKEN MASALA",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "LADAKU"
+   ],
+   "code": "8997011930612",
+   "db": "food",
+   "labels": [
+    "halal"
+   ],
+   "name": "Ladaku merica bubuk",
+   "owner": "",
+   "quantity": "2.5gr"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363006103",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black Pepper (Pepper Corn)",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "DMart Premia"
+   ],
+   "code": "8903363003485",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Rai Small",
+   "owner": "",
+   "quantity": "500 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021128735",
+   "db": "food",
+   "labels": [
+    "fsc",
+    "halal"
+   ],
+   "name": "Mango Ginger Pickle",
+   "owner": "",
+   "quantity": "300g"
+  },
+  {
+   "brands": [
+    "Lotus"
+   ],
+   "code": "0949577084214",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lotus black pepper",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Vichare"
+   ],
+   "code": "8908003197265",
+   "db": "food",
+   "labels": [],
+   "name": "Tea masala",
+   "owner": "",
+   "quantity": "50gm"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002011",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah tea masala",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002370",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah punjabi garam masala",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "DeHaat Honest Farms"
+   ],
+   "code": "8906159660626",
+   "db": "food",
+   "labels": [],
+   "name": "DeHaat Honest Farms Green Cardamom",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "DeHaat Honest Farms"
+   ],
+   "code": "8906159660633",
+   "db": "food",
+   "labels": [],
+   "name": "DeHaat Honest Clove",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "More",
+    "More Choice"
+   ],
+   "code": "8903023188675",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Saunf Gujrati",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "More",
+    "More Choice"
+   ],
+   "code": "8903023004449",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fennel (Saunf) Lucknow",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Eastern"
+   ],
+   "code": "8901440023180",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coriander Powder",
+   "owner": "",
+   "quantity": "250 g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901226492",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amchur powder",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8908003623108",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV ajwain",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Good life"
+   ],
+   "code": "8902901222500",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life ajwain",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901223057",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life Dry ginger powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192105110",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Amchur power",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192103116",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmiri mirch power",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901241211",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good life turmeric powder",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Organic tattva"
+   ],
+   "code": "8906055442012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cumin whole",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901217261",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Good Life guntur chilli",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Sakthi"
+   ],
+   "code": "8906002080038",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sakthi Turmeric Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aditya 501"
+   ],
+   "code": "8906012291066",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aditya 501 Tumeric Powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "good life"
+   ],
+   "code": "8902901222784",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "good life jeera",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192107220",
+   "db": "food",
+   "labels": [],
+   "name": "Good Catch Turmeric Powder 200gm -High-Quality, Fresh Turmeric",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8908003623122",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "DNV Souff",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "DNV"
+   ],
+   "code": "8906078180359",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "dalchini",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Mother's Recipe"
+   ],
+   "code": "8906001052043",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mother's recipe chicken biryani masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "JK"
+   ],
+   "code": "8904104717050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "jk black pepper powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192207111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "catch chana masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192101112",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Catch black pepper powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192210012",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "catch biryani masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "nilons"
+   ],
+   "code": "8901560270242",
+   "db": "food",
+   "labels": [],
+   "name": "nilon's ginger garlic paste 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066208683",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cajun Spice Mix",
+   "owner": "",
+   "quantity": "95 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901127218",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "nutmeg",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Kilrr"
+   ],
+   "code": "8908025531023",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Dhaniya Mirchi Aur Woh",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gharkul"
+   ],
+   "code": "8906002991068",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mix garam masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043927015",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garam Masala",
+   "owner": "",
+   "quantity": "100 grams"
+  },
+  {
+   "brands": [
+    "Best Farms"
+   ],
+   "code": "8904132981263",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mustard small",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662028413",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Navdurga"
+   ],
+   "code": "8908008551017",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Navdurga Flavoured Fennel",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DeHaat"
+   ],
+   "code": "8906159660602",
+   "db": "food",
+   "labels": [],
+   "name": "DeHaat black mustard",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "IHP"
+   ],
+   "code": "8908020889006",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Puliogare Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Killr"
+   ],
+   "code": "8908025531085",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paapi Pudina",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188818052",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Garam Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188210528",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Pavbhaji Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188825050",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Chat Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188861058",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Kitchen King Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188820055",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Tea Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "4902489823056",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Panipuri Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188822059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Chhole Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188824053",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Sambhar Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ramdev"
+   ],
+   "code": "8902188848059",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ramdev Shahi Paneer Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Gajanand"
+   ],
+   "code": "8904430103763",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Gajanand Aachar Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "H.K. Gopal"
+   ],
+   "code": "8906092040097",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "KUTCHHI DABELI MASALA",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Shresth"
+   ],
+   "code": "8906072540043",
+   "db": "food",
+   "labels": [],
+   "name": "Shresth Butter Milk Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042970998",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Coriander Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "POG"
+   ],
+   "code": "8908002804096",
+   "db": "food",
+   "labels": [],
+   "name": "Asafoetida Powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Sunrise",
+    "ITC"
+   ],
+   "code": "8901781000581",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sunrise Chana Masala",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058610098",
+   "db": "food",
+   "labels": [],
+   "name": "Gaia Extra Light Olive Oil 1L (Buy 1 Get 1 Free)-Healthy &Pure",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "SFT"
+   ],
+   "code": "00007533",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cardamom Green Whole",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Nestlé"
+   ],
+   "code": "8901058117226",
+   "db": "food",
+   "labels": [],
+   "name": "nestle everyday shahi ghee 1 ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725106287",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Masala Karam",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222586",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "chilli guntur stemless",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700031",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Bandhani Hing 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "Sweccha"
+   ],
+   "code": "8904281903307",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turmeric powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cycle"
+   ],
+   "code": "8901751800265",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Om Shanthi Pure Turmeric",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021128551",
+   "db": "food",
+   "labels": [],
+   "name": "Aachi Madras sambar power 100gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Eagle"
+   ],
+   "code": "8906032550440",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Biryani Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "chukde"
+   ],
+   "code": "8904137451099",
+   "db": "food",
+   "labels": [],
+   "name": "Javitri",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lotus"
+   ],
+   "code": "0040332083302",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lotus cloves",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Best farms"
+   ],
+   "code": "8902901222289",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "cardamom black",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901211245",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cardamom green",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055442142",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Organic Black Paper whole",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Cookd"
+   ],
+   "code": "8908019489194",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cookd Madras 65 Masala",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Kwality"
+   ],
+   "code": "8906014902175",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kwality Pasta masala 50gm",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786940509",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Veg Biriyani Mix",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "1305900863496",
+   "db": "food",
+   "labels": [],
+   "name": "Chhole masala",
+   "owner": "",
+   "quantity": "8 g"
+  },
+  {
+   "brands": [
+    "Ram Bandhu"
+   ],
+   "code": "8903553070297",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cumin powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "leonardo"
+   ],
+   "code": "8906006333734",
+   "db": "food",
+   "labels": [],
+   "name": "Leonardo Pomace Olive Oil 5 Ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "One Pinch"
+   ],
+   "code": "8906178380062",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Clove",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8906032019213",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Yummy Masala Atta Noodles 60 gm",
+   "owner": "",
+   "quantity": "60 gm"
+  },
+  {
+   "brands": [
+    "LG"
+   ],
+   "code": "0840222000446",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "LG mutton masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Spice Valley"
+   ],
+   "code": "8906020730106",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Green Cardamom",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "8901662036968",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sambar Masala",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Swetha",
+    "Telugu Foods"
+   ],
+   "code": "8906081380562",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Nalla Karram Podi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aashirvaad"
+   ],
+   "code": "8901725014926",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aloo Dum Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Chukde"
+   ],
+   "code": "8904137451389",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Small Fennel / saunf barik",
+   "owner": "",
+   "quantity": "100gm"
+  },
+  {
+   "brands": [
+    "Eagle"
+   ],
+   "code": "8906032550464",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garam Masala",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021121064",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Masala Powder",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Brahmins"
+   ],
+   "code": "8906014080101",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sambar Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088135047",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Classic Masala Oats",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222739",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garam Masala Whole",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Charda Suraj"
+   ],
+   "code": "8906148980391",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turmeric powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "JK"
+   ],
+   "code": "8904104733203",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aloo Dum Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bharat Masala"
+   ],
+   "code": "8904075600900",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmiri mirch powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bharat Masala"
+   ],
+   "code": "8904075600436",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chicken Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ruchi Foodline"
+   ],
+   "code": "8901748001477",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mustard seeds",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Swadist"
+   ],
+   "code": "8901755031009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Haldi powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Bharat Masala"
+   ],
+   "code": "8904075600689",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Panch phutan",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "6900055442111",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-gluten",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "Organic tattva organic Fenugreek",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Prakash"
+   ],
+   "code": "8906148690054",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chicken Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "good life"
+   ],
+   "code": "8902901222555",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli bedgi with Stem",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "3541879797808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "pav bhaji masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "only"
+   ],
+   "code": "8908001105989",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garam masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "3547871797808",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "pav bhaji masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Catch"
+   ],
+   "code": "8901192109125",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Whole Cumin",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042954820",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mtr turmeric powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021121170",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Aachi garam masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Swetha Telugu"
+   ],
+   "code": "8906081380623",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Palli karam podi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tops gold"
+   ],
+   "code": "8904288612028",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed pickles",
+   "owner": "",
+   "quantity": "900g,"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058025392",
+   "db": "food",
+   "labels": [],
+   "name": "Masala - a - magic",
+   "owner": "",
+   "quantity": "20 units * 6 g = 120 g"
+  },
+  {
+   "brands": [
+    "p mark"
+   ],
+   "code": "8906016890340",
+   "db": "food",
+   "labels": [],
+   "name": "P Mark Kacchi Ghani Mustard Oil 2 Ltr",
+   "owner": "",
+   "quantity": "2 ltr"
+  },
+  {
+   "brands": [
+    "Urban Platter"
+   ],
+   "code": "0701098233645",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jamaica Pepper",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132953611",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeera (Cumin Whole)",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "more choice"
+   ],
+   "code": "8903023185254",
+   "db": "food",
+   "labels": [],
+   "name": "cinnamon",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Ruchi"
+   ],
+   "code": "8901748000852",
+   "db": "food",
+   "labels": [],
+   "name": "Garam Masala",
+   "owner": "",
+   "quantity": "25 g"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066200090",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer Chilli Masala",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786670307",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tasteeto Chilli Flakes",
+   "owner": "",
+   "quantity": "30g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "3047786071005",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pav bhaji masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786280254",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kasuri methi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "3948786170500",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tandoori chicken masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786581009",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kanda lasun masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suruchi"
+   ],
+   "code": "8906164157951",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Pavbhaji masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suruchi"
+   ],
+   "code": "8906164157821",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Paneer masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Suhana"
+   ],
+   "code": "3948662028161",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chiken masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Girnar"
+   ],
+   "code": "8901037234234",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Girnar chai masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066200069",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Veg Manchurian masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066202803",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Keya Peri Peri Spice Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042958347",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225308403",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hyderabad Biryani Masala",
+   "owner": "",
+   "quantity": "70g"
+  },
+  {
+   "brands": [
+    "India Gate"
+   ],
+   "code": "0690225308410",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india"
+   ],
+   "name": "Lucknowi Biryani Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "ORIXINDIA"
+   ],
+   "code": "8907860005379",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "ORIXINDIA  BLACK PEPPER",
+   "owner": "",
+   "quantity": "100G"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786191000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Everest super garam masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "K-Pra Foods"
+   ],
+   "code": "8904041503945",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "garam masala",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Kesarco"
+   ],
+   "code": "8906170110414",
+   "db": "food",
+   "labels": [],
+   "name": "Cumin seeds",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156486618",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cumin seeds",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177015164",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Fenugreek / Methi Seeds",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Sakthi"
+   ],
+   "code": "8906002081585",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sakthi masala  chicken 500g",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Keya"
+   ],
+   "code": "8906066201332",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Black pepper and rock salt",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Popular Essentials"
+   ],
+   "code": "8906108302256",
+   "db": "food",
+   "labels": [
+    "no-preservatives"
+   ],
+   "name": "saunf - Fennel Seeds",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021122528",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "rasam powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8904209325655",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "mutton masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DMart"
+   ],
+   "code": "8903363002105",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "lawang",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "DMart",
+    "Premia"
+   ],
+   "code": "8903363004956",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "star anise",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "DMart",
+    "Premia"
+   ],
+   "code": "8903363003607",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jaifal - nutmeg",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042954844",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "jeera powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "nutraj"
+   ],
+   "code": "8906019777341",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "black pepper",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042968919",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "sambar masala powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Chaman"
+   ],
+   "code": "8906027880736",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Soya Chap Masala",
+   "owner": "",
+   "quantity": "15 g"
+  },
+  {
+   "brands": [
+    "Good Life"
+   ],
+   "code": "8902901222623",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chilli Guntur with stem",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Brahmins"
+   ],
+   "code": "8906014080514",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sambar powder",
+   "owner": "",
+   "quantity": "250g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "4901273006040",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Badshah Pav Bhaji Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774006040",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Badshah Mumbai Pav Bhaji Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Vrajraj Masala"
+   ],
+   "code": "9825446439426",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kathiawadi undhiyu masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Mahalakshmi"
+   ],
+   "code": "8906133331269",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Mixed Masala Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Teju"
+   ],
+   "code": "8906032991236",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Garam masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Goldiee"
+   ],
+   "code": "0944453506309",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "biryani / pulav masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "GM Foods"
+   ],
+   "code": "8908004643129",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Punjabi chole masala gm 100 gm",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066201660",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Italian Seasoning 35 gm",
+   "owner": "",
+   "quantity": "35 gm"
+  },
+  {
+   "brands": [
+    "DMart",
+    "Premia"
+   ],
+   "code": "8903363004604",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yellow Hing Powder",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786162000",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chicken Masala",
+   "owner": "",
+   "quantity": "1Pack ( 200gm)"
+  },
+  {
+   "brands": [
+    "Orika"
+   ],
+   "code": "8906088215454",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Ludhiana wala Butter Chicken Gravy Mix",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Emami",
+    "Mantra"
+   ],
+   "code": "8901248271332",
+   "db": "food",
+   "labels": [],
+   "name": "Kitchen King Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Yours Freshly"
+   ],
+   "code": "8939123315284",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "no-preservatives",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Sambar powder",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156489527",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Chicken masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156489510",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india",
+    "no-additives"
+   ],
+   "name": "Garam Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Badshah",
+    "Dabur"
+   ],
+   "code": "8901774003100",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turmeric powder",
+   "owner": "",
+   "quantity": "500g"
+  },
+  {
+   "brands": [
+    "Kesarco"
+   ],
+   "code": "8906170111893",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Cardamom",
+   "owner": "",
+   "quantity": "10g"
+  },
+  {
+   "brands": [
+    "SNAPIN"
+   ],
+   "code": "8906033533800",
+   "db": "food",
+   "labels": [],
+   "name": "Nutmeg powder",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "Surya"
+   ],
+   "code": "8906006953963",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Jeera whole",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043927091",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "chhole Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043927435",
+   "db": "food",
+   "labels": [],
+   "name": "Pav Bhaji Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043927077",
+   "db": "food",
+   "labels": [],
+   "name": "Kitchen king Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "JK"
+   ],
+   "code": "8904104728032",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "jk green Rai",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "Daily Good"
+   ],
+   "code": "8909177007589",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Hing",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055441480",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "organic",
+    "vegan",
+    "green-dot-india"
+   ],
+   "name": "CINNAMON",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Emami"
+   ],
+   "code": "8901248254915",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Lal Kashmir Mirch",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156485048",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Malabar Black Pepper whole",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "Independence"
+   ],
+   "code": "8904132949232",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Turmeric powder",
+   "owner": "",
+   "quantity": "200g"
+  },
+  {
+   "brands": [
+    "G.D"
+   ],
+   "code": "8908004392089",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Compounded Asafoetida",
+   "owner": "",
+   "quantity": "40g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092331",
+   "db": "food",
+   "labels": [],
+   "name": "Biryani Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092348",
+   "db": "food",
+   "labels": [],
+   "name": "Biryani Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092393",
+   "db": "food",
+   "labels": [],
+   "name": "Bombay Biryani Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092409",
+   "db": "food",
+   "labels": [],
+   "name": "Bombay Biryani Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092416",
+   "db": "food",
+   "labels": [],
+   "name": "Biryani Pulao Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092423",
+   "db": "food",
+   "labels": [],
+   "name": "Biryani Pulao Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092379",
+   "db": "food",
+   "labels": [],
+   "name": "Mutton Biryani Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092430",
+   "db": "food",
+   "labels": [],
+   "name": "Fish Biryani Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092386",
+   "db": "food",
+   "labels": [],
+   "name": "Mutton Biryani Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092355",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Biryani Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092522",
+   "db": "food",
+   "labels": [],
+   "name": "Fish Biryani Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092454",
+   "db": "food",
+   "labels": [],
+   "name": "Beef Biryani Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092461",
+   "db": "food",
+   "labels": [],
+   "name": "Beef Biryani Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092362",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Biryani Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092478",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092485",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092492",
+   "db": "food",
+   "labels": [],
+   "name": "Mutton Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092508",
+   "db": "food",
+   "labels": [],
+   "name": "Mutton Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092515",
+   "db": "food",
+   "labels": [],
+   "name": "Fish Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092447",
+   "db": "food",
+   "labels": [],
+   "name": "Fish Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092539",
+   "db": "food",
+   "labels": [],
+   "name": "Korma Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092553",
+   "db": "food",
+   "labels": [],
+   "name": "Fry Karahi Gosht Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092546",
+   "db": "food",
+   "labels": [],
+   "name": "Korma Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092577",
+   "db": "food",
+   "labels": [],
+   "name": "Sambar Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092560",
+   "db": "food",
+   "labels": [],
+   "name": "Fry Karahi Gosht Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092591",
+   "db": "food",
+   "labels": [],
+   "name": "Sabji Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092607",
+   "db": "food",
+   "labels": [],
+   "name": "Sabji Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092584",
+   "db": "food",
+   "labels": [],
+   "name": "Sambar Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092638",
+   "db": "food",
+   "labels": [],
+   "name": "Chana Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092645",
+   "db": "food",
+   "labels": [],
+   "name": "Chana Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092836",
+   "db": "food",
+   "labels": [],
+   "name": "Butter Chicken Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092669",
+   "db": "food",
+   "labels": [],
+   "name": "Kitchen King Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092676",
+   "db": "food",
+   "labels": [],
+   "name": "Pav Bhaji Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092683",
+   "db": "food",
+   "labels": [],
+   "name": "Pav Bhaji Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092843",
+   "db": "food",
+   "labels": [],
+   "name": "Paya Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092751",
+   "db": "food",
+   "labels": [],
+   "name": "Egg Curry Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092850",
+   "db": "food",
+   "labels": [],
+   "name": "Paya Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092737",
+   "db": "food",
+   "labels": [],
+   "name": "Tandoori Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092768",
+   "db": "food",
+   "labels": [],
+   "name": "Egg Curry Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092867",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Broast Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092874",
+   "db": "food",
+   "labels": [],
+   "name": "Chicken Broast Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092744",
+   "db": "food",
+   "labels": [],
+   "name": "Tandoori Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092713",
+   "db": "food",
+   "labels": [],
+   "name": "Tikka Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092720",
+   "db": "food",
+   "labels": [],
+   "name": "Tikka Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092799",
+   "db": "food",
+   "labels": [],
+   "name": "Kabab Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092805",
+   "db": "food",
+   "labels": [],
+   "name": "Kabab Masala (Sachet)",
+   "owner": "",
+   "quantity": "25g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092775",
+   "db": "food",
+   "labels": [],
+   "name": "Rasam Powder (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092782",
+   "db": "food",
+   "labels": [],
+   "name": "Amchor Powder (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092881",
+   "db": "food",
+   "labels": [],
+   "name": "Red Chilli Powder (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092904",
+   "db": "food",
+   "labels": [],
+   "name": "Cumin Powder (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092898",
+   "db": "food",
+   "labels": [],
+   "name": "Coriander Powder (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092928",
+   "db": "food",
+   "labels": [],
+   "name": "Black Pepper Powder (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092911",
+   "db": "food",
+   "labels": [],
+   "name": "Turmeric Powder (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092829",
+   "db": "food",
+   "labels": [],
+   "name": "Chaat Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092652",
+   "db": "food",
+   "labels": [],
+   "name": "Royal Garam Masala (Box)",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "India House"
+   ],
+   "code": "6290360092812",
+   "db": "food",
+   "labels": [],
+   "name": "Kasuri Methi (Box)",
+   "owner": "",
+   "quantity": "50g"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100366",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Dum Aloo Masala",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8908002768039",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Chana/Chole Masala 70 gm",
+   "owner": "",
+   "quantity": "70 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100328",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Chat Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100076",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Dal Makhni Masala 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100373",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Multi Purpose Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100380",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Pav Bhaji Masala",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100496",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Pulav/Biryani Masala 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100137",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Sambhar Masala 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100250",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Soya Chap Masala 40 gm",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8908002768534",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Mutton Masala 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8908002768541",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Chicken Masala 40 gm",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8908019286250",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Shikanji Masala 1.25 Ltr",
+   "owner": "",
+   "quantity": "1.25 ltr"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192227119",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Raita Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100304",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Aloo Sabzi Masala",
+   "owner": "",
+   "quantity": "60 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100038",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Bhindi Karela Masala 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8908002768046",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Rajma Masala 70 gm",
+   "owner": "",
+   "quantity": "70 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192205674",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Dal Tadka Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192201102",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Tea Masala 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192201089",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Pani Puri Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100335",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Kadhai Paneer Masala 40 gm",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100281",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Matar Paneer Masala 40 gm",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167000454",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Rajmah Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "mothers"
+   ],
+   "code": "8907316010360",
+   "db": "food",
+   "labels": [],
+   "name": "mother's recipe jeera masala syrup 750 ml",
+   "owner": "",
+   "quantity": "750 ml"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167007439",
+   "db": "food",
+   "labels": [],
+   "name": "Mdh Karahi Paneer Masala 60gm",
+   "owner": "",
+   "quantity": "60 gm"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786471003",
+   "db": "food",
+   "labels": [],
+   "name": "Everest Royal Garam Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058890341",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Masala A Magic 120 gm",
+   "owner": "",
+   "quantity": "120 gm"
+  },
+  {
+   "brands": [
+    "brooke bond"
+   ],
+   "code": "8901030974588",
+   "db": "food",
+   "labels": [],
+   "name": "Brooke Bond Taaza Masala Chaska Tea",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "fresca"
+   ],
+   "code": "8906070597629",
+   "db": "food",
+   "labels": [],
+   "name": "Fresca Nimbu Masala Soda 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058904383",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Masala A Magic 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043927039",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Sampann Meat Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043927053",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Sampann Chicken Masala 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Tata Sampann"
+   ],
+   "code": "8904043927114",
+   "db": "food",
+   "labels": [],
+   "name": "Tata sampann dal tadka masala",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058008012",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Masala - Shahi Gravy Magic",
+   "owner": "",
+   "quantity": "10 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8908019286274",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Shikanji Masala 200 ml - Spicy & Tangy Lemon Drink Mix",
+   "owner": "",
+   "quantity": "200 ml"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8908002768503",
+   "db": "food",
+   "labels": [],
+   "name": "SDS All In One Masala 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "hitkary"
+   ],
+   "code": "8906158750069",
+   "db": "food",
+   "labels": [],
+   "name": "Hitkary Masala Limon Fruit Syrup 700 ml",
+   "owner": "",
+   "quantity": "700 ml"
+  },
+  {
+   "brands": [
+    "chuk de"
+   ],
+   "code": "8904137457794",
+   "db": "food",
+   "labels": [],
+   "name": "Chuk De Chilli Stemless Whole",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700987",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Kacchi Ghani Mustard Oil 5 Ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8908002768107",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Meethi Sonth Powder 100 gm - Natural Digestive Aid",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "sds"
+   ],
+   "code": "8904485100502",
+   "db": "food",
+   "labels": [],
+   "name": "SDS Sada Bahar Chutney 50 GM",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066200540",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Lemongrass 10 gm",
+   "owner": "",
+   "quantity": "10 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066200557",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Mint 7 gm",
+   "owner": "",
+   "quantity": "7 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066201677",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Garlic Bread Seasoning 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066200519",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Basil 12 gm",
+   "owner": "",
+   "quantity": "12 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066200595",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Rosemary 17 gm",
+   "owner": "",
+   "quantity": "17 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066200083",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Kashmiri Paprika Powder 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8908000097674",
+   "db": "food",
+   "labels": [],
+   "name": "Gaia Extra Light Olive Oil 500 ml - Buy 1 Get 1 Free",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "oleev"
+   ],
+   "code": "8908000863361",
+   "db": "food",
+   "labels": [],
+   "name": "Oleev Kitchen Olive Pomace Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "leonardo"
+   ],
+   "code": "8906006333796",
+   "db": "food",
+   "labels": [],
+   "name": "Leonardo Pomace Olive Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786402014",
+   "db": "food",
+   "labels": [],
+   "name": "Everest Kutilal Mirch Powder 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "kanodia"
+   ],
+   "code": "8908000947023",
+   "db": "food",
+   "labels": [],
+   "name": "Kanodia Kolhu Brand Mustard Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "kanodia"
+   ],
+   "code": "8908000947092",
+   "db": "food",
+   "labels": [],
+   "name": "Kanodia Kolhu Brand Til Oil 1 ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422705098",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Groundnut Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422704961",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Rice Bran Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422701632",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Til Oil 1 Ltr -Buy Best Price Online Home Delivery",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088716598",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Gold Oil",
+   "owner": "",
+   "quantity": "1.82 kg"
+  },
+  {
+   "brands": [
+    "sundrop"
+   ],
+   "code": "8901512680303",
+   "db": "food",
+   "labels": [],
+   "name": "Sundrop Heart Multi Source Edible Oil",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058610579",
+   "db": "food",
+   "labels": [],
+   "name": "Gaia Extra Virgin Olive Oil 500 ml",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246004123",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Light Olive Oil 1 Ltr - Versatile & Pure Olive Oil",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246002235",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Pomace Olive Oil 5 Ltr (Tin)",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "milkfood"
+   ],
+   "code": "8906004971051",
+   "db": "food",
+   "labels": [],
+   "name": "Milkfood Rich Desi Ghee 450 ml",
+   "owner": "",
+   "quantity": "450 ml"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192120113",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Saunf Powder 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192121110",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Dry Ginger Powder - Natural Wellness",
+   "owner": "",
+   "quantity": "90 gm"
+  },
+  {
+   "brands": [
+    "mothers"
+   ],
+   "code": "8907316002877",
+   "db": "food",
+   "labels": [],
+   "name": "Mother's Recipe Ginger Paste 300 gm",
+   "owner": "",
+   "quantity": "300 gm"
+  },
+  {
+   "brands": [
+    "mothers"
+   ],
+   "code": "8907316002143",
+   "db": "food",
+   "labels": [],
+   "name": "mother's recipe ginger garlic paste 300 gm (cup)",
+   "owner": "",
+   "quantity": "300 gm"
+  },
+  {
+   "brands": [
+    "mothers"
+   ],
+   "code": "8907316002860",
+   "db": "food",
+   "labels": [],
+   "name": "mother's recipe garlic paste 300 gm (jar)",
+   "owner": "",
+   "quantity": "300 gm"
+  },
+  {
+   "brands": [
+    "mothers"
+   ],
+   "code": "8907316002822",
+   "db": "food",
+   "labels": [],
+   "name": "Mother's Recipe Tamarind Paste 300 gm",
+   "owner": "",
+   "quantity": "300 gm"
+  },
+  {
+   "brands": [
+    "Priya"
+   ],
+   "code": "8904246911125",
+   "db": "food",
+   "labels": [],
+   "name": "Priya Tamarind Paste 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "chuk de"
+   ],
+   "code": "8904137457558",
+   "db": "food",
+   "labels": [],
+   "name": "Chukde Panch Puran 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700024",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Bandhani Hing 25gm",
+   "owner": "",
+   "quantity": "25 gm"
+  },
+  {
+   "brands": [
+    "snapin"
+   ],
+   "code": "8906033530090",
+   "db": "food",
+   "labels": [],
+   "name": "Snapin Rosemary",
+   "owner": "",
+   "quantity": "25 gm"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167004780",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Lal Mirch Powder 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167004773",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Haldi Powder 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192102225",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Kuti Mirch 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058897005",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Magic Cubes Vegetarian 40 gm",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246002761",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte 1L Olive Oil",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "p mark"
+   ],
+   "code": "8906016896106",
+   "db": "food",
+   "labels": [],
+   "name": "P Mark Kacchi Ghani Mustard Oil 5 Ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "kanodia"
+   ],
+   "code": "8908000947139",
+   "db": "food",
+   "labels": [],
+   "name": "Kanodia Kolhu Brand Mustard Oil 5 ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088000765",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Total Oil 2 Ltr",
+   "owner": "",
+   "quantity": "2 ltr"
+  },
+  {
+   "brands": [
+    "kanodia"
+   ],
+   "code": "8908000947047",
+   "db": "food",
+   "labels": [],
+   "name": "Kanodia Yellow Mustard Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422705777",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Soyabean Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066201905",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Onion Flakes 35 gm",
+   "owner": "",
+   "quantity": "35 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066201653",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Chinese Seasoning 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066200021",
+   "db": "food",
+   "labels": [],
+   "name": "keya cardamom seed powder 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066200045",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Sri Lankan Cinnamon Powder 45 gm",
+   "owner": "",
+   "quantity": "45 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066201691",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Mexican Seasoning 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066202568",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Pizza Chilli Flakes 60 gm",
+   "owner": "",
+   "quantity": "60 gm"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246003355",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Light Olive Oil 2 Ltr",
+   "owner": "",
+   "quantity": "2 ltr"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066201615",
+   "db": "food",
+   "labels": [],
+   "name": "Keya all purpose seasoning",
+   "owner": "",
+   "quantity": "60 gm"
+  },
+  {
+   "brands": [
+    "chuk de"
+   ],
+   "code": "8904137457619",
+   "db": "food",
+   "labels": [],
+   "name": "Chukde Kashmiri Mirch Whole 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786425013",
+   "db": "food",
+   "labels": [],
+   "name": "Everest Turmeric Powder 500 gm - Pure & Fresh Spices",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786435012",
+   "db": "food",
+   "labels": [],
+   "name": "Everest Coriander Powder 500 gm - Fresh & Aromatic Spice",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786405015",
+   "db": "food",
+   "labels": [],
+   "name": "Everest Kutilal Mirch Powder 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "snapin"
+   ],
+   "code": "8906033530557",
+   "db": "food",
+   "labels": [],
+   "name": "Snapin Cardamom Powder 45 gm",
+   "owner": "",
+   "quantity": "45 gm"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167004810",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Lal Mirch Powder 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167004827",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Dhania Powder 500 gm - Pure & Aromatic Spices",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167004803",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Haldi Powder 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192122117",
+   "db": "food",
+   "labels": [],
+   "name": "Catch White Pepper Powder 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "rath"
+   ],
+   "code": "8906006332683",
+   "db": "food",
+   "labels": [],
+   "name": "Rath Vanaspati 840gm",
+   "owner": "",
+   "quantity": "840gm"
+  },
+  {
+   "brands": [
+    "oleev"
+   ],
+   "code": "8908000863385",
+   "db": "food",
+   "labels": [],
+   "name": "oleev active multi-source edible oil 1 ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Britannia"
+   ],
+   "code": "8901063405356",
+   "db": "food",
+   "labels": [],
+   "name": "Buy Best Britannia Sattvam Pure Cow Ghee 1L - Buy Pure & Natural Ghee",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "dalda"
+   ],
+   "code": "8906014640275",
+   "db": "food",
+   "labels": [],
+   "name": "Dalda Groundnut Oil 5 Ltr - 100% Pure Oil for Daily Cooking",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "misc brand"
+   ],
+   "code": "8908017270046",
+   "db": "food",
+   "labels": [],
+   "name": "Roasted Salted Badam (Almonds) 500 gm",
+   "owner": "",
+   "quantity": "2*250 gm"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8908000097667",
+   "db": "food",
+   "labels": [],
+   "name": "Gaia Extra Virgin Olive Oil 250 ml",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422700017",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Hing 10 gm - Natural Digestive Aid",
+   "owner": "",
+   "quantity": "10 gm"
+  },
+  {
+   "brands": [
+    "sundrop"
+   ],
+   "code": "8901512103109",
+   "db": "food",
+   "labels": [],
+   "name": "Sundrop Superlite Advanced Refined Sunflower Oil 4.25 kg",
+   "owner": "",
+   "quantity": "4.25 kg"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246004130",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Light Olive Oil 5 Ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066200625",
+   "db": "food",
+   "labels": [],
+   "name": "Keya Thyme 17 gm",
+   "owner": "",
+   "quantity": "17 gm"
+  },
+  {
+   "brands": [
+    "Patanjali"
+   ],
+   "code": "8904422705722",
+   "db": "food",
+   "labels": [],
+   "name": "Patanjali Sunflower Oil 850 gm",
+   "owner": "",
+   "quantity": "850 gm"
+  },
+  {
+   "brands": [
+    "Maggi"
+   ],
+   "code": "8901058896961",
+   "db": "food",
+   "labels": [],
+   "name": "Maggi Magic Cubes Chicken 40 gm",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167004940",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Hing 10 GM",
+   "owner": "",
+   "quantity": "10 gm"
+  },
+  {
+   "brands": [
+    "snapin"
+   ],
+   "code": "8906033530212",
+   "db": "food",
+   "labels": [],
+   "name": "Snapin Ginger Garlic Powder 35 gm",
+   "owner": "",
+   "quantity": "35 gm"
+  },
+  {
+   "brands": [
+    "snapin"
+   ],
+   "code": "8906033530007",
+   "db": "food",
+   "labels": [],
+   "name": "Snapin Cheesy Garlic Bread Mix",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "snapin"
+   ],
+   "code": "8906033530182",
+   "db": "food",
+   "labels": [],
+   "name": "Snapin Kashmiri Chilli Paprika 40 gm",
+   "owner": "",
+   "quantity": "40 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192108111",
+   "db": "food",
+   "labels": [],
+   "name": "Buy Catch Jeera Powder 100g",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246004840",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Dried Blueberries 130g",
+   "owner": "",
+   "quantity": "130 gm"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786241002",
+   "db": "food",
+   "labels": [],
+   "name": "Everest Jeera Powder 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "baby saffron"
+   ],
+   "code": "89002308",
+   "db": "food",
+   "labels": [],
+   "name": "kesar/babysaffron1gm(premium quality)",
+   "owner": "",
+   "quantity": "1 gm"
+  },
+  {
+   "brands": [
+    "Everest"
+   ],
+   "code": "8901786261000",
+   "db": "food",
+   "labels": [],
+   "name": "Everest Black pepper Powder",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246002167",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Pomace Olive Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066201325",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Keya Italian Seasoning Grinder 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246002846",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Pitted Prunes 130 gm - Natural, Sweet & Nutritious",
+   "owner": "",
+   "quantity": "130 gm"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088000772",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Total Oil 5 Ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "24 mantra"
+   ],
+   "code": "8904083505983",
+   "db": "food",
+   "labels": [],
+   "name": "24 Mantra Cold Pressed Organic Mustard Oil",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "24 mantra"
+   ],
+   "code": "8904083506003",
+   "db": "food",
+   "labels": [],
+   "name": "24 Mantra Cold Pressed Sunflower Oil",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "24 mantra"
+   ],
+   "code": "8904083505945",
+   "db": "food",
+   "labels": [],
+   "name": "24 Mantra Cold Pressed Organic Groundnut Oil 1LTR",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "kanodia"
+   ],
+   "code": "8908000947030",
+   "db": "food",
+   "labels": [],
+   "name": "Kanodia Kolhu Mustard Oil 2 Ltr",
+   "owner": "",
+   "quantity": "2 ltr"
+  },
+  {
+   "brands": [
+    "nature fresh"
+   ],
+   "code": "8906006330566",
+   "db": "food",
+   "labels": [],
+   "name": "Nature Fresh Refined Sunflower Oil 750 gm",
+   "owner": "",
+   "quantity": "750gm"
+  },
+  {
+   "brands": [
+    "bagrrys"
+   ],
+   "code": "8902710510201",
+   "db": "food",
+   "labels": [],
+   "name": "Bagrry's Organic Chia 150g (Box) - Superfood for Health",
+   "owner": "",
+   "quantity": "150 gm"
+  },
+  {
+   "brands": [
+    "tata"
+   ],
+   "code": "8904043927312",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Sampann Kasuri Methi 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "ramu"
+   ],
+   "code": "8906014811460",
+   "db": "food",
+   "labels": [],
+   "name": "Almond Mamra Giri 250 gm",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901192322029",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Kasuri Methi 50g-Spice Up Your Cooking with Kasuri Methi",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "catch"
+   ],
+   "code": "8901389400110",
+   "db": "food",
+   "labels": [],
+   "name": "Catch Ksheer Cow Ghee 1 Ltr-Pure, Natural Cow Ghee for Cooking",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "misc brand"
+   ],
+   "code": "8908017270022",
+   "db": "food",
+   "labels": [],
+   "name": "Roasted Salted Cashews 2*250 gm",
+   "owner": "",
+   "quantity": "2*250 gm"
+  },
+  {
+   "brands": [
+    "MDH"
+   ],
+   "code": "8902167004797",
+   "db": "food",
+   "labels": [],
+   "name": "MDH Dhania Powder 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246006295",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Pomace Olive Oil 1 Ltr Pouch",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "madhusudan"
+   ],
+   "code": "8906017815021",
+   "db": "food",
+   "labels": [],
+   "name": "Madhusudan Ghee 450 ml",
+   "owner": "",
+   "quantity": "450 ml"
+  },
+  {
+   "brands": [
+    "madhusudan"
+   ],
+   "code": "8906017815014",
+   "db": "food",
+   "labels": [],
+   "name": "Madhusudan Desi Ghee 900 ml - Pure & Nutritious",
+   "owner": "",
+   "quantity": "900 ml"
+  },
+  {
+   "brands": [
+    "kanodia"
+   ],
+   "code": "8908000947160",
+   "db": "food",
+   "labels": [],
+   "name": "Kanodia Refined Groundnut Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246006165",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Extra Light Olive Oil 500ml-Pure, Healthy, and Light",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "sundrop"
+   ],
+   "code": "8901512103505",
+   "db": "food",
+   "labels": [],
+   "name": "Sundrop Super Lite Oil",
+   "owner": "",
+   "quantity": "2*1.70 kg"
+  },
+  {
+   "brands": [
+    "nature fresh"
+   ],
+   "code": "8906006331129",
+   "db": "food",
+   "labels": [],
+   "name": "Nature Fresh Premium Kachi Ghani Mustard Oil - 100% Pure",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "kwality"
+   ],
+   "code": "8906025202479",
+   "db": "food",
+   "labels": [],
+   "name": "Kwality Kachi Ghani Mustard Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "ramdev"
+   ],
+   "code": "8902188811060",
+   "db": "food",
+   "labels": [],
+   "name": "Ramdev Super Hing 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "coco soul"
+   ],
+   "code": "8901088134989",
+   "db": "food",
+   "labels": [],
+   "name": "Coco Soul Coconut Oil - Pure & Cold Pressed",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "coco soul"
+   ],
+   "code": "8901088135009",
+   "db": "food",
+   "labels": [],
+   "name": "Coco Soul Cold Pressed Virgin Coconut Oil 250 ml",
+   "owner": "",
+   "quantity": "250 ml"
+  },
+  {
+   "brands": [
+    "aap ka bazar"
+   ],
+   "code": "8901764224553",
+   "db": "food",
+   "labels": [],
+   "name": "akb chironji 50 gm",
+   "owner": "",
+   "quantity": "50 gm"
+  },
+  {
+   "brands": [
+    "keya"
+   ],
+   "code": "8906066202414",
+   "db": "food",
+   "labels": [],
+   "name": "keya black pepper powder malabar 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "jivo"
+   ],
+   "code": "8908000258372",
+   "db": "food",
+   "labels": [],
+   "name": "Jivo Canola Oil 2 Ltr",
+   "owner": "",
+   "quantity": "2 ltr"
+  },
+  {
+   "brands": [
+    "fortune"
+   ],
+   "code": "8906007280426",
+   "db": "food",
+   "labels": [],
+   "name": "Fortune Refined Groundnut Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "oleev"
+   ],
+   "code": "8908000863415",
+   "db": "food",
+   "labels": [],
+   "name": "Oleev Pomace Olive Oil 5 Ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246003294",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Classic Olive Oil 500ml",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "dalda"
+   ],
+   "code": "8906014640251",
+   "db": "food",
+   "labels": [],
+   "name": "Dalda Groundnut Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "kwality"
+   ],
+   "code": "8906025202509",
+   "db": "food",
+   "labels": [],
+   "name": "Kwality Kachi Ghani Mustard Oil 5 Ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "snapin"
+   ],
+   "code": "8906033530052",
+   "db": "food",
+   "labels": [],
+   "name": "Snapin Parsley 6 gm",
+   "owner": "",
+   "quantity": "6 gm"
+  },
+  {
+   "brands": [
+    "tata"
+   ],
+   "code": "8904043927329",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Sampann Kashmiri Red Chilli Powder 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "nature fresh"
+   ],
+   "code": "8906006330627",
+   "db": "food",
+   "labels": [],
+   "name": "nature fresh refined soyabean oil 5 ltr",
+   "owner": "",
+   "quantity": "5 ltr"
+  },
+  {
+   "brands": [
+    "Gaia"
+   ],
+   "code": "8906058611583",
+   "db": "food",
+   "labels": [],
+   "name": "Buy Best Gaia Flax Seeds 120g - Packed with Omega-3 & Fiber",
+   "owner": "",
+   "quantity": "120 gm"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246006158",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Pomace Olive Oil 500 ml",
+   "owner": "",
+   "quantity": "500 ml"
+  },
+  {
+   "brands": [
+    "smart cook"
+   ],
+   "code": "8901071211093",
+   "db": "food",
+   "labels": [],
+   "name": "Smart Cook Tomato Puree 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "kwality"
+   ],
+   "code": "8906025202486",
+   "db": "food",
+   "labels": [],
+   "name": "Kwality Kachi Ghani Mustard Oil 2 Ltr",
+   "owner": "",
+   "quantity": "2 ltr"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088716611",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Gold Oil",
+   "owner": "",
+   "quantity": "3 ltr"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478516",
+   "db": "food",
+   "labels": [],
+   "name": "Boyo Himalayan Pink Salted Roasted Almonds 200g",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478486",
+   "db": "food",
+   "labels": [],
+   "name": "Boyo Chia Seeds 250gm -Packed with Nutrients & Omega-3",
+   "owner": "",
+   "quantity": "250 gm"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478851",
+   "db": "food",
+   "labels": [],
+   "name": "Boyo Dry Figs Anjeer 200gm -Naturally Sweet & Nutritious Snack",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478523",
+   "db": "food",
+   "labels": [],
+   "name": "Boyo Himalayan Pink Salted Roasted Pistachio 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478448",
+   "db": "food",
+   "labels": [],
+   "name": "Boyo Dried Cranberry 200gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478431",
+   "db": "food",
+   "labels": [],
+   "name": "Boyo Dried Blueberry 150gm",
+   "owner": "",
+   "quantity": "150 gm"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478509",
+   "db": "food",
+   "labels": [],
+   "name": "Boyo Himalayan Pink Salt Cashews 200gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "boyo"
+   ],
+   "code": "8908011478547",
+   "db": "food",
+   "labels": [],
+   "name": "Boyo Himalayan Pink Salt Hazelnuts 150gm",
+   "owner": "",
+   "quantity": "150 gm"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030790645",
+   "db": "food",
+   "labels": [],
+   "name": "Knorr Chicken Seasoning Powder 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "Knorr"
+   ],
+   "code": "8901030649554",
+   "db": "food",
+   "labels": [],
+   "name": "Knorr Lime Seasoning Powder 500 gm",
+   "owner": "",
+   "quantity": "500 gm"
+  },
+  {
+   "brands": [
+    "777"
+   ],
+   "code": "8906168750042",
+   "db": "food",
+   "labels": [],
+   "name": "777 Madras Sambar Powder 100 gm",
+   "owner": "",
+   "quantity": "100 gm"
+  },
+  {
+   "brands": [
+    "Del Monte"
+   ],
+   "code": "8901246007315",
+   "db": "food",
+   "labels": [],
+   "name": "Del Monte Canola Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "snapin"
+   ],
+   "code": "8906033531905",
+   "db": "food",
+   "labels": [],
+   "name": "Snapin Pizza Seasonings Combo",
+   "owner": "",
+   "quantity": "42 gm"
+  },
+  {
+   "brands": [
+    "p mark"
+   ],
+   "code": "8906016890067",
+   "db": "food",
+   "labels": [],
+   "name": "P Mark Yellow Mustard Oil 1 Ltr",
+   "owner": "",
+   "quantity": "1 ltr"
+  },
+  {
+   "brands": [
+    "tata"
+   ],
+   "code": "8904043927305",
+   "db": "food",
+   "labels": [],
+   "name": "Tata Sampann Kasuri Methi",
+   "owner": "",
+   "quantity": "25 gm"
+  },
+  {
+   "brands": [
+    "country delight"
+   ],
+   "code": "8906117360384",
+   "db": "food",
+   "labels": [],
+   "name": "country delight desi danedar ghee 880 ml",
+   "owner": "",
+   "quantity": "880 ml"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088721103",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Yummy Masala Oodles",
+   "owner": "",
+   "quantity": "212 gm"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042970677",
+   "db": "food",
+   "labels": [],
+   "name": "MTR Masala Upma 160 gm",
+   "owner": "",
+   "quantity": "160 gm"
+  },
+  {
+   "brands": [
+    "anand"
+   ],
+   "code": "8906161930090",
+   "db": "food",
+   "labels": [],
+   "name": "Anand Punjabi Masala Papad 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088192163",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Yummy Masala Oodles",
+   "owner": "",
+   "quantity": "184 gm"
+  },
+  {
+   "brands": [
+    "anand"
+   ],
+   "code": "8906161930274",
+   "db": "food",
+   "labels": [],
+   "name": "Anand Rajasthani Chana Masala Papad 200 gm",
+   "owner": "",
+   "quantity": "200 gm"
+  },
+  {
+   "brands": [
+    "Saffola"
+   ],
+   "code": "8901088068673",
+   "db": "food",
+   "labels": [],
+   "name": "Saffola Yummy Masala Oodles",
+   "owner": "",
+   "quantity": "53 gm"
+  },
+  {
+   "brands": [
+    "MTR"
+   ],
+   "code": "8901042968957",
+   "db": "food",
+   "labels": [],
+   "name": "MTR 3 Minute Breakfast Magic Masala Upma",
+   "owner": "",
+   "quantity": "60 gm"
+  },
+  {
+   "brands": [
+    "itc limited"
+   ],
+   "code": "8901725012557",
+   "db": "food",
+   "labels": [],
+   "name": "Sunfeast Yippee Mood Masala Noodles",
+   "owner": "",
+   "quantity": "65 gm"
+  },
+  {
+   "brands": [
+    "joyable"
+   ],
+   "code": "8906144950107",
+   "db": "food",
+   "labels": [],
+   "name": "joyable foods chana masala khakhra 180 gm",
+   "owner": "",
+   "quantity": "180 gm"
+  },
+  {
+   "brands": [
+    "joyable"
+   ],
+   "code": "8906144950015",
+   "db": "food",
+   "labels": [],
+   "name": "Joyable Foods Masala Khakhra",
+   "owner": "",
+   "quantity": "200gm"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774001908",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah Mumbai Bhaji Pav Masala 50g",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002219",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah Rasam Masala 100g",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002257",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah Curry Masala 100g",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002271",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah Mathura's Jaljira Powder 100g",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002387",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah Premium Garam Masala 100g",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774002509",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah Chicken Biryani Masala 100g",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774006088",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah Chat Masala 50g",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Badshah"
+   ],
+   "code": "8901774006149",
+   "db": "food",
+   "labels": [],
+   "name": "Badshah Pani Puri Masala 50g",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8904209305480",
+   "db": "food",
+   "labels": [],
+   "name": "Aachi Dhall Rice Powder 50g",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021123082",
+   "db": "food",
+   "labels": [],
+   "name": "Aachi Tomato Rice Powder 200g",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "Aachi"
+   ],
+   "code": "8906021129909",
+   "db": "food",
+   "labels": [],
+   "name": "Aachi Kitchen King Masala 100g",
+   "owner": "",
+   "quantity": "100 g"
+  },
+  {
+   "brands": [
+    "Nilon's"
+   ],
+   "code": "8901560871067",
+   "db": "food",
+   "labels": [],
+   "name": "Nilon's Paneer Butter Masala Mix 50g",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Nilon's"
+   ],
+   "code": "8901560941050",
+   "db": "food",
+   "labels": [],
+   "name": "Nilon's Paneer Tikka Masala 50g",
+   "owner": "",
+   "quantity": "50 g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156489350",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Sabji Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "GM"
+   ],
+   "code": "8908013371198",
+   "db": "food",
+   "labels": [],
+   "name": "Methi",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Organic Tattva"
+   ],
+   "code": "8906055442043",
+   "db": "food",
+   "labels": [
+    "organic"
+   ],
+   "name": "Organic Turmeric Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Lotus Spices"
+   ],
+   "code": "0003593330080",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "cardamom",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156489428",
+   "db": "food",
+   "labels": [],
+   "name": "Sambar Masala",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156489473",
+   "db": "food",
+   "labels": [],
+   "name": "Pavi Bhaji Masala",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156487189",
+   "db": "food",
+   "labels": [],
+   "name": "Red Chilli",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156487141",
+   "db": "food",
+   "labels": [],
+   "name": "Turmeric Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156487196",
+   "db": "food",
+   "labels": [],
+   "name": "Red Chilli Powder",
+   "owner": "",
+   "quantity": "400 g"
+  },
+  {
+   "brands": [
+    "Shree"
+   ],
+   "code": "8904043702261",
+   "db": "food",
+   "labels": [],
+   "name": "Shree Rai 200gm",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "National"
+   ],
+   "code": "0620514000428",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kofta Recipe Mix",
+   "owner": "",
+   "quantity": "43 g"
+  },
+  {
+   "brands": [
+    "Vijay"
+   ],
+   "code": "0683474021438",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Kashmiri Chilly Powder",
+   "owner": "",
+   "quantity": "200 g"
+  },
+  {
+   "brands": [
+    "TMI Colman"
+   ],
+   "code": "8906153740812",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Yellow Mustard Seeds",
+   "owner": "",
+   "quantity": "100g"
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156489664",
+   "db": "food",
+   "labels": [],
+   "name": "Cumin Powder",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Khetika"
+   ],
+   "code": "8906156486823",
+   "db": "food",
+   "labels": [],
+   "name": "Guntur Chilli Whole with stem",
+   "owner": "",
+   "quantity": ""
+  },
+  {
+   "brands": [
+    "Natureland"
+   ],
+   "code": "0709993326196",
+   "db": "food",
+   "labels": [
+    "organic",
+    "eu-organic"
+   ],
+   "name": "Organic Ceylon Cinnamon Ground",
+   "owner": "",
+   "quantity": "30 g"
+  },
+  {
+   "brands": [
+    "cookd"
+   ],
+   "code": "8908019489910",
+   "db": "food",
+   "labels": [
+    "vegetarian",
+    "green-dot-india"
+   ],
+   "name": "Tamil Nadu Lunch Sambar Masala",
+   "owner": "",
+   "quantity": "100g"
+  }
+ ]
+}
