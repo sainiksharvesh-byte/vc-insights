@@ -433,6 +433,9 @@
  "brand:cetaphil": [
   "1y"
  ],
+ "brand:chicco india": [
+  "1y"
+ ],
  "brand:cholamandalam finance": [
   "1y"
  ],
@@ -481,6 +484,9 @@
  "brand:dove": [
   "1y"
  ],
+ "brand:drools pet food": [
+  "1y"
+ ],
  "brand:duroflex": [
   "1y"
  ],
@@ -506,6 +512,9 @@
   "1y"
  ],
  "brand:fampay": [
+  "1y"
+ ],
+ "brand:farmina n&d": [
   "1y"
  ],
  "brand:farmley": [
@@ -592,6 +601,9 @@
  "brand:haldiram's": [
   "1y"
  ],
+ "brand:hamleys india": [
+  "1y"
+ ],
  "brand:happilo": [
   "1y"
  ],
@@ -619,6 +631,9 @@
  "brand:hdfc securities": [
   "1y"
  ],
+ "brand:heads up for tails (huft)": [
+  "1y"
+ ],
  "brand:herbalife nutrition": [
   "1y"
  ],
@@ -629,6 +644,9 @@
   "1y"
  ],
  "brand:hk vitals": [
+  "1y"
+ ],
+ "brand:hopscotch": [
   "1y"
  ],
  "brand:hp india": [
@@ -730,6 +748,9 @@
  "brand:kay beauty": [
   "1y"
  ],
+ "brand:kidzee": [
+  "1y"
+ ],
  "brand:kissht": [
   "1y"
  ],
@@ -755,6 +776,9 @@
   "1y"
  ],
  "brand:lawrence & mayo": [
+  "1y"
+ ],
+ "brand:lego india": [
   "1y"
  ],
  "brand:lendingkart": [
@@ -787,6 +811,9 @@
  "brand:louis philippe": [
   "1y"
  ],
+ "brand:luvlap": [
+  "1y"
+ ],
  "brand:m2p fintech": [
   "1y"
  ],
@@ -805,6 +832,9 @@
  "brand:manyavar": [
   "1y"
  ],
+ "brand:mattel (hot wheels/barbie)": [
+  "1y"
+ ],
  "brand:max fashion": [
   "1y"
  ],
@@ -812,6 +842,12 @@
   "1y"
  ],
  "brand:maybelline new york": [
+  "1y"
+ ],
+ "brand:meat up": [
+  "1y"
+ ],
+ "brand:mee mee": [
   "1y"
  ],
  "brand:melorra": [
@@ -842,6 +878,9 @@
   "1y"
  ],
  "brand:moneyview": [
+  "1y"
+ ],
+ "brand:mothercare india": [
   "1y"
  ],
  "brand:motilal oswal": [
@@ -958,6 +997,9 @@
  "brand:payu india": [
   "1y"
  ],
+ "brand:pedigree": [
+  "1y"
+ ],
  "brand:pepperfry": [
   "1y"
  ],
@@ -1012,6 +1054,9 @@
  "brand:punjab national bank (pnb)": [
   "1y"
  ],
+ "brand:purepet": [
+  "1y"
+ ],
  "brand:r for rabbit": [
   "1y"
  ],
@@ -1045,6 +1090,9 @@
  "brand:roadster": [
   "1y"
  ],
+ "brand:royal canin": [
+  "1y"
+ ],
  "brand:rupeek": [
   "1y"
  ],
@@ -1070,6 +1118,9 @@
   "1y"
  ],
  "brand:setu": [
+  "1y"
+ ],
+ "brand:sheba": [
   "1y"
  ],
  "brand:shining diva": [
@@ -1126,6 +1177,9 @@
  "brand:super.money": [
   "1y"
  ],
+ "brand:supertails": [
+  "1y"
+ ],
  "brand:suryoday small finance bank": [
   "1y"
  ],
@@ -1145,6 +1199,9 @@
   "1y"
  ],
  "brand:the derma co": [
+  "1y"
+ ],
+ "brand:the moms co.": [
   "1y"
  ],
  "brand:the sleep company": [
@@ -1229,6 +1286,9 @@
   "1y"
  ],
  "brand:whirlpool of india": [
+  "1y"
+ ],
+ "brand:whiskas": [
   "1y"
  ],
  "brand:wint wealth": [
@@ -2319,124 +2379,164 @@
   "biz:2026-06"
  ],
  "moisturiser": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mosquito_repellent": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "motor_insurance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mouth_freshener": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mouthwash": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "msme_credit": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "muesli_granola": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "multivitamins": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "music_streaming": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "mutual_funds": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "nail_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "namkeen": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "natural_beauty": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "neem_datun": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "neobanking": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "nicotine_alternatives": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "non_alcoholic_beer": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "oats": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "omega3": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "online_degrees": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "online_gaming": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "online_grocery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "online_travel": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "oral_care": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "organic_food": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "otc_medicines": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "ott_video": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "outdoor_gear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "paan_corner": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "packaged_sweets": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "packaged_water": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pain_relief": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "paints": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pancake_mixes": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "paneer_cheese": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "party_supplies": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pasta": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "payment_gateways": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "payments": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "peanut_butter": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "pensions": [
   "biz:2026-09"
