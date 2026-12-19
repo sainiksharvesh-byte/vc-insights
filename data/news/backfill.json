@@ -259,9 +259,6 @@
  "brand:airtel payments bank": [
   "1y"
  ],
- "brand:ajio": [
-  "1y"
- ],
  "brand:alcon": [
   "1y"
  ],
@@ -272,9 +269,6 @@
   "1y"
  ],
  "brand:amazon basics": [
-  "1y"
- ],
- "brand:amazon india": [
   "1y"
  ],
  "brand:amazon pay": [
@@ -349,9 +343,6 @@
  "brand:barbeque nation": [
   "1y"
  ],
- "brand:baskin-robbins india": [
-  "1y"
- ],
  "brand:bata india": [
   "1y"
  ],
@@ -373,9 +364,6 @@
  "brand:biba": [
   "1y"
  ],
- "brand:bigbasket (bb now)": [
-  "1y"
- ],
  "brand:bikaji foods": [
   "1y"
  ],
@@ -389,12 +377,6 @@
   "1y"
  ],
  "brand:birkenstock": [
-  "1y"
- ],
- "brand:biryani by kilo": [
-  "1y"
- ],
- "brand:blinkit": [
   "1y"
  ],
  "brand:blue star": [
@@ -416,9 +398,6 @@
   "1y"
  ],
  "brand:borosil": [
-  "1y"
- ],
- "brand:box8 / mojo pizza": [
   "1y"
  ],
  "brand:britannia industries": [
@@ -517,9 +496,6 @@
  "brand:ditto insurance": [
   "1y"
  ],
- "brand:dmart ready": [
-  "1y"
- ],
  "brand:dnmx / netplay": [
   "1y"
  ],
@@ -595,12 +571,6 @@
  "brand:flexiloans": [
   "1y"
  ],
- "brand:flipkart": [
-  "1y"
- ],
- "brand:flipkart minutes": [
-  "1y"
- ],
  "brand:flipkart pay later": [
   "1y"
  ],
@@ -656,9 +626,6 @@
   "1y"
  ],
  "brand:haldiram's": [
-  "1y"
- ],
- "brand:haldiram's restaurants": [
   "1y"
  ],
  "brand:hamleys india": [
@@ -754,9 +721,6 @@
  "brand:ikea india": [
   "1y"
  ],
- "brand:indiamart": [
-  "1y"
- ],
  "brand:indmoney": [
   "1y"
  ],
@@ -776,9 +740,6 @@
   "1y"
  ],
  "brand:jbl / harman": [
-  "1y"
- ],
- "brand:jiomart": [
   "1y"
  ],
  "brand:jiopay": [
@@ -925,9 +886,6 @@
  "brand:mee mee": [
   "1y"
  ],
- "brand:meesho": [
-  "1y"
- ],
  "brand:melorra": [
   "1y"
  ],
@@ -974,9 +932,6 @@
   "1y"
  ],
  "brand:muthoot finance": [
-  "1y"
- ],
- "brand:myntra": [
   "1y"
  ],
  "brand:myprotein": [
@@ -1028,9 +983,6 @@
   "1y"
  ],
  "brand:nuvama wealth": [
-  "1y"
- ],
- "brand:nykaa": [
   "1y"
  ],
  "brand:nykaa cosmetics": [
@@ -1276,12 +1228,6 @@
  "brand:suryoday small finance bank": [
   "1y"
  ],
- "brand:swiggy instamart": [
-  "1y"
- ],
- "brand:taco bell india": [
-  "1y"
- ],
  "brand:tanishq": [
   "1y"
  ],
@@ -1289,9 +1235,6 @@
   "1y"
  ],
  "brand:tata capital": [
-  "1y"
- ],
- "brand:tata cliq / cliq luxury": [
   "1y"
  ],
  "brand:tata consumer products": [
@@ -1436,9 +1379,6 @@
   "1y"
  ],
  "brand:zara": [
-  "1y"
- ],
- "brand:zepto": [
   "1y"
  ],
  "brand:zerodha": [
@@ -2695,44 +2635,34 @@
   "biz:2026-06"
  ],
  "pet_boarding": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pet_food": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pet_grooming_products": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pet_health": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pet_insurance": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pet_pharmacy": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pet_services": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pet_tech": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pet_treats": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "pets": [
-  "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-09"
  ],
  "physiotherapy": [
   "biz:2026-09"
