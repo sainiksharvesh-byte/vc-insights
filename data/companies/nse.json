@@ -401,6 +401,12 @@
   "name": "Flair Writing Industries Limited",
   "symbol": "FLAIR"
  },
+ "INE00Y701026": {
+  "board": "sme",
+  "listed": "2019-09-12",
+  "name": "Salasar Exteriors and Contour Limited",
+  "symbol": "SECL"
+ },
  "INE00Y801016": {
   "board": "main",
   "listed": "2021-02-16",
@@ -478,6 +484,12 @@
   "listed": "2024-04-29",
   "name": "Balu Forge Industries Limited",
   "symbol": "BALUFORGE"
+ },
+ "INE011H01014": {
+  "board": "main",
+  "listed": "2005-09-20",
+  "name": "Rajvir Industries Limited",
+  "symbol": "RAJVIR"
  },
  "INE011K01018": {
   "board": "main",
@@ -4757,12 +4769,6 @@
   "name": "RBZ Jewellers Limited",
   "symbol": "RBZJEWEL"
  },
- "INE0PF101013": {
-  "board": "main",
-  "listed": "2026-12-18",
-  "name": "Atomberg Technologies Limited",
-  "symbol": "ATOMBERG"
- },
  "INE0PIC01017": {
   "board": "sme",
   "listed": "2023-09-28",
@@ -5032,12 +5038,6 @@
   "listed": "2023-10-27",
   "name": "Womancart Limited",
   "symbol": "WOMANCART"
- },
- "INE0Q9620016": {
-  "board": "sme",
-  "listed": "2026-12-17",
-  "name": "Womancart Ltd-RE",
-  "symbol": "WCART-RE"
  },
  "INE0Q9Q01017": {
   "board": "sme",
@@ -6574,6 +6574,12 @@
   "listed": "1995-07-19",
   "name": "3P Land Holdings Limited",
   "symbol": "3PLAND"
+ },
+ "INE105I01020": {
+  "board": "main",
+  "listed": "2021-10-26",
+  "name": "SEL Manufacturing Company Limited",
+  "symbol": "SELMC"
  },
  "INE105J01010": {
   "board": "main",
@@ -8423,12 +8429,6 @@
   "name": "Behari Lal Engineering Limited",
   "symbol": "BLEL"
  },
- "INE1EEP01028": {
-  "board": "main",
-  "listed": "2026-12-17",
-  "name": "Lalbaba Engineering Limited",
-  "symbol": "LALBABA"
- },
  "INE1EF801010": {
   "board": "sme",
   "listed": "2025-12-08",
@@ -8482,12 +8482,6 @@
   "listed": "2026-09-17",
   "name": "LCC Projects Limited",
   "symbol": "LCCPROJECT"
- },
- "INE1FZX01016": {
-  "board": "main",
-  "listed": "2026-12-15",
-  "name": "Mehta Hitech Industries Limited",
-  "symbol": "MEHTAHITEC"
  },
  "INE1G2W01011": {
   "board": "sme",
@@ -8717,12 +8711,6 @@
   "name": "Ravita Engineering Services Limited",
   "symbol": "RAVITA"
  },
- "INE1V0J01013": {
-  "board": "sme",
-  "listed": "2026-12-16",
-  "name": "Aditya Creative Ornaments Limited",
-  "symbol": "ACOL"
- },
  "INE1V1R01014": {
   "board": "sme",
   "listed": "2026-06-17",
@@ -8734,12 +8722,6 @@
   "listed": "2025-12-10",
   "name": "Shri Kanha Stainless Limited",
   "symbol": "SHRIKANHA"
- },
- "INE1V5E01021": {
-  "board": "main",
-  "listed": "2026-12-15",
-  "name": "Milestone Gears Limited",
-  "symbol": "MILEGEARS"
  },
  "INE1V7901010": {
   "board": "sme",
@@ -9125,6 +9107,12 @@
   "name": "Britannia Industries Limited",
   "symbol": "BRITANNIA"
  },
+ "INE216H01027": {
+  "board": "main",
+  "listed": "2006-01-13",
+  "name": "Educomp Solutions Limited",
+  "symbol": "EDUCOMP"
+ },
  "INE216P01012": {
   "board": "main",
   "listed": "2018-10-08",
@@ -9262,6 +9250,12 @@
   "listed": "2017-10-10",
   "name": "GACM Technologies Limited",
   "symbol": "GATECHDVR"
+ },
+ "INE224M01013": {
+  "board": "main",
+  "listed": "2011-07-28",
+  "name": "Bharatiya Global Infomedia Limited",
+  "symbol": "BGLOBAL"
  },
  "INE225B01021": {
   "board": "main",
@@ -10024,6 +10018,12 @@
   "listed": "2023-11-10",
   "name": "Amines & Plasticizers Limited",
   "symbol": "AMNPLST"
+ },
+ "INE275F01019": {
+  "board": "main",
+  "listed": "1996-04-03",
+  "name": "Univa Foods Limited",
+  "symbol": "UNIVAFOODS"
  },
  "INE276A01018": {
   "board": "main",
@@ -11182,6 +11182,12 @@
   "listed": "2003-09-23",
   "name": "Hindustan Oil Exploration Company Limited",
   "symbol": "HINDOILEXP"
+ },
+ "INE345B01019": {
+  "board": "main",
+  "listed": "2013-06-26",
+  "name": "Cerebra Integrated Technologies Limited",
+  "symbol": "CEREBRAINT"
  },
  "INE345H01024": {
   "board": "main",
@@ -12359,6 +12365,12 @@
   "name": "Safari Industries (India) Limited",
   "symbol": "SAFARI"
  },
+ "INE429F01012": {
+  "board": "main",
+  "listed": "1996-10-09",
+  "name": "SKIL Infrastructure Limited",
+  "symbol": "SKIL"
+ },
  "INE429I01024": {
   "board": "main",
   "listed": "2007-10-15",
@@ -12545,12 +12557,6 @@
   "name": "Nath Bio-Genes (India) Limited",
   "symbol": "NATHBIOGEN"
  },
- "INE448U01011": {
-  "board": "main",
-  "listed": "2026-12-16",
-  "name": "Veritas Finance Limited",
-  "symbol": "VERITASFIN"
- },
  "INE448V01019": {
   "board": "sme",
   "listed": "2016-10-17",
@@ -12658,6 +12664,12 @@
   "listed": "2007-01-19",
   "name": "Sarla Performance Fibers Limited",
   "symbol": "SARLAPOLY"
+ },
+ "INE454M01024": {
+  "board": "main",
+  "listed": "2016-06-15",
+  "name": "Nagarjuna Fertilizers and Chemicals Limited",
+  "symbol": "NAGAFERT"
  },
  "INE454P01035": {
   "board": "main",
@@ -14141,12 +14153,6 @@
   "name": "Ishan Dyes and Chemicals Limited",
   "symbol": "ISHANCH"
  },
- "INE561T01021": {
-  "board": "main",
-  "listed": "2026-12-18",
-  "name": "Oravel Stays Limited",
-  "symbol": "PRISMOYO"
- },
  "INE562A01011": {
   "board": "main",
   "listed": "2007-03-01",
@@ -14170,12 +14176,6 @@
   "listed": "2009-11-25",
   "name": "Astec LifeSciences Limited",
   "symbol": "ASTEC"
- },
- "INE563X01029": {
-  "board": "main",
-  "listed": "2026-12-17",
-  "name": "Social Worth Technologies Limited",
-  "symbol": "FIBE"
  },
  "INE564J01026": {
   "board": "main",
@@ -14315,12 +14315,6 @@
   "name": "Shri Vasuprada Plantations Limited",
   "symbol": "VASUPRADA"
  },
- "INE574I01035": {
-  "board": "main",
-  "listed": "2014-04-16",
-  "name": "Arcotech Limited",
-  "symbol": "ARCOTECH"
- },
  "INE575C01027": {
   "board": "main",
   "listed": "2021-09-16",
@@ -14450,8 +14444,8 @@
  "INE586B01026": {
   "board": "main",
   "listed": "2000-12-20",
-  "name": "KRISHNA GVK LUXURY HOTELS LIMITED",
-  "symbol": "KRISHNAGVK"
+  "name": "Taj GVK Hotels & Resorts Limited",
+  "symbol": "TAJGVK"
  },
  "INE586E01020": {
   "board": "main",
@@ -15539,6 +15533,12 @@
   "name": "One Global Service Provider Limited",
   "symbol": "ONEGLOBAL"
  },
+ "INE670X01014": {
+  "board": "main",
+  "listed": "2017-09-21",
+  "name": "Lasa Supergenerics Limited",
+  "symbol": "LASA"
+ },
  "INE671A01010": {
   "board": "main",
   "listed": "2003-07-18",
@@ -16294,12 +16294,6 @@
   "listed": "2019-04-11",
   "name": "Sakar Healthcare Limited",
   "symbol": "SAKAR"
- },
- "INE732W01014": {
-  "board": "main",
-  "listed": "2026-12-16",
-  "name": "InCred Holdings Limited",
-  "symbol": "INCRDFIN"
  },
  "INE733A01018": {
   "board": "main",
@@ -18863,6 +18857,12 @@
   "name": "V2 Retail Limited",
   "symbol": "V2RETAIL"
  },
+ "INE945P01024": {
+  "board": "main",
+  "listed": "2026-08-17",
+  "name": "Wardwizard Innovations & Mobility Limited",
+  "symbol": "WARDINMOBI"
+ },
  "INE946H01037": {
   "board": "main",
   "listed": "2015-04-23",
@@ -19307,6 +19307,12 @@
   "name": "South West Pinnacle Exploration Limited",
   "symbol": "SOUTHWEST"
  },
+ "INE981B01011": {
+  "board": "main",
+  "listed": "2016-11-29",
+  "name": "CMI Limited",
+  "symbol": "CMICABLES"
+ },
  "INE982B01027": {
   "board": "main",
   "listed": "2010-09-15",
@@ -19444,6 +19450,12 @@
   "listed": "2026-04-20",
   "name": "Shri Krishna Devcon Limited",
   "symbol": "SHRIKRISH"
+ },
+ "INE997Y01027": {
+  "board": "main",
+  "listed": "2020-04-29",
+  "name": "Mittal Life Style Limited",
+  "symbol": "MITTAL"
  },
  "INE998H01012": {
   "board": "main",

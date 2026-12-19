@@ -9,3 +9,4 @@
 {"at": "2026-12-18T11:00:29+00:00", "id": "cbdf9b8980f48a58", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Liberator", "new": false, "parent": "", "role": "other"}], "published": "2016-12-20T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:23:51+00:00", "id": "d3f9c4eb134b6ed8", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Top Dental Care", "new": true, "parent": "", "role": "subject"}], "published": "2016-12-22T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:37:57+00:00", "id": "dc68ab11574e5cb7", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Being Human", "new": false, "parent": "", "role": "subject"}], "published": "2016-12-26T08:00:00+00:00", "v": 2}
+{"at": "2026-12-19T09:49:34+00:00", "id": "f156cc976cdbbccc", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Global Consumer Products Ltd", "new": false, "parent": "", "role": "subject"}], "published": "2016-12-20T08:00:00+00:00", "v": 2}

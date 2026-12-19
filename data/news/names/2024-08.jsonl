@@ -47,6 +47,7 @@
 {"at": "2026-12-06T12:13:44+00:00", "id": "6f848254ab38e61f", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "RentenPe", "new": false, "parent": "", "role": "subject"}], "published": "2024-08-31T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:51:27+00:00", "id": "7059e6809884ed26", "model": "qwen3.5:9b", "names": [], "published": "2024-08-27T13:46:19+00:00", "v": 2}
 {"at": "2026-12-09T17:32:43+00:00", "id": "73df84524e43aa69", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Dapper Dude", "new": false, "parent": "", "role": "subject"}], "published": "2024-08-08T07:00:00+00:00", "v": 2}
+{"at": "2026-12-19T10:40:56+00:00", "id": "75872a2fcbc3f12b", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Hair Masters", "new": true, "parent": "", "role": "subject"}], "published": "2024-08-27T07:00:00+00:00", "v": 2}
 {"at": "2026-12-12T19:22:13+00:00", "id": "768da04001d10ec1", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Tata Consumer Products", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Tetley Kombucha", "new": true, "parent": "", "role": "subject"}], "published": "2024-08-06T07:00:00+00:00", "v": 2}
 {"at": "2026-12-12T19:22:13+00:00", "id": "770dce045071c8a1", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Samsung", "new": false, "parent": "", "role": "subject"}], "published": "2024-08-27T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T14:36:45+00:00", "id": "7814a9283526c1c1", "model": "qwen3.5:9b", "names": [], "published": "2024-08-25T07:00:00+00:00", "v": 2}
