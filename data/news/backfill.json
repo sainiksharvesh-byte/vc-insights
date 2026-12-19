@@ -256,10 +256,16 @@
  "brand:agaro": [
   "1y"
  ],
+ "brand:air india": [
+  "1y"
+ ],
  "brand:airtel payments bank": [
   "1y"
  ],
  "brand:ajio": [
+  "1y"
+ ],
+ "brand:akasa air": [
   "1y"
  ],
  "brand:alcon": [
@@ -481,6 +487,9 @@
  "brand:choostix": [
   "1y"
  ],
+ "brand:cleartrip": [
+  "1y"
+ ],
  "brand:coca-cola india": [
   "1y"
  ],
@@ -545,6 +554,9 @@
   "1y"
  ],
  "brand:easebuzz": [
+  "1y"
+ ],
+ "brand:easemytrip": [
   "1y"
  ],
  "brand:epigamia": [
@@ -641,6 +653,9 @@
   "1y"
  ],
  "brand:godrej interio": [
+  "1y"
+ ],
+ "brand:goibibo": [
   "1y"
  ],
  "brand:google pay": [
@@ -757,6 +772,9 @@
  "brand:indiamart": [
   "1y"
  ],
+ "brand:indigo": [
+  "1y"
+ ],
  "brand:indmoney": [
   "1y"
  ],
@@ -769,7 +787,16 @@
  "brand:intellect design arena": [
   "1y"
  ],
+ "brand:irctc": [
+  "1y"
+ ],
  "brand:itc foods": [
+  "1y"
+ ],
+ "brand:itc hotels": [
+  "1y"
+ ],
+ "brand:ixigo": [
   "1y"
  ],
  "brand:jana small finance bank": [
@@ -889,6 +916,9 @@
  "brand:m2p fintech": [
   "1y"
  ],
+ "brand:makemytrip": [
+  "1y"
+ ],
  "brand:malabar gold & diamonds": [
   "1y"
  ],
@@ -944,6 +974,9 @@
   "1y"
  ],
  "brand:mobikwik": [
+  "1y"
+ ],
+ "brand:moglix": [
   "1y"
  ],
  "brand:mohan meakin (old monk)": [
@@ -1037,6 +1070,12 @@
   "1y"
  ],
  "brand:oakley": [
+  "1y"
+ ],
+ "brand:oberoi hotels (eih)": [
+  "1y"
+ ],
+ "brand:ofbusiness": [
   "1y"
  ],
  "brand:oneplus": [
@@ -1144,6 +1183,9 @@
  "brand:purepet": [
   "1y"
  ],
+ "brand:purplle": [
+  "1y"
+ ],
  "brand:r for rabbit": [
   "1y"
  ],
@@ -1169,6 +1211,9 @@
   "1y"
  ],
  "brand:red tape": [
+  "1y"
+ ],
+ "brand:redbus": [
   "1y"
  ],
  "brand:relaxo footwears": [
@@ -1240,10 +1285,16 @@
  "brand:smallcase": [
   "1y"
  ],
+ "brand:snapdeal": [
+  "1y"
+ ],
  "brand:snitch": [
   "1y"
  ],
  "brand:sony india": [
+  "1y"
+ ],
+ "brand:spicejet": [
   "1y"
  ],
  "brand:star health insurance": [
@@ -1280,6 +1331,9 @@
   "1y"
  ],
  "brand:taco bell india": [
+  "1y"
+ ],
+ "brand:taj hotels (ihcl)": [
   "1y"
  ],
  "brand:tanishq": [
@@ -1334,6 +1388,9 @@
   "1y"
  ],
  "brand:turtlemint": [
+  "1y"
+ ],
+ "brand:udaan": [
   "1y"
  ],
  "brand:ujjivan small finance bank": [
@@ -1421,6 +1478,9 @@
   "1y"
  ],
  "brand:xiaomi / redmi": [
+  "1y"
+ ],
+ "brand:yatra": [
   "1y"
  ],
  "brand:yes bank": [
@@ -2835,124 +2895,164 @@
   "biz:2026-06"
  ],
  "refurbished_phones": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "regtech": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "resale": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "rice": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "ride_hailing": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "rooftop_solar": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "rtd_cocktails": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "rtd_tea_coffee": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "rum": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "salons": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "salt_sugar": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sandals_slippers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sanitary_pads": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sarees": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sauces": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "savings_accounts": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "security_cameras": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "seeds_trail_mix": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "setting_highlight": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sexual_wellness": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "shampoo": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sharbat_syrups": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "shaving": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "short_video": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "silver_jewellery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "single_malt": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "skincare": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sleep": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sleepwear": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "smart_glasses": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "smart_home": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "smart_rings": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "smartphones": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "smartwatch": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "snacks": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sneakers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "social_commerce": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "socks": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "soft_beverages": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "soft_drinks": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "soups": [
   "biz:2026-09"
