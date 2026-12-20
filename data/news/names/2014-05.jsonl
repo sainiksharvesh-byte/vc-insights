@@ -4,3 +4,4 @@
 {"at": "2026-12-06T13:29:31+00:00", "id": "76d3dd1d7ab11e46", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Denty's", "new": false, "parent": "", "role": "subject"}, {"kind": "company", "name": "Helion Ventures", "new": false, "parent": "", "role": "other"}], "published": "2014-05-05T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:13:30+00:00", "id": "a62f0135a66110bb", "model": "qwen3.5:9b", "names": [], "published": "2014-05-10T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:01:09+00:00", "id": "bef4575b48e0e47b", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Zeel Rainwear", "new": false, "parent": "", "role": "subject"}], "published": "2014-05-30T07:00:00+00:00", "v": 2}
+{"at": "2026-12-20T09:46:00+00:00", "id": "e63e5bb61cad7cd2", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Comfort", "new": false, "parent": "", "role": "subject"}], "published": "2014-05-01T07:00:00+00:00", "v": 2}

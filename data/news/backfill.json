@@ -322,22 +322,13 @@
  "brand:angel one": [
   "1y"
  ],
- "brand:apollo hospitals": [
-  "1y"
- ],
  "brand:apple india": [
   "1y"
  ],
  "brand:aqualogica": [
   "1y"
  ],
- "brand:arihant publications": [
-  "1y"
- ],
  "brand:asics india": [
-  "1y"
- ],
- "brand:aster dm healthcare": [
   "1y"
  ],
  "brand:atomberg technologies": [
@@ -571,13 +562,7 @@
  "brand:dove": [
   "1y"
  ],
- "brand:dr lal pathlabs": [
-  "1y"
- ],
  "brand:drools pet food": [
-  "1y"
- ],
- "brand:duolingo": [
   "1y"
  ],
  "brand:duroflex": [
@@ -596,9 +581,6 @@
   "1y"
  ],
  "brand:equitas small finance bank": [
-  "1y"
- ],
- "brand:eruditus / emeritus": [
   "1y"
  ],
  "brand:essilor (crizal)": [
@@ -656,9 +638,6 @@
   "1y"
  ],
  "brand:forest essentials": [
-  "1y"
- ],
- "brand:fortis healthcare": [
   "1y"
  ],
  "brand:fossil": [
@@ -746,9 +725,6 @@
   "1y"
  ],
  "brand:heads up for tails (huft)": [
-  "1y"
- ],
- "brand:healthians": [
   "1y"
  ],
  "brand:herbalife nutrition": [
@@ -892,9 +868,6 @@
  "brand:kidzee": [
   "1y"
  ],
- "brand:kims hospitals": [
-  "1y"
- ],
  "brand:kissht": [
   "1y"
  ],
@@ -982,9 +955,6 @@
  "brand:manappuram finance": [
   "1y"
  ],
- "brand:manipal hospitals": [
-  "1y"
- ],
  "brand:manyavar": [
   "1y"
  ],
@@ -995,9 +965,6 @@
   "1y"
  ],
  "brand:max fashion": [
-  "1y"
- ],
- "brand:max healthcare": [
   "1y"
  ],
  "brand:max life insurance": [
@@ -1012,9 +979,6 @@
  "brand:meat up": [
   "1y"
  ],
- "brand:medanta (global health)": [
-  "1y"
- ],
  "brand:mee mee": [
   "1y"
  ],
@@ -1025,9 +989,6 @@
   "1y"
  ],
  "brand:metro brands": [
-  "1y"
- ],
- "brand:metropolis healthcare": [
   "1y"
  ],
  "brand:milton": [
@@ -1082,9 +1043,6 @@
   "1y"
  ],
  "brand:nao spirits (greater than)": [
-  "1y"
- ],
- "brand:narayana health": [
   "1y"
  ],
  "brand:navi": [
@@ -1159,9 +1117,6 @@
  "brand:optimum nutrition (on)": [
   "1y"
  ],
- "brand:oswaal books": [
-  "1y"
- ],
  "brand:oyo rooms": [
   "1y"
  ],
@@ -1211,9 +1166,6 @@
   "1y"
  ],
  "brand:peter england": [
-  "1y"
- ],
- "brand:pharmeasy": [
   "1y"
  ],
  "brand:phonepe": [
@@ -1297,9 +1249,6 @@
  "brand:redbus": [
   "1y"
  ],
- "brand:redcliffe labs": [
-  "1y"
- ],
  "brand:relaxo footwears": [
   "1y"
  ],
@@ -1313,9 +1262,6 @@
   "1y"
  ],
  "brand:rupeek": [
-  "1y"
- ],
- "brand:s. chand & company": [
   "1y"
  ],
  "brand:safari industries": [
@@ -1432,9 +1378,6 @@
  "brand:tanishq": [
   "1y"
  ],
- "brand:tata 1mg": [
-  "1y"
- ],
  "brand:tata aia life": [
   "1y"
  ],
@@ -1478,9 +1421,6 @@
   "1y"
  ],
  "brand:third wave coffee": [
-  "1y"
- ],
- "brand:thyrocare": [
   "1y"
  ],
  "brand:titan eye+": [
@@ -3335,77 +3275,37 @@
   "biz:2026-06"
  ],
  "upi": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12",
-  "brands:1y"
+  "biz:2026-09"
  ],
  "upi_credit": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12",
-  "brands:1y"
+  "biz:2026-09"
  ],
  "upskilling": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12",
-  "brands:1y"
+  "biz:2026-09"
  ],
  "used_cars": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12",
-  "brands:1y"
+  "biz:2026-09"
  ],
  "vacuum_cleaners": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12",
-  "brands:1y"
+  "biz:2026-09"
  ],
  "vegan_beauty": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12",
-  "brands:1y"
+  "biz:2026-09"
  ],
  "vehicle_loans": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12",
-  "brands:1y"
+  "biz:2026-09"
  ],
  "vehicle_rental": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12"
+  "biz:2026-09"
  ],
  "vermicelli": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12"
+  "biz:2026-09"
  ],
  "visa_services": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12"
+  "biz:2026-09"
  ],
  "vodka_gin": [
-  "biz:2026-09",
-  "biz:2026-06",
-  "biz:2026-03",
-  "biz:2025-12"
+  "biz:2026-09"
  ],
  "wallets_belts": [
   "biz:2026-09",
