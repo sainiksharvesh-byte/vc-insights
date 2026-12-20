@@ -238,6 +238,9 @@
  "brand:360 one wam": [
   "1y"
  ],
+ "brand:aakash institute": [
+  "1y"
+ ],
  "brand:ab inbev india": [
   "1y"
  ],
@@ -250,6 +253,9 @@
  "brand:adani wilmar (fortune)": [
   "1y"
  ],
+ "brand:adda247": [
+  "1y"
+ ],
  "brand:adidas": [
   "1y"
  ],
@@ -257,6 +263,9 @@
   "1y"
  ],
  "brand:air india": [
+  "1y"
+ ],
+ "brand:airbnb india": [
   "1y"
  ],
  "brand:airtel payments bank": [
@@ -269,6 +278,9 @@
   "1y"
  ],
  "brand:alcon": [
+  "1y"
+ ],
+ "brand:allen career institute": [
   "1y"
  ],
  "brand:allen solly": [
@@ -487,6 +499,9 @@
  "brand:choostix": [
   "1y"
  ],
+ "brand:classplus": [
+  "1y"
+ ],
  "brand:cleartrip": [
   "1y"
  ],
@@ -497,6 +512,9 @@
   "1y"
  ],
  "brand:converse": [
+  "1y"
+ ],
+ "brand:coursera india": [
   "1y"
  ],
  "brand:cred": [
@@ -877,7 +895,13 @@
  "brand:lawrence & mayo": [
   "1y"
  ],
+ "brand:lead school": [
+  "1y"
+ ],
  "brand:lego india": [
+  "1y"
+ ],
+ "brand:lemon tree hotels": [
   "1y"
  ],
  "brand:lendingkart": [
@@ -932,6 +956,9 @@
   "1y"
  ],
  "brand:manyavar": [
+  "1y"
+ ],
+ "brand:marriott india": [
   "1y"
  ],
  "brand:mattel (hot wheels/barbie)": [
@@ -1090,6 +1117,9 @@
  "brand:optimum nutrition (on)": [
   "1y"
  ],
+ "brand:oyo rooms": [
+  "1y"
+ ],
  "brand:oziva": [
   "1y"
  ],
@@ -1139,6 +1169,9 @@
   "1y"
  ],
  "brand:phonepe": [
+  "1y"
+ ],
+ "brand:physicswallah (pw)": [
   "1y"
  ],
  "brand:piccadily agro (indri)": [
@@ -1246,6 +1279,9 @@
  "brand:sbi mutual fund": [
   "1y"
  ],
+ "brand:scaler": [
+  "1y"
+ ],
  "brand:sebamed baby": [
   "1y"
  ],
@@ -1268,6 +1304,9 @@
   "1y"
  ],
  "brand:simba craft beer": [
+  "1y"
+ ],
+ "brand:simplilearn": [
   "1y"
  ],
  "brand:skechers india": [
@@ -1357,6 +1396,12 @@
  "brand:tcs bancs": [
   "1y"
  ],
+ "brand:teachmint": [
+  "1y"
+ ],
+ "brand:testbook": [
+  "1y"
+ ],
  "brand:the derma co": [
   "1y"
  ],
@@ -1393,7 +1438,13 @@
  "brand:udaan": [
   "1y"
  ],
+ "brand:udemy india": [
+  "1y"
+ ],
  "brand:ujjivan small finance bank": [
+  "1y"
+ ],
+ "brand:unacademy": [
   "1y"
  ],
  "brand:union bank of india": [
@@ -1408,6 +1459,9 @@
  "brand:united spirits (diageo)": [
   "1y"
  ],
+ "brand:upgrad": [
+  "1y"
+ ],
  "brand:upstox": [
   "1y"
  ],
@@ -1418,6 +1472,9 @@
   "1y"
  ],
  "brand:van heusen": [
+  "1y"
+ ],
+ "brand:vedantu": [
   "1y"
  ],
  "brand:vetic": [
@@ -1505,6 +1562,9 @@
   "1y"
  ],
  "brand:zeta": [
+  "1y"
+ ],
+ "brand:zostel": [
   "1y"
  ],
  "brand:zudio": [
@@ -3055,124 +3115,164 @@
   "biz:2026-06"
  ],
  "soups": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "speakers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "specialty_coffee": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "spectacles": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "spices": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sports_equipment": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sports_shoes": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "spreads": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "staples": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "stationery": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "stock_broking": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "study_abroad": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sugar_free": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sunglasses": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sunscreen": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "superfoods": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "supplements": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "surface_cleaners": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sustainable_fashion": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "sweeteners": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "tablets": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "talc": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "tampons": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "tea": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "teeth_whitening": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "telemedicine": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "televisions": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "test_prep": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "tiffin_services": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "tissue_paper": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "tofu": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "toilet_cleaner": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "toner": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "toothbrush": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "toothpaste": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "toys": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "travel": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "travel_insurance": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "trimmers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "two_wheelers": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06"
  ],
  "upi": [
   "biz:2026-09"
