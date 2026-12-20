@@ -298,6 +298,9 @@
  "brand:amazon pay": [
   "1y"
  ],
+ "brand:amazon prime video": [
+  "1y"
+ ],
  "brand:amazon solimo / presto!": [
   "1y"
  ],
@@ -571,6 +574,9 @@
  "brand:dove": [
   "1y"
  ],
+ "brand:dr lal pathlabs": [
+  "1y"
+ ],
  "brand:drools pet food": [
   "1y"
  ],
@@ -745,6 +751,9 @@
  "brand:heads up for tails (huft)": [
   "1y"
  ],
+ "brand:healthians": [
+  "1y"
+ ],
  "brand:herbalife nutrition": [
   "1y"
  ],
@@ -845,6 +854,9 @@
   "1y"
  ],
  "brand:jiopay": [
+  "1y"
+ ],
+ "brand:jiostar": [
   "1y"
  ],
  "brand:jockey india": [
@@ -1021,6 +1033,9 @@
  "brand:metro brands": [
   "1y"
  ],
+ "brand:metropolis healthcare": [
+  "1y"
+ ],
  "brand:milton": [
   "1y"
  ],
@@ -1088,6 +1103,12 @@
   "1y"
  ],
  "brand:nestlé india": [
+  "1y"
+ ],
+ "brand:netflix india": [
+  "1y"
+ ],
+ "brand:netmeds": [
   "1y"
  ],
  "brand:neutrogena": [
@@ -1204,6 +1225,9 @@
  "brand:peter england": [
   "1y"
  ],
+ "brand:pharmeasy": [
+  "1y"
+ ],
  "brand:phonepe": [
   "1y"
  ],
@@ -1243,6 +1267,12 @@
  "brand:portronics": [
   "1y"
  ],
+ "brand:practo": [
+  "1y"
+ ],
+ "brand:pristyn care": [
+  "1y"
+ ],
  "brand:puma india": [
   "1y"
  ],
@@ -1259,6 +1289,9 @@
   "1y"
  ],
  "brand:radico khaitan": [
+  "1y"
+ ],
+ "brand:rainbow children's": [
   "1y"
  ],
  "brand:rare rabbit": [
@@ -1283,6 +1316,9 @@
   "1y"
  ],
  "brand:redbus": [
+  "1y"
+ ],
+ "brand:redcliffe labs": [
   "1y"
  ],
  "brand:relaxo footwears": [
@@ -1372,7 +1408,13 @@
  "brand:sony india": [
   "1y"
  ],
+ "brand:sonyliv": [
+  "1y"
+ ],
  "brand:spicejet": [
+  "1y"
+ ],
+ "brand:spotify india": [
   "1y"
  ],
  "brand:star health insurance": [
@@ -1388,6 +1430,9 @@
   "1y"
  ],
  "brand:sula vineyards": [
+  "1y"
+ ],
+ "brand:sun nxt / sun tv": [
   "1y"
  ],
  "brand:sun pharma (revital h)": [
@@ -1415,6 +1460,9 @@
   "1y"
  ],
  "brand:tanishq": [
+  "1y"
+ ],
+ "brand:tata 1mg": [
   "1y"
  ],
  "brand:tata aia life": [
@@ -1460,6 +1508,9 @@
   "1y"
  ],
  "brand:third wave coffee": [
+  "1y"
+ ],
+ "brand:thyrocare": [
   "1y"
  ],
  "brand:titan eye+": [
@@ -1517,6 +1568,9 @@
   "1y"
  ],
  "brand:vetic": [
+  "1y"
+ ],
+ "brand:vijaya diagnostic centre": [
   "1y"
  ],
  "brand:vincent chase": [
@@ -1585,6 +1639,9 @@
  "brand:yogabar": [
   "1y"
  ],
+ "brand:youtube india": [
+  "1y"
+ ],
  "brand:yubi (credavenue)": [
   "1y"
  ],
@@ -1592,6 +1649,9 @@
   "1y"
  ],
  "brand:zara": [
+  "1y"
+ ],
+ "brand:zee5": [
   "1y"
  ],
  "brand:zepto": [
@@ -3314,37 +3374,77 @@
   "biz:2026-06"
  ],
  "upi": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12",
+  "brands:1y"
  ],
  "upi_credit": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12",
+  "brands:1y"
  ],
  "upskilling": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12",
+  "brands:1y"
  ],
  "used_cars": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12",
+  "brands:1y"
  ],
  "vacuum_cleaners": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12",
+  "brands:1y"
  ],
  "vegan_beauty": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12",
+  "brands:1y"
  ],
  "vehicle_loans": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12",
+  "brands:1y"
  ],
  "vehicle_rental": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "vermicelli": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "visa_services": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "vodka_gin": [
-  "biz:2026-09"
+  "biz:2026-09",
+  "biz:2026-06",
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "wallets_belts": [
   "biz:2026-09",
