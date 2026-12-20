@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T23:45:38+00:00",
+ "at": "2026-12-20T12:10:52+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,12 +18,17 @@
    "text": "Factors research findings name most often as drivers of buying: health and safety (9 papers); income, age and demographics (9 papers); sustainability and ethics (6 papers); family, friends and social influence (5 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "#players",
    "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: HLL (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Menstrual cups, tampons and period underwear."
   }
  ],
- "facts_hash": "a5972fe2480a",
+ "facts_hash": "c5ceb9311b5b",
  "id": "menstrual_cups",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,7 +46,7 @@
   },
   {
    "facts": [
-    4
+    5
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Menstrual cups, tampons and period underwear."
   },
@@ -49,7 +54,7 @@
    "facts": [
     1
    ],
-   "text": "Readers of the English Wikipedia article 'Menstrual cup' were 57,203 in the last 12 months, -52% vs the 12 months before; the median product changed -27%, so Menstrual cups, tampons and period underwear did 25 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Menstrual cup' were 57,203 in the last 12 months, -52% vs the 12 months before."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:15:20+00:00",
+ "at": "2026-12-20T11:46:03+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,92 +10,105 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Chips and extruded snacks are in the database; 0 were published since 2024."
+   "text": "9 research papers on Indian consumers of Chips and extruded snacks are in the database; 1 were published since 2024. Research output on the topic changed +18% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (4 papers); packaging and labelling (3 papers); brand image, trust and loyalty (2 papers); sustainability and ethics (2 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Dell (2), AMD (2), Acer (1), Googlebook (1), Ixana (1), Google (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: General Atlantic (3), AMD (2), Asus (2), CUMI (1), Infineon (1), iQOO (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Zenbook 14 (Nov 2026), GIGABYTE GAMING A16 (Jul 2026), Vivobook 15 (Jul 2026), ASUS Vivobook 14 (Jul 2026), Terafab (Mar 2026), MacBook Pro (2026) (Mar 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd2FIR0o5NGFLUDZRZUV3MTNRbnh2TjZrYUM5REdRZ2NNSEN6dDVXd1BZT2JWMFpBR3NITFlxLWotREZhNUx0ZE94b1NLMmtWM0tXd0R1MTczT0pVRlhiU2s2aFNyU3phNE5NZG96QkdfbHUyUEN3ZDh0RFAxeVBRR1lR?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "Funding headline, Dec 2026: \"Ixana Raises $19M as Wi-R Chips Enter Mass Production for AI Wearables\" (Indianweb2.com)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV0pfbzR2WjNxU0RrV2twZXVqSVlicF9EVVA1TVdlN0JycmdwVEJYTzJuQmx6Z3ZuSzBBMmRVSWRxNjNqcDU5TEJoZ3J0UUVJUVVvU3V6cnBXNTdBOHdob0JPbFZMSVMyb2lkSVFaUDVvU1FubWgwREU5QmpFU3dwWXNrRks4Q0ZFN1p6S20yUjFTZl9sSUU4akJ0LU5HeS1sa1BtaE1HWHJOdFR3dmx4NkpibHVPdDBiWjBaLUlSekx0cEh4MUN0ZDNURHM2NG84WmRFbS1DMXZqdnVVTzJZY1Bsd1ZSOEc2REHSAe8BQVVfeXFMTXdGWWItYlg3S1htdHRVLXBydzJjUkhuT25zeUQzOE9KcW41U1YwcWZSckJwT0sxWUJ3eTFNUG9DMXU0QlZTaVhMYUU0akt1WGh5NlZ0VzR3LTFreGxhakVRamNMY1pST3pWWnBnTEg0NHhmQ2p6WS02eUNldlA2V1VGRkZWeGJOdlhtNXcxVi1ZSmlBMU1WUEgwVU0ybWl5ZllJVHVfand6cnpXam1XcFB2S2hwLXhmMFdxY2xfY2xZZzZMRnFUVUJ5cDhrMDVya0J6emMzcFJMVkxPN3JHX3JzaG5nR2E5V1RGMEMwTDA?oc=5",
+   "n": 7,
+   "text": "Funding headline, Oct 2026: \"AI cloud unicorn Neysa eyes 2027-end IPO, plans new Nvidia, AMD chips and own data centres\" (The Economic Times)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMTl2VzBTSG9LdUZ6Y0ZsX3dKSWJaRnZ0a3dOTk9QQVVibE9HM2VtWk9oRVVQYm1qRXhneVppQmgzVDBZamx2MG11eU50LVBSVjJZWmZ0b1Yyb2RlSXU1YXJZWDVHblRNREFyc1Nvd3ppM1BmbXB2WkVSWHdSZEF0eEpBalE1SmxuTTZVRURjNUJRV3FlUjBWQ1RJb2pUalZueDFUbkJoOEVpOEVTZ1pVYlJkQmxVd25LY0lmVzFiZ1JGdw?oc=5",
-   "n": 6,
+   "n": 8,
    "text": "Funding headline, Apr 2026: \"Big Bet on Chips: India Semiconductor Mission 2.0 Gets Green Light for Mega Funding Boost\" (NiftyTrader)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdGhBQU5QdVZNdjZUZ3dVODdSUXhzbkpfWjFBa1RYekJFak9ScElDajh0MXM2amlVRUVZUG1Pb29pRVNzWjN4RlNrS3RBN0hRZ19CdWNXeWk4OTZ1RzlkdExTRzJmbF82OTJjRU0zRm1hR18xb1pMZWN3aTJBM3V0NGRXZXAtV3YyNWtzRDgtSnh1Um9uVHA5TGxfbkFhSWxyNmRfazBPS2tSSnZNMlJpVGFsMlNqY3QyN2YxT1pHSVduR3lJYXRWRHg3enRUVHZjeTJPR1J6UXVkZ0NFNmNj0gHkAUFVX3lxTE5odlBSeXh5VXVfNWl0c0VRempPOFNwZUtVSWZqX1RoMUM3YldDMUFXejdhOVVtVlAxVFRKTjNZSlF2VzNCU3FNSGVnRVllckZObmdibU1BY1lwM2VZQ0FHdFVKYWJtOE1BNkV6d3JyQ0JmcHIzbDdiekhqX0F2NGc1eDZkV0xzVGloVmg2MlVrY2ktbU1GU182cGZONGthTFROTlZmUDFvVVhtNnJJZV9jbXRIaVhvUHhLaUR0UDloUDBsalJ0UjB3MVRfRmlpRG1HYlE0TWhXNHZDbkVSaldsaFVPXw?oc=5",
-   "n": 7,
-   "text": "M&A headline, Jan 2026: \"General Atlantic bets on Balaji Wafers, to buy minority stake\" (The Times of India)."
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWks0aUtYa0xNRUdBUjhFTTY3RjBGVkRqaV80RG5ta3BHaDkzM05rdExpeGhNT2dWRHRXWFdWbEtyNHJad2pvUHJQc0FKaHpCMlg5azJwdUljeEluRTNCVW9HNWwwc0ozbENaYmFYTl9vUEc1VEpPb2RvMjl0dzRMOU12X3ZTTS1RdEVsOWRhMDlnUnNIZWhPaXNSMmZGUXFodzRYdkJWdHVnNWZqc1J6TDBKelR2eWlxNXfSAb8BQVVfeXFMTUpzSXNkajFNZ3ZwTTB3Z21vVTdISlBUQzJWM1JvQXpHa0pJUDdsdUlYc281ZHNULXBTa3VocUt5MWxSeC1ubE92bGFsNjRRTnRLT1lhanI4N3gxVjVEemo2YTMzb3pSa3hReHd4ZGsyVGMtT2ZMTTRUUnRzUWZSUnZhV0t6eGFBUnRJQXJIQ0JtUWxkTWdtN2REYmxsNGJ4dTRHd21rR3BuUURvZDNLbzNYZWFDWEFkbG9BTVMyY0E?oc=5",
+   "n": 9,
+   "text": "M&A headline, Mar 2026: \"CCI clears General Atlantic’s stake acquisition in Balaji Wafers\" (Storyboard18)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUG4zWXdnbm1jeHBtY0xNclQzUmdPZUF5SjNSdGMzZjI1a1pFZDVhQktQM3E2bHRRTWFhNlNUMDVObFR2bUEzbnFmTGp3alcxOWt3bzNlREZTNWt3UTJoeHlCNFMxSUQyR3U2V0VaaVpWdUJFQzZmV05JVEJBMHhDaEljLV83anlZbkptY0YwczNqUmxrS1pOZnBidm82b2VLZkxWM0JnRkFJWW43b0NYcUtYcmpqV2JjdkpMWG1QQ29sTU5pRHMyZzhzdWJ0cm5fQVVQY9IB2gFBVV95cUxQaXpIdEdWcFJnQ2RpYUxWamxrRUNKRWtDdF9lOEFGaUotX0JTRWg0Y1BqdVoyZ2VocHdiekRtc1JpelF4Vng1ZlFteGdoeDdzcUhxREo3cGZidTJpaGwzQjVWbGNybVNQLUdJc1JqWUxxX3A0ZlZ2S1VxSWl1dTBveHVvbW1UVzQ5dzlDc09uelE2U1FUQkc3eFByRlFjV1F4alNGdnJaeUMxemRTMFpUWWV3alhJWUl5bG1KOGYxajdDWUx1cElJYjF3a2ctdzVKX3NzSnloQlYwdw?oc=5",
-   "n": 8,
-   "text": "M&A headline, Dec 2025: \"Chips-maker Balaji valued at Rs 35k crore, US fund to buy 7%\" (The Times of India)."
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOenJyVkxwVmQ0bFlvNmZqZ2MxajBGcmFFWURqZ3B5MFh0MmxBMmhHdWJocjNMREpnQzVkNkhLZDJWYXhMUGFoaW9BQ1A3RXotYUluWG9sZERyemFTM2sxS04wVXZTZFR2ZzhpT3hIY1Y4d25Mb0w1SjF5MFdweVZlYUJadTlLWGVmUHZnNTZkNTNQaXZxb1lhWDgzV085NUJFTnFDUFlqMVF1RDk0QTZ5WUY0VTBWckJhV3hWN0pPUmJRMVNS0gHKAUFVX3lxTE01cUYwWUdIeW9WRUgwbWJyTU8wUDFEc2xHR1lqdWx4U0VSRFNaMnFUaFpVVE5DSjBZbnpMV1REWDhDeTZOb1ZFR0JYTmJCY2JoM250SWhjZUQ5bHAxOHRPdXhfcTdVYjg0d3FqcjRnT1R3bVdVYTZtZzhRd05lM1htVEtCR0dZR2hWU0lKQWMxSWJMTWtoLUNjclNwT0dDVUVDSE9Ea0x3VVZaa0xKQkx6NjNsb0U4QTg1bW1rako0RTk0aG9JSEtEZGc?oc=5",
+   "n": 10,
+   "text": "Funding headline, Jan 2026: \"Balaji Wafers sells 7% stake to General Atlantic at ₹35,000 cr valuation\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVjFxd0F6RGJYeElOZndUZHBBSUlkVkM0SXJTZ3R6N3ZwT2ZtUjFmbm5iWFR5bEVFalNmU2h5NE9jSE9qUU1pcTUyNWtGX2kyTXNjMF9zanZwWmZFUWFzOU1PU3lfcGZheUVlZGk4ZzZVbVQxNzFqQ08zdFhEVHpfRFFQTndOR1g1cmRqS2NvOHBIakJWTXpGQnhLN01vNjJuZEd0WkNwNVROWndJT1lXdnBxUlBFMTBxVWQzVk05b0E3Vm9HZ0RHSnZMejUwNmpjQXRLTjNOdzdqRUl2cTZ2NUNqUDBJdVNhWmwxR283aVN6OHQ5YmdoaHM0ODVsUm8?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"iQOO 16 and iQOO 16s Launched in Malaysia With Snapdragon Chips, Massive Batteries and Up to 165Hz AMOLED Displays; India Launch on January 7\" (My Mobile India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWEtRN2lQLTB6cldZeWVrRUh6WUpDZmVRZ2xYVUI2b0NNZzJsZ01CZVp1d3FTdHNQVEI2dHNQZnQxQWpHQnBpQUNHanZJWGYxTk05QXo3Z1JXNFdySXUyMFFMZndCVlRPVnNIbE9YeXVNZzUxVFM1T09rVXR2SDVWMTlza0NJblpPaE5DMEVJNkJwbUJYZm1YQmJTY0VHNEdYcTAwd0J5V1hkd2RDampiX1M1QnB3ZjJfT0lxS1pMTTBsZEs5X2ZsX1I5dkZsbWJzV3Y4V0hsZklWeGJrY1l5V1luVTlnSE8xRE5ubzFqNNIB9AFBVV95cUxQUnBOYnZNandXcWI2MklxUXZGNkliaEE3YlJCamlIUnh0NzcxaG5pd05QX1VyMDNneExPQ2tRZ3c0TWxhLWpqRzdCNk9TS2dMeENGbHczUDJxemhwbnh2ZnpSZTdiczNTaWNWR19ncVpTcXJLS25zRndub0FuMEZLZE9nR0JhNUs4NF9XaTBHZTYzM2FobmpoZUx4cU1taUFLTWRPQkpXVjhIQjI3WVVXZkVWX0EwV3dLVklnZDNUNnk1aVJPSlYzNXZxRTFsQmNCT0UwQ3pOLXB6aUJKTGRkRm9YREhETVB1bU9NN0hXTm0wRU9y?oc=5",
-   "n": 9,
+   "n": 12,
    "text": "Launch headline, Dec 2026: \"Acer Launches Googlebook 14 Convertible Laptop in India Featuring 3K 120Hz OLED Display, Googlebook OS, and Intel Core Ultra Chips\" (Gadget Bridge)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzRmSXJOenZQTUFLSnh4TFE3R0RWVl9pWjRCVEJOS0YyV3NOWVVqUHNnR0hSZXdVY3hGRkFvWjlPUmpVbDNnNHpscTIwZk94NXpfQ3I2djJTcThnR3dpQlpWc25lQ1pSOGpvaEFEbzd0RXgxME5ROGJSVV9aRGNYSU5aQ0lPa0dMZ0RpNDZRS3BIRzU5QzJ3b1JQeVpfU0pMU2p0WDhWSDVOcW9kT1l6RU15Yl9WQ2JoWXAxelVtY29pM3JJNGVsUXhVbkFVUm44WWc?oc=5",
-   "n": 10,
+   "n": 13,
    "text": "Launch headline, Dec 2026: \"Dell launches PowerEdge R9825 and R9815 servers in India with AMD's 6th Generation EPYC chips\" (t2ONLINE)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFVxQ05nSjVRN2tXWVlsLUtETkVtVS1tX2QwX1VNSGhkOGlFSEhQT3E4OFRmUHZ5VkN1ZElVYnRxZWtKT2padWxTUE1iMDNreE1hTVR4WldrNjR5UjJ6QklRVVVZNGJiN2VCaVEzcFZLLWFnc1psajhrV2F3YVJ2enluTXRzUlBPazlSVXlVN2duRVBmQXhITHVaNmNfam0wV1NiZm11NE9jQ3hXc202dFNWSEFfa09TWFQzRnZDcW1fYjBrN29NV25XWm9pRDFtTkJjRkdVN2k5REXSAeABQVVfeXFMTk1sYWtPVTJuTE92RGw5bFkxWmc2NWY5bXhOYTcwblVielltQzJGZ2cyZTJnbTI1WmplRkdJdDd4WGNoZ2sxci1hd2F1b05HOHFzOG94NU9NUjB6ckowcTQ4YnBQbEtMaWdobDhQa3U4NDNad2QzMENXT2Q0S1d4NWxQNFN2czRjSG5aT0NLTGR2RzhPVlFCWHlDeGszTDZEaWxSU2tmRW54YWY5N0E5M280TnY0b0E5cmFhdlY5WG9OOEpXTUVOU2ZZa2xkMm9mTU1uYWFYc0phb3dvNElLQk8?oc=5",
-   "n": 11,
+   "n": 14,
    "text": "Launch headline, Nov 2026: \"Google launches specialised AI chips with AMD to challenge Nvidia in AI race\" (India Today)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObFd0Z3JNU3RudXJGT0VNS0hjYlQ1RU1vUFdYbmFqZUpUMUFFVzR0RHM1emRLRkNqUENsSzk5aDROcGg2a0pNbWVpOWVhZnFFSlZVTFo4NmplWE1UcUlNNWZFQkRhZFh1ajdvSXVNUGQwTWFoeWxTOEhnZzY0YUtCTUcwaUN2MGNhTngyYUNoMGtkOF9VMXlJZm5lc1pNS19INDhhaDdqdWxMalBFRnZOLXBGNS1YSmdjMU9BdjFma01sRHkwdWFfWkxOS1FKU3QyQ3FvUGVtallOeXBGdHF2c3huTV9sVzJVWlRNbHV3?oc=5",
-   "n": 12,
-   "text": "Launch headline, Nov 2026: \"Vivo X500 Series and Watch GT 2 Teased for India Launch: Features ZEISS Optics, Dimensity 9600 Chips, and up to 8,000mAh Battery | Automotive and Technology - News and Reviews\" (iamabiker.com)."
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGpiNUZEQjBSY1M0NnBaWno0eVdTRE9PeU9ya0xzYlJEeGhaWENoVnBXTEVPV05DckM1a3pPZlRtWUkwTnJWYjZEWVUwejdqRHlGeHpVeUxNaUV0RjVBdGhNeGdqQ1FIT0FfTmxfRVd4Q29PTGVYWWgtQnhXVms1SDBpSUVrZldsS3Axb2w4UmpBOTJWTEl6bmlzbmk0SmJ1TmhjRVRiUDZJVUZuai1V?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Nvidia halts China shipments of several AI chips despite meeting US export rules\" (varindia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQODdmeUd0U09lSldKa0ZJWGdBZkZaaXFlRm5vaGFvY3YtUmVab3BrQTRiU1daQUJMdWJ1S2NDRzJLT0R0MlBOeW13QnJxSkN3enhLVXpGRElsUWFwUGpTYmdBcUthVC0wS0NOekNBT0IyWmNQUGpQdTJxRC05WDFZU0FELTdncWJackNKbnJkZjc1WlFEVDJQVmFXTzM1Zy05dTRyWFdvSlhGWXd4R0xaN1dLTkpwR1pmcWo2U19jNXFxeF95YzVrSmJvcVYwTHgyVzAxRU9aa0owSHBYU1F1MmhMUlNHMUR6VWhja0ozaVByTFFiVkHSAfsBQVVfeXFMTmtqS2o5S211ZHFaNUFCWEV4WGhjQUFQeTUzak9EZ1ZvUkVZTFJlQUJVUGloNmpqMjFoOFlaSFhiWDdMMnI1dGFURDlwR0dFQjhoOEdyTzJYTEpwQVB2Um8tZFlIa2Zac2lzOHl0ZWl0aWFNTWYzeTh1WkV2dVNYOGdyVUpwYTlENF9LNXlXVWRYZVNkT2dzc3ZCVndIc3c3X25DNTJoN3RXMHBzcFhQeE5nOXNYMUd2SzVObXo3WU1VSnJ4bjczLVVTcDFNdnFGa1NiT3Vqcjc5RU4zZnBlWGVkczh2WHRkUVNOcmdXaHgxNXVOZmhVOHJfZms?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Nov 2025: \"China bans foreign AI chips as Jensen Huang pivots strategy; Nvidia joins India tech alliance\" (Livemint)."
   },
   {
    "link": "#entrants",
-   "n": 13,
-   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 0 new brands named for Chips and extruded snacks."
+   "n": 17,
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 7 new brands named for Chips and extruded snacks."
   }
  ],
- "facts_hash": "4892d50fc8d1",
+ "facts_hash": "1bd57838bd24",
  "id": "chips",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    13
+    2
    ],
-   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 0 new brands named for Chips and extruded snacks."
-  },
-  {
-   "facts": [
-    7,
-    8
-   ],
-   "text": "General Atlantic bets on Balaji Wafers, to buy minority stake in Jan 2026, while Chips-maker Balaji was valued at Rs 35k crore with a US fund buying 7% in Dec 2025."
+   "text": "Research output on Chips and extruded snacks changed +18% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability and quality and performance from 1 papers each."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (4 papers); packaging and labelling (3 papers); brand image, trust and loyalty (2 papers); sustainability and ethics (2 papers)."
   },
   {
    "facts": [
-    1
+    17
    ],
-   "text": "Readers of the English Wikipedia article 'Potato chips' reached 198,576 in the last 12 months, showing Chips and extruded snacks did 64 points better than a typical product."
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 7 new brands named for Chips and extruded snacks."
   }
  ]
 }

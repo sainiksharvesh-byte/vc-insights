@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:39:15+00:00",
+ "at": "2026-12-20T12:20:53+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,92 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Sanitary pads and period care are in the database; 1 were published since 2024."
+   "text": "44 research papers on Indian consumers of Sanitary pads and period care are in the database; 27 were published since 2024. Research output on the topic changed +121% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (2 papers); social media and influencers (1 papers); family, friends and social influence (1 papers); sustainability and ethics (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (18 papers); income, age and demographics (15 papers); sustainability and ethics (9 papers); price and affordability (6 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Fabpad (2), Abhaya (1), Shiprocket (1), Cresa (1), HLL (1), Stayfree (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sanitary pads and period care."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Fabpad (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSDZ4d2VqSDlkS21QRkh5anZBRTBGS0t3SjdIM3JFeDdvb3Y4Z19odC1KVksxbDBVMTYzUHFhZnAzbWdwLUF3dlJuODdudTJQa3pfdzF0cW1iS1RvMjFkbWtHdGluRnlKWGdkVGRxVVZkS2NpV3hVcFVHY045Vm8zbXVqZ0Q0SDVLSkc4dDZVQ1p0NnpkU3V1SUtkX3ZfVnVULXc?oc=5",
+   "n": 6,
+   "text": "IPO headline, Aug 2026: \"Shiprocket’s Rs 1,618-Cr public issue; Cresa’s creative fix for sanitary pad disposal\" (YourStory.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVl93UXJmaVZtbjJFR1lkZURLaGxrcERQZ2VTUmVyZVFrZVVRSEFsQWNvdUZhTXN1bUh4SE01MGxPNHh2TlJQWEpqQXc4bjRROHhLVnBkTHhIUWI3VWlsV3RQMkdVb19XeElRVmlwdE5YT1l5UTV3MTI5SXpaM0MxS2daWEZGTGgtbmNfekhrZWEyUFpXaVdmc1dubjlBdGprcXRnSE15bkcyalNiZjdsMVVZTGpnUmhEZElxU0taXzhXc1FlNEZiQkp6RlI5MVJJaS03UVZMLUdLSDUyYUHSAd4BQVVfeXFMTlZfd1FyZmlWbW4yRUdZZGVES2hsa3BEUGdlU1JlcmVRa2VVUUhBbEFjb3VGYU1zdW1IeEhNNTBsTzR4dk5SUFhKakF3OG40UTh4S1ZwZEx4SFFiN1VpbFd0UDJHVW9fV3hJUVZpcHROWE9ZeVE1dzEyOUl6WjNDMUtnWlhGRkxoLW5jX3pIa2VhMlBaV2lXZnNXbm45QXRqa3F0Z0hNeW5HMmpTYmY3bDFVWUxqZ1JoRGRJcVNLWl84V3NRZTRGYkJKekZSOTFSSWktN1FWTC1HS0g1MmFB?oc=5",
+   "n": 7,
+   "text": "Funding headline, May 2026: \"Shark Tank India-featured menstrual hygiene brand HealthFab raises Rs 20 crore from Atomic Capital\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uV1d3MTVkTFJmMlNwT2pjVDRMUFIyaERVLUpEdjN1aVB4RDdVelIxakprSHh0Q3BDckt2V283aW9RV3BHTnFMLXAzdGRTZXJBb1EybWF5SzV5VVJ20gFcQVVfeXFMT25XV3cxNWRMUmYyU3BPamNUNExQUjJoRFUtSkR2M3VpUHhEN1V6UjFqSmtIeHRDcENyS3ZXbzdpb1FXcEdOcUwtcDN0ZFNlckFvUTJtYXlLNXlVUnY?oc=5",
+   "n": 8,
+   "text": "Funding headline, Jan 2026: \"Fabpad Raises Seed Funding Led by Inflection Point Ventures to Expand Menstrual Hygiene Access in India\" (Local Samosa)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNzllTnZJYUt1Qi1QclVraGZ6cHB2NVZBakFoYlh3T19PWjlOVzJRMUUxQzd0T0J2ZU94VGFqZkdQQ25iUUV4X044TGdFMDVIM0lGdzRlTzlDODRILU9aaXBIQmt0Y25IdkJHQ2xBdDZwXzNSWHpDVldPZ0s5VnVfcUREYzZyMXZybXFhN3pNUi02UVA4alpCZGdoT3BpUWFnaEliZG1NLXF2N0JNYWtHbzJmSHdUZUZ1bHNaS3FnYXhkVXlsaXJlR3U1UnBmU1NoQ1VtSDVtUThLUdIB2gFBVV95cUxNNzllTnZJYUt1Qi1QclVraGZ6cHB2NVZBakFoYlh3T19PWjlOVzJRMUUxQzd0T0J2ZU94VGFqZkdQQ25iUUV4X044TGdFMDVIM0lGdzRlTzlDODRILU9aaXBIQmt0Y25IdkJHQ2xBdDZwXzNSWHpDVldPZ0s5VnVfcUREYzZyMXZybXFhN3pNUi02UVA4alpCZGdoT3BpUWFnaEliZG1NLXF2N0JNYWtHbzJmSHdUZUZ1bHNaS3FnYXhkVXlsaXJlR3U1UnBmU1NoQ1VtSDVtUThLUQ?oc=5",
+   "n": 9,
+   "text": "Funding headline, Jan 2026: \"Indian menstrual hygiene brand Fabpad raises funding to expand distribution and market presence\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2pfcVJEcndqOVRwMFZtRjc1Qkt6bEozS2l6N21BaXR0eDVtTkNiQ0FhMXlzME5nUnRjYzI5S2xmamVJSk90bm56R3l5R0FKMWRUTkt3YXdTeXZEdTJHWlQxMWV2NDFkSGVKMWxPQ0lhOGpnd2l4QVE3LUxsVVFDZGdoVXZVc3E5cDdJZFgwX0YzX2VWZFhxZVo5REdUd3pLLXFoaWVhQkJpNGprRkNuWU5DUG8zX2dUdHlUN285NE9FMThIM2fSAcsBQVVfeXFMTmozSUpJNTh4WXFnM0k3S2xDU01iamNIYy1vR2Q0aDRBYnpxVGp6ZTYxY01aQ1p0b3FUVXlKNzdTSHBxb1BZZnhGZzRuNUNiNWJqRi0xbnZwM3NxWF81Ty1SanNqeXJKQjhEeXJld0NNTnNxdDFRenRPWGs3VGd4UWtYRHBrbVZfZzduQ0k1WDk2SDZRbXVwWWEtRkprcXpfSHZkRVo3TlcxRk1ZN3BldklYZVpNTjJGRDlQRFZWdFVpSHRvYkEtZTFVRGs?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Jharsuguda launches ‘Abhaya’ for menstrual hygiene\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWm4xbzhfcGt5dG1DcnBsdzhZZDlGV0o0ai1JNF82UXIyZ1p6eFRfVDhGSmRqa080X0M3bGJLa2x0ckhjazNvZHFaWXRtdjl0M3NIQ3VBX3dQV3RRaFN1OTFpUE1GaWRyRGJ4eGIybFpFOVdXUEQ2QW9UMmRsMDk4VDR6ZlRNay0xTFFpUkRuU1RMcGVKQm1Mdmt6eTZfOHBmR0VrMTIyRi03ZGhUNGJOSEpuVUx6ZzdkdHJiREpR0gHEAUFVX3lxTFA5aDJIcWRjdVdJbjllWUszZ1JpX1Z4YllWOUdua3M0N3VQZnREbUl6UG1XcnpvMkVNVXNDSy1ucDNXdWVUak42Qk5zVng2dzEzQ2U1dFBXM0duMlBPRkF2VnhVVDlfNHNMNGJEam1YZ1ZSWmdRS0taVzVGYmt3ZlhDNGR4TEhlUEM2Z2QwdF9wTUZCUkNFdXY3MHdQY1hBaHdMeTJmb3FYM2g5V2NNQXhiT3BlUEJGVVV1RW9TQmxrN0xFTzg?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"Internet access, SIR, menstrual hygiene: 5 landmark Supreme Court judgments of 2026\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd2pGTGxJaHRnS1YzN2hoVEZlQklyc1NsTy12TGtxeGVIc2ZwNzQwbUNtdUFDOHZOVkJHQ1hhNXFwMVhkT0VxdXQ3WEFLMEZFNmxUdk1TQ3AwZF95X3gtY1p5ajd1M3F4Nko5ZUp5OUM3TkZVcU5fUDV0S3lrWWRBNDRWa05lWTduODN2VEhMSzNpYTN5alRCRXNlU1J6NXJXd2xCakVhd25fcFZkY3hfOHcyZDlmSkJlT1BDZnp6N0Jaa282ZmJkYmI0dmlMMF9FM1JXZlNsV05kRXhjaFBkaENDU181c3d2T2RBU2VkQjdORkVpUkdtZ0lqdWJRNXZMVU9B0gGIAkFVX3lxTE1obTdjODktQWFnOW1XV0tkM3dWMUZGQjd3Ty1LRW1LZWRCd3lzVlVBOWVrYzdkZk84bnN2bExqd0tLd0JtSWNQenhMQlVYX2FkSVZfRGdSSVhPejNibExPNmlOZGFKeDl6LTZndmFYTlM5bHN4dzJHQWZKQmlnWEVSczdkaE9ldkpnQWlHUkhWN3VBTjZDWUNCdW1Ga0hmYl9BekZmTnJPaHhmRlJjWGc5M3JYUk5uZXZocWN1Y19XNGFFYnBLYUYtWk9BNWhnWVhWQkZaaDdzSklkcTgxU3RKVXdSank4Vk8xUEU5OEtSbUU2RjFRM1ViNmZneUxaeWg5VmtBSWdkSw?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Dec 2026: \"Maharashtra makes menstrual hygiene facilities mandatory in all schools, warns of action for violations | Mumbai news\" (Hindustan Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 1 new brands named for Sanitary pads and period care."
   }
  ],
- "facts_hash": "3e5dd3a4ea0b",
+ "facts_hash": "210984eae41b",
  "id": "sanitary_pads",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Menstrual pad' was 54,173 in the last 12 months, which is -24% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Sanitary pads and period care did 3 points better than a typical product."
+   "text": "Research output on Indian consumers of Sanitary pads and period care changed +121% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Menstrual pad' was 54,173 in the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are health and safety (2 papers), social media and influencers (1 papers), family, friends and social influence (1 papers), and sustainability and ethics (1 papers)."
+   "text": "According to research findings, factors named most often as drivers of buying are health and safety (18 papers), income, age and demographics (15 papers), sustainability and ethics (9 papers), and price and affordability (6 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sanitary pads and period care."
+   "text": "Companies named most often in business headlines in the last 12 months include Fabpad (2), Abhaya (1), Shiprocket (1), Cresa (1), HLL (1), and Stayfree (1)."
+  },
+  {
+   "facts": [
+    13
+   ],
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 1 new brands named for Sanitary pads and period care."
   }
  ]
 }

@@ -1,24 +1,89 @@
 {
- "at": "2026-12-05T04:29:34+00:00",
+ "at": "2026-12-20T12:14:59+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Online travel booking are in the database; 3 were published since 2024."
+   "text": "67 research papers on Indian consumers of Online travel booking are in the database; 27 were published since 2024. Research output on the topic changed +68% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (6 papers); brand image, trust and loyalty (3 papers); convenience and availability (3 papers); usefulness and ease (technology) (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (18 papers); brand image, trust and loyalty (16 papers); convenience and availability (12 papers); price and affordability (11 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: RedBus (6), Meta (4), ixigo (4), Quick Ride (3), Nasdaq (3), Zomato (2)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online travel booking."
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Muse AI (Dec 2026), Meta (Dec 2026), Spotify (Aug 2026), Creator Circle (Jun 2026), Atlys (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHotSlVUZTJDVGdIUXVhcWg3WkFNWUQtekZCSnVZallBS3dBcmRPZVRCcU1EN25sY3diZUFPOUlnM0Mtdnp4MkxFR2MzVmZiZHBCRmp1bVN0b28tb2lJR0JOcTl4cGYydWJ1elBMQjI0TkV0MktobzFLTHhIUzRWRXE4Z2RweUhKWW54cGxBOUFwTHVwQ3JmNXZxTDFfSFNScTJHVlBIZ3ItdTkxcTM3SVNDc0FUMnloQ0RjbHlpeDc3RTdBaUROTUxtbGZvUW05Vmx6aXVR?oc=5",
+   "n": 5,
+   "text": "M&A headline, Dec 2026: \"ixigo’s ₹1,408 Crore Acquisition of Yatra Signals a Strategic Shift in India’s Online Travel Industry.\" (CXO Digitalpulse)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uQU0yUzg0aHlwVDdPSmNtSmFrRTFYY2xrbzdTRVVNaE9NUmlIZWVpdmVkRFUxRjhCbzdiUTJmV1hTNWhRaDFGZFVsbFBLM25ySEQzRm1qSjY5RmhOMXVnejdLM1FyU0JTbmhrU2FtN0NKMlU?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"MakeMyTrip Enters Shared Mobility Market with Majority Stake in Quick Ride\" (https://safariindia.com/)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2ttY0V4T2h5VEVOQUE5SDRMS01aMzdPemxOWHlpc2doTGhPOUgyUnhBeHRIR1Fhd3FjX2JfWjRvancwd0c3M2t1d2I3NGlOelNMTEZOZE1aTF9SZXByMHI0LUpTNWpISkh6eEI4UEpleDFjWDN1WEx4anhWeTZRNExCenFjOUtsdEU3Z2FUU1FGd2ViQ0dBOGpYLTAtM21wLV9ia0dad04?oc=5",
+   "n": 7,
+   "text": "IPO headline, Nov 2026: \"MakeMyTrip gets SEBI nod for $1 billion-plus India IPO as profits return\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYU0JST0s0ZzJhSE5lOXl2NXItMlUyQXFGbi04RUtvYXJ0NE16b18yWUdWckpsTk9QZllRZG1MYTZNMGlMTlNDbXpHX2lxbS1UUGpTOTkwOVdqRWJwYVMtdV9YdDE5TThncm8zclI1eWRKdks0Y0ZsVA?oc=5",
+   "n": 8,
+   "text": "IPO headline, Nov 2026: \"ShareChat’s FY26 Snapshot, MakeMyTrip’s IPO & More\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGhLa2xXTFJvS3RGNTFtV2VHRlRlVjluaUtrZmFmMU0zMmVyeFdRZ0ZjU2pVRC10bi14YmFjb1VodzNBcmlvY2dLLU5JRlVvVFd2QkY1SGxnNmR2R193eWEtbHdoRVJOeU8tUGxyMkNZZ3QzRWp0eXVReVpZZjA3YXpoZDNkSE9UZ0tnMXdVcksxdVp2TEVvVnRrZXJ3UTctT21DeUZlVGhzRHZMYjUzdmdmYWt6UkRUZEtj?oc=5",
+   "n": 9,
+   "text": "M&A headline, Nov 2026: \"MakeMyTrip Acquires Majority Stake in Ride Pooling Firm Quick Ride\" (Entrepreneur India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTV5MzlLY2dwS05jaUlhZFRxVUh3R19OUjNaZlNlX1JtcHRsZktUR0lFTldpM0NhdDI3VzIzaTdpSVEtM3ZfblJHS0l0SV8xSFNuT3ZGYUdrUXdlVVZFeVp0VDhHSUhhRHlnS3I1OEtNVTZ2ejN3cUdmVmZ6R2JnMGItTlY0NHdDQWhPSEl3OFhwc2RkS0gyd2g4dGkwWmhwVGJOeHlNc0hDbzlUSjVtQTFXZmZOU2_SAcQBQVVfeXFMTWZNaTI5VGRmOVdSVGFQUHZodmE3ZWU2SGEzdnJvVzZGeFgyUDdFRW5kNkhoMlhiQ1hGeUZvRE1MR3JLNlQxemNrNWh6TzZZNWlQLXlTYnhvWDA1aGc1YWYydU1MdXZoaDFoQVkwVVZpV1JQRUh5VmdjaDZXZGZVUUZ1elowbDZHNXNNMDdmZGRJSlM5U1R2cnQ5TlV1eVBJZnVfcXh3cUdrcGVSTmplcDRQNzJpSThEeFJBZy1wVThLOExmMw?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"MakeMyTrip launches Split Payment feature for group hotel bookings\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUI4ZTFMaUFXZVNZM0NLNUFjakd1UVhhYnVnQTJacGZQemZXWk9rMXZ6aWlKeENvTGJJWE95T2NOcmgwbHBrRWI0T1c3dVM3NUMyZEhlTEt0Mll5M0pXY1BibFJIaXE5ckdwU1ZsbVFFbFJpbVluX1dYOXBvTURDOWlzdmI4eUI1alRZY285WjA5RHhBZzNWSEpZc3ppS2txQVVwV3dkUHpZNTg?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"MakeMyTrip launches Split Payment so groups can share the cost of a stay at booking\" (MediaBrief)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbExOQ2RiaEl1YjgzNE04ODVFSEM0V0VqVWM3Y21WWXRsZGphYm5HMnFIYnBKVFE1ZUJGQVAtVTFILWluWWRKdm9GOU9pTWpZQ25QU2F3dGtfRmZXOW90UEFPUGpvaDFPLWJlWnNZM3FyOEJJQ09JeVFvYXZqNVdpOFhRUmpEMmtPNmpCLWFYU3RrOW1CVnpEdl9OcnJLMkp0ZVFoWmNaYXFqb2RxVG5HQjRIcDJtYmpOWTdz0gHAAUFVX3lxTE4wMXNZRzR6VlA4Z25NZFRzdU0ycTNKNWRaWm54THp3cTE1X1JmRGxCM1BSbC1aQ3p5aHUxclFjRE55Y3FHeGJnVWpkTGQ0S281cGNFMTNfUjE1QUVQR3lYd1lzVi1MdlV6V1JiY05ub3hCQnlGY01mNER0V19iQy13SFN1bUpBX2REMWNSaC1HbDdJRzlMM2Q5cUowM2poTlR6T3BpMUZQcl9ocHhfLXVya2FUcmN3RjVMNExqeDEwZA?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Meta Muse AI Agent Launched in India With Zomato, BookMyShow, MakeMyTrip Integrations\" (Gadgets 360)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemNQbGoydUVnU0hyTEtqTWtFXzVnVThuNllfb3dQSGdyR1JrbHZsaUdDQ1p0N0t4UGdsYVR1ZFVNLTVvRUZZUkZSVERoV3lyRHNEc2E2eXlkeFVNYVYtbC1xV0V4NllYTEtKN2lHUUt3QTgtbVJZdWVWQ1g5UXlDVzgxTDgwbDg5dzM2VUFoMkZkeXZ1Wjc0SURIcTljeVRydXpGdmJFMDV4Y21nZ3MtRFliTEhnb280c2t1OWt6NTFWUzBiSjhXSVRlQ3JXYXVZR0xxd3laLWN1cE3SAeABQVVfeXFMUFVXUFZpVXMtdlNic2Q3cVlTYVM2RFdsYUZLelFkWUJYeVZhOS11NnZLYXFaWjZ6M1diZlo1QXdaU1RZV2FyakJ3WnpnaWhzT3N1SlVsaGxkVktpRXhxeVFpbW1vN3lEUXRtNHZmeHdTaUcyZGoxQS1TS0RKWFZGWC1wNUl3RXU4aXNiS3lJS2pod0lQYjQyam80ZUFvOVVzby1UbU1wdllodzB0QmRTa29SelhIeFltTGtLckRNbzZEQWhINzRSWkRXRTd6XzdkRF95QlZ3eF9RMWlVNlNYOW4?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"MakeMyTrip launches initiative to put 50 unexplored villages on India's travel map\" (The Week)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXNYUGtuckRwb1dra19TZ1VKSE0wNVo2Y1NNLXY1M0p1ejhDTkRXejg5ZUY5X2lKUkJsWkpZRkhGVWJmV05UTGJFeDFYVi1iTlJ2NU0tMDg2bTJwUjVmOEV5aGoxaVZTc1hOQTZ1OWNkektyY2VRTkpBd2trWi1fNEtpR2ZFMnR4R3N3b0JlMy1yMXVUOUs5blhmZ3ZTWWRIc1cwM0hKb1hoZnBUV1ZHa2ctdk1fcWwzZ20wTmtVakvSAcYBQVVfeXFMT0tRaFdGd1d0cDhrbXdkTkNlcmNsbFNjQ3NvNjJhbmdWOHBQeFppX3puTEp4ZjBIdTdqeU02M3J2TUNJak15MDVCRmxWcDhTdlNxRWhvOTBDaFZRcVF4bjhOS3FlbndFT211RGUzaW5ReTZkdEZIUHVoMENSNklkRTMxbko3WHFqa2IxcWVkNTFic3REWGxONXpwZHNnQTFuazZqQXdzOVJWLUdIaFFzV0x1SFQ5WE1mVVhMNTZPRjhGZU1KWThR?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Nov 2026: \"Sembcorp Green Infra, Razorpay, MakeMyTrip get SEBI nod for IPOs\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY0VwMC1BNFd6Z2lYREJVX3NCSzc1YW1zbnIzVDB6Vm9PX21Bdzg5YnU1NEVMTzJYbE9IcXNwQXJpOGJhOHFISXotbG93aGlsZUVHMEZrY3FrQXJQOVprdWJfVk1XWDExcjVkQ25CNUhkcVJKVy1LN2lyNHNXZG8zNjNieTBxTmxWTWpkN2dtU0dHbERWSU9yTUNZUjB4S1ltb2dBRjVETXhFU2lVejVUUkN6Ujczei1KRDQ0eGlMZ0l2dzhPR3ZlNnpaQUZXbGo3VlNzaXBmQUw?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Nov 2026: \"Sebi Clears Razorpay, MMT, Sembcorp IPOs Mumbai: Razorpay Software, MakeMyTrip India and\" (TradingView)."
+  },
+  {
+   "link": "#entrants",
+   "n": 16,
+   "text": "In the last 12 months the database holds 41 funding, M&A or IPO headlines and 5 new brands named for Online travel booking."
   }
  ],
- "facts_hash": "72034eb83f86",
+ "facts_hash": "dbc03fc5235f",
  "id": "online_travel",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +91,25 @@
    "facts": [
     1
    ],
-   "text": "Research on Indian consumers of Online travel booking includes 15 papers in the database, with 3 published since 2024."
+   "text": "Research output on Indian consumers of Online travel booking changed +68% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     2
    ],
-   "text": "The most frequent drivers of buying identified by research are quality and performance (6 papers), brand image, trust and loyalty (3 papers), convenience and availability (3 papers), and usefulness and ease (technology) (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (18 papers), brand image, trust and loyalty (16 papers), convenience and availability (12 papers), and price and affordability (11 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online travel booking."
+   "text": "Companies named most often in business headlines in the last 12 months include RedBus (6), Meta (4), ixigo (4), Quick Ride (3), Nasdaq (3), and Zomato (2)."
+  },
+  {
+   "facts": [
+    16
+   ],
+   "text": "In the last 12 months the database holds 41 funding, M&A or IPO headlines and 5 new brands named for Online travel booking."
   }
  ]
 }

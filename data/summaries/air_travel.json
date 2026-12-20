@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T20:54:53+00:00",
+ "at": "2026-12-20T11:39:37+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,112 +10,113 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "56 research papers on Indian consumers of Airlines and air travel are in the database; 18 were published since 2024."
+   "text": "134 research papers on Indian consumers of Airlines and air travel are in the database; 33 were published since 2024. Research output on the topic changed +1% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (24 papers); brand image, trust and loyalty (9 papers); price and affordability (6 papers); sustainability and ethics (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (40 papers); price and affordability (22 papers); brand image, trust and loyalty (19 papers); convenience and availability (9 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Air India (17), Tata Sons (3), flydubai (2), SpiceJet (2), STARLUX (2), Adani (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Air India (23), Tata Sons (3), flydubai (2), SpiceJet (2), STARLUX (2), IndiGo (2)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbWcxVmhCRG9nR0lhZTFVcTdQOFp2RHY2a0kwcDBydFgwdnFIaDhYSlZBaXpWUFM5bllMVU9GelpMVThQUkdLNk9GN0NzMTFkcXFuUldCUkRkQm9aSl9pN1NwdXRURzBhRER0dHlkWHJpX1VoZVJHQ0ZQVFhqakhlc0gwQ1NkWnNjaG1oSmZJd1g0OHBEcEk5ZGFlS2pxdndTckhqT29nRS1Ha3psUmVKM3R3WmpCMVF4QTQyNUNLQlFGN3dnRmd0MmFKQUJoQnRzRDFrOXExUlhnN0E5MThnWDZNYWVpcDd6Wm96T0h3OWQ0Q3RKVU8yOFkxcEFGQQ?oc=5",
+   "n": 5,
+   "text": "Funding headline, Dec 2026: \"WORLD IN BRIEF: Egypt secures $2.3bn IMF funding, Canada and India seal tariff deal, Somali Airlines resumes flights and other stories\" (Business News Nigeria)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRjU0WGs5UzdvMWFlS05GemRtVERyZTRCUUJKV2VaNmR2dmNDQkJaaHpjTF84M2stV2l1eHcwS1NkSDNtUGJObkNxRnl2MjRWdFRFVkZqUHNHUTROQTBlLVNkeEFQd1lVaHI1OVFFczZJVmd0anp0U2lOSlctRnV0ZUxkVEdRWG1QNXZIUEdRMWZPN291YWljY0tzQTc5Y2Zvdzg4NFFkR2pPdGdDZ0xfNnhyeThjemladms1R0NtX25OUjNRbXJWODJjUy1uNm1CMnV5aUpFUWp3NkxMTWUwVlBFdw?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"Singapore Airlines: Further Air India Funding Approved; Limited Valuation Impact\" (Morningstar)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckhRVENlR3hldTFoR2RlbGZCRGdJYWhhTy1RWi1GX2xLN1RzRUNWLTNUX3locnhvZ0Jla0dWWmFNaUg5RXhkbkVYVzZHOGEwd3dNQXBwWEsyd3MtRUJjdzEyak5SaHJkMDh4MXZ3Y3RXN21WV1JFTXdBTXNoZXJIbUxraFV4T1pTalZ3Zk5ZVmNmVDNzZHYyekt2OEdabkhlanNWajJnUks2MDZVMnhPdHRoREgzRjJEUUxOUGRR0gHEAUFVX3lxTE1PbEtvU1FMWFhvRmItWlNubWh6OFJ5eTZDRDR3M2xfQVcySDlQVWpMV0ItenlZeXZXUDFobWJ1Z1pKVk1wZVdRTXgtb2pWTmpuVGtVVTBWQlMtaEF0NGdsZE9mUGNqWEJESzlqcDVSS0M1UDBIS0xJODdtbFk3SDlyX2Q5MGRSWDJiSDVPUlhlV2ZKQ0UtVHNub2xpMi16b09qdk8ySHFlMUpubmtYVE5FWkwya2NyRU5zNGU0SktsaTk1ZVE?oc=5",
-   "n": 5,
+   "n": 7,
    "text": "Funding headline, Dec 2026: \"Singapore Airlines commits ₹8,700 crore to Air India funding\" (The Hindu)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT09GeXhXWjc1U20zQ0ljd21jTlBnSUU3V2hjT0xUUDkwaWNBNE45OTBkczl2Y3VnbGV5OW93Tll0MEwxM3Yta2RlR3RQdUFDMktLejFjQXEtank0WE5qUVNYZjRFeUdSM1lIVnFZdE5Zdk1uRXByQ0N0VlgyYjNRREZUeU85MGJrdm0tZFZRR0Q4VldKOEc0NU54ZGU2OElXVnl4dTZYVGJycWVwOHhJSmNQSms?oc=5",
+   "n": 8,
+   "text": "Funding headline, Dec 2026: \"Singapore Airlines Provides S$1.21 Billion Funding to Air India\" (Bloomberg.com)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTTVuTFUwS2JFX3djeXUwdU11RkJTRlBrT3hsWlFUYjY1M0NKT3QxOVV4b0o4ZFowUUVBbjFwR1NEVG9oYnQ2NVU4eUV2V2xGbFhMcFZvUVpMZ0lXNHBRMlVDdVYyd1BDNEl5NkxPSXB1NC1aVkgxa0VTRHEweDIwUUVHWXdBU1J6QVRGbHN2NE9yemZKMWRsX1UtMkJzeExBU0JsZEdBeUdVWU5kV21KYmk5RWhkYVpVRVoxNUwwQlZzWVZ5UzE3MmlUWGVnUVloTnViUV9LbVlUejhweWNzRHJWX1RsTUtRekV3M1lR0gHzAUFVX3lxTE9taGJIYk5QVEJHTUZtQ19DTUNBQlN5aE5oU1lWMkJGdTR1UGtiOXJmLTZITGlhcEtXTnlQUE1UZ1UyLUZOc3cyd19pbjhhbmFtSWozaXJmeTAxODlaU3hkZWJhRzNDSEgxeng2SXVjdkl0ay1yZFpCdkJtMUJYejAwQXFJaXNDdElKLV9ZWUNVTHJURGJtVDE4TjlKbG9keEo3YlJnNnBHUlZoeGsyVjJ0X2huZEJCa1VhaDVlTkQtSEdZYjBRY1QxZVVueVdNM1Nndm1XaEJSaEFGUm9laVVBZ3llaWRyS1NBS25PcGhTS01aSQ?oc=5",
-   "n": 6,
+   "n": 9,
    "text": "M&A headline, Nov 2026: \"Adani may take stake in existing airline or back startup, says group CFO\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVg4b0ZWYW0xcnJ0SHR2b3luSlhIaEZVWmZPTTFMUWg0RlVSMUs2c1hpUk53MWFtbFEyYjUyalRJQVJYV1QwakFxbzhKQUpZSEpqLTBkWl81cFJHSnlVVzlkZEZ1ZkFCcmt4V2hjT3h5QkZVSTBYdVRIdUxSRkU2bVlpLVJ2VjU4Ujc1UUh3QVNUb25NUmpHb3FPeDNtRDA2aGxIcmlFWU8?oc=5",
-   "n": 7,
-   "text": "M&A headline, Nov 2026: \"India plans to buy over 2,000 aircraft amid rising air travel demand\" (OnlineKhabar English News)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVJWQ0RJRFZ5OXVBbENIRERaZ2xySHc0U0pld1AxV3hOWnEyYVVwTVo2Tzg2SE9FZWxZMUpCeHpiMWFaa19OMGNQc19nZ0tCeEh5SU0zZ0ZZeVVCcWNZb3ZPLVpUY194Q1lKZVdfWG1RQ0ZWNmFJaTNzbkVJVXhhV0JKWjJWZzYyNTdTLVYxM1BGYTB0UjNMa3B5Nk10WDFpYTZGWi04SV9JRDNwYy1PdVEzaTA3MDdvWkRIRll0QTRvQ3h1RkJSS1R30gHaAUFVX3lxTE5mZ19OQ0ltQ0pfRW0xeW1RaGR0VW9NZ3ZjVkdTOEctYkVIRWo4MGI1MkI2aldnend5RDIwMGNLR2E0ZW9BQl9ZYUVVWDBmQ1NCYzBybEM0T0VGMllReFd2UWtac2ExLTBkMDhmWUZhTkNyd0Z0Z1Etem5qSFVZNThKdHlpR0lkYW1jZzRnZGd1ZGR3SW8yN2k2UVNqc1REZndaeDdkRDJuaTEyeFlNWGxPTUZBNmo1ay1tMmR6c1JobXhWSTNVY21LOS1NT3BhYUlsSEd5c3NybUpn?oc=5",
-   "n": 8,
-   "text": "Funding headline, Oct 2026: \"India's First Cooperative Airline Co-Kerala Receives Government Nod With Rs 400 Crore Funding Model\" (Swarajya)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZTctWE5oZjlZMy00c0UyeFk1Skxfd1VlOUxoRUtYZjVjZkNxRUxZeVZqd1NqaFU4R3NTV25GMlJHcm1EVXlUUUhDZ1dydlRxdlB5b3UtbDVxQ3RSUWNmRHgtbjJ6NGY3WW1JQWQ1TEM3UzNCY0dGclhvUFZYYUczcG5fWHpXdHNyRU9SazBxcExJVTFubHVpbEdMM2ZCSHEtMmthQ0dIUXloaU1lSzljcVJyVURpSzc3LWpJcG9paEFFSm5ZR1FicHpRWmVWM2hBeXVEVGF4Wi1vX0ljY3Z0U1VHekUwSldfclE?oc=5",
-   "n": 9,
-   "text": "Funding headline, Sep 2026: \"Singapore Airlines to seek tougher terms for any fresh Air India funding, sources say\" (TradingView)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hS194d2xaU3E2WWlpeDVBZkI2TXdmNWxnSG5odllaZ042N1hFR2FZaEQ1TWlseHRGTjZsOWVYTnA0WkdYZVRJOG54TGhFdUhwMlhNWlc5dWQzYTBvRW5XRjYxZWwzNWZjakx4NXoxWlllRC13?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1bW1ZZmYzcG1ZTGNHeVZGaU0tQ1FDLVl3OG55TWxJeVgwZzhhM1VUUlgxeHA2QTNjRWtCSkZId0JwYnlCNUd3eVFIZWpDcFE3ZGJqOGQyUHB0a3lsUkZFOENReElZSjItdnpiWHRmeUhNX2dGeC1USEhLcGJ6Zw?oc=5",
    "n": 10,
-   "text": "Launch headline, Dec 2026: \"flydubai Becomes First Airline to Launch International Flights to Pokhara\" (safariindia.com)."
+   "text": "Launch headline, Dec 2026: \"Austrian Airlines to Launch Non-Stop Flights to Australia\" (https://safariindia.com/)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VaFNvOEVYaVRPblJXYzd0U1R0bklnQUNmbzk1OXA0UGZldHgyOE55aHNuRDdNMmEtUkdoSW1uN3cyUXBNdE5oa0J0aTVNSjFTWjM1b1hxSkNqMmhHdl9RQ0tjc2h1MFR5Y3FmbURwQUs4SW5iVEktNVNXR2FUZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0RRTDhDa05NcWY1SGRDN2x6azNvWUdMb3B1TWQzTkdhTlhqcTBXdWhvLXJFMy0tZVU0QWg1ZjZVSkloUFRqMjFvTHpYdnFublNHSURHdVJSU3JwVm44THBNcUVqUVFwYWhYeWNrN0FoODRmcVNkeW1WTGl6d0daMnlPS0xuT1lsZ3hZY1ZjV1BOWFpBQU1Lb1kyRVZ5a2ZDZ09MZ092bnE4TXRscmhDUHY3VQ?oc=5",
    "n": 11,
-   "text": "Launch headline, Dec 2026: \"Vietnam Airlines to Launch Daily Da Nang–Singapore Flights\" (https://safariindia.com/)."
+   "text": "Launch headline, Dec 2026: \"Philippine Airlines Returns to Delhi and Launches First Nonstop Mumbai–Manila Service\" (https://www.safariplus.co.in/)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVLUV1bU1nbjBoSWZBSUNEV2w4QXN4NTVIY1h5cU9QY29DcF9ZN2VtX25ZMUpENklrdjhha1BYZWJtNkU2ZWpSb00zb21IZUIxdUZUVDBEelB4ZlVIN1hTUkVJYTlEWGhN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYVY5OWlwZ0RKMGR0ZUMzZEpyMFhPMEs2RlkyMGZ2VV9laVdjdHpnSHRuNk54OU1ZMkQ3dVJENjB0UWJ4a0RPcTJCeFM5aS1INDJ6NklmWnhnaGR2QmEwemE0aVRLR1Bab3F6eWVOS1EwMGRDZXc?oc=5",
    "n": 12,
-   "text": "Launch headline, Dec 2026: \"Shenzhen Airlines to Launch Sydney Flights in December\" (https://safariindia.com/)."
+   "text": "Launch headline, Dec 2026: \"Frontier Launches Eight New Airline Routes\" (https://safariindia.com/)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sWXNWWG9sbTl3aU5lclNuTEdBMWhGdHN1eUtGUWhwaHlIZjNic2FEVFd3RGlZLThOeWtFcjVQSzVhM1BEeWhLUnlhdFh5YTdKR3NubG1zdGZVWVRQcXpTSkhCWjVaekFiOWlpSTNIZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sbzFMdXJpWWFIb2x5RWFKWUdVdkNCSDdnenFiMjkwYUUzT09ZdzZwTVl4QmpNMU1LbmJDOUJjXzY1aldnN2t2Z1RXc0FKQXh4VDdPTDV0V0swQ09tdzlKZFhkOWdLaTRyN3F6NlNjbHhFaTlLT3JMTktwN2o?oc=5",
    "n": 13,
-   "text": "Launch headline, Dec 2026: \"American Airlines and STARLUX Launch Codeshare Partnership\" (https://safariindia.com/)."
+   "text": "Launch headline, Dec 2026: \"American Airlines Launches Chicago–Tokyo Nonstop Flights\" (safariindia.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUzBpSnh2TjMxQlVJY2JxeGtzZVdVemE4RUE1aXVHYVl2dm1tRzlRVlVGMDZFTTJNVHRwVDFOTWlTWmtxRWlyMVJ0d2laUGxfU3F6TE1pRjJOcU5yUnpES0tKYUl3bDJ3dGdjeTNIeTBzX3lfX1dQOW9hTFJTRGFvbmJfaml3RE5IaElfNGxQWHpsaEtfQWFZZmVxTm9BdHFXMENMTXEwOUtRRmZNNjhyTnBpT2U3d0MwV1EwTGhkaWwtTG5aNU9ndEp5Z1BGSjNOYkdCaXdRVlg5MHhwYk5KT0U3X0JZcDRmcmgzenhwQzNvb2pKUWJaUjNqMDNQNTVEWW40bNIBigJBVV95cUxPd2JHZV8zOXhLeDRzd3Rya3VtVWl1a293eDdIMFlKakh0dk5EZUFDVkJCZlpGXzVOdVl1QzlYZm9wZ3ZMZlFYT2RIamR3NUhCalJjUDFBTVh6VEctV0t3TThjQkVOemhFTlg5Vk5XbGg2VFVCc2JxY2FFOWtyVE1FTFJKall4OUlIME5UTGg4alRvdTV4Rk9sMGxTSmxnY1FmMFFLYk1adFh5eHV1Um8wSVotOXFZRlJVNnVQbEJhUnJHdVRIWktHYlhQcHJkcXBtVUlwV0F6ZWFmTkVZNHlzZW1aUzJrLVpBbloyWUlUeHVSaGhwVVFReGdTLXRoZGRISDMyV0xLYm90QQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3I3TUl4WHV3MHBhN1YyOFgwaERDNzBDbGc5T1hQaGw0UDBTUjBOY0pZeTNvOGJ3UmhlR2liSWVUY2w1blRqVzJJMnYtMWhoNW1OSHBHZmxWX05QYjBzdXk1dUVVODl6Z0ZkN0JZdkltUzdtNEw0N1poVW9JajU3ZGtMRVF3N0dQWjlvTlZqLThNRkhPNHl1aVN0OHM3N3BWU01BZHBPeWXSAa8BQVVfeXFMUFJnY0J0RGhwemZWai1zZjNmMTF0NVliOGpxbGc3SS1DLVJQQ2ZydkZCamtlaERiUmxPWE9BemZtem5FdWhiUFNvYUZjOGEwTnRrMkM5VzQwYnZJSDJtUDdPUk9GRDAtMFkxWmhUSXFyeEtjeFZBT0dGa3R5d3BYeEthcm9rVnZyQmlQbVZNR01ieGFmYS1HcHRHRE02UzNyOFN1cEpONmVSb2Fra1lwMA?oc=5",
    "n": 14,
-   "text": "Regulation headline, Oct 2026: \"IATA cites slot rules, backs airline consultation, demand-capacity review in Mumbai airport transition\" (The Times of India)."
+   "text": "Regulation headline, Dec 2026: \"SEBI probes SpiceJet as airline fights for survival\" (The Hindu)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYk1wdnlUeG8zejdVcmJfZ3pGUWlxU0U3dldfcjBVc2VHNnI2bnNDTGZnX1BGUWR5cFlLb1Flc1RrQldIWTdka0hUcHVoTkktN3VqWlVMQkw4REtCSS13VXczQzFiOUhHTlREVHF5T1NjTnBuNThRcDZDUVNpaUpaaEswNXBfbnJxUjBrQW4zRjhVTlJ0enpFYU11SGtSTFp3OUE2WnQ3amd0MEtGbUxwd2xMdDBUNWdIeG0yVEg3eFRVT2x4Ym9lLVNzSzhycWlfcUwweVRrRkVfZ05MX3EyYVZjbjBVcWRrM2lJUVRfOHFRSUdad0HSAfsBQVVfeXFMTXR4VV84YUZGT2ltN1JGbm16U2l1Z0Y3N2lBZmJ6eDZ2OVdmakliMnlYU2kzcUxNT3A1TTd3NTRQTHZ3bGYtTlhTMG1QTzRMMDNuX1lnOXo2ckNMUVFBUUdEZ2luY2ZDMzdaT0RSZVN3dVBveGswRXhoRDdXZmw1OURJRnViR1FBT2RQQWtJZlE1QTZISEpsNHNzV1JkWW9lczA3eVUzeFF6TmdxMmJYaUJ3b184NkJSLWU2bnlPU2ZfWUFlOURpNldzM2dnV0w2Wjh3T1VfaElFblhWaHRVdE5GYm9iNHBYVGgwZVo3eXgweFJRNGtNQWhWeWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSzVXMWQwR1N3RmRadXBucmhLbWlZb0k1MG5pZF92UldSaWg3bWlRSm1BSkFaQlN2VG1INkRZcGl1cHAtdjJfTjFGc3JVeTdhY0l0eUNsN2VmRnZUSlAzM1dUMzR5RlBQcGtoVWRBZldqYTRlTDJTZjFtOXlES204Nk8xVXlOZE1JSTVydmdWQ0pESDFQYmEwQy1rRUdNM0dZVm5YMWZGLW9KSW9TelBFWG0wenVsVjdQNDJULUEwNi1NS2o5T29JLUNLU0VwMG1QcGdMN2s2dE9HY0NfOHgzTzhyUGFWNVhNRVZWOHlMblRINlR0RjBEZGtZTTRrbEZYbmRBcVo5QU1zYm9wNklzZ1NBONIBmAJBVV95cUxOTjM5b1BidjM4Nm1Ic3Bya1ZaeF9xc252Nk83cFVpcnFISlRsOXVqbWhvVFRWVmhJUE5CS3A3MlRWSlR3V2EtUFAybnMtZklFZWtPVTZ2OXd0Vkt3VWd3SlVKWDVJbl9TRFVCMVcwWWpqMnlIOXRYZnBkYy1pQVpiZWNDQ3BOY3RjRnhqTFY0Q1VXMmczMlZiZGxCSUhkU3Bwb2VybVBoT0Zzbm82YlZzYXo3VEJqS3pzcmR1eXVIQ09vMEdPaWNDMWdpZEpoRUdvNWxZYzI1M201N3UwdHk4WFg1MDFYTXZqY1ZLM1NFT3hhRk5JcG5uZ3hyNnYxMVBJSk5oSEpaRmxkb2RlLWpHUk1kTTdudGdO?oc=5",
    "n": 15,
-   "text": "Regulation headline, Oct 2026: \"Airlines seek fuel, tax relief as West Asia conflict raises operating costs | India News\" (Hindustan Times)."
+   "text": "Regulation headline, Dec 2026: \"SpiceJet had no CFO for six months: Sebi probes airline over disclosure violations as troubles mount\" (The Times of India)."
   },
   {
    "link": "#entrants",
    "n": 16,
-   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 0 new brands named for Airlines and air travel."
+   "text": "In the last 12 months the database holds 16 funding, M&A or IPO headlines and 0 new brands named for Airlines and air travel."
   }
  ],
- "facts_hash": "0af795125e76",
+ "facts_hash": "c97122e857ad",
  "id": "air_travel",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    16
+    2
    ],
-   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 0 new brands named for Airlines and air travel."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months: Air India (17), Tata Sons (3), flydubai (2), SpiceJet (2), STARLUX (2), Adani (2)."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "Funding headline, Dec 2026: \"Singapore Airlines commits ₹8,700 crore to Air India funding\" (The Hindu)."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "M&A headline, Nov 2026: \"Adani may take stake in existing airline or back startup, says group CFO\" (The Times of India)."
+   "text": "Research output on Indian consumers of Airlines and air travel changed +1% in the last 3 years vs the 3 before, with 33 papers published since 2024 out of 134 total."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (24 papers); brand image, trust and loyalty (9 papers); price and affordability (6 papers); sustainability and ethics (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (40 papers), price and affordability (22 papers), brand image, trust and loyalty (19 papers), and convenience and availability (9 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Air India (23), Tata Sons (3), flydubai (2), SpiceJet (2), STARLUX (2), and IndiGo (2)."
+  },
+  {
+   "facts": [
+    7,
+    8
+   ],
+   "text": "Funding headlines from Dec 2026 mention Singapore Airlines commits ₹8,700 crore to Air India funding and that Singapore Airlines Provides S$1.21 Billion Funding to Air India."
+  },
+  {
+   "facts": [
+    16
+   ],
+   "text": "In the last 12 months the database holds 16 funding, M&A or IPO headlines and 0 new brands named for Airlines and air travel."
   }
  ]
 }

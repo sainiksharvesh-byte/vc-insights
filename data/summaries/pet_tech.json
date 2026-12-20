@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T20:09:10+00:00",
+ "at": "2026-12-20T12:16:43+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,9 +18,9 @@
    "text": "Brands the news calls new in the last 12 months: Happy Pet (Feb 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeGZZVkFPeGktS0syWUl4MVF6MjNaUU4telUwOXU0b3cwQktrZEE5azFyTldtcXpJSllrcWhva3lwQzJIUW9oN05MM1YtQUtIclNYXzhlZWhtRV8taV9VSXJYWV9EdXIyOEp4U3J4Z0gzS0d3OERXLU9KX05KdXpfSktpbzVGMDY0cmlvS2xoWWZCcGgzLXNxTEtVbE1WbUhvSy0wSklyYTFYVmVFNkxBRjVqZU55YUI2bzBNNnc5RnRxUFJET094VlBJQlc0d9IB0wFBVV95cUxOajU1MjJQUkR2U0lJTmpFNmlaZG1MVm9peUFwMy1SY3dKVndtNUVjSGRuUTZfY2p5WjBKdG1TNEY5OFBPYk1KSUpDbUhiLXpJN00yb3o1NDVLZHI0VFhudEtQZlRMTDdKaUJiWkxWWXRkMFZCOEVhajQtZkh0SENkZGMtaFRlSWtrY2R5NnM0LVkzX2szc2djYVNwOGZMeWVCN05TaWsxVWU2c1ExNDFHcWgxNHg1dXZ0eFhLdlF4LTVCZER4dV9IelZaWEtKaXoyeWc4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOX0ppRXNFczF1R1R0WldDcnlBT3A1MHpBUVA2Q1Qta1E5SzBnQUJrZ21kb3Nud1dCdmVBV1R5SE1BN29kb0VCRzU1TGl5SUhnYWw5QUh0MWNCZDVwVWMtSlRJRnM1ODJ6WE55NDZOWVdwaUp1MVZDQmVEQzhGS3VUT3pvbGFMaVZkN1lZVXZjZEVyWmhIX1BzbWJlX0ZBWUZGMzExMDhDdldrNzlHVy1NbDQ1alFtWWx0dzc4RHppNlRVQzVOX2tGMkZKUVUtbXRsaV9PN0I1OUl2OGdJRFBNSkVOTlc4eV9IUGVtWmUzam1iVHBJcFhNWWtKZ9IBgAJBVV95cUxOT1BYandXSmw5anN1cVYxbEp2dkRYUkRzWDRWZmVFZGtwRm04aE9Vb1N4c2xuVjBNbmxMXzFFaERVOWg4cXp5bGpyNEJQZDRTMDdzNUdGcFgxNXdBR0lLU1Y3ZmxqX25qb0RNS1F5X0E2aWdFVE1DY2NGRWhyOWtOQ1RUelI3SC1sXzRXWjB4bFhvSWxKXzF6NEFCbU9adVZ3Zkdnd2lwTUV3NENfZ1AwYmpoZFRDSFhSaHAza05qT3EyMGFXc0Q1TkRwNHZwdEhkZFZWSlp1TWViaXhOcnFOM3dETXlSaU5LU3JwS3RmY2l5VHliV1oxSTlzWG1abEND?oc=5",
    "n": 4,
-   "text": "Funding headline, Feb 2026: \"Happy Pet, India’s First Pet Tech Company, Secures Strategic Funding from Dr. Devi Shetty\" (ThePrint)."
+   "text": "Funding headline, Feb 2026: \"Happy Pet, India's First Pet Tech Company, Secures Strategic Funding from Dr. Devi Shetty\" (Business Standard)."
   },
   {
    "link": "#entrants",
@@ -28,7 +28,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Pet tech: trackers, smart feeders and cameras."
   }
  ],
- "facts_hash": "bef32437708c",
+ "facts_hash": "9b857d15b383",
  "id": "pet_tech",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -50,7 +50,7 @@
    "facts": [
     1
    ],
-   "text": "Wikipedia readership for GPS animal tracking fell by 28% over the last 12 months, with Pet tech: trackers, smart feeders and cameras performing 1 point worse than a typical product."
+   "text": "Interest appears to be falling as Wikipedia readership dropped 28% while Pet tech: trackers, smart feeders and cameras performed one point worse than a typical product."
   }
  ]
 }

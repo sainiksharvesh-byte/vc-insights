@@ -1,44 +1,94 @@
 {
- "at": "2026-12-05T15:31:38+00:00",
+ "at": "2026-12-20T11:59:19+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "2 research papers on Indian consumers of Geysers and water heaters are in the database; 1 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Geyser': 103,065 in the last 12 months, -14% vs the 12 months before; the median product changed -27%, so Geysers and water heaters did 13 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "8 research papers on Indian consumers of Geysers and water heaters are in the database; 2 were published since 2024. Research output on the topic changed -9% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); family, friends and social influence (1 papers); usefulness and ease (technology) (1 papers); price and affordability (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (2 papers); quality and performance (1 papers); family, friends and social influence (1 papers); usefulness and ease (technology) (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Racold (5), V-Guard (4), Crompton (3), Orient (2), Signify (2), Bajaj Electricals (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Geysers and water heaters."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: V-Guard Zio Prime (Dec 2026), Orient Electric (Dec 2026), Solarium Blaze Dark Edition (Dec 2026), Orient (Dec 2026), Pronto Dark 5L (Sep 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWdtR2szRW5VaEFFRzVPSkEtWWlYZmJabVFqZU5abDZCVnZOZV9OUjRVcG50U2RBRngta2I1SHRxakdEWXZ4QUlqTkx1LWRqMXBpM0JmVFVJV3EwZE1oaHVJc256VzhqZ19qM1B5Uk1LdktnalJ2aE1OTnY4SlVnQTh2UnNUMTRiQW9FRFNDMGlEUzJEeVd0ZlRlanVfMl9zaWdwMWhUakx0czFKa2R3dUUzSEo?oc=5",
+   "n": 6,
+   "text": "M&A headline, Sep 2026: \"Wonder Electricals NSE:WEL Geyser Plant Acquisition 2026\" (Kalkine India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsYUM4dFQyVlR1bmY3WjRnRnZqclV1VGJFenZ5TWhrUG83cUlvYUxoVFNmR0dDQ0V5VW9yU3NmdzktQ1l3SE01R0dMUVBOeTZUNDlIRzNaM2lsVVhiX1E?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"V-Guard Zio Prime 5.9L Instant Water Heater Launched in India: Price, Features and Warranty\" (TechnoSports Media Group)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObzlSdFgxNFM2QlRzUlhqanhyT3QxRWI5dVgxQ0pvak9TUkNJMWRmb1U3cUd4d0pLdmQ0ZUoxcUk5Q2VHRjNLbUxPajdnRjIxX1YwVEJZMFdVWFBFNkJIeGlQZERmeGhhYjBQTlFEZWR6TGZoRDg2WldkeWR2YTJVVDdGc0szUXN3bjFSMkJ6UnFUNi1Hc3pnNTFKTQ?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"V-Guard Launches 5.9L Instant Water Heater From ₹4,000\" (India Business Trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZjlBanU5VGlhMFVyVjNySzlwVUhEZ2hKMm9FVVlrWmZaMW1vZEk3NG15TlBURFpyMEtFUWJILXZzalBTWVh6SWJSeGxjSjZ5eGFvaEFma1EzTTF4N2p5Y3lGX1hxd0p6R2pmc2dBS2VmRjJOUE1Tc3Fkck5INWJzXy1uSUVaYkxqSWhOam4xNDBqRG43WndhNHlkMjRpOWc4WmttUkpJZmp3SDJrbTJUNVEzZG5HcGNyVVFybThnMnZuLWlhYnJMbFAzTUllWXZ5X3IxbW4tckh4bjZTUjNHQldnb0xEalBSdkpaUWx3QUlfUDFPVXJKM2QxUC1GSk5F0gGGAkFVX3lxTE9mZjdOby14M1h3em1GNnAwczFNbktCUUExUElVUkJPZHE4Y1hjODhqelJtQ1FoTTBWc29WODQzS0sxZy11OWhvTFlJTWZ0RDVBdEVGd2FQNW15MFJ1SGljZHM2Nml6WVQ2OHBYV0twcUtrVEJkT3RsWU1SMnNTUWRLc2VnUlNyYnpXM3VBcmRPU29uRGtUcXdEdjRwbTNPYVlFUm5lVWhha09iS092ZjlNcHplVWh3MDRkM09oN0tYdmFqTHdwaXB6VWhlYVNQU1dxOXFaa1JNU252MmtLOTE0a0hzYWZ5VU1hU1QtX3Z6bVNtNE5zV1VZMUtPQk5TTTQ5Y0hVaEE?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Orient Electric launches four new water heaters with faster heating technology in India\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNOXptS251V043aXZnY2NNbzBWa0kwUVlRWWNVU2o1QURJNUdTQzdqcUlyZ2U0anZJeWhQQURkXzJiYUJGSGhaSlZsWXNYMllUUU1hN2ZtZXA0WkJWbmNEM3doVHljNnhJY3ZReW5nQUxtN05VRHVPRVNYN1VyV0JmajZxclBlU0JHLUhpSXVaUE5WZUxfeXd4OG93b2FqYjZ3MjUzSnJGVmJCNUpaMm56TC1rODVoXzFSVzFwa1FjQ0dqUUJxVXdpVnpCTUpqVnlVOTkwNFh6RTlfNEZNSlpmWWEyQWtCd1FxVDBES05RMmRwQzl3eFJ2VFdLSjliSEZJNmh0cEptc3BiZTRhOVJKVEYwVGZDZ2tFQ2pHWQ?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Crompton (NSE:CROMPTON) Launches Solarium Blaze Dark Edition Water Heater\" (Kalkine India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 5 new brands named for Geysers and water heaters."
   }
  ],
- "facts_hash": "f2567e6eb33d",
+ "facts_hash": "7a1b47c225bb",
  "id": "geysers",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
+    1
    ],
-   "text": "Research indicates that quality and performance, family and social influence, usefulness of technology, and price are the primary drivers for buying geysers and water heaters in India."
+   "text": "In India, interest in geysers and water heaters is rising relative to other products, as this category outperformed the median product by 13 points over the last 12 months despite a 14% drop in Wikipedia readership."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "The most active companies named in recent headlines are Racold, V-Guard, Crompton, Orient, Signify, and Bajaj Electricals."
+  },
+  {
+   "facts": [
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "Recent launches include the V-Guard Zio Prime, Orient Electric models, Solarium Blaze Dark Edition, Pronto Dark 5L, and four new water heaters from Orient Electric featuring faster heating technology."
   },
   {
    "facts": [
     3
    ],
-   "text": "However, there have been no funding, M&A, IPO headlines, or new brands named for this product category in the last 12 months."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Only one research paper on Indian consumers of geysers and water heaters has been published since 2024."
+   "text": "Research identifies price and affordability, quality and performance, family and social influence, and usefulness of technology as the primary drivers for buyers."
   }
  ]
 }

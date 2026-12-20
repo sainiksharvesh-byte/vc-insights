@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:46:56+00:00",
+ "at": "2026-12-20T12:19:30+00:00",
  "dropped": 1,
  "facts": [
   {
@@ -10,34 +10,75 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "5 research papers on Indian consumers of Refrigerators are in the database; 2 were published since 2024."
+   "text": "31 research papers on Indian consumers of Refrigerators are in the database; 6 were published since 2024. Research output on the topic changed -3% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); price and affordability (1 papers); advertising and promotion (1 papers); quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (9 papers); income, age and demographics (8 papers); price and affordability (5 papers); brand image, trust and loyalty (5 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Haier (8), Whirlpool (7), LG (5), AKAI (3), Godrej (2), Storwel (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Refrigerators."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Whirlpool (Oct 2026), AKAI (Aug 2026), IMPRO PLUS (Apr 2026), Whirlpool Vitamagic (Apr 2026), Haier (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbFpvdDFoRFVYX055YzBVMl9zUGtUMDhBUEUtM0F3eFVnV0lsTkVhYUlpdW40QUVWQUFSNHM4M0FyRE9ZRUFNSjNqVFBYN0diUC1KNkRXdmZfdl8wUDR3UHpWRnhGZVVFOTU3RGVaWE9XbkNHcVFrZmlqUDd2cjZCeDdsOFV1eUpZbUc2aUVJelJ0Z0tiaHFxaE9ld1hyTm1YV0NZX3ZzdmVGWDRXdTVydElxSnJuaXd3VlNTQlA2SF9QYUVNNkI4eHpRMlZMZFFjRWNHMTRTVDY1WXdMeVVCWHEtbkc1N3JSNmhBdVlaZ2fSAfYBQVVfeXFMTmZzdVRSZUl4T3RhN0dHV3NxSG8xVVEzQXd2dlRzSGJ2RGxhZ1lweWRNc0xMTUk3a3JoUWwyUFkwamw3SXBBcDhIMGpwREdReExkY3FTSk5CdEdFZ3VaUTBrQ1oyZV9jQ0k2ZXBFWnBBeENlS0dicHBnZ2M3d1AxQXZlRkJIUm5KLTN2c0ZaYkZqNEdLSXlEZThsYUU1MjZWdVRtbTRsVWtFbEpGeHV0WkloTjVzS0J5VG9uSHBxWm15cGRFeTluN2s4dHYyVHo4cm5QV0JGcVptRGpLMjk0dDdEZE1sek5LX1ZGZGZSVkFoNFR4M1lR?oc=5",
+   "n": 6,
+   "text": "IPO headline, Jul 2026: \"HVAC and refrigerator components maker J Pan Tubular files IPO papers for expansion, debt reduction\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQS1fSXF5T2ZEZGt0WlJ2VUlnQmJIMEhzd28wbUJxTUo3dG9XTkNPbVY1ZlZ1M1hGY1VNeXE5Y1dGcjVlS0VKLWJLcjV5clVoWWlabUtZMmZYZDdBQlVabVV1NGEtaGFfSlFnVWh3QnhjaThidUczMEZqZXNHWmM2MU5RNDBsYVBJdVlBR2hNZUZ0UkhLVGI2LV9KWThyRjhmT3phdTZHZGVSeklRM05RVFRZcTZmaVlVTE9kQjR2MDZIeXJr?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Godrej Archives launches ‘Objects and Afterlives’, a history of the Storwel, office chair and refrigerator\" (MediaBrief)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHZiVEhpRUYtTmdhREZHSUtYcHJXU1BJV25oRkZjM0ZBUmFJRjVFNXpTTDdleklLaExwSXlpcWJseV9TZlRhNFdnaG1PZm1YSjJYbUU3ZlhBUkdLM19WdmFmTkg4dXB6azcxMk9KSjdoQXkyN2xCQVVBSzh3WS0xdzg3UngzQ0I2Q21iS2l6VkpjQmdCVjFILXYyV2g4UXhxdDU0aTVHQUczcDZS?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"Whirlpool Launches Luxuriem Refrigerators in India with AI Freshness Detection\" (PC-Tablet)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQkhaT1ItOTlSc2s3T0dkT3RKMlYxV2RWVW1wMEVfVWZ4NzB5YXZYZWZNaTk0SnRnR1kzWkFuUWVlWlBKTmxVNEd2bk9BQlJMSUU1NkN0dEtPWjJXVEhxX3dHMTZJN1dNWV9xa2lwVlF6azF5YzZqSWVPRGFFZXp2ZF92bUFmajR0TnNmZ2UtRWx0QzV2aE9BbnVZQjQwSjJoQ0ExelNHMFpKRDh4WW5Nekh5M2s4VUdkeGlnZ0gtWUdKRURSRC1TZEROVlFtUVVnZGVmM0JUbUVveTBqYlUySlc1OVRuelVUSUF1WFdidDRPekpZelpj0gH8AUFVX3lxTE4xLV9Mak5ldDNPbXFGQUJWSW5qRDNQZThvc0FtYU5IQVctUnZJNXIxczl5SWZfNjNtdjMxNF9NVjFNSFdjb1pMQU43Uzg2ZGc4R1d6QkVCZXBYVF9RZEIxRmdrZTItWFNBQUljcGVYcGZybWQ1LWtRZlVNTFg5NGJZbk8wSUxVZzgxQjBZRmJET1Q2bGJ5cmhCdFpacGdjNm5TZVJpcXY3XzBRUFNnQnpFNVpBX29OekpXM3h4UGRlNlNxbjR6RTh0Q2xnRWNQajVtVWxDUkFNalNWXzh4b0JnUWNoTG0tNnRSZnd4cmYyWGZVTWR6cnJNOGJhcg?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"Whirlpool Launches AI-Powered Refrigerator Technology to Detect Over-Ripening, Prices Start at Rs 98,000\" (MySmartPrice)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeEVna3VCclhOeDRyWjhmbVEyNFNORXl5QXJmRFQzWXRWOU5ZQ0RBV0M3UVprSGZuYUJlMFlRMHNKZUxvY0lYd3NaMlRlT3EySXhuZnQ0YWhtb09WX0F0SkxFamhQUC1iWjdvVHlwNkVESnZ5cHBQemhsci1HWmR2MHJXajF3SldGR0RLTDdkTmpYQjdjVXhuVUp3VWdFc1NOb21zR0ZxMTMteW9oZTFsNGZVQ2x2T1BfSTJoMXVzWFBJQkV2MzB3S2k2VHZmX2hjcXRnMkRKT3hlQmFBTExqSUVhRkNBdUxkNDR5NXg5WVkycURTc0JrTEJJRFhrQzh6OEQ0a0JjVjUycnE5?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"Whirlpool Launches Pathbreaking Innovation of Freshness Detection Technology in Refrigerators; India’s First, Powered by 6th Sense AI\" (Investment Guru)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 5 new brands named for Refrigerators."
   }
  ],
- "facts_hash": "1d181299a884",
+ "facts_hash": "df5d27b0fc35",
  "id": "refrigerators",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    3
+    1
    ],
-   "text": "Research findings name brand image, trust and loyalty as drivers of buying in 2 papers, while price and affordability, advertising and promotion, and quality and performance are cited in 1 paper each."
+   "text": "Refrigerator interest is rising relative to other products, as this category performed 6 points better than a typical product while readership declined by 21%."
   },
   {
    "facts": [
     4
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Refrigerators in the last 12 months."
+   "text": "Haier (8), Whirlpool (7), LG (5), AKAI (3), Godrej (2), and Storwel (1) are the companies most often named in business headlines over the last 12 months."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research identifies quality and performance (9 papers), income, age and demographics (8 papers), price and affordability (5 papers), and brand image, trust and loyalty (5 papers) as the primary drivers of buying."
   }
  ]
 }

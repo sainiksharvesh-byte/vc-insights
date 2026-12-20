@@ -1,0 +1,44 @@
+{
+ "at": "2026-12-20T12:25:33+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVVBMVjVpaE9VZC0xNDRxWEE2SHhxaVVYTFdzWi1RZVVXRFJiN1NtSWV4RGdsNGJpcUp1VTktUjcyaTJzYXd6ZWlramdpZDZYUWJRcDVEVEtySF8ycGRFNTdlQTNKd1U2YjI2OWIyb283azZJb0Y0VGo2clZLcm1TTjJDMWJaUW5zVlJzM3RZR0dDUWhXQ3R3bWtxaVJ3WUYyT2pueWJ6aHJBZ3ZXRWo5NktVOURxUWNq?oc=5",
+   "n": 1,
+   "text": "IPO headline, Oct 2026: \"Indian Toners declares ₹1.20 interim dividend; lists on NSE\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXVVWndLbF9rX2V3QjVjSENWZVdkc1R5dEE3bi1vR2h1aENUM2FqWDhLTTQ3NENuZVBTR1p4SGpWUUZGMVhsZE4wUjU1U0E2OFFfX3c3OGxMcUVKVmxhUDQwOVJwbHZPbnJib29ZN2dnMm1GN1E3QS01UmRXSmNxZTctdHhCbnpadnZ5RHZKbHh6eEJDZXgteTBMQjBaa09fTVdDTl90azZhSkx2WEQ0b284Slo?oc=5",
+   "n": 2,
+   "text": "Regulation headline, Jul 2026: \"HP fined 1.4 billion rupees for “cartelization” of ink cartridges, toner, PCs\" (Ars Technica)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Toners and mists."
+  }
+ ],
+ "facts_hash": "bf3942226c31",
+ "id": "toner",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Indian Toners declared a ₹1.20 interim dividend and listed on NSE in an IPO headline from Oct 2026."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "HP was fined 1.4 billion rupees in Jul 2026 for cartelization involving toner, PCs, and ink cartridges."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Toners and mists."
+  }
+ ]
+}

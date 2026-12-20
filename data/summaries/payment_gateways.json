@@ -1,44 +1,90 @@
 {
- "at": "2026-12-05T04:30:07+00:00",
+ "at": "2026-12-20T12:16:04+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "14 research papers on Indian consumers of Payment gateways and merchant payments are in the database; 12 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Payment gateway': 16,145 in the last 12 months, -56% vs the 12 months before; the median product changed -27%, so Payment gateways and merchant payments did 28 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "74 research papers on Indian consumers of Payment gateways and merchant payments are in the database; 43 were published since 2024. Research output on the topic changed +87% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (4 papers); convenience and availability (3 papers); income, age and demographics (3 papers); price and affordability (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (20 papers); income, age and demographics (13 papers); quality and performance (12 papers); convenience and availability (9 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: MobiKwik (3), PhonePe (2), Razorpay (1), Pine Labs (1), India Post Payments Bank (1), Paytm (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Payment gateways and merchant payments."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Pine Labs (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYW9HTUxBdFNHWHNNejllQkZLN1RUczdpUkVFVUJralRnN1hSY1JWSkVORnlZbXU1ZU5hTjY3c09MVFpfeC1mazMxbF94NGhraDJGT2kySkE5bWMxYmR3cG5sZzdHUkE5azNuNXdJa3JmOENpcXFFMHlLRXVSNkVoYWpFUmJmdjBPa25xdkRZeVdHdFRGcS0tYklqYWpjdU5VQkE0NnBTWVRHbGY0cFNCVTRZMzVhXzR4ajZrTjJSSUd1VE94a0h6QjJmSFp5dmZEWFNQc2F4WkNNZnlI0gHiAUFVX3lxTE1PeGNLZTBlYVJGN3hqcVR5NUNlRFJ4ZEpVZzFHZVhBc0s3M0RmcFdzTjA0WmdXMXBoRmFfYVdKeUhSTzM3V05mdHcwQk93SXNLVGdlTXJUNWxNV1AyekVRVGdmdUEyQzg1MlJ1aUduWmZBXzBBZkR4a2k1Y3MyYU9uRkVhbHZ3YTNsSm0xNzM1YllwWnZkTktLOFB3ZTZySzZ0ZEhUaFZjTm9SN1ZOSGlpUHYzWEtjVTNiZFRFNjJYcGhULW8wQkZrVmJ5MXZ0QXEwUGlZeWZYbE5jRnV5dEJ5Vnc?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"DRHP: Razorpay Becomes Indias First Payment Gateway to Cross USD 100 Billion in Platform TPV in Nine Years\" (TheWire.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZDljeHJJbnhiNHlKVlY5QlhMN2lKbWpEU1JWbDJ6LVJNd19OajhrV3pFSUtTR1NwS09SNmpXR3I3THNwRUZlbjNPNVFiMXl3OVFQMVR4SlhXT3FnazRfR3JtcFRJNUZrRUg4WFlUeWZUd0tnLXE2djk1RV9mS3paZ0QwUUhLT1ZZZFkzLWpR?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"Pine Labs Launches Unified Merchant Payments Platform in Singapore\" (Fintech Singapore)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGQwWDJzUHI4elM2Rlpuck9rWUJRRzlTc1AzcFktNzVJaEh0ZnRfTURvd3NEcnhjNjRHdlpQeXAxOEpja3RzVmNoVEdWMm5velpwRTI1YVVJMGhJaVJaOGpQVmI0M3BRRUFSd2twTzlhemd5MTRoOE92V1Vma2NyXzBic2ZSSXJDQUoxUEo1T0VYNGRJQVh3?oc=5",
+   "n": 8,
+   "text": "Launch headline, Sep 2026: \"UPI Introduces MDR for Large Merchant Payments\" (varindia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYTkwWXNJZFMzSDNPRDhzQnNfbFVOSmNZNDNjWlJIdDl5NTB0UHBZTW1EeWRuVC1MTHAtalN6S0RNbUlFd2ZkcU9QaFJtZC00VjctS2lhcmkzYkIxUWN2alNYRjc1c0pQeEdMUU9yN3h4XzNmTUp5R0h0ek1PTmN6SWZxU0lTVENISHVVbFZwQzhGWk9mTWR2aTVUUVNOWjdEek1rRTFTZjRJb1hDVlF4OFJpSW9TQ2pzc0F3Q1ZoOFBFcUVVVVFWYTQ1b0JRVHpWeDh3enRHOG00SUNIRkFMNW9pazBjVDlJMXM4bE9PNTNlTUtuTlZnbW81QdIBgAJBVV95cUxOZ2piOE1VRWhhSWVlNUs2QklaeURlZ0lEWGVNQWZzT0dIdmhXc1NHVGRMX3o3bG9mZmMxdXlCUkpZVDQ0QWVHb1JoRlVVQUYyMFVXVkRpVmU0NzFDWXdQcTFQNEpLb1RQaFJtRUZwMXdINXk0Z0d4NlRBNWZ3MURoUnRKUlVvWGdMSmFNc0NXb2VnbXFKVVBKZGdTR0l1bXBiWERQeDh0ZGFBbHhPdzE0b1pfdHZpLUNJWllMdmZlcjJEOHNxd084TU1VaWtLZ3JLamRmNzBTajVtVWlrcVFWT2hUbDYwemx4RnVGd2JUc19SeWdQNjJRSUN0R0ZwYTF3?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Oct 2026: \"Axis Bank's Freecharge gets in-principle RBI nod to operate as payment aggregator\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkdxdWtLMV9VWUMxaGtrSkhOZzVyeE1vbkJyTjZXcS1VRGllQ2h6NF9FY3RqZHFvMzlqQUV6QlBFdk4xLUhYdVExNFhfUVcwLXhGazdiS2lwNHp5RXZLMGwwOUhMT1NNUVlpblEtS1ZqNEZpcE16dHZTbFlxY2pqak84SDdwNHBEaGpxYm9GQV8tTUJ2ZF9oOUFwNWtIdHItMFcya0hTU3V3SzFuUWRLdDRkU1QyaFhtZHhIdlBibHFGNzFTbUgwMExHRWhsdUdjdnNBbnVUNA?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Oct 2026: \"DBS Bank India Enables Customs Duty, Central Excise, and Service Tax Payments via ICEGATE 2.0\" (Telugu Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Payment gateways and merchant payments."
   }
  ],
- "facts_hash": "3f20d115d08b",
+ "facts_hash": "584f463ad69e",
  "id": "payment_gateways",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "The database contains 14 research papers on Indian consumers of Payment gateways and merchant payments, with 12 published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Research findings name perceived risk, privacy and security as the most often cited drivers of buying, followed by convenience and availability, income, age and demographics, and price and affordability."
+   "text": "Research output on Indian consumers of Payment gateways and merchant payments changed +87% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Payment gateways and merchant payments."
+   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (20 papers), income, age and demographics (13 papers), quality and performance (12 papers), and convenience and availability (9 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include MobiKwik (3), PhonePe (2), Razorpay (1), Pine Labs (1), India Post Payments Bank (1), and Paytm (1)."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Payment gateways and merchant payments."
   }
  ]
 }

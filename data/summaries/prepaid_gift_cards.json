@@ -1,24 +1,64 @@
 {
- "at": "2026-12-05T15:45:53+00:00",
+ "at": "2026-12-20T12:18:10+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "2 research papers on Indian consumers of Prepaid and gift cards are in the database; 0 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Gift card': 67,626 in the last 12 months, -13% vs the 12 months before; the median product changed -27%, so Prepaid and gift cards did 14 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "8 research papers on Indian consumers of Prepaid and gift cards are in the database; 1 were published since 2024. Research output on the topic changed +17% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); appearance, self-image and status (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); appearance, self-image and status (1 papers); price and affordability (1 papers); convenience and availability (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Pine Labs (2), McDonald's (1), PhonePe (1), Indus Appstore (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMTNoNTJ2ZXVtRmJvX0JYcjlFWXRmUDhrWU9MdkJhQWVaOFZ1Vld4dFlXT2Y5TUZNcWl3S2wzTXVyZmw3YlpzMUxFdGt2UWw3bF9KMGtBazNOMnVNeUhERkVWZVJuT1VjRG9Jazl6SUFCWjk3VWI4M2JHUGZiZ1dTNHNqdTZQT1dYZEgzemVubzZua2E4eWxSTllkNVAzQmZCdUFRRWQ4OFpCa3F2M1pta2FUMU5IdlVEdXhxYnlidi1rbnNVOGl3REF6T1dxY3FmRWxCNnZ3cWhZUkFCdXdYbldlR1ZVbFJ3NGRZWjQ1OVlwTjlraURzM2xjVzhIbDZ3NFVrSUJZVXJ1QQ?oc=5",
+   "n": 5,
+   "text": "M&A headline, Dec 2026: \"McDonald’s is selling $2 McMuffin wrapping paper that comes with a free $10 gift card: How to buy\" (Dailyhunt)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG9uWS02SGZMRlFseVlmOGVBY0xFbC03ZXRoRDlqMmpUb0JULXluYmEyTE1JLWt4SzByZkpHeE94UjdxUGFtZi1fQmNBYXJtclU3bTFQVHFmbU12NzhjSlJJYnNWem1iVXdwUGNnckRkV0VGbzRvTXdoSHk5NXY3UHlGR3dmTHpxNGUyZVlqYmlvQ0ZzazNtY3NaWDQycC1Ma2V4enNsTjlacDhjUXc?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"PlayStation Gift Cards in India: Where to Buy and How to Redeem Them\" (IGN India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSFhUdHRFX0gzdXp5SjlGT3loM2pFSVdTRE1fLVVIcjR6aWJOcDM4Ykl2RWhNd1RkUDJoQUE1aDhrbU5hMHhOQUFzVThTVUpZM3NVZVZRTFdaUkJOQ1ZWb3VUMkduWkJ2T05PTElrUEluLVBaX2FlTEhJRTZtOVJpWU1QdnZvbjdWWTFjZTFQRkZzWXBQTlJ3anBPM2dyRVAzNDRBVGtleEgteERFMjVmbHNZVFU5Q29OT2F3dUF6bVl4Y3NyZW1yNzZKUTJHR0pGY2xtOUNBdmRlUWR2WmNHaENhZUNRRXpETUc2c1RB0gHzAUFVX3lxTE50S1ltVkttY2ZFLTRBOGNBS21oOVJ2NDIxc0dCbzZLcVBnLVdWSUlIMXlwRjNJbjNIVVVtM3RYYjQzREx4VFhPNWs2SVhMUUkzN2lLTlVrNnIwcEw3Slk3TkZZbzZVTEZsTW9LdXQ2TW1RcGV4eENmWDcwWkYtWGo2YnF0c2ZCUnRTdmRrNGIxWV9vTzlNNnBaNzFhTDVpZzlLRV9xejc2ZUoyNlhlUlpsd1Z4QWlRNl84Y0xlNFJjUHIxcG1hSjExNnZhb2FNekRZektrQ1d3RjJEeTI2cUFmTnhxZTVPbTh6czQ2bXlOXzhiMA?oc=5",
+   "n": 7,
+   "text": "M&A headline, Sep 2026: \"Indians can use crypto to buy groceries, fuel and gold through overseas gift-card platforms\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHVwem4yYUx2X3JsMVppTl9XUHctY3JVNUxfYmtiZVd2Rk1kZzQxSE0wUFNwd3htLWVIcXl3RFpPWXM4OVRHLVFWZk40Vi1yQ2lXSFByVWhoSGZaSjNGSzAyTU8wdkRmRFdpRnlmMWJwZ3hRZGc3S01hY0lnMjRFbmtla0pZSk5ScUxIbktXLXdNSG5qMmRPU0xfanFjTW5xVkpQQ3RyWFlSR2FfdnJvcW9pVzE?oc=5",
+   "n": 8,
+   "text": "Launch headline, Oct 2026: \"PhonePe Rebrands Indus Appstore as PhonePe Appstore, Expands Into Gift Cards and Digital Top-Ups\" (Elets BFSI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOW1BZS1SNmMyaE1jbGpZRzN0SmE0TUkzUnM5Y3FERjZkeXdpYXNCeVNnbWEyZld3S3hTYTN3UHh2UGstNlR3MHBxOS14cVkxT0ZlTE82MmJzZFhJT1U3SWFJY0hpVzV2OExoUkN6VGhLeVFmMUd2MVl1VnQ4TEYtZXg0d09peGpzUjZ5MkhyQ1hvVWtyNTlaNGJVTEV3b29MVW1jVWJScmdvNU1XU21vWXhWVC1UUdIBuwFBVV95cUxOWnpkLWJ0U1J3X0xERUZ6bXdndWFWS0JRREJYRFFKbDRGQnZEY1kxWjg4dlBsVTQtU3ZGV2hTcEJZcVpnUkViX0hGYy1USTVpUHUzU2YxRmdhS282ZXYwTm5yR0I3c0d1R3BwSmx3RDZUUG55M0p3RDZQMm53cjJGLXNIaUl4TTFOclgxV0NKVWFVN3F4azZnQ0dnQWh2eXYwbzJRR0dEUXRoQTlHbnYtMFV2bEdoaGNmYzlj?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Oct 2026: \"Gift cards and vouchers: How they work, usage and income tax rules\" (CNBC TV18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYk5lTnFEbHFiRVVXdThpYVB1Xzk3ZGgyQmlQMFNJQlN0QVY1bkttQUx6ckR0elBZekNJWXZwakN2N1NBSVhSbmJfa3UtdHRtTWpVemZDQ3MxR2FwQU95czVoWWdaR29ZVTFUYmJFNy0wU0RraC1HVDlhdkk3S2FSbXlxa1M1TUY5R0VZdl9HXzhaUlhSR0JjZmY4M041SFZtbmZCSDRIOG90R00?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Aug 2026: \"Sebi Proposes MF Gift Cards, PPIs With ₹50,000 Cap\" (Kotak Neo)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Prepaid and gift cards."
+   "n": 11,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 0 new brands named for Prepaid and gift cards."
   }
  ],
- "facts_hash": "b56df2fb5d3d",
+ "facts_hash": "bf9995635a3f",
  "id": "prepaid_gift_cards",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +66,35 @@
    "facts": [
     1
    ],
-   "text": "Two research papers on Indian consumers of Prepaid and gift cards are in the database; 0 were published since 2024."
+   "text": "Readership of English Wikipedia articles on gift cards fell by 13% in the last 12 months, yet Prepaid and gift cards performed 14 points better than a typical product."
   },
   {
    "facts": [
-    2
-   ],
-   "text": "Factors research findings name most often as drivers of buying are quality and performance (1 papers) and appearance, self-image and status (1 papers)."
-  },
-  {
-   "facts": [
+    2,
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Prepaid and gift cards."
+   "text": "Research output on Indian consumers changed +17% in the last 3 years vs the 3 before, with drivers including quality and performance, appearance, self-image and status, price and affordability, and convenience and availability."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines include Pine Labs (2), McDonald's (1), PhonePe (1), and Indus Appstore (1)."
+  },
+  {
+   "facts": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "text": "Recent headlines mention McDonald's selling $2 McMuffin wrapping paper with a free $10 gift card, PlayStation Gift Cards in India, Indians using crypto to buy groceries via overseas gift-card platforms, and PhonePe rebranding Indus Appstore as PhonePe Appstore while expanding into gift cards."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 0 new brands named for Prepaid and gift cards."
   }
  ]
 }

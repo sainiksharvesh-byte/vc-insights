@@ -1,44 +1,134 @@
 {
- "at": "2026-12-05T15:23:17+00:00",
+ "at": "2026-12-20T11:58:03+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "10 research papers on Indian consumers of Fraud prevention are in the database; 10 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Fraud': 163,439 in the last 12 months, -19% vs the 12 months before; the median product changed -27%, so Fraud prevention did 9 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "64 research papers on Indian consumers of Fraud prevention are in the database; 59 were published since 2024. Research output on the topic changed +710% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (10 papers); quality and performance (3 papers); brand image, trust and loyalty (3 papers); income, age and demographics (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (50 papers); quality and performance (15 papers); income, age and demographics (12 papers); brand image, trust and loyalty (10 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Consint.AI (2), AvenuesAI (1), Axis Bank (1), Meta (1), BLS International (1), Signzy (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fraud prevention."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Consint.AI (Aug 2026), NSDL (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeXc3c2lwdjdnZEo2RDRnSktFcnBxWWNjQVppSHFJLTdUZzFuRnhicVRYU0gxb3pQVHBBY3BUb0hZaXZfazJpaURoZTdHQXgwRzVKMWV6TGVHR1lpU2RDUEpBdXNWWkt2dnAwN3NSei1pZ0hodDl2dzNjODV5cXN1SERHRTBzV2lGSHY2UEtqZnJuVWVsNk1LWnhrVURVSGJWU2szMWZZOF9RZ2c?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"AvenuesAI secures ₹90 crore deal for AI fraud detection in the middle East\" (NextBigWhat)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUU5QV2JCTUNjcTdITF84T3ZSZVdfWmZ1SFpkc0xRaVN0Z3poYUZpcTJhOHdWR2lKNVAtY2kydzdXRXFMdmtBTXJIa09XUW1iNjg2aUQ1eWxLcGxTbVN1WXZWZTR0dkQzdGIzQkhUMmhRUFJiR1gzcUpHSHM4WVdwRlRpSXlZZFp2Vm1JTkowM0t0VXotVGd6Y0NTSnlCNE1GcV83b2RBZkhyVEEyX256Njl0MTR1WHgxTlRGc2lDOEh0UQ?oc=5",
+   "n": 7,
+   "text": "Funding headline, Aug 2026: \"Consint.AI Secures INR 22 Cr Series A to Scale AI-Led Healthcare Fraud Detection Worldwide\" (Digital Health News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQk9yb3BDYWRtWmhWN3dBU0FRTlI5UWtfRzF1aGRXTUgzMTdoZWhxQlRVRW5NSjRjUzhHT3A4Q0FRZUY5bnlqa1B5VkhpM1JnOFZkMFc3VTNaOHJoMVpIblRUVWQ5cENHcE1ZREdQQmhEa3JfaUtNTFR5V1kzYVZGLU5BXzJpWTVjODVwZmFDeXdMSFUycjljbEYycGhabnlmOXlhZ05XZnRtTGtuWUpwRHFyS1pxTWxI?oc=5",
+   "n": 8,
+   "text": "Funding headline, Aug 2026: \"Consint.AI Bags ₹22 Cr To Expand Globally, Build AI Model For Risk And Fraud Detection\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdDUyempPMU9pc3hvZm03X0FIU1Q0WTFZSWJTTGJFZVFtT2NVVmJGeklqbUNDSXMwWDhWS1lLTmRyTWsxamdtQUwwSXVORjBzZnMteXRPU1dlakJ2NW43UWk5MTFaWFZxSGRUM0k4Rkh0S0ViLU9IZVJreGZYeWltLWZxLWpMemlvaFlYaDFyWXA1SENidkdsTXEwZExZcGp2amJFOW5PeEVYSk1GeE9NckVQYlhkLTRpSUVSV3hoa0l5cWhmazdZR0wtUlpqU2loV0ZsUzF30gHbAUFVX3lxTFA5eTdISnlRazJuOFg4aHRkdkhPbTJFX2ROWjYtWGJKckhIU3hlLUhkSmJ0blZrS3FWVDI3OWhDRzlVdFVwZTRmLWNWNkt5cDVJd1JXaW1Uc2FIalNlYWxPcnpJbUtHTG15aGM5UlJ4WlNyazdCOXBfRGpmUU9Nd0p4aElVaEVqNDRZS0JUcG1YcVZOOEpkaGVDN245MW9udnBjV1cweXdmNWZHOG53VFFBRGVPanpQNFBJUVJYZjFvVHhKX3luWFp1WElqNkx5bk5oTnpoODkwSjFFWQ?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Axis Bank Sounds Alarm Over 8 Digital Fraud Threats, Launches Nationwide Drive To Protect Customers\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LN1pVbHF6M2NMWEhQVjJSM3NrYmFic1Zibjk0NDc3Vi1TSExyd3o4QmxsNVF3TkQ3QUJQeVAxUXNYYjZRMUFZLXBROGVHaHp4THRRVWkxa0ZDbHdhd1ZRLVVmTXdCcXNNWHVCWGl3Nkw?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Government Partners With Meta to Launch India’s First Anti-Scam Microdrama Series\" (The 420.in)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUmJqNlhOYXNfR3VvdHpYRjh4dWRURWlrc0pnckF0VUt3MjhDYU9rR3lLcTdOdlRONW96cWg4MlRQaWpfc0VWNDFLamNHdzRPSW9IZWtQWUpXX0w2QWJtcjZtanpycU5hLVlkZU5VY1JkOXNROUo2bm5NX0xiTzFTWEg0ckNsTWdhcWJZWGxxV0M2NG8?oc=5",
+   "n": 11,
+   "text": "Launch headline, Oct 2026: \"Bank of Baroda launches bob Cyber Veeru to promote digital safety\" (Express Computer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdVF3cUthUzVNYm9ud2ptd3BQV2lEXzhWMnBxRWQ5V3RKMzY2c3hwOXhoRjBRQmt2d214QWF0OURCbTdqMDAzWUpBeFNDcXVlQ2VMcEs3VldmSjVHUEdKQ3YtRHVtclZ2ZUllc2lWRDhncjl5ZU5WWXVFZUVQaW5qRzFtdEFNR01TbjdiR1pac2Jab2p2d0VmaWdHdTExUEFxbk4xVkdzWlo0dkd3XzVz0gG0AUFVX3lxTFB6OE8zcldLeW9ydFJaV2MySENtYUdrekVVVXdTRWYtTDd4X1JDN3FLMi1xZGdrWDN5cE1uWTVLZ1VpcUk0RDFCQ29XZ293RTctczJNTjBCRlVwTEg5TTVEdnV0bmZCMHJodDNRSFZxNThaeWt3b1lraFVtVXlpcUcyYmdJOURkd1JMT00xQ21qMnEzQWllekc0bzFMQlAyV1NqSUJhMVJiNWtLakFzSTZmcjh3Mg?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Dec 2026: \"Rising bills, weak incomes and digital fraud: What two RBI surveys reveal about Indian consumers\" (Mathrubhumi English)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNkxJZkY2clp0RUVqcGxrRGtBOGpZTWtyLWZ2TFBtckRhMEdpLVlBMXNtRW82eEkweGVpY21UWG9Ed0pveHhnUnRxbzV4aVE5blU1bUswLWw5bmR1c0JkOHhIZk9lOFFoRkFQYXFlMW5zLVZ4TFYyRGlwNUlPazZKbExBZlMyTkdlMkRIdjFYdjRSNzBpTVJnYnpQV0xYbVIwaFFVY0RrN1FDWU9peHpVZmV2SlZVT3hiT0pzZGFMWnphN0psZ3E3V3laQmt5VmJZeUZnY3Z5LTlUV2tXYU5QY0xiQ19QcndFT3Btd1dkVGpxSTZyNEdzb9IB_gFBVV95cUxNUFpyRlBSNDhRRVUtM0Z4M3hGcTNJOVdsWnVTaHcyOUNfZnBYOG1PaThKUS0xTHVRVkd1Q2JmbUQzQjdpUEVVWkdHUWVITkk4S1E0aEw3b3JzSWNWZkpoekhmZlJLdmpXamYyOVh5RG81S2ZhRVptTW1DSmRaYVIzcE94OERtWFg4ejdFZGhubENvVjFZTGRab1pOdkFQQkFwNHhpVXg0aWRXemJ0SGswSFVSMy1Bd21TRDFETjd1QjRCRUcyZXFCYWd4TldfS25xa1ZjMEc0YzJJZ0x0T0RUd2tKcTFOazY2cGFFbTNvQ1llRkF0THFITWhaay1Tdw?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Dec 2026: \"Odisha to roll out SEBI’s Project Jagrook for investor awareness, cyber fraud prevention\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Fraud prevention."
   }
  ],
- "facts_hash": "64d5433de8c6",
+ "facts_hash": "744c3d293878",
  "id": "fraud_prevention",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Ten research papers on Indian consumers of Fraud prevention are in the database; 10 were published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (10 papers); quality and performance (3 papers); brand image, trust and loyalty (3 papers); income, age and demographics (2 papers)."
+   "text": "Research output on Indian consumers of Fraud prevention changed +710% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fraud prevention."
+   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (50 papers), quality and performance (15 papers), income, age and demographics (12 papers), and brand image, trust and loyalty (10 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Consint.AI (2), AvenuesAI (1), Axis Bank (1), Meta (1), BLS International (1), and Signzy (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are Consint.AI (Aug 2026) and NSDL (Feb 2026)."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8
+   ],
+   "text": "Funding headlines from Dec 2026 and Aug 2026 mention AvenuesAI securing ₹90 crore deal for AI fraud detection in the middle East, Consint.AI Secures INR 22 Cr Series A to Scale AI-Led Healthcare Fraud Detection Worldwide, and Consint.AI Bags ₹22 Cr To Expand Globally, Build AI Model For Risk And Fraud Detection."
+  },
+  {
+   "facts": [
+    9,
+    10,
+    11
+   ],
+   "text": "Launch headlines from Nov 2026 and Oct 2026 cover Axis Bank Sounds Alarm Over 8 Digital Fraud Threats, Launches Nationwide Drive To Protect Customers, Government Partners With Meta to Launch India's First Anti-Scam Microdrama Series, and Bank of Baroda launches bob Cyber Veeru to promote digital safety."
+  },
+  {
+   "facts": [
+    12,
+    13
+   ],
+   "text": "Regulation headlines from Dec 2026 discuss RBI surveys revealing about Indian consumers and Odisha to roll out SEBI's Project Jagrook for investor awareness, cyber fraud prevention."
+  },
+  {
+   "facts": [
+    14
+   ],
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Fraud prevention."
   }
  ]
 }

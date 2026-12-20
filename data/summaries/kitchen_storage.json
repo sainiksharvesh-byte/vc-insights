@@ -1,44 +1,101 @@
 {
- "at": "2026-12-05T15:35:38+00:00",
+ "at": "2026-12-20T12:08:52+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Kitchen storage and bottles are in the database; 1 were published since 2024."
+   "text": "10 research papers on Indian consumers of Kitchen storage and bottles are in the database; 6 were published since 2024. Research output on the topic changed +36% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); family, friends and social influence (1 papers); sustainability and ethics (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (4 papers); health and safety (3 papers); habit and familiarity (2 papers); sustainability and ethics (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Carlsberg India (2), Silverton (1), AUM Premium (1), Thermos (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Kitchen storage and bottles."
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Carlsberg India (Dec 2026), AUM Premium (Jul 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMl9lR1NCMFppYkRlSlp5X1FORmU2ajhPQjdFUHczaXNyY0xSdFZxdmVTMmU4aTIta3RFRTBjWlBNcVhLdVY5SVF6UnBMZ0R6MEZfTkdJYTg5TWpxdE9fSnNHSTNJQzlMZEVEaC1TQXpaOVRFYW9hU2hSZEFGb3AzQ0VpclQyMUlEamE2RE42dE1XTGEwRFNTbDI0X1pnLXFhazdMNTloN2pJNnU2MFJFZ2lkT2l4NWhqdnVLaHZERdIBvwFBVV95cUxPMl9lR1NCMFppYkRlSlp5X1FORmU2ajhPQjdFUHczaXNyY0xSdFZxdmVTMmU4aTIta3RFRTBjWlBNcVhLdVY5SVF6UnBMZ0R6MEZfTkdJYTg5TWpxdE9fSnNHSTNJQzlMZEVEaC1TQXpaOVRFYW9hU2hSZEFGb3AzQ0VpclQyMUlEamE2RE42dE1XTGEwRFNTbDI0X1pnLXFhazdMNTloN2pJNnU2MFJFZ2lkT2l4NWhqdnVLaHZERQ?oc=5",
+   "n": 5,
+   "text": "IPO headline, Dec 2026: \"APPL Containers IPO gets 3.73 times subscription on Day 2\" (The Week)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRnN2MG9WbVIzOTdZT0J6b0FvaVpmRGNNTnRNb3JiVXJPQ0xhcFE3VDBtaTFKeHNtZjUwQ2JJS0xWazZXeW9Zem16LUkxOUlfRXZXckF1MFZ6d1ZOU1RfdmpDUU0tZHBoUFNvd1hJeUdNUlBtZHhEZEQ2djJrMzVhT3dsdXJDN3ZCV3JtdkN1a3pYa3VjeS1BZ2hVd2VPT21oQnF5aFlVOWFrWW9vRk9NU2p0YWUwbm5wdk5mY3REM3ZrazFsVkcxbDJScDFoc01SMVBXY1J5cjNiSkxDSzBYVGt5QWM2a3gzQkEyaE11Q0ZrTjjSAfgBQVVfeXFMUEdDRlowM2Z5VHlPMlhUOVZ5VkZOM01XWVFOdXY1eXZnRFZLMUFiOVQyQ3poeXZmNnM2Q2pHT2lQX3pTN3dhVThSdDdDTUJaSU5PQTQ1Y0laa1RpM1JRNl9rWDA5N04wanVFdUNQOFQwdjdvWGtHZjBsMnJYbmZnRVRFdXF1a0NMQlhTTjRvZldwRGxTNmZ0Q0dmM0tzTmo0R2JtRDNpMHF5N24wZWlVWFF3RlJtVGxYakpXOHlpZlJ0Wjk2emYwUGZuWTJQempmNlQzY1RhOURkc2hhWnlGZWVFNmZpOGRYVmwzYmFiaTVfWmJLTER0T04?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"APPL Containers IPO sees 3.73x subscription on Day 2, QIB portion booked 11x. Should you subscribe?\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUIxNVYzQ3RySHpra0JVM3hyaW96a0EwSXRUaWNILUJvRTEzcHRBVmw5LXpTYThvY3BmMW1Qc0Rvd3VKcndKSG9HcTVGWjVzS2hfQUtmaFFEend0NG95RnFKWEVoSDlYWnFwQXBMNkJRRnMyTUg4NmJkWW9ROWtWYQ?oc=5",
+   "n": 7,
+   "text": "IPO headline, Dec 2026: \"APPL Containers IPO Subscription Status Day 2: ₹307 Crore Offer Sees Strong Institutional Demand, Retail Bids Remain Muted\" (Kotak Neo)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVWhjWmNCNE00NjJRNG9QZFV2Z0I1dDdTUm05V1A5VDVlOFhRd3E5VU8zaXhWU3RQZndISXVTeXA3akpVM25rd253ME1lYm9MVHYtSVdLMnhwVnN2bVJaN2hYZXZEejRVcnMyYVVEbnhfN0tXMUFTZk0wMzJrMnF3NFprVmM1WUZJUXVVNEd1M0VKa3N2NGl5WHBTckVsYmExM0h2WlZoSndfc3FfSDI3VUk0WmdWa2dSVVJXNUtsd2lDTFZMZmpqRzkxeXBEMVNNcmhXU2dzWmFaQ1dia1HSAeMBQVVfeXFMTnVHUUsyaTVLUWFWdDdPZkN6U0Z2NExuSThoU3ZsbVNzWVJicGhyekJjOFYxQkE2VUV5dnB3Y3h1OUJHdm4wU2JZMzNFemR2RFpta0VpN0JRY2hEYVE5WHJncFdmZzlWLVJ3aFJGXy11NWxBQVNLbkdnNjVuY3RuSjJtMG40MmVyM25STF9yU3ZvTTlqUUczQjJoNjJ5YkRoVlhkdUdWOUlZcnhqd3lyM3ZUVmNQelRWdFRYWi1tRkJHUWE1bWl5LXFuUTVvWWg1dGhjVmt5a2x0cXloT3FyMTI2X1k?oc=5",
+   "n": 8,
+   "text": "IPO headline, Dec 2026: \"APPL Containers IPO subscribed 3.5x so far on Day 2; QIB portion booked over 10 times\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZnVYdXRzNTR0aFpyZE1JVHBsTkx5ekVoeGc5a2dwaE04c2RKTGVYbVVrR3JQRWpXdFFZVzdyR3R2ZElVSnUtNnlMY1RBZXZ3UlpoSUhiUTB4bTdVV0VIYUMzLXRXd01BdS1Id1VrSl9zbjJDOVZzODBDWVBvVk9OSWpXazZyd2pDMlpPMFJQMmsxYjhEVVBVXzgxb0ExdGNYN0E?oc=5",
+   "n": 9,
+   "text": "IPO headline, Dec 2026: \"APPL Containers, Silverton see IPO demand; Carlsberg India NII fully booked\" (FlipItMoney)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXNrVnpqOVJ5cnM3UGRWblgwVDk2TnNRem5uR1hXcHNnNjFpOVE0aHItaVdUNS1feXZxSFRWS254bWFtXzZYd2dfbWhSZlk5Vnl0elVMNWdsbkFNMEI4bC1sVGlmOTlkUTdsek1UNjl6aVQxa3pzdTRnOHhiT3hGcDNWYUdZRENCblRBMUVPeDFSQjYzaFJQYWpSb0wwbzdPUk9TQlZDSnFZek1hY3FjcWpVYnc5VjluY0VOT1M0M1BOS0RneF96VU4zMF9yaVXSAdQBQVVfeXFMUG05LThob1hDUFJvSlBLVlZHWkpsRkxNRGpxTlVhTFRtM29hZFNEOFFFT2haY2lCTmNGcjFsdEpQZUlxSlhpY0FEY2lFSmhXWnNmZ09HbVRwVUt0azl4N3B1d2NVZERUV1NGeGZsUmh0WGNHaWU4cGJQS3pjTUp3RDJ0dVpuLWxXbVdZSGZWYlBKTnZTTlBvZjlPN09PRlBfRllGdTl4MWJqbDZ5djc1MjhBVDBuMmpPbWh1MUNfandvZXdudlI4YTlGMXFVNk5hQXYwbFg?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Dec 2026: \"Maharashtra FDA bans refilling of branded water bottles, jars: What consumers should know\" (DNA India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM1Y2SS11dW5HRzZPUld0SlhDcTlOal8xYzN1dzZyM3h1d0dzWkJjajY4M0xLOVlPaG9KejZRbXJSN3dHam5WSVhXUU8xM2pUMmFzb1JMNTNCZ29mX2wzOFV4bHFmY1BjNXAwbzAydWh3d08xeGhRSFhSLTZORDFCUVk4cWkwT3dTd1VnU0p2M2psOUM4OXEyTEhjQ1lBVWswZ19CSUFYNFYxWjhhaWpISVVkVXc4ZlRhVkU5Q3NpMDJyX19nTkxUZTJFSXhSdkp0VzRwcmpXVWJuNExZMjBDUXdib2RzWm_SAewBQVVfeXFMTjlyUUoyTmFxWWlYSHRQNHpELWNFay14Xzg2Qkg5MlVtWjFpemw3d1RlZEFyNndkekl6RW9iX0lQVjFwcFlyVkZKMVNhV21hS2hpeVRsbG1JaGtTUU5wSVBDOXh3Y0JGVUJNOU5kNzBGS2RHSUU3WEJRSHhHeFFkQ2lIM1lHcGYzTVd3eDJ1VElQT3NiaWRWTUFWWHd0eTFiUndhUTE2TlFIeS1Iakgza3ZrNmtQUGxQd3lWZlNMRnoyTFoyblZiTmxMUjF2d0VaMU9KZVE1eHlWR2xsMVc3Ui1kV1ByMUJRajdPZTY?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Feb 2026: \"Integris Medtech, Anjali Labtech, APPL Containers, Alpine Texworld IPOs get approval from SEBI\" (Moneycontrol.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 16 funding, M&A or IPO headlines and 2 new brands named for Kitchen storage and bottles."
   }
  ],
- "facts_hash": "0d1f3623f46f",
+ "facts_hash": "db19481b8452",
  "id": "kitchen_storage",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1
+   ],
+   "text": "Research output on kitchen storage and bottles in India changed +36% in the last 3 years vs the 3 before, with 10 research papers in the database and 6 published since 2024."
+  },
+  {
+   "facts": [
     2
    ],
-   "text": "Research indicates that price and affordability, family and social influence, and sustainability are the primary drivers for buying kitchen storage and bottles in India."
+   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (4 papers), health and safety (3 papers), habit and familiarity (2 papers), and sustainability and ethics (2 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "However, there have been no funding deals, M&A activities, IPOs, or new brand launches recorded for this category in the last 12 months."
+   "text": "Companies named most often in business headlines in the last 12 months include Carlsberg India (2), Silverton (1), AUM Premium (1), and Thermos (1)."
   },
   {
    "facts": [
-    1
+    4
    ],
-   "text": "Only one research paper on Indian consumers of kitchen storage and bottles has been published since 2024."
+   "text": "Brands the news calls new in the last 12 months are Carlsberg India (Dec 2026) and AUM Premium (Jul 2026)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 16 funding, M&A or IPO headlines and 2 new brands named for Kitchen storage and bottles."
   }
  ]
 }

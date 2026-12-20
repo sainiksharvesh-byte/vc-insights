@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:12:44+00:00",
+ "at": "2026-12-20T11:41:04+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,48 +8,71 @@
    "text": "Readers of the English Wikipedia article 'Ayurveda': 368,711 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Ayurvedic medicines and chyawanprash did 5 points worse than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "53 research papers on Indian consumers of Ayurvedic medicines and chyawanprash are in the database; 20 were published since 2024. Research output on the topic changed +31% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (35 papers); brand image, trust and loyalty (11 papers); price and affordability (11 papers); health and safety (11 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
    "text": "Companies named most often in business headlines in the last 12 months: Newz Daddy (1), Dabur India (1), McCann India (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWi1aek1EZlA4U2Z4TGY2dGFIelhGaXU4VlEwQkR3RVBaVnd5djc0bF9wSkZrcWpHSm9FWVVOVXIySndCUlliY1NkbUYxN2xuUmJNMWx6Tk03dWFKd3hsRElJSFNKOERPWVE3Tk03TVVYLXlSa19XU3JLaUI1LWU3MHY0Mk54T043VWxFSlpJLU5jT0gtamFPdlpkTE40bEQ2TVJwM3BJcmo2enJiNy1YZFhtbzFvMEM0QWI4QmczcWQxeldiRnRDbtIBzwFBVV95cUxNVUh6SWZxS3JUZVBsRVFwWThNSFhGSjVwSVRHcGI0STZvMUJTM0s5eFdrV1c2RVZRU3dyVjFPQzV1UUZzZy1QZWRfNE1leWh2ZlRObmxBaV9CeF80X0RLdkRyU1ZsRGpEZkR5RDU5Vk9EZGZJaHU5dENIdEs2aUVwUFFJXzcydlRFWXRDeVdNS1NvbHdkZ1lXUHYtZ01CVTdxR3ZLM3VLM0RQMk13M2pDTEsyWkM4bjBNa3Nmc056MjQ2a0ZMTEM5RXE5VXVwNnc?oc=5",
-   "n": 3,
+   "n": 5,
    "text": "Regulation headline, Jun 2026: \"No raids against Patanjali Ayurvedic products till further orders: Maharashtra to Bombay High Court\" (The Indian Express)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHM0WWh4Y1JjdmEzUkFxam5vNjdCMFJ1dEdqLThrWmpwa3lTVWRQM1RVQ3QyNExkV2tNd3lDUnhzb05NNk1rYVhKb3JQZ2F3cXdDZUNUZWhhczY2Q1pKeTNkRWZqMzA0cTYtbl9EUHUxZTc0Tmt0MmpiaW9hWWx6cll2RVB1MWpGa1NBWExJZmVWWVVKRDg2OHRWdG5qWEdhNHozYUhzN2dRQUlnS0pLcUtlR2RyaVNtajRxNnNR0gHEAUFVX3lxTE9aM2lCQ1YwSjhNWC1Tb1V0bEE3ZFZNaTZMODZ4QVd4am1HZ2VSR1ZLVkRSS05TTlAzcWZ6aW82SFByNHdGYWZDLU91ak1GUy03bnY2eVhEd2RFN3lfY2l4SVE1djBPMHRhUzFBVno3bnFmNER0NWhHQUpvSDVWakhlN0pDNUJvMGhILXREWHRKcmRpaGEtajJTSjN1N3lIV1NpSUFxY05IT3hWeUt2N1hqcTd5bHNncFJlSUxpQjRDTTh3emQ?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Jan 2025: \"Dabur takes Patanjali to court over chyawanprash ad dispute\" (The Financial Express)."
+  },
+  {
    "link": "#entrants",
-   "n": 4,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic medicines and chyawanprash."
   }
  ],
- "facts_hash": "44816683575b",
+ "facts_hash": "e505b96e2450",
  "id": "ayurvedic_medicine",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4
-   ],
-   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Ayurvedic medicines and chyawanprash."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Newz Daddy (1), Dabur India (1), and McCann India (1)."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "A regulation headline from Jun 2026 states: 'No raids against Patanjali Ayurvedic products till further orders: Maharashtra to Bombay High Court' (The Indian Express)."
+   "text": "Research output on Indian consumers of Ayurvedic medicines and chyawanprash changed +31% in the last 3 years vs the 3 before, with 20 papers published since 2024 out of a total of 53 research papers."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Ayurveda' was 368,711 in the last 12 months, which is -32% vs the 12 months before."
+   "text": "Readership for the English Wikipedia article 'Ayurveda' was 368,711 in the last 12 months, representing -32% vs the 12 months before and performing 5 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Factors research findings name most often as drivers of buying include ingredients, natural and chemical-free (35 papers), brand image, trust and loyalty (11 papers), price and affordability (11 papers), and health and safety (11 papers)."
+  },
+  {
+   "facts": [
+    4,
+    7
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Newz Daddy (1), Dabur India (1), and McCann India (1), while there have been 0 funding, M&A or IPO headlines and 0 new brands named."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Recent headlines include a regulation update in Jun 2026 stating 'No raids against Patanjali Ayurvedic products till further orders: Maharashtra to Bombay High Court' and a Jan 2025 report that 'Dabur takes Patanjali to court over chyawanprash ad dispute'."
   }
  ]
 }

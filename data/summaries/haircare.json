@@ -1,122 +1,131 @@
 {
- "at": "2026-12-05T04:36:02+00:00",
- "dropped": 1,
+ "at": "2026-12-20T12:01:17+00:00",
+ "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "32 research papers on Indian consumers of Haircare are in the database; 7 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Hair care': 31,798 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Haircare did 1 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "74 research papers on Indian consumers of Haircare are in the database; 19 were published since 2024. Research output on the topic changed +127% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (9 papers); brand image, trust and loyalty (9 papers); quality and performance (5 papers); appearance, self-image and status (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (16 papers); brand image, trust and loyalty (15 papers); quality and performance (12 papers); sustainability and ethics (10 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Marico (9), Parachute Advansed (8), Moxie Beauty (3), Gisou (2), Reliance Retail (2), Anomaly (2)."
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Parachute Advansed (7), Reliance (6), Marico (6), Traya (5), Dyson (4), Godrej (4)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "Brands the news calls new in the last 12 months: New Beauty (Sep 2026), Xtovia (Jun 2026), Marico (May 2026), &Done (Jan 2026), Done (Jan 2026), Moxie Beauty (Dec 2025)."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Yuthika (May 2026), Bombae Hairplay Pro (May 2026), CHOSEN (May 2026), Dyson Supersonic Travel Hair Dryer (Apr 2026), Helium (Apr 2026), &Done (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkx3YmRtSENtRmZObGEzXzZGOFpRdnJLNEhObG10RUp5My1COUM3eE1WajRJM2E3NXY0XzlqVWdsZ01RTVFFY1VZOFBESUZYZUZyQkRzbTdGNkxNdjh6Y3RCa0xzRTdOQk0xYWs3Rkk3b19xa21jbURKc0xyQUZIVS1mTEpwQ2NFcC10VGQ3Tnk0TjM2UndEbXdJcUFvdmktemdnSHZKSGUxNG1rM0ZvQg?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "IPO headline, Dec 2026: \"India Joins UNESCO's Multinational Henna Heritage Listing\" (BW Businessworld)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUWNqYUlVcmw5cFg1OVc5eVZ3U3l4VFdDSVgyUlhCaUlNUW94Q09NRWJlcVBCZlFkcVhZem1iY3JEbUVHbldlZXNGeG9TN0huOVMxVEZvdU9NM0c3NlNmUnBTM21RWFFxeXNleEZiVzdIYjRNYjR3TDNCTXRkUEhpaGNrT0lYWFdoTGwyd2FBcm43MS1MTGZMSU8tajF2N2RHdDRfaEh2cjlkQ3JaeHQtV1A2UC1wYTJQTkc0RlpQVEwxbWQ0cHZ2eS1IbmxTY1N2MGxn0gHYAUFVX3lxTE5NS1VKeWpITXFpTGJuOWp4SnpJRXBuOW9yYkZaTXRwZ2RMQnN1S1RHN0E1OFpoX1ZHY056T0U2UEE5WlIxT1VOSWhzRFJIVTV5ME8wWDZwYUxBSmJhamVGeFR0eWl2Wlp0Vk9mRU15WUZDcXVtTXlPRkVKWkZSMnUyZVNVdE5YMHZ1NUpMd2dYLXl5VmNpbGpFVGZDbWJGY01CRGlobzNWUVdjbUU4QjRJeXEzS1o0YkdoS3dyd2g1clExaDFyRnBvcFl2UmZXNnZTNkFKZlB3UQ?oc=5",
+   "n": 7,
+   "text": "Funding headline, Sep 2026: \"EDT raises $2.4 million in Pre-Series A, enters beauty-tech with SUKI hair dryer\" (CNBC TV18)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUDM3YnNMaUY4aEVsNHdMNl9WWkFtZVFtU0REbGdRN1Z1Ti1VNDBKM0JNX0dnaDE2RHc3R1o2bk1ldGFCenM4akJveHhwNXZRZ2lZa09ZdjlMelhLZ1ZqejM4SEpPM1V6dEI0bkNOM2dpclo2ckczbWZiRmMybHUxLXNLX29fNTVfU1ZxLXZveXpiNjhJY1k5bVEtbTZwLThHUk9uR2t3MzBFeFg2NmxDaTNnUjF5b1FRQkVrQlVpUGlFUWJXYmtYNEFGUy1LUWFyLTJrOXRwWjdGZ3pTcHlETFhwVXl6WVZkaDN4MGNGLThaTUR2RTNz0gH8AUFVX3lxTE9zSDVWaTBKQ2xpNVZHcUVlUE9JdmFmMkU5ZkpqRDRGNi1BRkZFWTVaakFsN3FRdlZHTjFTeXBELTlTSHpBdFRnNXdCTk45V0M4bU1sbVI1bTQyYnZIdHhhMjhsWDdVX0xmMC11V2o1ZFljYWkwWUp6eGRFN1gzbEQ2U1oxajJicEw5OGFTQ1hab3Zial8yU25VUUhVUC03VG9vcXIweWdfdVJ2b1VfSUdCaHBDT3I0N0pPZnVScVpfLThwZmVscUlmV1V4TnV4VFhXckcwX0pfcVhIaWVHeHdvdXBzU1hfbkJKaE1kbVg2MExjdzhWV1R2ZWVaeg?oc=5",
-   "n": 6,
+   "n": 8,
    "text": "M&A headline, Jul 2026: \"Wipro Consumer Care revenue up 9.3%, acquires hair care giant in Philippines\" (Livemint)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUmZRRlg3NjZ4WWcyc0N1encxT295ek85ZGh3TWg0cFlpWm0ya01DZ3padWFDcUFuQ1VjNlUtQ2w5S1ptNUt6a3I2Tm1icUc1QTdicWhiMlhDQ2pIa0xyQWhHTmhwaXlFZUlfdFpiYl80NHY4eThCemtnanllbFUzbDdjZGhjWm1VYVR1NGh5T2w5WnFtb1UxazRITWRmRTN4QUpSWlRPRkN1OW10dHVJcVZaS29XVDVGaUxZZnpJWW11U3VFQzFnWWRmTFAyUDJtLU9zNk9tME9uZUN1a29tc01VLTlRdEt3WXQ0TUZhazY?oc=5",
-   "n": 7,
-   "text": "Funding headline, Jun 2026: \"Xtovia Raises Pre-Seed Funding for Haircare\" (Passionate In Marketing)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVS1BNVBnWFo0REJUeDFtak1aN0wtaVRWUDR1RWpWQm9oSWZlXzF2VlB1V3d2c2Q0UzJTeUpLYk5vT2N0cWF0YkdiWEszM1lxRG4xQmxMSFdheENPLWFsbURmTW4zc3I2b1FjWElUN2VXUld6ZGtHaHdXazlHM1QzR0llVHJ0YjNBTHlITjBpN3pYWmo5NnVmQmhCdjRoRFMxaHBXUGVnVmdkZ1lNZERoNy1NTXk4ZEtFd1VMeEtjelFzNW13Y3IyVXpUQTc0bkxoLTZJS1FhSTJFb2pHdnJUTndkeGxDalU2cTY5MVYtUdIB9AFBVV95cUxNZW1RQ1VWZ1Y2NmxNODQ1eVpaclRSVXJQOUpSUXp6djExazhNMC1LWXh6d3UtT19qbzlqLXc3UmRwQVlSd3FiQW9EMjJTdUphUEFGVm1zVWtGM0VjOF9zODc5a1E3ckVPRUFZeHRLWVUtbDFFckV5OVdQS1JRcGpteXNQYmlGQ3cwaFZOcndUcE9xSC1jNXZfRVR6M3RGTGYxLXlaTkRhU1lJYWlISHhJLWJvTUxCRkhMZWJDTUtUamFpeXFLaW5wR292Rk5IS2ZTVG51N1pqcm1MRTVldHAxTmFNcDNhUjJZaWhHcFAtM1lKUS04?oc=5",
-   "n": 8,
-   "text": "Funding headline, May 2026: \"Backed by Science: Indulekha Bringha Hair Growth Serum Completes Second Clinical Trial, Proves New Hair Growth in 90 days\" (TheWire.in)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0d0bHZlNktuTWVIRGxVMGx2TUJuT0kyWjI5UGRrOE9VaG1qLVBiWnhXQTFSZ0JrV3diaUhFQ24zM2F0ZTFHcnd2czFfQXVNMmg3cmg0MU1hdEZRc3o5ZDF5dlVvRXhnVkRJZXpDbkE2RUJLWkZ6cVo0ekNlSFNwUHByTE5lMTNrQUtpQ2Rpa3ptRGhKcERKRkZMdWRXcndSMXVFRndhbWZQcFJWQ0ZtRjZia3JCeHQx?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEpkdFM0NWJob1lsYlROREk1YUI2NHpldGNPWWVSSDhSUW5iUEEyNTQyRkg4UzRENzdYN0JZN2FlekRmTGs5UWItaWY2c1ZGUTRtNWVuaHV3amxqRW96STFRc3JWamhlRDJhYnd6eVFaS3htZkk1MncyS1dFWndPc3poVmpiWDhTdTZuT293bDU3cTlxWXd3VldfNl9KQTJYdDJfX2ZtNmtobVF5SnI5dTFWX1p0aWRuQ3RIWnVB0gG-AUFVX3lxTE9oSmR0UzQ1YmhvWWxiVE5ESTVhQjY0emV0Y09ZZVJIOFJRbmJQQTI1NDJGSDhTNEQ3N1g3Qlk3YWV6RGZMazlRYi1pZjZzVkZRNG01ZW5odXdqbGpFb3pJMVFzclZqaGVEMmFid3p5UVpLeG1mSTUydzJLV0Vad09zemhWamJYOFN1Nm5Pb3dsNTdxOXFZd3dWV182X0pBMlh0Ml9fZm02a2htUXlKcjl1MVZfWnRpZG5DdEhadUE?oc=5",
    "n": 9,
-   "text": "M&A headline, May 2026: \"Reliance Retail Acquires Priyanka Chopra’s Haircare Brand Anomaly\" (Entrepreneur India)."
+   "text": "M&A headline, Jun 2026: \"Komerz acquires UK haircare brand NOUGHTY for £6.4 million\" (BMI)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM2tSb0ZpODFmSlN6SUxfaUpMWnFwRVdRVVZzaG9acm0wREg5SkxXNHJXRHJnazdIQXZwWkt1SGZFdnMzLXNjeUZUaWRBaHdaMml6MmQwVFF5U2o5QWdzRjE3ZHhEbFZFdXJiNXFxNHRmVlBBVXZQaUxtVlkwMU1TNnFtNEdHM2hnLWtUWmFiVUJZcjlPMWM4WVNsQjFtTU9tSDJkN0t3ZUF4ZXcxU1EwcWFDOVBJUjdlTXltTTRsMVZITjN3LXFlWGI2TzBmT0NWdmx2Sk5hQV9xQVnSAdsBQVVfeXFMTjNrUm9GaTgxZkpTeklMX2lKTFpxcEVXUVVWc2hvWnJtMERIOUpMVzRyV0RyZ2s3SEF2cFpLdUhmRXZzMy1zY3lGVGlkQWh3WjJpejJkMFRReVNqOUFnc0YxN2R4RGxWRXVyYjVxcTR0ZlZQQVV2UGlMbVZZMDFNUzZxbTRHRzNoZy1rVFphYlVCWXI5TzFjOFlTbEIxbU1PbUgyZDdLd2VBeGV3MVNRMHFhQzlQSVI3ZU15bU00bDFWSE4zdy1xZVhiNk8wZk9DVnZsdkpOYUFfcUFZ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2x1OGlBazZTMkFIWTJHQzMwcEZubDkxTnRWMWxFS0JiczN2TV9PX0N6Q2ZHMXozUTkwYzZKejd0TlNQRTlGZmdDV2hMa0NHeTJTWVBydDF2Zjd4d2UxRXBOMDk3YWg5aTFJbVEyRXZhdjZvbDFrdmZYWUl6YUtEUXFXNlhOTm1oU1VIa2lqYnJlcEcxX3ZGT25uSzZGenZNbmtRTnVzVG_SAagBQVVfeXFMTUtsdThpQWs2UzJBSFkyR0MzMHBGbmw5MU50VjFsRUtCYnMzdk1fT19DekNmRzF6M1E5MGM2Sno3dE5TUEU5RmZnQ1doTGtDR3kyU1lQcnQxdmY3eHdlMUVwTjA5N2FoOWkxSW1RMkV2YXY2b2wxa3ZmWFlJemFLRFFxVzZYTk5taFNVSGtpamJyZXBHMV92Rk9ubks2Rnp2TW5rUU51c1Rv?oc=5",
    "n": 10,
-   "text": "Launch headline, Nov 2026: \"Dutch haircare brand Gisou enters India via Nykaa; Negin Mirsalehi says, 'A very special moment for me'\" (Indian Startup News)."
+   "text": "Funding headline, Jun 2026: \"Haircare startup Xtovia raises pre-seed funding led by V3 Ventures\" (Entrackr)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMFZjRmhFQ1laeXpOM1NVNFcxeC1xN3B4TDMyanVpSXNIUkozWjZ4XzByeWpPQ1k0bWhiWnFiMmJ4NlRPX0l0M0EyWXRNWV9KSGMzQnI3QW0yYjViVlUtQXBDVWpCUGN5eHNxNXV1Q2c5LWtBZGlDc3NFYU1OUTlxX2xSRDBJd1RaWE5tNnFPSmhoaTJqejNHV25IMmZydmRIckJTRjZDdlhzVUJSN25qUkh0cXVNVFFIRU1MX2NiejDSAcYBQVVfeXFMUDBnTzlhVDdyMUJSZ05CTWJpMG03TzdfUndaa01xLXBRWlMxODZyVXhCSWZIV29FMTVCcTlVREJNS3AyUmxQb1J3d2lIU1JlazJoWW1vdHpkRG1LNUtucFlPREVfOHhwWGxabFVXeUFRYXMyNS15aGFYeU8wTnVjSGRtRmJTaTJTQzdTSkZTdnVfdkRKLWk0S1RPdmY0d2Q3aUstVV9uOVc0N1QwQWRoWEp3OUI3VTZOdDdQMnZPRXNzREJZa2pn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOHlsd2ZJWEtnYkhoa3NhbTE1ZE83WG05TFBBZDZhMFpaSW1yZFVsSG1XX1MtUXVUZF9zY3hVMXg3YmZWeUY4UENLYjFpaTlSeVYtbmRobWtyOUpiNkNnTGxFTnhTaEttLXVkQVlCckJoQ3NuMUs5a1VFcjVtcHdDdWFKal9ncjI5U3hib2k5c2lHTExKd2dVdmpHaVVvZ0h4eWpsaGJ2dDJMTTR5dHhNTjliWjMyWDJvV3VwZlhHQks4YU1KbW5UN1FNTEZXVi01TGtINlpJc1rSAd8BQVVfeXFMTkN5ck13ZmtWT3JrLTVDelhmS2ZQamdOSjlrNmI4TktZcmpoRWpRMFhIT3hmc0hnZ3Q5REZIS0pqbkZjMkRaMlpuOG5uZ3ZiSWtMbmQwWFU2SC1jNGJDWG9RdExpNURDZ1lmLWxlYnpyYUc3blVyV2x2UzNFVm9JT1lfdUNOcThTUzN6TDExcHk5YVhPOEVDbmI0a2NkLUxFeTFDVWQ1cjVSOEZOSlNaOHNYVkQtV2JCUjZVS0x3NEFMekhnNng5SmJhbDdLVURnbm5LVXVjRmV3OVhTamFnYw?oc=5",
    "n": 11,
-   "text": "Launch headline, Nov 2026: \"Head & Shoulders Launches Clinical Strength Shampoo for Severe Dandruff Relief\" (Lokmat Times)."
+   "text": "Launch headline, Dec 2026: \"Reliance to grow product lineup for Brylcreem, the hair-styling brand introduced in 1928\" (The Hindu)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSEJQSVNmYnNSTVBONVFGM2ZHSEhlVTE3bE5ZUjR6Y3I1T09YVzZUTWZQcjMtVG9pR0pEOVVwYTBXeVRuc3hMWGJSbC1TSGstWlZmeXJreS05SGlXdFFGZUxxMjJONnpSZkZhZnFvOVZvd3FpYkJheHlYRFJrbm5XUm0zT2FENjkxSWNQNk9uSzJ5U05XMWhpZ25IZXplN3BMSS14SWpUX3R2dWEwbEpKQ0s3Rll5N3Q1TzJ3djNUNkdHVW9CQldsLUItQkpHSmZ5Yk9rcDJrR0VwVDBmZW9F?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUTBZQzdhVmlmUmpWTW9IVk90ME5RVTR6TG5HSVkxMjdUeUwtSjlJYWtTelo2TTFZZUcxN21LTzcxU3lVdEtyVzhXR0k5d2pKUWhrQ0VaVHgxOUpmWXF1OUY1YkxyYVVJZWlVOU5YWkFnMWFOZDZ5QkNRWmZwTTR5TWgtc3hTc21UUkhDZUVtczBLRU5CZ0FZM1hjZ1p4R0hHQmtXQUFkRTZUTGxPelliZ2owVzF3Vm5YMnB4Z1Z4N1R1aF80WnhHNTBYNTcyWWNvYlRtcNIB2gFBVV95cUxQWVpVUW1NWUNLcVdlU1hqVFNsTGZRWFJrNS1nT0tGUFdtcjlBZDVmV2V4X0FfV211TjNCclNfcEs2YUxubHd2Z3QxbU9fMzR4R2pmV0NnSi1rUHBqRUVONDRDMzk3b1BXWjBGUlZyZExHSWxxdF94bHNtX3pJU0tPbE4yeWpDWTdJX3kzN21NVDl4M1lENFVHYmUwbTRFU0k2ZHZFV3FtU0FpXzZ0V2dBbmkwY1luQy1fR1YwTTFkN2VFUkdwaDFSSS1FcEI1dHNEcVNLelk3YWxOQQ?oc=5",
    "n": 12,
-   "text": "Launch headline, Nov 2026: \"Gisou on Nykaa: Everything you need to know about Negin Mirsalehi's honey hair oil India debut\" (t2ONLINE)."
+   "text": "Launch headline, Dec 2026: \"RCPL Expands Brylcreem Portfolio With New Men's Grooming Products Range\" (Asianet Newsable)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQalYwMDIzbi13enBwU0M0S0xsOF91QTJhSXNCMGlGdkdVRHNSWHdMMzR3N2FTQ2h2MTYwWGd2LTZ2RlVGaTNGbC1NSHQwR1d3Y2dEWGJtdjhoWWZSQ2VqNHNKZnpqMjkwQl9sLUE2MkJRdVdST3ZqVXFuT05XME9xai1pTTRNeFAzaG5ZdmxUaC0zd091aFA2em5FbGpfa29VWmhJOFFiTkk1RHUxaW5STFE3eDY5ZW9mdElfb2xjUkpQN0w2TmNBQkxLWXNicVQ3LW5halZ30gHbAUFVX3lxTFBLTjl5V3JGYk5VNk92WlZzUFFESm9GWXFlaFFPcloyREVfY3Vlc3FJeG5OdkdTQVRVM2VBdXJIR0gxUkRyU0JRZVlFejZmUmZaX2ZadE9zSUtzWktGeGZOTEVDbUFmS0doT1dHX2xGa1l6bURaOWpmbnBNUEVELVV4QmVqdTB6NE1SSWFlVUxtUTA2Z3A3cnhrc3lwMm4wT2pLUkVVRFM0Ty10RGFvanpWTnptNk5aUFJ5LXU0Y1FDTk5tUzJjVWdkc1drSzlranhmNXBuc2lTQlUwMA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOV18wU2NoQjdHSnB3RzVUUURMeFVSWDNkRDBGRW52dUxPRXp2Y0FKR1UxYmVNeDR3ZHhjY3BxS2hlLW1abVJnc0VRdmNwQVA2WWFqYzY3ZVZPcklPTXBfREVUc0MxbnRoR3dfYk1GQy1pMGpJTjM1OU9vQlZ4YThqSXFIY2lDS3FCOHRpeEQ4cV9rU2tCekt4T3pHSzBpbUJyNGVTcEotclRTbEhHRnU5RktSLTREbkItTGFvVVkxWWpuZ3NROGNkc21sZXYxenBQQVd0SkRsMDJsX0thenpMR3Q5S0hxNldzX3dVYkIyQTlCZkhaWG1EN01qMzdZZVdHLWUxbA?oc=5",
    "n": 13,
-   "text": "Launch headline, Nov 2026: \"Sisley Paris expands India portfolio with skincare, eyes haircare entry\" (Business Standard)."
+   "text": "Launch headline, Dec 2026: \"Reliance’s Brylcreem expands from hair styling, enters face wash and deodorant segments for men's grooming\" (ANI News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG1LNmNPdXVHdWlmWllwNWt5Y2dPNTlGMkxLdDBPZWt2QzZtTkV1VnFQZExneGtqSlJqYk02MEFscUJLSXBTV3BoOWxWMkJweWNmRzJHVXBCMFE2ano4TzQ2QllKenVlYmthWnduZW9FREdzZnpGUFpMQnZxOE0wb1hYbmtHLTZuQjJjdQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1VqUm5vTXhlYnR2VVJ2X1BTc01PQ0pVNkRxRXZicXpQYm1QOTJOMjg3UzNQSjh0YUFrd3Boa0hSRW5kbGF4b1NRQVZhd21uN0VNU2x6Z1Y4d2J0d0ZyRFE0V1p1ZVZRLWgtUUlNa1BxOGFEZmZRbmFCejhUbWZVbnVPc0p3SkxKUWVNemRBX2NPQW9WUHdERWJsTTVkS2Z6Q25LanQ0dVNtSE4wVWxMWmNTNlhub0k?oc=5",
    "n": 14,
-   "text": "Regulation headline, Sep 2026: \"Is Pure Henna Banned in Europe Under the New Cosmetic Rules?\" (TyN Magazine)."
+   "text": "Launch headline, Dec 2026: \"Dyson has launched the Airwrap Co-anda 2x in India at ₹58,600, its most premium hair styler yet. The launch comes as the company records its slowest growth in 5 years. Dyson crossed ₹1,000 crore in India sales for the first time in FY26, according to its RoC\" (LinkedIn)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbnppWGw0cHExYU1aai1VUHpvaDFQSzRwbk9hVFpkV2FVWkFsMTNKMnB2Vl9va1B3MnZsNDNUWmtORW1WOUZSTXRNaFB0bkhXaDNIYThUdXFra2VHb1NqV3FqaXViWlNNTjRZSXhmb3VJeW0ydGVsNDJSMVpueXZfUWk4bHJXVmVqMUpMVk9PS01VWGdHVWtaNzU4MmNEblJOLWlTTUpHNzZpWWVmSWtDcExUOE9tdmF0LXhiRElwOUhxVk5QQ05RZzVhOXNvbnY3NFdKUktERURDcVEtcW5YVW95dm5wNHh1WmEzeGg0dUJPbFd3VEpBV19ZM3LSAYICQVVfeXFMTUl1RFNoUjZtWjRvbDBXUGQyU1JFSUdkRndZQnE0MnVoOUFZaUlyQ2xKd1V2N0VLQllaVmlNbXdaN0VNM2dkV3Y5SzRtMW85TFNJYWFFTG9HNnJTVjZVM0E1QU5kSjFJcFo0M0ZzekdkcVdsUlNwUVRtekpnR0VSYWZSWmd3RFpFbC1CXzM3c2wzOFNrU05qTnBocm4wd2x6WWFObmt2ckxDU2JOYmI2VEVDUlpQZS1MZjRVWHl5WkJpUy1mTkFwUGotbV9ocHJSUmZxbGtQT2lrMExFOS0tOFZ0MjVwXzFJenpEanVxRWZzV1h5MTlyQWRGNE5iSFVES2pB?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Consumer panel fines e-commerce platform, seller Rs 20 lakh over ‘misleading’ coconut oil ad\" (The Times of India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0w4eXVzUXZKS04yYUxNQU5DNnNsS3pWczRqZUt4X1ZsbmN0aGFBUE5KS0oxbWtDWnpndGYtVmNsRjJaNGJOcnRqQmVoN2F2VTlDaFZCWm1zNnZ0LTdzQ29yNHBwZUY4R214R3VKMFRybHlfbnp0cXhWOExTODBmaS1nazNucmNmbHF3QWd3R3piRGlBWmNoeXVLWGh4Y2Uwbmx6aHlWNDR0Z3hT?oc=5",
-   "n": 15,
+   "n": 16,
    "text": "Regulation headline, Sep 2026: \"India's Dabur wins court nod to absorb Ayurvedic hair care brand Sesa Care\" (Dealroom)."
   },
   {
    "link": "#entrants",
-   "n": 16,
-   "text": "In the last 12 months the database holds 14 funding, M&A or IPO headlines and 7 new brands named for Haircare."
+   "n": 17,
+   "text": "In the last 12 months the database holds 15 funding, M&A or IPO headlines and 18 new brands named for Haircare."
   }
  ],
- "facts_hash": "e4882832f8ab",
+ "facts_hash": "71e16aed2950",
  "id": "haircare",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
     2
    ],
-   "text": "Research on Indian haircare consumers highlights income, age, demographics, brand image, trust, loyalty, quality, performance, appearance, self-image, and status as primary buying drivers across 32 papers with 7 published since 2024."
+   "text": "Research output on Indian consumers of Haircare changed +127% in the last 3 years vs the 3 before, with 19 papers published since 2024 out of a total of 74 research papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "Marico, Parachute Advansed, Moxie Beauty, Gisou, Reliance Retail, and Anomaly are the most frequently named companies in business headlines over the last 12 months."
+   "text": "Buyers are driven by income, age and demographics according to 16 papers, followed by brand image, trust and loyalty in 15 papers, quality and performance in 12 papers, and sustainability and ethics in 10 papers."
   },
   {
    "facts": [
-    4,
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Parachute Advansed (7), Reliance (6), Marico (6), Traya (5), Dyson (4), and Godrej (4)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands named in the news for the last 12 months are Yuthika (May 2026), Bombae Hairplay Pro (May 2026), CHOSEN (May 2026), Dyson Supersonic Travel Hair Dryer (Apr 2026), Helium (Apr 2026), and &Done (Jan 2026)."
+  },
+  {
+   "facts": [
     7,
     8,
-    10,
+    9,
     11,
     12,
     13
    ],
-   "text": "New brand launches recorded in the last 12 months include New Beauty in Sep 2026, Xtovia in Jun 2026, Marico in May 2026, &Done and Done in Jan 2026, Moxie Beauty in Dec 2025, Gisou entering India via Nykaa in Nov 2026, Head & Shoulders launching a clinical strength shampoo in Nov 2026, Sisley Paris expanding its portfolio with haircare entry in Nov 2026, and Indulekha completing a second clinical trial in May 2026."
-  },
-  {
-   "facts": [
-    16
-   ],
-   "text": "The database holds 14 funding, M&A or IPO headlines and 7 new brands named for Haircare in the last 12 months."
+   "text": "Recent activity includes EDT raising $2.4 million in Pre-Series A for SUKI hair dryer, Wipro Consumer Care acquiring a hair care giant in the Philippines, Komerz acquiring UK brand NOUGHTY for £6.4 million, and Reliance expanding its Brylcreem portfolio."
   }
  ]
 }
