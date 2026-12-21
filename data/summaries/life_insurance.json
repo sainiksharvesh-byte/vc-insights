@@ -1,44 +1,128 @@
 {
- "at": "2026-12-05T04:45:44+00:00",
+ "at": "2026-12-21T14:29:18+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Life and term insurance are in the database; 1 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Life insurance': 104,750 in the last 12 months, -49% vs the 12 months before; the median product changed -27%, so Life and term insurance did 22 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "284 research papers on Indian consumers of Life and term insurance are in the database; 80 were published since 2024. Research output on the topic changed +101% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (5 papers); convenience and availability (2 papers); perceived risk, privacy and security (2 papers); sustainability and ethics (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (65 papers); income, age and demographics (43 papers); brand image, trust and loyalty (39 papers); price and affordability (25 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Prudential (3), Warburg Pincus (2), BNP Paribas (2), PNB (2), AU Small Finance Bank (1), Posterscope India (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Life and term insurance."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Fusion CX (Oct 2026), Rising India Manufacturing Fund (Sep 2026), PNB MetLife (Jul 2026), Super Sales Saathi (Apr 2026), MyLIC (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb0hxRzh5d2RnNXVPbmY1YzlybWVSdEtmYUVSWm5fVk5VMlRVd3ZqMEJHWGszMDdjOU13NTZMamQ5X0JyaVZoQVJPV2twSC1HWVFrX3JlWkdCWWQxV2FQcHRVSlYwZDVTVk5nSkNkc0J6VjNqZmNUZ1hTT0RjWTUxSndzSnJ0LVdoT2NXbjlmUFZvUFJmSWRB?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Budget 2021: Government To Introduce Life Insurance Corporation (LIC) IPO In 2022\" (NDTV Profit)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSkMwOFFpZDloY0o4MzZabnUzWFUzQWxKbDFnZkgyRm83RW00TnNCNGI0cUp2MDhqVUFBTDMzMlBiVDVfakZMMzN0eTBXZy10Sy0yYUpfei14UjNudHVQalZjLVRQLWdDRGV6N0lCVEQzM0JvbjBmRm9tVGJOeTlBS2lFbVhBV0pxWUZVRTRwQ1ZNLVRYdmJrTXRRT2pPbTZHVWRUbnZvMERUc0dwODNjU3NYMUJ4dl9vUHFNaENDQkJSaDFzcU0zaDhZQl9xckhVb21tZl9oeW00cklGSE95UlBFaFlyMXh3N3Z2TDdsNVUxMXZuTEgyMWwtdkJ5VG9fOEHSAY8CQVVfeXFMUHYtbG5KdDZWOHFBY3NzQndFMjNsQVMwaDRhTGlBUXo5RGdISzUtRldUWm1XSWN2SEZVTW1wYnEyRXdlU2R4bTVkVllKU1c3SEh3MXJjMTk0X0dMWnRwa25Ub085UFFPdjNDcG5xM19Kel90ZVlENXRycFEzaXhwYkhDR3g2VjJJV0V0eXNHTGtoMnFocFc4ODRxMHNOVndNTEZzOFBPZGZvNl9ISE1nOHdKRkI5QUxUamRnVVNiU1BIclFfc1lleXdvYThxMF9ZSUR3X1RlNkd5Tng3eGJ1cktEMERqVE5Ib2JZalVzak9pbUFZU2h5eWV0STE4S0FjSXNGNGFCNTNzWFhQQkVNNA?oc=5",
+   "n": 7,
+   "text": "IPO headline, Oct 2026: \"Fusion CX IPO: Promoters sell shares worth ₹120 crore; Ashish Kacholia, Mukul Agrawal, Kotak Mahindra Life Insurance among investors\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNeWhaV2JKSFhlR2QtM1EtTGlYai10RnNUOFcyek9lMGZlN1VncjdiRjM2QVhqQWJpaG1EaHVfMnRHTlB6bU43TnBuM2lET21HTHBOamE0b2pNbWoweWc2NVpZbHRCWVdhM3h4eUJwZ3dtLU5LVFhJUUg4RnpPZHFRWFlCQ0ZDTWYybWpFdFYxa01OOV9lSENBcjdRUDlrRGtmRy10WnhSRXhnc1FmeFZsa21uVU5xWl9EaWFPWE5mT19fMk1xZVhLU0YwZ1NEdHBtbmJPblJfSzY1X3BlYS02YlE5d2dtbjhBdXp6ZWs0VUJIRFVudU42SkY3a9IBgAJBVV95cUxOM0FxTlJ3djFVQWd6cVpwWG1JdUUzSHBYTWZrY2VJQkhvWWxHNk9UZzg5OTQ3NEllZ3daRTE1andVRWRQVEdPV3VpMktKMjYxVGcybnY0REJxMDRkTzlUNXNwMC1tU05NZ3U1QUZzOUowcXpsMGRiY3NIS1dtM1EyaGRvOHpnRk5Vc21KZ2E3VnQ1bC1vUmVLRTN1a1FMMlNNbEFDZWdJX0NEYlU4dVFCZWswbENBWW5pRjZqcHZfN0xUdFJFVmJiQ3NTUl9EME5qZGNVUXM1S0d3TjNKY2Zld3VFbnNCMjJRWUYxTURCMDJLWnVEUEU4dlBYUTl3TnFH?oc=5",
+   "n": 8,
+   "text": "M&A headline, Aug 2026: \"CCI Gives Nod To Prudential Corporation Holdings' Acquisition Of Bharti Life Insurance Stake\" (LiveLawBiz)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OWTlrWWdZRUwtRGQ1X1RkV2tibTloWVh6ZzUzMGRkZVU4ZFNLZTR2NTBYRjJEb3c0SGRzRGttWjVHUWdPMWt3aEV2UkhvM3dJN3c?oc=5",
+   "n": 9,
+   "text": "M&A headline, Aug 2026: \"The Indian government has launched an offer for sale (OFS), allowing investors to acquire a 2.5% stake in insurance giant Life Insurance Corporation of India (LIC), with an option to divest an additional 4% under the greenshoe option. Non-retail investors wer\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcjEtV0RNSWhMcjJFcmFubEZ6TDdFeUVJSXRpLXpyOGNuOS1URURqUHo2SVN4ZGdRVS0ydTVWc25RVW1nZ3QwQ3RzVmZOM0NYVzBuaE44SldqeHprQV9lWTQ1bHl1aVFtakpBQ1hiOGRNSjRyZUoyWVBrSnQ4N0d6Rlg5cGcxRHc0cjBMa0k0M1BfQTRoaWl3Q2lkY1N4NDQ5MGF2SkJtS1dzbGdWZlR2dWw5a0RtN0NYRE5tQXNjbFA1S0xVc1BzMUlhajNQMTdRSjlaWlVxZUFPUHNGZVZrcFRGZzUxTWpOSzdES3RwS0l3cEpZQkRFd0FMNi0ycU3SAYQCQVVfeXFMUHBoX1F4WTIzM2RDZE1RUUFmMWUwbklSQUhWc2t5cVJWZC12dmdfY09QNFB5aTVGR0hVeHBOX3ZJZGZTNHQ1V2pkaFUxSzZxRnF2N0twMGVxeXhKaXFVMUthSElWRjlXYzh1cE5wdWdyVWlBU29jNUJ1eUowdEt3RnR5eG1KNTNwYkN3Z3Jtek8tSEh0cFIwODRhZ0UyQ0V0dGdycC1yMVJoandKNkVMQnR0YzhFQlU0NVFBUUNKSTFNdmtJbEFiUXZWZWFoWi1wX0J0RHhpSmlSRnRwS2ZuNzFMazIyNlB0ckJ3UXphWk5hN29uNlV4TFg0WjFnNWkydHprYWc?oc=5",
+   "n": 10,
+   "text": "M&A headline, Jul 2026: \"Warburg Pincus to sell 26% stake in IndiaFirst Life Insurance to BNP Paribas Cardif\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaTBWdmwwYzlQUlJoSTh1a2laVXlBMHhsY1cxQ2tES1Nyd3BFek9fT002MkYzTTU2REU2UjRTbUhsOE8zYk9qVnpzSDdJc2N2Y05oN19rUTZ5cm53Y19TR1NYVUlkVWRDaFhiWld0dWhQdDRlb1czUW1Yc1R5N1VIZXBYOUVneV9pYTJQZDh0cEtrX1RnX1dYY3I2ZTd1cDh5V1RCWEh0aUw0ekRKV3ZqMHJwM1ZBZUVZSm53WDBrWkJZWDZYYkVuYm9NNVVwTXNNcE5zTDBiUXlNblBpQ1o2Mnp2aEpPZWR0Wk5VZENWYkRLdw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Aviva Life Insurance Strengthens Retirement, Savings and Protection Portfolio with Three New Product Launches\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPNUJWUGhlM0xxYVpsZnhfS2w1NkRvNzZMMjFtYnQxVU5lcVQ0THNTY0JkZjFvZzk0ck9DcHhqdUpUM0xIUWptOEs4bXpsbnZSeE1FUk11RnZhWldoU244VTNweDZIUlBhYVhpN2hPdEFBY0tlXzFlaTlCbVcyUzBOb191LUFheVMxZVZWU1pQQnVUZTd3a0xtZ1F3TnBMSGxzbzVEeVhKUUpQc3VkMF9Xd1NPU2VvZHd6QVZTbEtac3R6RXdXN012SDV0ZHF1aS1wYTNQRkxseDJCRXhmSUpOVm1ZR0MwQzJyR2VYdTlPVzlCc01xX1lTZDNqTFVqZ3M0Z0dON0pWMUY4YzNwRWdtLWk2aWlBOVVZb3luZnFDNXB0dW1BSnBRbnVJM3lyRVJRQ3F3amFINW9xSHk0OURuN2w5UzVCU3dZcDlV0gHLAkFVX3lxTE81QlZQaGUzTHFhWmxmeF9LbDU2RG83NkwyMW1idDFVTmVxVDRMc1NjQmRmMW9nOTRyT0NweGp1SlQzTEhRam04SzhtemxudlJ4TUVSTXVGdmFaV2hTbjhVM3B4NkhSUGFhWGk3aE90QUFjS2VfMWVpOUJtVzJTME5vX3UtQWF5UzFlVlZTWlBCdVRlN3drTG1nUXdOcExIbHNvNUR5WEpRSlBzdWQwX1d3U09TZW9kd3pBVlNsS1pzdHpFd1c3TXZINXRkcXVpLXBhM1BGTGx4MkJFeGZJSk5WbVlHQzBDMnJHZVh1OU9XOUJzTXFfWVNkM2pMVWpnczRnR043SlYxRjhjM3BFZ20taTZpaUE5VVlveW5mcUM1cHR1bUFKcFFudUkzeXJFUlFDcXdqYUg1b3FIeTQ5RG43bDlTNUJTd1lwOVU?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"ICICI Life Insurance Launched Global Wealth Accelerator, enabling NRI customers to build wealth in US Dollars through globally diversified investments with life insurance protection.\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcjZhcGdXUkUycVUwRFQwcVV3VUxqUjFqOHVaM0hUd3AzaDBZZUpTRF9DelFMVy1BYkRRaTByNVg4eDZJaGNmSmVsc2VGdVBCdFZlY3BkWmFvUTF3dVBEOS1tSmdKYUpqVjZVLXN5aWdnazVuaS1xaUJzbExBQ3d4d0F3Skg4ZUZQSmpmNDhJcGMtVXZjd1hxTW5xeXdLNS1mZ0NLSG9MZnNjbGowUnFhSXl5a0tTbXNtY2hYTkpPT1RkaFdfS05GaFhIR2JEMEV4dGdjTm9iT25TaVpUUVhTeQ?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Bajaj Life Insurance Launches Global Diversified Equity Fund, offering access to global businesses through GIFT City\" (India Education Diary)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc25WV1pQRGFQU2FIbTNXYVlKVERVcF9MVFZrdHVCdzNXSEt6cGZsOVo3NXJkZzdlWGJrcDEwLWRZelRtR2t3MmlqaFZCbXVYd2RfSjJzdXZKeEdoRnJJeGxuYzJTNmtLaTdvZXZ3c3R3cXZjdG0tQVJGUzBuNmxYczduSXpJREJ2M2pNTTRtdUlJVi1zTkVOeUVpbWZlQTZlZDhEcDRaVWE?oc=5",
+   "n": 14,
+   "text": "Launch headline, Nov 2026: \"HDFC Life launches four episode microdrama to promote term insurance\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPSHFWQ3ZrWU9RLVdpc3JQYlRnN1dIbmRPRHBucUVOdWotbjBYbmFsazJmaWZoUTBDYlZzRjI3SFk4T3BMekFmaldiVnJ0ZGlNNXE3UmVRZVpQU2FqLXNrLWZGZ3BtLXhGMXVTZ0ZkdS1lSkRjSWdodjBqM2huRVd6YVVpSzUyaXNzMW4zcDFRdF8xUDYtMzdMQmpNbVV2SGZsaXp3Z3VGbmxRa1BMbGlTdHRndEs5dVR4SURwWG5lSm9VTGR0TmRHVVFjZkFnSGNFWUxKRVc0ckF2OFlkOTJxN09tbUJabDBFNmV0czFlb1JBN2JXUm5PZURycjEwb2VVSm9PSG5FVk1tV1QtRGtnVmx4Vk1jeVRHSnZEUExnczM?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Bharti Life Insurance Says India's Insurance Regulator Approves Transfer Of 75% Stake Of Co To Prudential Corporation Holdings\" (TradingView)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ3ZacHUzTEtBZlZFd0hFWVhOVV9UY0xkREFzekhVNUJOTlVkYjlkZU5HY2U4QTJDOHRfN09pRmFjcUotOVRCSS1uT09IQng4bFFReEtoZWd4T1VJbjA4YmwzUWFPa3MzZWV3RWRtWlN5MGYwbUhxS25vRGNIWHpscWVHQUt0TFlxT2duYVVPUXBFdE1OZ2JLSUdlMA?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"SBI Life Insurance faces tax demand totalling Rs. 10,57,946\" (Business Upturn)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 14 funding, M&A or IPO headlines and 5 new brands named for Life and term insurance."
   }
  ],
- "facts_hash": "ee751cfc6092",
+ "facts_hash": "cfdce70e95b8",
  "id": "life_insurance",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Research on Indian consumers of Life and term insurance includes 15 papers in the database with 1 published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "The most often named drivers of buying are quality and performance (5 papers), convenience and availability (2 papers), perceived risk, privacy and security (2 papers), and sustainability and ethics (1 papers)."
+   "text": "Research output on Indian consumers of Life and term insurance changed +101% in the last 3 years vs the 3 before, with 80 papers published since 2024 out of a total of 284 research papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Life and term insurance."
+   "text": "According to research findings, quality and performance (65 papers) are the most often named drivers of buying, followed by income, age and demographics (43 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Prudential (3), Warburg Pincus (2), BNP Paribas (2), PNB (2), AU Small Finance Bank (1), and Posterscope India (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands named in the news include Fusion CX (Oct 2026), Rising India Manufacturing Fund (Sep 2026), PNB MetLife (Jul 2026), Super Sales Saathi (Apr 2026), and MyLIC (Apr 2026)."
+  },
+  {
+   "facts": [
+    8,
+    10,
+    9
+   ],
+   "text": "Recent activity includes M&A headlines such as Prudential Corporation Holdings' Acquisition Of Bharti Life Insurance Stake, Warburg Pincus to sell 26% stake in IndiaFirst Life Insurance to BNP Paribas Cardif, and an offer for sale allowing investors to acquire a 2.5% stake in LIC."
   }
  ]
 }

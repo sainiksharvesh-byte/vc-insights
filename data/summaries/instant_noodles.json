@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:38:16+00:00",
+ "at": "2026-12-21T14:26:49+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -23,32 +23,22 @@
    "text": "Companies named most often in business headlines in the last 12 months: Nestlé India (2), Nestle India (1), KitKat (1), Chhota Bheem (1), Green Gold Animation (1), Indo Nissin Foods (1)."
   },
   {
-   "link": "#entrants",
-   "n": 5,
-   "text": "Brands the news calls new in the last 12 months: WickedGud (Dec 2025)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ2hrREd4VGZtQXhBclM2enNDWnZOWTBmd3Ntb1RvRmowX2hDa0ZFeWt0Q0d5U2ZoeFU0Q0tsNEljZ010cnpmV0t3TC1IYjRZQWp4Rk1kOW1pSnVxQ0pHYmpXT0pUZC01OVVBcHZDUGxXYjhELUV2QXhRZnVydjZabzVKenlHWk5xTy1UM1ZTVzFpUkMxNmNQenVFdXpRTmcyYkQwRlBGVTlrcWlMM3Z1ZXZlT0xVWFZIcE0yR2VFZGFET3JjV0J4TFI0TdIBywFBVV95cUxNZ2hrREd4VGZtQXhBclM2enNDWnZOWTBmd3Ntb1RvRmowX2hDa0ZFeWt0Q0d5U2ZoeFU0Q0tsNEljZ010cnpmV0t3TC1IYjRZQWp4Rk1kOW1pSnVxQ0pHYmpXT0pUZC01OVVBcHZDUGxXYjhELUV2QXhRZnVydjZabzVKenlHWk5xTy1UM1ZTVzFpUkMxNmNQenVFdXpRTmcyYkQwRlBGVTlrcWlMM3Z1ZXZlT0xVWFZIcE0yR2VFZGFET3JjV0J4TFI0TQ?oc=5",
-   "n": 6,
-   "text": "Funding headline, Dec 2025: \"Shilpa Shetty-backed noodles and pasta brand WickedGud raises Rs 20 crore in funding\" (Indian Startup News)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWUwV3JFeE8yRmNiWDdpOFVnTXNjZk1LWlN0YVJ5NEdsUktmaWlrQWtMajJDRWpLb0FLYUVpeU9BVGh4eGJpZ2JzYW1jLWNpWldQUUo0MFU5T2dxWUI3TWRBNXRWWElLTFZGUnFQTlE0eGwzRy1PMVRHeFh2QnRVTFhycDMyUUpLeVFheWJZeW0?oc=5",
-   "n": 7,
+   "n": 5,
    "text": "Regulation headline, Sep 2026: \"Maggi Ban in India: How It Reshaped Nestlé India\" (HDFC Sky)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWNPLWFhUFlnQTc3b1M5bHY0YjRkRUYwSWt2dVNJMWplRi1fS05aTFVfNkZRUTgyMko0b1FzbTRKQzg0M0lHeEduNkgxcFBNQ1RqMjJhWG1uemk0QldPdlhJaDZJY0lsX1NiajBhQUVqYUhnY1hVQVZNU3BnSGdTTVpQVVNpbmVLX0d2X0paOVMzaVFrZ3ZjcWJSdGtNckt5UmtBRHYwRlLSAa8BQVVfeXFMTkh1aU0tYWMydWhBTzRnZGMyV3NuRkJBbmFQX1Zxa284cHR0cVBLTi1OSGJRcVlLb3FpZkJwUG9vX05Nbm5Hak01Tlp6YndqTHRaSzBsNk5WdWMxNTZCYTItNUdJSURTWFdzaTV2VGN2OTJUMjBFMGJrWUsydXVtaHplSXJiNnlSaXZUbWNHM1pnWG9KalBlOGt2SlhEd0Z3a2dWbFZvS0tWdWVzLWNmTQ?oc=5",
-   "n": 8,
+   "n": 6,
    "text": "Regulation headline, Sep 2026: \"‘Floor-collected noodles turned into bhujia’: FSSAI cracks down on Ajmer firm\" (The Indian Express)."
   },
   {
    "link": "#entrants",
-   "n": 9,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Instant noodles and pasta."
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Instant noodles and pasta."
   }
  ],
- "facts_hash": "aad8853e0962",
+ "facts_hash": "94c78cc77299",
  "id": "instant_noodles",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,7 +46,7 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Instant noodles and pasta changed +2% in the last 3 years vs the 3 before."
+   "text": "Research output on Instant noodles and pasta changed +2% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
@@ -66,21 +56,22 @@
   },
   {
    "facts": [
-    9
+    4
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Instant noodles and pasta."
+   "text": "Companies named most often in business headlines in the last 12 months include Nestlé India (2), Nestle India (1), KitKat (1), Chhota Bheem (1), Green Gold Animation (1), and Indo Nissin Foods (1)."
   },
   {
    "facts": [
-    5
-   ],
-   "text": "Brands the news calls new in the last 12 months include WickedGud (Dec 2025)."
-  },
-  {
-   "facts": [
+    5,
     6
    ],
-   "text": "A funding headline, Dec 2025 states 'Shilpa Shetty-backed noodles and pasta brand WickedGud raises Rs 20 crore in funding' (Indian Startup News)."
+   "text": "Regulation headlines from Sep 2026 mention 'Maggi Ban in India: How It Reshaped Nestlé India' (HDFC Sky) and '‘Floor-collected noodles turned into bhujia’: FSSAI cracks down on Ajmer firm' (The Indian Express)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Instant noodles and pasta."
   }
  ]
 }

@@ -1,88 +1,128 @@
 {
- "at": "2026-12-05T04:11:42+00:00",
+ "at": "2026-12-21T14:11:01+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "20 research papers on Indian consumers of Alcoholic beverages are in the database; 4 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Alcoholic beverage': 170,043 in the last 12 months, -38% vs the 12 months before; the median product changed -27%, so Alcoholic beverages did 11 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "240 research papers on Indian consumers of Alcoholic beverages are in the database; 66 were published since 2024. Research output on the topic changed +28% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (6 papers); brand image, trust and loyalty (4 papers); taste, smell and sensory appeal (4 papers); perceived risk, privacy and security (3 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (64 papers); perceived risk, privacy and security (42 papers); health and safety (41 papers); family, friends and social influence (28 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Monika Alcobev (4), Angostura (4), United Spirits (2), Diageo India (1), Pernod Ricard (1), Basil Alliance (1)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcWZ3TFdtVXYtSEpOeFlialI2MGRnaGlNLUNWOHlqUm9mdFRmTkVxS05jN245ZmdCWTM0OUV2aHQ5OFNpdlYzZUZCVUZMZFY2Y3lqM1JEczNpX2pwd3pma1Y5d2NqeTdXc2l6ci1wNjZPdGRzOHUyMU9uejJmNXZQVFFBT0lDdVA2bTA2UTV3NmlrX0g1T1VkYnQ4cWhzdzlwU2VKenNtWjFwMVB0LVhkVzZwd2VkanRjQkdTaWFQc0xkZktDVnZLb3N0b0h6aVE4QmQxVE5saDVWY0pkVWtKaXNvWFhEZUtZaGk3bm5STFNwZTFER3hxXzJ30gH_AUFVX3lxTFBOVXNDcmlaTFZTOWhveldNTnZBaUd0Wmd5OUtGaXluZ081QzRuTy1YM0FWalJqUG1qdDFhTkR4VE91bGVOaUpqeDFTT3ZydS05VlFWZFFiZnp5ZjBMNjB4TzgzNmt3UkdpUi1IZkU3ZndNZ1hwTEFlY2hOUy15TnFIM0VEakduUkdYdjA2TGU1bGhKVFhwMldjTFpQOUUxM1RzLTBRNG9xb2VGUzNES21iMEU5bmN5aEppQlVIdEpLSzRrS05PNnpib2FhXzB6SXd0NXNoSllQUzhSeEpxTUJPbWgtMm9wblJsbmRJUlA2dG9JZDhhbURma1ZqQ09tbw?oc=5",
    "n": 4,
-   "text": "M&A headline, Jul 2026: \"Diageo India arm United Spirits buys 10.08% stake in liquor startup Nuvola Spirits\" (ET Retail)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmd0NnJNSUpPaDd5WFdzQl9kd2VocEpNeW1JUWtQZ2cyQzhCdlJleFN5YUY4SWNYdXFObHRTZ2UySXJEWktpcFRsWWZnbl9uUkdjYzFvMGttempsakJYWkFmNlZvQ3QwcEFSMTBHSHlCOHlwQnhoNWlLYV84UjFyT0pTckFKWDdfSXBOaGx0LU5wUHVId282VVNXN0FtcndzeGtB?oc=5",
-   "n": 5,
-   "text": "Launch headline, Nov 2026: \"Global Beverage Launches Highlight Premium Whisky, Alcohol-Free RTDs and Flavour Innovation\" (Aabkari Times)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNzc2TFdaSk80QTJMQXlObThJQmZ0VGRqbkcxZl9NMWJZYndiMHJYTExiNVRVeTlFLXEyZkdoZEZCTE5lN0pOOUdXRExCZFZxbGtuY2FHcS1YZ0NjNjA1S3ZKNW52RTRMaWxfa3dONGdFRGNjN25oakJGa2MyUUxTRDNybEtuUkM3dTUwTEJQbGZIeHN5dkh3NjlPSFA4UVhUMHZaYUZB?oc=5",
-   "n": 6,
-   "text": "Launch headline, Sep 2026: \"India’s Alcobev Sector Enters A Decade Of Structural Growth\" (BW Businessworld)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMmduOXN6MmlQRkRSYjY0UFRaMUVGMld4bG1jbjZrNmhfcldXOWNybW10OHRHeG95cHZXSDBVRmkzdVBHdGFiQkFLZUF4SEhOY0N4OUszUHVPdDdJQVhIdVdrV2JhOTVMN3ZTYXpxNm1IM2xFenByRERyQWtUS2dMdUt1WG1vVDBKcnRlTGRPS2ZvbzUzMjc4UFhqWXUtMkZHYkpodGNUVTNSX3Y1WUlCbGQzT2FQQWVjR0pkWVh4d2xKbTRKdDRZVFR5N0hsOEw3WWZ0aC0weEtMYUM3Vm1PR3NjcTLSAeoBQVVfeXFMT0hQX3h3VWlOdkMyOGhhU3dUaGVkX0g5aHFvUTRMTjM0SVU5a1lyaW43bGI3SzFPSldacXR1S3UzZ2ljWldRNWVXVFEwNzg3RV9FUkVGTEtOZDdiaThmWFVBdEJ5NV9YRFVtWjMxZ3dEYTI1U0o1dEZVcGdQaTFOWEtzNmFnM2w5Skt6bHV0RVFONDdSV3J2MktvZ21XQzJTd1o2UlZacnQ5UlktYmdLNjBYSDlHa1JJdjJYM0lFZUlrVnJsekJnaGFjNi1pTG5MbnU5eHVyS1RNb0xBUk1ic1JUYUtjQXhVbFFB?oc=5",
-   "n": 7,
-   "text": "Regulation headline, Aug 2026: \"Cheap booze, fake labels: Premium liquor racket busted in Ahmedabad, 4 arrested\" (India Today)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzN4RDloUXB1QnBQU3c3a09kaUpKUWRINzFSMURBdWNnRmxHNWMwY0NCeXJKU2ViZzdJXzgtSnFsZ1IyZFdkTnFLSWxHS1QycWEzYlVxdmFfQ0RyQjNVRjMwT0V4cWZGdVNTMnluWFl4THF3MzI0cHhIQ0dBN2RVemZpMFp4dHFETkJ1NmJSZU5FOWlnYlZNbmxfTG9yemxET05XOEhDRVB6SWNX?oc=5",
-   "n": 8,
-   "text": "Regulation headline, Aug 2026: \"Why Is FSSAI Cracking Down on Liquor Brands? What It Means for Consumers\" (Open Magazine)."
+   "text": "Companies named most often in business headlines in the last 12 months: Carlsberg (20), Sula (12), Amrut (9), De Beers (8), RADICO (8), Diageo (8)."
   },
   {
    "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Mahura (Jan 2026), Kohinoor Reserve Dark Rum (Dec 2025), single malts (Dec 2025), premium rum (Dec 2025), vodkas (Dec 2025), BuzzBallz (Dec 2025)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOeXhzSWF1UWIxTVYteDFXYmZqN0p0eUZBNUFrcWVUZVp5eG83NlE3cXBuVGNWbjItMjJ0QXJtNW9RalhLV0lEc2NUODhTVVpBSmdINjZtLXZZb0NnU0tqem55Z0NSZlJfbXFNZnp6Q190SDBKbnRsYlV1a281TFpYbTd0MU9vdW9LOUxOQ1NIQzJJdU1Xc1hvYjhwZTF4eXhwRnZYMHRpV214UVI5VHNNa0t4UjRVeENHWEw1TlBLVXRta19Oa2w4d29RckRjNFd0LU1FM2FyNnZ4RENwYVlfMGZ1RXhOT19Ub2hzeU5JMHo5ZWRjdGs1ekg5OTBCXzA2RmVaU1Znd1FkTWpuS2lNZ9IBlgJBVV95cUxOSk5aWndWWnFzYVJsWEpBck94ZVRGUWw1SHNMcHBDMURDY2oyMGhrdVpZZkN5Slo5czlmM200QndZMzk3T1FLTXpvSHdFVjBPVDdoQ2tFd0FkNGVSU2R3cmlEUG9Yd2Q2NXRrZEFOT3ZNVUJrSU8xcWVvWmFhQmtXNkxoN0FYZDMzeFMyRDFaQXBzWEVHYkp3X1Frc0lBTmc4YzRSQU9pMHYtSUgxUEhsNFE2ei12VWpsbUxhLWxwVE4yTGxXQUhscmdndExUWTNRU1hFNzRVZGNyNnZuX09HeEVjbHlNMTRIMDdia3lrVjlacUVTUERpNEUtQkMzVjUwaDBtWmQ4YXNock5OUkt4b3ZGd0RfZw?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"DeVANS moves IPO timeline to 3 years; expands brewing capacity, bets on gin, herbal liqueur and RTDs\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0thNVJQa0dpTk16aktiNzFRWm1UOVJNcEN6MGNmVzFKcE5mdlozSU0yZ1R3U2puZVA5NVNxRGJNclZ4aFBsNjdZWThWLUVReVdYZ3QyYlZOOHctY2ZLaVBaWDVEUEdFVXFnLXNHd05YRlFOUEJZSmYzOHpnNTlEbzQ5ZUs0NVk4ZmJvNUtXSkF4cjhyWXhrTFZUM2tZdFEyT1kwd1g3YlRZWGx6alBRaURtWl9jQmM4VXZsdk5Fcw?oc=5",
+   "n": 7,
+   "text": "IPO headline, Dec 2026: \"Carlsberg India IPO fully subscribed as investors bet on premium beer market and growth prospects\" (Tekedia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPLUNYUWVXSUN4Z1BJLVE3SDhZWFdIYl9GdHZtYS1sNVJKVmZ4QWgtdk1XbURUbzNXc2luVXRmdTFzdEhFNmZkU2VTZUxWNUlTSWVsR2JXZUZiMnYycTY5ZHVTalEyOHRWcG91cTRQTkF4OFY2cmplQTJFMjBqa0hDRHpwY19RNDRiT2F0NkNBQVVrT1F4OWJ3UjFkcW9OSTJkN29yVWtyUHVFM0NlVXdDelVXM0kxNmdoNi0tUklnd29VNVNXY29LLVFXUXlOSXRCWTFWeEZVcllmbk9MLVpvbFVTdWxmSXVFSDlqektkdGJHbWdHdTJFdGdwUTE0eVFBbnNkMk9R0gGLAkFVX3lxTFBDZElIQkpzejlIeENfdTY1eDRnTExnanJXZ0VXRkNlU0ZObERhbS1JWDV5alJRLUp5RUQydDdKNHFMZDlZSjVKbFAtRUJpWEFFZ0tBeVI3MnpsMGllcTI2bmNnb29wbnBIbDRjUFN4WjZ3cWowem5WMUxrSHhtbUZZSFNPcVI1RHJGZ3d3bjhIdWFOVFdFV3pza2NWUGlTT3cwNlJQS3FkVVRGTXRqeFlOeEhYSXVtTTJKckNMWEhpX082R0Z6RXdBODk0U3kwQXY2akN5b2F1RXRWRHEzYzlVVGNQUWFsSGtKQzR4QUFMaG5ydjJWcjZMdzllWHJQQjZvZmJ5Yzljdk13SQ?oc=5",
+   "n": 8,
+   "text": "IPO headline, Dec 2026: \"Carlsberg India IPO booked 1.48 times by Day 2, NIIs lead demand; Should you bet on the beer major’s issue\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPLUNYUWVXSUN4Z1BJLVE3SDhZWFdIYl9GdHZtYS1sNVJKVmZ4QWgtdk1XbURUbzNXc2luVXRmdTFzdEhFNmZkU2VTZUxWNUlTSWVsR2JXZUZiMnYycTY5ZHVTalEyOHRWcG91cTRQTkF4OFY2cmplQTJFMjBqa0hDRHpwY19RNDRiT2F0NkNBQVVrT1F4OWJ3UjFkcW9OSTJkN29yVWtyUHVFM0NlVXdDelVXM0kxNmdoNi0tUklnd29VNVNXY29LLVFXUXlOSXRCWTFWeEZVcllmbk9MLVpvbFVTdWxmSXVFSDlqektkdGJHbWdHdTJFdGdwUTE0eVFBbnNkMk9R0gGLAkFVX3lxTFBDZElIQkpzejlIeENfdTY1eDRnTExnanJXZ0VXRkNlU0ZObERhbS1JWDV5alJRLUp5RUQydDdKNHFMZDlZSjVKbFAtRUJpWEFFZ0tBeVI3MnpsMGllcTI2bmNnb29wbnBIbDRjUFN4WjZ3cWowem5WMUxrSHhtbUZZSFNPcVI1RHJGZ3d3bjhIdWFOVFdFV3pza2NWUGlTT3cwNlJQS3FkVVRGTXRqeFlOeEhYSXVtTTJKckNMWEhpX082R0Z6RXdBODk0U3kwQXY2akN5b2F1RXRWRHEzYzlVVGNQUWFsSGtKQzR4QUFMaG5ydjJWcjZMdzllWHJQQjZvZmJ5Yzljdk13SQ?oc=5",
    "n": 9,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Alcoholic beverages."
+   "text": "IPO headline, Dec 2026: \"Carlsberg India IPO subscribed 2x by Day 2, NII portion booked 5x ; Should you bet on the beer major’s iss\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzBhQUg2b3p0cGg1RURkUDFWRWVVZXEzdWFIOXdTU2lQS0JOTDZkWFRhLTVqR1lBdTZ2eDVxMnNOQ2xzQ1Z6MXZTdGFLWURsaFlHekhLWmVDTDdmZjdCZ1lCaGEyLUluMk1TMDFnRS13N3pFeGM4R2l2dVdKdHYxd2JKbXZQMWlQbzdWblZ5TzJlOV80ZHFBQjBJS09LUQ?oc=5",
+   "n": 10,
+   "text": "Funding headline, Dec 2026: \"Carlsberg India - IPO - Subscribe - A structural beer growth play at an attractive relative valuation\" (EquityBulls)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOSnN2SE8wcUNmU2hReTdIamlxdG1yZHM5d1ZiQTVmS0hyQXJSOVR4V3B3OHM4ZHVjRzdwcHFTZVZvVVZxVzZ0dkUyQmNKTG8za3p1UUJOWUhObDA1UV8tUl9raDBYeUM5ZV95TVFSZTRLX2N5bDVrd1Y4ZDdWWXNWWTAxUFRVbUx3cUYtZjhaQWVLNzVnajVuY0xYaC1MNXZvQl9MNGQ4dHM0UXpBcnJfbjRKODMwR2xSYWk4SHNDUkk0V1VDRV9tUFBKR29OMUt4dll6Sm5VTkNsN2czY3JkSlhlbXNqd3p6NXdMbVlpbWd6bi1QcG8zUXRILTJnOUxkY191azBjSGJVZXZCakt1LXNTWUZLYjJTMmtHcldhT2pkbGdMUlHSAasCQVVfeXFMT2RfVW9XNmRnMUZOamFydXg3d0RvMGdiVXlvTV9uLXYxR1hxblhvbURIcEFOQkpwR2paWG5keHAwVzZ6d2VWNEF2VjZxX3FfOWlxUDhST1NhVkZ3bTZFV01JSURfMGk2aTZaNmZRa0FsTmJrTFVfZXYzQmdoLTBfYm9VWlh2czRXVHAxWVNzTnBUcHVUeVd3QXBvRjB6NFBHZmw5aTJzd0dVVHFWRFp3VmZ0d2NCajU5Tk1Mby1VOGZpd2V0S2U0TVJYSFhySDdENDlJMWVuX0JxZGpkUTdyX1FHNFJqajlCMmtHSGNfSGI2cEpaVG8tSUVUWWZsWFdYNHZ6YWc5MU5ZREFRV2t3UTI3T19GRkZRcUlkektJUGdpbkppcHFBRThmTWs?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Varun Dhawan-backed VICE targets Rs 150 crore revenue by FY28, enters RTD alcobev market\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1BRRmtSbGpJakVIMDNNeVRoN0l3di1lWTE3Y184TmNtbWowUkJsa05LRnVvZmZORjJWcWJxM1FXalMtNjJwMVdEQllabWU2aHJfbkN0ZWl2SDdfUXFGcXB2N284WjE5aGtRVURBQnNVc3c5MW9MWWJ0Tm5KeVQxZ3dKQjNxU1dWQVRvNGlUMm1FVk9kVGZzLWRpNFdJbUhtT2lSd3JiejRjN2xRcEp3dkdiUDVDNmliOC1jcmNkMThjdUZ1VXVqSGJEZVpGWGllUHdxYTZjTHbSAeABQVVfeXFMUFNHQmVBbkxsVDh0aVhMZThPSy1RSENhVFlOMFVMblhlaV9fWGNNVk1ibmphMkdFTWY3Z1pubmJJVGZmdFQ3NnVzRy1jbURpMGlXWkpGR1ZHMnpUekZYUkphRnZSMmN5WGdXTk5NckV1STNQTHhYR0RtaXZLWm1NekJIYXBkZkNrR0pYdTY4SUVqWU42M1BqRl9nWm9aWDFBWHhTUjkyYndRS25sLUpieVJ0VnQtRVpQMnVzeXBlLTk0NHlaTlpQZVZIb081ZXhnUUpBVWl6eE53WjNtcEtKQXc?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Assam Minister's 'Safety Over Revenue' Pitch After Backlash Over State Launching Liquor Brand\" (NDTV)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWJCT3pIeXlVQUkxSk9VeVhoRFlkYjhaYjhaVFRMekd4Nlk3UlBTeVdjZXF5S1JIOHVRLVVvdzZ5QW5QYWhFdkFCX2VFbWxyOHV3T05lLVJVS3g5Q0U1UDVBcVd2ZHlPVjJJeURodGMtMy1jZDlfRG04MmlpQVl1T05aNlktdm4zU015bW9ycUNiZEFi?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Hendrick’s Launches Another Hendrick’s Gin in India\" (The Whiskey Wash)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUm1USVRqNzd3YU1Ib1JHMENmaTFfM2U0aGozVVF2Nzl5MkFZc1R3SEt0c1JvSzVwRzdZT1gwZEF1b0xSTFlBMUItb0ExMVlVTEF3czBCRDF5SW5FdllPaUJJdnFkVWZPMTlkX0VHWFZOclNqeGxLLWpkdHgxaS1pSDBiSV9PQ1B4bk5xMHA1NFJVYjZfcHVNYTdIVzNSV2txV1p4OXJ1dXRuc0FVMExqWFo1VlZ0UXdhMDg1c2U0czhlUTJSakloRVh0TnF5c1JCa0pZbElzbnpmVERqaTBsNtIB5gFBVV95cUxPbUZQX0JXMl93WGZrelVHbnp1RVNFMC1jQWFnRjVhUWIxSU1OZjBBNjdtTjY1MUQ2bm9YUThENHByWnQ3a1MxamRRbEp6eW4wclA5N1FJWnFUSG0tbi1DUmd3dXpiaW5HNnYxQ1htbjFhU0pINEM2WHBIbXE5UlBXRXFySjZxbTVORF9ySWgzYnBiSEZKU1djYnkzTVctYlRoTmVFbmhKT3puZkZEUS1oNVk4RnhoVEhmbnF6QnVYeDg4RUlXTkFuODhGT2RveFU2TVRDR1VyODJXMnNJZEctS3JkYkZhQQ?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"EU FTA sets up working group on spirits; Indian wines get duty-free entry into Europe\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOM2NGS3huLWwyM2dBRERySTlnTlM4SkJOcGlSdGtUUHJTc09kTjROTk03LWU4YmMyNUh6VlFESzRXMTZpYWJCcHBqNFFlZ1JUVHdNVVdrdlo5SWsyTzRBM2pVYlIzMGJnMUprUUZiY243QmFpcy1sNUF1N3FVclg0UFZVTndWNXkzWTlpcTBZMlBLYWh5OWFaemo1dlFUUmZHNzJjQXBSX3JBTU1sSk9sbEE2dTJSd2REZnhCLVlYUnNoSjNubFZpU08tN1VWTy1BZGRhcUNVTzZ0Y2t4T1I2NExrbkp3QVZ3V0tHOWhlZnY2Rmc2U2ZmZ3hEOXA5aTdDMXBXYW1B?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"How Much Scotch Is Actually In Your Indian Whisky? Diageo And Pernod Ricard Would Rather Keep That A Secret. The Regulatory Battle With FSSAI\" (Inventiva)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGVNQ19Kbjg1REtlRzlVOHBoeWViSDhyTzFvWnRfN0htUGlYQUFsaUNiOGV6SG11bldGZXdTS0U4UGQ5aWEtS01jcXRYTTNiMVlzamExcVAyUlkzY2xvOU56WVUxeXpTSVZzaXNaTXAxT3k0ald5X0FDdDNaSS1OZmphYkJ2YkUyZVNJcEd3V0NJZGl6c0JGV2VEYjFBcjZWa0ZfLUNGdUtkcjkxSnFPYmlZQjN3dFBhc2FJ?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"What’s really in India’s whiskey? Drinks giants fight disclosure rules\" (CTV News)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 38 funding, M&A or IPO headlines and 39 new brands named for Alcoholic beverages."
   }
  ],
- "facts_hash": "73a05d41f6e5",
+ "facts_hash": "a0bde6ef9d07",
  "id": "alcohol",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Research on Indian consumers of alcoholic beverages includes 20 papers in the database, with 4 published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Most often named drivers of buying are price and affordability (6 papers), brand image, trust and loyalty (4 papers), taste, smell and sensory appeal (4 papers), and perceived risk, privacy and security (3 papers)."
+   "text": "Research output on Indian consumers of Alcoholic beverages changed +28% in the last 3 years vs the 3 before, with 66 papers published since 2024 out of a total of 240 research papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Monika Alcobev (4), Angostura (4), United Spirits (2), Diageo India (1), Pernod Ricard (1), and Basil Alliance (1)."
+   "text": "Buyers are driven most often by income, age and demographics according to 64 papers, followed by perceived risk, privacy and security in 42 papers and health and safety in 41 papers."
   },
   {
    "facts": [
-    4,
-    5,
-    6
+    4
    ],
-   "text": "Recent headlines include an M&A deal where Diageo India arm United Spirits buys 10.08% stake in liquor startup Nuvola Spirits, a launch of premium whisky, alcohol-free RTDs and flavour innovation, and a sector entering a decade of structural growth."
+   "text": "Companies named most often in business headlines in the last 12 months include Carlsberg (20), Sula (12), Amrut (9), De Beers (8), RADICO (8) and Diageo (8)."
   },
   {
    "facts": [
+    5
+   ],
+   "text": "New brands called out in the news include Mahura (Jan 2026), Kohinoor Reserve Dark Rum (Dec 2025), single malts (Dec 2025), premium rum (Dec 2025), vodkas (Dec 2025) and BuzzBallz (Dec 2025)."
+  },
+  {
+   "facts": [
+    7,
+    8,
     9
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for alcoholic beverages."
+   "text": "Interest is rising as Carlsberg India IPO headlines note it was fully subscribed, booked 1.48 times by Day 2, and subscribed 2x by Day 2 with NIIs leading demand."
   }
  ]
 }

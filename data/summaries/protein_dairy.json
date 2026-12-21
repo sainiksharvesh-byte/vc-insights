@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:47:31+00:00",
+ "at": "2026-12-21T14:36:23+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,35 +10,46 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Heritage Foods (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Hartman (1), Heritage Foods (1), Epigamia (1), Noon (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmFpYUNLTDBHUDNNbVJUTW52RjdtY3htV1F2UGF2VUxUVzVQclNrSWZycmN0QTFPeTl2cUlhZ0h3bnM4Yk44RS1JZ0xRN0puWW1vRjdIVTFvck45Y3VJZnBxNjg4QnRzcjhhdWliRnlFb0t2QmdLMGZSSmRMdmtqeWZQUmZ4V3JGLTgybkxMRWhadzFobmpuTlE5RUE5S2l0T0lZcHNpZXM4U3ZQbUE?oc=5",
+   "n": 3,
+   "text": "Launch headline, Nov 2026: \"Hartman to launch frozen-shipped protein yogurt drink in early 2027\" (Dairynews.today)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 4,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for High-protein dairy."
   }
  ],
- "facts_hash": "dd4ee8d46723",
+ "facts_hash": "16348dc87e81",
  "id": "protein_dairy",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
+    1
    ],
-   "text": "Heritage Foods is the company most often named in business headlines regarding high-protein dairy in India over the last 12 months."
+   "text": "Research on Indian consumers of High-protein dairy shows 1 research papers in the database with 1 published since 2024."
   },
   {
    "facts": [
-    1
+    2
    ],
-   "text": "The database contains one research paper on Indian consumers of high-protein dairy, with one published since 2024."
+   "text": "Companies named most often in business headlines in the last 12 months are Hartman (1), Heritage Foods (1), Epigamia (1), and Noon (1)."
   },
   {
    "facts": [
     3
    ],
-   "text": "There are zero funding, M&A or IPO headlines and zero new brands named for high-protein dairy in the last 12 months."
+   "text": "A launch headline from Nov 2026 states that Hartman will launch a frozen-shipped protein yogurt drink in early 2027."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for High-protein dairy."
   }
  ]
 }

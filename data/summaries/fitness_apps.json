@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T21:11:28+00:00",
+ "at": "2026-12-21T14:22:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,25 +20,30 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Google (2), FITTR (1), Fitbit Air (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Google (2), Aarogya Setu (1), FITTR (1), Fitbit Air (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Aarogya Setu (Jun 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3dFWS1fckJOdlU5R2lCWnVqWDRqYWZoOEN3UEFudm96c0tKOENEamFOQ0RtTTZVWDZjYU5lR1RJU3BsNkU2QXUzanJOUDdEa25SamdmMGNFYmhXQmRYcW9pMWdxY25DU1VNZGwxRlRUd19PN3lQUmJLQ0xNdXdJR3RwelVoYXR0VDFhOUNGLVJfZjFsY0FJekFoY0NrVXpPVHM1aElfMS1GWTFJQ0VvTi13ZUp6Nmc3Y3pSZXBkcUnSAccBQVVfeXFMTWdienJ2TWVEYWd0WE1NcEY2ZnNyQUloMlBid3JPNlJKZFlWSGZnbGJ5Ql9tdXE1RlUwTE03b3Ytc2lpUzNiYl9RakcxQUU3cGFCdk0wc1RCTEQyVlVPTEJ0Z0hRbjNFU3IzRTlBM2xiZzRlbzV0YXNPdHdZZnphV19ZeExWanNUMmV4NHhZNTZTSnF1SllWQzVHdjRuZXY0YU5GQUtZZm9PajI3YzJ4d0RJemNwbWFfYkxMVWkyZldNcHBXRUJvQQ?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "M&A headline, Jun 2026: \"Rohit Sharma buys stake in fitness app FITTR as equity partner\" (The Financial Express)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDRwQVdvTUhnTUdJaGxkVWtVSFFVelN0ZnUzaXltaERlWVJHY2hCcDU1dnZtUlJHWWhpZTBTYlFEVXhZWHVGaU94SDlkOTl4VGhoWmpvV3RHTWdvckhhQmRYTGhvZ0pmM2VicUhqd3lwVmk0Tmt6UG92Sk94R1hydDR0UFNCUzdWOXpHV0pWUUpuR0s2b0ZybC1tSF81YUFya042NWdud0tJRVZ2dGtjcERfTTlKMmlYdDVJOWRIbVbSAcgBQVVfeXFMTndweFk4TjZ5QXNUU19jel9sWVlUTTdPMXU5b3VUckpFQzZRRHVrMnlleG91WnFoUEdBbHN1dkZEREdfN3BzVFJQZ29KY09QWU0tVVhjTUFzZXVlM05ObF8wWEJ0a294U3IyZ0h3LXctbnVoNncwSko3Q1EzUGxKTUM3aG5SSkdNd3NPd2htcW8wanZPV0U2ckZueXVnQnlZNVVVYzhyN3RpaTFaZ085am92TEhncEFsWFZ6ZjRiMklHM2gyUWphS3g?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "Launch headline, Nov 2026: \"Stock Market Today: This Smallcap Stock Plans AI Health App Launch. Do You Own It?\" (NDTV)."
   },
   {
    "link": "#entrants",
-   "n": 7,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Fitness and health apps."
+   "n": 8,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Fitness and health apps."
   }
  ],
- "facts_hash": "ebbe7e1fb9ba",
+ "facts_hash": "f488eba10791",
  "id": "fitness_apps",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -50,12 +55,6 @@
   },
   {
    "facts": [
-    1
-   ],
-   "text": "Readership for Fitness and health apps dropped -51% in the last 12 months, performing 23 points worse than a typical product which saw a median change of -27%."
-  },
-  {
-   "facts": [
     3
    ],
    "text": "The most often named drivers of buying are health and safety (21 papers), price and affordability (7 papers), brand image, trust and loyalty (6 papers), and quality and performance (6 papers)."
@@ -64,20 +63,13 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Google (2), FITTR (1), and Fitbit Air (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Google (2), Aarogya Setu (1), FITTR (1), and Fitbit Air (1)."
   },
   {
    "facts": [
-    5,
-    6
+    8
    ],
-   "text": "Headlines mention Rohit Sharma buying a stake in fitness app FITTR as equity partner in Jun 2026 and a Smallcap Stock planning an AI Health App Launch in Nov 2026."
-  },
-  {
-   "facts": [
-    7
-   ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Fitness and health apps."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 1 new brands named for Fitness and health apps."
   }
  ]
 }

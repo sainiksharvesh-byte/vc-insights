@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T21:01:15+00:00",
+ "at": "2026-12-21T14:15:05+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "23 research papers on Indian consumers of Cash on delivery and returns are in the database; 15 were published since 2024."
+   "text": "28 research papers on Indian consumers of Cash on delivery and returns are in the database; 17 were published since 2024. Research output on the topic changed +113% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (8 papers); convenience and availability (8 papers); price and affordability (6 papers); quality and performance (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (9 papers); price and affordability (9 papers); brand image, trust and loyalty (8 papers); quality and performance (6 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: JCB (1), Zomato (1), Ovantica (1), iPhone (1), MOVER (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: JCB (1), Zomato (1), Ovantica (1), iPhone (1), MOVER (1), Cars24 (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc3g4UGRuU090NnRGSk9pNHduel8tTEFiOFlDWVhJcUlSR2ZRRkVuZ0xyODh5Mm5nNEhWaVQyVW4zcUs3UUltQ1N0cnA2LTZJQXpOTnRIaGlWNk5tMTlBWktPeGxxOEg5RHBqdm5DUnk3QVQtN1ZfcnhsRXNxRlNBMUtEbGg0S3AwdEJJa0pCMjc3TVBuRDVmT2FQaHJzck9iVXROWktzbjlOOF94TndpTFdSazdOZ3FraHpYbnkwMnE2YW1WZHBnRVlR0gHPAUFVX3lxTE5Yelc4T21LMW1GdlQ1aGtnOTFIdkxJUWQzMjFxVDVvRHBEbGhTYkZ5SXpPTlFvVVUyZmhWWURsQ094YjNxWkxfNGFpeUs4M2xxcFRKMGFUR0ZQWnhkNHAyemtDc0pPNW1TZ1VCcWpDT01POGN4M013YjNVbzRTc1NEWlE1NmI5enR0NWxYa29mT2ZSV0Npc2pmLWl2YlJBZ1J5MTBzd0RNTUdCRHNzRGpOcXhQaXVnTEZiSVZKd2U0MDY2TnBZNHN2a1ZHaldRRQ?oc=5",
@@ -33,33 +33,33 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cash on delivery and returns."
   }
  ],
- "facts_hash": "c99e222b472d",
+ "facts_hash": "678663eb7bd8",
  "id": "cod_returns",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    2
+   ],
+   "text": "Research output on Cash on delivery and returns changed +113% in the last 3 years vs the 3 before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Cash on delivery' was 19,644 in the last 12 months, +0% vs the 12 months before."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "Research findings name brand image, trust and loyalty, convenience and availability, price and affordability, and quality and performance as the most often cited drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are convenience and availability (9 papers), price and affordability (9 papers), brand image, trust and loyalty (8 papers), and quality and performance (6 papers)."
   },
   {
    "facts": [
     6
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cash on delivery and returns."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Readership was 19,644 in the last 12 months, which is +0% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Cash on delivery and returns did 27 points better than a typical product."
   }
  ]
 }

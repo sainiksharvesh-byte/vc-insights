@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:26:55+00:00",
+ "at": "2026-12-21T14:14:28+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Car care and servicing are in the database; 2 were published since 2024."
+   "text": "5 research papers on Indian consumers of Car care and servicing are in the database; 3 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (2 papers); family, friends and social influence (2 papers); convenience and availability (2 papers); quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); family, friends and social influence (3 papers); convenience and availability (2 papers); quality and performance (1 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Maruti Suzuki (1), CarYaar (1), Roadside Assistance (1), The Car Edits Pvt Ltd (1), Gloss Commanders (1), Hyundai Motor India (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Maruti Suzuki (2), BPCL (1), CarYaar (1), Roadside Assistance (1), The Car Edits Pvt Ltd (1), Gloss Commanders (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS29mU3V4M2JrbHZCTWU1aXpNeTdVSXhDZVdFTFJmTUJSdlpQd0NKamZaTEliR2F0bmNsaElvUzJUZTJqVXZNUW5JU0NnaXgxTVZ5dGlpRWUybjZTZ0I5TnQ3NkZGYThsYUlSd0w0YlFOVnluQU5SYzRPRHJJdVRqQzJxVGZCSElsaFVnOWttazZqX0JLbkIycEx1dTJmM19zc0VjelRrclc0bDJOY1FNb0ljQjgzanByQXo0Z2oxejNwYVdLaHNnNmtRMVptMXhjUHc?oc=5",
@@ -33,49 +33,43 @@
    "text": "Launch headline, Sep 2026: \"The Car Edits Pvt Ltd Launches ‘Gloss Commanders’ to Set New Benchmark in Car Care, Service\" (ANI News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXQ4VVFDYkstV3NuVnZPVmJMd0lHRGRWSGhrOGRhUUIxTk5xNGpHVUd0RXpOV0liOU1qSUpLWktXTlFJVGZDZFpWaXdHcmQybnA4Qm1NWEkzU0VEajRrLWp2VUxXQ19YN3JfdXFqZ29UQWRkNUowbFQzQ3k2MHRacU9ONFpIX0VtM29HNlRUZnRMR0tsS3FlSlFLY2JONS1nNTEyRVhwN3BOUk9sOFBKQ2dB0gG6AUFVX3lxTE1ld2d4cjhRZEdrRnAyWE5HZlFEM0ZidmZoTnM3OGRkMVM5QnNBQ0w1ZnduV1MyMEItWTNsZ3NON2sxVFhudkJDV2VuaFlEaVFrbzlYUmgxblhDTFJsS0I1SnM2TWVNY2dXendpZzlFS0RPaTdTcXplNXJOSmU3dW5xTVJWR21TR1lxSUlrYm1jbm1Tb01Hd1VSV0ptZHRSWWtCZUF3Mm9qT3U1UEQ1VWlVY0Fqd1VoS2ZKQQ?oc=5",
-   "n": 7,
-   "text": "Launch headline, Sep 2026: \"Hyundai Motor India launches 11th Nationwide Free Car Care Clinic\" (CarDekho)."
-  },
-  {
    "link": "#entrants",
-   "n": 8,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Car care and servicing."
   }
  ],
- "facts_hash": "40d522164292",
+ "facts_hash": "ee74581edb3c",
  "id": "car_care",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4
+    1
    ],
-   "text": "In the last 12 months, Maruti Suzuki, CarYaar, Roadside Assistance, The Car Edits Pvt Ltd, Gloss Commanders, and Hyundai Motor India were the companies named most often in business headlines for Car care and servicing."
-  },
-  {
-   "facts": [
-    5,
-    6,
-    7
-   ],
-   "text": "CarYaar launched roadside assistance and doorstep car services in Dec 2026, while The Car Edits Pvt Ltd launched 'Gloss Commanders' and Hyundai Motor India launched its 11th Nationwide Free Car Care Clinic in Sep 2026."
+   "text": "Car care and servicing in India shows declining interest compared to other products, with Wikipedia readership dropping 41% and the category performing 14 points worse than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name brand image, trust and loyalty, family, friends and social influence, convenience and availability, and quality and performance as the most often cited drivers of buying."
+   "text": "Research indicates that brand image, trust and loyalty, family and social influence, convenience, and quality drive buying decisions among Indian consumers."
   },
   {
    "facts": [
-    1
+    5,
+    6
    ],
-   "text": "Readership for the English Wikipedia article 'Service (motor vehicle)' dropped 41% in the last 12 months, with Car care and servicing performing 14 points worse than a typical product."
+   "text": "Recent activity includes CarYaar launching roadside assistance and doorstep services in Dec 2026 and The Car Edits Pvt Ltd launching 'Gloss Commanders' in Sep 2026."
   },
   {
    "facts": [
-    8
+    4
+   ],
+   "text": "Business headlines have named Maruti Suzuki, BPCL, CarYaar, Roadside Assistance, The Car Edits Pvt Ltd, and Gloss Commanders most often in the last 12 months."
+  },
+  {
+   "facts": [
+    7
    ],
    "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Car care and servicing in the last 12 months."
   }

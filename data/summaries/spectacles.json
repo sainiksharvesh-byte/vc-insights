@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:11:46+00:00",
+ "at": "2026-12-21T14:39:59+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,12 +18,22 @@
    "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); health and safety (3 papers); appearance, self-image and status (2 papers); perceived risk, privacy and security (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "#players",
    "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Google (1), Audio Glasses (1), Meta (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc2wwUV9hbHlVSTA3ZFI1WnROWF9zbXNaNzF6a1UwQXl4bzUwcVh3N3pCYXI0Tk5fMFlhakR6dnVCQjQ3bHE5Tk1XOUNxLVVxd3hPWG5fend3aUhZc2hwRFdSaU5kUFVGelRMZkZ3eGE2akRDUkJvelpTbERBNU5Cd1pFeXN1dmlieENlalV6TUtzQVFaZHk0dDFZU1B3VWZLS3NfeWZvZEFWTkM5bnNQY0ZoTFdHVEIzZjZlVVJ2YW4xaVlLcU9lUXVsaUljNTRQZXpoaW53bmRVUzlHN1RZS1lVUmxHRF9sNFRfUUtUZw?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Jul 2020: \"Allowance of Rs 50,000 every year for spectacles of Bombay High Court Judges approved by Maharashtra Government\" (SCC Online)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Spectacles and frames."
   }
  ],
- "facts_hash": "92be94549301",
+ "facts_hash": "95cd8e35a00c",
  "id": "spectacles",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -37,7 +47,7 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Spectacles and frames changed -8% in the last 3 years versus the 3 before, with only 1 paper published since 2024."
+   "text": "Research output on Indian consumers changed -8% in the last 3 years, with only 1 paper published since 2024 out of 10 total papers in the database."
   },
   {
    "facts": [
@@ -49,7 +59,13 @@
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Spectacles and frames."
+   "text": "Companies named most often in business headlines are Google, Audio Glasses, and Meta."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Spectacles and frames in the last 12 months."
   }
  ]
 }

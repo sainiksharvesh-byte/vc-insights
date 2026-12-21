@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T21:29:12+00:00",
+ "at": "2026-12-21T14:33:37+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -28,27 +28,22 @@
    "text": "M&A headline, Jul 2026: \"Marksans Pharma acquires German OTC distributor ABCnow GmbH for €892,384\" (BusinessLine)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOHgzWEFLRWNOVVVaSmpBcy1kN2JGYmt2YklDeWJwdjZKSHpWZGItc3BXUXdQS0tfTnBMS0FpSmpkQ3ZWQlZEZVp5TnF4RTFXbVJ2emVwNlRJWXJyaFlFWlNpNlUwNEZvWVNabUkyM3RrUHdsZkJPdDdjdWJCUU9fN2ItTlh6MUMxdE1OQklsTm9kQ3pNbVZzMHNlYzllampMRndUS3lHOS1sR3dSWjhjSkNEZUlvQUY0eEtHQ2xuMUFCWXdrOEZGckFVUHdic2xWSmpiSkRnV3VvU20xOVNyZFlIckFLWmZBWGk0eFdMN3TSAfYBQVVfeXFMUGdJQ0haSzE1Tm5MT25fYTRGWXZSbnlfZjh4d2VxRHlHUC1nOUg0RE5ULU5taDFHYTNiNnRkaG1DSG5NWkxRWkVGNmNZQ2FSMGtSOU5GMjFHUGpmdU1DNEozUVBZM1lScjc3SjA2WERmMnpUbE1XT0taQjF0YW1YRzlVYzZqOElhRjY3VVRpYUd1RzQyemQ0bnhEejJ6YXU5djhVYVg3WTRuNU4xcEtxZGtpdDJKN0NMMC0xZ3NnMi1fNXZ4SDRzREpCbUk1LTQwZkJMVHl3dldvenFNNUt5Qm5Fd3VfX295UmJ6NHYwNVNuN2ZVUEx3?oc=5",
-   "n": 6,
-   "text": "Funding headline, Dec 2025: \"ED Probes ₹100-Crore Codeine Cough Syrup Racket, Tracks Funding Trail, Mafia Links, Benami Deals And\" (Free Press Journal)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSUI0NEVrMmRnY0VGaF9ubDNNejZOLUxLdXF4SUdSdG93R29VcFhsQlN4YlVMd2MwMFVwa3VoTWtnTk9HZWgxQlh1T3dSOUNkT21TYTQ0am1LUGhObmpGUEFreHNQRkJTc3dWU1hqbHgwczIyeV9EMV9nYjBsNHliUWxEakZ5ZTBzdzF6dVlTUDdrRG9EanBuLVBwTDVuLUJmQVJDSU9SQ0NqRE8xeWlQVjZvX2RGbFJHTHFJNW0weWl2TUZpemhJOHVGX0hJZ1g2NjItb2xzOTNWVm9TeWxkbWExSS0tUdIB6wFBVV95cUxObGhSYXdGNl9hUFZNNmJrUF9OWkotWFV0bnhfYTB2b2lONUVBdDlJR1NBRmJWQzlVelZWaHhhbUpRUk44OHZDTWpiZ2owbHhiVWRkVUtwbktZQ09FT2RRQm9pVlhVamZYVmJBd1BMZll5cmlCNm5hMWtsZmZBUmlIVWttZUpCRnpfVHdnNXVtSl8xNVB2LWN3UHRYclE3U2JtZ05lTlJRMWNzdTJ0MjdwSHR6cndvcHF3cHRTTDNpYjVCbFpFamdmVW9wRVRXQnpfUXEwLUJhenBoU3BtbVB5R0ZYdl83YmxiU3hr?oc=5",
-   "n": 7,
+   "n": 6,
    "text": "Regulation headline, Sep 2026: \"India plans red warning labels, school-age child pictorials on cough syrups to bar under-4 use\" (Livemint)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmZwYmZOY0p5djB3bUloeEJJTG9HXzZzWW1QZGJ2S0lKeHlwdWhYVzlWYVQzTmw1UmdLdWdGcmlqcUM3c0NHQUdLclFsZXpKdW1IVlRvRGxqYkg3MEo2REFhR2JqcHFpemsyMDZfay16Zy1faDY1R1BSWWtVa2o2YzNaQ2RwaGo4bElmQUR3?oc=5",
-   "n": 8,
+   "n": 7,
    "text": "Regulation headline, Aug 2026: \"RBI UTI Mandate: Big Shift for OTC Derivative\" (Kotak Neo)."
   },
   {
    "link": "#entrants",
-   "n": 9,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for OTC medicines (pain balms, cough and cold)."
+   "n": 8,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for OTC medicines (pain balms, cough and cold)."
   }
  ],
- "facts_hash": "11d7973473a3",
+ "facts_hash": "a96e9e507ee9",
  "id": "otc_medicines",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -68,13 +63,19 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Win Healthcare (2), Marksans Pharma (1), and ABCnow GmbH (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are Win Healthcare (2), Marksans Pharma (1), and ABCnow GmbH (1)."
   },
   {
    "facts": [
-    9
+    5
    ],
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for OTC medicines (pain balms, cough and cold)."
+   "text": "A M&A headline from Jul 2026 states 'Marksans Pharma acquires German OTC distributor ABCnow GmbH for €892,384' (BusinessLine)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for OTC medicines (pain balms, cough and cold)."
   }
  ]
 }

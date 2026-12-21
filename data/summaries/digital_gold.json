@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:30:07+00:00",
+ "at": "2026-12-21T14:18:44+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,22 +10,22 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "59 research papers on Indian consumers of Digital gold, crypto and alternative investments are in the database; 45 were published since 2024."
+   "text": "167 research papers on Indian consumers of Digital gold, crypto and alternative investments are in the database; 127 were published since 2024. Research output on the topic changed +184% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (24 papers); family, friends and social influence (14 papers); convenience and availability (13 papers); usefulness and ease (technology) (11 papers)."
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (58 papers); brand image, trust and loyalty (22 papers); price and affordability (22 papers); income, age and demographics (22 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: BitDelta (4), Coinbase (4), WazirX (3), Binance (2), CoinSwitch (2), Jio (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Binance (4), WazirX (4), BitDelta (4), Coinbase (4), CoinSwitch (2), AlphaPepe (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Jio (Oct 2026), Binance (May 2026), BitDelta (Apr 2026)."
+   "text": "Brands the news calls new in the last 12 months: AlphaPepe (Dec 2026), Jio (Oct 2026), Binance (May 2026), upGrad (May 2026), BitDelta (Apr 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HWEh1SnFVSGRWS2I3aWlINFVjTmRPdDVtWlFlSEpYeUNadXFkdmR2dmtSNE53MThxN3BJb2xLWHhuQ0VOa3dHRl9CX3NQRzQ5a0pBdzN6MA?oc=5",
@@ -53,58 +53,74 @@
    "text": "Funding headline, Jun 2026: \"Ahmedabad: Two more held in Rs 226cr crypto-terror funding case\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFlpU3pIUWtPWnZGZnFBVnhfMldTZlRjTkRuMXo4VEhUSnMwck1paWtDZVdvN05PRENtaUlLR1pnSGdpOEZnckVXQk5XdmN5blVKYVFxN05xdmdER0xqbXByNkZ2cHhaaDNkTDhpMGlUNFNWU0RmWi1BaDZxS0pKQnNNcGhBNFZDREVYQ3BYOXY5WkpFY2hjOHh4NjJlMW0yRFlZMjZ5UXlLY3JSOWJ6V05EMDJ5QXRVdW1hUUVKcjNOZi1kdGdKaExUT2JwVmJQMk12cVRnYzR1UzVuNU9NVG1yWWZoMW4xYjVxM3lTT1RuM0Y0YVIwMVBGd9IBggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUUtyeWMxdGhZZGhxcEhnQ3JfVkRfRGl0bnJERkMwa2kzU1JiZVJUWWEtRC1NRjctTE42c0ZlYk54SGprY3o5YVlHSGpDVEhzNVNiTnNtR0szaXV3WWdDVnJ2TVEyYy1qTnItaGxvMFhjQTRvUktQM0NOS2htdXNCRWIwQXd5MVpMdnRTTlkyTEM5WlNnVGxmdXNtX3E4OHc0U0NrNmZTWFd4Q19lOGtnMDBYZ3lzNDBUYVI1dVhZNnhIVmJWOVNEenFTbjZJTDBlU3pySExvVEU2M0V3aHBvX9IB5AFBVV95cUxQR3c1YlV1b0NMaDZGRmpPRjJVUGlwS3BYM2JiWENNZVpfSHN6NnJfUUtMOG5XckFTS0NBbXhDczg2dlB3bFVqRDBQR0prNldEWTIzeXdhMXFTQWZJS0xvMy1MOGI3MjE0V1NJNkVUOVNZbFlrWHgtSjl5NnBsUHA5LVVIZF9EYmVoLURRQ082X1lBdnBtUU10a3BpSzBPTHA3eHZjV0xGbjQzNGFOVHFnQzhmekEtZEpyZWw0T2VEbFQ4dXVxbW5TSFAzRklOYXVHX01icmlQX3lmRFNtOTJCTlQ0WGU?oc=5",
    "n": 11,
+   "text": "Launch headline, Dec 2026: \"Best Crypto Presale: AlphaPepe Triggers Final Countdown to February 2027 Public Launch With $3.54M Raised\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFlpU3pIUWtPWnZGZnFBVnhfMldTZlRjTkRuMXo4VEhUSnMwck1paWtDZVdvN05PRENtaUlLR1pnSGdpOEZnckVXQk5XdmN5blVKYVFxN05xdmdER0xqbXByNkZ2cHhaaDNkTDhpMGlUNFNWU0RmWi1BaDZxS0pKQnNNcGhBNFZDREVYQ3BYOXY5WkpFY2hjOHh4NjJlMW0yRFlZMjZ5UXlLY3JSOWJ6V05EMDJ5QXRVdW1hUUVKcjNOZi1kdGdKaExUT2JwVmJQMk12cVRnYzR1UzVuNU9NVG1yWWZoMW4xYjVxM3lTT1RuM0Y0YVIwMVBGd9IBggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanc?oc=5",
+   "n": 12,
    "text": "Launch headline, Dec 2026: \"Binance launches $10 million program to help crypto prepare for AI-driven encryption threats\" (The Indian Express)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSnlpdFpHUHJQbl9lcWJ2dE5yNVBIcDducWp4ZEVrZ0hYbXFNY2JBZXo5R1hsT0pUOVZYczNTMC1jQUxBeEF3ZWw2eVJlMmlSRDZEUk1IMFYzamctQ1ZiVmlXNGZxb2czUEtIaGVMVFBxNVZUYXlTdUVWcm9UQUUyQndpdlFWN01WTGkwZzBlNFpLUUdYT1VnN0dEM2hra0U5d3F0Y2hvVVZ5SWtRLUF2TjVBYi16Zw?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"Bharat Web3 Association Launches Self-Regulatory Body for India's Crypto Sector; Ex-Secretary Rohit Kumar Singh to Chair\" (Elets BFSI)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQjUwdXpUeGtQSXJVUk1oOWtPYW9tcV9XWjRKYlNuN2lDWGlSV09NR0hZQjhUYVhOczlNa0laNVNCRmtKa3RKdUx5ZmtwM2VQVThPS1RsNEVIRXhfcmNtQnpIQ0lrS0RJeDNnd25BVUo3b3hEZkdvQWNzNk5kLTFPcUp2THhlb0g3aDFweFFkLUFPY25WVEJTdEpYbS1HWUNFVUluXzFfdV81cUJaa0ZzaUpsUTNHeFJwN29rRkRrQTFFTkgtbmxVcnJMdnhpU1dkaGZHM1BnSXVqVWs?oc=5",
-   "n": 12,
+   "n": 14,
    "text": "Launch headline, Oct 2026: \"BharatPe Launches Festive Digital Gold Offer With Rewards\" (Passionate In Marketing)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUpXUFhvVWtSX1JxSVgtZllCN2dvODdaN2Q4QUR2N0R2b0Z6Ykg0Q0lwUFFVTFU3U0QxYkJyNDJyQkkwaENnckt1dGJWcy1mM2ZLdzRWNEV5azV5RS1Yb3FSZjBkWmpMeUd0Zko5akVOdzZzZXZXXzQ0NlRWWW12SlFQZk1KMFIzUXV4c3JKY3RQYzl1RnRHT3BhSC1vUlRXOGRucl9GVlpQdw?oc=5",
-   "n": 13,
-   "text": "Regulation headline, Dec 2026: \"Crypto Anti Money Laundering Laws India: FIU Rules\" (CoinDCX)."
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRVVjQUxCTlR3Rk1XR2pMcjFFMm9WczdLRTJPc2VCR2dMMnB0UGpXcmlFRE5OeFE4ZVJiWVRkSHRTdng4eC05cHJnbDc4X3FPeTJwTEVhbzJ6QXlVT0Q0bDVFaE1BYkpFMHNfOGFCa181djhvb3BnTVBGNmpDLXpESkNkNFRkcUlzWm9lTkZNX0RBRmZJN3JQclZZWjRJbkc2cGpGc3dFM0pqN0tuUm5ibzNqSTFGbzZRQ0ttUEpncUp4cjRyT0ZGSWZYSjZyVnhWeXdpd3hXZnMxLXNDTUczQ1h1blE2UUZaeU5ZNENkS0tzNWY2U3lGQVBDdUN2TzFX0gGGAkFVX3lxTE9pQ3BnTGU1NXVZT2lla2lQRTR5ZmN1bFpPZi1DQmpEclFSM0VGZE9oWnI3NHJHR0g4Nkw5RGxjYTI4N0UtRVMyRmQ1V080NW1HOWVHdl9PWURfLUwyWV9obG9YVnlxTmI3bWJUc2EwclVPeEJrVWRqWVNIbjFkdmhJcEhRRUs2Z1RBUmpHTlQycFFJREVUXzZtbXhVaWVlTGJQRWp3RWphOW9NQzQ1ZHRHYm50STlsMFREdFk3dzBQVnhhV3N5MmVqbDlUaUYtMVgzOFE5RGFkY2hnb0p2QnQ0MU9mMlVVRGpWejdlY1lTbzQ0SHBRUElQNEY1cUtOcElrU0RaeVE?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"ED traces Rs 14,000 crore in crypto transactions; findings could shape India's crypto regulations\" (Moneycontrol.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkxDdDRfanFvT19JcVpCazVtRHVRdFdzVTZidlJOZnVEZlk5eDlVcVRiRlJqRFRTNmtJSFRsTmFLN1FxYzFuaWNFTTVOTkt2RDAtaHFHZnNwNno0czg1ajZ1VmdrVjg4SmhhcGp5OVltUlVySGFNQkRlM0FGYUJRNFZsc0xUdWRYZXE4dTFIZmRneDAtalBzcndxc21xaXo2czJIbQ?oc=5",
-   "n": 14,
-   "text": "Regulation headline, Nov 2026: \"Democrats Urge SEC to Withdraw Crypto and Tokenized Stock Rules\" (The Crypto Times)."
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0ZGeVlVNU1mZm9XOENzSnpWdU93VE1PUUlDTUlhVVA0aHdxdkdobmJsRWtsc3RYeEh2cFhXTG5Ld053NzB3QlJlMzhIMTJjcm1RQzZiRFJMa0NfMnJCSUhUNEJsWnM0djJnWjRTMHREOURjNUZ4TGp0amJuSlRaazk5cDNHYjlMc1BxMS1KVC1WckpwUHVmV0lGMXR1bVdocGw0cTdMQUhINmdOeXRhRVk2dw?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"US Crypto Regulation Explained: Clarity Act, Crypto Voters & What’s Next | Carrie Lyn\" (The Crypto Times)."
   },
   {
    "link": "#entrants",
-   "n": 15,
-   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 3 new brands named for Digital gold, crypto and alternative investments."
+   "n": 17,
+   "text": "In the last 12 months the database holds 13 funding, M&A or IPO headlines and 5 new brands named for Digital gold, crypto and alternative investments."
   }
  ],
- "facts_hash": "263a407ebe21",
+ "facts_hash": "f82ef5e97fdb",
  "id": "digital_gold",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    15
+    2
    ],
-   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 3 new brands named for Digital gold, crypto and alternative investments."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "Brands the news calls new in the last 12 months are Jio (Oct 2026), Binance (May 2026), BitDelta (Apr 2026)."
+   "text": "Research output on Indian consumers of Digital gold, crypto and alternative investments changed +184% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (24 papers); family, friends and social influence (14 papers); convenience and availability (13 papers); usefulness and ease (technology) (11 papers)."
+   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (58 papers), brand image, trust and loyalty (22 papers), price and affordability (22 papers), income, age and demographics (22 papers)."
   },
   {
    "facts": [
-    1
+    4
    ],
-   "text": "Readers of the English Wikipedia article 'Digital gold currency': 6,543 in the last 12 months, -54% vs the 12 months before; the median product changed -27%, so Digital gold, crypto and alternative investments did 27 points worse than a typical product."
+   "text": "Companies named most often in business headlines in the last 12 months are Binance (4), WazirX (4), BitDelta (4), Coinbase (4), CoinSwitch (2), AlphaPepe (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are AlphaPepe (Dec 2026), Jio (Oct 2026), Binance (May 2026), upGrad (May 2026), BitDelta (Apr 2026)."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 13 funding, M&A or IPO headlines and 5 new brands named for Digital gold, crypto and alternative investments."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "at": "2026-12-12T22:41:03+00:00",
- "dropped": 1,
+ "at": "2026-12-21T14:37:38+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -10,115 +10,118 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "42 research papers on Indian consumers of Ride-hailing and bike taxis are in the database; 26 were published since 2024."
+   "text": "68 research papers on Indian consumers of Ride-hailing and bike taxis are in the database; 45 were published since 2024. Research output on the topic changed +107% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (16 papers); sustainability and ethics (10 papers); income, age and demographics (9 papers); quality and performance (9 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (23 papers); sustainability and ethics (14 papers); income, age and demographics (13 papers); quality and performance (12 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: S1Z (3), Bharat Taxi (3), Vingroup (2), Sahayak (1), Grab (1), Rivian (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: S1Z (7), Green SM (4), Bharat Taxi (4), Zoomcar (3), Greaves (2), Ather Energy (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Sahayak (Dec 2026), VinGroup (Jun 2026), S1 X+ (Apr 2026), Bharat Taxi (Feb 2026)."
+   "text": "Brands the news calls new in the last 12 months: Maasi (Oct 2026), Shakti Energy Storage Portfolio (Aug 2026), Green SM (Jun 2026), VinGroup (Jun 2026), S1 X+ (Apr 2026), Bharat Taxi (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTRLWHR1a3FZWTdkN25PVEd0N0RYNE1rajRUR1FmTE9lUGp5UHlYRkI1T19vVk4xX1B1Z0VmTHFBS1hFeVRYZ1p6bDRnaFVuczlxV3VsdE9kZHNLc2NoQW53TElnZGp1WE9UNEtIOFZFOGt1VlpmWXpYa3VlV1BBeEstZm9ZWE15T3dXaGZfc09UTmY4SlYyY0NNTjJVV25GTC1TZ0RaZEUxQTFx?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Ola’s $66-Million Default, OYO’s ₹3,350-Crore IPO: When Startup Debt Comes Due\" (Open Magazine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDYzdkI0QUd3SkMxczR0ODVPQ2NrTFNvV19oeEZWVTdHdkVHTjlpcldoaEZmSlNFUEJyNnBSdi1naVBQOElueFdjbk9CMzh0S3Q3MWZPLUhwY3FBcHR3WjRaQzQ2NHFYdmNPU200UnB5cE56NUpkZm91WkVYVjZ0U3hzV3k1RGszb09OTFFiQ3VCdk5WaWpCSGRleFh3cDlPRkxEaVUwY0RtUQ?oc=5",
+   "n": 7,
+   "text": "M&A headline, Dec 2026: \"Ola Electric: Mukul Agarwal picks 1.09% stake in the EV Company\" (India Infoline)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMzFSemdUYXc4QzJrejFNZHczM2pnN2JFb0dKNHRUaFNIOWNqTEItR1BZamRuM1Vid3Bta1djUENiZ0h0RDVqOElRRDl2enU3dm9XNFhKc1JRaU0tUGtkZHZBeUs5UlZpS01yaDVvN3ZRcS1uNEZnS3hVZG1aSERIWGMxWHBCYUZLQXBNSnZLTXlnNXl6MEZVYVI0OEJmeWE3S2J6YmRCby1qdlpKSkpzSG9Hem5lZl9tTG9rekVqOWo0anhIa0Q3TzZqOXhUaUZGbUNLbGdqZm9LUkx3WlY0U2swaWFMSU1memljWEp5OXVUTzR4VGJPZWZpZ3F6bkNkR08yREdUMXlsUzJXaE5DczR6UlrSAZoCQVVfeXFMTWFFdUtJNkNNMGk5NFVKUnlfQ25sSFZmUWhDY3hFbl9IdXZrbTRtMnBrYkJGYjJ6WldoQmtNc2FoR3JqeExxTUY0MjZkV3l2akNwcTJwb3VfX01NNDB5dkdvMmlrelFWcGJZUlFxbnY2dXA0S1Z0bWp0dnlxWjAyM2RpbzFhdGtmb0FXd2RGd2diNzYtRlg3N3hpZzN6VHg2UVV6RGI5dUwtbktQMUpEaTdUV0NaNU4xazJOTU9fME5hY0t3THF5b3pzS0hGdVBNMmlJWnA0ZVhnbl8ybjJtYk1sY2lFNEZqMlFJcGxHVXAtUlBKWWF5a0xOTE9yb1RTOGg2ZFVuVm9lNmVBTFVQVFlwWlBJN3otZkRB?oc=5",
+   "n": 8,
+   "text": "M&A headline, Nov 2026: \"Best EV stock to buy: Ather Energy vs Ola Electric Mobility; which is better profit-making deal? Investors guide, target\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRG5JSWRlbUN4RnZZVVJKcEhpblV1ZWVSNl9NTHVZdVQyblE5UDFfU0FFak03b3NHUXl6c2NTbVVHNDVVVU5nS2JoYURPUnVFTjk4ajR6VXhuS1p3b3BTdUpfbmpENWtRNmxpTzJsMDVfZ1lINU1RcVVxWWZZa0pjM0RmZk1mcldkX0lpTWphOXI5SHpSUWM5Z1NMLThtendDTlZHb1QzcDc2ZzB2Y1B3ZS1Kb1FQSGw1TThNazZYVTcwQ2hL0gHKAUFVX3lxTE5Ta2kxNFBDUjBDV2hVTF9tdEsxNWUyNEFUelRqaUlDdGFSYWgtUnJRWFVRbFE3SXhrNU9ReWJOQzJLWDkyZGhPQjA4WDVvT2ZoMzBzRkQzX21waGdiaG1fNGtlUjJqU0h5N3llVDhxVmRxcmplZ19iNlFtbGxrWjNxdXZVUktURTJHTjk4NVViR09aOXp2X3ZyTHBhc2tHcEc0eGkwN1otNnUxaW9LWEpyWGoyLUMtR1NqaGRrdER5ZGZheTlVaW13enc?oc=5",
+   "n": 9,
+   "text": "IPO headline, Nov 2026: \"Anthropic IPO enthralls India's uber-rich, but where are the shares?\" (Livemint)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOanBpbmFCLXpvQlhaTmlDRVhVR3NXMnhCVHRZNTJCbC15STJzanBHdW1IV0lnX2JRdWV6MEdnOE03TlZmQm04aUJXdEZHdW1WUGFDVjBZbUs0Y01jWE1oelJrY1lxTnk0NDNQdGlBUlhlemVfMTd4Qm1peWQwanJpMnl1YndiTnoxQzVxNklpbXFFYlhyOV9Hc1hvV0FCcExuUHZBaWRGTzJUbURvc0N1OTROblZnWFlta2pUR2toODZoR19UUWVkbFA1b0NWajRTTlNTRGk5WTRHUG52SldpRkxyRW0yZEHSAewBQVVfeXFMTmlQWmxqR2d4LS1zM3NOWmJpN3M5RjZPaUtjbkxkRzJyQTNKV0F6RUNMRzVCOHZ3NXp5NnFPTDZRSmptZlVKcGtEbUxtbkhSZ040ZTROb01VWkFXZmQtaklkZ3I5WEg1LVpUUWQta183cW16c1VGX1pKWDRhQzhLRGEwRm9ZVHQyOWR1R2tIME1ZVWVDQnVGSjlXTVI1N281eE5KdlFxNXprdkZ2MUtDa2RzeU5mV0VZc2hZZnA0QWlHNEdHZklpRjJpcmJza1NYYlMzSWhrUHpmM19oUS0zZlRaRmZrVHBCT0Z5RkM?oc=5",
-   "n": 6,
+   "n": 10,
    "text": "Funding headline, Oct 2026: \"Rivian says it's on track for $250 million Uber funding by year-end, R2 demand strong\" (The Economic Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFRoM1Q5WUJkQmM4MmlrSjB4dHVGT2pOeTIyZjdJVkRtYzlGY3I0dHFGeks2dHc2OHZzRG9ZRU5zNGl6bTBmcnZRMWtaVFd0cHFnMEM2ZC1TM2JzRUd2ZER1ZGUtWEhCdTVETUlubmFZOGN6NWZmNDRkOG53Nmd4TW1VeWVEOTdLLUpNbGZudTRINTd5TXZrSS13emhFRnJqN1BR?oc=5",
-   "n": 7,
-   "text": "Funding headline, Sep 2026: \"Uber invests $10M in Indian fleet operator Carrum at $168M valuation\" (TechCrunch)."
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWExJcG85RS1PTktmNkdDTUlPay1raElQWXV3TkU3ZmJyOFVjTi1ja1VFcXZBUlZsekJ1R1VoQVpxUldmQ1B5VjlaSXUwZTRmcHp0QVhydVVrdFVnVzNwRG10OTVTX2hjUzFpVHJLU05SbF81OUdzSHhEbFozYTl0ZUhiR2ExN2lXX3FnTkc5NjY0c01odkxLcVFlZ052TkVuUGItVEZ2RGtteFlsbkJkNzhkUTR3aHUtZko5ak5zcldyckFTZnFVXzh30gHPAUFVX3lxTE4yR2dPSFB5MDNvWWNibTFIYzgyVWIzOWtIX1ZLWjNMQVlfajRSUDNqUk5pQW52eEo3SklwTjJjMEdQRm9OUm81V0JiUFNGbmNvWDcyZUhVbG1HN1BMZ0NqOFRiR3JDdFR0VW82UGJNcEd2d2V0RW0wSnpDRzFWZ3NTN0xBQlQ2cWFSaTloYVl4Nk5ZTk1KcUFoZ3hTVWRiLXNmYXIzYTA4MjRfU25XQWVFSWYwWV9JWG9FaXM2VTJmcDVjS1p4Q2xCTUdRMy02OA?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Uber India’s 2026 Travel Diaries Unveiled, From A 25-Hour Ride To 77 New Users Every Minute\" (Free Press Journal)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXBKcTAyZWJHMUpYWmZfZmRQYVlRU2M4ay1hLTBGbWZrc0tkaUkxY1FJRThiNVRadENxNlM3RlJEUlpQcVdUcnVKMVljWmhvZGRxcEoweEFXM2xBbTVSLWk0Y21pcmJ4aTQ5NmVPaUVjTnhUZ1hPTVpzUDNuWWZtWGtTc1JGREY4LThmb2c4cjRrQU0?oc=5",
-   "n": 8,
-   "text": "M&A headline, Jul 2026: \"Uber to buy Germany's Delivery Hero in $14.8B all-stock deal\" (varindia)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXU2UG9PcnUyZERPWXFFS3I4b3Y0Z2pHRG9jd1lSblEtOXkzc08yVWN0aG5reDNvMU9MSTM5Qm9OTGFrU2tJR2RlcDVxTklpeEJiTFVkQ2p1ZW9aa2hBSFRqNXd6T0NmMWVsdnVFQWpveEgyYXZ1U2lVdkFSckI1aUZMb2JVNUtYNHk3Tk5rY01hTWNkdHRoWFhJMzJTSVhDZzgxR2xrcVFoMzN3Zkhz?oc=5",
-   "n": 9,
-   "text": "Funding headline, Jun 2026: \"Ola Electric QIP Oversubscribed; Company Raises INR 780 Cr\" (Entrepreneur India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vS1dCeGg2dHRMQXhZcU9TeHpERjVYWG1GMzItOUJRaG5sdkVXREdKaDVpdzc5eWpfeUdCS0dXN1JYQzdNOTZENTRmdDRfZW9TMU5iOVRBaWxWT29uNGt4Z1RFbTVOSGxXMjB0ZzV4ZVI3bzJGdDh5akFUOG8?oc=5",
-   "n": 10,
-   "text": "Funding headline, Jun 2026: \"ONDC Raises ₹220 Cr From Uber, Zoho, Paytm\" (Inc42)."
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwRndMeHBOVjhneC1xTjZnbi1ubzczbXYxcnpiZEItNndoRHZ0dnFZeDRSc3FyN0FaVVR1cW1Bajc4dTFLTGoxbFF4SzZrem80cnFKbHVPME1PUWcxMVl6TE5HZDU2NXRuWWo4cEZQNEtuUQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Vietnam's Green Electric Taxi Set to Enter Chennai: New Competition for Ola and Uber\" (LiveChennai)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2FqdEhObk9HQi0tQnhqVVZTMUJGbi1nU1JkLXZ1VGJSbEQyMjMtTHlsc0J2MGQzX2szV2RoNWVVT0ItblFNYVFzMEJsRDU2TmJmU20zUHZ5S1dxRjdZVkJONDlWd2E1M0NScHc4UzBsb2xTTDgxTGI1d1BPcFFIVmxaWXhPWm94dFFjWVV3Z0xzbFpjX2JNQWd1NjlwMVBJbG5vamhwMDFCWXlzMDJibWtIMzljYnpTRVE?oc=5",
-   "n": 11,
+   "n": 13,
    "text": "Launch headline, Dec 2026: \"Uber launches Sahayak at Mumbai Airport\" (Motown India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1paWNyc3BqNGdoVERscEJmUkJDXzJyODM3UC02OXBwWV9TT0dJbDNIdHczZVdRUVhlLXcwRnA2UmdNdFFhMW55YmE2SkxZT2NyM2c?oc=5",
-   "n": 12,
-   "text": "Launch headline, Nov 2026: \"US-based Uber has introduced a feature called \"Connected Journeys\" in Delhi, which allowed commuters to combine metro travel with first- and last-mile rides in a single journey plan through its app. The company planned to expand the feature across India in\" (Instagram)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDJlUjZwcGhXdkRLWEV6WXlNM0VKaktrWDlFeVFCMlBKLWQtdEF4X18xbnc4M1A2a3RzZ1pBek9wU3p0U2Q0Mk5hOElTcmRjZkEwVUpISWhKMzB2OGt4ZDhqNk9PRWJEekJURUdaUnJCS1hUcEtzVy15dTZSR0c0dHRrRFpQQ1M3Z3BodUhpQWx5NS1mOGF0d3oxN1Q4eGw5LXk3SDdsTDDSAa4BQVVfeXFMUDZjSnc4M2FsMzhwbHh3UkhDaDdVNDZSdzVmLXhiTXg1dm1haVdIbm90Y2wwX19FZlhyTHF5ZlFmWmNOZnJRNm5lX2FqRUlMV0lvMkRaeHEzN1Yzc19vaU1yczgzdUZJYWFWdXk3ZHNQU3NSUEVvelotSFdLWWp3dFBKNE56WXcyaElqUUtVOXFETzR1cXdoNXFsZlFROTFhWkpQTXM1MWhPNlkxOU9n?oc=5",
-   "n": 13,
-   "text": "Launch headline, Oct 2026: \"Uber launches subscription passes for 20 lakh drivers in India | Tap to know more | Inshorts\" (Inshorts)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12TUJiR1JvWDRvZ3lwbHRTVU5XLVJZMlJJcklZNlR0UllPVWl6eUU4ckFJSHV1X2RjaHRQNVhmM0E3VVViWVRsTEs0ejZDcW5jNGc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMWJHbk5fdm50UE9ycWRWR2dzOU9QdDVYQVNnMWhweVRuZEZwa2t0V1A0OEFwRmwxYmNqX1hpNm5SZGg1UnB2R0l1TnBvRkR0aGRydUZPQ3R5WXFHVll1MlNIWXFyMWRiMzljUE9sOS1tOVFsV2dIRVQyVTZ2S2daQWdZUkhnbGp2ZEVPNTVsdkJXckN6NWdnaTNlNlR2aXJDODJhSVllT3c1NjRfalZNZ0xWT0U5SzlNdmN4YWFCSGF0UWl1YWY00gHMAUFVX3lxTFA3WTV3YVZ1bFdhQURFWXFoQkQ5NVZQTHBvMERlZE5LVWlGRkhDcTlyb3IyZ3YzM1VrSGR0OU9YdkJQQVlPaXpwOS03cFkzeHBNSjVVRVQ5MU1RcUdnVFd4a2U5V2c4bFRjOW9QMjdFeVJNdDl5TjZLS2YxOVlzXzZDR1FKUjNGMlk1a3BfbERKLXdoanRhdmtPbHdWSWIyUmVrVHBCQ3c3X293dFd3TzgwOXlBRUIyR2pZU1o1alF4ZGhFampmNWVpdnRiSg?oc=5",
    "n": 14,
-   "text": "Launch headline, Oct 2026: \"Uber launched new earning opportunities and safety initiatives for more than 20 lakh driver partners in India at the third edition of Uber Pragati in New Delhi. The company introduced Flexible Drive Pass, offering subscriptions ranging from six hours to 180 day\" (Instagram)."
+   "text": "Launch headline, Dec 2026: \"Ola Electric slips to 6th as Greaves enters top 5 in electric two-wheelers; see top 10\" (CNBC TV18)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUUJ1RE5BS05tbWRRRzdyRUtLOUk1MVh1QzhGRno0eTU4cmNGdnUyZ3VwREp1dHA1N3ZOVEdfS0ppckdLeWdsR0tZdDRkcll0VUd1T2NKaDdFdUZaN2pmUDhRdGpYR09SVGRtaUJKVE5uS0NhZWxud2VMZmdObEFoMU5leURENXR1Qk83c0dQQnlRWEdkeGRCXzNHVVFKWUJTTGFoTW5Ram1wWUJHQVZFalJ5TXdPazQ4MGt3Q2h4RXpIVGdqckctdHRrLXBaN2xCRzZsb3k2dmF0QnY2b3BYb2NrZ2Fqb3EyZ3JXVVU4VdIB9AFBVV95cUxQbnFtbjVnQ3h0dk13UjBLLXVSQVl2UlFxVS0wUndFbXJRemhUUnpZTGd2NVY5RklzY3o2NExoQU5OMDRmdFJlX0JRYzJKUzFmLS1rRG5md0p4TXYwYndEU19RVFNKdWtvbkJOT2ZhYUNvVHVxZzFycjB2UDJvVkd5dUpEZkxIZEprSWctR3RjbkE3VTRYeUZHeTY1MlRkZS1HclJCX05sQzE4WGFYMms5Z1lwbmw1ajd1SlpiQUtHS25RbmxBLTlCVGJZV3NyeEREaHItQVB6Mkxhcl9tRTVDc0IxRXpDY19TbzlKRzRWVGdzWmNR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd19SZWtMR1J5aEFRSlBjeDFhdkVFQjFYX3F4UnBFNGJKT0dJeFRCaVl2d3hEbzJuMlFUZXpoV3lZYjhkZU80bUFIcTVVM3djLVRlYkp4YmIycXI1a2s5MzVCeHRCU1VGQWJ5WlhTQWZGdG4xOER3NnV4aXFLcXR0bGpXRldFdDlDdDBlTzNIekF5R1A4LWFVdkpzQXNuQV94cjhVRUU3QlNrc3Z2TVlsYlBBUFBNaksydjlDaXVRajJJQkE0a3lvbEF4VDZTNllXLVZOOA?oc=5",
    "n": 15,
-   "text": "Regulation headline, Nov 2026: \"Ola fined Rs 10 lakh for seeking extra payments before rides are confirmed\" (The Economic Times)."
+   "text": "Regulation headline, Dec 2026: \"Zomato, Swiggy, Blinkit Riders May Need Yellow Plates, Pay Fees Under Maharashtra's Bike Taxi Rules\" (NDTV Profit)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWUtKRnExenZ3cFk1Y2JjRzdSeEUyVFFTUE1pSHZvU3lZcnJLNl9ISnZUbTVmOGU1c1I0S2h3Mkh1dnRmc1V0V0VOOC1kcmU2cXc5ZEdsb2RUZ0RvOUNDSERXbGFfZjR3bnpUdGR0cWFva1ViaHp1X2p0RDR1cXNXU205ZkNjVnIwbEw2OXBpeC13ekg5ekRNWV9WLVZqbFBoYlJsNENwUl9rSEk3WkZucksyZnpwbUJKaTBsWVVILVpGdVFpUVZEU05zbU5SNXNmNWZR0gHYAUFVX3lxTE9RN3J3aWdDZlZLUjFDRER3bm5MVElUT2NpekxBdTBrT3dVNmF3U3hTMzFUazNIY180Q21fOXhxYUNOcy1OU3c3YUpFcGxPRjZ4Yk9jZWN0N3RHOTlSdW9MTkp3d0lOc3psd1g2VmtGc0NXS3ZSUUJGd3ZkLUZEQW1kdUZqOFBaLWdNSHRuMF9HWHR6VGF1T0w3R0paOVc4cmtNSmVJeVF2a2lOU2J3R2FIUkFCWEFsazFIdXlGLVJZQWNUVFphZVBVemptZlNxc2pDbURhSTdnOQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaWhEbzJSZ2Y2dU5XVHJzbUh3SHk1bE1pMUh2bmpmSVlHejBrN01FZmhqZVhqaFV0WGZXX1RQMnBYRTFjemZKbjktQVN4eGdBSTIxLUgwVUVzUEp3QnRyYTNZM1lhTTBSU2dIUTV5NzFScTJpXzZHOHYxYVZRanlWcnA5Q0tkbm1WaHRHVVhFVXhFTFRLTUgzVWNvMXY2c25Q?oc=5",
    "n": 16,
-   "text": "Regulation headline, Aug 2026: \"Bike taxis pose safety, insurance concerns: Karnataka to Supreme Court\" (Business Standard)."
+   "text": "Regulation headline, Dec 2026: \"Uber in India 2026: Delhi NCR has most rides, Mumbai rules nighttime trips\" (FlipItMoney)."
   },
   {
    "link": "#entrants",
    "n": 17,
-   "text": "In the last 12 months the database holds 10 funding, M&A or IPO headlines and 4 new brands named for Ride-hailing and bike taxis."
+   "text": "In the last 12 months the database holds 21 funding, M&A or IPO headlines and 9 new brands named for Ride-hailing and bike taxis."
   }
  ],
- "facts_hash": "ac177355e3a6",
+ "facts_hash": "ae29656eb5ec",
  "id": "ride_hailing",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4
+    1,
+    2
    ],
-   "text": "Other companies named most often in business headlines include S1Z, Bharat Taxi, Vingroup, Sahayak, Grab, and Rivian."
+   "text": "Research output on Indian consumers of Ride-hailing and bike taxis changed +107% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Ridesharing company' did 3 points better than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name price and affordability as the most frequent drivers of buying, followed by sustainability and ethics, income, age and demographics, and quality and performance."
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (23 papers), sustainability and ethics (14 papers), income, age and demographics (13 papers), and quality and performance (12 papers)."
   },
   {
    "facts": [
-    6,
-    7,
-    9,
-    10
+    4
    ],
-   "text": "Funding headlines mention Rivian seeking $250 million Uber funding, Uber investing $10M in Carrum at a $168M valuation, Ola Electric raising INR 780 Cr, and ONDC raising ₹220 Cr from Uber, Zoho, and Paytm."
+   "text": "Companies named most often in business headlines in the last 12 months include S1Z (7), Green SM (4), Bharat Taxi (4), Zoomcar (3), Greaves (2), and Ather Energy (2)."
   },
   {
    "facts": [
-    15,
-    16
+    5
    ],
-   "text": "Regulation headlines note Ola being fined Rs 10 lakh for seeking extra payments before rides are confirmed and bike taxis posing safety concerns in Karnataka."
+   "text": "Brands the news calls new in the last 12 months are Maasi (Oct 2026), Shakti Energy Storage Portfolio (Aug 2026), Green SM (Jun 2026), VinGroup (Jun 2026), S1 X+ (Apr 2026), and Bharat Taxi (Feb 2026)."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 21 funding, M&A or IPO headlines and 9 new brands named for Ride-hailing and bike taxis."
   }
  ]
 }
