@@ -35,3 +35,4 @@
 {"at": "2026-12-05T13:12:19+00:00", "id": "dec2455ec0e7788c", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Fresca Juices", "new": false, "parent": "", "role": "subject"}], "published": "2018-08-27T07:00:00+00:00", "v": 2}
 {"at": "2026-12-09T17:51:53+00:00", "id": "dee75b4efc51b74e", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Wadhawan Global Capital", "new": true, "parent": "", "role": "subject"}], "published": "2018-08-21T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T12:17:09+00:00", "id": "e0b90c30908b328c", "model": "qwen3.5:9b", "names": [], "published": "2018-08-18T11:03:21+00:00", "v": 2}
+{"at": "2026-12-21T12:09:03+00:00", "id": "fd3f4a43cfde0cf3", "model": "qwen3.5:9b", "names": [], "published": "2018-08-02T04:01:42+00:00", "v": 2}

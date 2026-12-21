@@ -9,6 +9,7 @@
 {"at": "2026-12-07T14:40:58+00:00", "id": "a6dbd4ef347787ae", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Beurer", "new": false, "parent": "", "role": "subject"}], "published": "2017-04-07T07:00:00+00:00", "v": 2}
 {"at": "2026-12-18T09:57:53+00:00", "id": "ae948119fcc35a95", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Google", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Areo", "new": true, "parent": "Google", "role": "subject"}], "published": "2017-04-13T07:00:00+00:00", "v": 2}
 {"at": "2026-12-12T19:41:22+00:00", "id": "af40a4b82bf99c78", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Dr. Oetker", "new": false, "parent": "", "role": "subject"}], "published": "2017-04-25T07:00:00+00:00", "v": 2}
+{"at": "2026-12-21T12:17:32+00:00", "id": "b37cdd8e86b83c45", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Duolingo", "new": false, "parent": "", "role": "subject"}], "published": "2017-04-21T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:52:12+00:00", "id": "bb1f5328abd9be9d", "model": "qwen3.5:9b", "names": [], "published": "2017-04-27T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:06:44+00:00", "id": "cca4a7b0446a1560", "model": "qwen3.5:9b", "names": [], "published": "2017-04-27T07:00:00+00:00", "v": 2}
 {"at": "2026-12-18T11:00:29+00:00", "id": "db54bd46df2c1453", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Bajaj Allianz General Insurance", "new": false, "parent": "", "role": "subject"}], "published": "2017-04-24T07:00:00+00:00", "v": 2}
