@@ -471,7 +471,13 @@
  "brand:bajaj finserv": [
   "1y"
  ],
+ "brand:bajaj finserv amc": [
+  "1y"
+ ],
  "brand:bank of baroda": [
+  "1y"
+ ],
+ "brand:bankbazaar": [
   "1y"
  ],
  "brand:barbeque nation": [
@@ -726,6 +732,9 @@
  "brand:epigamia": [
   "1y"
  ],
+ "brand:equitas sfb": [
+  "1y"
+ ],
  "brand:equitas small finance bank": [
   "1y"
  ],
@@ -900,6 +909,12 @@
  "brand:hdfc life": [
   "1y"
  ],
+ "brand:hdfc mobilebanking": [
+  "1y"
+ ],
+ "brand:hdfc payzapp": [
+  "1y"
+ ],
  "brand:hdfc securities": [
   "1y"
  ],
@@ -960,6 +975,9 @@
  "brand:icici direct": [
   "1y"
  ],
+ "brand:icici imobile": [
+  "1y"
+ ],
  "brand:icici lombard": [
   "1y"
  ],
@@ -982,6 +1000,9 @@
   "1y"
  ],
  "brand:ikea india": [
+  "1y"
+ ],
+ "brand:imobile pay": [
   "1y"
  ],
  "brand:indiamart": [
@@ -1015,6 +1036,9 @@
   "1y"
  ],
  "brand:ixigo": [
+  "1y"
+ ],
+ "brand:jana sfb": [
   "1y"
  ],
  "brand:jana small finance bank": [
@@ -1092,6 +1116,9 @@
  "brand:kiwi": [
   "1y"
  ],
+ "brand:kotak 811": [
+  "1y"
+ ],
  "brand:kotak mahindra bank": [
   "1y"
  ],
@@ -1102,6 +1129,9 @@
   "1y"
  ],
  "brand:kuku fm": [
+  "1y"
+ ],
+ "brand:kuvera": [
   "1y"
  ],
  "brand:l&t finance": [
@@ -1315,6 +1345,9 @@
   "1y"
  ],
  "brand:navi general insurance": [
+  "1y"
+ ],
+ "brand:navi mutual fund": [
   "1y"
  ],
  "brand:nazara technologies": [
@@ -1533,6 +1566,9 @@
  "brand:puma india": [
   "1y"
  ],
+ "brand:punjab national bank": [
+  "1y"
+ ],
  "brand:punjab national bank (pnb)": [
   "1y"
  ],
@@ -1617,6 +1653,9 @@
  "brand:saregama india": [
   "1y"
  ],
+ "brand:sbi": [
+  "1y"
+ ],
  "brand:sbi card": [
   "1y"
  ],
@@ -1626,7 +1665,13 @@
  "brand:sbi mutual fund": [
   "1y"
  ],
+ "brand:sbi yono": [
+  "1y"
+ ],
  "brand:scaler": [
+  "1y"
+ ],
+ "brand:scripbox": [
   "1y"
  ],
  "brand:sebamed baby": [
@@ -1731,6 +1776,9 @@
  "brand:supertails": [
   "1y"
  ],
+ "brand:suryoday sfb": [
+  "1y"
+ ],
  "brand:suryoday small finance bank": [
   "1y"
  ],
@@ -1833,10 +1881,16 @@
  "brand:udemy india": [
   "1y"
  ],
+ "brand:ujjivan sfb": [
+  "1y"
+ ],
  "brand:ujjivan small finance bank": [
   "1y"
  ],
  "brand:unacademy": [
+  "1y"
+ ],
+ "brand:union bank": [
   "1y"
  ],
  "brand:union bank of india": [
@@ -1947,6 +2001,9 @@
  "brand:yogabar": [
   "1y"
  ],
+ "brand:yono sbi": [
+  "1y"
+ ],
  "brand:youtube india": [
   "1y"
  ],
@@ -1966,6 +2023,9 @@
   "1y"
  ],
  "brand:zerodha": [
+  "1y"
+ ],
+ "brand:zerodha coin": [
   "1y"
  ],
  "brand:zeta": [
@@ -2002,135 +2062,168 @@
  ],
  "cafes": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cakes_bakery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cameras": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "canned_food": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "car_care": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cards": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cars": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "casual_dining": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cat_litter": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cheese": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "chewing_gum": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "chimney": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "chips": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "chocolate": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cigarettes_tobacco": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cinema": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cloud_kitchens": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "coconut_water": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cod_returns": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "coding_kids": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "coffee": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cold_cuts": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cold_pressed_oil": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "collagen": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "comfort_footwear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "comics_webtoons": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "computer_accessories": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "condiments": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "conditioner": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "condoms": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "confectionery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "contact_lenses": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cookies": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cookware": [
   "biz:2026-09",
