@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:47:08+00:00",
+ "at": "2026-12-22T13:39:50+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Dips, chutneys and hummus are in the database; 0 were published since 2024."
+   "text": "4 research papers on Indian consumers of Dips, chutneys and hummus are in the database; 1 were published since 2024. Research output on the topic changed +133% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (1 papers); convenience and availability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (2 papers); income, age and demographics (1 papers); family, friends and social influence (1 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Maazah (1), Veeba (1), Mother's Recipe (1), Aashirvaad (1), Kissan (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Maazah (1), Veeba (1), Mother's Recipe (1), Aashirvaad (1), Kissan (1), JSW MG Motor India (1)."
   },
   {
    "link": "#entrants",
@@ -33,57 +33,55 @@
    "text": "Funding headline, Oct 2026: \"Two sisters turned their mother’s Afghan green chutney into a national grocery brand as Maazah raises $2\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVFR4eVRzNGpDNFltSnd1WmJScS1TTURkaVNMN3J4cXhUdkpRQ1hCTEZLd0VJSXF3clJyeGhsVDBFc05jRTFoWnNlbmJ6Nk1kRHhFS2NTUk5xb2tjcVQ5SzFYelBQLVBrQzdiSFE4Mk9McnNHYV91ZC0xN1FnX3JYZkdxMUNpWFptZlRXSkZkdlg0Q1Z1QnIw0gGkAUFVX3lxTE1ZTU9naXAzcDQ2UzExUDZBMVRpRUo3S1I3a2hQMTNXQ3lSeXVfM1VVTTJMNXBuX1RYZFp6b1k0YlROVGJSYl9WYktHQ3FZOGVxeVNmTmhESWltU25BaVA2amZsVlpTc2JNbkRuREpNNmI4ZzN5T19aRVBNaU9yVVg3OHd3a1Q3S3paNVJlbDhjanB4RnNXXzNrLThjYWpvRGlrQmx3?oc=5",
-   "n": 7,
-   "text": "Launch headline, Sep 2026: \"Mother's Recipe launches Bombay Sandwich Chutney\" (FoodTechBiz)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQTgtcVduVW8tWGtEdGJLbzQ2QUpBMkp2R2R1bXNWb3hGeHFHRG04eUx1VXRZUGhTLTk5QS1SR1lVdnR6dUNtellPcXlNWHlKU0VLX1k4ek1oXzlFVXFVNmFhTUV1bDM0RHotZ21HbVNGcHZ2cU9mWUkzWHBtYm13MFY5MU5qTjZFT2pSSlh4MzJRZGdzNHpFZFJKR3Zza3Y1aDBoTHNrX2VZMHJoWVFBWG41UzR1T2pmMTdaQ3ZuZGwwWERva3RmQVdwc2Ffa1cxcjRtYkVuMEFBUWx5YmZvX01iTm9nb0dGY3dlNlNFXy02ZHp4Zl96OVdtZmXSAYICQVVfeXFMTlAyUmxNMkdTaVhPMUx1dVZuamJlNEZJbTJ4dm9zUmNtY1FJTnZLOE00WFRwdWNPN2VvV3FxWG9EU2hnZkdscjRPLU5WcHd0RzdVZ0E3SU9Ra0NXV3pBRUxGUlFfRXg0Sl9yY09Uekt3YmpwOU5lQV9rUlRXcUJreG1tVjRhWjJUUWhqeGxuZXgzcUpkT21GVlR4ZE5wRzh0YW9kQ0NOWXFSN3Z0NFZYTzBQWWR1eWZmd1FpTUFiaFRaUWZHTHNiSmJJSXJmcHJJdmFUejF0WWdqU0x6NUFTcmdxcUJQRUFCTUpwMGlRUVB0VERTaFQ0bUpDZzhGSXg2QWRB?oc=5",
-   "n": 8,
+   "n": 7,
    "text": "Regulation headline, Oct 2026: \"Uttar Pradesh bans artificial food colours in Samosa & Momo Chutney; what consumers and vendors need to k\" (The Times of India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMFAtdXcyZ3dxN2h5WWU5TDlCeU1NWjB1MWFqWnNXako2R2E5ZzlyRUhlblFHWnpEcHREMlVmYW1ZcEZIdnBybHNLR3FkU3dCcTFFellXWUNzb2N5cUdFOFMxWGpqbVZVWElnY0NuSm1wRDJBT2NXU3JqSnJqeWFSMEtONTdwcENUZHR5d1RpVzdZSlphMFNCcnlHcV9EemE0aEUyN3NFcmtTU3FzendvcVpiU3h3bkIwYWg5LV9lZmjSAcYBQVVfeXFMTWtEWUQyeFZyTV92SFFOcU8zNm1OLWlPeTIyVk95al81cEVUWjZydThuakdQbzlEZ1lZMlR5SVFnQU5xdVZIMjJ1WGx0T3V3TmtPQTM0MTB0ZGs1Y21NS1R0Q1dGVnd5ZkJfMVozZnZaZ3dGMGt5U05aZzNkLTZhekUtSkk2dWdQcTNfR0Y2REVOUEEwWWtyQUJqNTZDeHZZekZzbnFZYjFrTmIwWkh4dUdIMVFlSFdNWm1ia3k3S1ViT21aei1R?oc=5",
-   "n": 9,
+   "n": 8,
    "text": "Regulation headline, Jan 2025: \"Dabur vs Tata in court as battle over 'schezwan chutney' trademark hots up\" (Business Standard)."
   },
   {
    "link": "#entrants",
-   "n": 10,
+   "n": 9,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Dips, chutneys and hummus."
   }
  ],
- "facts_hash": "f3943baf2c25",
+ "facts_hash": "f963e549879f",
  "id": "dips_chutneys",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4,
-    5,
-    6,
-    7,
     9
    ],
-   "text": "In the last 12 months, Maazah raised $2, Mother's Recipe launched Bombay Sandwich Chutney, and a trademark battle over 'schezwan chutney' occurred between Dabur and Tata."
+   "text": "In the last 12 months, the database holds 1 funding headline and 1 new brand named for Dips, chutneys and hummus."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "The only new brand called out is Maazah, which raised $ in October 2026."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on the topic changed +133% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research identifies family, friends, social influence, convenience, and availability as the most often named drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are convenience and availability (2 papers), income, age and demographics (1 papers), and family, friends and social influence (1 papers)."
   },
   {
    "facts": [
-    1
+    4
    ],
-   "text": "Interest is falling compared with other products because Wikipedia readership dropped -31% while the median product changed -27%, meaning this category did 3 points worse than typical."
-  },
-  {
-   "facts": [
-    10
-   ],
-   "text": "The database holds only 1 funding headline and 1 new brand named for Dips, chutneys and hummus in the last 12 months."
+   "text": "Companies named most often in business headlines in the last 12 months include Maazah (1), Veeba (1), Mother's Recipe (1), Aashirvaad (1), Kissan (1), and JSW MG Motor India (1)."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:06:36+00:00",
+ "at": "2026-12-22T13:55:45+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Café Akasa (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Café Akasa (1), Cromun (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWF6WWN1Ylp4cldidDZsVEpkSWt1Sy1TdDFsX05nbjdwbGVNNmp6UFJYTjhhU2phQ1pZOGZacmZRX2JpXzBnU3ZOejczMzZGOHlMM3FRNzdTTXNLSXNkc0NCTG5IZmlNX2Z4VENkc2lBcTZoamhDVDNyR1FzMkJwNmthcmhza3hNcDJnakFYbV9RRWt5cFdwajdTNy00MlExVE5qUC1xczhWd3Rab1HSAbMBQVVfeXFMTlJIMWZUNEZiWjQyWHNuZzZCT1dyblhtR29CREVaU0VYZzliZW92TFJrYW0tX3dSQ3pRS2ZiVVZON2hlS1RsRUw5TFRJWG41dXFnTy0wbjVLSzVBSUMyV25aRzNEQUdCRU9wTGduZkowNEVISlRtZXFEcFJEc08wSVV6XzdWbXFaN1BVSEhCZ2dvWU5GODhqd21zYUFzQ1JtM2FiRjhuOVdVaGdyYmhjbU5tY2M?oc=5",
@@ -33,45 +33,51 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Packaged Indian sweets."
   }
  ],
- "facts_hash": "828d59614301",
+ "facts_hash": "232893c9da34",
  "id": "packaged_sweets",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
+    1
    ],
-   "text": "Café Akasa is the only company named in business headlines regarding this category."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "A launch headline from November 2026 mentions Café Akasa introducing a Diwali Special Meal that includes Gulab Jamun."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Another headline from November 2026 notes that Kaju Katli rules Diwali orders while Swiggy sees a rise in deliveries."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "A regulation headline from October 2026 states that Rasgulla originated in West Bengal and rules the country's GI authorities."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "In the last 12 months, the database holds zero funding, M&A or IPO headlines and zero new brands named for Packaged Indian sweets."
+   "text": "In the last 12 months, readers of the English Wikipedia article 'Rasgulla' totaled 61,368, which is -33% vs the 12 months before."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Rasgulla' fell by 33% in the last 12 months, performing six points worse than a typical product."
+   "text": "The median product changed -27%, so Packaged Indian sweets did 6 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Café Akasa (1) and Cromun (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "A launch headline from Nov 2026 states 'Café Akasa Launches Diwali Special Meal With Chollar Dal, Luchi & Gulab Jamun; How To Book?' (Curly Tales)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Another regulation headline from Nov 2026 notes 'Kaju Katli Rules Diwali Orders As Swiggy Sees 10.7% Rise In Food Deliveries Across India' (Curly Tales)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A regulation headline from Oct 2026 says 'Rasgulla Originated In West Bengal, Rules The Country's GI Authorities' (Legal 500)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Packaged Indian sweets."
   }
  ]
 }

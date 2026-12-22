@@ -1,54 +1,64 @@
 {
- "at": "2026-12-11T23:38:52+00:00",
+ "at": "2026-12-22T13:50:43+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "13 research papers on Indian consumers of K-12 edtech and tutoring are in the database; 6 were published since 2024."
+   "text": "75 research papers on Indian consumers of K-12 edtech and tutoring are in the database; 32 were published since 2024. Research output on the topic changed +59% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (6 papers); income, age and demographics (4 papers); family, friends and social influence (2 papers); usefulness and ease (technology) (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (25 papers); quality and performance (23 papers); family, friends and social influence (8 papers); convenience and availability (8 papers)."
   },
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: MobiKwik (1), Infinity Learn (1), Infinity One (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: MobiKwik (1), QikWorksheet (1), Aakash (1), GEMS Education (1), Infinity Learn (1), Infinity One (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: QikWorksheet (Aug 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM3hmOVNNdlhibFk5Z0NXQWUwX1pEVFV1MTFYQlhnd2FKSnc0ZE1LSGRmTlBmbWROR19jSU5rdHNrZDUxcE5GNEZmUUdUazYzblg5ZEpkcVpRbzFnSzlfdnFELVIxVUR1WE9ueFFnTlRxSndCU2lERF83YU0wM2FadzFiR1VHV19HOG5kcmJPbzBFQWZWTHh2US16Ym5lTDJTZmV6ZGdldTRIeDNicmNOUzNud0JjY29PNUxLTERibmFQNnVGZThmMWpFRU5DYl9xMEpFMmNBSjFKVk3SAeABQVVfeXFMT3R5RWFPby1vUWhYc3lqT2RRd1JOSE4xQXBWeVd1V0ZlZXNRbUpBRkN4NkpFenVzeGJERnFodWItSVlnNlk2ektaZWlKOWxTNXRnNkNGNE5EeFl1OTdBVS1sN1llT2xWVW5lQm5hYkhGUUtxb3VQV2p0YTdCbHlTMzMyUGd1ZDJIekt4MDRZZVFYcjZrXzFfeWVTRGMzaDFQem93UEswWXd5a0l3MGw2RzRLamZKVFNCQ0k0LWVkdmYxRklxbXBFQll3VXk4MGhtTlo2WloyYWNZbDR2emU5cng?oc=5",
-   "n": 4,
+   "n": 5,
    "text": "Funding headline, Sep 2026: \"From Byju's To MobiKwik: 10 Indian Startups That Lost Their Unicorn Tag In The Last 3 Years\" (News18)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkNCMnpVUG5wdURDWEVLVXllbFlDb0Z2OE0zanlDYk0wbnFHY2xVUnhFdU5UbHlROFdoVVlQU1IwMmF6MlUydmZZSmZaUU1BbFBiSjBGdFF3cUsxdlQ3djQyWi1HM0xDbGhxOVVoejU0MG9UWjF0ZWhxcUkxWnAxeThRRjNuRGZyZmlmS2FwX3F6d1J2UGc3TFd5QkVKNVdieVRMaWxqbXZMTzY1OXZ5U3I2S1BfVElTNjZUaUlsWkYzTE1yYWtzb2tuQkxGRmd4clVqQXQ3clhvd9IB3wFBVV95cUxNQl92TE1XYkhxSVBBUlpXbXZUOXRlVk9tYV96M014bEpYZEV6d25yQk1FSFN4TkxOLUNFQWpEeDdQOHhRU1MxOGtfV2pycE1NYk9pUmhTWjJRYk9lZVJ6RWhWZkZOc1FKa3BCakdFRG1rdElmSWQyeFlIMm5PcDM1b1QwUnJNdTZURV82TGR5ZWJyemFBTExJbjYtd3BUQ3ZFelFlaF9PTzNnR2UxWWM2YjN1WGlCY3RqVE9lc0dHVndvaC1DMll2bHA3ZUsxOTZGaVB2M0VtQzJwRDVIR2Fj?oc=5",
-   "n": 5,
-   "text": "M&A headline, Jun 2026: \"Byju's lenders seek 30% stake in Indian education group in settlement: Report\" (Moneycontrol.com)."
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaHBZMURpYkhnc0tGajY3RTRYRGtSRGQycHdMRUxXdDdDZG5GX203V1h4Q3piSG0wYmExenJCQ1I1OHh2ZEZBT2I4S2NyaGlfVUJLR1cxNE5lUV9mQ0xoWHE1Z0Rlb2lLdnRwYjlqNklLRmZoZDQ5LXFZOWxsRFgyaGw4MHlodllWRmtDTmFFZXgxX0tMM1Q1d1NWcUxNeS1PRm9kUE9PNW1UV3FobFNMSXZDZTFaYXhuQUJWNUtPXzJzZGI4ZmIwT1VKWHF3TlFpSGs40gHYAUFVX3lxTFBQOFQxUXNJX1ZZcENFY3ZaN2Q2S0RBZmM1YXc5Z09SX2Y5YU1ZME1mU1cta0JBa3VKWTdrVXcxT1VoTlRTMjlKZXN3NmJMdE1xRXdoX2ZiSi05OS1KVGpkOW5fZFpsQzRsUGNLbHFocm9kVXY3c2NJckp6Y05fR2I2X251UWxFeFdWbGs5eGM1ZmZoOEJxcC1SbDgwajJXMGxiT1dXWTRIeGRNdWdvVGotLXlheTlZUU45TVE2cXFuWldMWUxubVhpZTlGVjNXSHUwYjg4aGl0TA?oc=5",
+   "n": 6,
+   "text": "M&A headline, Jun 2026: \"Byju's lenders seek nearly 30% stake in Aakash under settlement talks\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWpkY1F4RTdtN2VnMC1zcEdpTExWdkcySjFZanZEV3IzWVV0TFFBNXVGQy1YRUlSS1BHS2hqWVplLXdnVDVTTEFfaUtESV9CQW5fdjU5UVVZN3FFdE8wenBDNlRwa25MYlRTMm50Sm5iS0RkUXVpZm40RVBLMl9UcUkwM3VWcFU5dFdQQmtkdW5nblB4OVMyRzd3MGI5SVZENnBtN0Rn0gGuAUFVX3lxTE9WaFppQ0ZBM3RvZXFXcmVWUFYwaDhXRTFodGMtU3poNmJXdjhkNk9mNEtQa0kzOWYzbGJLaHlvdWlXRjFHVlR0WVNyTXBwck9mR2o2LUxGOE5ucmdxY1FyQ3VwQVVvNVRZWmgzTG9YdnpuYUhxem1SaUhRbkM1WHBiZjA3V0xnNnNkQ0xQekwwTm44TFJtb3dYWkRoRzBpYnhjTk96bF9OdU9rU1BtUQ?oc=5",
+   "n": 7,
+   "text": "M&A headline, Apr 2026: \"GEMS Education plans real estate PE fund to acquire K-12 school assets in India\" (VCCircle)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRFhtbFJBd1B3ZDlJenlZRF90cmpyWXNOWmR4RzFaa2dLbmlQYnlpY3dnRi0yck10T3VFTldfdVJpQ0NyNDhsbUZEQkZZNEI2MlppV19TOWlTclBlT1pYb2oydV83UUtvVmlNLW9IRDh3SE96eVhvR2QweVhhQTVHS2FYcVNLeTJjbFRvV2hBbVRRVEVQNGZvdWZlVHE5czhSNU95cnJhVERaRV9jQWU3VU11T2xlbnZyVkVRb1pDYkdvUGIxelRFT2gzNDhhUVkwUzNlQlNEdVB0SVV0UjZFVU9fWVdoVlRaUE81a0s1VC1CbC1iSTZ4ekl1WUpnelHSAYQCQVVfeXFMTUdUZ2pVN3ZLTTI5dnNidFZTVXZDSEVreTJKTllMQlZ4SzVNMmhicURIWUNKUk9lV3MwNWQwQ2hXMW5tTG1SVW1PcUw3R3pPaWpJMlU5LVZqQWd5YjV0T3FrSEc1bTNOMDZsNWl2Ylk5M1AtZklIQzJzOVplOHQzTF9DZ08zd0ZadEJFOG5OZmQ1SE1ERXM2b0ZYVVFTZmwzdjNfQWl4bkF0dm9Wek1JWDNPeXF4NEJEOGFTdldKMWdmZ1o4aU83djhNYnI0LVpBVnN5U28xRzZtcjJiN3VuUGppWldENkp3LWM1aGZqX3UxckE2LTVZRnBkUnpLV2hLU1kyMk0?oc=5",
-   "n": 6,
+   "n": 8,
    "text": "Funding headline, Feb 2026: \"$22bn valuation to bankruptcy and missing $533mn: How Byju's unravelled across two continents\" (The Times of India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTFBaQWRpYU1SWkVLWm5VTnFaMG9aSlp5WVlNb3o5dUZiblplX0FTX01oZFZxQ2ZkcXNIdG9zaWlfZ2JfcEtZcElOQkpQbHQ5ZWFnNElDb3ZaYTdialZ1Nms5bDBWc3Q0YVVXNldzQ2Zpbzd1dlFJMzZVVHhfcHBKMkxOX2dGZkVsZ2Rlb2l1M2cwdmYtb3Y1VUZDM0JZRWtCMHBrM2FMajg4VXpnN01nbmRDSHpZeE5MTkFqQVMxZ0xSNHNLRGRkRWZkMGp3Zw?oc=5",
-   "n": 7,
+   "n": 9,
    "text": "Regulation headline, May 2026: \"India Byju's founder to appeal Singapore contempt of court order\" (Reuters)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWXhCYTBzMmVZd242d2Y0UUh5OGUtSHVmbmJrM1c5cFl5b05IazhqN0lKcFozbUpwb2M5LW42QW9VTVVOX2FlYm9yMGNYRUtRVnljcDlWNlJ4TFhBOFl4My1adnJVZmlHS2E5a253SmRLbkpFbmhidnZmdHltaTA5VDRHLXc5OUJhMkQySkdEUzRKTDRFQjFDVVRwUGNQNlU1VW9kLXE5elR1dzdXUGxFQV91TUNSVEJYVFpkc2FJSGhmNlBBUHgyX1p0M2J1X1ZrX3hsSG5aVm9CRXVP0gHiAUFVX3lxTE5pQzJoNXRRSi1XMF9wUGoyTXU4YWJWN2FpU3RBTXFXdUUyVWtIcGxELWlWd00xd1g0RThJTmkyNjdiSU1zTkJCbm1Zc0JrUjFfd1dDUHRqOWR2Z3MyTUYtQkxRVXNuRWJieHFvQ1VGaUpRcHh4Zm1WeEdSdUlBTlNvbHZPT0huNk1Xc1EzbDZsMWFuc2xLNTYtekV1OXY5d0NRWE9WUDc1TlNQMy10eTJ3MXRxZ0N0QXRQT25sc1hoZzFLTURHUGJreG1BbTJYTjFiNUY4MVh4dzFSWGVWOHNFZXc?oc=5",
-   "n": 8,
+   "n": 10,
    "text": "Regulation headline, May 2026: \"Singapore court sentences Byju's founder: How the edtech empire collapsed\" (Business Standard)."
   },
   {
    "link": "#entrants",
-   "n": 9,
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 0 new brands named for K-12 edtech and tutoring."
+   "n": 11,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 1 new brands named for K-12 edtech and tutoring."
   }
  ],
- "facts_hash": "1242b5e25054",
+ "facts_hash": "976c7ffcbde6",
  "id": "k12_edtech",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,36 +66,31 @@
    "facts": [
     1
    ],
-   "text": "Research on Indian consumers of K-12 edtech and tutoring includes 13 papers in the database, with 6 published since 2024."
+   "text": "Research output on K-12 edtech and tutoring changed +59% in the last 3 years vs the 3 before, with 75 research papers in the database and 32 published since 2024."
   },
   {
    "facts": [
     2
    ],
-   "text": "The most frequent drivers of buying identified in research are quality and performance (6 papers), income, age and demographics (4 papers), family, friends and social influence (2 papers), and usefulness and ease (technology) (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (25 papers), quality and performance (23 papers), family, friends and social influence (8 papers), and convenience and availability (8 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are MobiKwik (1), Infinity Learn (1), and Infinity One (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include MobiKwik (1), QikWorksheet (1), Aakash (1), GEMS Education (1), Infinity Learn (1), and Infinity One (1)."
   },
   {
    "facts": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
+    4
    ],
-   "text": "Headlines from Sep 2026, Jun 2026, Feb 2026, May 2026, and May 2026 report on MobiKwik, Infinity Learn, Infinity One, Byju's lenders seeking a stake, Byju's valuation issues, and Singapore court orders involving the founder."
+   "text": "Brands the news calls new in the last 12 months are QikWorksheet (Aug 2026)."
   },
   {
    "facts": [
-    9
+    11
    ],
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 0 new brands named for K-12 edtech and tutoring."
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 1 new brands named for K-12 edtech and tutoring."
   }
  ]
 }

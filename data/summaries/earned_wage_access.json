@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-22T13:49:29+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Earned wage access': 10,663 in the last 12 months, -15% vs the 12 months before; the median product changed -27%, so Earned wage access and salary advance did 12 points better than a typical product."
+  },
+  {
+   "link": "#players",
+   "n": 2,
+   "text": "Companies named most often in business headlines in the last 12 months: Community Bank (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Earned wage access and salary advance."
+  }
+ ],
+ "facts_hash": "8fa6619c1fcd",
+ "id": "earned_wage_access",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Earned wage access' was 10,663 in the last 12 months, which is -15% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Earned wage access and salary advance did 12 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months: Community Bank (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Earned wage access and salary advance."
+  }
+ ]
+}

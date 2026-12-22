@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T15:41:38+00:00",
- "dropped": 1,
+ "at": "2026-12-22T14:01:13+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -18,50 +18,47 @@
    "text": "Brands the news calls new in the last 12 months: Nothing Phone 4a (Feb 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSERXSHhpYmJXV0thcWd6MUpPNDk1MFVoUlNfVzFtVDFQTlRJV2o0b3V3d3NyNFVXdGhGZ0FYelB2UlVXMldOSmdXdXFLRDFvWkRyZk1XRWZNUjdkZkI5TktkZ00xRzgyR3Q5LXVERHo3bWxGU2taNnF4REl0X18zYm5BZVE0cnhuUU1zUjdUWlBRWFVJY0MzRWF6WTdNV2RwMGZxMTRIdXdVMmd5RWJfNXlxUDhhSUFLa1dmdUxvbkdxTFZxQjdWX2V5ZG1ma2JMY2p6T0ptb3ZKcGQ3OW9RTkZVT3NUWW5yOGdPNDJJTEtPcW1wSVBWT2lmdjNMUmJyTG9qVEFNTktqZ0xuMVdqcFk2TmVoaEZuWTE5MU9wMFhIeTdWbEs2NUtMNlB2Q25FeXFZ0gG4AkFVX3lxTE1NTzV0bHJZTGgxMjVCV3cwM0FtaXNyZEwzNlZmdXM2WW04ZlZvbjV4M0Yycmt3QVVZRlYteUpSYUp3ekEtRTN2MGtaZGtHa3NwMWU4T1lrbU1QUlh1M2FqRFRuR3dDdFhtREJFSlFrYnVsQldKei1PdWdhYkd5OFU2Nmh5Q1RBNm1BZjdaeHd5YWtlQ3E5amQ5dS1CNHZiN1JHc0xUZWk0ZlNDVnE4ZkpGQWNNbjRzS3l6WjNqZF9vZXdUU2Y3ci1ldExKcHZ5VkJIUGEwRGh2eTZTMGo5MjlmZ2o1WVBhRXJwNElGWkVUTGx1aHhPai1RQW9pSkZyQWVwV2VPTnBoRjI3MExqU3pNLUxpTnRhZUZhMkt0LUN3NjhZUDBuZVNVOUdtbnJLRmlsNEJvRnRINQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVVJd2RTSzhodkhHRy1HQldic3JlRVNGWnY2eW4wR0w2NzJqMWh1YVJPX3NDcjFxM3JsdVpCbVl1YmhXVnZtb3kwOVF5WWVMaGpQSUdfNFFndHBScS1UUXpWQ0h3WWVnUjJ6a21IQWFHZlVtNUdhSm5OXzVoMHVvMTQ3Y2lBSE5oakFXN0tPNHJRaFV0Q1BYZ0U5ZWRtWFotNUpsckR0RVJpbHpGTVkzNWhOVnpYNVNuTzlVbHh5V2hfMnpaU3FuQmYtMVNtQmdEb3JEZEpjM2tMSktsWnc5UElCbzUwNEXSAesBQVVfeXFMTWxVb21ySkp6VHRncm5GTHk4b2pZVkFWbldlb1ExeS1fQXVDQnNVR1J6WUJpenMwVGRyX25PcmhRdnVsNU1aV19hM1BaSlEybmlMdkpCTzl6WmRlMFZDaUp0ZjgxdkFXUl9wSUpzTzJoQ0pUbTg3MUNodVZ5cExrelF2V0R4dUxLb1hkMXpPT2twMVNCVHU4Sy1SUm1LakktbFExZnIzX1dBOHh5SGhEcUZVUVJIUW9saHY4Z1FIYUktRjdFR1kyVW5xa1BGMHZoSE95UkhxUzAzN2RtMXAyTlN1bXBqMkxiTXBUQQ?oc=5",
    "n": 4,
+   "text": "Launch headline, Dec 2026: \"World Squash Team Championships: India men cruise past Spain to top pool unbeaten, women enter pre-quarterfinals\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSERXSHhpYmJXV0thcWd6MUpPNDk1MFVoUlNfVzFtVDFQTlRJV2o0b3V3d3NyNFVXdGhGZ0FYelB2UlVXMldOSmdXdXFLRDFvWkRyZk1XRWZNUjdkZkI5TktkZ00xRzgyR3Q5LXVERHo3bWxGU2taNnF4REl0X18zYm5BZVE0cnhuUU1zUjdUWlBRWFVJY0MzRWF6WTdNV2RwMGZxMTRIdXdVMmd5RWJfNXlxUDhhSUFLa1dmdUxvbkdxTFZxQjdWX2V5ZG1ma2JMY2p6T0ptb3ZKcGQ3OW9RTkZVT3NUWW5yOGdPNDJJTEtPcW1wSVBWT2lmdjNMUmJyTG9qVEFNTktqZ0xuMVdqcFk2TmVoaEZuWTE5MU9wMFhIeTdWbEs2NUtMNlB2Q25FeXFZ0gG4AkFVX3lxTE1NTzV0bHJZTGgxMjVCV3cwM0FtaXNyZEwzNlZmdXM2WW04ZlZvbjV4M0Yycmt3QVVZRlYteUpSYUp3ekEtRTN2MGtaZGtHa3NwMWU4T1lrbU1QUlh1M2FqRFRuR3dDdFhtREJFSlFrYnVsQldKei1PdWdhYkd5OFU2Nmh5Q1RBNm1BZjdaeHd5YWtlQ3E5amQ5dS1CNHZiN1JHc0xUZWk0ZlNDVnE4ZkpGQWNNbjRzS3l6WjNqZF9vZXdUU2Y3ci1ldExKcHZ5VkJIUGEwRGh2eTZTMGo5MjlmZ2o1WVBhRXJwNElGWkVUTGx1aHhPai1RQW9pSkZyQWVwV2VPTnBoRjI3MExqU3pNLUxpTnRhZUZhMkt0LUN3NjhZUDBuZVNVOUdtbnJLRmlsNEJvRnRINQ?oc=5",
+   "n": 5,
    "text": "Regulation headline, Dec 2025: \"Rajasthan squash players shine at CCI Western India Squash Championship, bag 5 medals including 2 gold by\" (The Times of India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc2JtZG93MTI3SEczdkp0aVUwb1ItczFpcHJBdFJLcFVlYWlpMnJoN3VaZVByU1ZxWGtJZ1k0VFVyUWFFUkpaZVlNemItYTdreVVoakhpbGE3LTZ6Vk1od29RRUFzSDJYcWl3cFpuT1FvMWN0eDIwMC1aSzdCNmFEOHJrRFZsTmxzcDNvcVA0NUN4dlEtVDRSZWFfT2xLSE8zalJiV3c1dEpiTkVkMjJ2OVhhTTJPWlBoTVVFUy1wRFY0NU5uT055MzN4UnJ5WXNNR3VwTW1MMFlGM0NWb1RYYUhiWmwzRDlvOGI4MDBB0gHzAUFVX3lxTE44cVg1bVBSX2Z2Z1FoRGhVVXE0SnRqdk5YYTVCUWRCUGUtREotSlVMWWc1WU9qVnVaQ1Y1Yk4xazdSbzJZc2h3bEw3N0xQWDdPZkZkUGY2dkliRUpRTlkxbWVYNmVGa01HWGJydWtKUFBRZ0o4ME1UbVY1U3o1Z2ZRelh1anNGLW8wcDVKZzl2d3hkNFFUR3VnVlU1RVJIOFJpS0syQVZWRVR0TjgyVzRESS03SzBwV3dWUGttbXVFM3Z4WEZrYzdTVHREbl80Wm9USGZDejlVb0pMUWpWZFRWanA1TC1qMjlUZ2FFT0pkbDl4SQ?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "Regulation headline, Dec 2025: \"Joshna Chinappa, Veer Chotrani lift titles at CCI Western India Squash\" (The Times of India)."
   },
   {
    "link": "#entrants",
-   "n": 6,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sharbat, squash and syrups."
   }
  ],
- "facts_hash": "7738cbb6a301",
+ "facts_hash": "16c60c7c8834",
  "id": "sharbat_syrups",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sharbat, squash and syrups."
+  },
+  {
+   "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Rooh Afza' fell to 80,059 in the last 12 months, a -56% drop versus the previous year."
+   "text": "Readers of the English Wikipedia article 'Rooh Afza' were 80,059 in the last 12 months, -56% vs the 12 months before."
   },
   {
    "facts": [
     1
    ],
    "text": "The median product changed -27%, so Sharbat, squash and syrups did 29 points worse than a typical product."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Sharbat, squash and syrups."
-  },
-  {
-   "facts": [
-    3,
-    4,
-    5
-   ],
-   "text": "The news calls Nothing Phone 4a a new brand in Feb 2026, while Rajasthan squash players shine at CCI Western India Squash Championship and Joshna Chinappa, Veer Chotrani lift titles at CCI Western India Squash."
   }
  ]
 }

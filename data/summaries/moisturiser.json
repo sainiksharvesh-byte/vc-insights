@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:41:54+00:00",
+ "at": "2026-12-22T13:53:55+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (2), Swiss Beauty Care (1), Dot and Key (1), NIVEA (1), Baby Forest (1), Malli Malli (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (2), mCaffeine (1), Swiss Beauty Care (1), Dot and Key (1), NIVEA (1), Baby Forest (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: NIVEA (Aug 2026), Malli Malli (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: NIVEA (Aug 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM2wyMVBsSWswbXBCcEI3UEdKZFV5WDIxVFJmMWpXU2tPNHJra0Yzc05GeVd6bDZkb0JicnV6Y3dXNjdZbzJfM0N2S2tFU3lETW9QS0V2akY0R2phU1pvWWJCZXVoOFJrSnFDS1JlSFN6MnF6LUVEclZjdDM3a0xnbXUxOHhDRjdkRGJDQUlkWU9hWWgxZ0NDSW1GVjNsY3JfTml2RkJRR0ppakduSGMtX9IBtAFBVV95cUxQWnlhdkpLaG82dmFCaHc4cW4tNGJjUDNVa0I4eF9aMGFmcXM5NFhfcjQwU3pFX1VLSmtBakNqMkJEZV9oemJCdnhyVFBvR2QxUlU4dVlUT2tBb3BzcGEwbXEza3ExVU1KSUhGdW9GVi1vYmh2czhUOGdSeTdWMHVHUjA5U2xTRGFCclBENGdmczl4V3U3WkJYTnllZVZRczBwdUluREdYZzhnZDZvVmJreW1laEM?oc=5",
@@ -38,22 +38,17 @@
    "text": "Launch headline, Oct 2026: \"Swiss Beauty Care Launches Korean Sorbet Moisturiser\" (The Tribune)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcnNZMzZ3Y2sxQU5zNkswZFp3OFlVWV9XRlZqVThtNHdyQnMzSkZDeE4yVVplNExTS3l6MkpKOUMyWUUtNkJpZTRSWG9na1VmZ19kMHFtZDFlRGN1N3pSU1c4bE1kSTdOS0dweERMVTZfWWdrM2FVbzdRZUR3M1hYVTFEcEtNZWl3Z251bVNGbWlVc2lWQkVXOGJCU29DQkw1cG5QM05CbGNNNXA5bEJMRlQ0N241Z2hBNmg5UEhwcEw4QVlfYUdXQTB3?oc=5",
-   "n": 8,
-   "text": "Launch headline, Sep 2026: \"Dot & Key Expands Its Moisturiser Range With New Dragon Fruit Bounce Jelly Moisturiser\" (Press Trust of India)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTUsxLWhmM2pjY0pYdVA5QTlGUDd1T2Qxc3E0TE9yOGJxMW1iQnJlaVhESmNzN2VzNUtEYU1nbzFXLUZSNHdVNXpEMktadUszY0d3andIY3ZyNDNHeXZ2a0IwbDR1TWhGWXpIY1VVUVpKT3lzcWJvVVlyaGYzeWVNSGlZakRDa2swZkR1QU1GUGZoejV5SEstRlduMzRXY3BNTXhoOHFodkxNdWdZUjk2c1d3c1pVM3NaSEhrYlNwbU5wMDdKQTZ2SWgxYUY4STBQQjlEUm530gHbAUFVX3lxTE1INUFZTnUzWk96RmYwVzdDSjhKMzVpS0xOMlFDUnlPb3pHRnJVTjY3aXBDU0pidTdpaGU2dEV0b0hnY2o4VjAtS0ttaElpZmVxSDNHS1BFamlrZ3hxWnVCcTZRM0NCb1o0eXNrLTRweHFWMXhfcm1TcjdBV2o2ZWtGMEk1SFkxVVZJY0xPbkgxcWZXNERKM291SDNEcm9DSVAwWk5sMGtqRFlRdHNqVHNSTmNIdl9JRF83R2hPRkFVdmVrcEczdXRTUGpBdE96N0lzRXpkUHpNc2k1MA?oc=5",
-   "n": 9,
+   "n": 8,
    "text": "Regulation headline, May 2024: \"Nivea vs Ponds: Why are two famous moisturiser brands battling in court?\" (Business Standard)."
   },
   {
    "link": "#entrants",
-   "n": 10,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Moisturisers and creams."
+   "n": 9,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Moisturisers and creams."
   }
  ],
- "facts_hash": "5f0c25d0dcc7",
+ "facts_hash": "a2a332aa4265",
  "id": "moisturiser",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -61,31 +56,33 @@
    "facts": [
     1
    ],
-   "text": "Research indicates that interest in moisturisers and creams is falling relative to other products, as Wikipedia readership dropped 31% and the category performed 4 points worse than a typical product."
+   "text": "Research indicates that interest in moisturisers and creams is falling relative to other products, as Wikipedia readership dropped 31% while the median product declined only 27%."
   },
   {
    "facts": [
-    2,
     3
    ],
-   "text": "The few research papers identify quality, performance, natural ingredients, and health safety as the primary drivers for Indian consumers."
+   "text": "The few research papers identify quality, performance, ingredients, natural and chemical-free status, and health safety as the primary drivers for Indian consumers."
   },
   {
    "facts": [
-    4,
+    4
+   ],
+   "text": "Business headlines in the last 12 months most frequently name Dot & Key (2), mCaffeine (1), Swiss Beauty Care (1), Dot and Key (1), NIVEA (1), and Baby Forest (1)."
+  },
+  {
+   "facts": [
     5,
     6,
-    7,
-    8,
-    9
+    7
    ],
-   "text": "Recent activity includes launches from Dot & Key, Swiss Beauty Care, NIVEA, Baby Forest, and Malli Malli, alongside a court battle between Nivea and Ponds."
+   "text": "Recent activity includes a new brand named in the news, a launch by NIVEA in Aug 2026, and product launches by Dot & Key and Swiss Beauty Care in Oct 2026."
   },
   {
    "facts": [
-    10
+    9
    ],
-   "text": "In the last 12 months, there have been no funding, M&A, or IPO headlines for this category."
+   "text": "The database holds 0 funding, M&A or IPO headlines for this category in the last 12 months."
   }
  ]
 }

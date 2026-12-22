@@ -1,29 +1,44 @@
 {
- "at": "2026-12-05T15:11:40+00:00",
+ "at": "2026-12-22T13:32:04+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Baby food': 21,763 in the last 12 months, -46% vs the 12 months before; the median product changed -27%, so Baby food and infant formula did 18 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Baby food': 21,763 in the last 12 months, -46% vs the 12 months before; the median product changed -27%, so Baby food and infant formula did 19 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Baby food and infant formula are in the database; 1 were published since 2024."
+   "text": "5 research papers on Indian consumers of Baby food and infant formula are in the database; 3 were published since 2024. Research output on the topic changed -17% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (2 papers); quality and performance (1 papers); health and safety (1 papers); convenience and availability (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Nestle (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczdseGRTNXRCNGtWR2hnSVhVMWZGemw2MVVMQTNGTnp5S2xZSU0wczE2U082RUV5OVhPaURIMV9wTXJ6MzU4VkpNOEZoYnNra2M3cWJvNVM3eE91Q0lQSmpSMFRHeGJ5WGxVYlJmZndNaGFLaDhobzBXMDRUbTNVN19BNGpZTEVaemlZVHdIWFZrUDJLdi03SVN1Q3ZSME5lTjlLaXZoYUFCNWJ0OHM0?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Oct 2026: \"FSSAI notices Nestle India, Zydus Wellness over infant food and growth claims\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04N2ZlaGRfYzVwOHJReW5Cb0tEdzZ3c1ZoZnhUNnJPNElsbjVkZ2w4MjBXUnlDY2lyV1dJNnJMOUluV0FqRkZPTlpCRDZxNjc5N3JadkRlaHJydU1uY2tSTENfZV9WdlZHOVZSRA?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Oct 2026: \"India regulator pulls up Nestlé, Abbott over infant-formula violations\" (just-food.com)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Baby food and infant formula."
   }
  ],
- "facts_hash": "52856c1bd952",
+ "facts_hash": "f124cc23fe44",
  "id": "baby_food",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,25 +46,33 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Baby food' was 21,763 in the last 12 months, -46% vs the 12 months before."
+   "text": "Readership of English Wikipedia articles on baby food dropped 46% in the last 12 months, performing 19 points worse than a typical product."
   },
   {
    "facts": [
-    1
+    2
    ],
-   "text": "The median product changed -27%, so Baby food and infant formula did 18 points worse than a typical product."
+   "text": "Research output on Indian consumers changed -17% in the last 3 years versus the 3 before, with only 5 papers total in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (1 papers)."
+   "text": "Price and affordability are named most often as drivers of buying by researchers, followed by quality, health, safety, convenience, and availability."
   },
   {
    "facts": [
-    4
+    4,
+    5,
+    6
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Baby food and infant formula."
+   "text": "Nestle is the only company named in business headlines in the last 12 months, while regulators have issued notices to Nestle India, Zydus Wellness, Abbott, and Nestlé over infant food claims and violations."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for baby food and infant formula in the last 12 months."
   }
  ]
 }

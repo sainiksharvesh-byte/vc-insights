@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T23:31:56+00:00",
+ "at": "2026-12-22T13:47:25+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "72 research papers on Indian consumers of Handloom and handicraft textiles are in the database; 37 were published since 2024. Research output on the topic changed +80% in the last 3 years vs the 3 before."
+   "text": "72 research papers on Indian consumers of Handloom and handicraft textiles are in the database; 36 were published since 2024. Research output on the topic changed +80% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -53,7 +53,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Handloom and handicraft textiles."
   }
  ],
- "facts_hash": "eaeffbdf5d64",
+ "facts_hash": "f4161251640c",
  "id": "handloom",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -61,7 +61,7 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Handloom and handicraft textiles changed +80% in the last 3 years vs the 3 before, with 37 papers published since 2024 out of a total of 72 research papers."
+   "text": "Research output on Indian consumers of Handloom and handicraft textiles changed +80% in the last 3 years vs the 3 before, with 36 papers published since 2024 out of a total of 72 research papers."
   },
   {
    "facts": [

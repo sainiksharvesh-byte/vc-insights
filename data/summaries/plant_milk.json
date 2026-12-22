@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:34:27+00:00",
+ "at": "2026-12-22T13:58:22+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,57 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Plant-based milk and dairy alternatives are in the database; 2 were published since 2024."
+   "text": "6 research papers on Indian consumers of Plant-based milk and dairy alternatives are in the database; 5 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); quality and performance (1 papers); convenience and availability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (3 papers); health and safety (3 papers); price and affordability (2 papers); taste, smell and sensory appeal (2 papers)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3JiZ0ppSTlPTVdsLTZrYXFOUnZIMTZWeklzWk9TWnlUdTdqR1k1bHhDV3FkVUJERW82QlVKbWFUU3FSeDdYdU1YMmk4dmlydFl5VXFTYmtFS1p4dWZDcGVwUXBDOWUwUnJLRFZYZDZILXl0aVZjcTNPcm5VbDR5ZkpCM2tMOVBf?oc=5",
+   "n": 4,
+   "text": "Regulation headline, Sep 2025: \"India Cuts Tax on Plant-Based Milk & Meat to Make Vegan Food More Accessible\" (Green Queen Media)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plant-based milk and dairy alternatives."
   }
  ],
- "facts_hash": "1b15bea9c85b",
+ "facts_hash": "2978a4da0003",
  "id": "plant_milk",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4
+    5
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plant-based milk and dairy alternatives."
+   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plant-based milk and dairy alternatives."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readers of the English Wikipedia article 'Plant milk' were 45,464 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Plant-based milk and dairy alternatives did 2 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Plant milk' totaled 45,464 in the last 12 months, which is -29% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -27%, so Plant-based milk and dairy alternatives did 2 points worse than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (1 papers), quality and performance (1 papers), and convenience and availability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying include convenience and availability (3 papers), health and safety (3 papers), price and affordability (2 papers), and taste, smell and sensory appeal (2 papers)."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "2 research papers on Indian consumers of Plant-based milk and dairy alternatives are in the database; 2 were published since 2024."
+   "text": "A regulation headline from Sep 2025 states 'India Cuts Tax on Plant-Based Milk & Meat to Make Vegan Food More Accessible' according to Green Queen Media."
   }
  ]
 }

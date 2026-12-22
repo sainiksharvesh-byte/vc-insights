@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:12:49+00:00",
+ "at": "2026-12-22T13:34:26+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,52 +10,97 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "32 research papers on Indian consumers of Passenger cars are in the database; 15 were published since 2024."
+   "text": "129 research papers on Indian consumers of Passenger cars are in the database; 42 were published since 2024. Research output on the topic changed +61% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: advertising and promotion (10 papers); brand image, trust and loyalty (9 papers); quality and performance (7 papers); income, age and demographics (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (22 papers); price and affordability (19 papers); quality and performance (19 papers); advertising and promotion (17 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Hyundai (15), JSW (15), Honda (14), Volkswagen (5), Mahindra (4), Kia (4)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Passenger cars."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Jetour T2 (Oct 2026), Honda (Oct 2026), JSW Jetour T2 (Sep 2026), Volvo EX90 (Sep 2026), Audi (Aug 2026), Hyundai (Jul 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmgyV2NNZFdnOTUzYjVlR3JFRzJGLVk2NHYzVlZYSGVzQUVxaHpCbktjelA0OXdvbWtLZGwyZ1gzOFgyWmpUSlNvd1hfV09YR0hBWjl0bzYtZHhscnJIc25zSmNYdnIxLXQyRkN6N0R0MzNYbFZmUUdtTURUWXVsaVEyVHrSAYQBQVVfeXFMT2ZoMldjTWRXZzk1M2I1ZUdyRUcyRi1ZNjR2M1ZWWEhlc0FFcWh6Qm5LY3pQNDl3b21rS2RsMmdYMzhYMlpqVEpTb3dYX1dPWEdIQVo5dG82LWR4bHJySHNuc0pjWHZyMS10MkZDejdEdDMzWGxWZlFHbU1EVFl1bGlRMlR6?oc=5",
+   "n": 6,
+   "text": "M&A headline, Jul 2026: \"Premium Car Buyers Are Choosing To Buy EVs And Hybrids\" (Gaadiwaadi.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTC1saENxd2w1QXpHdUJ4dFRIWHVHTFkydkl4VkFwV2JHdG40d3MwRWcwMUJfWU56d1c3c3VPNGw1c0xWZ2MzVkgyWlJ4OXp2VDBYZHJpVmZDNjVsR0lTRHlKYTBhRW5QT05ZUjdBaGZiak9BN3dZOFRmWHNoakFjSWIySXhxb2QydXZMeDQ1ZzNqMTNYUU1J?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Volvo to launch ES90 sedan and EX60 SUV in India\" (NewsBytes)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNalFmWGVZSHF1WlE3eTlGUnozWjFyT1lqeWZJRm5TVjVaZURtY192STFkZGdyMzNmMXpxN2JTZ3N6Sm45dWhJYk4yeVZqWllvSzZDY3pfOFFHNktPT3lnRjM5aVkwTjBDSGFCaFVRekFTX1B3RVY1YWhTRjFMcnRwLThDclE5ZTRzZFFWLWhQZHRuTnphcFZR?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Mahindra Names Flagship Electric SUV 'Beacon', Unveil On January 11\" (ACKO Drive)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTzdqS2NTM1ZNZS1OU0RoVS0tSUE2VjdueXFJQzM0UFo3bWtvSE1CNmZoNkwxOEZRWmJncXVVcnpRWEVENXV3UUU3RDVkVjVmU0w5SGdQSE5nbEpEUVdMR00zcC1UZWp2VDdNYWJZRHEyakw3OFVhNG1QbzBnSUJScGVPeUdmeFNtTHAtUFRNdEEtemp2ZWJSTkIyR2NKTjduNElpMVB2U1FJRnA3VkdReGFQeEhTVFhLMWJPc1RMUHVEcGZ1eURPb29yVkVhOXlybzJKeGNuX1dWX3BOVHMzV1Q0NHJ3S0xoM29od0FuNGFlUdIB9wFBVV95cUxPRzVJUUFiMmkweWF6NGt6YmVFcWJLMUFrN0Y5UlU2YTNXZkZlUFQ3WlhsbTdEaDlvbnFYV1JmT1I0M1dKOGozTXY0UXJCVWFFblVXXzFwbkZkTi1INjdDYkxVQUtmbEtjSHlfb1BoNUdwN215V3JUM1hJS2kxMmU3elFGQk91ajRhSHN1X1JaVlM5U3huOUUwMGRXOUpIbldrbHBwTFJwZURMbXNUMlNqdTctQ2phdmpSSXZoT3hOZDgydE8yVUVjeENGQXpkbGU5b0xZYUFrSllQRmtmYmdpZmhFc2tvVW50emRMZndCRjlBQ0h0UGlR?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Tata car launches in 2027: Next-gen Nexon, Safari EV, Avinya X and two SUV facelifts set to hit Indian roads\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcDVtYlhnZUNVVndoejlmb29xRGx0SWJxSmNlNHJJeWJkWTN0RmJpWnNRajRhcHdGbjlRbkM4QmEyMnJVSHhvZ05Ic3hMemM1SlZmRUpBMElvYWNVVXVaQThMbFJtMENsanZpR1JOcnBfUmxZR01YNUppUS1KMExodGV1WjhITmcyRjlxU2dVTDVOY1ZoeHpFODF5RTFEbFQ5Tk50dlBDV0NaaTlLczdEcV9OdjBvMXNWM0RSR1NMbF9md3FlbnFKZHNrdkJiM3Vmdy1lNEdUc3g3ZGJ2NkhFaWZJNngyclN0VHh2RS1VT0RJWGNWOTVSa0FIY9IBgAJBVV95cUxQSm14LU14N3JvOXEwN1dyNWpKbEUwYjhCRER6WWdqb1lfX3luNTQ3bm04Y3RyRVBFYTg1V2FZUS1ReWtwVEFEVTNMYVItQmFySGVIaExfN3o2UUUxM29wWW91UTJoS2FXZTZkSWc4WDZ5UU83Rm0yTkJjQ3J2aDdrbHYwdzRpN1ZKbUtXa1dtZEdVbjZoRlk1TDg1STZwR1RyRWhEZTkzbWo5MkxoaVpIUTZ1LWZFRFdiNV9qczRDX1VQLW9RaEFFbHhFRWR1SkZhNGszNVlFQmVIVmF4ZGVUQjRDRmFzZjhjS0llTUdZQzFMbnRCWS1XOGV4SUpJc1Ez?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPdzJWWnFqcXpZbUgzOFJhZExDY0ljeUZFMkVEU2puLXppWVkwS0M1TE85cVBTQXZwa1NVV2lCdnVFcXBnRVlIU0QwZ2NVS05Kb1c4MUNBWC1WNTV6Y2tVcnJ4NWUyTXNOZzF0S1JfLXd4NEl0RHEzeVVBY0tZNkFpb2Y1TmVxWVhWcU9ETEJWQ3pIYW5FcVFCbFA3blNoMFJlUHhaaF81V1BTYk5ZZEtZdkVYeGI1OWFzOFV0d2ptQWx0aF9jWU9GcTA3Z2h6ZkJINzFZcWNZWjZTQjhGTjZZUWh2TGdRdmVGR1puNUE0M2JPX2RteDFFZGl1NzhhTU5nZmtmak1SZzNFb010aGo3UThEeG5KWVB3U29OUGJ6Smo5cl9jVHRLajVkODNSWFZDNGFoc1d5TnpJU2VEWm1DbjNqZThqSFhuWHVKdURqUWVaZHRWMW1hSjFzQlU4N0tfeDVV0gHoAkFVX3lxTE5aSTVlVWJESThDQkVqOHR0bFlNMkJyRi0yZG5CSkE4b2QxTFFfWFY4NEpMbVBUT21NdnJLZDNKc0VnVlVuR1hvVXpEMGJxQl9GMjlIWkh1R2huWk9nZE0tSUxfM1UtVjN3MkpVUjJpQ200WGVWRGd0ZVRoa0dZamhieXV4NFd5emFaaWpUM1ZUTkZPcVN5VnNIelpQZnJqUnNKMGQ5Nm5mUG5SbGp0di1obHRZNlZBd09YNlVkdHE4dk9LbEZzcjJKREI3ZWRkeDlFeVJyaGR6NUI5cHh1ZjVveUpnMktUdTF2MHpWcUdmZTFOSmdCeG1vbXc4NUtuX2l6UkR1emFCU1hHRGdsdDgyX0lKdmxQZEt6cXR5NDFfSFc5dmNQTnVWTG13SUJGOHVSSFN6cUl1dEJUbzA5WlB3X0huVUlHNVFock9fVUlvSHoxejU2eUdpYTBZS1JOYVZ2bDQ5WE0zUQ?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"New York car buyers were charged optional dealership fees presented as mandatory; attorney general secure\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMm15a2dXdmZUbWJVb3Z0cDloSmtwSjNCaEY0eDkxRjlZUmFVRDFRWGZ5SVRFMkRFYnM3dmFlc19PRlRQQjY2RlYzbWRrLUxyTnZJRHk2SVJIU2xWbmpJYklHcVNnUVdTb0wtRVJTRXZqU2ZZUDNBZVFLZjVka1hfTWkzWXFYT0ZSYW55QUNJZTNsWDJBVDVJRjFBY09ZekM1cU1qeW8xNHc2WFM5RzBYSFdCYnF3dUpfQ3hiREVtZUZsQkxEMndJeUVpOGZaNWFiUk9SQdIB3AFBVV95cUxNZ2E4N1R3Yjc2UG1CWEtUUi1DRFJhMGM2cllkMlhkNEZqU2FRX25xQzBwYmprekxYVTRhUkp4WUhCMkdiQ1dxb0lFdzY2ZXFhNGJrZWFSeUo2QXprS3Npa3ZndXFwampJbFNiR3lfNklUaDdhZWNVMFJPbFVlb1BuOXRZREc1Wk1UWlZ4dGs4d1JBTC1mX3NnT1BIb3lSNFJxNFplczBVSlpCcWROdk94cThnYU1Qb2tFd0paOW9PeHlxY1U3bzhSM0JTT0VmMlM1dmYzcHI1ZVl3RzZY?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Sep 2026: \"Supreme Court Extends Third-Party Insurance For New Cars to 4 Years: What Changes For Car Buyers?\" (CarAndBike)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 19 new brands named for Passenger cars."
   }
  ],
- "facts_hash": "f7afad5ab8df",
+ "facts_hash": "d69e6310ddab",
  "id": "cars",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Passenger cars in India show 570,620 readers of the English Wikipedia article 'Car' in the last 12 months, which is -17% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Passenger cars did 10 points better than a typical product."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "32 research papers on Indian consumers of Passenger cars are in the database, with 15 published since 2024."
+   "text": "Research output on Indian consumers of Passenger cars changed +61% in the last 3 years vs the 3 before, with 42 papers published since 2024 out of a total of 129 research papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include advertising and promotion (10 papers), brand image, trust and loyalty (9 papers), quality and performance (7 papers), and income, age and demographics (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (22 papers), price and affordability (19 papers), quality and performance (19 papers), and advertising and promotion (17 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Passenger cars."
+   "text": "Companies named most often in business headlines in the last 12 months are Hyundai (15), JSW (15), Honda (14), Volkswagen (5), Mahindra (4), and Kia (4)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months include Jetour T2 (Oct 2026), Honda (Oct 2026), JSW Jetour T2 (Sep 2026), Volvo EX90 (Sep 2026), Audi (Aug 2026), and Hyundai (Jul 2026)."
+  },
+  {
+   "facts": [
+    13
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 19 new brands named for Passenger cars."
   }
  ]
 }

@@ -1,44 +1,65 @@
 {
- "at": "2026-12-05T04:11:29+00:00",
+ "at": "2026-12-22T13:31:17+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdFRkbkh3YldaaTFEQ3VvOUh3Z184RHFuNWFuRGpsemFXY0duaHdlbXpfM0V6eWMwNlBRVkRueXNYOFJUMVBybzdNSkVETUptSW5sempmX2MyRTlSb0pJcFNRNGFLMnNnT3hEclRQRURoSW5HSGs3a0xzNWpoRFl1VzBmQQ?oc=5",
+   "link": "#trends",
    "n": 1,
-   "text": "Regulation headline, Nov 2026: \"The best anti-ageing creams for men help you to age like fine wine\" (British GQ)."
+   "text": "Readers of the English Wikipedia article 'Anti-aging movement': 23,930 in the last 12 months, -35% vs the 12 months before; the median product changed -27%, so Anti-ageing skincare did 8 points worse than a typical product."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nVHBGVlpMODhRREhjLXFXWDVoNFhxM0lzY2ZJcGxTc1QyWFliNm1FTVkzMDBhU3lTNzVScWJUa2g0eW1yM1F2Z0lzckxlaENkMDlxZGM4QWx2MFlYWmtPVENobDI?oc=5",
+   "link": "#players",
    "n": 2,
-   "text": "Regulation headline, Sep 2026: \"Our Tester Was Skeptical About Anti-Aging Creams, but This $16 Option “Smoothed” Her “Fine Lines”\" (InStyle)."
+   "text": "Companies named most often in business headlines in the last 12 months: The Longevity Centre (1), Brilliance Cosmocare (1), TAKE Solutions (1)."
   },
   {
    "link": "#entrants",
    "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Anti-ageing skincare."
+   "text": "Brands the news calls new in the last 12 months: The Longevity Centre (Aug 2026), Brilliance Cosmocare (Aug 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNc1UtV29PUFp4VVR5dkV5Y0VZUkgzX1NFVlBjcFhjWVZPNDd0MDZURmdjYjFEQU0yaWUwanktRkRDQjZ5eDd3UDdrU09fdUpZTE1HemExNkxwa1JaZmxlN0Z2Sll2RXQtNUw2WldGSHlJNkJGUjFaLUROTnBaQS00MWFFRE1jalVDeVk2cnZxUGtjX2dzZWdIVzVyam0wRW41VGFXZ1VKU1BWeFczUmE5a0VGM2UyM2Rmd2o2Z1prNHFaejBHeEc2UmJBQUVlQTV5eUI0VzItbVQ4ZktDU21vbUt5VUs5a3FJRjRVR1I1VHAyMHJTSmE5TG9aSDh4Y0xVRzduQWVTSFl3dTZBVV9FMVZ4ZTNJYjJUZ1RzNlQzdmlIMERGYmJhWWo0bWM2STZMaGg2V0Z4UHl4SHBFaVHSAcMCQVVfeXFMUGVOSi1Za1E3SlNzUHIybWIwTVBJN3NtTGx5amRvQk9mY1MycWg0U0tWR0RyZEZlZ2t1cG1UeFdaUkRDQkJvcEEzYXJWYWVvQUhYNm43NHlyTEVzaTZldDF1SEdic2hlMXhzbTlDZ2xDZWppR1FEX3NzYnlRYnBrcUs0bEdieW8xd0hpQkxJaXhVbElXcE5PWldxVXU3UmJ0a0V5cUtvWVpZbDYwSDZyc1FMWG80WU1RNnloeVVkR0F3b0J1dHZ3VEZaaWJBdE9PSFNxelhEMkdhLVgyYnZEcWZtMjIwZHlVRkwxTHJxVl9WVXlPQzBSbUNGdmRiVFZpT2tQaWRKZmFhRDVvdzI1a29TdDktTnFVMjlTczBsTkttM3NIeWp1LThnQkRxdXQxd3haLU5za0J3NER3ci0tNnBQV0k?oc=5",
+   "n": 4,
+   "text": "Funding headline, Aug 2026: \"Mumbai's Brilliance Cosmocare Raises $200,000 Seed Round to Build India's First Doctor-Led Longevity and Anti-Ageing Skin Health Platform\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR1R3OWxsTGZSdG5NR3BIbzBpRkltSFJVeU9HWHdFYjdVSzgyZ0h2d0NleXhRamVtNmJNcG9MZmhQLTZsQmlxbG82VG9nQi1vZWNKN2FtMTFtN09CMU9OVHlRdjZ5ZGNhWFNCclVtOVZoN0l1SFF4MFltdmt5MUVPQTlkaklxNVF6MGJ1SXl3dGsteWR1eWtITXNxeUNiblE3RDA5c1ZwWV9RZG5vSWtNZlVncnFMZTNYaFRRZzVQLW9uc0xTZEw2X21uVGNDeENndE1qTFBUTzVPRTYtWjZOSXRrdDNGWTDSAewBQVVfeXFMTUFEUFU1TDNTTUpYRmlwV0xuY2Q3d3REbUVidlR2dllpSE5vWmhiYmdmOWFkY0RwRE90ZU8zY0ZSbE14MUszZGZuSzN6VzFneGlXdjU2S1d0aDhveDhVaUgzbWtLVUpWUXFWQk9fRVRnM0FocWNQYm4zYlg1SWJTVmRFWmhHc00yazVTX3puSjY5Tm9LSm5tQmM0WkE2RjBGWlI2SE4tM2h2R05DcVo0SjM4TVFndWc1ZXA1bVNraVlqcmhWMEtjcnFaU0t0TXEySDd3MU1ERTJOYm93ZnJVRXgxWlZUWUxZbVk0RDM?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Aug 2025: \"Best anti-ageing cream for women: Top 8 picks to reduce fine lines, wrinkles, and more | Health\" (Hindustan Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Anti-ageing skincare."
   }
  ],
- "facts_hash": "2482e3380a6f",
+ "facts_hash": "bc7e50ff87b0",
  "id": "anti_ageing",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    4
+   ],
+   "text": "Brilliance Cosmocare raised $200,000 in a seed round in Aug 2026 to build India's first doctor-led longevity and anti-ageing skin health platform."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Anti-ageing skincare in the last 12 months."
+   "text": "The Longevity Centre launched in Aug 2026, while Brilliance Cosmocare also launched as a new brand in Aug 2026."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months, the database holds 1 funding headline and 2 new brands named for Anti-ageing skincare."
   },
   {
    "facts": [
     1
    ],
-   "text": "Regulation headline, Nov 2026: \"The best anti-ageing creams for men help you to age like fine wine\" (British GQ)."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Regulation headline, Sep 2026: \"Our Tester Was Skeptical About Anti-Aging Creams, but This $16 Option \"Smoothed\" Her \"Fine Lines\"\" (InStyle)."
+   "text": "Readership of the English Wikipedia article 'Anti-aging movement' was 23,930 in the last 12 months, which is -35% vs the 12 months before."
   }
  ]
 }

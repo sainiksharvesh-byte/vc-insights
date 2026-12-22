@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:36:13+00:00",
+ "at": "2026-12-22T13:51:24+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,41 +10,71 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Language and English learning are in the database; 0 were published since 2024."
+   "text": "25 research papers on Indian consumers of Language and English learning are in the database; 12 were published since 2024. Research output on the topic changed +119% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (5 papers); quality and performance (2 papers); appearance, self-image and status (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Talented (2), Visa Paath (2), Samsung (2), iPhone Duo (2), Pokémon (1), Motorola (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Language and English learning."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: iPhone Duo (Sep 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMXp0V1EzanZIYjNaTWFCVExfcVpoT0NzeDJ6YTNkeUZBN1Bxb3ZKeWZBX04xTXVUcWRTODNyeko5NS1iOTJvVVBQRE0yRE9VVXlYTms3ODVFRVJIeHhvTnktaDNvUE1zQ2ZkSVdiLVl5NUlkRDhxVXcwS1pyRUV6VXV3SVItUzQ5cndVR1VPZERaYm9CWnAxSXpLNWY0VzR1Qm44V2xXSTRJM0g1LUFjUHZ5V3l2dFNxREZxOVpzVUtjSGhVNnJpdVhTbkxyM0hoQ1c40gHYAUFVX3lxTFBmVXhSNmxRQjRvd21neGVXMFNUc3VVWm1kNEhfaGlPbDl0Z0ZiS3RXb1NUQ1NjbXpYQUc0eU5RTXR4OWZ5SGpXS0NGai1NUnVTMHhrdkFUQ3MtUzV5c3NZUXFfVFhSM280Y2plc3lNX1lsaE5YRy1ET2dIQmZNZWJqcE9ZSlY1ZlBiUjRhekVkdzF0dnpsMlFSSFR0QTlzbGw4c1AzeHlVay1nVUl2cU5LMkw5cEY3dXVKSTYwTnEyZ19mc0JXbGIydFBWVUlLZTR4bzNZSldhSg?oc=5",
+   "n": 6,
+   "text": "Launch headline, Nov 2026: \"Duolingo partners with Talented to launch ‘Visa Paath’\" (ET BrandEquity)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQmNHdjlGblNRRE5sNDV6OWlSUGlVSjQyclRJUkpUSlJtSzB4bVRhNGw1ajJKYmFPMTZ4VEdyYm0ybFM5ZjJ0MUtqbXo1d21pSGJkVW02ZnlOWTVXV1pBQndZLWhzM2g1SWhHSDQzaHFxd0V3WHJ3cEF4Qm5TdDliLXFZRHItcFdmb3h5bklLR096U1ltZDRlRzI0TmFRZURiUDdKby00Zkt3bXM?oc=5",
+   "n": 7,
+   "text": "Launch headline, Nov 2026: \"Duolingo launches Visa Paath at Indian temples to teach foreign languages\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYS1uMm5xWkRMNjFhYUhQTTdiTXNhOVBZdUlrNDZWYzBXVWlYa0F1NVI5RDVKZG1xdjBwcVVZbVBwY3diZkdhYkpselFPMk50NmU1LWRVRHJ1cUxQMm5pMlNZNHdzUjd6WkRCeGNTNHFVUkVwdUxIRFpMMTZsc0R1WW9HZ1VGVnVYUW9xZGJvTURrM21wVGM5YV9YZ0RJYnczTVVuaW9kQU4yX0hi0gG6AUFVX3lxTE5hY3dtdm40VjQwOXBycXEtVWg4T044VmZJcUdQcDREVF9ieFhFQzNsbThGZGstcWZaUlpxYTVFeFl1SW1Kc0NNYXVHXzNtX2s3U1lTczkzOFEtcWZUT1UwRVl2T2xESExzRVZJMEpyR1djeklZdGNiaGl6Qzc0VVhDSDRnV2xzNGhwSkkwbVBVRFFmbGd6dEFzUkFPVm9Lb0lJNjFiVDJXV3NhaWxLWGNwOE45Z0pkRDBLUQ?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"Pokémon x Duolingo Launches Duo’s Pokémon Party | Outlook Respawn\" (Outlook Respawn)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Language and English learning."
   }
  ],
- "facts_hash": "72c329a38198",
+ "facts_hash": "58e85f4487f0",
  "id": "language_learning",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Language acquisition' was 52,651 in the last 12 months, -33% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Language and English learning did 5 points worse than a typical product."
+   "text": "Research output on Indian consumers of Language and English learning changed +119% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Language and English learning."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (5 papers), quality and performance (2 papers), and appearance, self-image and status (1 papers)."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "There are 1 research papers on Indian consumers of Language and English learning in the database; 0 were published since 2024."
+   "text": "Companies named most often in business headlines in the last 12 months include Talented (2), Visa Paath (2), Samsung (2), iPhone Duo (2), Pokémon (1), and Motorola (1)."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Language and English learning."
   }
  ]
 }

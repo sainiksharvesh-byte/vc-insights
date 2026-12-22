@@ -1,44 +1,61 @@
 {
- "at": "2026-12-06T15:15:46+00:00",
+ "at": "2026-12-22T13:32:39+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#players",
+   "link": "#research",
    "n": 1,
+   "text": "2 research papers on Indian consumers of Idli and dosa batter are in the database; 0 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 2,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); price and affordability (1 papers); brand image, trust and loyalty (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
    "text": "Companies named most often in business headlines in the last 12 months: MTR Foods (1)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM3UyU0pyeEFVU3hxTlZuMUR6T1gyeWt6TUgwQzNzaXVabUI1ekpxUjYzYm5wMVpoVDBUay0zeV9oZlRoLXRhTDhuUndKS2UtLVJRZUxLTjIzdG5XUExVX3p5SGVDblVIRG11b2xkTzlmWWl6TlN5V1BUWXYwNDUtTnl3dmtrZmJaZlFhWnVUcXNIaXc1MmtCZTJjci13ZWZjcVNRTlhjNUQzR2piRHNKZWR1Zm9qWTV0dDNIWWNOY2RDQ3JDaExic04zcUR4OThpejI3cjVOQThnbVQ1b0M0eA?oc=5",
-   "n": 2,
-   "text": "Launch headline, Dec 2026: \"No adjustments at breakfast: MTR Foods launches micro-drama series celebrating separate Idli and Dosa Batters\" (Passionate In Marketing)."
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnBhM21FX09XcHdPUDVmZjU3TWxnd0diZHgzTHJuc1ViTFM5TjFGSWN5YUxob1NvakZRZ19yOUhmdXQ4VjViVmItSGVpZnRhSVprSDVWQTNCaDA5TV9qZWx1SHVwWFo3SHVKbk5lU2FwamgzaDFXcU9NdmRNYi1CaHV6OEhGWWQwV2hoUXVSeDhtT2lUVVlCdXJSdWx3Um1jMjBFb1RkVXRrUzZoUFRqc2dIVVh3UVpvYmJ4RDFTVG5iTXFuU3JxclNWQU5YNDl1T1M4LVAyOTZSd9IB2gFBVV95cUxNZnBhM21FX09XcHdPUDVmZjU3TWxnd0diZHgzTHJuc1ViTFM5TjFGSWN5YUxob1NvakZRZ19yOUhmdXQ4VjViVmItSGVpZnRhSVprSDVWQTNCaDA5TV9qZWx1SHVwWFo3SHVKbk5lU2FwamgzaDFXcU9NdmRNYi1CaHV6OEhGWWQwV2hoUXVSeDhtT2lUVVlCdXJSdWx3Um1jMjBFb1RkVXRrUzZoUFRqc2dIVVh3UVpvYmJ4RDFTVG5iTXFuU3JxclNWQU5YNDl1T1M4LVAyOTZSdw?oc=5",
+   "n": 4,
+   "text": "Launch headline, Dec 2026: \"MTR Foods enters micro-drama with 10-part series for its separate idli and dosa batters\" (Buzzincontent)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Idli and dosa batter."
   }
  ],
- "facts_hash": "f06b70375d6f",
+ "facts_hash": "e92af044d9c7",
  "id": "batters",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "MTR Foods is the company most often named in business headlines regarding idli and dosa batter."
-  },
-  {
-   "facts": [
+    1,
     2
    ],
-   "text": "In December 2026, MTR Foods launched a micro-drama series celebrating separate idli and dosa batters."
+   "text": "Research on Indian consumers of Idli and dosa batter shows that health and safety, price and affordability, and brand image are the most often cited drivers of buying."
   },
   {
    "facts": [
     3
    ],
-   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for idli and dosa batter in the last 12 months."
+   "text": "MTR Foods is the company named most often in business headlines in the last 12 months."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "A launch headline from Dec 2026 states that MTR Foods enters micro-drama with a 10-part series for its separate idli and dosa batters."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Idli and dosa batter in the last 12 months."
   }
  ]
 }

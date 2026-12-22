@@ -1,44 +1,122 @@
 {
- "at": "2026-12-05T15:21:05+00:00",
+ "at": "2026-12-22T13:38:02+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "108 research papers on Indian consumers of Creator economy are in the database; 98 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Creator economy': 25,975 in the last 12 months, -49% vs the 12 months before; the median product changed -27%, so Creator economy did 22 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "207 research papers on Indian consumers of Creator economy are in the database; 187 were published since 2024. Research output on the topic changed +838% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: social media and influencers (90 papers); brand image, trust and loyalty (64 papers); advertising and promotion (28 papers); quality and performance (28 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: social media and influencers (170 papers); brand image, trust and loyalty (108 papers); advertising and promotion (58 papers); quality and performance (50 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Amazon (2), YouTube (2), Reelax (2), Chtrbox (2), DD News (2), Roblox (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Creator economy."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: WondrAgents (Sep 2026), INFLUISH (Jun 2026), KLICC (Apr 2026), AUMORA MUSIC (Apr 2026), SAMARYA CREATION (Apr 2026), DD News (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWWRQQzNrc2Iza1N3WDZoeGExM0J3RDUtNnZ0R21sZG1POUo4bE1rTlZsY3k0eUlHa2NUTFNKS3pZSEl2QTJoZmdwTDBfZGl1VV81M1plVWRsRGh0aGdRYTRjOUg2RmlkZlZvMDd5NWxhWEpTZHN5cm9ZOWRHTWl5S3hPRkNuQk43T2thWTV6SEdwdUx4XzB6enRyQ2t0d1dibG1LeEZYSVlLZ1FZWXJQcXVyT3JsRXU5OXdhZ2NwVXRTSWlqUDhIbHVEX0JQWkpNQTgyV092OGc1NktBVFp3Tk5Ha2k0cnVZODRmX1luaU5WUHdkUmNmU3B1M29BTEo4cm9B0gGIAkFVX3lxTFAyRUJFWTZGOVFFOWZtVVZibjZiQXd1aVRLRkFiWkFKdkxMdkVsUVJoaGYwNFM2R3pJcWhoWHYwYTZIX2lRVkQyRzNpVHdNOGZhSTJ0YVVNOUxyY2F3MTlnUEVzM3ZETm9vandESlBSRWl4M2tvWkV5TElvdldHb3N0b3JibVJ5Sm9LRk42S013a3haVjEyaTAzTmRiYXB6VmJvRDJVUUZSY1J6NFNyb3RtWldxUlpSaWI2X0VqLVdNQ0VIYWthbzJtd0t2N0FFclRFdFlXWEtEdE5pXzRfOXExUlBhNHFjY0RmbmJXMktFa2J6U25BSC1JSUJlWEpmcFU1Qm4xeGxLYg?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"Google invests ₹10 crore in creator economy and micro-drama startup Rigi, valuation reaches ₹670 crore — Details\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlRwTWt2M0R3WTZRZ2I3VFdic0o4SHpTc0ozY3E2aFJ6REhDR1oySmREdnRFYUFRb3hrSVhWMmpWSmRpVWUyd3ZBejVaWlJZZXpocFMzT2xLRjhYTDM0VmN4TWdDQlFVa3BMWmtnN0xwUXhiR0hpa0VOZHpuT0IyMWh6SlVUSkR3M21jdllhcFlVZURrR29xa2U5dnJRcGZodFFpZDRuR2dzYkpQZzJWZGgtQlI5Q0d3NmgwSGRTRdIBvwFBVV95cUxQYlRwTWt2M0R3WTZRZ2I3VFdic0o4SHpTc0ozY3E2aFJ6REhDR1oySmREdnRFYUFRb3hrSVhWMmpWSmRpVWUyd3ZBejVaWlJZZXpocFMzT2xLRjhYTDM0VmN4TWdDQlFVa3BMWmtnN0xwUXhiR0hpa0VOZHpuT0IyMWh6SlVUSkR3M21jdllhcFlVZURrR29xa2U5dnJRcGZodFFpZDRuR2dzYkpQZzJWZGgtQlI5Q0d3NmgwSGRTRQ?oc=5",
+   "n": 7,
+   "text": "Funding headline, Jun 2026: \"Influencer marketing startup INFLUISH raises pre-seed funding at Rs 25 Cr valuation\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNFNOUDd1LXBKclN1YWRZZm1pU2JzNmZPTmw4OTYwenR1TjBMallZWkEwNU9rY3lsSTlua0NaTU0wSFY4ZFNNTEU0cy1McldreV9UeXI3bmY4TmZqTWRqMl93Sm9peXVQU0k2N0ZHaUo4NFVkZzc4bldGMElpZUJRQXE3emVSb0dhUVE4bm9falZvMDhpSmZVaDlhdTJ2RDR2Uy1CYnNPMk13aVNlZUN1TDJmdW9Gck9uWnphekExa3E5S25aOWRHZ3hVaTFaYXREWjM2bmNsejVuc0F1N3JCRTduUzEycThDdzZCLWh2RUlpdXNTRklQcUd4SkZydVQ2bFViZWJUdkk?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Amruta Fadnavis Launches Indian Content Creators Association; Isha Koppikar & Vijay Kadechkarr Lead National Movement to Unite India's Creators\" (Saachi Baat)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGdzbzNJOEhqUFJPTTk2MzZ1YmotRG5aV2dvQVQyczZzcTlIemJ2WVpMY2NXWXJHblpNVkI1UlV5T0tMc2tYaWFvanBxal9walpRWEdOSFNrUmtrX1VaWjhBeWJYNm9zdlNxWGt0UFNmTUhfNkI3OW45bWt4MldZVFFWbFpxeGllaHItcThWUWVjN01mTTU4QjNFcVBHNjR2VzBYSnRveWFiQWt2TXM0RDZsMGlXa2dXZzBz?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Raj Kamble launches OpenX Innovation University to strengthen India's creator economy\" (Adgully)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeHhMLVd6SVJ1WF9BY3N4OWFkdGZvUS1ndEJOajIwcnV4T1RhWk55UmxUY2NEc29EeHFiMVIxd1NubnR5TDYxYzRsaHU1QTNGQ3NSalZmcTk5SWw2Ri1EV3JtelNaTzBvQy1JNjhpeWdoVkRDNlRBLUduWTlKTjhzSUZNTDJvS0hEMFBmNzk3SklYQ1lyWVdXX2NFNUVnS3pWa3RpZTJsNjBybHNPVzJrUWZfMGZXME5LaU1FVVBNM29Bb3JVbTZwSnFmYklCSGJIajc2SVdkOGNmNVk?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"JEEVMEDIA launches EYDIT specialised post-production agency for creator economy\" (Campaign India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT1BFZ0Rsa21GMTFiVUNFdXo1UFU2U0FjX2sybTc5SzUwOUg0VWFWclVLSlBEMm9Kd0FpaXVER01OSzRWYVNnM3FrdVBxTHo0RWlJa2YyZzQyTTFYQTF1b243R0sxaVhucWN2Yl9uVjFHVzFyZ1VjYW56a1pBMDI1TV9GVEo5b2F2SGlqakh5cnJRQV9Bd0llTjNsbE5sbklRX2ZBeUVxVjZMazdpTHlBaE1CZFZaRUdkZW9xaG4zM1dzYXpyeWhXdjlB0gHSAUFVX3lxTE95TDhGYzdCc2pKRWNadTVvcDlvYVZ4dk1hVWJ0cV9pZlBEMlFfXzBfV0JyUHhydjhvak96aENVMmpXeFlxOGdBNWZEQXZrUEFCRGRQVGRrSWh4YWc2cndBdkl1Y0x5LTZMMHdEcVV2TEFKOGxlbTZycjFpSlNrVWtGYkdKR01YOTFwVHV0UVVDVEpxNGstVks2R3pDZENfMk1KeHVvRmc3bzh4TXBNc18yek9VNUdFSGxMYjdZUklycW9mRk1SZ25xWFZLSm5lVXYwQQ?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"Budget 2027: What India's Content Creators Want, From Camera Depreciation To GST Clarity\" (NDTV Profit)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 7 new brands named for Creator economy."
   }
  ],
- "facts_hash": "beec29721c69",
+ "facts_hash": "b407222d19c8",
  "id": "creator_economy",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Research on Indian consumers of Creator economy includes 108 papers in the database, with 98 published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying are social media and influencers (90 papers), brand image, trust and loyalty (64 papers), advertising and promotion (28 papers), and quality and performance (28 papers)."
+   "text": "Research output on the topic changed +838% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Creator economy."
+   "text": "Factors research findings name most often as drivers of buying are social media and influencers (170 papers), brand image, trust and loyalty (108 papers), advertising and promotion (58 papers), and quality and performance (50 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Amazon (2), YouTube (2), Reelax (2), Chtrbox (2), DD News (2), and Roblox (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are WondrAgents (Sep 2026), INFLUISH (Jun 2026), KLICC (Apr 2026), AUMORA MUSIC (Apr 2026), SAMARYA CREATION (Apr 2026), and DD News (Jan 2026)."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Funding headlines include Google investing ₹10 crore in creator economy and micro-drama startup Rigi, valuation reaches ₹670 crore — Details (Livemint) in Nov 2026 and Influencer marketing startup INFLUISH raising pre-seed funding at Rs 25 Cr valuation (Entrackr) in Jun 2026."
+  },
+  {
+   "facts": [
+    8,
+    9,
+    10
+   ],
+   "text": "Launch headlines include Amruta Fadnavis Launches Indian Content Creators Association; Isha Koppikar & Vijay Kadechkarr Lead National Movement to Unite India's Creators (Saachi Baat) in Dec 2026, Raj Kamble launches OpenX Innovation University to strengthen India's creator economy (Adgully) in Dec 2026, and JEEVMEDIA launches EYDIT specialised post-production agency for creator economy (Campaign India) in Oct 2026."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "Regulation headlines include Budget 2027: What India's Content Creators Want, From Camera Depreciation To GST Clarity (NDTV Profit) in Dec 2026."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 7 new brands named for Creator economy."
   }
  ]
 }

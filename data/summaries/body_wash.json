@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:12:11+00:00",
+ "at": "2026-12-22T13:33:13+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,41 +10,46 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Yuthika (1), sandalwood ka remix (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Flux Theory (1), Yuthika (1), sandalwood ka remix (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQamtOUjNad3d0Ul82cHNCWWR5X2U3aG51b3gtc1ZwdUwxN3pONVVqZG0xM1F0aWFZSWM0NDh5Q3ZSMDJycmpXejVpT1NDcjMtdDlZQzlaaW5hMnE3WFd3WElJaC1WbEdkSVpmS3E4TTlIaEc2RUx3TFprZjBVMjVpMi1kTHRiMF9mcWlNQjZtUzMzUDIybUNObTZacXBIaFNCWHdhQ2pydE5QZkdkZk1ZWmRWUXp1WWJCR0JZa1N5Y1c3b0NCZTc5bVkzU1hvMFBfR1dZTEZMOGMydE1ZcXVRVjZMVzhRY1k0R3k1b1RnaVBoNExVckM5TdIB_gFBVV95cUxOYVh4MlZUTlUtejVZeGV0Y1EzZmtJMkFONk1wU2t4bjVvZ3BudFdocmI1UzZ4TWRRdDFnaUdYSy1BZlNVNW85ay04VXg4VjY5RjA0UVljQlNLLUxxMXBTZFZ3c2dwdFdGcUpzdloxaEpRdHRETFp6b2l2WnVuQmxOVEdpVWxDdDA3dXNmRVkwSHFyWHMwaWVPUjlnUU80dUduX1hkekNzUF9RSjFSZktiNnVzSDNMR1lSYVdaVDc2cWpSQ2JNZWFzRGN6RG10TWhmdm9ReG0wTEE3cFg3cFhxV0dPSmc4aEpyVzVZQjY2bDV3UjNaU1c4YTBjMmdZdw?oc=5",
+   "n": 3,
+   "text": "Launch headline, Sep 2026: \"From Sage to Lover: Ranbir Kapoor enters FMCG with Flux Theory, launches five personality-led shower gels\" (Business Today)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 4,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body wash and shower gel."
   }
  ],
- "facts_hash": "8f736386a27b",
+ "facts_hash": "9744e6e57342",
  "id": "body_wash",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    3
    ],
-   "text": "Readership of the English Wikipedia article 'Shower gel' was 18,947 in the last 12 months, representing a -37% decline versus the previous 12 months."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Body wash and shower gel did 10 points worse than a typical product."
+   "text": "Flux Theory launched five personality-led shower gels in September 2026 with Ranbir Kapoor."
   },
   {
    "facts": [
     2
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Yuthika (1) and sandalwood ka remix (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Flux Theory, Yuthika, and sandalwood ka remix."
   },
   {
    "facts": [
-    3
+    4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body wash and shower gel."
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Body wash and shower gel in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Shower gel' were 18,947 in the last 12 months, which is -37% vs the 12 months before."
   }
  ]
 }
