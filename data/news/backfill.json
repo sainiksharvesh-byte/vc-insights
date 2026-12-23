@@ -339,6 +339,9 @@
  "brand:ajio": [
   "1y"
  ],
+ "brand:ajio beauty": [
+  "1y"
+ ],
  "brand:akasa air": [
   "1y"
  ],
@@ -358,6 +361,9 @@
   "1y"
  ],
  "brand:amazon basics": [
+  "1y"
+ ],
+ "brand:amazon beauty": [
   "1y"
  ],
  "brand:amazon india": [
@@ -385,6 +391,9 @@
   "1y"
  ],
  "brand:amazon prime video": [
+  "1y"
+ ],
+ "brand:amazon solimo": [
   "1y"
  ],
  "brand:amazon solimo / presto!": [
@@ -558,6 +567,9 @@
  "brand:boat lifestyle": [
   "1y"
  ],
+ "brand:bobbi brown": [
+  "1y"
+ ],
  "brand:boldfit": [
   "1y"
  ],
@@ -580,6 +592,9 @@
   "1y"
  ],
  "brand:café coffee day (ccd)": [
+  "1y"
+ ],
+ "brand:calvin klein": [
   "1y"
  ],
  "brand:campus activewear": [
@@ -651,6 +666,9 @@
  "brand:cleartrip": [
   "1y"
  ],
+ "brand:clinique": [
+  "1y"
+ ],
  "brand:coca-cola india": [
   "1y"
  ],
@@ -688,6 +706,9 @@
   "1y"
  ],
  "brand:dell technologies": [
+  "1y"
+ ],
+ "brand:derma co": [
   "1y"
  ],
  "brand:dhan": [
@@ -754,6 +775,9 @@
   "1y"
  ],
  "brand:essilor (crizal)": [
+  "1y"
+ ],
+ "brand:estée lauder": [
   "1y"
  ],
  "brand:et money": [
@@ -828,6 +852,9 @@
  "brand:flipkart perfect homes": [
   "1y"
  ],
+ "brand:flipkart smartbuy": [
+  "1y"
+ ],
  "brand:flipkart super.money": [
   "1y"
  ],
@@ -859,6 +886,9 @@
   "1y"
  ],
  "brand:garnier": [
+  "1y"
+ ],
+ "brand:ghar soaps": [
   "1y"
  ],
  "brand:giva": [
@@ -1044,6 +1074,9 @@
  "brand:infosys finacle": [
   "1y"
  ],
+ "brand:innisfree": [
+  "1y"
+ ],
  "brand:intellect design arena": [
   "1y"
  ],
@@ -1087,6 +1120,9 @@
   "1y"
  ],
  "brand:jiostar": [
+  "1y"
+ ],
+ "brand:jockey": [
   "1y"
  ],
  "brand:jockey india": [
@@ -1165,6 +1201,9 @@
   "1y"
  ],
  "brand:lakmé": [
+  "1y"
+ ],
+ "brand:laneige": [
   "1y"
  ],
  "brand:lawrence & mayo": [
@@ -1251,10 +1290,16 @@
  "brand:manappuram finance": [
   "1y"
  ],
+ "brand:mango": [
+  "1y"
+ ],
  "brand:manipal hospitals": [
   "1y"
  ],
  "brand:manyavar": [
+  "1y"
+ ],
+ "brand:marks & spencer": [
   "1y"
  ],
  "brand:marriott india": [
@@ -1357,6 +1402,9 @@
   "1y"
  ],
  "brand:myntra": [
+  "1y"
+ ],
+ "brand:myntra beauty": [
   "1y"
  ],
  "brand:myprotein": [
@@ -1489,6 +1537,9 @@
   "1y"
  ],
  "brand:pampers": [
+  "1y"
+ ],
+ "brand:pantaloons": [
   "1y"
  ],
  "brand:paper boat": [
@@ -1908,10 +1959,16 @@
  "brand:tips music": [
   "1y"
  ],
+ "brand:tira": [
+  "1y"
+ ],
  "brand:titan eye+": [
   "1y"
  ],
  "brand:titan watches": [
+  "1y"
+ ],
+ "brand:tommy hilfiger": [
   "1y"
  ],
  "brand:ttk prestige": [
@@ -1981,6 +2038,9 @@
   "1y"
  ],
  "brand:vedantu": [
+  "1y"
+ ],
+ "brand:vero moda": [
   "1y"
  ],
  "brand:vetic": [
@@ -2362,7 +2422,8 @@
  ],
  "demi_fine": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "denim": [
   "biz:2026-09",
