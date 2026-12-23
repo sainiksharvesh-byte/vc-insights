@@ -269,12 +269,6 @@
   "name": "Saj Hotels Limited",
   "symbol": "SAJHOTELS"
  },
- "INE00MX01016": {
-  "board": "main",
-  "listed": "2026-12-23",
-  "name": "Svatantra Microfin Limited",
-  "symbol": "SVATANTRA"
- },
  "INE00N401018": {
   "board": "sme",
   "listed": "2018-07-11",
@@ -6317,12 +6311,6 @@
   "name": "Kabra Jewels Limited",
   "symbol": "KKJEWELS"
  },
- "INE0XR701016": {
-  "board": "sme",
-  "listed": "2026-12-22",
-  "name": "Dasra Healthcare Limited",
-  "symbol": "DASRA"
- },
  "INE0XRN01019": {
   "board": "sme",
   "listed": "2025-01-14",
@@ -6886,6 +6874,12 @@
   "listed": "1996-04-03",
   "name": "Carborundum Universal Limited",
   "symbol": "CARBORUNIV"
+ },
+ "INE120D01012": {
+  "board": "main",
+  "listed": "2007-12-20",
+  "name": "Hitech Corporation Limited",
+  "symbol": "HITECHCORP"
  },
  "INE121A01024": {
   "board": "main",
@@ -8321,12 +8315,6 @@
   "name": "Curis Lifesciences Limited",
   "symbol": "CURIS"
  },
- "INE1C2101020": {
-  "board": "main",
-  "listed": "2026-12-23",
-  "name": "Sillverton Industries Limited",
-  "symbol": "SILLVERTON"
- },
  "INE1C2Q01017": {
   "board": "sme",
   "listed": "2026-09-30",
@@ -8794,12 +8782,6 @@
   "listed": "2026-12-09",
   "name": "Monomark Engineering (India) Limited",
   "symbol": "MONOMARK"
- },
- "INE1XFU01025": {
-  "board": "sme",
-  "listed": "2026-12-22",
-  "name": "Alps Digital Devices Limited",
-  "symbol": "ADD"
  },
  "INE1XJ401012": {
   "board": "sme",
@@ -10877,7 +10859,7 @@
   "name": "Gillette India Limited",
   "symbol": "GILLETTE"
  },
- "INE323A01034": {
+ "INE323A01026": {
   "board": "main",
   "listed": "2003-05-12",
   "name": "Bosch Limited",
