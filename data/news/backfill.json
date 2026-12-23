@@ -321,6 +321,9 @@
  "brand:adidas": [
   "1y"
  ],
+ "brand:adyen": [
+  "1y"
+ ],
  "brand:agaro": [
   "1y"
  ],
@@ -361,6 +364,9 @@
   "1y"
  ],
  "brand:amazon pay": [
+  "1y"
+ ],
+ "brand:amazon pay for business": [
   "1y"
  ],
  "brand:amazon pay icici card": [
@@ -436,6 +442,9 @@
   "1y"
  ],
  "brand:au small finance bank": [
+  "1y"
+ ],
+ "brand:aws marketplace india": [
   "1y"
  ],
  "brand:axio (amazon pay later)": [
@@ -598,6 +607,9 @@
   "1y"
  ],
  "brand:cashe": [
+  "1y"
+ ],
+ "brand:cashfree": [
   "1y"
  ],
  "brand:cashfree payments": [
@@ -786,6 +798,12 @@
  "brand:firstcry": [
   "1y"
  ],
+ "brand:fis": [
+  "1y"
+ ],
+ "brand:fiserv": [
+  "1y"
+ ],
  "brand:flexiloans": [
   "1y"
  ],
@@ -861,6 +879,9 @@
  "brand:goibibo": [
   "1y"
  ],
+ "brand:google cloud": [
+  "1y"
+ ],
  "brand:google pay": [
   "1y"
  ],
@@ -928,6 +949,9 @@
   "1y"
  ],
  "brand:hero motocorp": [
+  "1y"
+ ],
+ "brand:himalaya": [
   "1y"
  ],
  "brand:himalaya babycare": [
@@ -1191,6 +1215,9 @@
  "brand:loop health": [
   "1y"
  ],
+ "brand:lotus herbals": [
+  "1y"
+ ],
  "brand:louis philippe": [
   "1y"
  ],
@@ -1198,6 +1225,9 @@
   "1y"
  ],
  "brand:m2p fintech": [
+  "1y"
+ ],
+ "brand:mac": [
   "1y"
  ],
  "brand:mahindra & mahindra": [
@@ -1231,6 +1261,9 @@
   "1y"
  ],
  "brand:maruti suzuki": [
+  "1y"
+ ],
+ "brand:mastercard gateway": [
   "1y"
  ],
  "brand:mattel (hot wheels/barbie)": [
@@ -1398,6 +1431,9 @@
  "brand:nothing / cmf": [
   "1y"
  ],
+ "brand:nucleus software": [
+  "1y"
+ ],
  "brand:nuvama wealth": [
   "1y"
  ],
@@ -1479,6 +1515,9 @@
  "brand:paytm money": [
   "1y"
  ],
+ "brand:paytm payment gateway": [
+  "1y"
+ ],
  "brand:paytm postpaid": [
   "1y"
  ],
@@ -1515,6 +1554,9 @@
  "brand:phonepe insurance": [
   "1y"
  ],
+ "brand:phonepe pg": [
+  "1y"
+ ],
  "brand:phonepe wealth": [
   "1y"
  ],
@@ -1549,6 +1591,9 @@
   "1y"
  ],
  "brand:policybazaar": [
+  "1y"
+ ],
+ "brand:pond's": [
   "1y"
  ],
  "brand:poonawalla fincorp": [
@@ -1600,6 +1645,9 @@
   "1y"
  ],
  "brand:razorpay": [
+  "1y"
+ ],
+ "brand:razorpay app store": [
   "1y"
  ],
  "brand:realme": [
@@ -1750,6 +1798,9 @@
   "1y"
  ],
  "brand:state bank of india (sbi)": [
+  "1y"
+ ],
+ "brand:stripe": [
   "1y"
  ],
  "brand:subway india": [
@@ -1926,6 +1977,9 @@
  "brand:van heusen": [
   "1y"
  ],
+ "brand:vaseline": [
+  "1y"
+ ],
  "brand:vedantu": [
   "1y"
  ],
@@ -1939,6 +1993,9 @@
   "1y"
  ],
  "brand:vip industries": [
+  "1y"
+ ],
+ "brand:visa cybersource": [
   "1y"
  ],
  "brand:vivo / iqoo": [
@@ -2029,6 +2086,9 @@
   "1y"
  ],
  "brand:zeta": [
+  "1y"
+ ],
+ "brand:zoho marketplace": [
   "1y"
  ],
  "brand:zoomcar": [
@@ -2227,63 +2287,78 @@
  ],
  "cookware": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "coworking": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "craft_beer": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "creatine": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "creator_economy": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "credit_score": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cross_border": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cruises": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "crypto": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "curd_yogurt": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "cut_fruits": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "d2c_brands": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dairy": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dairy_cream": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dairy_whitener": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "demi_fine": [
   "biz:2026-09",
