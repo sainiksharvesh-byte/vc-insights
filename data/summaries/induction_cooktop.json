@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T21:19:52+00:00",
+ "at": "2026-12-23T13:32:51+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Elista (1), Beyond Appliances (1), Quantum (1), Prestige (1), Valora (1), Stovekraft (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: TTK Prestige (2), Elista (1), Beyond Appliances (1), Quantum (1), Prestige (1), Valora (1)."
   },
   {
    "link": "#entrants",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Gas stoves, induction and chimneys."
   }
  ],
- "facts_hash": "a3c6fd70eaae",
+ "facts_hash": "7b8124331138",
  "id": "induction_cooktop",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -63,7 +63,7 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Elista (1), Beyond Appliances (1), Quantum (1), Prestige (1), Valora (1), and Stovekraft (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include TTK Prestige (2), Elista (1), Beyond Appliances (1), Quantum (1), Prestige (1), and Valora (1)."
   },
   {
    "facts": [

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T17:10:42+00:00",
+ "at": "2026-12-23T13:30:42+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Twiddles (1), Open Secret (1), Agri univ (1), Good Goodies (1), Cutis Consumer (1), RiteBite Max Protein (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Twiddles (2), Farmley (1), Open Secret (1), Agri univ (1), Good Goodies (1), Cutis Consumer (1)."
   },
   {
    "link": "#entrants",
@@ -33,32 +33,42 @@
    "text": "Funding headline, Oct 2026: \"Mr. Makhana Startup Deep Dive: Funding, Model, Risks\" (Indian Startup Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTAzNHNuWEUzTkthRlh4QkJXLW9USm1hbl9EWnQydUpjSjgxYjVqZGhXbGhBc2h1WkJGSUtHLUpXNUVuLUFuYXRET2JlVkVOd1VpTEdjX0JlRS0wX0Q3eFpXQmhidVd3Z3duSU9GN29tUVVFaHdVc09WYnNVVjRTeGhzVHJRQjFN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMC04NnRmeGlyZWp4ZjMyM0hhRGlxaUFkcDk4ODdKWjdGNFNZdkdwRGFnYnlEUDNDRTdKb1h5Z3lnaV8zclp1TnkweDgxR3otZlJUREhBNjVFYjVMdkN1VnhvTTQwNGQtMWxRcFMwVUt6d1hQUFJQWE5KODJ1bFJsRmVnck9SUERRSXNGYXN3QzJUeFhuNjdyT0dLdS1XcGRiWmg0?oc=5",
    "n": 7,
+   "text": "M&A headline, Oct 2026: \"FMCG majors in race for stake in healthy snacks brand Farmley\" (Venture Intelligence News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTAzNHNuWEUzTkthRlh4QkJXLW9USm1hbl9EWnQydUpjSjgxYjVqZGhXbGhBc2h1WkJGSUtHLUpXNUVuLUFuYXRET2JlVkVOd1VpTEdjX0JlRS0wX0Q3eFpXQmhidVd3Z3duSU9GN29tUVVFaHdVc09WYnNVVjRTeGhzVHJRQjFN?oc=5",
+   "n": 8,
    "text": "Funding headline, Jul 2026: \"Healthy snacks brand Open Secret raises over Rs 50 Cr funding\" (YourStory.com)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaU1RbXJ4RGlsMXFQVXZ4RUU0Vzh1amdUNzdVSktKbzlmSTlEczNPZ2c0blN3V0UzZml0Sk9jWXAtUl9Ca1NwZkZNd2JKRmxud3lsd0pTdFNpNDU4WFp1c3JUbXdMSkNPYVA0N3lMTmk5bUREMjZRQkdMTWV4MEFwZUo0NF8wdkVCU3ExUXp2Q1ZqN2l4ajUweUVQQktxLU1UUDYyVzZraUtyY2RlNFZ1bVdR0gG3AUFVX3lxTE1lNEljSGEydS10elVaNE41MnBTb0ZUUEtQQjVybHluR2MxRllHd3JQSk1naEduU25vRnlzQmlEbXdFTGUxSjlxeXhjYTVnWkFpdzNLMnprTzI5VklWaVA0Qm13NmdTTnVRM3pIUkszbUpCRHJZcDVUMlZab3ZUcGgyMmYxMWlnWGNSajgwTEtGM3Zsbno4SE1Gc1Y4OWNWemptR2Jzb1hsdDlhRXdaNFlZRlc0alFySQ?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Yuvraj Singh-backed Twiddles enters protein bar market with debut range\" (The Bridge - Home of Indian Sports)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYi1wTzh2XzlaUzhUSFRjeXVwZ2xZdFRoLURKSHVXcjJrYjhUNTVEOGd2RE9aT3hoaFEyR2h3aFN5ZG5MSzZFTEVBY29DMUw4OFRRdDBId3NkakZSZUNSSklVUy02Q0JZcWtVanFYTndRSlJFS092LTFfeVBXRTZFYVNHUmdIdUtwRF81bS0ydF9UaFNTUmNsUHZzSlFUeklwazFyaQ?oc=5",
-   "n": 8,
+   "n": 10,
    "text": "Launch headline, Nov 2026: \"Yuvraj Singh’s Twiddles Launches its First Range of Protein Bars\" (Passionate In Marketing)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ01YZENfc0ZrV25McDZHc3o0cGQ4c2ExX20zVzdncVc2UkRxdW0zRFpGenBhSm0zcUU5Y3Jqb0M4dE1TOFNpVHhmLTRxanUybEZpNjZXMEk0Z2RjSmNqWnN5cEdVMkpjMFBxZlZHb2NWQmQ4Wk5oRVlhTkhOR1R1WHEtRUJyWEV2MmNaWms2dmt2bnUzTzN0TnVfLUpEYkVpLXZEc0NuX2hhU29LbENxeUNQX09fRmZVZFYxYkNTbTc5aWdhcVhHa3ROQ3h4Vm1FcW1Rd05B0gHjAUFVX3lxTFBmeGFNQkx2SVFKWWk1RU1FUnpxVzd5dE95MkMzVjFMeE1VSk5xd3pQanlCcEVmWVBDSlRQVXByYUtJQ3JEX1owUEdQNlhwZnlTOUVWd3hwaFl1VDdwMHN5ZHVYVGg0Z3hPMGYtWnRLVmhqb2FXSzg1SGdmcmtleHpZUV8wbjU4dnludl9yUHhZbEQ2WW1Ea2ZYWVhtU1dFQmp3LTFTWXpSM0RuemVfTVp4TUdnUjNQeERnZXJMdVVqOTdZY056akJnYkVkVTM4emdtSlJpWU0wam5kaE5sS3hsZldv?oc=5",
-   "n": 9,
+   "n": 11,
    "text": "Launch headline, Nov 2026: \"Assam Government Launches Pilot Project for Makhana Cultivation in Fisheries\" (The Sentinel - of this Land, for its People)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZnQ0WU04dzl0UHZ3NUxDX09mcWpUS2pNNFZmQkR5ZVYzajAxSGYzTFZWdnpjSVh0em16YkRld1RERGpjaU5GeGZLX0JhY21yN1NOdXdDV3dJYlZBZUs4LWdObTRENnFEbjdxVGYwajRSN0tZT1o0QkVMWkdnOGVON19UbFN6amhySEJxVTcxOVFmempqc21Kc2dMZF9wcTg4bVZ4dXktMGxsOFduNi1aUnhaTWtNUmVyMzU5cDdacUNTb1k2OExoRzQya2xINjFGa3pwTV8wc1dzRmRVenRlcGVIdVpwSzVxZElR0gH4AUFVX3lxTE5hbU5RUVlvT0ozR3FJUjRQbG9JVmNKcktwWTZXdlpWbE00ZGR2N0VpdFdFemhJM3ltaVlCSnNLTTV3aTAwZEY0WXdQbGVKQWw5dE9fanU1ejRJREs1MHg4a04tZGIzbGJwdHRzVjRxMGNYU1gxWXVSRU56MjZFMW5FQ2c0VWlDeVVxejlxYmlYSTE0M1k1X1BsTGtCLW9wYjZ4dzBSN3oybnR1Mi1rSGtyZ2p3czNHNHI2SXFtWEJZYVlJWmNqRlNyZmVFV2hSXzYwd1lzYV82OFpVM2dCdy00NHQ2VmVSZ2ladDNpbkVDOXZ5cDFQYlVX?oc=5",
-   "n": 10,
+   "n": 12,
    "text": "Launch headline, Nov 2026: \"AAU and NABARD Form Strategic Alliance to Launch Makhana Cultivation in Nine Assam Districts\" (The Sentinel - of this Land, for its People)."
   },
   {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 3 new brands named for Healthy snacks (makhana, bars, millet snacks)."
+   "n": 13,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 3 new brands named for Healthy snacks (makhana, bars, millet snacks)."
   }
  ],
- "facts_hash": "fb7b990954f1",
+ "facts_hash": "f0f25c43e2c5",
  "id": "healthy_snacks",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -78,7 +88,7 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Twiddles (1), Open Secret (1), Agri univ (1), Good Goodies (1), Cutis Consumer (1), and RiteBite Max Protein (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Twiddles (2), Farmley (1), Open Secret (1), Agri univ (1), Good Goodies (1), and Cutis Consumer (1)."
   },
   {
    "facts": [
@@ -88,23 +98,9 @@
   },
   {
    "facts": [
-    6,
-    7
+    13
    ],
-   "text": "Funding headlines include \"Mr. Makhana Startup Deep Dive: Funding, Model, Risks\" (Indian Startup Times) in Oct 2026 and \"Healthy snacks brand Open Secret raises over Rs 50 Cr funding\" (YourStory.com) in Jul 2026."
-  },
-  {
-   "facts": [
-    8,
-    9
-   ],
-   "text": "Launch headlines include \"Yuvraj Singh's Twiddles Launches its First Range of Protein Bars\" (Passionate In Marketing) and \"Assam Government Launches Pilot Project for Makhana Cultivation in Fisheries\" (The Sentinel - of this Land, for its People) in Nov 2026."
-  },
-  {
-   "facts": [
-    11
-   ],
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 3 new brands named for Healthy snacks (makhana, bars, millet snacks)."
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 3 new brands named for Healthy snacks (makhana, bars, millet snacks)."
   }
  ]
 }

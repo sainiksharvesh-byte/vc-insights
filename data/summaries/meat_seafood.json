@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:23:23+00:00",
+ "at": "2026-12-23T13:36:47+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,89 +10,97 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "30 research papers on Indian consumers of Meat, fish and eggs are in the database; 17 were published since 2024."
+   "text": "301 research papers on Indian consumers of Meat, fish and eggs are in the database; 113 were published since 2024. Research output on the topic changed +28% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (9 papers); health and safety (8 papers); price and affordability (7 papers); perceived risk, privacy and security (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (72 papers); income, age and demographics (70 papers); health and safety (68 papers); sustainability and ethics (40 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Licious (2), KFC India (2), McDonald's India (2), Taco Bell (1), Mary Brown's (1), HPCL (1)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWVlqYnM0UHBEYXltbXFDaXBBclk5UENjRTI5RlNzalBKcnBoS25oM25MRnFteV80d0x4NGZBUzE4Zjg2ZFBiblQ0TmJKS3M1eXFKNFRnRG1ETGVpRllJOFgxZ20wbTZESXdzVEF6cHpjSGVYQlV2TTRGX1hZRnJaNFQ5SFR0TWc0VHJjT3lWam9aR0FBQlRRZFdhRFB4WmQ5bFh4blZlWjNIUy10dVJsUjBMVHZ1ODZtVFNGMGtwb20wdHlhRWU0NNIB1gFBVV95cUxQVF9nMG0yLUdCTUp3djJneHNYTXM5TkVEaUZkNmt5TWd3bWpuQ0hzckRwRzYwYUd3RXRjMDhHeWhCaFZtYk1ZSlhTV3loOHN1aXAwWlplRGpiVGlZNXYyeE1HWG5OT3FwX2hnZ0tNbXZCOFlXUURWVVlWMmJ1NGtZa3VKM3Q2ZFo5MTNZb05CR0JBa1FDVmVTX05tYXBUbkd0OTZnUG1EWlZMemNaRUt2TTNhY2tzb0k3clNySVhER1NRbWdlOFNHRHE4Z2RRdGhBQ2Npd2N3?oc=5",
-   "n": 5,
-   "text": "Funding headline, Nov 2026: \"The hidden threat to India’s milk, meat and eggs: A global animal health funding crisis\" (Deccan Herald)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ29CY2Q4N28xa2pwR0hEczRVVndUeVVHOFdtb1FTS2hlM3dKa1ZFZG1HNElIbk56Z3hTNzlZNXBiRUtqSHBlX2djb2lvTjQ0Q0dqUlRITXAwUndrMlVXX2tjbVhCUXNOa2l5Y0x1M1hlY21xVFdHa2I0LU5UMWthMFBBSVY0TU5wcXBGNW9JOGIzV1M5YTNMNWpNNThGUUVXbF9KdTVzc9IBtAFBVV95cUxPUktScGN1MUo1UTAyN2xmLW1VZEs5XzVxYTR3azJsZ3RfSTh4RTNYYy1nNlZITWYwZlduXzJVYnJjamlDbzBfd254d1NPRFV0MHlQMFlxVnBkdHlmS0NDWkFDS2FJMGhqVDRzMG5jVmVXMy1KZXVnZDNJUkFqR2RHaFJDbUtPbTlid3lET1dXa0xDWTRvdkdTRTdiTU5YWHNZNkV2ZE56Q29idHRrdDlTUmtVVF8?oc=5",
-   "n": 6,
-   "text": "M&A headline, Dec 2025: \"India's Captain Fresh acquires Spanish seafood company Frime\" (WEAREAQUACULTURE)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaGtWM2h0eGNWeV9xWXdhYmExUUVCYVRPUnEyU1FsdW9ORlpzM0NkMElmdXNEUXRfQXdkVGluQnllLW4tWnpsVlpHQjF3cXN2QmtPQWtkSVZ6YnpkUHExV0NNQXZRdG5Ga240dklxQ3NHTFhkSVRPc1FlOE1CVUlabDB2Y0xpZC1ROUg0eHE4OFRHWnpzUDRMcDRkTXpoaDEwMDJ5dE1vcktjLVRld21IUTFDdmhpTVZIRWk3QUJqMzFINHJfUkJ3?oc=5",
-   "n": 7,
-   "text": "Launch headline, Nov 2026: \"India Launches First Indigenous H5N1 Chicken Vaccine on Nov 20\" (Utkarsh Classes)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbUFqMmNVcnl3VDFFb2JfRFZUZmJYcFdfbndRMWJXeDh4TFBDRVd4UzktTVQyZHZlbUd3emxSdnRDZmRIamFKeGw4a0tVQzdCd2dYQ0Q3Z09fVmZ3cUV1YzJ4cTNGZ2RZb2lrQlNEcWlxcXduMmwtN1F6dzJaQWVucw?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"MuscleKart launches Sunline Alaska Gold TG Fish Oil in India\" (Stack3d)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdXU1R2NJVTZ3UVBuTTY4OHMwVmJUQVpIc3B5ajZIdWo2SHpEUC02QXZzOEFlQnZxRUpiZ2xNdEpZRFR1NXpVbk9iYWNYeGdsYzVKcDNZNlZFQ1ZETUdzZ2ZoTldoZjVZODBmMnB5YUV6MkN3TmduU0tCTnlQZkU1MnpIdW04Snh6RHZpVHBNUmFJXzEyNUd1Z193?oc=5",
-   "n": 9,
-   "text": "Launch headline, Oct 2026: \"Licious launches packaged Chicken Jhol Momos in India\" (afaqs!)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXZTkwTkZ2YzM4TTBoSlZuQ1VJTm5kamp3ejZ3cGFWWU9nc3NyNXJBLWNFZXFlQ2xvNGxGYlhLeUJsQnFDUUJPMEQzZUZKUkVnLXVUVS1pbFdpY0liaWt5dXpSNFg3Z0ZIaWcwQzF3?oc=5",
-   "n": 10,
-   "text": "Regulation headline, Dec 2026: \"Korean fried chicken chains make bold push into India and Colombia as overseas markets take notice\" (머니투데이)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZFhPaktibEc3bWx0V25ORXZ6OGlfNmRKWWN1RkhHbVcydmR3dzNlNUY1RWNkSFE0SjBDS2otVmlFaTREY3RMTUJINnduLWxua2dwMnRJOGhJcTVNc2dxV1NJQ3h2NXhnSmdvNmtWZGZxODc0cHNzYlkzSlNQNVN1LUN0ODhxXzFVZHJfZG9WZFFrbHRIV2RqWjBxWWlpWlgySGQ1eFNKeHgzc1l4MUp5eVZnQzF2clgyWlhuSDJsRk80Q1d6d1kwRTAwcVc0dVRya3ZTUm1FV2pXSEZSVEEteDJzUFRpY3FSTkU00gHwAUFVX3lxTFB1Tjc5TEtoQzJlWUpVdjFhTndDTmhvdDFIOVBwS3oxeUtHd0JGVTBZZkFLZXg0NmdlNXFYSjBFNFlIYk1HM2lsdGNCZUl4MklLWFVYQ1VMLXJMRkgzclZMTVUtbjBxT3ZWTlhNeVRIdW1XaFhRdnFLX2V1SUVrOEc2b2h5Wkk5LVFYQy1nTi1sS0c3VmVnb0pBSnh1VThmR0FkbTJYcHU3dlZTejRpNnRPb2d0RWN1RHgwRE5Ia0plYTdNTnI3M1dWX0pDMEs4MHVwSWpDdVE0eG5iR19NMFl4TENZWFBIVF8tQk13cERqTg?oc=5",
-   "n": 11,
-   "text": "Regulation headline, Oct 2026: \"From storage to transport, FSSAI tightens checks on how paneer, meat, fish and khoa reach consumers\" (Business Today)."
+   "text": "Companies named most often in business headlines in the last 12 months: KFC India (3), Taco Bell (2), Licious (2), Popeyes (1), Dunk N’Dust (1), Eastern (1)."
   },
   {
    "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Dunk N’Dust (Dec 2026), Godrej Yummiez (Dec 2026), The Fat Crab (Sep 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWVlqYnM0UHBEYXltbXFDaXBBclk5UENjRTI5RlNzalBKcnBoS25oM25MRnFteV80d0x4NGZBUzE4Zjg2ZFBiblQ0TmJKS3M1eXFKNFRnRG1ETGVpRllJOFgxZ20wbTZESXdzVEF6cHpjSGVYQlV2TTRGX1hZRnJaNFQ5SFR0TWc0VHJjT3lWam9aR0FBQlRRZFdhRFB4WmQ5bFh4blZlWjNIUy10dVJsUjBMVHZ1ODZtVFNGMGtwb20wdHlhRWU0NNIB1gFBVV95cUxQVF9nMG0yLUdCTUp3djJneHNYTXM5TkVEaUZkNmt5TWd3bWpuQ0hzckRwRzYwYUd3RXRjMDhHeWhCaFZtYk1ZSlhTV3loOHN1aXAwWlplRGpiVGlZNXYyeE1HWG5OT3FwX2hnZ0tNbXZCOFlXUURWVVlWMmJ1NGtZa3VKM3Q2ZFo5MTNZb05CR0JBa1FDVmVTX05tYXBUbkd0OTZnUG1EWlZMemNaRUt2TTNhY2tzb0k3clNySVhER1NRbWdlOFNHRHE4Z2RRdGhBQ2Npd2N3?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"The hidden threat to India’s milk, meat and eggs: A global animal health funding crisis\" (Deccan Herald)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN0lxTWpnVTJwdHdJeUV1UkdDSW94OGQ3clBmcnlrS1o2MW43R2FmVWdZdXhGNGRFYlVtZ2FtSUYtMjdGU2UtNUdHU3B0c2N1MFR0WmU2aUsxa3QxUFVWQWNJRnVyLTdnd0Q4T2xLVmMxUDBXQVJIWDVHWU5xTkJMMjNWNUJ6M0h2eGRzcQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Popeyes launches Dunk N’Dust chicken range in India\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaXhaMks0TGkzdHdFcDN1MFpxdVJpT25Ddm5OVTdfNUJmc2xKUEk5UDZRcTV2WS0yd3lIMTVXSWtCWWg1RHBiUHlScW5sVVZ2aXRCQ05Dem5MNEV1a0lkZUdYeF9GSmxmUDlfQ0o0ME5TSThIRVl0c0JnMzNfVFViUFpfTV9OdVVhby1KN2NraUFETDktTnFBVmV6RUd6LTQ0R2w2T2U1NzIzMUlrSDhXcW90WWdVMEt1eXJlajVJQTdQYWNGNTVrd3p6QkQ?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Eastern launches ‘New Year Chicken Song’ to bring festive flavours and youthful energy together\" (Passionate In Marketing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPLWpycTdjclRWaF80TFRyMlNzcVUwZl9teDRUQnRabUN0STVzWGJ2N2t6TU9WNmhYU3pZMmg2RjhQLW53TEJoMmF0WjZPMVhXc1VfTmxjWXdmbnJTZ0VIRm5KNS1oZ1BiY05VSUc0ZFVnNUlBcGVhZXYyb2xLRUcweWZRTk84ZDlzZk9OalhQUXFLQWdmai1DNkpUQUZUQS00d1BRekc1Rl90SkQxX1o1Uk1WWERUUzdpaXFYcXB4Tm9lbUYzZ0RpNGJXNWFzM2JxTjd5Q2xBdzBzVXo0WUhCOTJ4Rk1QWmM2MXdIWm9R0gHzAUFVX3lxTE5IVmJLcm5aSUgwOTY5QnNURVl3eWM1NVY3dXJfVnhVM2Q4NHZMTFV0RWt4WDBHWjNXMDRWczNFWlhvV1NyaHJtODdEcVdvVkdxMHBIcUxTMlphNC1GbXBiZE9ZVHBfbk9HemNKdDZkdmo3d0dXcm9neTA3enVXd2JoeGl5b3BFd0FwTkRrN1MtanJ4bm5KT0dyTmk3MmtuSGN4a1ZCOHMxeGtudHIyQ1VjT1c5RFdGWkdnVHJ1TGJWYXNHcnlUd1dhZ0xHOHdFVTI1TGtScXVibVBWcjEydS1nQVR5QVRqT0RtNDV4UzBST0RHQQ?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Eastern launches ‘New Year Chicken Song’ to connect with younger consumers\" (ET BrandEquity)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWEdkQVRKSDlqWUNrcVVGNFJtX2tKaXFCcDFlV0tReEJhNjBiSWdRRk5RU1NQSVg1c3gtcTZnaGNDUG9OcEptZlpKbzh1UklubUI4Rm4tS0p6Q3QwVHhTeFpIVkd0aXZScXl3VjlyY1dSdGJqNmZQbjF1N3JrSlpYR3kwd3B2al9MTXBDaU5td2JneEVzY1pkWFhoeFhUdWPSAaMBQVVfeXFMT3JvWVJ5bERBUDFoWHZ3OFZyYl9oT05jb0szVEhZRHBBbGRtZGNnakV3SXVRc2VmbnJKdGliR2JoOEhUaVJFR1g0eUJQcG5xSzNnZ3JieHMzelIyeHhBUG95c1g4RkVmNmxRVDBBcFNNUkJaVHpVVlc1b21vTEcxSS13UHNvRGJMeXlfejZTN1MwWTlhUVZJaUdLUWthMzVDTkszZw?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Battling odds, Ludhiana woman builds 17-acre fish-farming enterprise\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeWhFT3BsU3pqbmZ4MDNoczZRTXZWU3BYdko5SUhCQVczMkZSZUZVdDlaSGo0d1N2a3VqSE4tSXB4cnkzYW5pOUhxQzhNZ1pMLWgyT0F5dnNpeE1FNXUtdEVQX0ZFWk10bnpCcFp6TlBfc0NkckFPZTAzRzJpQWE1LW41N2x4Z25oVWF4M0xWdHFmR3JBSDE5a01aTHptSy14VjJJYUZlTzZBdlNsS3lxVnQyYmh1cXh6TFZMbXdYVnF4cWZjT215bW9qTm1uTVFiUGt1bllWNUZ4YkMxd0VMeThqMDdmVzVSUERxZ1RraXjSAfYBQVVfeXFMT1ZUaWItc2wxQ295OFFNVmNDTFU1aUJ5NzV0QTR3XzZWUk12WVhtSnhFSDMxRndMQkdZYUJmTXlGU2hsS3VWdmF2cFRocW1HQU4zVFFHU0huWFdOTExhdlA2UlMyanF2MWxaN0ZXNlBFdzFOZV96ZHBqSThUUWhIOXdjSTU4U1BGWTBMUHZPdGVuUS1hRVpPWm83T1RLbENiZkRBLUhVc0FxRVplTmN6SnZUZDVqYUQzVkk4RVR4ZVpVTmNpX051MGhWdnNJSUFHYjJzZ0t1c2xBcGtCdU9IWWFybXNmbXlmZ1VuYjVybkR4cDFNaG5B?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"Supreme Court bars meat, animal sacrifice at Madurai hill; restricts dargah flag-hoisting | India News\" (Hindustan Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXZTkwTkZ2YzM4TTBoSlZuQ1VJTm5kamp3ejZ3cGFWWU9nc3NyNXJBLWNFZXFlQ2xvNGxGYlhLeUJsQnFDUUJPMEQzZUZKUkVnLXVUVS1pbFdpY0liaWt5dXpSNFg3Z0ZIaWcwQzF3?oc=5",
    "n": 12,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Meat, fish and eggs."
+   "text": "Regulation headline, Dec 2026: \"Korean fried chicken chains make bold push into India and Colombia as overseas markets take notice\" (머니투데이)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Meat, fish and eggs."
   }
  ],
- "facts_hash": "550c12334a45",
+ "facts_hash": "9e8af0e575ad",
  "id": "meat_seafood",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    2
+   ],
+   "text": "Research output on Indian consumers of Meat, fish and eggs changed +28% in the last 3 years vs the 3 before, with 113 papers published since 2024 out of a total of 301 research papers."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "Research on Indian consumers of Meat, fish and eggs identifies sustainability and ethics (9 papers), health and safety (8 papers), price and affordability (7 papers), and perceived risk, privacy and security (5 papers) as the most often named drivers of buying."
+   "text": "According to research findings, factors named most often as drivers of buying are price and affordability (72 papers), income, age and demographics (70 papers), health and safety (68 papers), and sustainability and ethics (40 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Licious (2), KFC India (2), McDonald's India (2), Taco Bell (1), Mary Brown's (1), and HPCL (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include KFC India (3), Taco Bell (2), Licious (2), Popeyes (1), Dunk N'Dust (1), and Eastern (1)."
   },
   {
    "facts": [
-    6,
-    7,
-    8,
-    9
+    5
    ],
-   "text": "Recent activity includes M&A where India's Captain Fresh acquires Spanish seafood company Frime, alongside launches such as MuscleKart launching Sunline Alaska Gold TG Fish Oil in India, Licious launching packaged Chicken Jhol Momos in India, and the launch of India's first indigenous H5N1 chicken vaccine."
+   "text": "Brands the news calls new in the last 12 months are Dunk N'Dust (Dec 2026), Godrej Yummiez (Dec 2026), and The Fat Crab (Sep 2026)."
   },
   {
    "facts": [
-    12
+    13
    ],
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Meat, fish and eggs."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Meat, fish and eggs."
   }
  ]
 }

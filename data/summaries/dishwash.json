@@ -1,11 +1,11 @@
 {
- "at": "2026-12-06T15:22:38+00:00",
+ "at": "2026-12-23T13:21:01+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Dishwashing liquid': 30,763 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Dishwash did 4 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Dishwashing liquid': 30,763 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Dishwash did 3 points better than a typical product."
   },
   {
    "link": "#players",
@@ -28,7 +28,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Dishwash."
   }
  ],
- "facts_hash": "62cb4b938a31",
+ "facts_hash": "969efa5ccaa4",
  "id": "dishwash",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -42,19 +42,19 @@
    "facts": [
     3
    ],
-   "text": "Brands the news calls new in the last 12 months: LG (May 2026)."
+   "text": "Brands the news calls new in the last 12 months include LG (May 2026)."
   },
   {
    "facts": [
     2
    ],
-   "text": "Companies named most often in business headlines in the last 12 months: Finish (2), Hafele (1), Valeriya (1), LG (1), AI DD Washing Machines (1), Microwaves (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are Finish (2), Hafele (1), Valeriya (1), LG (1), AI DD Washing Machines (1), and Microwaves (1)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Regulation headline, Sep 2026: \"GST cuts, lower prices put dishwashers on Indian kitchen maps\" (The Economic Times)."
+   "text": "A regulation headline, Sep 2026 states that 'GST cuts, lower prices put dishwashers on Indian kitchen maps' (The Economic Times)."
   }
  ]
 }

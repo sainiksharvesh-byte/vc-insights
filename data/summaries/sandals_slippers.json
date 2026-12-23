@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:03:27+00:00",
+ "at": "2026-12-23T13:47:34+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Prada (12), Sparx (2), Crocs (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Prada (6), Sparx (2), Crocs (2)."
   },
   {
    "link": "#entrants",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Sandals, slippers and chappals."
   }
  ],
- "facts_hash": "84dd4f02c8d2",
+ "facts_hash": "33b90c59f788",
  "id": "sandals_slippers",
  "model": "qwen3.5:9b",
  "sentences": [

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T17:01:53+00:00",
+ "at": "2026-12-23T13:22:24+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,64 +20,73 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Mahindra (6), Hyundai (2), TVS (2), Bajaj Auto (2), Uber (1), Youdha (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Mahindra (8), Youdha (2), Hyundai (2), TVS (2), Bajaj Auto (2), GK Electric (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Mahindra UDO (Feb 2026), UDO (Feb 2026), Bajaj Auto (Feb 2026)."
+   "text": "Brands the news calls new in the last 12 months: Mahindra UDO (Feb 2026), UDO (Feb 2026), Mahindra (Feb 2026), Bajaj Auto (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2aHQycnBzVGhUWlNxcXYwOFJTM3JhSTJyUzg4MlVjRW5WT1hjYU9vMXRvMGkxYXBDVUVzRnFiem8yQ2dhMVh6SmdzbjdTRjVtUnc?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Mahindra’s electric three-wheeler unit weighs IPO in 18 months, CEO says\" (Digg)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckx6Q0x6NGhSbXVyeVpXVWxJb2h2cnpLTGVoZ2dBRXpXUV9DV3RuZEUzd25TeVBEVGVQVl9sMFk2TzRwSk5VMTFiaW5LdGdCdkY2bEhIR19kMzZzaTZnNkpDU25tWUFxdDhZUG8xUkFqbGJ0dWxxeGthYXpWS0tFWGRaWUVZVWQzT2J3Mld5OGRWNTUzTi1WNDNTN3kwcFJlejQ4QlRmazZfc3VfY2FkSlZiNEl1NDRfN1FhZUk4czZCQW5wUV9nOFlOcF96TGV2enhxV3pESdIB3AFBVV95cUxNOFhHLVh5Q0lwZmxLcFZyc2RiaGlJOVE0THBCd1lBYnpKNnUtZy15MGRaSzJDYXY3XzdYMVRobTZoQXR6N3lrcnFlSGxacDZYbGxuY0FoUjZsR3FfZXRXUHNwcnd4UVZlZGZxQnFvOHQxSlB2eUw5RHBxRXhuWGl0TFZXcm1VVHpFS2ZXUnZ2TWVZSGxleG9GTzVxLXdqS1BZU1FUeW9ZWlBmRldlS0tFZFJBMzRpeG5xV09YbWItTXJZUWRyb2JId3lDWjFpX0tUbkpyVWFhY0ZaVHox?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "IPO headline, Nov 2026: \"Mahindra eyes IPO for electric three-wheeler business in 18 months\" (ETCFO.com)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRnRCNWtVUGQ5UXFPeVhfRzBLQlFoNDFnaklSMjZUTndRRFN3UWd6eHpENWhFRXZPLXdJQUNCcW9JUmJiRE5uT1MySVhiYWJ5X1ZuMERtNGtvQXJPcHZYVnNMdmRtbk0yZU12X3pDc1UwRUx5YkFFTWc4eE12eE1ZaTRSS2kyVXFKMHZ1RnFpYS03S19aRVd0ZFlLQTQ1N05lNjcxRVM3aHhSbDlsNFdXdXRqVHNEazk0XzNUOFJJM1J0WlROLUJsY00xemt1cWduRHA5NjE0UG9GVUh0NVHSAeMBQVVfeXFMT2hfdnZpeU02Wk50ajdZMXdCMjRSZVVicWl6TVV4cmdHTExiY1ZNanM2Rzk5dWV6ZnBVMzNZX2ZGVXhpNjNJU1ZWRGxSaHBzYlJVX3RYdTc5bk5oWHFEVzlwU2lKUVVhekhMaVg0emxCeHk5RUNpV21PYnVhUUNJRXNLOENHYmI2aWlza1Etc1loaF9hREt2UVl4U0JQWUZFanljaEVuQ3dFQVVlcXVTM3FBS0RzOXc4VmdoZ2VVSHdoOU1odTBKb3ZheG5vOW43TTZjUmF0TjFYek1JQkdDdzNyZWM?oc=5",
+   "n": 8,
+   "text": "Funding headline, Jul 2026: \"Mahindra's electric three-wheeler business becomes unicorn with fresh investment\" (CNBC TV18)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU3o3ZkRsTmkzWk5Lb0dDLVlYNXp0NnNSaUFxU21XWHdlempEQWVFdC1OV3p4T0pZTXNHTTRST0dZMnlFejF3X0RneDVmMXVnWXB5TUtZZmFhRFk4YVBRWjgteVRIYjZDeVIzTXhoUkZFOU44VUMtZ2E2Rnh0S2FNN2RrRXpyVUlSNzhKN1F0NjdTMXFORFAwZjY2VVdYU05qb09nemVRVDZEQlFRd2FZMFN2SzdrV2FvWWlod0p1NVlBT2pxTUdRem9BYi1Pbkt3aEhVc1lLNEdMYktiZjljenlzNktSa0t2MWtLTGRmdkdDZknSAdoBQVVfeXFMTXpndFhKQzE0WTVtZzNHUzg5dlRubzYtc0hQal9ON1dRYmN0WURIbmVLajdUN1k0dWkyYTM1OW9RUk9zOWVqLUZkcWx3Q012dEk2OXFGNC00UmJ2WFBUblk3bUxTS294eHgtaDlLZ3hXWW5DRlJsaThxN0h4VExESWliLWxrdjFLdkNITkFyTFJIZ0ZCY1ExSl9PZUxTWmppd2NFeXAxRk5pRkhxbmhGbFlNbHlCLVhqLWVGVUZESHF0Q2thS0ZYSnFJREx4RS1wZlZlVG1MVWl5Vmc?oc=5",
-   "n": 7,
+   "n": 9,
    "text": "IPO headline, Jan 2026: \"Mahindra plans IPO for its electric three-wheeler business by 2027: CEO Anish Shah\" (ET Auto)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZzRBMlNaZmhhNFNoVHR3dWZJR25fUHNfS2VpNUI1dlFpR2JFbzByMUZleFd4c0ppb1VpZWlBTjhmNzRQUVlMSWVqWTlNUjc2Xy1GVE9JcmNFODlDdy1OaC1SdGlPVjJzQUhjR2JiT1VoR1FEZVZEV3hzZzZaOVlfckkxSVk1czB5VEpZWVBqMXBpWW5FUkwzcWpoUVBUWlV4ZXJ3NHJ5amgyOFpUMVJSNHQyN1kzeUxYd1h3X1FWS283eUVNRUtUVTh2aE5jV2lNR0loLVRoOWxKOWNiQTZsdWs1MDNINVXSAecBQVVfeXFMTmc0QTJTWmZoYTRTaFR0d3VmSUduX1BzX0tlaTVCNXZRaUdiRW8wcjFGZXhXeHNKaW9VaWVpQU44Zjc0UFFZTEllalk5TVI3Nl8tRlRPSXJjRTg5Q3ctTmgtUnRpT1Yyc0FIY0diYk9VaEdRRGVWRFd4c2c2WjlZX3JJMUlZNXMweVRKWVlQajFwaVluRVJMM3FqaFFQVFpVeGVydzRyeWpoMjhaVDFSUjR0MjdZM3lMWHdYd19RVktvN3lFTUVLVFU4dmhOY1dpTUdJaC1UaDlsSjljYkE2bHVrNTAzSDVV?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"GK Electric launches TRIGATI, its first 1+6-seater L5 electric three-wheeler, in Raipur\" (The Tribune)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTlJWTmJTdEV0VDdUVVdNelBSelFPak8xRHR2NV9IM3I4ODB2QlZJUW5SMGs1UDEyMHMzS3FSOFdqS2Q0ZVdnVHpqUGxKZjJ2bnAtTUtFbVYtUjJOQnNWcy1mYkN3RzJLcWU0d2RYVl9Ld2s3OVBVNmtaSldodGlIT2xNMGUxSl9Ha1o3N3AtRTRGUG1YNVZIbW56WloxRmQ0c2xycVZQeExpOUR1Y25SZkdwQkFELXk4cnZqaDZPSGJuRllJSkR6QTktNFdlSTRJTWpwc21EQUxNb1QyUWlyWUdUenBQSlpNcnQxYndR0gHzAUFVX3lxTE9kMnRiY1EyWkxhQXI4Y09tZUNCbFBwaEp4N2tJRXJkNUl4OHpNbFF1Tm50MnllWUxjX1ZPYTlvRGxhbXg5OWd2YWw1QnFIdWNEMW00T2VrcnBGeFI1RVltTDRlQVY4dHpoNy04MlRvSndKcl91UUhmQkE5b0doaVRJQURCaVdzZW5rVFVvR2VKcjUyUXhjRjNDMmVFd3JkdXpvQ2FURFJRajNReWdHRk9DMll3M2VCdTZNRnc4R282MmpUTW9IbkhxejExVnliTzNsWVVhdURTMlA5RjZxTC1fNUplZXhNbmJEWGRxU3IwcUJiaw?oc=5",
-   "n": 8,
+   "n": 11,
    "text": "Launch headline, Oct 2026: \"Youdha rolls out 1,000th ePod electric three-wheeler, eyes southern India expansion\" (ET Auto)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUjJJcndKSTdpUmpVY1JQNHFJVGp5VTE1WjRwcU9XMEllenBPQmFuQnUzYl92eWcxelVJaE8weUsyakJ6QzhWSGZEN3BEeE5ZMlNVQk1zTW1fZmV6UmJUbV9wRTBoZXAyYXlUc1gzVVlBdVlhSVJ6azNLdFE2TUUxWVF0Q0xrY2lNZUZ0czNLU1ctbVk?oc=5",
-   "n": 9,
+   "n": 12,
    "text": "Launch headline, Oct 2026: \"Hyundai-TVS Electric Three-Wheeler India Launch Expected by 2027-28; Production of Up to 4,000 Units Monthly Planned\" (Autopunditz)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT2dpUmh2MGY4YW13WFpVWFhDOFo1RVNOZlVCSFcxUEduaFh1MkpIcDBEcDRDSUxhbDd6cjc0NkN6UHFFbW5lMjRoT2lLYS0xc21VSkVwVVYwVE8yNDhKeGxwd0ItNWhVVmR3d0F4a0loeURhWWZaalFUV29LNHBXNjR0YW1LTmxINHlIeGZxSXRoRDNtRGF6RURCVVBuUUhUM3FJWHFDdzIwdDlEYzJaOXZDTnQxSTlIWENuTnROWnVVdEg1SEg40gHMAUFVX3lxTFBMUmx4bVVFLUJGdjU3VlVMN3h0a2dycjNoX0tzX0VPaTh6SndoV29tb2NuR2RDSU5WWkhrTDNfa2FrbGRhdTBhNmZvYWJtQ2xxX2VWQUViYW40N3FMTm1Ra3NLV1dPZFhQQVNteXlFeVVFYjJqbHZqUU96TXd3MUZBaE9GNjNqOHE1N1RPVnFIWVgxamw5NVNtYmt5ZHBsSWpiUGtJbFB3UkpQLWpRYVI3UTJVQ1BvbTBSN2ZQZ1RqR0xwVWJ0TjV0eVNaaw?oc=5",
-   "n": 10,
-   "text": "Launch headline, Sep 2026: \"Admin launches survey to regulate e-rickshaw routes\" (The Times of India)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWjNGZWxuMGtvei13alZId2NJMFJja2kwUUFFX2kyZ3NyNE5ITWxSa2JDSS14dndlTWt5N2Q1Y09oNG9idWRZc0ZzOEt3UFBvTjViVVVpcmVQMzZINFg4LUJTT0hsZmtfa0hvMjhUNFhSQlhhTk5uTFkxS1BDLXRxUmo1S3ZTNEhoN0dsTDZFbU9kdVd5VEhZVmMyOTZFVzJ3cGlOQWE5SnY3cFZSTGtaeUlueFBJaXdlZERPLUNCa25EczdrZ1EyNTAtQVVkSWd3R0NjZlJGMm5aTFlRb19LNtIB5gFBVV95cUxQZ3BvUy1icDF4dktiVUx3WEk0SU1kb3lLUnktYl9Lc3BpemFaS2NHS20zZE5FYkt5V1pMX1ZOZWlFbXZyeHpnNFdPN09UOUpqZmFLd0ZteG1WY3hvUC1CVzdGVGxDSGtkVkRFZ1RjbjY1OGJiQUN1MHJOaGxLRHMtWjlCa0Z3VHpkN1o4ZmVQdVdxb004NktFVVBqOUpQMnJTYkpZNTdQa05ZSUtRMWZ4MWFUd2RlSGt4ejVSRG9IWjF4V2JlSm1GRjc3ZzdKMl9LUFhGMGRRMDl3TFVMYUVsUW1rUnpKdw?oc=5",
-   "n": 11,
+   "n": 13,
    "text": "Regulation headline, Jul 2026: \"Viral 'Tirri Trend' Ends: Govt Bans Chinese BAT-BMS App Used to Remotely Disable Moving E-Rickshaws\" (Republic World)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdEhpTkNhR2JTT1ZzcjRQLVZWMVVra1ZZYkxkOGcwT0Njc2tnMTBHMW5SUUE5S1FOZ0VZNVZ1T3VmbnExb2sycUJUaVhhaFo3emgtbks0REtGeWlPSmp5Z0RBYWc4OVFKZmhueEdLNmdocXhfd0ttVjBFV2NzVV9UV3RBdkxHNDJzcWlkR3VhLXlOeUVXQjZKbnlpMGJSdnprUUdPNnY1MDZJa0MxbHpQb0h3N1dCUTl3MlowRVlB0gHDAUFVX3lxTE1oUHVueWM3SGJXRF81SUxpM2V2OHB4Q3RPNUZrRldMRThvN1pJQWs4R2xja2lZNFlBcnF6YlhsRUs1QXVTTHIyRElHaThJTVhrNnktZFNLbkl1RGJFRUI2TnlhV0pLMlFrRHFXS0dZb192NGhjVklDYnlYb3FSS1ZHa0x1RGRIc1A5UFZxbkdQMm9GWmUydzRKWnFRVTI5UjNQbDdqU0lXcERYeUNJZWI4LXhGUlNDdzFSVDNzd1lZUTdvaw?oc=5",
-   "n": 12,
+   "n": 14,
    "text": "Regulation headline, Jul 2026: \"China-linked app used to disable e-rickshaws banned: Action follows 'Tirri Trend' prank videos; miscreants ...\" (Bhaskar English)."
   },
   {
    "link": "#entrants",
-   "n": 13,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 3 new brands named for Electric three-wheelers."
+   "n": 15,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 4 new brands named for Electric three-wheelers."
   }
  ],
- "facts_hash": "72d5c2416196",
+ "facts_hash": "32ac997713ff",
  "id": "electric_three_wheelers",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
     2
    ],
-   "text": "Research output on Indian consumers of Electric three-wheelers changed +117% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Electric rickshaw' was -16%."
+   "text": "Research output on Indian consumers of Electric three-wheelers changed +117% in the last 3 years vs the 3 before, with 6 research papers in the database and 4 published since 2024."
   },
   {
    "facts": [
@@ -89,41 +98,13 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Mahindra (6), Hyundai (2), TVS (2), Bajaj Auto (2), Uber (1), and Youdha (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are Mahindra (8), Youdha (2), Hyundai (2), TVS (2), Bajaj Auto (2), and GK Electric (1)."
   },
   {
    "facts": [
-    5,
-    13
+    15
    ],
-   "text": "New brands named for Electric three-wheelers in the last 12 months are Mahindra UDO (Feb 2026), UDO (Feb 2026), and Bajaj Auto (Feb 2026)."
-  },
-  {
-   "facts": [
-    8,
-    9
-   ],
-   "text": "Launch headlines from Oct 2026 mention Youdha rolls out 1,000th ePod electric three-wheeler, eyes southern India expansion and Hyundai-TVS Electric Three-Wheeler India Launch Expected by 2027-28; Production of Up to 4,000 Units Monthly Planned."
-  },
-  {
-   "facts": [
-    6,
-    7
-   ],
-   "text": "IPO headlines from Nov 2026 and Jan 2026 state Mahindra eyes IPO for electric three-wheeler business in 18 months and Mahindra plans IPO for its electric three-wheeler business by 2027: CEO Anish Shah."
-  },
-  {
-   "facts": [
-    11,
-    12
-   ],
-   "text": "Regulation headlines from Jul 2026 report Viral 'Tirri Trend' Ends: Govt Bans Chinese BAT-BMS App Used to Remotely Disable Moving E-Rickshaws and China-linked app used to disable e-rickshaws banned: Action follows 'Tirri Trend' prank videos; miscreants ..."
-  },
-  {
-   "facts": [
-    13
-   ],
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 3 new brands named for Electric three-wheelers."
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 4 new brands named for Electric three-wheelers."
   }
  ]
 }

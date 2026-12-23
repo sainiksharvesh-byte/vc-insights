@@ -1,24 +1,44 @@
 {
- "at": "2026-12-05T15:32:54+00:00",
+ "at": "2026-12-23T13:46:38+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "3 research papers on Indian consumers of Refurbished and used phones are in the database; 2 were published since 2024."
+   "text": "11 research papers on Indian consumers of Refurbished and used phones are in the database; 6 were published since 2024. Research output on the topic changed +40% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (2 papers); quality and performance (2 papers); brand image, trust and loyalty (1 papers); family, friends and social influence (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: sustainability and ethics (5 papers); quality and performance (4 papers); brand image, trust and loyalty (4 papers); family, friends and social influence (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: Ovantica (1), iPhone (1), Samsung (1), Certified Re-Newed (1), Galaxy (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFXVkRLbFlOcUd1dFR0QzR5OGh6WGJFbnRzYVlNRC1pQjROYzFMbkJvRFRtN1NkbndZYzk2RkFKSzN1V21EVWpLY1BlME44TFVucmVLQW9uanRkU1hla2lZb2RHbjBlYTRrNEMwMW1WYnV6dGtrOWR2VE1rZVZ3M09weEM3S2hYVF9OVUF0M1l6NmR0MGNTOXB2b0XSAaIBQVVfeXFMTWVSTk10NV9qcWtzMXJjYlNKVEg1dU91bGQtYjJ4TVVsYU8zSUkyNWRMSGNLc3plZUxJcnJJTEJPQUFKUFc5YVBRbE9VWmxSeTZLNjVqTlVIbFBWMk85X1pZcTJILWUwb2xuVVZ1d1BsM09JMVdzOFVSMWxvT1p3T3I5QWR2eVJoVkM3a1p2SGZxS00wM3dGV0QtSUFxaU1vU053?oc=5",
+   "n": 4,
+   "text": "M&A headline, Sep 2026: \"How to Buy Refurbished Phones Safely in India?\" (Gadgets 360)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON0xtaHU1QjJoUmNLUWVvNFlmUnBoLUxJVWlVUExwN0t5TjRWaXFveVI1MTdjM2RlQWVBQVhDX3lvZ3k3NDlxTmRhdzliRWxyYTZfWVlNcFV1RGxXU2Q1MHhJS05iTnZFZ1JYdEo4RHVyVU5jczZVQXhRSjluNm9xVE9BY3ZlZTdnZ21RbEJmM0RlSUJEbnBpWlZLd3RMSzlWVVF0VE1BNS1CV3RMRTNkdXAtaUNyZG42ODBrTlVOQ2tTQzU1VXdQMC1icU1fVmZYQ2dmZEotNm0tN2djOFHSAeMBQVVfeXFMUDJ0SEtpRVZRQWJDNlhlaDFoN2tSYkhJaFNZYTctTHRzMlRDYTh3V3JfcXlJbUVsRmdRdUR5aHFnYzRZamVmb19weFdHVDJLbVctQk1fVTNrbUV4ekN5NjJsajA4bkFZejZ1U3puckVCazE4cFkxbF91b3hNRTA0TENqNndoWUd2anRWcC1TLVBUd3FHN3NBdnk3VElUSmhyeFFxQVpETEtLemd2V3ZJdGFFRjZKck9OSWUwNEhzTURNT1NldGtXMzBEamN3eUxXemp4M0cxZGxMdDJZZTJxVXdRMDg?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Oct 2026: \"GSMA calls for tax breaks, financing, second-hand phones as rising memory prices bite\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX2dwc2VQVXNCSnZnRENOOWVHWEMzb1FSbVlLUU9VQ1ZBc1ZIRmE1OUQ1dDhIb1lJXzBwLUZ3MTlHZ0JwMXpzOFpNMDBZcjQzZ3BVMnhwRVU4NHduZ0FzXzNUUkc4dTRGWWtTWFVidHcxR1pvTER6TzZKOVI1ck9Lenp0Vi1KWDVhSnFyYV9MZlVETDZU?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Mar 2020: \"Delhi Police has issued new guidelines for buying used phones\" (IBTimes India)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Refurbished and used phones."
+   "n": 7,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Refurbished and used phones."
   }
  ],
- "facts_hash": "be9fa9d079ea",
+ "facts_hash": "fd08495f689c",
  "id": "refurbished_phones",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +46,25 @@
    "facts": [
     1
    ],
-   "text": "Three research papers on Indian consumers of Refurbished and used phones are in the database; 2 were published since 2024."
+   "text": "Research output on refurbished and used phones in India changed +40% in the last 3 years vs the 3 before, with 6 papers published since 2024 out of a total of 11 research papers."
   },
   {
    "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying include sustainability and ethics (2 papers), quality and performance (2 papers), brand image, trust and loyalty (1 papers), and family, friends and social influence (1 papers)."
+   "text": "According to research findings, the most often named drivers of buying are sustainability and ethics (5 papers), quality and performance (4 papers), brand image, trust and loyalty (4 papers), and family, friends and social influence (3 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Refurbished and used phones."
+   "text": "Companies named most often in business headlines in the last 12 months include Ovantica (1), iPhone (1), Samsung (1), Certified Re-Newed (1), and Galaxy (1)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Refurbished and used phones."
   }
  ]
 }

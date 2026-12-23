@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:38:56+00:00",
+ "at": "2026-12-23T13:43:20+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -13,12 +13,17 @@
    "text": "Companies named most often in business headlines in the last 12 months: Stayfree (2), Juliet Apparels (1)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcmh2Ulh5NUVaRm1tOTl0RWFRNDlOQlY4dVVzbTA2SjJTSjNpcTRWU0J6SzM5TmpzVExqNHNhTk5vVW1pQ2N1R25mbUNOOGl5VVFwWndScFZraUVacVVmcTB3NGJHbkw4bm5ZYUUtUS01M3RJWkVqR1UxNE9WYld3SGg4V056Sl9vcjA0S2tYN0UyUFU1ZWUzclJn?oc=5",
    "n": 3,
+   "text": "Launch headline, Oct 2026: \"Stayfree Launches Stayfree ProComfort Period Panty in India\" (MediaBrief)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Period underwear."
   }
  ],
- "facts_hash": "66d792ab9dd1",
+ "facts_hash": "152ec1e514f3",
  "id": "period_panties",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -43,6 +48,12 @@
   {
    "facts": [
     3
+   ],
+   "text": "A launch headline from Oct 2026 states 'Stayfree Launches Stayfree ProComfort Period Panty in India'."
+  },
+  {
+   "facts": [
+    4
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Period underwear."
   }

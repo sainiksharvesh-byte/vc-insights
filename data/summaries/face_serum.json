@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:20:18+00:00",
+ "at": "2026-12-23T13:23:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -13,32 +13,50 @@
    "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); ingredients, natural and chemical-free (1 papers); health and safety (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "#players",
    "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Face serums and actives."
+   "text": "Companies named most often in business headlines in the last 12 months: Pilgrim (2), Plum (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Pilgrim (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUzU1Z2R6Q3gxM2U4ZWt3a19KaUZXc01MRHRBRUUzNWxyTWh4MWNtMW01N1NpLUZJYmMwTzJiZVdvdF9aU0dqVkp2WnkzLU1rVjZJSjI4eGhmX0Rxa2dmc2xmR1VBSEJCdVpkcnVuZE01bnkzWm9GWUVwN1hnYmliblI3cHN5d2M?oc=5",
+   "n": 5,
+   "text": "M&A headline, Jan 2026: \"Best 10 Face Serums For Oily Skin To Buy In 2025\" (Herzindagi)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Face serums and actives."
   }
  ],
- "facts_hash": "45644d07c2fd",
+ "facts_hash": "4287c15e2dbf",
  "id": "face_serum",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1,
     2
    ],
-   "text": "Research indicates that quality and performance, ingredients, natural and chemical-free attributes, and health and safety are the most often cited drivers of buying for face serums and actives in India."
+   "text": "Research on Indian consumers of face serums and actives shows that quality and performance, ingredients, natural and chemical-free options, and health and safety are the most often cited drivers of buying."
   },
   {
    "facts": [
-    3
+    3,
+    4
    ],
-   "text": "However, there have been no funding, M&A, IPO headlines, or new brands named for this category in the last 12 months."
+   "text": "In business headlines from the last 12 months, Pilgrim and Plum are the companies named most often, with Pilgrim also appearing in news about a new brand launched in Feb 2026."
   },
   {
    "facts": [
-    1
+    1,
+    6
    ],
-   "text": "Only one research paper on Indian consumers of face serums and actives is in the database, with just one published since 2024."
+   "text": "The database holds one funding, M&A or IPO headline and one new brand named for face serums and actives in the last 12 months, alongside one research paper published since 2024."
   }
  ]
 }

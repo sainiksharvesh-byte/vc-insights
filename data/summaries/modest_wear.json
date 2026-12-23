@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:41:49+00:00",
+ "at": "2026-12-23T13:39:19+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,47 +8,70 @@
    "text": "Readers of the English Wikipedia article 'Kurta': 83,604 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Kurtas, kurtis and co-ord sets did 2 points worse than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Ivory-Blue Saree (1), Jio IPO (1), Reliance Centro (1)."
+   "text": "3 research papers on Indian consumers of Kurtas, kurtis and co-ord sets are in the database; 3 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: health and safety (1 papers); income, age and demographics (1 papers); appearance, self-image and status (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Ivory-Blue Saree (1), Jio IPO (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjJwVHowVHgxZUtncnpCeG4tQkFyYUNIQnhmMHpnNEVTMHB5Rk9Pd0tMSUlOSjBZX3BRY1Ffb1BIQjVGbXI1djFoYmwwU2RWazlDbnRqWVBBTDI4YVlPNzBES1pmMUQwNldveThMbS1IdmItNWFVVHZ6UXkzLWs4MmNKMTVxVGhFYXhLVXE1OGU4RGRaanYxbE1MYmFHUnN0WjQ4ZXZPMHhYQmJkMk94M3V6ZjFCbDN4VGd5QUFyeVFaZnBrYml2ZmlRSjdNeGdYalZmUDZoMk15NGxGMEtYck10U2pGMVF1cXBLSFJyaFdBd9IB9wFBVV95cUxNbWIxNE9RM1ZWNWYzMnc2cExIWjMzQ0dCUG9kaXZMMW1GTF9Pb1MxOFB0blFSM01VTzJvTXF3WTJWYnBjX0dNR0RpRGFJSWVXZXY3T3QyVFQ0RG5CajNPUXhieXZJZmVoR2tHT3MtQ3dzQ1JUQjd3VnVrQkRmbEgwdXcwcHJiTHlpbFdDWl81Umwza0NBOUdoUUNJQ3laR1BhZGlwSVdMWGRNR2JvN0daY0QwWDQ5ZlByS25MSXhNdnRwd3dZRnRiX1ZOZy1ib3M3TGJUaHduZFJwalk2ZDlfOW41SmpCR2VxWlY4WF9WWWlFck5PWUNZ?oc=5",
-   "n": 3,
+   "n": 5,
    "text": "IPO headline, Oct 2026: \"Nita Ambani's Ivory-Blue Saree To Isha Ambani's Red Kurta Set: Ambani Women Keep It Elegant At Jio IPO Even\" (News18)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVUtc0g2RmZVeEF1S2NlSzFFLXdPZVlFRkxPOG92blk1ellUSVFPZ1BEa3dsUF90MmQ2VlBfUVR2N1NZYk9xaUtWTkhvY0tPWTBUM1BIRGFPVngwMzJhMFB3eUNmTDBqQXNHUF9mLWlSZVRLbG1HVEIteEdWYVFGNXNJU0RmTGRBSXlMVXhWU3BFTVZFUV9XVS1HS1l1M3E1d1lzbVpKQ0hMSU5UTmw2Sks5RlVJMFFmelYxRQ?oc=5",
-   "n": 4,
+   "n": 6,
    "text": "Launch headline, Oct 2026: \"Rooted in Jaipur, Growing Across India: Brand ‘Jaipur Kurti’ Enters Its Next Growth Chapter\" (PNN Digital)."
   },
   {
    "link": "#entrants",
-   "n": 5,
+   "n": 7,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Kurtas, kurtis and co-ord sets."
   }
  ],
- "facts_hash": "ae10a9d7b79e",
+ "facts_hash": "675b8ba8e271",
  "id": "modest_wear",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia articles on Kurtas has fallen by 30% in the last 12 months, performing 2 points worse than a typical product."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research papers identify health and safety, income and demographics, and appearance and status as drivers of buying for these items."
+  },
+  {
+   "facts": [
+    4,
     5
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Kurtas, kurtis and co-ord sets."
+   "text": "Business headlines mention Ivory-Blue Saree and Jio IPO, with one headline noting Nita Ambani's Ivory-Blue Saree and Isha Ambani's Red Kurta Set at the Jio IPO in Oct 2026."
   },
   {
    "facts": [
-    1
+    6
    ],
-   "text": "Readers of the English Wikipedia article 'Kurta' were 83,604 in the last 12 months, -30% vs the 12 months before."
+   "text": "A launch headline from PNN Digital reports that Brand 'Jaipur Kurti' is entering its next growth chapter in Oct 2026."
   },
   {
    "facts": [
-    1
+    7
    ],
-   "text": "The median product changed -27%, so Kurtas, kurtis and co-ord sets did 2 points worse than a typical product."
+   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for Kurtas, kurtis and co-ord sets in the last 12 months."
   }
  ]
 }

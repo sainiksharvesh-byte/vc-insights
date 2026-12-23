@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T13:04:13+00:00",
+ "at": "2026-12-23T13:55:15+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -33,27 +33,22 @@
    "text": "Launch headline, Sep 2026: \"India launches e-Visa transfer facility for new passports. Who can use the service, online process and more\" (Business Today)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUnRTbjgwUlhWckloNDQ3dFJIdHhlanpwX0dLN0hleGVXbUhHc2NzNWtsTXhFSHlaQm1tNm1kVEJCcWNRZnBTOVh2NUZHeFprN3VSQjFMbGpFM0lNMVpEaDBfZHdXOGFfY3ZkTGtpbGIteUh0Q1FZdTU1NTlTVlBuTU16QWJkRUlEWFA0eVM2Ukx3Nnhy?oc=5",
-   "n": 7,
-   "text": "Launch headline, Sep 2026: \"India launches e-Visa and ETA transfer service for new passports\" (VisasNews)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGJvS25DYjBMUXByd21YZG1kTUJuUXhBY0hjc09xNXpLN3JJREpKYlJ5YjNQNUo4UWdpTnVtakRkQWZ2SF8xSG9hcWxCdGFhaW9YMzdhSVJqTnBna05hbVN3S2lfM0JkYzFfOVpKdmVWZnhySlZNeUlJZGZsUnFoSUxZcHJJMXNaOXFJaEZfSWFlYlcyMVk2b2VB?oc=5",
-   "n": 8,
+   "n": 7,
    "text": "Regulation headline, Jul 2026: \"India restarts visa services in Australia after court dispute\" (PRESS Insider)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEJQRldFZEltOGlvWWdUYnV1TFdLdTVEZzJKSkdodHNrSzlUYy1ONGhabF9xY2Y4ZGZxYWJGMm4zdkZrZ25jbWYzWllSNUl4ZkpaeEpJWW52amZZZWo4VkNsV05vQUwxWi0xTkEtWXhneEd0Qm5JSzVHdDBQanRxSWtMYm5iampQbmFBN0NPeVZwRm41Y0c4LUtYaThCY3lFVmdGZGpfUnJDMC1QUXBraTRaVGVrQmRJSWM4RFhFQk5kOG1xX0Z6UkJ0NV8tWGM1QnRv0gHYAUFVX3lxTFBFOGdCNjJOUHlRdms5bDY1ejY3ajNiX1RwQ2xTU3VlUElhS0tqeXVhZExpcE81OVZ6ZE0wYW44UGhoMTJSVXMtWTZBaWxhOFRoMTJ4YlBpdHdublFMNmVIM01oZ3pjTkpFNjVrNjRkRkdOalN3Rklya3haRE8temJ4cXlpcTNOaUd3SGdkQl9rdnliM2Y1MjZsMEhod2NYd0hrV2lLbnUxMUluLTlCb1NsUjZ2VlVSSktkcXNyQUhxWXRKTEpjLUxwbFgyTVBYM0pxZjZLUFpUcg?oc=5",
-   "n": 9,
+   "n": 8,
    "text": "Regulation headline, Jul 2026: \"Thailand makes U-turn on visa rules for Indians. You can now travel visa-free, but...\" (Livemint)."
   },
   {
    "link": "#entrants",
-   "n": 10,
+   "n": 9,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Visa and travel services."
   }
  ],
- "facts_hash": "fec3965d79fa",
+ "facts_hash": "44b24ce896c2",
  "id": "visa_services",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -61,7 +56,7 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Travel visa' fell by 32% in the last 12 months, performing 4 points worse than a typical product."
+   "text": "Interest in Visa and travel services is falling compared with other products, as readership dropped 32% over the last 12 months while the median product changed -27%, meaning Visa and travel services did 4 points worse than a typical product."
   },
   {
    "facts": [
@@ -69,23 +64,27 @@
     3,
     5
    ],
-   "text": "VFS Global and Atlys are the companies named most often in business headlines, with VFS Global launching a new centre in Guwahati in Oct 2026."
-  },
-  {
-   "facts": [
-    6,
-    7,
-    8,
-    9
-   ],
-   "text": "India launched an e-Visa transfer facility for new passports in Sep 2026 while Thailand made a U-turn on visa rules for Indians in Jul 2026."
+   "text": "VFS Global (5) and Atlys (2) are the companies named most often in business headlines, with VFS Global launching a new centre in Guwahati in Apr 2026 and Peak XV appearing in news in Dec 2025."
   },
   {
    "facts": [
     4,
-    10
+    6
    ],
-   "text": "The database holds one funding headline and two new brands named for Visa and travel services in the last 12 months."
+   "text": "Recent activity includes a $20 Million funding round for e-Visa Platform Atlys in Dec 2025 and India launching an e-Visa transfer facility for new passports in Sep 2026."
+  },
+  {
+   "facts": [
+    7,
+    8
+   ],
+   "text": "Regulatory updates involve India restarting visa services in Australia after a court dispute in Jul 2026 and Thailand making a U-turn on visa rules for Indians in Jul 2026."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 2 new brands named for Visa and travel services."
   }
  ]
 }

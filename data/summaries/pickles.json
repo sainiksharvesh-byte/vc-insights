@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:38:08+00:00",
+ "at": "2026-12-23T13:44:40+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: CavinKare (2), Maazah (1), Venky's (1), peppers (1), Veeba (1), Anmol (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Maazah (1), Venky's (1), peppers (1), Veeba (1), Anmol (1), Mother's Recipe (1)."
   },
   {
    "link": "#entrants",
@@ -35,7 +35,7 @@
   {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVEpkUW5sdE5GMWxyMlExN1QyRHF0Sy0wY1hGNmlQRTVZbVp4dE9wXzJnWWpSak5wS2R3WUVlRzU1QWJhTjc4WG00S3d2c2Q1N1Zyb083RE13aW8tYjhQenFuSXNuRjhrSDVWZjlJdWV5aFlSQUJqUngxVEFpbVM0ejR4Nk14RUdYZkZabFRqRmEzYmcyQmpQeUVHRDVIUHN0ZGRIWEtUN3JKUXgtZWVRamQzeWxiUEFrY2c?oc=5",
    "n": 7,
-   "text": "Launch headline, Oct 2026: \"Venky's brings a spicy twist to mealtimes with the launch of Chicken Pickles\" (indiagazette.com)."
+   "text": "Launch headline, Oct 2026: \"Venky's brings a spicy twist to mealtimes with the launch of Chicken Pickles\" (www.indiagazette.com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcFctNFdKMk9ybjR5QktGbDkzaHhjMkVzOVJGcUdFem5jVFp6MEZ2anlQZTQ2aTJkb0tpRzl6MGdSWjdwTm9NSVdYRkNmblVUZUZXblhyejBwZkU1MTNlMzRPUWVEN3VXQWQ5NkNzNjJIcldLVHo2ZXcwWk5CaTFrMG9Xa2pDTzU1QjdZdnVWX0lnSkQyMHgtM2ZadGpZRllTVDVJRjNic1V5MFU5RzJBUmNfeEtDTEpYVjhHZDN3eW5YY21jV1lkd1F2TDBoV1ByNHpKY2wzdnp2QVdlSndpTUZoVVU0N2hm0gHuAUFVX3lxTE00Q1gzMjBBNzcwVy12Q0ppZHc1Y29rSXRoM0FCWnlLTlVFNE0zRm4ySjh0dVllU29nbFdzeUU3SDB6bEpwaVFBVWFScUYyaUlTNHdHTTJjcGJSUFdmVTJvNTQzQ3drZm42SmJERE82RnZLb1ZicEE0WTZnd1BKQnhjdUxzU0d6YnRrMldvRTV5d2VySkdTaE5HRWZwS3BBZl9OQWtxVkpsdy0tM1oxUmRYQ2c0cEU3ZHExVTlPT1BNUko1aElEaTB3ODFwSUdpWDQzR2lPcWNRZmk2NVRlQURQazdBWVQ0TVF5VmFYVkE?oc=5",
@@ -58,7 +58,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Pickles and chutneys."
   }
  ],
- "facts_hash": "73e22b0693d2",
+ "facts_hash": "3ae558d556c4",
  "id": "pickles",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -79,23 +79,14 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are CavinKare (2), Maazah (1), Venky's (1), peppers (1), Veeba (1), and Anmol (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are Maazah (1), Venky's (1), peppers (1), Veeba (1), Anmol (1), and Mother's Recipe (1)."
   },
   {
    "facts": [
     5,
-    6,
-    7,
-    8
+    7
    ],
-   "text": "New brands and launches include Maazah (Oct 2026) which raised $, Venky's Chicken Pickles (Oct 2026), and rural women building a new enterprise economy (Oct 2026)."
-  },
-  {
-   "facts": [
-    9,
-    10
-   ],
-   "text": "Regulatory headlines mention Uttar Pradesh banning artificial food colours in Samosa & Momo Chutney (Oct 2026) and FSSAI seizing and dumping 1,600 kg of toxic pickles (Jan 2026)."
+   "text": "New brands include Maazah (Oct 2026) and a launch of Chicken Pickles by Venky's in Oct 2026."
   },
   {
    "facts": [
