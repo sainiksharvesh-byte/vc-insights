@@ -342,6 +342,9 @@
  "brand:ajio beauty": [
   "1y"
  ],
+ "brand:ajio own": [
+  "1y"
+ ],
  "brand:akasa air": [
   "1y"
  ],
@@ -364,6 +367,9 @@
   "1y"
  ],
  "brand:amazon beauty": [
+  "1y"
+ ],
+ "brand:amazon fashion": [
   "1y"
  ],
  "brand:amazon india": [
@@ -397,6 +403,9 @@
   "1y"
  ],
  "brand:amazon solimo / presto!": [
+  "1y"
+ ],
+ "brand:amazon symbol": [
   "1y"
  ],
  "brand:amazon vedaka": [
@@ -453,6 +462,9 @@
  "brand:au small finance bank": [
   "1y"
  ],
+ "brand:aurelia": [
+  "1y"
+ ],
  "brand:aws marketplace india": [
   "1y"
  ],
@@ -502,6 +514,9 @@
   "1y"
  ],
  "brand:baskin-robbins india": [
+  "1y"
+ ],
+ "brand:bata": [
   "1y"
  ],
  "brand:bata india": [
@@ -726,6 +741,9 @@
  "brand:dmart ready": [
   "1y"
  ],
+ "brand:dnmx": [
+  "1y"
+ ],
  "brand:dnmx / netplay": [
   "1y"
  ],
@@ -838,6 +856,9 @@
   "1y"
  ],
  "brand:flipkart axis/idfc emi": [
+  "1y"
+ ],
+ "brand:flipkart fashion": [
   "1y"
  ],
  "brand:flipkart minutes": [
@@ -1000,6 +1021,9 @@
   "1y"
  ],
  "brand:hp india": [
+  "1y"
+ ],
+ "brand:hrx": [
   "1y"
  ],
  "brand:hrx by hrithik roshan": [
@@ -1200,6 +1224,9 @@
  "brand:l'oréal paris": [
   "1y"
  ],
+ "brand:lakhani": [
+  "1y"
+ ],
  "brand:lakmé": [
   "1y"
  ],
@@ -1237,6 +1264,9 @@
   "1y"
  ],
  "brand:libas": [
+  "1y"
+ ],
+ "brand:liberty": [
   "1y"
  ],
  "brand:liberty shoes": [
@@ -1306,6 +1336,9 @@
   "1y"
  ],
  "brand:maruti suzuki": [
+  "1y"
+ ],
+ "brand:mast & harbour": [
   "1y"
  ],
  "brand:mastercard gateway": [
@@ -1407,6 +1440,9 @@
  "brand:myntra beauty": [
   "1y"
  ],
+ "brand:myntra roadster": [
+  "1y"
+ ],
  "brand:myprotein": [
   "1y"
  ],
@@ -1449,6 +1485,9 @@
  "brand:netmeds": [
   "1y"
  ],
+ "brand:netplay": [
+  "1y"
+ ],
  "brand:neutrogena": [
   "1y"
  ],
@@ -1489,6 +1528,9 @@
   "1y"
  ],
  "brand:nykaa cosmetics": [
+  "1y"
+ ],
+ "brand:nykaa fashion": [
   "1y"
  ],
  "brand:oakley": [
@@ -1590,6 +1632,9 @@
  "brand:perfios": [
   "1y"
  ],
+ "brand:performax": [
+  "1y"
+ ],
  "brand:pernod ricard india": [
   "1y"
  ],
@@ -1653,10 +1698,16 @@
  "brand:portronics": [
   "1y"
  ],
+ "brand:power": [
+  "1y"
+ ],
  "brand:practo": [
   "1y"
  ],
  "brand:pristyn care": [
+  "1y"
+ ],
+ "brand:puma": [
   "1y"
  ],
  "brand:puma india": [
@@ -1717,6 +1768,9 @@
   "1y"
  ],
  "brand:redcliffe labs": [
+  "1y"
+ ],
+ "brand:relaxo": [
   "1y"
  ],
  "brand:relaxo footwears": [
@@ -1830,6 +1884,9 @@
  "brand:sonyliv": [
   "1y"
  ],
+ "brand:sparx": [
+  "1y"
+ ],
  "brand:spicejet": [
   "1y"
  ],
@@ -1906,6 +1963,9 @@
   "1y"
  ],
  "brand:tata capital": [
+  "1y"
+ ],
+ "brand:tata cliq": [
   "1y"
  ],
  "brand:tata cliq / cliq luxury": [
@@ -2427,163 +2487,203 @@
  ],
  "denim": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dental_clinics": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "deodorant": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dermatology": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "detergent": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "diagnostics": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "diamond_jewellery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "diapers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "digestives": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "digital_gold": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "digital_kyc": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "digital_news": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "digital_wallets": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dips_chutneys": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dishwash": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dishwasher": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dog_training": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "drink_mixes": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dry_fruits": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "dry_masala_pastes": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "e_cycles": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "e_pharmacy": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "earbuds": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "earned_wage_access": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ecommerce": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "edible_oil": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "education": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "education_loans": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "eggs": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "elder_care": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "electric_cars": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "electric_kettle": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "electric_three_wheelers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "electric_two_wheelers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "electricals": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "electrolytes": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "embedded_insurance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "energy_drinks": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "esports": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ethnic_wear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ev_charging": [
   "biz:2026-09",
