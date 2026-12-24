@@ -342,6 +342,9 @@
  "brand:ajio beauty": [
   "1y"
  ],
+ "brand:ajio indie": [
+  "1y"
+ ],
  "brand:ajio own": [
   "1y"
  ],
@@ -364,6 +367,9 @@
   "1y"
  ],
  "brand:allied blenders (abd)": [
+  "1y"
+ ],
+ "brand:amazon": [
   "1y"
  ],
  "brand:amazon basics": [
@@ -472,6 +478,9 @@
   "1y"
  ],
  "brand:aurelia": [
+  "1y"
+ ],
+ "brand:avaasa jewellery": [
   "1y"
  ],
  "brand:aws marketplace india": [
@@ -642,6 +651,9 @@
  "brand:carlsberg india": [
   "1y"
  ],
+ "brand:carrera": [
+  "1y"
+ ],
  "brand:cars24": [
   "1y"
  ],
@@ -703,6 +715,9 @@
   "1y"
  ],
  "brand:converse": [
+  "1y"
+ ],
+ "brand:coopervision": [
   "1y"
  ],
  "brand:coursera india": [
@@ -802,6 +817,9 @@
   "1y"
  ],
  "brand:eruditus / emeritus": [
+  "1y"
+ ],
+ "brand:essilor": [
   "1y"
  ],
  "brand:essilor (crizal)": [
@@ -952,6 +970,9 @@
   "1y"
  ],
  "brand:groww": [
+  "1y"
+ ],
+ "brand:gucci": [
   "1y"
  ],
  "brand:h&m": [
@@ -1119,6 +1140,9 @@
  "brand:intellect design arena": [
   "1y"
  ],
+ "brand:intellilens": [
+  "1y"
+ ],
  "brand:invesco": [
   "1y"
  ],
@@ -1267,6 +1291,9 @@
   "1y"
  ],
  "brand:lenskart": [
+  "1y"
+ ],
+ "brand:lenskart (vincent chase / john jacobs / hooper)": [
   "1y"
  ],
  "brand:lentra": [
@@ -1473,6 +1500,9 @@
  "brand:myntra roadster": [
   "1y"
  ],
+ "brand:myntra rubans": [
+  "1y"
+ ],
  "brand:myprotein": [
   "1y"
  ],
@@ -1677,6 +1707,9 @@
  "brand:peter england": [
   "1y"
  ],
+ "brand:peter jones": [
+  "1y"
+ ],
  "brand:pharmeasy": [
   "1y"
  ],
@@ -1719,6 +1752,9 @@
  "brand:pocket fm": [
   "1y"
  ],
+ "brand:polaroid": [
+  "1y"
+ ],
  "brand:polaroid eyewear": [
   "1y"
  ],
@@ -1740,7 +1776,13 @@
  "brand:practo": [
   "1y"
  ],
+ "brand:prada": [
+  "1y"
+ ],
  "brand:pristyn care": [
+  "1y"
+ ],
+ "brand:priyaasi": [
   "1y"
  ],
  "brand:puma": [
@@ -2025,6 +2067,9 @@
  "brand:tata cliq / cliq luxury": [
   "1y"
  ],
+ "brand:tata cliq luxury": [
+  "1y"
+ ],
  "brand:tata consumer products": [
   "1y"
  ],
@@ -2077,6 +2122,9 @@
   "1y"
  ],
  "brand:tira": [
+  "1y"
+ ],
+ "brand:titan": [
   "1y"
  ],
  "brand:titan eye+": [
@@ -2187,7 +2235,13 @@
  "brand:voltas": [
   "1y"
  ],
+ "brand:voyage": [
+  "1y"
+ ],
  "brand:voyage eyewear": [
+  "1y"
+ ],
+ "brand:voylla": [
   "1y"
  ],
  "brand:w for woman": [
@@ -2241,6 +2295,9 @@
  "brand:yono sbi": [
   "1y"
  ],
+ "brand:youbella": [
+  "1y"
+ ],
  "brand:youtube india": [
   "1y"
  ],
@@ -2251,6 +2308,9 @@
   "1y"
  ],
  "brand:zara": [
+  "1y"
+ ],
+ "brand:zaveri pearls": [
   "1y"
  ],
  "brand:zee5": [
@@ -2947,119 +3007,148 @@
  ],
  "fruits_vegetables": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "functional_beverages": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "furniture": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "furniture_decor": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "furniture_rental": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "gaming_consoles": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "garbage_bags": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "gardening": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "gelato_parlours": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "geysers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ghee_butter": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "gift_hampers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "global_investing": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "gluten_free": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "gold_jewellery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "gold_loans": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "green_tea": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "gummies": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hair_accessories": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hair_colour": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hair_fall": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hair_mask": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hair_oil": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hair_removal": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hair_serum": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hair_tools": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "haircare": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hand_sanitiser": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hand_wash": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "handbags": [
   "biz:2026-09",
