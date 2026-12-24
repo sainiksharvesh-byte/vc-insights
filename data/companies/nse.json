@@ -269,6 +269,12 @@
   "name": "Saj Hotels Limited",
   "symbol": "SAJHOTELS"
  },
+ "INE00MX01016": {
+  "board": "main",
+  "listed": "2026-12-23",
+  "name": "Svatantra Microfin Limited",
+  "symbol": "SVATANTRA"
+ },
  "INE00N401018": {
   "board": "sme",
   "listed": "2018-07-11",
@@ -4310,7 +4316,7 @@
  "INE0NUL01018": {
   "board": "sme",
   "listed": "2023-05-23",
-  "name": "Auro Impex  & Chemicals Limited",
+  "name": "Auro Impex & Power Limited",
   "symbol": "AUROIMPEX"
  },
  "INE0NVI01020": {
@@ -6311,6 +6317,12 @@
   "name": "Kabra Jewels Limited",
   "symbol": "KKJEWELS"
  },
+ "INE0XR701016": {
+  "board": "sme",
+  "listed": "2026-12-22",
+  "name": "Dasra Healthcare Limited",
+  "symbol": "DASRA"
+ },
  "INE0XRN01019": {
   "board": "sme",
   "listed": "2025-01-14",
@@ -6874,12 +6886,6 @@
   "listed": "1996-04-03",
   "name": "Carborundum Universal Limited",
   "symbol": "CARBORUNIV"
- },
- "INE120D01012": {
-  "board": "main",
-  "listed": "2007-12-20",
-  "name": "Hitech Corporation Limited",
-  "symbol": "HITECHCORP"
  },
  "INE121A01024": {
   "board": "main",
@@ -8315,6 +8321,12 @@
   "name": "Curis Lifesciences Limited",
   "symbol": "CURIS"
  },
+ "INE1C2101020": {
+  "board": "main",
+  "listed": "2026-12-23",
+  "name": "Sillverton Industries Limited",
+  "symbol": "SILLVERTON"
+ },
  "INE1C2Q01017": {
   "board": "sme",
   "listed": "2026-09-30",
@@ -8513,6 +8525,12 @@
   "name": "Parth Electricals & Engineering Limited",
   "symbol": "PARTH"
  },
+ "INE1HT701013": {
+  "board": "main",
+  "listed": "2026-12-24",
+  "name": "APPL Containers Limited",
+  "symbol": "APPLCONTNR"
+ },
  "INE1II801013": {
   "board": "sme",
   "listed": "2026-07-28",
@@ -8626,6 +8644,12 @@
   "listed": "2026-10-08",
   "name": "Vishal Nirmiti Limited",
   "symbol": "VNL"
+ },
+ "INE1OFO01027": {
+  "board": "sme",
+  "listed": "2026-12-24",
+  "name": "Harit Industries Limited",
+  "symbol": "HARITIND"
  },
  "INE1OIC01018": {
   "board": "sme",
@@ -8782,6 +8806,12 @@
   "listed": "2026-12-09",
   "name": "Monomark Engineering (India) Limited",
   "symbol": "MONOMARK"
+ },
+ "INE1XFU01025": {
+  "board": "sme",
+  "listed": "2026-12-22",
+  "name": "Alps Digital Devices Limited",
+  "symbol": "ADD"
  },
  "INE1XJ401012": {
   "board": "sme",
@@ -10487,6 +10517,12 @@
   "name": "Dhara Rail Projects Limited",
   "symbol": "DHARARAIL"
  },
+ "INE2HMM01011": {
+  "board": "main",
+  "listed": "2026-12-24",
+  "name": "Hotel Polo Towers Limited",
+  "symbol": "HOTELPOLO"
+ },
  "INE2HP701016": {
   "board": "sme",
   "listed": "2026-12-11",
@@ -10504,6 +10540,12 @@
   "listed": "2025-12-05",
   "name": "SKF India (Industrial) Limited",
   "symbol": "SKFINDUS"
+ },
+ "INE2J9C01014": {
+  "board": "main",
+  "listed": "2026-12-24",
+  "name": "Ujin Pharma Limited",
+  "symbol": "UJINPHARMA"
  },
  "INE2JG601017": {
   "board": "sme",
@@ -10540,6 +10582,12 @@
   "listed": "2026-05-26",
   "name": "Teamtech Formwork Solutions Limited",
   "symbol": "TEAMTECH"
+ },
+ "INE2PJK01022": {
+  "board": "main",
+  "listed": "2026-12-24",
+  "name": "Carlsberg India Limited",
+  "symbol": "CARLINDIA"
  },
  "INE2RWX01016": {
   "board": "sme",
@@ -10859,7 +10907,7 @@
   "name": "Gillette India Limited",
   "symbol": "GILLETTE"
  },
- "INE323A01026": {
+ "INE323A01034": {
   "board": "main",
   "listed": "2003-05-12",
   "name": "Bosch Limited",

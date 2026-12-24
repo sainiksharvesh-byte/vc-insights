@@ -10257,7 +10257,7 @@
    "Zee Sarthak original programming"
   ],
   "industry": "media_entertainment",
-  "title": "Tu Khara Mun Chhai"
+  "title": "Tu Khara Mun Chaai"
  },
  "Q122964075": {
   "cats": [
@@ -14658,11 +14658,12 @@
  "Q135397362": {
   "cats": [
    "Entertainment companies of India",
+   "Rose Audio Visuals",
    "Sony Pictures Networks India",
    "Sony SAB original programming",
    "Television production companies of India"
   ],
-  "industry": "media_entertainment",
+  "industry": "consumer_electronics",
   "title": "Itti Si Khushi"
  },
  "Q135400433": {
@@ -15525,6 +15526,15 @@
   ],
   "industry": "media_entertainment",
   "title": "Ganoshotru"
+ },
+ "Q136735877": {
+  "cats": [
+   "Entertainment companies of India",
+   "Reliance Entertainment",
+   "Reliance Entertainment films"
+  ],
+  "industry": "media_entertainment",
+  "title": "CoComelon: The Movie"
  },
  "Q13674094": {
   "cats": [
@@ -16646,9 +16656,12 @@
  },
  "Q139751043": {
   "cats": [
-   "Online retailers of India"
+   "Cosmetics companies of India",
+   "Indian companies established in 2023",
+   "Online retailers of India",
+   "Retail companies of India"
   ],
-  "industry": "ecommerce_quick_commerce",
+  "industry": "beauty_personal_care",
   "title": "Tira (brand)"
  },
  "Q139759555": {
@@ -17770,6 +17783,13 @@
   "industry": "",
   "title": "Indian Railways basketball"
  },
+ "Q141963081": {
+  "cats": [
+   "Cars of India"
+  ],
+  "industry": "",
+  "title": "Nissan Micra (K13)"
+ },
  "Q141990114": {
   "cats": [
    "Online mass media companies of India",
@@ -18166,6 +18186,56 @@
   ],
   "industry": "travel_hospitality",
   "title": "Simplifly Deccan"
+ },
+ "Q142859205": {
+  "cats": [
+   "Entertainment companies of India",
+   "Film distributors of India",
+   "Film production companies based in Mumbai",
+   "Film production companies of India",
+   "Indian companies established in 2022",
+   "Indian film studios",
+   "Mass media companies based in Mumbai",
+   "Mass media companies of India",
+   "Television production companies of India"
+  ],
+  "industry": "media_entertainment",
+  "title": "Prime Focus Studios"
+ },
+ "Q142859254": {
+  "cats": [
+   "Textile companies of India"
+  ],
+  "industry": "",
+  "title": "Swadeshi Cotton Mills"
+ },
+ "Q142859393": {
+  "cats": [
+   "Defunct manufacturing companies of India",
+   "Manufacturing companies of India",
+   "Tyre manufacturers of India"
+  ],
+  "industry": "",
+  "title": "Tyre Corporation of India"
+ },
+ "Q142860272": {
+  "cats": [
+   "Textile companies of India"
+  ],
+  "industry": "",
+  "title": "Banga Lakshmi Cotton Mills"
+ },
+ "Q142863835": {
+  "cats": [
+   "Agricultural cooperatives in India",
+   "Agriculture companies of India",
+   "Dairy cooperatives in India",
+   "Dairy products companies of India",
+   "Food and drink companies of India",
+   "Indian brands"
+  ],
+  "industry": "food_beverage",
+  "title": "Warana Dairy"
  },
  "Q1430541": {
   "cats": [
@@ -23809,9 +23879,11 @@
  },
  "Q17125348": {
   "cats": [
+   "Agricultural machinery manufacturers of India",
    "Car manufacturers of India",
    "Manufacturing companies of India",
-   "Motor vehicle manufacturers of India"
+   "Motor vehicle manufacturers of India",
+   "Tractor manufacturers of India"
   ],
   "industry": "mobility",
   "title": "Sonalika Group"
@@ -25131,13 +25203,6 @@
   ],
   "industry": "",
   "title": "Urban Oasis Mall"
- },
- "Q18358336": {
-  "cats": [
-   "Bharti Airtel"
-  ],
-  "industry": "",
-  "title": "Shyam Mardikar"
  },
  "Q18358530": {
   "cats": [
@@ -29115,16 +29180,6 @@
   "industry": "media_entertainment",
   "title": "Ji Sirji!"
  },
- "Q21539957": {
-  "cats": [
-   "Entertainment companies of India",
-   "Television production companies of India",
-   "Zee Entertainment Enterprises",
-   "Zee Zindagi original programming"
-  ],
-  "industry": "media_entertainment",
-  "title": "Shert"
- },
  "Q21559125": {
   "cats": [
    "Entertainment companies of India",
@@ -31141,7 +31196,7 @@
    "Transport companies of India"
   ],
   "industry": "",
-  "title": "Mysore railway division"
+  "title": "Mysuru railway division"
  },
  "Q24088892": {
   "cats": [
@@ -33262,17 +33317,6 @@
   ],
   "industry": "media_entertainment",
   "title": "Ichhapyaari Naagin"
- },
- "Q26254820": {
-  "cats": [
-   "Indian companies established in 2016",
-   "Information technology companies of India",
-   "Software companies of India",
-   "Technology companies of India",
-   "Video game companies of India"
-  ],
-  "industry": "media_entertainment",
-  "title": "Rockstar India"
  },
  "Q2628495": {
   "cats": [
@@ -49103,17 +49147,6 @@
   "industry": "alcoholic_beverages",
   "title": "Bangla (drink)"
  },
- "Q55499080": {
-  "cats": [
-   "Agricultural machinery manufacturers of India",
-   "Indian brands",
-   "Manufacturing companies of India",
-   "Motor vehicle manufacturers of India",
-   "Tractor manufacturers of India"
-  ],
-  "industry": "mobility",
-  "title": "Sonalika Tractors"
- },
  "Q55504379": {
   "cats": [
    "Bombay Stock Exchange",
@@ -54010,6 +54043,16 @@
   "industry": "media_entertainment",
   "title": "K. N. Prabhu"
  },
+ "Q6323663": {
+  "cats": [
+   "Bharatiya Vidya Bhavan",
+   "Entertainment companies of India",
+   "Mass media companies of India",
+   "Publishing companies of India"
+  ],
+  "industry": "media_entertainment",
+  "title": "K. N. Rao"
+ },
  "Q6323788": {
   "cats": [
    "Health care companies of India",
@@ -55391,7 +55434,9 @@
    "Balaji Motion Pictures films",
    "Balaji Telefilms",
    "Entertainment companies of India",
-   "Television production companies of India"
+   "Television production companies of India",
+   "UTV Motion Pictures films",
+   "UTV Software Communications"
   ],
   "industry": "media_entertainment",
   "title": "Kyaa Kool Hain Hum"
@@ -61902,11 +61947,6 @@
   "industry": "",
   "title": "Russell Market"
  },
- "Q738470": {
-  "cats": [],
-  "industry": "",
-  "title": "Nissan Micra"
- },
  "Q7385571": {
   "cats": [
    "Textile companies of India"
@@ -63187,7 +63227,7 @@
    "United Breweries Group"
   ],
   "industry": "alcoholic_beverages",
-  "title": "Sidhartha Vijay Mallya"
+  "title": "Sidhartha Mallya"
  },
  "Q7508125": {
   "cats": [
