@@ -345,6 +345,9 @@
  "brand:ajio own": [
   "1y"
  ],
+ "brand:ajio performax": [
+  "1y"
+ ],
  "brand:akasa air": [
   "1y"
  ],
@@ -408,6 +411,9 @@
  "brand:amazon symbol": [
   "1y"
  ],
+ "brand:amazon symbol footwear": [
+  "1y"
+ ],
  "brand:amazon vedaka": [
   "1y"
  ],
@@ -445,6 +451,9 @@
   "1y"
  ],
  "brand:arihant publications": [
+  "1y"
+ ],
+ "brand:asics": [
   "1y"
  ],
  "brand:asics india": [
@@ -643,6 +652,9 @@
   "1y"
  ],
  "brand:cashfree payments": [
+  "1y"
+ ],
+ "brand:casio": [
   "1y"
  ],
  "brand:casio india": [
@@ -1002,6 +1014,9 @@
  "brand:hero motocorp": [
   "1y"
  ],
+ "brand:hi-attitude": [
+  "1y"
+ ],
  "brand:himalaya": [
   "1y"
  ],
@@ -1305,6 +1320,9 @@
  "brand:makemytrip": [
   "1y"
  ],
+ "brand:malabar gold": [
+  "1y"
+ ],
  "brand:malabar gold & diamonds": [
   "1y"
  ],
@@ -1386,6 +1404,12 @@
  "brand:metropolis healthcare": [
   "1y"
  ],
+ "brand:mia by tanishq": [
+  "1y"
+ ],
+ "brand:michael kors": [
+  "1y"
+ ],
  "brand:milton": [
   "1y"
  ],
@@ -1399,6 +1423,9 @@
   "1y"
  ],
  "brand:mobikwik": [
+  "1y"
+ ],
+ "brand:mochi": [
   "1y"
  ],
  "brand:moglix": [
@@ -1438,6 +1465,9 @@
   "1y"
  ],
  "brand:myntra beauty": [
+  "1y"
+ ],
+ "brand:myntra hrx": [
   "1y"
  ],
  "brand:myntra roadster": [
@@ -1581,6 +1611,9 @@
  "brand:pampers": [
   "1y"
  ],
+ "brand:pandora": [
+  "1y"
+ ],
  "brand:pantaloons": [
   "1y"
  ],
@@ -1618,6 +1651,9 @@
   "1y"
  ],
  "brand:payu india": [
+  "1y"
+ ],
+ "brand:pc jeweller": [
   "1y"
  ],
  "brand:pedigree": [
@@ -1770,6 +1806,9 @@
  "brand:redcliffe labs": [
   "1y"
  ],
+ "brand:reebok": [
+  "1y"
+ ],
  "brand:relaxo": [
   "1y"
  ],
@@ -1830,6 +1869,9 @@
  "brand:sebamed baby": [
   "1y"
  ],
+ "brand:senco gold": [
+  "1y"
+ ],
  "brand:senco gold & diamonds": [
   "1y"
  ],
@@ -1857,6 +1899,9 @@
  "brand:simplilearn": [
   "1y"
  ],
+ "brand:skechers": [
+  "1y"
+ ],
  "brand:skechers india": [
   "1y"
  ],
@@ -1876,6 +1921,9 @@
   "1y"
  ],
  "brand:snitch": [
+  "1y"
+ ],
+ "brand:solethreads": [
   "1y"
  ],
  "brand:sony india": [
@@ -1932,6 +1980,9 @@
  "brand:super.money": [
   "1y"
  ],
+ "brand:superkicks": [
+  "1y"
+ ],
  "brand:supertails": [
   "1y"
  ],
@@ -1939,6 +1990,9 @@
   "1y"
  ],
  "brand:suryoday small finance bank": [
+  "1y"
+ ],
+ "brand:swarovski": [
   "1y"
  ],
  "brand:swiggy instamart": [
@@ -2011,6 +2065,9 @@
   "1y"
  ],
  "brand:thyrocare": [
+  "1y"
+ ],
+ "brand:tiffany & co": [
   "1y"
  ],
  "brand:times of india (bccl)": [
@@ -2098,6 +2155,9 @@
   "1y"
  ],
  "brand:vedantu": [
+  "1y"
+ ],
+ "brand:vegnonveg": [
   "1y"
  ],
  "brand:vero moda": [
@@ -2687,163 +2747,203 @@
  ],
  "ev_charging": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "exotic_fruits": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "experiences": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "eye_care_clinics": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "eye_cream": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "eye_makeup": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "eyewear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fabric_care": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "face_mask": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "face_serum": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "face_wash": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fairness_creams": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fans": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fantasy_sports": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fashion_ecommerce": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fashion_jewellery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fast_fashion": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "feature_phones": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fertility": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "financial_inclusion": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fine_dining": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fintech_infra": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "first_aid": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fitness": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fitness_apps": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fitness_band": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fitness_centres": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fixed_deposits": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "flavoured_milk": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "flowers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "food_delivery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "food_service": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "footwear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "formal_shoes": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "foundation": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fragrance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fraud_prevention": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "frozen_food": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "frozen_snacks": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fruit_juice": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "fruits_vegetables": [
   "biz:2026-09",
