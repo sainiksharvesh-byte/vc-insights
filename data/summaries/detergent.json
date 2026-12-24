@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:09:02+00:00",
+ "at": "2026-12-24T13:32:33+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: RSPL Group (2), Vishwas Ki Pariksha (1), Ghadi Rapid Wash (1), Wheel India (1), Behtareen Safai aur Khushboo (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: RSPL Group (3), Vishwas Ki Pariksha (1), Ghadi Rapid Wash (1), Wheel India (1), Behtareen Safai aur Khushboo (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVXlGUUwzWl9jdnNkelVUSGlSQ2o3akN5Tm80NDZLUWZUb1d5YWxhcld1VU1QMmZGOWNta0VsXzJlM0V3NVJOaHhhVTZ5dWFwZVZabVdJc0JpWEpDMDZyWnphdk9LZHRpSDQ2c0x2UExVemIwZ09OZkpab083MTN4WkVHdm1pNHVOMFMtd0lsa2Vwd2doaHRrZm02UnlqTG5zUU93ZW4zSjl6QUE0NHp4NVBrM19VdzVo0gHGAUFVX3lxTE5NbUQtOWhHYWxxSjQ4VDkzNENNVloxV0hMRmxKSjBDZG1mdFZqTDNuTk9RbkVpdGtmc3lzLU1rMWV0bkNEekpfTmNzZUswSmtad0R6VC1DNGVka3VwOHREZ3Y0a1duTURsWXNFRkNrZGZhSTFTLVdWclNKN2lrMHBraVI2a3VFTW9sRHhkWGxfUkJDRmIxTjlpT1dteDJTVWJUYlg5d1Ntdzk1NHlieURfLUttQTNOcDktQUtkeldETk83d040QQ?oc=5",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laundry detergent."
   }
  ],
- "facts_hash": "e570723b5a84",
+ "facts_hash": "af79b532f027",
  "id": "detergent",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -53,7 +53,7 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include RSPL Group (2), Vishwas Ki Pariksha (1), Ghadi Rapid Wash (1), Wheel India (1), and Behtareen Safai aur Khushboo (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include RSPL Group (3), Vishwas Ki Pariksha (1), Ghadi Rapid Wash (1), Wheel India (1), and Behtareen Safai aur Khushboo (1)."
   },
   {
    "facts": [

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T16:44:50+00:00",
+ "at": "2026-12-24T13:17:07+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,96 +20,108 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Samsung (7), LG (5), Acerpure (4), Optimist (4), Voltas (3), Sharp (3)."
+   "text": "Companies named most often in business headlines in the last 12 months: Voltas (12), Blue Star (8), Samsung (8), LG (6), Acerpure (4), Atomberg (4)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Helium (Apr 2026), Rhoyu (Mar 2026), Acerpure (Mar 2026), Mitsubishi Electric (Feb 2026), Optimist (Jan 2026), LG (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months: Portronics (Apr 2026), Haier (Apr 2026), Acerpure (Mar 2026), Mitsubishi Electric (Feb 2026), Optimist (Jan 2026), LG (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTnNkb1N4dG5QNk90T2h5aEJBLUtUc2F5U1JJcHdfSFBqTGdpTDd4UnZBWmdrUEdLMW9LTmxSN2NvcWFKSWFYcVRUN29Iamp5MG5aWW9PdGZDNWhjXzl0MkhfZkZpWlBGOTcxbWNEOGtnX3lOdEVmNGR6OWswbW9RQkw3T0VqSG50eVhYWW5jME1GdUQ3azRQbGZuMmRmMUhLQk84NjcyR1VfdmtGNm90ZzJKRFNGd2VOLXcwa0ZUME1SSnhsMkVxRXF1NXVfY3R5WWfSAdcBQVVfeXFMTzg4TGExN19TOEl2emRPS3Juak02OVFXQW9UXzExb0J2OHBxUlBZZ3prc1VGdFkwTXBpd1NkV3RlNDN0anZ5OUdaWl9nbDJtdlQxeUZTSGtSaG5USXFsR1N0cnBUTUpxSlVuZXVGZE5talNSVWwwUjdEMGJLQXJNWGMzLS1peDg5aGpFZnNZUGpuR2MycnNDeTJhemhNSzBqQkZHZU9hbG9ISWwzcjNNdk80NEcweFcwYjRfNEpNOWtZMVVVMHRNaUxGV3lieWJXUVR3RnlaZEE?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Planning to buy an AC? Voltas to raise prices by up to 8% from January\" (India Today)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNklvMklHMnVjbWpBTmNabnpsblBJT1hkTnVpV0l0VXdCU2VPTVQzVUdCcVpKTUlpWWtwajRwbkczd2dFQ2gycGlMQmUwdG51OG54Rm5Va19wVUl6MndtQUFnUHhhQlhuaW1QemlXVFFFc2F0dFplVWVsRGZzX3hMeXRfYVdJdXpNT1RrR0xaMGlldlNIb0MtSEswN2Y0Ymg2ZlR4elVqdVlNQnhwQ3hKbWkxYWg3aTlQRmtNYzRaanlMZi1tRHlR0gHMAUFVX3lxTE4xX200NzFxa3JMSGVpaUxaQUE4SlNHRHdNS1M4OXA5d3Q3MkpWdHVvNnR5MHBJajdZX2lkekhmTERDYWZHTS05QUdHTVJ1XzVBN3MzelFXQUJyVEREdkMzQjJVMjJfSnBNMGRCcm5PSmlrOHFWbWlVZnhaMnJZV2prOUdlaV9kSHA1MjBvSktYdXdYTHpnQmZDLWFQR21ONnVOVXZaaUtVSVBsMURrbDNvV3JtRklWSVJ1c3IzU2g3N0o1SmVhdVFtcDF1QQ?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "M&A headline, Nov 2026: \"Voltas signs JV agreement with Atomberg for room AC compressors, to acquire 50% stake\" (CNBC TV18)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kelFFek1BY01ubkJDQ3ZidFRDZjBWV21uTUNOZXJvTThCdWZSUlZ6N3hJdDJIY3V5MGlKYzNxdHBtUWFkbncySmwwUEJuVlg4UGdya214d2hsMnhETVNXQ0U3aVBGS1BPcDZj?oc=5",
+   "n": 8,
+   "text": "Funding headline, Aug 2026: \"Blue Star Share Pros and Cons 2026: Commercial AC Specialist at Premium Valuation\" (Univest)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRGZ2NU1YYUlHdVUyeElBdjdlYkRpckpud1hQT0MtbS0xdy1uYVF2cENzaFJMSHVmT3RQMUE4MjFYYm43dzZMUG4tbXVwdnR2T1VSRzVWMDU2Z2hOQzdCWWJ1eHFvUHJaMFhFV3piNFpLZU82c09kYUJOM0l6UlVxLTR2MERNZ1dISk04T1RmY1JSeGVqODNqTTMyY1FtQ016UWlRSXhtUTVneEdKdm5mRmRuaFNfa19ONktKTjdtamxrZ3lKQVVHSGVwT1JOaXNJand2RtIB2gFBVV95cUxPTkFoX1FBbEp6SzIwbVVUc2dnTUJiQXlTX04wTGxXNjBweWJtVjZKRHJRZVNJbXFDbC1hbFNjSms0SkhnTExMQVl2QTFTRV92U1ZHVUZIMExnT01iaFFsOS1CZEd5dFd2LXQzR0h3MWZzTk9ISWRQS25XMXIwV3dMRzZQNlZPLXJYWUJQc3Atb0NJSGRkSVROMWhPVGVnQm5iUThjeUFrRlZwSU1acUtyUmk2T3JROEdPZU1ZOG5UaGJYT0NOb1BSUFliRFRETWFJRUhMY1ByaFBmdw?oc=5",
-   "n": 7,
+   "n": 9,
    "text": "Funding headline, Apr 2026: \"D2C air conditioner startup Helium raises $2 million from India Quotient\" (The Economic Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRlVFQWtkcGlwV3BLbHI2RFpyUTRmS3NCWFo4MEgtSnBOQlBXWVNPVWJEZkhMbnZmN0tmQnFaaktBVzJBUWdxbmdNN0IwUW5URG5OUGVrM3o2OTNzQ1U4N3o5S2JqWm9qbEVEUl9RV2tyUlZhaXNjTHdZenNFbGMyRmpMXzdQaGhOMUdHQU5ubzBXSnV5Nmg5bUp4aUROeW9XN0ZUcXRkSVlTanNRV190alRVbGRYcndVT3dJb3FPY3lmMXIzcUpDazZ4T0JtSmJTSXI5aklpQUpoQXNiZTZjX2UyOF8tR2w1SkJiQ1htZk1yZlJLQ09iYTlWdW3SAYICQVVfeXFMUHdFRGV4WGEzcHZwSHN5bzVCWkhtbGp3akkwRlota0U2OFVGQ3BEZTdLZm5iVzRpeEQwWDE0VW5ZbnpWTE42c2ZBejFob3U1ZEYzZllXVlRZbzdFcllwc2pkb0x5N3VxdUt5WnNtZjNGYm1zSU5WanB3cFIxUl94TFZHTHZsdUhLZlhGWHhvajZOR3hmZXVwYnl2RDZFVW9jTkZBRzJGMml3el9EdXZFYkxPYnJkb0xvRnZmVmRLSHFkSHl6Zmp1dE5iNFp2RWljVkN1VHJpRGNNQzZ4emd0QldnQXRPVXJrcFBBcVp0aHYxWXNqWEZhTzVYdUlSUHFCZ1Jn?oc=5",
-   "n": 8,
-   "text": "Funding headline, Jan 2026: \"Urban Ladder founder launches AC startup Optimist; raises $12 million from Accel, Arkam Ventures, others\" (The Economic Times)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY3BaWHc4RkFQQVlHUUtkZHc0dWpFajFOYV9TR1hmOTktOGZoWXN1Q2FDVWdCcVRnNTYxbzBZWjNTb2FJWHpUVmMyMUVVd1ZKODRZa2l0M29SdDNfcjlXcnBudU9xcjZnb1lTd0ZPZkhfSHB6NkF3Qk40dUJPM200WGEtLVhjazBYcmRxeUJwVjV5RDZfUkJzZnVDemd6cUFBMjBjdW5fdEZ5T1VDam1mbDdjblNWcnIzZFVLVnJtNHJidGFYNUhsVURsdjlxcGhPQlJldtIB2gFBVV95cUxPNXJIWXNRWWhsam1PR0pTdlVod09MaVdMMV8yS1VHZ0kyNFc1M2ZRNGh0R21ld0xNWUNncFFKNFg0dFM0czFHckxjLVo5eTFwY3BpMHZTM1dvVGZZUlhBRzkxUm1JOHhqaDAycHNYZ3R5MjBfem5mbzR1VWVqeGI1alkzRVA5UERsVWo2c0tzZ3BQbHdTZVNwSEJPU1VkNTBIREw3b0ZlOGFQWVVla21SMzh0OHZ5YjBIeWEtdEFXMjA4ZWNtdzFiM2c3MXU2X1FESGNVNmx5MjAzdw?oc=5",
-   "n": 9,
-   "text": "Funding headline, Jan 2026: \"Optimist raises $12 million to build air conditioners for India's climate\" (Business Standard)."
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNEZsVHBKNTNmNVZ2WW1ORk5XaWRsUkprM1FMRExaYTVMeXdBem5DbGNZZ3Q0akozaWVoMk1GZVBNYTM0NFlLZVZvU09NUFV2VTNfLTh5TWhtV3NDRVhQSUN4SUJYQy03aF9KeDJvYnBINHcwTk1XRUgzZmhjMDdOcFJTejRxY2c?oc=5",
+   "n": 10,
+   "text": "Funding headline, Jan 2026: \"Urban Ladder Cofounder’s AC Startup Optimist Raises $12 Mn\" (Inc42)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjlYMDQzeUthb1d1TzAxcTJiZzkyb2FNVnBJTkV0TDdFRGpxOFN2YmtvQjZ4ZnZsR0V3WGJaWEhTdERWMlFVOTNuMDRqQ0tnR0hVM1Bzal9acURmSDFzOE05NFBMdmZSSGVKeTBtSEhpNy1YMzhaTV9BTVJzWnZCV2lPY1hGeUxsODE4bG51d9IBlAFBVV95cUxOeGlXdHVqZ1MzUlVEWnNlZXBNZk5RUmJSRXFlOWxjOWJNRVlCb0stYWUxOUxNU25sUE11TlZob1VYLUxYandsRFVPeDVnOHNOd09kaVFMVHV4VktNY3ZDOGRWay00ZTR1ZldMNEMwdVZPbGkwMUJFSFVhbHFGT0c0bWdSSmhoWWlxdFFyNV8tbms4OG9u?oc=5",
-   "n": 10,
+   "n": 11,
    "text": "Launch headline, Dec 2026: \"Luminous EDGE FLO 7 kW and 11 kW Smart Wall-Mounted EV Chargers launched\" (FoneArena.com)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQM19nUFlSZFBJZERLZk8tdXg4YTdzNlpoLVBPWk9DVmJMVzNUdmpJWTQwY25oS215V1BGMWtQNVc3SkxGQUZ0WWVhODdJVVV2WkZCb2pxZ3NJenlfZldqcENhNEZDWS1wekZqeXduVVZJRUFUdmVqYS1WYnBxYlNxaHRUclZnSm53VVBLZ1JfX1F1SFRTdURDaU56bUZSUFFnSFBabzNzcTBBc2tsejRIT0ZFQnVkcmQ1Q2tYdXViWGx4U0NhN0FyTWplVzhYQ0ZSa1Vsd0xPczl2ZHM4cUk5b0RRWnh0MWtybGFSNkNjX0FtUlVyUHllUWZ6ZlJPX2tRX0h5djR3?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"MarQ by Flipkart launches new range of Made-in-India Convertible Air Conditioners for superior cooling and reduced power consumption\" (Flipkart Stories)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSm9nRmk0djZEOUVxdTQwRHBNVjRUejVmZ2tzM0RiTnZQTE1VZFZINDZmVTFZbHFCUGkwUlBOSVRPOFgxU04xZkdpY0tqYU5xdm9hNVVqVncyM21Hc2hsWDZ4OURTQkZ3YVV5TFlhelEzeEZ3cXU2OW5XaUdKRUk2LUhRbFNfNjNNR085bnYtbGpLT1Zqc2NPSW9McVZ5YkNCTFR0RGtYRkI2b0YwbEs5bjRvdTlUNThQS2c?oc=5",
-   "n": 11,
+   "n": 13,
    "text": "Launch headline, Nov 2026: \"Acerpure Enters India’s Washing Machine Segment and Launches New PINOKI-Powered Air Conditioners\" (IT Voice Media)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZktyMGM0eVRWRFdDTng3Y0c3U3lWdS1RcVcta3gxUU1GLW01QlZDOXlUcGhiaW5kak1OOHl6Y0JXYmwzNEt3b2dlTFNBemo0MEpoVThjWW9FLVRNNlc5QnAwZEdVOFMyM3NNVzlHTTBMYzQxUzhETThlRHpWbmZ4N05veTNGQUlWSTJnWEhwQWdIdEozQWpNbXNrM3VsZ2xsd2ZUWFA1bFlfcFZybGtZbXgxdlhoMUNOMERXSURIZk_SAcYBQVVfeXFMTWZmb0FFZWFxcldQdnhoYXZmMGRzUFA5NVhLRkc0cGJRTFZZMGhES1FaZDFEYTJ5eDN5Y0VHNXdxNWFmX2ZpTVBGelp2MzVwNkFzTVN2dWVON0JTMU0yYUZXajlxUUlKd01LS3VhWkVNUTdnSm04RV9OODEzYjZScTM2c0QzUzFtVkY2RGZ6WVhBQlVzVTQ1Q2VxUmZQMmRXOE1DX1hrQ2tOMVN2a2F3bnBMZDQyZXF4OGp3TkIzYm5SVEZrM0tR?oc=5",
-   "n": 12,
+   "n": 14,
    "text": "Launch headline, Nov 2026: \"Acerpure Enters Washing Machine Market From Rs 9,999\" (MySmartPrice)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWRtTVd1WndOTDNiVlNxUHlTcVF0enZaYTJnajN3dnhzSS1udlJQU0szcHlZQXU5eXRmMHpEdjVUNkQzX0Nxamp4ZG9CaXR5M0NDd3c5RVQtVjk1TGlRQmVIM2dmd184ajFhR2JpV2lHV2E0NTdXN29mN21hcFpIcy1fNEpXMHpwSkdHUlhWaHFzbEhqZ2k3ZDJmcWZQOUNlNlRSUDJmZnRhclU4Q2RQTHRyQ0U0SkhfT0ZnY0haVG9zMEJBZW40?oc=5",
-   "n": 13,
-   "text": "Launch headline, Nov 2026: \"Urban Company: Native air conditioner launch\" (Kalkine India)."
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUllpUFFrM1VKQVNVRHc2ZjZJbDNtQzZXNTI0RERyMVlUTWZsUWNfTC1ocHVHZHFmdkgwaWZ1clNSRUhFZ2RIeVBwam1QNE9KVkIyaWlHRlBLbUZQbzBaQmlwbWl1LUxPT3hLX0oxNld4a0UzZWJIVU9ZaU0yZ1VtZ0tIODdfNHIyTkJEV1plVThOazhxNGNDb3VJdmVrYnZPTnlrYzNrRDVfWTVkV0padl81Sy1vNXNRTXJKLW9oaDdZRFFaQjU5YkZnYlQ0ZWJUdjYySkRlTUZhRWVMcFVZTXd6LW1scGlBeFRYeHN3bG9rMFAtTXc4STBzcmx4UEtkcEHSAYcCQVVfeXFMTmxWZEZXMGRWc1czb0hSZDNzWmZLN0x4TFhHZnhQY3R0VVVMbktJclFSY0gyR2dGZ2o0bmdYeUFNQnJLQnBYRGs0cXg2SC1uRVRKV1hWT3AtNkVyWWdSRjdzQ0VEcTZaSTVqSHQwTDY5YXFIYlc2NW5DS1A2ZjNyVHVrLVNBeHl6M2NLeXAwYUtYdjNxSXBKUFFqUEtuQXFabWlQcHVGWmFlSkFaTHl4cjNxSnp5UEZ1bmJiZWRMeXQ5bXNzU21VaWNQZjVpVVlVV0tBNG03UVZWOUE1ZlFyMFNZQmZyY3lxUVVHbGRKRS0zbjlqSEJTRXBDazlPbDNHRDYzTjZkcXM?oc=5",
+   "n": 15,
+   "text": "Regulation headline, May 2026: \"AC prices set to surge further due to new energy norms, rising input costs: Blue Star MD\" (The Economic Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeXBid2pPT01uTVFaOXFEZ09uV0JpYlprLXVGaW5zN0VnREdEbk93Y0Fqa09pRGVBX3FHeXRuQXQtY0FTMkJiNjhvLTNwSDJWc25tVFYyaS1ha29aR2lUU2Z3TFhtVXNRVVA1ZVY1Y2MtenFoMDU4ZzlQUEdsSjZZeEgyVUtxcjRUZk81ZEFOSDVPcVB6d3VOU3QxR2JVd1h2NUZHTHpnblBORU5odWgwdnl6aU9RbDVjUFVpa1lWUUdFSXN6M3FfRk1RdmdIRk4wRVFJeFExQlRxT1RxNWFjNNIB5gFBVV95cUxNNko1cnAxOGFWcV9Wa3RsSWc4TmpqRTZqVWVhTTl4cjNpYlNxbUtlci16Vk9SU1dpalN1SDJhOFZzTk52clg3QnZQcFItbXh4ak9VUnFjazB6Mm5ES1dxSTRvOXRvc3FxbXlLMW9Rdl9xRlFVN1oyMUE5QjdrQUFpZTc1a0JTdFRSNmpfbVp6NlJKcGJLNzNCRzM3V1B6UC1mcDRXcVlTb0JNczBHd28yaVpCVDBvM2dnY2JVZS1WT1h3TEpNQnBnemQxS0dBaWY4aWxKbFU4QTlNRDJEZ0FVaUJORUVfZw?oc=5",
-   "n": 14,
+   "n": 16,
    "text": "Regulation headline, Jan 2026: \"LG Starts Selling 2026 BEE-Compliant Air Conditioners as Industry Shifts to Stricter Efficiency Norms\" (MySmartPrice)."
   },
   {
    "link": "#entrants",
-   "n": 15,
-   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 12 new brands named for Air conditioners and coolers."
+   "n": 17,
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 15 new brands named for Air conditioners and coolers."
   }
  ],
- "facts_hash": "0d77d435d5ad",
+ "facts_hash": "50026a84e7a7",
  "id": "air_conditioners",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    7,
-    8,
-    9,
-    11,
-    6
+    4
    ],
-   "text": "In the last 12 months, Helium raised $2 million from India Quotient in April 2026, Optimist raised $12 million from Accel and Arkam Ventures in January 2026, Acerpure launched new PINOKI-Powered Air Conditioners in November 2026, and Voltas signed a JV agreement with Atomberg for room AC compressors in November 2026."
+   "text": "In the last 12 months, Voltas led business headlines with 12 mentions, followed by Blue Star, Samsung, LG, Acerpure, and Atomberg each appearing between 4 and 8 times."
   },
   {
    "facts": [
-    2,
-    1
+    5
    ],
-   "text": "Research output on the topic changed -3% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Air conditioning' was 299,107 in the last 12 months."
+   "text": "New brands entering the market in the last 12 months include Portronics, Haier, Acerpure, Mitsubishi Electric, Optimist, and LG."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include sustainability and ethics (12 papers), quality and performance (12 papers), income, age and demographics (10 papers), and brand image, trust and loyalty (8 papers)."
+   "text": "Research identifies sustainability and ethics, quality and performance, income and demographics, and brand image as the most often named drivers of buying."
   },
   {
    "facts": [
-    4
+    15,
+    16
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Samsung (7), LG (5), Acerpure (4), Optimist (4), Voltas (3), and Sharp (3)."
+   "text": "Recent headlines indicate that AC prices are set to surge due to new energy norms and rising input costs, while LG starts selling BEE-compliant units."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "The database holds 6 funding, M&A or IPO headlines and 15 new brands named for Air conditioners and coolers in the last 12 months."
   }
  ]
 }

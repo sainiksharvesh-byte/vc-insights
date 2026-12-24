@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:22:05+00:00",
+ "at": "2026-12-24T13:39:17+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,20 +10,55 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Fantasy sports and real-money gaming are in the database; 0 were published since 2024."
+   "text": "7 research papers on Indian consumers of Fantasy sports and real-money gaming are in the database; 5 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); family, friends and social influence (1 papers); advertising and promotion (1 papers); sustainability and ethics (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Dream Sports (4), DreamStreet (4), Dream Street (2), Outlook Respawn (1), Zerodha (1), Groww (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Fantasy sports and real-money gaming."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: DreamStreet (May 2026), Dream Street (Mar 2026), Dream Sports (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVWhMT2dVM2gtLVROZEx3YS1MV2hPcko4QVFXWUJfWDlOekxwRjE0a3RyeGxpQTBHQmRDN0xadjRDWGx3M3B6RW51QklmWllERjNLNUZxRWVMaExKbmZDTnU0QlhWa0lETkdDLUE4SmtkcUVVVk1Sd2dtMy1LTHdxOF9zRVVPYmltLWZGNGE1UVF5NktsYlV4aS1KZWdGelhBejNRUm5GX2VkaENrRC15eHF0eGxkZnlsNFZYddIBwwFBVV95cUxQYlZRanR5YV9DdHB4SEI5RTBEdTYyYjAxYTZyMkhXMDJTeVl2Y19HeGIyWHBIbG9IYWZuMko4TVU1OUxvU2c0OERXaElyTHo5QzkyenF6V0RqR2RGenNOZkVmV2NBTXc3NzFEb1Z6SWo5OGkzVE5uNlljVjd5Y3lVa0lMTmFKd3Vjb2FMamEwNTZIZjhSZkNRQmc2SmNmaTRsNGs1TzFtUzFSY0hQcmxTTi1sOE11dWttUGpqSGUydHU5X0k?oc=5",
+   "n": 6,
+   "text": "M&A headline, Sep 2026: \"Online rummy app owners scammed users, diverted funds to buy villas: ED\" (The Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDR0amIwLWdxc3kycXdZeXp5Z0RzcnhEMFlLU3ZSZFp6OGxqMlFlT293VTRZOUFhU2k3NTNWSDJyTUVaMS1sNlZiRGR2X2hxS2VVQ3F3S3JmNXdsWktOTlJoRkhURldEYzgzblo1eFhTbVdzU01LdGJsS0daRUJzUEZVUEV5NkdxSFpxMXJUdmRpaDB3aEJZbUdfaks3UlpKS3hyNkF3RdIBtAFBVV95cUxPZldlV2xnQ05SSkZNeUxYUWVaVE5PZFNlT2o5dFRZUER5VGNXclJpTU15WExEMEItUGw3SC1PamlHNlBJZDg3VUI5czd4b0t4QzBSTElYeE5tWERIVXltb0RYdGZ2cXZvWFpJblVoS0lnT3R1MmJwaFBNVno2WHNnbjNuOHktcDNGcTN2X0NacHRKdlo0Z0M4WUx2dVF1TXVzM0x6NkJ5U05xZWRwcDE0dEQ5NlQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Dream11 Sets January 2027 Launch for New AI Platform | Outlook Respawn\" (Outlook Respawn)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHh5S2pRV2JwblFxaEFUVTZPQmRGSy15LXV0TzZaWXo3LXlVdl9wenNrVTF5UEVoZTFUeU5BdE5jRzItdlhPMzQzLXlJbHV5cHExMVYwQ05NM1h5QzgtSVpvbUkzRGt0WVhRcm51ZEdySGltYlFrNEVkLVJ5NVZDbXRnV3dTTWhHNlBPdWJpSlFDT3k1LU5ORURtU3ptUUgxSkd4cDN2WXpMS0VLRTlzNEdZMWxTNFVjaGc?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"Dream11's Brand-New Version To Launch By Year-End, Says Co-Founder Harsh Jain\" (NDTV Profit)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZk00aEc4YWFzZ1BLcEVURUJ2VUhpNUR5TFhwRnVMNDQzMG5LeXdhWEI5NGNUN2I5Skh5ZlhOVGVCdE1fSWNZeWVDTzY1S3ZxQnN3azMzQmc4OXNuRE9lYUppRDNFNTNMenliVnIzVTBHemF5VVVPWFBkSXRCVW80a3BKV3lEdw?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Dec 2026: \"One year after India’s real-money gaming ban, Dream11 pivots to AI sports platform\" (MediaNama)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUkNCR2s2UlJGOEZPSTdRT2Vlcmp4c2l6bnVDcGE0d3NDY2dTc213c3dLekZaM293elo2SGV4cHh2UXJEeUtXMG1paEZjdVUwRVp0VHhjOWVUdUhmSzB2N3BGRnhJcWZhNjBkMjB1bVNmdGFiZ0V2UG83UUlJUU90eFBmaDZTVkxDcGlJaV9xODlBR1E1aGNGUDZnRDVPTlhtMTY3SzlNZnhYRm8yRlcxTGU4eVJPWDh2ZmtfVW45amdjZGZjYzcta0NNTQ?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Oct 2026: \"#e4mExclusive: GST demands against Dream11, Gameskraft, Play Games 24x7 cut by ₹52,915 crore\" (Exchange4Media)."
+  },
+  {
+   "link": "#entrants",
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Fantasy sports and real-money gaming."
   }
  ],
- "facts_hash": "c7cedeb80545",
+ "facts_hash": "d73dabca79bf",
  "id": "fantasy_sports",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,25 +66,33 @@
    "facts": [
     1
    ],
-   "text": "Readership of English Wikipedia articles on fantasy sport fell by 41% in the last 12 months, performing 14 points worse than a typical product which saw a median change of -27%."
+   "text": "In the last 12 months, readership of English Wikipedia articles on fantasy sport dropped by 41%, performing 14 points worse than a typical product."
   },
   {
    "facts": [
     4
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for fantasy sports and real-money gaming in the last 12 months."
+   "text": "Companies named most often in business headlines include Dream Sports (4), DreamStreet (4), Dream Street (2), Outlook Respawn (1), Zerodha (1), and Groww (1)."
   },
   {
    "facts": [
     3
    ],
-   "text": "One research paper identifies quality and performance as the most often named drivers of buying among Indian consumers."
+   "text": "Research findings name quality and performance (2 papers) and family, friends and social influence (1 papers) as the most often cited drivers of buying."
   },
   {
    "facts": [
-    2
+    5
    ],
-   "text": "No research papers on Indian consumers of fantasy sports and real-money gaming were published since 2024."
+   "text": "New brands named in news include DreamStreet (May 2026), Dream Street (Mar 2026), and Dream Sports (Mar 2026)."
+  },
+  {
+   "facts": [
+    7,
+    8,
+    9
+   ],
+   "text": "Recent headlines cover a launch of a new AI platform by Outlook Respawn in January 2027, a brand-new version from Dream11 by year-end, and a pivot to an AI sports platform after India's real-money gaming ban."
   }
  ]
 }

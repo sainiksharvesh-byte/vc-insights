@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:52:23+00:00",
+ "at": "2026-12-24T14:09:27+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Welspun Corp (1), Nuvama (1), Roeland (1), Repo (1), JSW Dulux (1), Blue Dart (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Infra.Market (1), Welspun Corp (1), Nuvama (1), Roeland (1), Repo (1), JSW Dulux (1)."
   },
   {
    "link": "#entrants",
@@ -28,57 +28,62 @@
    "text": "Brands the news calls new in the last 12 months: JK Naturals Aura (Oct 2026), AllHome (Jun 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3d6VEZoSjhvQnpQSUpjRmdXVldtSXhJRTFfei01WklKV25ZTjhHM3poRG9LRkpCZlpuQ0VxeEoyUDZwSkhkOE55WV9BMnJ0eFRKZlNiODI4Yk1DN0FOcmx6djRkZW9mVFhUUEU3VEVwZnhVbHBWVU5qNEJ5T2pvTkVVaXVyOGwtUWtNdFRNT0xjNUczaDRGTHd6RmZhcmE2MTFnMVVOcXgtV0RSeXR6eFI0TnM3bm5mQUtSTU9MZzcwbTBPY3M0T05fSFJ0enhrS0tWX9IB2gFBVV95cUxNX1FEOFZLOXRBVzRSYnhJQ1k5TVdhaXJVTXI5OW54OHhqdzFiY3J4OFBWUjV6TTN2SUpnczV0eTdXNXk4VDRGMnMwV0JfdDZvMUlObG45Xy13X3pnaVJFNkY0NWtMTTdZYTV1Q053QVcxNDd4MVNvcHMta2wzR3JCbFNqbWhJcWJVSVJLZm5LanlnX21SWGJRaE94Q0xwaTltSVJtSjRtQUJvTzJZSmJLVmZkT3lfSDJWaHNQRUJZOUdoUGpPMW11Yy0xVFF0RnV4a2dXZHl1ejJIUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeVlrcUdsUndYSFFVS3hNQjR1SlAxZkhEeks1cGhjaWJMWUdrd3lCaXlObGxldUFiZEdlNGpPTDdEWnZEQ1NnREotREc0NE5SdklpWml5eGcxbWRteEtRR2RuN1VzQjhTZmZLaWJTaVQ5ZHJQbzdhaXUxc3RMcXlMVF9jcEw5aU04ZWQzNDFQaUhWMlB2OGhwY3JycmR6bDduSXVfMzM3VE5PV2VRelR1NHNUNEtrUlpsY3c?oc=5",
    "n": 6,
+   "text": "M&A headline, Dec 2026: \"Shalimar Paints shares rise after Infra.Market acquisition via share swap completed\" (IndiaIPO)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3d6VEZoSjhvQnpQSUpjRmdXVldtSXhJRTFfei01WklKV25ZTjhHM3poRG9LRkpCZlpuQ0VxeEoyUDZwSkhkOE55WV9BMnJ0eFRKZlNiODI4Yk1DN0FOcmx6djRkZW9mVFhUUEU3VEVwZnhVbHBWVU5qNEJ5T2pvTkVVaXVyOGwtUWtNdFRNT0xjNUczaDRGTHd6RmZhcmE2MTFnMVVOcXgtV0RSeXR6eFI0TnM3bm5mQUtSTU9MZzcwbTBPY3M0T05fSFJ0enhrS0tWX9IB2gFBVV95cUxNX1FEOFZLOXRBVzRSYnhJQ1k5TVdhaXJVTXI5OW54OHhqdzFiY3J4OFBWUjV6TTN2SUpnczV0eTdXNXk4VDRGMnMwV0JfdDZvMUlObG45Xy13X3pnaVJFNkY0NWtMTTdZYTV1Q053QVcxNDd4MVNvcHMta2wzR3JCbFNqbWhJcWJVSVJLZm5LanlnX21SWGJRaE94Q0xwaTltSVJtSjRtQUJvTzJZSmJLVmZkT3lfSDJWaHNQRUJZOUdoUGpPMW11Yy0xVFF0RnV4a2dXZHl1ejJIUQ?oc=5",
+   "n": 7,
    "text": "Funding headline, Dec 2026: \"Shalimar Paints arm bags ₹138 crore Daman Ganga barrage EPC contract\" (ET Infra)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd1IxRjY3RzVQUjNWM2hzcG9QSnBOZjVHcXRJNmIycXh0VGkzTDNkdl9YZnVXT2VPMVprcUx1Rm5LWlpZX1c0WEtYTGhtN2Zqb09EbmtQU3BheUhIZnpQODcyc1FvNmJueEZ3ODZpZVRXTG5mTGpiQVkxdWo0U0RvSU84eG10THNaZWhCZHd0T2JHVVRVOTlZajlqT2NzeWN5aTUxZGJkcGptalJ5aU16R1VGTURhUUdMVjVUaWtpNTFNQ0x1ZVhxNHJ4V3o3ZWfSAdQBQVVfeXFMTlRJS2N1ODFBbFc5bzZjQmFVbnVfaHk5X04yZlliLWczak5PNC0zNEZWMWg1NVFIRXUyVUZEN1R5RzE4Y0p4VlBJeWN3WktZRzd4MmYyRFhwQjBHSUZEdmtZWXFwQm5Zel80by1Fd05qVVR5TmlfaHVyeFhnVGhlamlJbzU0bEpKQlZPbFNHU1Fqb1hQRlNhWTdkdWg4X3NHNzNaNzJQZWVvT2RLdnVjcHhaUkVqN2drRmRLMUJfNWlXV0NnQjY5VzFJdVN1RkR3d20xRVA?oc=5",
+   "n": 8,
+   "text": "Funding headline, Nov 2026: \"Shalimar Paints raises ₹400 crore via QIP ahead of proposed merger\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYjd1OHNmYXlpbG95dTl2Qk1tTVo5R25mYjVCYmhKUDhIUFcwYTJTeHN6MUhHTTdzV3UzZkcwMmNGdnZqbHpFR0ZiS2Vkb2NMT1NobnQ5eGlCTUVyZDdPTEFwZ0dmRVJmVUFySU5oVjZyS3Bsc3ZKanlfVDdneW5leXNZSjVaeTJQaUQ2N2xtZVlJeENwVHF1REJCOWhUWGVLa2pRYU1Bb3JpLUVRMWJPeVpaUGN4TDIyOEt6bHlxazdyTGR2amstOTZvaEtFa1M10gHXAUFVX3lxTFBFSmgzemlNRFZ2eGhfX29ocFVlbW1MbEtHOVg2SEtCd1VXOGJGRnFFME5sd3RzQk1faG5XYkRmZkFJYzA2VUpRNjNBdnQ5MnZ0ZlBVR2JvaWRIa2syd3l0TGFzXzVUbEZuczVQOVBaZk4xRG5VX1lEMFhMVFViUGZVZDh3SnNNMzRDRy0yTnotblVZY2FzV2VmcDVlQzgzTTFsRndORDk2U0tTTS1fQ0RUUjlWQnVYV1N2SkYzM3ZOX2t1SHBIT1paWUV4eVFHOFVsQ0RzQVEw?oc=5",
+   "n": 9,
+   "text": "Funding headline, Nov 2026: \"Shalimar Paints raises Rs. 400 crore through QIP as it brings global investors on board\" (Indian Chemical News)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUjZ1TThZVDJjbDQwdl9HWlZ1emsza0l4SUxaSEt5aWJGUnZVRnRGM0Z6VFh3OTZkVEhUYlFYY1htbjZVV2xOSDNVSHFieHVCbTU2SXdOM0xxMFYzSzR3dG1zUDFNaVREbll6b1FoMk9WOWdHcU03dzBIVFJ0X3FYZjBSOWRrbEJzOXpDNnFVLXZGcC1qMUZ4UlNrd3FXU0t0UlRnWWwzb0VKUzREcWEwRHJoTnJ1Zmg3RWx3?oc=5",
-   "n": 7,
+   "n": 10,
    "text": "M&A headline, Nov 2026: \"Berger Paints to acquire Roeland for up to Rs 18.80 crore\" (Multibagg AI)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON05BaWlCSmtoR0tnd3ctRmtsWGQtT1NsV0E2NDEzTWJadkJuaV9lcUlmNDltb2ozZk9RTkFKcl81eHkxaEU2b0NnSWM5LU1wZTRHRDVrRUR1QWJtMDlCNl9vOHlBeUxKYXpFQjh2ODN5dEw5cmtSTTJMU2FKRUxEZEhCX0VwUlNDUS1oV2ZRY1FCYUlXTUhPVjZDV1JKUXVVTm9QQlhGM1JfMmhmM2RjWkJVMWtJd2g0LWxZTDgyblBoOW9icER2YVFuRlBEbmVUSVRsSWRldXhvWWN5SmJoai1feDVnMXV3MkZCWktySC1pNVg2b2hNTndmOVZ4djRDdXhBNksyVHFDQdIBjwJBVV95cUxNcTRieVh0YkxUdGxVdU5RSTVMRUVfUkNYdnZTeDdFTkEyLUthTXE2WjM4MDRwa2lyQmtqSEdkR2FUNEpJM2ZHdXIyN05XZEo0bVpwWVF1VUlGVnZaM2xDNDNQQ2owUmpBTTVNS0FDdG51UV90SGx2V1dTYmhkeEpwZS1aRW1GTUhXTUk0VUliSGZMYWhQRWNORHNFQUh5V2ExM0tacUV6ZUJmSDRvaG9mNW4ya3BBSjVxdW92V2dfVjRJbWZwSzRBT2JWcVREZERKZ0pwYTllbTdtOHhqTjZ4LUw4S0dzdWhETnQ0TTE0SF8xRWlRYW5CenVRdVZoTWdRalR5SXo5M0FjVVZMYUR3?oc=5",
-   "n": 8,
-   "text": "M&A headline, Oct 2026: \"Asian Paints, Kansai Nerolac, Berger Paints slump up to 27% YTD. Is it time to buy paints stocks ahead of Diwali?\" (Livemint)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmJIY1JfNWtQRmJkRmFibDBRSXk4OFlqNklhTlVsVERxSVFmTkpHbVluVllHSURDZDhERHFCWmtxbFg5a1VrQXZXZWNBeXkzNFBDTDg3RWdQOG5fSWxHRThFVkl0dUdQLW1MNHg2aUN0Z095MzlVTldlNXdRSGNEN3lTTmZlNGY1TkprQXAyTVZvNExOdjdmdmRWdXBCRkFiZGgyQnAzTVR6WUhNZDlkZWNraC05Wi1xUE0xbktQSzdtR05qT0t6X2M4X0ZreHF1UW5ZbnJ6Uk9CbUt4dGdTajczWUl2UQ?oc=5",
-   "n": 9,
-   "text": "IPO headline, Sep 2026: \"Paint solutions provider Techno Paints plans Rs 500-crore IPO, files draft papers with SEBI\" (Moneycontrol.com)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdkJKWXE5ZDZneGVzVXpTd2RNNWRIRmRBTnJlWldTejlwVU5DcDE4ZktJU2ZiZFJaTkJ0WTJPRmM4OEpFMUd4V2d1UVVMOHRIV0p6OTZHbnRqZXFVYW0tQ0RHU1RILTZSYlE5TmNXNU4xRTd2RnNTaFQtaXczRmlUQ3RkaE5XWjZvZG9BQVlQZ20zS1daSl9KMHJjRmVkcjFjZk16Z3gtbGVEcWZYQllYRGgzZE50YlVxVDRYdUlIQXJtS0JwWUJPeVp6Mmd3dVJabU1XaEF3UVB5a19taWZLSWt6R1ZoZl82YzZQd2lyV2lCZFdLczBJ?oc=5",
-   "n": 10,
-   "text": "M&A headline, Sep 2026: \"JSW Paints' Strategic Acquisition Of Akzo Nobel India: A Major Deal In The Indian Paints Sector\" (Legal 500)."
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10eGJyZU9DdnhlMTM0M3JyWnRvTG1FZ1NvbnpkTzQ1dXo0U1FSSk9QMTJIWUxZbmxrTkg1V3E4eUtEOEJVTlFDNlFfY29hYmFuNmF1NWpCbmhxVFpTZDJEemNlcUtiUnVOZm5leXdwZzM1ZGpLbldiNkY3VQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"PureSil Paints introduces mineral-based coatings at Rs 320 per litre\" (Manufacturing Today India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGFvd0NjTHRIX2oyNHNIUHFTT2haYVFieG9mSnJIaWhCMmpBYmpUcE82d0c2QzF2TzZSZzBNMHpWYUVENGljdzUwTDh3b1pyN01KeVkzMnJnNFFrc3p1cWlhbzl5NjAwTmREYTFoSkxlZk4tcG1HdlJ0X0UzNGVTYzlITzNGMHJ0REFTYlRfZVhxZXhlNjFlV3FUOERPYzlKYk11djZmS0MtdzBtS0E?oc=5",
-   "n": 11,
+   "n": 12,
    "text": "Launch headline, Dec 2026: \"Berger Paints rolls out Zero VOC formulations across premium interior range\" (Indian Television Dot Com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObmQ5YVdtbzlqbUxQdi1qZHJEdjMtYWFiblhxa3pwblBVYkkwWEl0RG9NWk9IWHUxLXNSREs5elFhTDdkN3Ftb2l6bXRCS3djVVl2bWx5LXVZblNSRlBVcE5HS1lCTUt0c3hPajl4MUFteGhzcXpsbEl4Z1FYVEI2eFItbnZOSXphaWV5c24xOGYzNmRXVWVlV2hzbmEwUTFhRE82V2ZBNnUweWpPdjdsd1N4M3NMM2h3ZTFFVWxpbDgtSU9mRGQ3XzgtMEdFeU1zSmZYdzNhOHpYY0lKeU5nZ04zZ1M5VThXMlQ2UTRxdkZFLXM4eUHSAfYBQVVfeXFMTm5kOWFXbW85am1MUHYtamRyRHYzLWFhYm5YcWt6cG5QVWJJMFhJdERvTVpPSFh1MS1zUkRLOXpRYUw3ZDdxbW9pem10Qkt3Y1VZdm1seS11WW5TUkZQVXBOR0tZQk1LdHN4T2o5eDFBbXhoc3F6bGxJeGdRWFRCNnhSLW52Tkl6YWlleXNuMThmMzZkV1VlZVdoc25hMFExYURPNldmQTZ1MHlqT3Y3bHdTeDNzTDNod2UxRVVsaWw4LUlPZkRkN184LTBHRXlNc0pmWHczYTh6WGNJSnlOZ2dOM2dTOVU4VzJUNlE0cXZGRS1zOHlB?oc=5",
-   "n": 12,
+   "n": 13,
    "text": "Launch headline, Dec 2026: \"Asian Paints Launches The Home We Make, A New Content Series Celebrating Love, New Beginnings and the Homes Built Together\" (TheWire.in)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMTVHcWpYU0hoRXBHOGM3NmtMRjJfdjczOU00QkNJdFFTM3B6UXJMdTVTNUlDUW9vaTNCM3VRRFdjRUVGUXVjeHcyMEpRTktQT1F1UHM3a2tyZGdhQ003ckxwNFBOY000LWNpUFNfaXN1aDl5NEhRNWg5YlBaZlVaUDlFT1h1cWI2bWhDWWI0R1JySEU4b0xXR21XY3B2b2lMeHRGbThlX0drU0UwNDFLNg?oc=5",
-   "n": 13,
+   "n": 14,
    "text": "Launch headline, Oct 2026: \"JK Maxx Paints Launches JK Naturals Aura to Enter India’s Sustainable Paints Market\" (MediaNews4U)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FRWdyVF9iXzFRX01PRVVhMVh5bmRkZDVqcmFMcGZVRm1vMGktVWFSa1lYZk5yZjFUQllGUWdhZHpJcERQbDNxVDBjOG5KNWJBMmZweGwteXpDaS1WS1Boa3RvWmJxZGpqN3hVYzJUc3NzVlEtTzU0?oc=5",
-   "n": 14,
+   "n": 15,
    "text": "Regulation headline, Sep 2025: \"CCI clears JSW Paints’ 75 per cent stake buy in AkzoNobel India\" (Manufacturing Today India)."
   },
   {
    "link": "#entrants",
-   "n": 15,
-   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 2 new brands named for Paints and home improvement."
+   "n": 16,
+   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 2 new brands named for Paints and home improvement."
   }
  ],
- "facts_hash": "d70a05b3dbe3",
+ "facts_hash": "2180c0fc84aa",
  "id": "paints",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -98,7 +103,7 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Welspun Corp (1), Nuvama (1), Roeland (1), Repo (1), JSW Dulux (1), and Blue Dart (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Infra.Market (1), Welspun Corp (1), Nuvama (1), Roeland (1), Repo (1), and JSW Dulux (1)."
   },
   {
    "facts": [
@@ -108,9 +113,69 @@
   },
   {
    "facts": [
+    6
+   ],
+   "text": "M&A headline, Dec 2026: \"Shalimar Paints shares rise after Infra.Market acquisition via share swap completed\" (IndiaIPO)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "Funding headline, Dec 2026: \"Shalimar Paints arm bags ₹138 crore Daman Ganga barrage EPC contract\" (ET Infra)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "Funding headline, Nov 2026: \"Shalimar Paints raises ₹400 crore via QIP ahead of proposed merger\" (Business Standard)."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "Funding headline, Nov 2026: \"Shalimar Paints raises Rs. 400 crore through QIP as it brings global investors on board\" (Indian Chemical News)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "M&A headline, Nov 2026: \"Berger Paints to acquire Roeland for up to Rs 18.80 crore\" (Multibagg AI)."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "Launch headline, Dec 2026: \"PureSil Paints introduces mineral-based coatings at Rs 320 per litre\" (Manufacturing Today India)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "Launch headline, Dec 2026: \"Berger Paints rolls out Zero VOC formulations across premium interior range\" (Indian Television Dot Com)."
+  },
+  {
+   "facts": [
+    13
+   ],
+   "text": "Launch headline, Dec 2026: \"Asian Paints Launches The Home We Make, A New Content Series Celebrating Love, New Beginnings and the Homes Built Together\" (TheWire.in)."
+  },
+  {
+   "facts": [
+    14
+   ],
+   "text": "Launch headline, Oct 2026: \"JK Maxx Paints Launches JK Naturals Aura to Enter India's Sustainable Paints Market\" (MediaNews4U)."
+  },
+  {
+   "facts": [
     15
    ],
-   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 2 new brands named for Paints and home improvement."
+   "text": "Regulation headline, Sep 2025: \"CCI clears JSW Paints' 75 per cent stake buy in AkzoNobel India\" (Manufacturing Today India)."
+  },
+  {
+   "facts": [
+    16
+   ],
+   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 2 new brands named for Paints and home improvement."
   }
  ]
 }

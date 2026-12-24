@@ -1,6 +1,6 @@
 {
- "at": "2026-12-16T17:12:19+00:00",
- "dropped": 1,
+ "at": "2026-12-24T13:52:09+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -20,40 +20,55 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Scapia (1), Stay Your Way (1), IHCL (1), buddymoon (1), ITDC (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: ITDC (2), Anthropic (1), MakeMyTrip (1), Scapia (1), Cleartrip (1), Stay Your Way (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSWZ0cml4dVJkbzZEemhqb3NFWmctd2JZcThxR3hRSHZoTGExQUZEdzlXdXdfb05wUWJJZ1BTMlRQMWc1Z1Brd21DQmFyeTJIVHg3WGRfQVpnbkIxXzRWUnl2S01WQTl3SWR4dU1JOHZkQ1dxeXE2Vm96Q04xSTV0T3FWVzJ4Q1k2QlB0Y1Fnd05RT3JFSWhUbXdYaTJvRkFEcy1nQ0hhR0Y3UldCUUwwNlpVMmF6alN3bHZNZVcyYXg2dXFheWJvTV93VFlVVjhSQ01LZUlicllRNDlKWWZ5X3ZEa1A5VUwxSHdCM0liTjZ1Nm90QkJJ0gH8AUFVX3lxTE5kNDZrUUZmRTNnei15S3Q2aVJrdU1JdXA2cHFPNE1VakVDNVljZXRUVkY1OENmZGlFbjhxejlmWUZfU05PZG9OcEktX2JQMzhFaFhIQUdqbFBQQ1k1aXB2a1RPYXY5ZWN5UkQ1bk4tRWFlNm5Uc2x0VkU1Ni1FZ0Z0UjByd2hqdkptS1lnb1NtSVpJbnNRd2tyamtQV3Utb0h5dmZFYkJ1X3pIaHdrQ2hEZ2RldnBGVmRxLXQwX1c4OU5wd2txZnBoM19VSktFMnpUQk5FQl9zd2FLaVhDbmlncUJ2UFdPZWtlMEU3c2xia1NsNnFCSEFvYVpsTA?oc=5",
+   "n": 5,
+   "text": "IPO headline, Nov 2026: \"From Airbnb’s IPO to a $1 billion stake, the rise of Krishna Rao as CFO of Anthropic\" (The Times of India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVm5WUlJCalhES0Nvb014M3ZqSU9MZEJEbVBTX2FNU2xYMnBQY2VtdE1ub1RzWnFmaXFwa0NCdnhsUjBhVlhXWHBLLU9wSlNJWUNNU2JPaFRZSGhZUGs1QzBuQUhhTUVIWFBpMUkzZkxNNi0yS2FFelFNX21oeklYd3M2Vl9pSzdXMzFreU0wWjZsdlBLekFoRE9xQ3p6NXNKanpxdXJXeFFmdHAyQmhTTkVUVzkyS01yOXNvcGxzOFJEWHNKWmZacFd1NXUtU2t20gHWAUFVX3lxTE1Qd3JBSUFaaTFiS2dVQk5iWGkzTkRvei1Pc3piQkNmUnJwbHY5ZHYwY0Fld1dLU0M5T3hFYmQtWEwxY1dRbTR2N2FEOVQ4UGF5cXY2dHBHY09ScG8xcGNnRllJWTgwNF9ZNTlnTTU5QldwbzJGb1V4OHNZRGZUZkpvYWNSYk9zaTVKOENBZURraThHbWNYOV9aMTFRTVl5aHJtNnZkMkNieU5xYWZITEhOSG1DeXRWdmxxNVJMTUZsNzlnUk9fRVJyam1iMFNwWDh0OWRJbmc?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "Funding headline, May 2026: \"Meghalaya expands tourism push with fresh homestay funding, youth support\" (India Today NE)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2FlMDloWlgtSTVUR1dObElOdlVWU01CbEItQ01nNTN2Q2NwUGo4TS1lZDEwUXo0bzhYS3ZJNXgySTRwdVZNMDNzbWRCS1NidG8yQjZNZjJyZ1RnZ3NqeFFmOFNHeE5pYUhFS1YwNTBoS1ZfTVBhN2lJYmNzaXJtTWdULWx1ZHdmdWd3aTAyUHc4UTJ4dGdGcTJZemNkWDRjUC1mX0N5RnlESXM?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"ITDC launches training programme for Maharashtra tribal homestays\" (TravelBiz Monitor)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGdqLWx5ajItOFVqQ0U1TldVSHFRRnlvMHo0cm5tQUpEQ1BvaGU2TVVreE5KTGVXaWRuY1NzMnB2NVJLbXRMV05HRFNwU1ozelc4Zzh2aUNwUXpyNG03VlZYRS0ybDBWek90TVJfUDhFXzFTLWNYYmVNcXg4M2lPWVRPTUNuZ080N3ZrSjBoMF9SYlJXXzJkTWNBa1R6QW96LVpiYjNHRzdSLXBwODczSHl5ZzVFNFp3TjRRWHI1NlhZRGRDTnpFbkVfUDdUTTVYZ1E?oc=5",
-   "n": 6,
+   "n": 8,
    "text": "Launch headline, Dec 2026: \"ASSOCHAM, in collaboration with Airbnb, launches Responsible Hosting in Residential Societies Guide\" (Passionate In Marketing)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNemlNcjkzSlltWDJVSDljQS00eG1pN3pHeTI3UHBiUjB5b2lvTlpLb0w2LXJlZUhCVVRiRnItbmM1MWhXenZMOVpyNlRFdzZ1Y3ZWU1NoWmd0NTBQaXFYMVpqRGdEbXlUWVVhWmZncDV2ZkFRZzdBcU5pdGdRUFJLeVVGd0RIXzlMUUNWYUlieXFLaV9fQThKbk9NTlBBUTl5bmRfS1VYdjF2QUFoV1dhaVNjVFlGekhNNzVmazFIdWVoSDNfM1ZWeFJrejJneGljVno0Uk1VWHhnbHZkVmlMQ3ZNeE5od9IB6wFBVV95cUxQZWdaUFZzYU1HUDVBbUxEeVVuRXUtT3dYeE9wVzRaRDZvdDlJOVVMUG0yYUFjVHVXT1ZNYzJkaVVCWmhoQkRmRXc4b2RRS2dmeHFPa25jc1dXWHFPR2N1U2JOVk9yTEswcTFhd2k3Y2N1akFvT0V5cmJmTThlWlREcElBRk1lWEE1MzI5NDBzOXUtaERtVk9nUDU2aWVnRHl5ZEEyXzVyY1pMV2R5MHJNbXVhNVpXZG5uRjlWRFFqYk9jb2VhbktwZ1MyX3N5SGNab0tZQ1Fyekx2cEw1V0hOa1B4RmtqczdVX3Bn?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Planning a holiday? MakeMyTrip rolls out deals on 33,500 hotels, homestays\" (Business Standard)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOelUtdW1IUU1rWkNkQjFZTVFCbWtUNTFQaHN1aEZsVE5XaEJXNkxER25NYnNSUWRaWVRHOXNxQldGdnI4YnBueThRcFFYNHNhcEdLLUZYM1dHanpnLXAtZWJEam1mNHVDMVI1ZmdPb1gxQURiRHhWMDE3dC0yb3I3SGlsZ1A1Wjl3QTN1X1ItY1Y1am5LakVNUjFCX2RGMGxjU0ZBcTZhdWYtNmRRWjVyMFBkaklsWS15RlQ5aXp0V0JxaVpRSV83SU1KNUgtTGJGOXQ1Z1dtOHhqOTFYRS1yM1Bzc0EzZWF5cGZMYdIB8gFBVV95cUxOMmlTTDBabjVqcVMzTFpHUi1GU3VJRUtzOGFpNUx6bHYydXZSWk1oeEo0MFE3MnBfckdjTzJ2dDI2Rk81YUlNaTBhNVhYM29qY3AxZE1uNXA5NE90SlhranEwcGJVX3NXenpodldGQkRpak5JQWI1NUFGR1I5UC10QVFjU0pucXNXWTBHakNJanhxdkdieFVXZlVSNUZpZjZVRWpwTEtreWcyRHNETXdvMlM3WnpZTDZVbUtWcl9lelpBR2t5WExnUjVRWEo1QS1OQjVmbEt6OEtsLTVhZ0hSWTJnamJRY0szZmVZclNPMXladw?oc=5",
-   "n": 7,
+   "n": 10,
    "text": "Launch headline, Nov 2026: \"Airbnb plans to launch AI travel agent in 2027, will help users plan and book entire trips\" (India Today)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc1RabUZ6aThCNFF1RE9EV2Y4UzFvdmp5b3ZxVWJ6MW9IV1J6cEE2WC1Hb1Y0VVIzTHRRV0lVZ2NiQXlMelZzLTlzZ2l5cjM5TnlHdUhnZ182SHJDdWQ3WFhCUVZhQzlEMl92ZUhJT05xS0psY0ZCQXNMbXRQem5fUDFUdS1va2cyMGRCMEQ3c1lKT3FoX192b1l2YnVHVTRzR1A2MWxWdGdZZUdORjZjLTRYQ3FiWjl0UlZSVFRQSEgxdlFDZ0w3THNvamJzRTFJ0gHWAUFVX3lxTE5BSDc0ZkEyY1phY184TmNELVZXMTdBTkY4SXFwVkFmN0VwSEdJYkprWHhxb1ZhSmtmcjhMQjRrN1VUZnpnMEFySE1NMTRkZXZhX2REM0VaeDAyXzFFdGV6ZklnaDd2a0tKYzhvbzEyeU9xaGp3bzI5MmxEN0ozOGpmazR2a2ZKYWFFdVk4MFA0aVpRTFptTWVWZ0tidk1GZ0I2b1Y0bk5RbTdteFRjNW1oa1JZOTVTV01BVVlpc2REYkVFOER5R2o4ekVTb1BDX1NLYlhKOXc?oc=5",
-   "n": 8,
-   "text": "Launch headline, Oct 2026: \"Scapia launches villas and homestays with over 2 lakh properties\" (ET TravelWorld)."
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXFyRjJUU0xhTmtpTER3c3lTMmFtMERwX2lBVmZ3Q0lfWVQzOVl4UGZydVJZRHVNMWhLSGljNWRCUmYyaHVpdTdCMFpXTndaX01jZi1sRVp6RkkySzRHbDBQN2VjcElScTZ0Umx4UVlVZkxFMWpjN2QwY1hVSUJIUzB1RzZFTENtcEdxSy1XTEpDTGRvZ01YT1FSR1hNTDNSbks3THBndmwtN0Nocy1tVGZHdV9UNkRqV2RBRmFZX2R4MFBRRklkZdIB0AFBVV95cUxQZEljTk5rNTdMTVFYYWduWWEyRlhnYlViSlFqSUJpTXpXdFNHN3lIMGtWRDdGWlY0WnZpU0tYMFZ0ZzFINzlDTzNCOTcxbmpTWVR6TlhpaGZJWDA3QWZvQjlCbi1MX2ZrOUpBTDliUXc1LU83NWM3dUtjTTFZT3JjMW1pVWVKOWdEM1Q0U2M3TlczVzQzZGhrOGlZRkg1clBmR3dyeGVvbFB3WTB2Z3RVcFRoNHo1cXBHOEJkZF9yVmtwY2s2bmw3VXJLZFlIOVB0?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"AI Helped Man Beat Airbnb In Court, But Use Of Technology Could Now Cost Him\" (NDTV)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSk1sYVZqdkRsMlBCLWttUFBOc2FNamdqU3JUa0xKZnNIVHVGbThMN1N0M0sxWnN6TjIxVGt1cmpheTgzY2RHM2JIeEJnelZqbUlGd2ZRR1RDcEZBbWYzYVRVWGR6R2pkSUNCR0hRN3cycFkzaVI3TTJxbXFXZXdVTDJDeHFDamlkamFJMWpyMGYwdWxuOUhGWHhwUDR4dkFEZ2VISXFkT0VKcmdhZW9sNlNWNWk0ODBpR0hUWjl4UjZyQW50WndaLTlNdmo4RHRKOWs3aHgwU3o0V1Jf?oc=5",
-   "n": 9,
-   "text": "Launch headline, Sep 2026: \"India launches National Digital Tourism Stack: Flights, hotels, homestays and experiences to get connected\" (Zee Business)."
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNZXpmazJ5TmJOaUZBS1lhaVlyd0djT1ZULV9jS3drU1ZFYWtEc0VyM2R6X1I2ZTRlWjQtQlFHdFc5MFBJT21fRmhiOVVPeERwbm1nUjBWdXBvaV9mRUduMkRwNEtFMFBMTjFla1c4Y0traE00Y19YQVVIY2k2QlFIZ2M5V0xXNVpWVmdXbEtGSmhXSFdEcXR6RUVkYlRzem14YjNXZDU1ZUNIQ3ZnajJsNG5LQzhVTVNJSVpvNFRHUXZOMjlic3pkR004UWVlNmVkanhTMFdJazRfZTl1UTlEbGRBX2xlMUQ2bFZyOTVpNzEzVElYVW1iRDFFSkw2Q3p2RGJDSlJMZjc4N3kzSktXOUl6cXRodFM3U1NjWXBnV1I4cXlNQXRGdGNaUHlrOFo4Snk5TmJFWDdpeWwwWGd4SHplMNIByAJBVV95cUxPNERKRDI4RGxnWnVXWnIwamdwVEc4TmdNeDNkNjNSQVQ2WktxQW8yR3ZyclpLVXlFb1F4eU5sb2NfZ3hiYWFBX3VfM29WelFJYmx5NjVXUEVGdlVRZVVaeEMwS0w5VmIzSEVHUUkwaGdBYUNZajh4YmlMd2xfWDVNYzZqc2htNkFJeTh1WThFb1g4aHBraUFUMFhXcndwTTlJQ3ZSMkxmNnhwclJvejExUUJwZURaWWVSVUhkSEFTWTRLXzFaWjBLNDBmRjNhS3BGMjlmRWI5ZWp4UW1TZWlpaFJERkNVVDJJbjFVRlViU2JqQ2lHNUlYVS11aXBSSUxYRzkySGtiQlBucmFyTzNYZEZnTC1IaWNzV1daWnp5dTBYNmRQVWFjSlEwemQ0bHpBajdxSFR3NU8xd0xRVWhqYV9vQVVzczBn?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Dec 2026: \"A man almost beat Airbnb in court after three-year fight, till he used ChatGPT the 'wrong way', now order\" (The Times of India)."
   },
   {
    "link": "#entrants",
-   "n": 10,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Homestays and short-term rentals."
+   "n": 13,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Homestays and short-term rentals."
   }
  ],
- "facts_hash": "a8298f752b6d",
+ "facts_hash": "9556642af421",
  "id": "homestays",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -67,19 +82,32 @@
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include sustainability and ethics (9 papers), social media and influencers (8 papers), price and affordability (7 papers), and family, friends and social influence (7 papers)."
+   "text": "According to research findings, the factors named most often as drivers of buying are sustainability and ethics (9 papers), social media and influencers (8 papers), price and affordability (7 papers), and family, friends and social influence (7 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Scapia (1), Stay Your Way (1), IHCL (1), buddymoon (1), and ITDC (1)."
+   "text": "In the last 12 months companies named most often in business headlines include ITDC (2), Anthropic (1), MakeMyTrip (1), Scapia (1), Cleartrip (1), and Stay Your Way (1)."
   },
   {
    "facts": [
+    5,
+    6,
+    7,
+    8,
+    9,
     10
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Homestays and short-term rentals."
+   "text": "Recent activity includes an IPO headline from Nov 2026 about Krishna Rao as CFO of Anthropic, a funding headline from May 2026 where Meghalaya expands tourism push with fresh homestay funding, and launches such as ITDC launching training programme for Maharashtra tribal homestays in Dec 2026, ASSOCHAM collaborating with Airbnb to launch Responsible Hosting in Residential Societies Guide in Dec 2026, MakeMyTrip rolling out deals on 33,500 hotels, homestays in Nov 2026, and Airbnb planning to launch AI travel agent in 2027."
+  },
+  {
+   "facts": [
+    11,
+    12,
+    13
+   ],
+   "text": "Regulation headlines from Dec 2026 note that AI helped a man beat Airbnb in court but use of technology could now cost him, and that a man almost beat Airbnb in court after three-year fight till he used ChatGPT the 'wrong way', while the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Homestays and short-term rentals."
   }
  ]
 }

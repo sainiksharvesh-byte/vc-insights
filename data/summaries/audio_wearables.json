@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T16:46:15+00:00",
+ "at": "2026-12-24T13:19:52+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,22 +10,22 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "46 research papers on Indian consumers of Audio and wearables are in the database; 20 were published since 2024."
+   "text": "50 research papers on Indian consumers of Audio and wearables are in the database; 23 were published since 2024. Research output on the topic changed +3% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (12 papers); price and affordability (6 papers); advertising and promotion (6 papers); health and safety (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (10 papers); health and safety (8 papers); price and affordability (7 papers); perceived risk, privacy and security (6 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Meta (19), Google (15), Apple (14), boAt (14), Samsung (13), CMF (13)."
+   "text": "Companies named most often in business headlines in the last 12 months: Meta (23), Sony (19), Google (17), Xbox (17), Samsung (15), Apple (14)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Dubstep (Jan 2026), Watch 3 Pro (Jan 2026), Headphone Pro (Jan 2026), CMF (Jan 2026), Lava Probuds (Dec 2025), boAt (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: Moto Watch (Jan 2026), CMF Headphone Pro (Jan 2026), Dubstep (Jan 2026), Watch 3 Pro (Jan 2026), Headphone Pro (Jan 2026), CMF (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd2FIR0o5NGFLUDZRZUV3MTNRbnh2TjZrYUM5REdRZ2NNSEN6dDVXd1BZT2JWMFpBR3NITFlxLWotREZhNUx0ZE94b1NLMmtWM0tXd0R1MTczT0pVRlhiU2s2aFNyU3phNE5NZG96QkdfbHUyUEN3ZDh0RFAxeVBRR1lR?oc=5",
@@ -38,83 +38,107 @@
    "text": "M&A headline, Nov 2026: \"Best LG Soundbars to Buy in India in 2026: Top Models Compared\" (Analytics Insight)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVNWUzdnMUlvYjktbHpaVUpnX256THNaUDRPRzBNQlB5QjhjcHA2b05RTEtNd2IxZkdXekhackM4bHBPc3haX1V2eF9Ta2ZEejlCYS1NZGoyckF4bFRWTUtuTVhUVnNqRzFWRzR0bzhDRDdyaFdKRXI1TGgxemZUQkFfZkhleXAwUVNFanYzY3lSaVNoYUlzc1pmeGRpLUJiZDFJWjJ3ck8tTWd1TUJGLUd2SXllUnVkYzVtZ3dsSElUSjY0QTZIVXJhQV9ZYTZU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMldpb19RYk5wa1oyZjdOZzlqdnNNU3VGNTBGSXU5b2NIQlJXdzhVU0FRQTE0TTRHUWd2TldIdFNUYkdMMFU3cWtMcHNQbDN2MzZWOVRBNVp5V2d0ZEZEMEhjWTFxV1J6VTRBNjRXTjNIRFk5VDFPNnNiMUs3VkM0dDBTTFB4N2g5Rm1LSlB0MTdyN0x0SDJuOEJSS3d2aFduU09BRzR2b3pKUGIyNHdHV3k2LS1XM2Z1T012ajlkbVBjbHhQZy00M2FkQWRMY0pFNFBLN1BsVdIB3AFBVV95cUxOX3p6Skk0ZjQwR0Y1eEJJbWtkUFdhMVJiWE5xTHJTamlvYmhsdGl4bmNUanVmbzFjdkhKaTdLaTBOS19pQWZMcEdDeHczaTFQdUJFSkZVSW5mckhDN2JhUUhjb180VWlDelVlVEoxVGtwcXVPb3JVTmNheWRRMEhqZEw4eTVoazA0bGlvVlZyajhtdlFrOXBQeHgtNmk0b0s5aTlqLUU3NWlwdE9hcTJqOVFIUEN6Z2VEU21kd2daVF9ZU1l4NW5vTVpNX1FnYmROb2lMcklRbjBTV3Fv?oc=5",
    "n": 8,
+   "text": "M&A headline, Nov 2026: \"Give youth a real stake in governance: Speakers at Bharat Summit\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVNWUzdnMUlvYjktbHpaVUpnX256THNaUDRPRzBNQlB5QjhjcHA2b05RTEtNd2IxZkdXekhackM4bHBPc3haX1V2eF9Ta2ZEejlCYS1NZGoyckF4bFRWTUtuTVhUVnNqRzFWRzR0bzhDRDdyaFdKRXI1TGgxemZUQkFfZkhleXAwUVNFanYzY3lSaVNoYUlzc1pmeGRpLUJiZDFJWjJ3ck8tTWd1TUJGLUd2SXllUnVkYzVtZ3dsSElUSjY0QTZIVXJhQV9ZYTZU?oc=5",
+   "n": 9,
    "text": "M&A headline, Nov 2026: \"Quest Global strengthens wearables engineering and testing capabilities with acquisition of Tests Assured\" (varindia)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSDVmV1R0c2dlZlFYT0VESTZWTWNNdlR1aVBvblBkdWZuNmhkMzZyVzkybGlZQ1RRNTdUbno2REZ6enU3Y2hsR05jb1A5UEVfOFlvU3Nyak1QNjhEdXNGd1dld1hEQV9PYVRXVHlCSnJscmdZbVpWNFJLWkdIM18tS1JodVFUMnhFc0ttNUJ3aFR3cUZuSmFRRlRzNlDSAaoBQVVfeXFMTTAwRG54cG9aeTcxYmJ0Y21wTTlnOWU1aHcycVhWdHRPV1NQX3o4ek52N3R0T2Z0N01nSmRhTW1XVzB4Ukl0X3RhWjlFUnRPU0lESU5rblNuNnNHOGVtcHpwdXVJcUJTNWNNRDhKV0ZtYUhpVllZLU1UU3NZemQ4X0NOMThSZ2VINVI3RWR1V0FHWmlWd1ItSVMtWXBPLWI4QVJjX2ttS2JHZ2c?oc=5",
-   "n": 9,
-   "text": "M&A headline, Nov 2026: \"Best Dolby Atmos Soundbars to Buy in India\" (Analytics Insight)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3pWSkdFWklXU1o3cTc1NGJzRU5YSlBjQkYzNXp6R21kaUxKV1FaQXBPRU1hLXlmVWw2RWdWUWpYbWtmWTVLVXZyVFliZlEtNlpKY3B0ZFgtWlpRRXFxTVhfaXlXeTRXcHgzUWpBNU1KM1NSV2JORUhOMjhXS0hNM2V3ZExqcUlvSUJJeVlRNA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS3pTOUkyTVptMTZoNURyYzBZdkY5RS1GTmVBc25uQXRCRU92ZHU2M3NzUHYyY08xYWdSWV9MSHhTREFrcC1oUE9PQ3Q3U0dtSFF2M0hqR3hwZnhmOFJzZEZTa2VXZFo2QXByblFGUEVQNmZFUnE2UEpyaWJWYmFMTGRYZlhZa2xQaWxRdG1fdUhZQkd2UHZMdFYxbkRMdE9TNDg3OGJFcGE3UHpXYzVTd2FPZFF0U0lSMGRVdURPS1FzMndQUG1OS0NETkd4NFR0VzZyYURxLUJHQdIB3wFBVV95cUxPWXNLOGJTRDUtNG9kSDlYd0ZBZ0dEMEU1bDNDSDNpSUgxRnVoZzdkSUEzUG5WZC1pckNsXzFoMjJ2OTlGM1NSTkRYMVlTRi1SZWRudV9YV2Y5VHNOTURselZfZmxGeUhxaWFlbHZUMm9EOTNBaUd5Z3NlVzFlSUROd3h5WEYyRFdhN0xJRnZnRzRfWVZLTjNwY2hCSEZ3a2JQUEVFOFo3N2xqdUhDT0FHa1hieEQ3THhyU1NCZDBadkxWbHhtV1pKZy0tdVV5OEFRZkZDbFQwZ2JvNG5mUHp3?oc=5",
    "n": 10,
-   "text": "IPO headline, Sep 2026: \"Smart ring maker Oura files for US IPO\" (FashionNetwork India)."
+   "text": "M&A headline, Nov 2026: \"Quest Global acquires US-based Tests Assured to boost wearables expertise\" (Business Standard)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc3hDZ251bUhHTTRhMEEtcEdaRmRRaWhENW9RSWFBQm54dC13UFpDSW1BWGpiNTRYLS13UVBaSjU3bklWaF9JaGg3WU1uVElYckhzckdZMG1CdGxxVngxMGZMLTZGMWNyMW5jMjhFM3kwUTl5MnA5UTVPWEVBN0JjNXFqaEU2ZG85ZFpaempFa2hDOUh6TTJHQ0Y4bjQ2Z1E5ejVzV05laVBWQk4zeVZ5MnhoLUhQZ1lxaUVOcHFYMC0tb1hpeHRqSdIBzgFBVV95cUxNNnJzSFZibmJheUQ4MzlDazF2dTJGVVdwcnFKRjVmR25oNzJSNmRYSXJ0QWVJa3p2MTdjU29xQy1fLWF4MFRIdFdZVGh1R0ZYdlpxcnhZTkJkNnhwUVVZR1kwV2FNR0ZzbDhrRmcxaElNa2ZUZXIyR0RhWU5FWUw0VmhrdnJvaVdZS29KQlYyeEtXcEZsMV9aYVRkOUk2cUNYY2NWMGZQUGIzcFZRemVnUkxiTTFDVXkxZDEwN0l6a3hVMllrMUxiTzk0SG1Tdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHJXZ3FMVGc5UzMtZGk5QnU1Y2psSjZPQy1kNTdzSWROeDlPLVlfVUpldm1FaWNXWTVMM2FiaXM0ejNpNlFuTk95d3J4anZaTUNpTGRDbDI0UnBKeThRUkRNVzVtbThQMUxmamdHeHc2UnYyZllwSGlYS2M4VnpST2txdUQ4RXZqRktkWXRXaHhsc3R3MTg1UEJ30gGfAUFVX3lxTE92ei1SN011SkhYVzhzV2JTck51b09hcm5YUGNrR1RyS29qdkwxMzBhUEVSV1NubG90TUVzVkE0SXBtQW5kY3RBc3dWUnF6UWlmbnhQZm5CbmRnQVRnRHU0Nm51ODRIcDRjME5lZDVpelN3S09rdmk2Tmtjc2NBVWlLSklMOGdXZWNQZXh0bUVEbEkwTy1oUGpaVkJIQ0swUQ?oc=5",
    "n": 11,
-   "text": "Launch headline, Dec 2026: \"Xiaomi launches Smart Speaker 2 Pro to take on Apple HomeView and Amazon Echo Time\" (India Today)."
+   "text": "Launch headline, Dec 2026: \"Sony Teases New TWS Earbuds for India, Launch Set for January 7\" (Gadgets 360)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZmJSa3Z4enZVU2s1bHV1aHdrV1dTbUNfRHFGQWN3Z1ZLbjVsRDdNeEQwTzB2RzhFS2tnX2kzTngyNFgyd01BS2VlRGhTY0dMWEE5RXk1TjRoQXZIS2dRZXZFb1JYYkhPemR1X2RNT2pxZVE1eFFMNlUwLWFjQnZzSW00SlBmNGdPelNha2ZmWnVUNmZHSUJmTnhncUlsU2tsbXozTy1fTUxKSng5bHJTcFFVc09ybFdjaUVfbEFkcGZvOS1Fa0huNFFLdHRBS2pZM2JHQmhDbXNHQ3lPNUU4SFBZNk9uaGVnNHRZWm50T1AyS0N3UWfSAfsBQVVfeXFMT253LUpzZkdlX2FzVnRMTS1fRWo3ZmVPX3VUb0tybWY3YnpfQUNINXBZcW8zWmJzbHF2VlBPbVotVm5mQkFjN2FZS0RqMGp0OHZaX2Y0UVVjaHRaTWJKQ2V3V1hmMld6UkxTQXYzLVd4aEVSTzdZbU1EMFQyZ2JUTElkdHBkOFk0RElQQTZ0aUxxcFJ1WDBaYmREU3lEZXF2T1RzTThWNlVxY3NkbmVRUzNLNnFSMWVjeG9rRFNUeG9INVBIOFFaY3NOVXZiNm1JQzF4alFDNjU5eGpXMjBGaTlWeTVSQ2duRDVVV0Mybjc1VlNoMllSRDJGaTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWkYtaVFOS2VuUG42bTF3WlFxNExvOU5PZDYzVi01SXRrZklCNVRBRUlsTUxTd20wQ19NbXZvUWx2ZTNvYWRyWmNkWlpGM3dEM3AzYkRwM1IyUTlvbUVhckNkWUpDMTBVMHRmZDk3bkVQa0p3TGQxVjdXc1NvbDRrNndNMmNEMV8tMUJfaU1xSFRrUmRPallHeU9ha3daaVdWUlhpTGh2MkUyUFA5MVN4a1hjUlVIWFJGZ21Ec3NGVFZBNFA4ekZrZ2xxc05iSzN3a1VNWkdRaXZWNUJDOHF2bEFodXpEYjBqWjBZc1Nn0gHzAUFVX3lxTE1BZGxiSkE3MTVzV3I5TV9taXJLTHhHVjNRMmVkcTNNNVc4S2ZTXzNLT3dBaldhTENVTlNrVlpORUFwd3NibFpWQkNOdWdpSkVRbUc2eHRUTWhiSFMzMHBnRGZIODJOVzFsWDg1YWx4VDdPRzY0ZWxfQ0FhbmNiWW5DNlptUEdnUWhCeTFldUZneFJLb3NVeFBEN2p4SmFyNW8yRFdYTWpjamZVdldaNFFSTHN2WTVHR002YWxnQS00WHJwZV8wbWx4dkZRZnlUZ2RkQzZ6cnl2RzY2R1haQlFwZmkyVzAxMVBWUXQ2SHRMZjlVOA?oc=5",
    "n": 12,
-   "text": "Launch headline, Dec 2026: \"Apple indefinitely delays launch of some AI-powered smartwatch features: Report\" (electronics.economictimes.indiatimes.com)."
+   "text": "Launch headline, Dec 2026: \"Sony launching AirPods-style earbuds on January 7, says they are made exclusively for India\" (India Today)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQXRiNmNfYkJUa0Y5d0c3VHg0VGFHM0NLTVhMZ2NFcWlnLThXdXh3eG4yajdVWlNWSHhtVVpwN3ZKbUxjNExsNTRtZG05U1l1WnY5TjZLRmY2SjcydEVBSG5vazVXTGJmVF9fTjNNX0JITlM0V21XMk9UWmpONnJTVGJQQ1B0Ul9teG9aUmN6cUV6eUlfZlR2eUZPalAzemJJNHY5QkYwRlVnTGdsbi1BUkxQcW40Z2xGYUZmTDFrWjQ4QTV1dkY1XzZ4QmlVM2QxNGtRcS1sQnVpMjVxamFZSkNwZm1idWhCcWdKZ212XzVFaG1X0gH6AUFVX3lxTFBkcUlyMkI2azgyRG5FeFFnTVdNTUUyTWZ6UWRhWG12RndzOExrakZiMWhXS3RBZzh6a3ZaTHl3djZJMDhLRnF4cVZ5eGRsSUYwa0p6cEd5UloyaDV6NTNnWHFwalR3a3FIVVdMYVh6UGl0eVp4RmhYb2I0Q2lUQnlOUF9rWU5TMzdFV2dtOGZHN0xDdDV3eXUyV2wwV1NDbnhiS0d2V28yNDRLUWMwZXNnVXJCajhaSktxNHVBLVlHNFJycGhLa01LcjAtYmtPdHB1Y0lwOXByNTdUYkhFNk4tZ1pKd1JwOVhYNWhjUXM2ZWdBWXFpaGZaclE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNnJ6bUV0ZWkzSFZCVENOcXNfeGtZUE9QNTNMb2JxTVhFMW1aU1BlM0dlY0FYd2lwRURVWjBBb1FYc2RtOWEtWXpHXzRtcEpsUVVxNG1RY1hIOUtIdV9Say1mT042RDkzTzQ4aEtoRENyb2dIcTRuTmJQRWhVNjlnOTVWc014TEViQThxTWtzLVREdG1iT1dKSWNPcUhVSkZnUkVydFU4S2R0UGNqeWp0dFZXbHpFWENoNGtZVGhLYmdod0QzX1p1T3FBbU81a3k3eWQxNWkteW00ZjctaVI5MQ?oc=5",
    "n": 13,
-   "text": "Launch headline, Dec 2026: \"Apple to launch its first smart glasses next year, possibly alongside 20-year anniversary iPhone\" (India Today)."
+   "text": "Launch headline, Dec 2026: \"FUTURIX Launches PODS 262 Wireless Earbuds at ₹399, Offering 30 Hours of Playtime and Deep Bass Audio\" (Passionate In Marketing)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbTdhM1lOdlRfU2dCR2htTVdNS0h4ZURpOHJzU1B5OGljaHlVQWRFcEdnUzNSQVQwRmFqTHRFRExqa3VOOFJjRXhVSEMwRFNWbjNTdnk3Ym10VzRIT240YlJNZUtlNU9Da3Nad2M1TTY2MlAtSzJNdVkybWZHYlVPWkxONTQyRmhOX0ZVakVCZkRjcGZwbHBMcGtFaXkzaXFudTRJLWJQSEYtR2RPOGM3OUdrUno5ZGY1NzBqajR1TzZpTllQaEpVdTlnNlM2SVYyVlp4TENwQ3FreUUyZ3huMFdVV1REdThndkU4SlpQMEduUm1hZkpCQ2JB0gH_AUFVX3lxTE9KdkRQRWxELVlxZDlyZExhc2xEbHRfNTJtRUY0TnVlXzBYSFlIamV6Q0RRdUd2RHN6bnNET0F5ZnJyWlYzVGtLRFhjVGxYZXQybUlNanFGcjNUbnVfQmpOU3RfN3pDQy1XTW5ucFpjX3VVdTRrcktYU0xldGxqWTN6eklxTUs2cU5EbFVMejhTSDBlVzc5X3QxeWY5LUhQbndEazlhVnIzejMyZU9HeDh6ZkRERFJtbEFoRUpVdmdlNmkwNmlXU19QQzl5Z3l3dFU4TFJHRDJXVUZKa1FrU0tqbTdaa1BWWEFRSS1FNFpucFV6RDRqVDNkZHJ5LVNXbw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEdQc0JiWUVCNlo2alpJNlAwV2xOYXNScHctb19QeWhicWZKUm5JWXNVV3QyWDFHSEZ6M1NuNEU3aFBBNXdGTWx5a2ctU29yU2JGYzJHV0x6ZEJ0RlU0bkdpVl9wMVVTVDdNRGtNWVFlZkxWc0JieDZxbnVad1BWYXNpUDhzeUk?oc=5",
    "n": 14,
-   "text": "Launch headline, Dec 2026: \"Sonos launches Beam Ultra audio system and Ace Ultra headphone; price starts at Rs 44,999\" (The Times of India)."
+   "text": "Launch headline, Dec 2026: \"Portronics Twins Sleep A1 earbuds and Portronics Doze Smart Eye Relaxer launched in India\" (MobiGyaan)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUHlBQ3hGRC1yYkZMRmh3bzdmbTM2c2FIQ1JoY2ZzRUtDZ1FCVEY2aFBBVlZIRzYtaUVfU3lUT0pMTDZCVUZzbzJPZnV3bEtlRFBtQ29WdGZfN2hIYmhocm9tT1JtdmhYQmU1TDRpMjlvMWJsdU55YzM1ekZ5ZE9MZ2c1V3c4NlNVcjR6akFtRDdSeElIMFRXbVpHVnpYdzE1T3Y4TkR0a1A5VHV3d0ppbjRQa1lPRVlmeDk3MXZ1M0VLNFVaYjRua1FtT1hUaFJTSmNYVnNuNE7SAdgBQVVfeXFMUFB5QUN4RkQtcmJGTEZod283Zm0zNnNhSENSaGNmc0VLQ2dRQlRGNmhQQVZWSEc2LWlFX1N5VE9KTEw2QlVGc28yT2Z1d2xLZURQbUNvVnRmXzdoSGJoaHJvbU9SbXZoWEJlNUw0aTI5bzFibHVOeWMzNXpGeWRPTGdnNVd3ODZTVXI0empBbUQ3UnhJSDBUV21aR1Z6WHcxNU92OE5EdGtQOVR1d3dKaW40UGtZT0VZZng5NzF2dTNFSzRVWmI0bmtRbU9YVGhSU0pjWFZzbjRO?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Italy regulator probes Google and Microsoft over AI and Xbox gaming\" (The Economic Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQMTFkQllLdDNTcGdONTNXZkVoNC13WFJFXzRvQXdRMUthWDk5bVFRU1NNMlIxa3NpM1ZkVnd0N19wNzZPOV9uV0N3RGdrcVIxNXNmMklNeEdDY3lGc3lIUDY2YTJreVF6c0lldkJDbzRJUjNTdVNaMUhGNnhDUHhrY0VCM21hZUVOMTFYa19VX3o1RXM1dE91dl9iZzBnckxEbWlmdGZsaURUVnpyU3h6SzdUbjlLZ21xQmhUT0tTRE1KRlUxV25hR1M4ZjVuR0N1d3cwVjJ1REk5Sm9HZDZLelg1RmI0NmpVMTVKMUYtMThTWUpMTUZtVFJWdFJtVkR1cTBIOWkxc3U5UWtEQk1ZSzBFWGp4RXMybnJfVkltWFZBU2F5UVFWbk1R0gGvAkFVX3lxTE05VTcyVHZQS0JIUE9UWldPeXdNWDdJTV9UdUxIcFhCLTV5Vy1YYi1zR1hpVVp4MmdoR3NPS2hvQzlLWGJNb1VTM0JFbDFMRGw1WThOUXlpQTVLckkwSHZGOVhNbTZOWTc5QTQ5WjNfSG1iamxNSVB4RFJlY0lldDdKRU8xbzJNV3YtOEZWMWJuX3R4U3hyUFVvbXlhaGdxMTYwc3hDS184NkFDUUpDNjREYUdWUVRzOXBfaVNKalg1clgxbmN6anc3RVk4NEpyUU92V0xFWXcwQ2g1cTlCODM1dmFHSi02R2Z6ZFVPQ3g0Qi1wek8yenFEd29GWlB2bzB2YUdsTUxZZUJtVFhDak9NUEc4Nkl1dkVuT1hVNTRvY3hMbHJvTjlDVW9hVEhjUQ?oc=5",
-   "n": 15,
-   "text": "Regulation headline, Nov 2026: \"Meta's Ray-Ban smart glasses may be banned in the Netherlands; lawyer tells court: Each invasion of priva\" (The Times of India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBObE9HVXdqWTJiUTZjeWtvMENRazU4ZGwtXzczejh0R2dHbE8tWWZ4SkxlSlRibDBURlFQS0tPNG5TaFdzcWthNHc1MzNrVnFPMzk0UnZTUEVnOF9VVG5lUC1NNy04Y0htdXQ2Y25SS3I4N0FYcWZRZnBFZU9PVEk?oc=5",
    "n": 16,
-   "text": "Regulation headline, Oct 2026: \"Meta AI Glasses Now on Sale in Malaysia: Which Ray-Ban or Oakley Model Should You Buy?\" (TechRepublic)."
+   "text": "Regulation headline, Nov 2026: \"Meta's Ray-Ban smart glasses may be banned in the Netherlands; lawyer tells court: Each invasion of priva\" (The Times of India)."
   },
   {
    "link": "#entrants",
    "n": 17,
-   "text": "In the last 12 months the database holds 19 funding, M&A or IPO headlines and 127 new brands named for Audio and wearables."
+   "text": "In the last 12 months the database holds 22 funding, M&A or IPO headlines and 137 new brands named for Audio and wearables."
   }
  ],
- "facts_hash": "8fc2fdd3a456",
+ "facts_hash": "3b80ef59de58",
  "id": "audio_wearables",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4
+    1,
+    2
    ],
-   "text": "In the last 12 months, Meta (19), Google (15), Apple (14), boAt (14), Samsung (13), and CMF (13) are the companies named most often in business headlines."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "New brands include Dubstep (Jan 2026), Watch 3 Pro (Jan 2026), Headphone Pro (Jan 2026), CMF (Jan 2026), Lava Probuds (Dec 2025), and boAt (Dec 2025)."
+   "text": "Research output on Indian consumers of Audio and wearables changed +3% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Headphones' was 113,842 in the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name quality and performance (12 papers) as the most often cited driver of buying, followed by price and affordability (6 papers)."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (10 papers), health and safety (8 papers), price and affordability (7 papers), and perceived risk, privacy and security (6 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Meta (23), Sony (19), Google (17), Xbox (17), Samsung (15), and Apple (14)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands called out in news include Moto Watch (Jan 2026), CMF Headphone Pro (Jan 2026), Dubstep (Jan 2026), Watch 3 Pro (Jan 2026), Headphone Pro (Jan 2026), and CMF (Jan 2026)."
+  },
+  {
+   "facts": [
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "text": "Recent headlines mention Ixana raising $19M as Wi-R Chips Enter Mass Production for AI Wearables, Quest Global acquiring US-based Tests Assured to boost wearables expertise, and Sony teasing new TWS Earbuds for India with a launch set for January 7."
+  },
+  {
+   "facts": [
+    13,
+    14
+   ],
+   "text": "Other launches include FUTURIX PODS 262 Wireless Earbuds at ₹399 and Portronics Twins Sleep A1 earbuds and Portronics Doze Smart Eye Relaxer."
   },
   {
    "facts": [
     17
    ],
-   "text": "The database holds 19 funding, M&A or IPO headlines and 127 new brands named for Audio and wearables in the last 12 months."
+   "text": "The database holds 22 funding, M&A or IPO headlines and 137 new brands named for Audio and wearables in the last 12 months."
   }
  ]
 }

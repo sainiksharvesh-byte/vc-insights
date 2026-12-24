@@ -1,111 +1,126 @@
 {
- "at": "2026-12-05T04:42:07+00:00",
+ "at": "2026-12-24T13:54:24+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "43 research papers on Indian consumers of Insurance are in the database; 14 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Insurance': 182,020 in the last 12 months, -48% vs the 12 months before; the median product changed -27%, so Insurance did 21 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "765 research papers on Indian consumers of Insurance are in the database; 312 were published since 2024. Research output on the topic changed +95% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (12 papers); quality and performance (9 papers); income, age and demographics (8 papers); brand image, trust and loyalty (7 papers)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTUp4VTZZS3Jud1E2RnA3OGZtbmdHNzFBTWx0TzJUdGFTRDZKWThkd2x4OV82SnFMWF92bjkxVVRENV8yQkpycnNfZDhxdHJBS25vU1BOLW4zY3hYUXFCZGI5OWlsdENLUWxoaF9kbEJqU09NOWxFR2lPN0JsSEVXZjBBb09LUlljUXZfbnVVb3NicWU0VnhwNC14Y0xDcWRwYXdPLU5tRmNndXBkcjlFcFBPdTBiZXFJQk9NSW5BWjNUMFZuVGtOZ1dnbW1hdlc4cGt3eExXQ285c21reDMyVnkwNUdDak5DaDdoLUNzSDU?oc=5",
    "n": 3,
-   "text": "IPO headline, Sep 2026: \"NSE IPO impact: New India Assurance, General Insurance, IFCI, other NSE shareholder stocks surge up to 9%\" (Upstox)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (142 papers); income, age and demographics (134 papers); health and safety (130 papers); perceived risk, privacy and security (99 papers)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0pvZ2Zhcm4tNGhoLTY3ZVR1VVRaUzNnODJBM01MVUotRFdKOTJoc2Z1OER2WUFfU1RJLURXWnVYWlJIV2xsZzh0dU9zdVFfakZ4QmV1UGUtRTJ4bDU1b2NIZEhTbGd5WXlaVnpQYWhTN1lSWGN3TkpvdHFES2VGRC1SbGNUaXhaYXVuSHBtSi1MTGZWUFlv?oc=5",
+   "link": "#players",
    "n": 4,
-   "text": "M&A headline, May 2026: \"Prudential secures controlling stake in Bharti Life Insurance with India expansion deal (PRU)\" (Yahoo Finance UK)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6ZFZDUHlyUUV1czZ6ZkVxRU5kMVlHY2ZnMTNaUlRxOXBwQ0k2bEdGVXZ6QWdXV09VN0hYaVZlMC1sOUcxbk5Tdm1FNU9Od3JLVGdqeUJNTQ?oc=5",
-   "n": 5,
-   "text": "M&A headline, May 2026: \"Liberty Mutual increases stake in Liberty General Insurance to 74% in India\" (Asia Insurance Post)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODRvd1NrWDJqUkUyUG9kUWFBTHBUZkhRTmw3SGZCemZYQldkdThEdVM5Q0NLWkwwSHhFTmVxX2xUUHBOeVp5bWw3d3Z1TXYtbWk2UlNCVFZxNmxxM2hvNWpkZGZybEhGZU1PdEZ1Zl9NODV2aU1OX2xoSUZsYVpxOXh3X1A1V0ZwbXBBS1JKQmNYNEEzeXJvSTQyY0xEVVc3ZUlsRHM2YVRfMHFU?oc=5",
-   "n": 6,
-   "text": "M&A headline, May 2026: \"Prudential plans to acquire 75% stake in Bharti Life Insurance\" (Reuters)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVl9kRUZRYVFfUm9xb0Q5OWNZVS1BYkhyTlhxcHRXVnE1RGpkN0RSRWFuOHF0LWJtYmRpRUk3MFpTOVhBT1BNb2ZPSkhkLURja2EzcU96dTQwVUJGWXdBYkZIS255WFA2X3Z4U0w1SzA0ZWdrMHZTVFBqUTVteGlPWDdlZmMtVzhzaUhiTlVkYXYyLWtkOE43aGk0WHFUakp1MFNwaG5hTjdDUlBrOXI0M0lzOWk0dTBvaEJJMG5UQm9ER0xzdVU4dmNB0gHPAUFVX3lxTE83TVpHemRIa2c1S09CckFLNExhQkg5NHdocGVDUmhISU9ZRHZYOVZycTNMMUpsQmlJajN5OEg5eUtpaThVT0hWMkNRS0h2RWExMWxJOG9jWkgwakJEZnNXa21LZEY0RzZfQXRLZ2VoOWFPZkZteTl3bWNzOVctQVh1d2dDeXNBUlRJQVlUNk1LOFBFUTVFUXNyZi1LQW5ha0pjTE5WQ0dHeVNabGhxSlk3cTg0dW5QdzNlcnlaQjBYNDFyUC1aTFN0bkJvOWU1RQ?oc=5",
-   "n": 7,
-   "text": "M&A headline, Apr 2026: \"HSBC plans to increase stake in Canara-HSBC Life Insurance, eyes India growth\" (Telegraph India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmR6WVJuS01zd09tUHA0ejFHUlNGT0tQZ1VBNlR2LVNCYlI5MnRKX2hTdTFKaUxIWHM0YUh4STBhUmpYcWctaFpGTkU2bHBHVU9seG9yT245ZTFOWTJYVUo5UWRQeGRoNzRySEZzR0lHMXdFalJQUWtoVHdNRkFocDFxNGEwZGROdW1oTVFCZklkTWNwZzZNS1FDd2d6aHpXZjNXSjhqNzd6NkpxNngtUXZsX0RVNks3NU5NY1FWWVl0ekRZWDdNaXN2dHVLLU93d2VWczdYZWc?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"Prince William Launches Accident Insurance for 10,000 Temporary Wildlife Rangers in India\" (Nature World News)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWUlRa0JrdG1YeHhPaFRHc3UzUHlHbkpULVExMUFQdkxBSWgxR0ZwUWszUjdDQzBRMDRQR3NhUC1Vb3cyS1hHcEJJUm5GblZnbXRkMTk5Yzh3eTQyeUppa0pkUG40Vm1hOEpTcXVWQndTODI5UW9BaG5sSHluWUN4dzYtQy1uREVENV95QjRFQV85Sm8xUmhSeVp0d0JqblJfZFdlTkdNS2RwWk1VcXBBdWlTenRldGhjWFNMTURxckwtd0YzbmFJ0gHMAUFVX3lxTFAxQlFkTHlCbEE5NUxQZVdnU2lFOFN2dGl5bmF6VlRpeGpCTFhwN3R6RHd3M3psbWtNbnNpT3RzX1FwMTV5OG8xTHctRHU0STV2dVRLV0ozdTdwOUstME9NeUs3a3VfNmtEQm9Lc2w5d2dXem81clcwbkNrVWM3bU1JVl9kUlc5UG5NYkh0NF9acmxzWmxPa1dFeXhzdWtoVl9malNUSmF4R2ZpTlQ1SjVvTFRQZGFla3NWRk1NcGtma2tGNldJeU9QWlEwZQ?oc=5",
-   "n": 9,
-   "text": "Launch headline, Nov 2026: \"Time Travel comes to health insurance: Star Health launches Young Star NEO for young India\" (TheWire.in)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa3FJUkctZ3JnTmFuMVBtRXg2bTQtQTR5S1VhTU93ME5FNEJUaGFhZU00eDdOWUFLb2VLaERKR0JZdHc4SUFlSHdQVVNwM3dNWXQ5MWQwY1lodnJOaF91OXNpREpBdTBwZE5ZX1NVMDJHV1p0UlNUcHBMQUFIdXFxX3dhNkF1aTdKY1lNSUhwRzBtNm1SeE1qYVE0QThyWENsQ3VxVkNkanZwUGhWU2xMZjdmbnZ3SkNBNU5KZQ?oc=5",
-   "n": 10,
-   "text": "Launch headline, Oct 2026: \"ICICI Life Insurance and Ogilvy India launch new brand platform ‘Har Kal Aasaan’\" (Campaign Brief Asia)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaldVRVFJLUxtY2lRRVFOY3lqWXlnMHVrZGdWQzBBbnd2bDFfeDVKcXdxSjh4cjI0SUpkYlZURFhROVoxRGdQemFDWTdSTExZOFEyV2pRN2NDSExxODI0NkJpTDZ4aks5cVJMSGVKWjV2TmM0eS1vdTBwWUN6bW5aeUpacDlLbTdnX1ZqcW5STXFzZnZMSmNQekl2YVFkMUdVZ29MWklORG5LYlRpeWdaRG4xcy1FUEduUTJmQ2ZaUUx4aXgySXU3d19JclFKX1BRNkViWkdEdjRXYklOSjY5RllWckF6WWJPNEN1R3hB0gHzAUFVX3lxTE5JemJhYjFOY0lQSnBJVEpqcG00OEU1S3BGQjZVMERuSjFGREd0N1JKeHJkTDd5WUVwY0NveXpqN25jTGJnTVNQWEVCMVFPZnA4dGc3cEJObHk1QkU1R1A0SVRIdnlpcFROWmNTQ3FZejEyU2FJMU41dlpNVW53YVlQODY4Yk5NcERzYkRLTndkT2R4aEdHWkhraWJMWlhCU3NiTmJoNDNWd1RKc0R1bnJvRVZTSlZnWGVhTDY3WjlIREpJUGo1TjBuLVpjenc1TUdoNHU1dzVZb2VMRm5oV0k2MTg2TXBMME1BLUlvRUNsaElHQQ?oc=5",
-   "n": 11,
-   "text": "Regulation headline, Oct 2026: \"IRDAI commission proposal puts India’s insurance distribution model under pressure\" (ET Entrepreneur)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdHpsLVdXbWttV3dobEk0b09YNUp4azBfZWpmbERXcjMxamFzWlJDd1lNOUoxeU1kNjFUQmZLYkgzSVk1UzlHMG45VmpBU1ozWXJLT0U1LXZJZFhKaFRjb19Ua0tBckozVWhUaWZzWFRyLVp0YVUxU0p0VWNOVmNXZXZBM3pNU2NwS2JpR2xtS1o2WThEM041ZURfZFVJWGhZRktsZXB0S21HcGFqNW9fYjlWdlZCbjZnLWtnbldlX3BnaG10bFFvcU8zWVpLSFY0d2N2Mm5SbWhoUdIB3wFBVV95cUxQanBqT05rWk1XaTNCRmtvQnFxdE9UdDVSYS15Q2M3Sm9jenhSdkZQY0VJSFpfQXFXRmNiWXhRdE50WVJIOHhMUmZZUjJYTWhIbEZKbzhiMjNVMmFqbzduV3czbV9SX1NHcWZ3TVVPSW52UU03VEVzSU5IZC1pWWRwSGVFZWg0eWEyczVIdUtrd3hFS3dveVlRNzBhRWMwX0k5V1J4TXp3amtpX3YtVHJ1Zlo5OFExbDlWVTAzRTVVRERFZF9nTG5uRExSUmlDdVE5eElIdHdaUUIwT3RBMWpr?oc=5",
-   "n": 12,
-   "text": "Regulation headline, Sep 2026: \"Irdai's insurance reforms: What may change for industry, insurers, buyers\" (Business Standard)."
+   "text": "Companies named most often in business headlines in the last 12 months: Policybazaar (14), ICICI Lombard (8), LIC (7), Prudential (6), Bima Sugam (5), Allianz (5)."
   },
   {
    "link": "#entrants",
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: InsuranceDekho (Feb 2026), NRInsure (Feb 2026), Turtlemint (Jan 2026), Tata AIA AURA (Jan 2026), Fetal Flourish (Jan 2026), Paripoorna Mediclaim Ayush Bima (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUhYRUZkT0pBQWJXblhWTmUyS2kwNW1IYWlIa1VGTmhHRGZEeDJLN01SQXUxci1pcEpSU1VqNTQ0UjVxbTR6UndHZmhLUWt1aHJIdFUweTlNakNXZURiemZ1QktyWWdNbE9ITlk0Yl9ZZEVxb1BWWnRLcGUzLWNVcFgwMG04YzVfdURBblFkaTVHZWd1YURacFZKT2FxVXlyLUZyZW8yY3phbWF2UjZuVnVVblNtVHJoZkHSAboBQVVfeXFMTTVIWEVGZE9KQUFiV25YVk5lMktpMDVtSGFpSGtVRk5oR0RmRHgySzdNUkF1MXItaXBKUlNVajU0NFI1cW00elJ3R2ZoS1FrdWhySHRVMHk5TWpDV2VEYnpmdUJLcllnTWxPSE5ZNGJfWWRFcW9QVlp0S3BlMy1jVXBYMDBtOGM1X3VEQW5RZGk1R2VndWFEWnBWSk9hcVV5ci1GcmVvMmN6YW1hdlI2blZ1VW5TbVRyaGZB?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"Insurtech startup Acko files DRHP with SEBI to raise Rs 1,250 crore via IPO\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPakNzV1VKM0t6eWZhQXZXRWIxRWUyR0R0WG85T2djbUNQSUJ5dzc3MkJLV2o0VEl6bVNjMndzTUNnaVBuZV9TMUlFZEdGQXVRdEpKeEpOTVczRDI5TC1lZU9FTUJ1ejNxTktkYjYzaFIyeThQSmR4cGxtRlBoS3JlRDg5Y2lNTVpYdEtyZXVicmNoRFFQVG1ObTNEajNDMUVGWmYweDc0U2hDZFpDZDNLbXdLRF9vOWvSAbwBQVVfeXFMT253Rmd4UWlLczVHc1dWNkdfdU1DRGtLTVdBZzVIUzY1eE5MZy04WDVXaUZWcTM1ZV9lQ2JBT2RlTng2QW5qczhGaHY0TnpSRnNPa3Z3VjRxTGlPWnB0TC04eG5TekdoeC03b1E2YmJGUk1lRkdWbFlLYXVGTXM1YjFQbnZJUDJkYXZOeVFGN0ZmMGxyTmRzV0p0dkh6d0w5VjV3clo1UUtqTU1HQzdOYXN5eVMzV1hQb3NMSzM?oc=5",
+   "n": 7,
+   "text": "M&A headline, Dec 2026: \"India launches digital insurance platform to buy policies without brokers | Health and life insurance policies to come soon | Inshorts\" (Inshorts)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVd1MEVVOHBXYTBoN3JLOG5ra3MyWE1NLWplOWo3cEZaRXNBMUpfTjlhSTRGWWpWMVd4V3N4SkY2X1c5RlBWNmFET09BdzcxcnJ4akRIOGsxOGxuUmtPc1J6MG8wR2hGaFJpQW4yZ2JRRmZiTXRrSjVwd2NBNHcxZmZuWDJzTDJjQml4QnRxTWdxbFRvblBxZDlnNzhhUjJCTEHSAaIBQVVfeXFMT0FXdTBFVThwV2EwaDdySzhua2tzMlhNTS1qZTlqN3BGWkVzQTFKX045YUk0RllqVjFXeFdzeEpGNl9XOUZQVjZhRE9PQXc3MXJyeGpESDhrMThsblJrT3NSejBvMEdoRmhSaUFuMmdiUUZmYk10a0o1cHdjQTR3MWZmblgyc0wyY0JpeEJ0cU1ncWxUb25QcWQ5Zzc4YVIyQkxB?oc=5",
+   "n": 8,
+   "text": "Funding headline, Dec 2026: \"Insurtech startup Probus raises Rs 65 Cr from Pentara Capital\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb0hxRzh5d2RnNXVPbmY1YzlybWVSdEtmYUVSWm5fVk5VMlRVd3ZqMEJHWGszMDdjOU13NTZMamQ5X0JyaVZoQVJPV2twSC1HWVFrX3JlWkdCWWQxV2FQcHRVSlYwZDVTVk5nSkNkc0J6VjNqZmNUZ1hTT0RjWTUxSndzSnJ0LVdoT2NXbjlmUFZvUFJmSWRB?oc=5",
+   "n": 9,
+   "text": "IPO headline, Dec 2026: \"Budget 2021: Government To Introduce Life Insurance Corporation (LIC) IPO In 2022\" (NDTV Profit)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEtEYm5zM3RlSjFZbHZzLVRjWldZMFQ0X1ZXM2pDUlh1bUx0R1YzeUdkSzFKcXFldVNUZGJrV2Nwd2QtQlAyZmk0QmFSYmR3blVwMEk2RGxqc1VOMEx4LWJ3eEpWNmo4MVRmTXhRQm5sVnJ0Y0ZaQ3lVblNzTUVXMlQ4MHZRZ2kyTDluVkhuYW9ZUFQxdnRqRUxyMGVLZ0FJWEFVR9IBqgFBVV95cUxQb1ZZT0o5VERLOFNlb01uWHE5em9NU3VOcGotWFQxOTYtMlRxYm00cjczUGszZk5NWnB0SzRaZ0prNXpmXy1FdEFzWFFjVk81RVRhWi12MTh0TEFvTVZyN3VkTC1HLU9BbC1UWEdqSEU5bERpR2Q2RGFoRGhORFAta2dycEY3Y2I4dHFUR2owaG1mOEI4YmNIMWR1MzBncTl3VDEzRS1laVZKQQ?oc=5",
+   "n": 10,
+   "text": "IPO headline, Dec 2026: \"India to sell 5% of insurance giant in huge IPO\" (bfsi.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaWpnUUdEdGo5NkxLYkFlOEVQU2FncTBCYzl3RnlxeXpUVEpPemRkeTg3dkVRd29tUG5FcDNMdVBlWExlZWhVTmV1R0lDaU1zNzJnQmk2Zmdxcno5N19OSU9MSWF4c0JyYks4YTNLdEZtOVg4b0VoS2lHNEFUekdrSnpQQQ?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Digit, UNDP Launch Plot-Level Crop Insurance Pilot\" (TechnoSports Media Group)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd05Fb2pON2ZFbXFVX3ZwQkQwWnRhSVFZTWNHcUlyekVUTVd6SXRQalhoWWVIaHlsTTg5aF95MUNfLVBYUFh1WDVvWnlBSWNJSHMzREY2WHMtNzFoWkE3Z1hhVFhaRVFlZzllendPdG9PMFVNRzdET19ENHVPaGVHek9HaUFoOW9ERmtNYm03NGp0VmRWd3R4Y3JwQmdHZkdBN21jLXdGczl5REw2d3BJ0gGzAUFVX3lxTE1xdWdQY1JzN0hUdlliNVIwZGp1emFnME5XUnZ1RmxrMml3aEZHNlVpTzFZZk03dkJocG5TbzltZDlYT0lPX3FkZUZLRGtta3daZXVfQzh5Ti15NzAzWWcxU1ZpWXZiclRRRGdyNmJGZW9jQ2Y3LVBfZWp1UXY5V2ZOQldCaXl5bUhhbEdOaXp6ZkpEeDlDZlRua2pSemRHdno0QUNRV2xHQVotcnFyemljUE9z?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Himachal to launch Rs 10-lakh health insurance scheme on January 1\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSG9qQS0yUlFWaVlJQ3VBMVQ4aXBHcFlhdzZPRXZfaHNXNlZxQnZQU2NEZ0FfUHlvU2hiQVo3VWdRWk8wazFoeUhMejRiQTRjZUJ4LVdRaWpMekNDMEhremQ1cXFVLWlNTk5LSm43VXBaSzY2Tm50azd6MkdyN1UyNFBZejdEU19HSlJEalVJVG95aUxRVndWdWxLcldpQQ?oc=5",
    "n": 13,
-   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 0 new brands named for Insurance."
+   "text": "Launch headline, Dec 2026: \"Bima Sugam launches Bima Vahan beta for new car and two-wheeler insurance\" (MediaBrief)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JNk1ZNVZDcWx0Z1VJdFJGTklEOGNNSEx2S0hGY01Ga2ZMeWFpbENCRk1tODA5bDk2X3lXSXZIdzZQbEphU0RqR1VjYXVyVFgtWVZRU2N4djhuZjdHZUJ5ZkJpN3pMam54NmdQblNLSnVSMUU5am1CWmRB?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"Digit Insurance, UNDP Launch Satellite Crop Insurance Pilot\" (Elets BFSI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbXJDX3ZrN29LNTlWOXRFRkhKOFNHUUpCMUhnbTQ3NTVkeVVsdDFCaWlBSUR0ZG1EMVB1UTFpeC1FREhtU2hhSmdsdkswZDZVTWpadjZ3WTFQdnNFd05aZ2J5WFh2d2w3NzJDMXgtN3dVV3FaUV9nLWd4WTJxNko0NTU4NTh4SERVU1ByN1loTEZTQVV0dGhPVUxPNkFCVEJGY2pzcldTY2d0ekJ6dUgtTkRoSUNreER2QkxDMko1S3E2cHBNa201STB1YzRBaHphRDNTVEFmQ0Z6S0o3Tm1GQmVneUszYTJ30gHuAUFVX3lxTE92cWowT1BvUnl0OXdaR3dXQkt5WGlSb0xpMVB5UU9xWXJ0Wkd1MTZWMnFZQV9ib2t3N1VUWmpwczY0TjhwRXVyV3VWd2FReVZxZ3RhTklSVE9MZGRHb1dhYUtRYUI2ZkpYc2ZLS0NnU2d1a2JOMGJZb3VVdDF5SW5TZFdQSEJyWW1uamVVVGVzc292cVRZNllvSGV1MUwySGpWRm9oX1RyaGdBcVNwN3VOQlRrMFI2b2NLWnRVMkdjclhPVlJtYU9RU2RrNkJVdlItTl9QRVZTN1JlREFRRmEwODFiUFZqa0JianpuZkE?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Health insurance fine print: Caps and exclusions can leave you paying lakhs\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTUpCLUI1cGVZc2RFbEtSRTQ3aHlESU9UODVCRTY1MWd5NC1hSlFNaUhSVHQ3OXFwUGViY04wRVpKamRjT1U2WmgyNTE0SVByUVZJN2FBeU8wbmdVVEZvNGJqM3Y5dVBqamJIZXBzS3p1TzhzUG15WGpXYlMtOXhGSVl5V1ZTa2dNU3B0VlRYbGw0VUNMUHJwdFVNSmZKM1NzbjIzTlhVWUtpZnB1QXIxUmNQbTJkUVAyVkhCVEpDMDltbG0wYkoxa3cyWnBmRDBMYTcyWjg0X1ZpNVd10gHcAUFVX3lxTFBNSkItQjVwZVlzZEVsS1JFNDdoeURJT1Q4NUJFNjUxZ3k0LWFKUU1pSFJUdDc5cXBQZWJjTjBFWkpqZGNPVTZaaDI1MTRJUHJRVkk3YUF5TzBuZ1VURm80Ymozdjl1UGpqYkhlcHNLenVPOHNQbXlYaldiUy05eEZJWXlXVlNrZ01TcHRWVFhsbDRVQ0xQcnB0VU1KZkozU3NuMjNOWFVZS2lmcHVBcjFSY1BtMmRRUDJWSEJUSkMwOW1sbTBiSjFrdzJacGZEMExhNzJaODRfVmk1V3U?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"New motor insurance rules: Delivering greater choice and transparency to more responsible vehicle owners\" (The Pioneer)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 55 funding, M&A or IPO headlines and 25 new brands named for Insurance."
   }
  ],
- "facts_hash": "3a61b5e9f717",
+ "facts_hash": "06650969df52",
  "id": "insurance",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "The database contains 43 research papers on Indian consumers of Insurance, with 14 published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Research findings name health and safety (12 papers), quality and performance (9 papers), income, age and demographics (8 papers), and brand image, trust and loyalty (7 papers) as the most often drivers of buying."
+   "text": "Research output on Indian consumers of Insurance changed +95% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
-    4,
-    5,
-    6,
-    7
+    3
    ],
-   "text": "M&A activity includes Prudential securing a controlling stake in Bharti Life Insurance with India expansion deal (PRU) and Liberty Mutual increasing stake in Liberty General Insurance to 74% in India, alongside HSBC planning to increase stake in Canara-HSBC Life Insurance."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (142 papers), income, age and demographics (134 papers), health and safety (130 papers), perceived risk, privacy and security (99 papers)."
   },
   {
    "facts": [
-    8,
-    9,
-    10
+    4
    ],
-   "text": "Launches include Prince William launching Accident Insurance for 10,000 Temporary Wildlife Rangers in India and Star Health launching Young Star NEO for young India, while ICICI Life Insurance and Ogilvy India launched a new brand platform 'Har Kal Aasaan'."
+   "text": "Companies named most often in business headlines in the last 12 months are Policybazaar (14), ICICI Lombard (8), LIC (7), Prudential (6), Bima Sugam (5), Allianz (5)."
   },
   {
    "facts": [
-    13
+    5
    ],
-   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 0 new brands named for Insurance."
+   "text": "Brands the news calls new in the last 12 months include InsuranceDekho (Feb 2026), NRInsure (Feb 2026), Turtlemint (Jan 2026), Tata AIA AURA (Jan 2026), Fetal Flourish (Jan 2026), Paripoorna Mediclaim Ayush Bima (Jan 2026)."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 55 funding, M&A or IPO headlines and 25 new brands named for Insurance."
   }
  ]
 }

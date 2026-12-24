@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:58:10+00:00",
+ "at": "2026-12-24T14:14:30+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "35 research papers on Indian consumers of Pulses and dals are in the database; 12 were published since 2024. Research output on the topic changed +23% in the last 3 years vs the 3 before."
+   "text": "36 research papers on Indian consumers of Pulses and dals are in the database; 13 were published since 2024. Research output on the topic changed +23% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,72 +20,82 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Nitish Setu (1), PVR INOX (1), Café Akasa (1), AgriGuru (1), Rice (1), oils (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Prairie Genetics (1), Nitish Setu (1), PVR INOX (1), Café Akasa (1), AgriGuru (1), Rice (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: AgriGuru (Oct 2026), Amlaha (Feb 2026)."
+   "text": "Brands the news calls new in the last 12 months: AgriGuru (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWTJPXzRNMXp3WU5NVEZIckhTdmpKby0xaXNqLWRfUkt5UG1yVW5tanhOWDlmMUo2NGJUVmFGZUJxOUhLVUw3SnJ0cTFzZmcwajQxY2dzMWJTQlpnMjZxOGUtSjdPekVKMzZHTXlBQzZNQnRXU3ZvQkZhZDJvQ09tQkNKTVUwSGFpNGl0Y1hleGp4VmFRT3RKOFZkS3dCZ20tc0dQRTR4Y29HSnZtM0Faa0ZB0gG2AUFVX3lxTFBzUDdlZ0g1YjkyN2Zka1lPSXh6OHQxMEtCelJzWkZZeVR1dUhMMjhVcF8tbUhXamVqOEZ6RHVTZFZDb2V5REpxbWpjYnJmbVlwTVhkT2RNeEI4cTBCbUJxZ0ZSVDdncTB6cWtnOFMxcEszeUgtVGNvNU1MM1d3NzZNQUN4TXdMN3ZyaWNIdjF6RHhzdUVMTWhVMjhGNGZUblhqcGFoel8xdldOZ0c1ZEQwMTFFeXF3?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Survival of Shiromani Akali Dal (Punar Surjit) at stake in Punjab\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHc2M1l2UXRCUVVMeEZtRHpzMW9WNzJNcTR5Z1FrZk1hUVNsVWlsT1lTZDlObDBMLWg4TmVHYzZMN0E0NlphVVJTT3FLS3JLWDJzZkE4M2RQaHRyV1Uzd0RhZmlCdDB0eHg5OWxvQWo3ejhRbXZYVVZ6dHcxT0VnYW5VV0ZtZm5Ta3U2YzdlN0VnUDFnQ0tEaVdIM1AxV3FRWmdkTTMxb2xlRkh4bncwaUVqQ2xyTmFXQ3k1blR3?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Govt launches first-ever Structured Pulse Procurement in Bihar under Atmanirbhar Pulses Mission\" (News On AIR)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZHBObzVSWjUweE5xSVJod1Y3d1hPZlNUZG9iaVgxRy1KcHhrcndSb0VMSjZGYnIzTzUxOFN1TDRZV2p5em5tYXNkV0FUWDl2UDVfVUZHREhnbVZwSklGc2hyc0NhcVhHWTQyejdOVlZBUzBzR3U0VDJJU3dNUzhQR1VCSHhCZWl2emZhdUJ6bV9qcHllazMxb1c4Sm02UU9uUUg0dGVqaWt1ZFI3LTN0b2lVRi1hMlJnSWk5VkFkbmtGWE40cU9LUUxPZl9kMk5kZEZ0VklzS19uWk56ekQ1MzlyeUt3dUdFc3lidU8wYw?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Watch: India's impact on pulses, and the launch of Prairie Genetics | RealAg on the Weekend Dec 12 & 13/26\" (RealAgriculture)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlp5UGVHZ1dKNVdWSThqVXlVTFA4a2pVOVUwWnpDdGMyeUtoeFVjSHEtckozdld3eE5scmE0S3ZoaGhGZnUxTEpOYUozS2JpOFNRYk56cmtxZWF3Y3FRenRZdEJQaS1wMkNrUXA3TkRQTXdvSjVfODhUbkJJYUNZMzREMU5jRXIwVk9HZHlYWUZxbGZqeG00cGNjYnJnRTRQSkNtV20xZTZlYnJY0gG6AUFVX3lxTE1uekJPdEhpVXdQZkxIcXhvdTJOZm1uQmFGcjgzakZFVWl4dGtCZnR4WEl0WUZEbmoxWkVmU3FaVGpVWC1XdDZBVFlPcW9CQTVScXFvSGlId1UyMVFZaWVyQUNLQ2RPdFpvWEExTUNzZTQ0VEhyNUZxSUR5WDNBMzRsc1M4ZkFPbzQyMU9sTXV0aWhQMTlBUi1WeU1rNXhaM0x3UG5rWHFPYU82UGJNMy01dWJJS0NZUGhZdw?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"11 rounds fired at Shiromani Akali Dal office in Ludhiana, police launch probe\" (The Pioneer)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjh0TWdnSzRjeVZkNkJYcDg0LTBEZnNkczZBOVBSd0pXb1ZxNkNKdWp0VENZMzlFaF9MY0V0UFhNUURYNGJOVXFOOXM0RkpPT2pGZG13b3dKT1FzZWxmV3E5ellCWFFwdU9UTmNjSHJVZlVwbTZFcHh1TzdTRDlLTlF6ZTAwVXhHQTBianVjVFA1N3luMGdWVHZRNTFWM051Vi1VWVAyY004S0lPMFFUemZyV2F0a2ViWVd1dmNwSnJzMEHSAcgBQVVfeXFMT1VuVFFfd0NNZF91MWN3X0FBR1BFSTFwcXRQUThyaThRR3pyTWJMY05lS1RpWHZLZUp1ZU83cjllRmk3dGozY1FRUm9FY2FsQkJRVGQ1Q3B3QzBoUnoxRXo4TER0NFliT0dwY3Vsdk9XQW14bVY2SjBUbmU4c0NfcXlyaGRwZkk0OHVsaHNpakVTLWlYemt5NEtWbTNEV0Q1cXBGOHc2UnpnSW5JNVN5X2VzNG9wVmk0U0ZGcGQzYUkzenVHeVR1WWw?oc=5",
-   "n": 6,
+   "n": 10,
    "text": "Launch headline, Nov 2026: \"Rashtriya Janata Dal protests repeat unveiling of Nitish Setu in Bihar - India Today\" (India Today)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS25rclRTeTlLY2lpaU16c0VmdktPREVWenZycWpodVdSSXJ6Y2RSNkp0d1lnUlE3MFEydURGTUNiUU5hMzMyUk1fN3F1V2o3RUM5ekhDZEJGWVVpeWw3LWVYNXdqZC14dE9WaUY3WVlIakF6RFhlcmxBa3BUQTVndlo3ZXlhajhXZl90MzdqTTNEaDdCaWtVeVRQRUlEZ1NhR0lEWlF1anRGRmh5a05mY3FjckFkQzZWeEHSAb8BQVVfeXFMTUNWOE11NXU4TXNrcy1sd3J2SDNPakJxVVBMdHdkdklEOWFtMWFVd19NdUozQ2MwYW5vZXBPOUNmYmlqTkJ6Z2xtcmI4d2thMThoeUVtTU5xcW0tQ0pQZzEwYXNiUFE3LUhJcnpGRTEwOFhSclBLa2swc2pUMWhuazdDREFpcHBKNWtwTy1OQl8zeHgxekFJZ2twak1vRXRENmtYeks1dm9XYUNocmwzZFBQSy1qeFpXdjlVaHRJSkk?oc=5",
-   "n": 7,
-   "text": "Launch headline, Nov 2026: \"From Tikki Chaat To Moong Dal Halwa, PVR INOX Launches Sattvik Special Ramayana Menu\" (Curly Tales)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWF6WWN1Ylp4cldidDZsVEpkSWt1Sy1TdDFsX05nbjdwbGVNNmp6UFJYTjhhU2phQ1pZOGZacmZRX2JpXzBnU3ZOejczMzZGOHlMM3FRNzdTTXNLSXNkc0NCTG5IZmlNX2Z4VENkc2lBcTZoamhDVDNyR1FzMkJwNmthcmhza3hNcDJnakFYbV9RRWt5cFdwajdTNy00MlExVE5qUC1xczhWd3Rab1HSAbMBQVVfeXFMTlJIMWZUNEZiWjQyWHNuZzZCT1dyblhtR29CREVaU0VYZzliZW92TFJrYW0tX3dSQ3pRS2ZiVVZON2hlS1RsRUw5TFRJWG41dXFnTy0wbjVLSzVBSUMyV25aRzNEQUdCRU9wTGduZkowNEVISlRtZXFEcFJEc08wSVV6XzdWbXFaN1BVSEhCZ2dvWU5GODhqd21zYUFzQ1JtM2FiRjhuOVdVaGdyYmhjbU5tY2M?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"Café Akasa Launches Diwali Special Meal With Chollar Dal, Luchi & Gulab Jamun; How To Book?\" (Curly Tales)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMXJoMUlDMU51Zms3aTkxaElpSnlzZy12TGxkVEE0TlZGSGJqdm9kQTdOTWphTFZhOTZXYmdDZWM0WFllcDZ1RU5XT3BZSDVJSGk5ZUp1TnhCVEJYQmYzTGw5alRUa1ZLQXV4eWRuV3NnbDd6MFcxaVVrVEs1YlhDcEptb1BoWFh5WmwyV3EwTUF6OTI5MHI5a1FUV0gyU2libkxITmVOUmdIcDFDNTBvNUNoTFBteEtEeDhNaG9EdzlMNmp5V3R2ZTZ3RXQ?oc=5",
-   "n": 9,
-   "text": "Launch headline, Oct 2026: \"AgriGuru launches AI-powered market intelligence platform for rice, sugar and pulses\" (AgroSpectrum India)."
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRV9UQXBLMmdxcVMyZ0xXVjBrTWt6VWxJNWUwQVFnY3E3U1V4NDNwRFd2NWFGLUlXbUt2VG0tdjk2WWVaQ0ttQ2J3UE50U1lRX2JveTFyVHY4Q1NrMmlhM0UtSm1FMDRHZXBmUktlZWw5YTMwMzA2U2xRX1lzWjhuSFhpRldRbFpHeFBvWXJ0YjZldE9zOUVGcW8zQlNYeUhRaUItR2ZIWTRDUUI1QU1zT3ZwcndZNEhQZkJtczdxVQ?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"Supreme Court Declines Akali Dal (Waris Punjab De)’s Plea for Time-Bound Registration as Political Party\" (Law Trend)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd1dmWXhzTFNWZlRwdTBHdU9LMWI1NDMzQU43SU95aXB5cUlvZHRUQlVLSEVRb1hGY2dEaGlJSFllaUMwcDFlVjZTUmR1dDBDZ1N0U2llX3dydXV4VlhYQlV2Y0Ftc2FQT3MyQ21NXzFyQUhVVVd4YmFUaUJtSjdvczRIV3JaY3Z1dlBwVHZiUzJrZ0dOT2JQRzlDWHotWWxlTlJ4bXg5ZFZiODg2OUttZDBEU0wxTVHSAbwBQVVfeXFMTnROc01MUWtQRUEwU3YtZlpiMEtEem4tanhqa2FCRXdnajAxZmttMDZ2b3R0bWJfa3UtOHNIZU5oVEFPc1JPMXdEa1ZMRnUtaG5JZUhiOTR5cW5BRGlCdy1OWlJ4MVVJOHc2dnNaWXNrNGhjX1NDamtfbU8zdl9ibVpuODZNN1BNem5NNGFrenhpbDJFQS0tTGVpeFZvMURqUFVGYU5OdG9xN2tpWjNJNDlWSjlxMnpGVE5STDE?oc=5",
-   "n": 10,
+   "n": 12,
    "text": "Regulation headline, May 2023: \"K'taka polls: Congress promises to ban Bajrang Dal raises concerns\" (The Asian Age)."
   },
   {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Pulses and dals."
+   "n": 13,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Pulses and dals."
   }
  ],
- "facts_hash": "6c0fc14aefa7",
+ "facts_hash": "00308236acb4",
  "id": "pulses",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1,
     2
    ],
-   "text": "Research output on Indian consumers of Pulses and dals changed +23% in the last 3 years vs the 3 before, with 12 papers published since 2024."
+   "text": "Research output on Indian consumers of Pulses and dals changed +23% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Legume' dropped -31% over the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "According to research findings, price and affordability are named most often as drivers of buying by 10 papers, followed by health and safety in 7 papers."
+   "text": "According to research findings, price and affordability (10 papers) and health and safety (7 papers) are the most often named drivers of buying."
   },
   {
    "facts": [
-    5,
-    11
+    4
    ],
-   "text": "New brands named for Pulses and dals include AgriGuru in Oct 2026 and Amlaha in Feb 2026."
+   "text": "In the last 12 months, companies named most often in business headlines include Prairie Genetics (1), Nitish Setu (1), PVR INOX (1), Café Akasa (1), AgriGuru (1), and Rice (1)."
   },
   {
    "facts": [
-    11
+    13
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines for this category."
+   "text": "The database holds 1 funding, M&A or IPO headline and 1 new brands named for Pulses and dals in the last 12 months."
   }
  ]
 }

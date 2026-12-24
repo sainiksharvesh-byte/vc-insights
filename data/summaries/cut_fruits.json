@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T21:59:37+00:00",
+ "at": "2026-12-24T13:31:15+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,12 +18,17 @@
    "text": "Factors research findings name most often as drivers of buying: packaging and labelling (1 papers); appearance, self-image and status (1 papers); taste, smell and sensory appeal (1 papers); quality and performance (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnBDbm92V2QzUzlaaG8wMnc5Q1FhVGE5UmlKWE11WmdzbjBzX05HODV0ZDZSWWgwakVmcUJQUW96MVlydzA0ckl4eTVTWENTVGpacVg5aERRUHMwYURXUWE1d3gyeGNRX2dhVUZfazNFcUJFY1N0VGdrYzJYUUJWNlhjeVZJM2htbTZuWldvUXpodWRmQ001TDZ2d0VrU3Q3TFVlbHBjMlZLRHNHaGc?oc=5",
    "n": 4,
+   "text": "Regulation headline, Dec 2025: \"Mandatory local guardian rule of Jamia Millia Islamia sprouts new businesses\" (Media India Group)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cut fruits, salads and sprouts."
   }
  ],
- "facts_hash": "f1a708e2f1c3",
+ "facts_hash": "23ce3ae1765d",
  "id": "cut_fruits",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -37,23 +42,17 @@
    "facts": [
     1
    ],
-   "text": "Cut fruits, salads and sprouts did 7 points better than a typical product while the median product changed -27%."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "In the last 3 years research output on the topic changed +71% in the last 3 years vs the 3 before."
+   "text": "The median product changed -27%, so Cut fruits, salads and sprouts did 7 points better than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include packaging and labelling (1 papers), appearance, self-image and status (1 papers), taste, smell and sensory appeal (1 papers), and quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying are packaging and labelling (1 papers), appearance, self-image and status (1 papers), taste, smell and sensory appeal (1 papers), and quality and performance (1 papers)."
   },
   {
    "facts": [
-    4
+    5
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cut fruits, salads and sprouts."
   }

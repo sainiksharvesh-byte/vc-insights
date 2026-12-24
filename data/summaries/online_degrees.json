@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:50:19+00:00",
+ "at": "2026-12-24T14:05:57+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,12 +18,17 @@
    "text": "Companies named most often in business headlines in the last 12 months: Manipal Academy of Higher Education (1), D.Y. Patil University Online (1), eCampus Edu (1), UPES (1), Jaro Education (1)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhN2ZzNWUtb2otekdIWWowMC1HWFNjUG9tTTRTaEt2anY0TnFlZHNVSC1kMU5DZ1JYbFNRejZxNDdvLVBhZDFneW5IOFpDR0VsWVNQR3QyQ01kSWVkZFdwVGFqaw?oc=5",
    "n": 4,
+   "text": "Launch headline, Dec 2026: \"Pharmacy Council of India to Launch Central Registration Portal on 17 December for Online Degree Verification\" (drugscontrol.org)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online degrees."
   }
  ],
- "facts_hash": "4cfc9c5cebc0",
+ "facts_hash": "db2dbd77d7cd",
  "id": "online_degrees",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,23 +36,23 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Online degree' reached 3,836 in the last 12 months, which is +26% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Online degrees did 53 points better than a typical product."
+   "text": "Readership of the English Wikipedia article 'Online degree' reached 3,836 in the last 12 months, representing a +26% increase compared to the previous year."
   },
   {
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Manipal Academy of Higher Education (1), D.Y. Patil University Online (1), eCampus Edu (1), UPES (1), and Jaro Education (1)."
+   "text": "The most frequently named companies in business headlines are Manipal Academy of Higher Education (1), D.Y. Patil University Online (1), eCampus Edu (1), UPES (1), and Jaro Education (1)."
   },
   {
    "facts": [
     4
+   ],
+   "text": "A launch headline from Dec 2026 announces that the Pharmacy Council of India will Launch Central Registration Portal on 17 December for Online Degree Verification."
+  },
+  {
+   "facts": [
+    5
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online degrees."
   }

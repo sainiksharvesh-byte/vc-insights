@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:44:07+00:00",
+ "at": "2026-12-24T14:10:40+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Pet adoption, shelters and breeders are in the database; 1 were published since 2024."
+   "text": "2 research papers on Indian consumers of Pet adoption, shelters and breeders are in the database; 1 were published since 2024."
   },
   {
    "link": "#buying",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Pet adoption, shelters and breeders."
   }
  ],
- "facts_hash": "34f291a9041e",
+ "facts_hash": "334a2f3a4890",
  "id": "pet_adoption",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -47,13 +47,13 @@
    "facts": [
     5
    ],
-   "text": "A funding headline from Nov 2026 reports that a viral stunt by Drunk raccoon helped raise ₹2.3 crore for an animal shelter."
+   "text": "A funding headline from Nov 2026 reports that a viral stunt by Drunk raccoon helped raise ₹2.3 crore for an animal shelter via Trashed Panda."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Pet adoption' fell to 16,615 in the last 12 months, which is -42% versus the previous year."
+   "text": "Readership of the English Wikipedia article 'Pet adoption' fell -42% in the last 12 months, performing 15 points worse than a typical product."
   },
   {
    "facts": [
@@ -65,7 +65,7 @@
    "facts": [
     6
    ],
-   "text": "The database holds 1 funding, M&A or IPO headline and 0 new brands named for this category in the last 12 months."
+   "text": "The database holds 1 funding headline and 0 new brands named for this category in the last 12 months."
   }
  ]
 }

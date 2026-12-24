@@ -1,44 +1,113 @@
 {
- "at": "2026-12-05T15:19:42+00:00",
+ "at": "2026-12-24T13:37:25+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "4 research papers on Indian consumers of Embedded insurance are in the database; 4 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Financial technology': 106,926 in the last 12 months, +4% vs the 12 months before; the median product changed -27%, so Embedded insurance did 31 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "17 research papers on Indian consumers of Embedded insurance are in the database; 16 were published since 2024. Research output on the topic changed +230% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); income, age and demographics (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (5 papers); brand image, trust and loyalty (5 papers); usefulness and ease (technology) (3 papers); price and affordability (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Acko (3), Turtlemint (2), Plum (2), Probus (1), Pentara Capital (1), Mufin Green Finance (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Embedded insurance."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: InRisk Labs (Aug 2026), NeuralKart (Jul 2026), NeoProEd (Jul 2026), DROOU (May 2026), InsuranceDekho (Feb 2026), Turtlemint (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUhYRUZkT0pBQWJXblhWTmUyS2kwNW1IYWlIa1VGTmhHRGZEeDJLN01SQXUxci1pcEpSU1VqNTQ0UjVxbTR6UndHZmhLUWt1aHJIdFUweTlNakNXZURiemZ1QktyWWdNbE9ITlk0Yl9ZZEVxb1BWWnRLcGUzLWNVcFgwMG04YzVfdURBblFkaTVHZWd1YURacFZKT2FxVXlyLUZyZW8yY3phbWF2UjZuVnVVblNtVHJoZkHSAboBQVVfeXFMTTVIWEVGZE9KQUFiV25YVk5lMktpMDVtSGFpSGtVRk5oR0RmRHgySzdNUkF1MXItaXBKUlNVajU0NFI1cW00elJ3R2ZoS1FrdWhySHRVMHk5TWpDV2VEYnpmdUJLcllnTWxPSE5ZNGJfWWRFcW9QVlp0S3BlMy1jVXBYMDBtOGM1X3VEQW5RZGk1R2VndWFEWnBWSk9hcVV5ci1GcmVvMmN6YW1hdlI2blZ1VW5TbVRyaGZB?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"Insurtech startup Acko files DRHP with SEBI to raise Rs 1,250 crore via IPO\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVd1MEVVOHBXYTBoN3JLOG5ra3MyWE1NLWplOWo3cEZaRXNBMUpfTjlhSTRGWWpWMVd4V3N4SkY2X1c5RlBWNmFET09BdzcxcnJ4akRIOGsxOGxuUmtPc1J6MG8wR2hGaFJpQW4yZ2JRRmZiTXRrSjVwd2NBNHcxZmZuWDJzTDJjQml4QnRxTWdxbFRvblBxZDlnNzhhUjJCTEHSAaIBQVVfeXFMT0FXdTBFVThwV2EwaDdySzhua2tzMlhNTS1qZTlqN3BGWkVzQTFKX045YUk0RllqVjFXeFdzeEpGNl9XOUZQVjZhRE9PQXc3MXJyeGpESDhrMThsblJrT3NSejBvMEdoRmhSaUFuMmdiUUZmYk10a0o1cHdjQTR3MWZmblgyc0wyY0JpeEJ0cU1ncWxUb25QcWQ5Zzc4YVIyQkxB?oc=5",
+   "n": 7,
+   "text": "Funding headline, Dec 2026: \"Insurtech startup Probus raises Rs 65 Cr from Pentara Capital\" (Entrackr)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFltUk11UFlTWnNMNFR6dHdiRW5udjJOYXp3dDFpWmVVamRCazRLYVNxTlkzY29zYzU4eGlxUUV6S21YZEl6a3o3TC1IcDFlLTktN01pYlZOcGFUdU9LOXZfZWwxWnVaQkdxWG4yQU95eGZfZkxia3BhRzNNNGR4VXJ0RzIybnFkdnZJWEZtakZXdTY2V0E?oc=5",
+   "n": 8,
+   "text": "Funding headline, Dec 2026: \"Indian insurtech 2025 funding flat at US$120m as distribution takes 69%\" ((Re)in Asia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzdDFoeUVydzNHZ29BTlBJVUU0aXFCVmNTblg5dW9CLWlZWUVqMldQN0FIZGFYald6akdDVzNWSi14Y2hQMzg1OTY4MmgxTllEcGtDOXNqSlA2aHZQbmNrNlQ5Wi1EYkx3?oc=5",
+   "n": 9,
+   "text": "Funding headline, Nov 2026: \"India InsurTech Funding Flat at $120 Million in 2025: BCG\" (Elets BFSI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbDFDZEI3bXpMb05UQXNiLWtITnRtS3FNT0dTdEdmTGtzaHM2UTJMemxPVlZEU0dON1NpMGUxWE5KWFU1ZkFBT0JWVlFCUmFDbGJ4MVRKRkx2d1RiRjZxTFlwX3BjVUJGaFJKTThnWHlFa2RQN2pVSXpHdEFnZlNwWXRrWnliLURLdDJBVUowZkFpcTdrbG1DT0tkcFphMWZLQ3MxaUJrNGc2MUItOHJBVUd3dl9CSktPLWNIVHctMlRQWkxvaHJNTnZXVlM3NWcwZ3EzQmo4eUx2WmJh0gHgAUFVX3lxTFBOVzhxQWZrVmdycmdfT0NaSDY0elNhLVV0U25PY0M4Q1pvOUlVWDV5ZUxac29iVWg0MWxESHYtenZuYmNQZWpKajVqU1dQSjBRTno0VkJ6bVFOQmdOM1FPcm90WjY2QW15T0xPd2FHYkU5WkJvTjRDTl9WbUctTmVCbjRINXVscmZaYUFCMTctOHdNYk1ERENfR3RrUXFGN2hCREdRREJTU3JjQVAxdEdIV0JzVVp0TWhMZzNSWHJGRUlvT3BsdDFUZDRWTnhtdUZ0cWtTR2VZZ3NwN2w2X01h?oc=5",
+   "n": 10,
+   "text": "Funding headline, Nov 2026: \"Indias InsurTech funding stabilises at USD 120 million as AI reshapes insurance distribution: BCG-IIA\" (The Tribune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUlpIT3dja09ubkJGZ2diU1lwWGh6Q3RLcE5TVlNreWJBcUlTbWpDWC1rTU5leWxTZUdlUHpjT1RDVkpESkVsaFIwdjRxeVZMY0tpYUFUd25wRE1waG0tb1hHck5VR1dBMEd0Ylg5NHYwUE1jM1QyckZaNEMtbmFSRzJHaVJKY1V1NWx4R1FBMmpvWlJiaEkyMmpsZkp1QTRlVUROUTV2LUMtZjlXUTZXZTRnUmxDNm_SAbcBQVVfeXFMUFJaSE93Y2tPbm5CRmdnYlNZcFhoekN0S3BOU1ZTa3liQXFJU21qQ1gta01OZXlsU2VHZVB6Y09UQ1ZKREpFbGhSMHY0cXlWTGNLaWFBVHducERNcGhtLW9YR3JOVUdXQTBHdGJYOTR2MFBNYzNUMnJGWjRDLW5hUkcyR2lSSmNVdTVseEdRQTJqb1pSYmhJMjJqbGZKdUE0ZVVETlE1di1DLWY5V1E2V2U0Z1JsQzZv?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Jul 2024: \"Insurtech startup Covrzy receives IRDAI general insurance broking license\" (Indian Startup News)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 19 funding, M&A or IPO headlines and 8 new brands named for Embedded insurance."
   }
  ],
- "facts_hash": "11a6d47a93b2",
+ "facts_hash": "c80bf7ae6d0e",
  "id": "embedded_insurance",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Four research papers on Indian consumers of Embedded insurance are in the database, with four published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Research findings name convenience and availability as drivers of buying in one paper, while income, age and demographics are cited in another."
+   "text": "Research output on Indian consumers of Embedded insurance changed +230% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Embedded insurance."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (5 papers); brand image, trust and loyalty (5 papers); usefulness and ease (technology) (3 papers); price and affordability (3 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months: Acko (3), Turtlemint (2), Plum (2), Probus (1), Pentara Capital (1), Mufin Green Finance (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months: InRisk Labs (Aug 2026), NeuralKart (Jul 2026), NeoProEd (Jul 2026), DROOU (May 2026), InsuranceDekho (Feb 2026), Turtlemint (Jan 2026)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "Funding headline, Dec 2026: \"Insurtech startup Acko files DRHP with SEBI to raise Rs 1,250 crore via IPO\" (Indian Startup News)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "Funding headline, Dec 2026: \"Insurtech startup Probus raises Rs 65 Cr from Pentara Capital\" (Entrackr)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 19 funding, M&A or IPO headlines and 8 new brands named for Embedded insurance."
   }
  ]
 }

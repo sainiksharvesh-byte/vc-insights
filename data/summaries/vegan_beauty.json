@@ -1,6 +1,6 @@
 {
- "at": "2026-12-16T02:51:19+00:00",
- "dropped": 2,
+ "at": "2026-12-24T14:28:23+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Strokes (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Strokes (1), Milk Makeup (1), Nykaa (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Strokes (Oct 2026)."
+   "text": "Brands the news calls new in the last 12 months: Strokes (Oct 2026), Milk Makeup (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUmV0UXVsaGtpRHJwV01lamVKaTRNTzRCMXJvMFNqVWRiemt2OHMzWDZhU3JPQlJraEJCOEd5YldOa2NwTDVMMzZlMWpmU3VBZGtJWjRLT1ZsUlVnNGIzSmdwMlBaM0VJczRSZk9nTEhDREVsdDlQRENKOTNSM2NWYi1kcXJFT2VjTElhM0QwU1RMbjFnNl9wQTBRX1NTcHBZaHpCSVI2TUFKSGdoZWszOFdGUi04YW5CMENsc0tNWHY5cU9JMWl5MEJ3T0k4T090TjJFblRZbzJHQQ?oc=5",
@@ -35,11 +35,42 @@
   {
    "link": "#entrants",
    "n": 7,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Vegan and cruelty-free beauty."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Vegan and cruelty-free beauty."
   }
  ],
- "facts_hash": "bd7d97fdbef5",
+ "facts_hash": "85560e5ec5bd",
  "id": "vegan_beauty",
  "model": "qwen3.5:9b",
- "sentences": []
+ "sentences": [
+  {
+   "facts": [
+    7
+   ],
+   "text": "In the last 12 months, the database holds 1 funding, M&A or IPO headline and 2 new brands named for Vegan and cruelty-free beauty."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines are Strokes (1), Milk Makeup (1), and Nykaa (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months include Strokes (Oct 2026) and Milk Makeup (Jan 2026)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "A funding headline from Oct 2026 states that Cruelty-Free Lifestyle Brand Strokes by Namrata Mehta Raises Rs 3.3 Crore from Shriyam Bhagnani."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name sustainability and ethics (3 papers), quality and performance (2 papers), health and safety (1 papers), appearance, self-image and status (1 papers) as drivers of buying."
+  }
+ ]
 }

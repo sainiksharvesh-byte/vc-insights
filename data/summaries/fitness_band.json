@@ -1,6 +1,6 @@
 {
- "at": "2026-12-15T00:34:30+00:00",
- "dropped": 1,
+ "at": "2026-12-24T13:41:51+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Google (9), Fitbit (7), Oura (7), Garmin (2), Fastrack Smart (1), Flex (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Google (10), Fitbit (7), Oura (7), Fastrack Smart (2), Garmin (2), Flex (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Noise (Jul 2026), Pebble Qore View (Jun 2026), Oura Ring (May 2026), Luna (May 2026), Oura (Apr 2026), boAt (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: Garmin (Jul 2026), Noise (Jul 2026), Pebble Qore View (Jun 2026), Oura Ring (May 2026), Luna (May 2026), Oura (Apr 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3pWSkdFWklXU1o3cTc1NGJzRU5YSlBjQkYzNXp6R21kaUxKV1FaQXBPRU1hLXlmVWw2RWdWUWpYbWtmWTVLVXZyVFliZlEtNlpKY3B0ZFgtWlpRRXFxTVhfaXlXeTRXcHgzUWpBNU1KM1NSV2JORUhOMjhXS0hNM2V3ZExqcUlvSUJJeVlRNA?oc=5",
@@ -33,32 +33,37 @@
    "text": "IPO headline, Sep 2026: \"Smart ring maker Oura files for US IPO\" (FashionNetwork India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUs1alFyQmc1WHVTQnN5MW5LdjA2LTBmV2JiYXI3RkFPdmtTWENfbVkxeVZGQnl6WnBvNkZZTzVWdjFnYnNSZnpoMTFLMXkwMUE0X1l3elZjbENUWDlDSXEyVzNRSEpsOWNpZUFDb00yN2xCbl90aW5LaWNrRzRLb08wekE1Y0tMSGxZRS15eWo3RGp3UVdUWVhDeEJ3ek5zUFNMY2ZGb050TEpqRTdJMHE3T3pNdHg0TmFoZHhLSFpHX19jbGZVa2l2VlNYUlJ0RXfSAdcBQVVfeXFMT090ZERCLU85M0VsOGZjVzlzLXczeFN5YUJCX0RLM3ZHVHp6b1RPR2kyZGoyc2Fjb21DVVBpT25QNVFxOHl5U0lGa003Q1YtRzBwd2dLZVpyc25GR0FoWHYwdnZ4RFhraGtrLUFhbUZvTFB0a2dvWEVwc0VPZ1VjYjZUX25pZXVWSVlTMmNyWTNwRzFyNUNlTmdGNU5VVWZOUGFFLTZSWEQza2R6d3hvS1VqRk5pSXFwUV9iQ2hkR3hWY2Q2Q1hkR1BlMUJLaUFUNERTQTN4eHM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MdWdsTWZNQV9TaVRLd1ZrdVprSjByV0dLa3d5aHl0cjRNUk8zSnlQMDg2NDJkeUJYU18xczdxZXhHZ3VIRlpUXzgzX2JnWGF4c3FTWk53WEpLQWVDaTgxLThZUXFDbWFUZHkxZkpoQzRVR3dFTDdZT2p2Yw?oc=5",
    "n": 7,
+   "text": "Funding headline, Sep 2026: \"Ultrahuman raises $60 million to expand smart ring business\" (MediaNama)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUs1alFyQmc1WHVTQnN5MW5LdjA2LTBmV2JiYXI3RkFPdmtTWENfbVkxeVZGQnl6WnBvNkZZTzVWdjFnYnNSZnpoMTFLMXkwMUE0X1l3elZjbENUWDlDSXEyVzNRSEpsOWNpZUFDb00yN2xCbl90aW5LaWNrRzRLb08wekE1Y0tMSGxZRS15eWo3RGp3UVdUWVhDeEJ3ek5zUFNMY2ZGb050TEpqRTdJMHE3T3pNdHg0TmFoZHhLSFpHX19jbGZVa2l2VlNYUlJ0RXfSAdcBQVVfeXFMT090ZERCLU85M0VsOGZjVzlzLXczeFN5YUJCX0RLM3ZHVHp6b1RPR2kyZGoyc2Fjb21DVVBpT25QNVFxOHl5U0lGa003Q1YtRzBwd2dLZVpyc25GR0FoWHYwdnZ4RFhraGtrLUFhbUZvTFB0a2dvWEVwc0VPZ1VjYjZUX25pZXVWSVlTMmNyWTNwRzFyNUNlTmdGNU5VVWZOUGFFLTZSWEQza2R6d3hvS1VqRk5pSXFwUV9iQ2hkR3hWY2Q2Q1hkR1BlMUJLaUFUNERTQTN4eHM?oc=5",
+   "n": 8,
    "text": "Launch headline, Nov 2026: \"Google Fitbit Edge India Launch Seems Imminent as Fitness Tracker Clears Key Regulatory Hurdle: Report\" (Gadgets 360)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUm1GSHUxMWZuM3huRWxWT2xjam9abW1xLXVPU0pVVHFKWFNObmpjeDNlXzhIM0lRN1BINDl2OTBxZU1pV20ybWF1NjBRY0JqWU1RM0dqVFE1ZDFoWklrRzg2YTNpbTF2X0hCcGdQSEMwdEJBUzFzanppdVhaMVBzcUxRcW9HdldCVjk4aGN4YURuTE9HZGxEVmpLWnJMYjgyYUxaODR0QkhnWG9jR29hTEV5am1hUGZBZkFBTnZGZFAwRl9QZlFKQ2ZhVWJkODgyc3IyNS1sdkdVMkcxa3ppRXlVY0R6aTlfZnfSAe8BQVVfeXFMUE9JRlQ2TEl0RmZjZF94MkhrSUdVbHVjZjdLNzJXbXFsUlJCbWJLaUFKTlczc2lTclgtN0VuT1Y4NllJbUhzWXFGWjY4N1FLNGxZRDRjSTZTdU5wZ3haakliZHFxN1Vuek1ZQ2hWdzlJQUFrOFpCRHdmS2oxd3RrYTdvRVRPMGRZNmVwQ2tNNjI0UDdhczBpeXdqTXRyRE84MTIyZk1oamItc09FMHo5cG1mYndvVllDVmR4T0tuU2JUREhlbkhTWDR1bjIxVXBFZXE4RVhyMFUwVDhpUmlnRm9MVVhBZzl3NkpWLUU1SWs?oc=5",
-   "n": 8,
+   "n": 9,
    "text": "Launch headline, Nov 2026: \"Fastrack Smart Launches ‘Flex’, Its First Screenless Fitness Band in India at ₹4,499: Key Features, Specs, and Availability\" (Gadget Bridge)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa1pnYWlicmozRDh0QTQ5NkZ6LXlSNFhxMmphWmtVZDVtSkNzV012QkpfaTJvbHdVTHM0RWVaODlMVFd4TVZ1eXBWTWI5WmVKMkJqUFZ1bkZrTWpCV1Jacjh0OWl2RjVGQ2JGdzZPSXlYSnFTYmNPTFdhR1l6YjFud01Rb3lhUkRJeW45eFNCc1UzZHRORHNUSHZteU1kVnhjYno5NU5zUGdQZVhScTRUMndpRjBFVnYxWS1YYmFCQnFKZUpfcXVN?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Fastrack Smart Expands Wearables Portfolio With New Flex Fitness Band\" (Indian Retailer)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZjBhdmFhQ2NSenRNMGhtYUVRUXBjeFJaSDZpSVdfR1hUSXZvN0JhRjBuMHVXb2VUNDZRaDgwNUVoUHMtZ3loQ2h4LU4tb283UmNUdDJOYnZncTNHbG9hMFdRSzZuMmpna0JETEdTS1ZVQkxtV2JhUGYwVTNaOWthcU5nZW1sMUpXVFlXSk90emdwTloyano0Zk81bjR1Wm1HUnBJTFZJdmJkcUN3ZnRhVDFrU3dLNFFwNzVVaDJnazkxaHpaRTdVbkJReVVKYTkxbDJmY25pektfaFdPb1hpSFl5VUZCZGc?oc=5",
-   "n": 9,
+   "n": 11,
    "text": "Launch headline, Nov 2026: \"Urban Arc Go 2 Fitness Band, Q9i AI ANC TWS Earbuds Launched in India: Price, Specifications\" (Gadgets 360)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSkZyaVdJcWR4YmVJeXROWGNYc0wyLVA1R3hrdGxjbUhQeXJBZ0NKaXYzRVJockt5NEJWd0tFVnYyMXptVGYtamd3M2thZTA1T0Z4OURSWDkwa3lZMUZITUJ4UlEyZTdFdS1yamk3bFJHNkZwdGZWX2lDNFFidWFJMlM1akthdkE1aEpfZGtjWURCcG14TUhVdDNhMVpYazFPRFlrTWUzNm00T2trVG5VWnkyMEUtYms2VjJxNFBmSFlHWDVER0VLSTRoUDF4M294MUIxVEhzNNIB1wFBVV95cUxQSkZyaVdJcWR4YmVJeXROWGNYc0wyLVA1R3hrdGxjbUhQeXJBZ0NKaXYzRVJockt5NEJWd0tFVnYyMXptVGYtamd3M2thZTA1T0Z4OURSWDkwa3lZMUZITUJ4UlEyZTdFdS1yamk3bFJHNkZwdGZWX2lDNFFidWFJMlM1akthdkE1aEpfZGtjWURCcG14TUhVdDNhMVpYazFPRFlrTWUzNm00T2trVG5VWnkyMEUtYms2VjJxNFBmSFlHWDVER0VLSTRoUDF4M294MUIxVEhzNA?oc=5",
-   "n": 10,
-   "text": "Launch headline, Nov 2026: \"Aina AI Smart Ring Launched in India at Rs 47,000: Features, Price and More\" (Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight)."
-  },
-  {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 17 new brands named for Fitness bands and smart rings."
+   "n": 12,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 17 new brands named for Fitness bands and smart rings."
   }
  ],
- "facts_hash": "7cf827fefd2b",
+ "facts_hash": "9772073963ea",
  "id": "fitness_band",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -66,13 +71,13 @@
    "facts": [
     1
    ],
-   "text": "Readership of fitness tracker content in India declined by 13% over the last 12 months, though Fitness bands and smart rings performed 15 points better than a typical product."
+   "text": "Readership of English Wikipedia articles on fitness trackers fell by 13% in the last 12 months, though Fitness bands and smart rings performed 15 points better than a typical product."
   },
   {
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers changed -12% in the last 3 years, with only 1 paper published since 2024 among the 6 total papers in the database."
+   "text": "Research output on Indian consumers changed -12% in the last 3 years, with only 1 paper published since 2024 among 6 total papers in the database."
   },
   {
    "facts": [
@@ -82,13 +87,27 @@
   },
   {
    "facts": [
+    4,
+    5
+   ],
+   "text": "Companies most active in headlines are Google (10), Fitbit (7), Oura (7), Fastrack Smart (2), Garmin (2), and Flex (1), while new brands include Garmin (Jul 2026), Noise (Jul 2026), Pebble Qore View (Jun 2026), Oura Ring (May 2026), Luna (May 2026), and Oura (Apr 2026)."
+  },
+  {
+   "facts": [
     6,
     7,
     8,
     9,
-    10
+    10,
+    11
    ],
-   "text": "Recent activity includes an IPO filing by Oura in Sep 2026 and launches for the Fitbit Edge India, Fastrack Smart Flex, Urban Arc Go 2, and Aina AI Smart Ring in Nov 2026."
+   "text": "Recent activity includes an IPO headline for Smart ring maker Oura in Sep 2026, funding for Ultrahuman raising $60 million in Sep 2026, and launches such as Google Fitbit Edge India, Fastrack Smart Flex at ₹4,499, Urban Arc Go 2, and Q9i AI ANC TWS Earbuds in Nov 2026."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "The database holds 2 funding, M&A or IPO headlines and 17 new brands named for Fitness bands and smart rings in the last 12 months."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "at": "2026-12-16T16:55:20+00:00",
- "dropped": 1,
+ "at": "2026-12-24T13:30:02+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -20,81 +20,78 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: HP (6), Epson (4), Bambu Lab (3), Canon India (2), OnePlus (2), OmniPad 12 (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: HP (6), Epson (4), Bambu Lab (3), Canon (2), OnePlus (2), OmniPad 12 (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: H3C (Dec 2026), Bambu Lab (Dec 2026), Wireless Mouse MD105 (Aug 2026), VM240 AiO PC (Aug 2026)."
+   "text": "Brands the news calls new in the last 12 months: H3C (Dec 2026), Bambu Lab (Dec 2026), Wireless Mouse MD105 (Aug 2026), VM240 AiO PC (Aug 2026), Ki-Pad 5 (May 2026), Portronics RAVN (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWlZHOHNsWWtUdnlvSm1meV9ZQV9LYXFrSjU0N2p3a2FLa0c4NDhydms0UDV0ZS1vU3llZTJxWHYteUVRNm9rNl96enJmYkJtN0xCS1NLR2lmM0FjcW1LSF9yS1lEWjVUMnNvbWVBbkdINjVvdnFWTEpOSW5xclR6WWZsR0JPbldJR09ZaTI3bmVpYUMwUkt5UkdVeHU4LUtzWlBaYVI0WmU0OFRiZEZqTw?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"Protomont, Flashforge launch CJ270 full-color 3D printer in India\" (NewsBytes)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWlR1Vk10QkF0ZENnOUFiZmVXbWhsYWlINUh2dy1USkt6eGhuR2t3NFhKMDBqeFR4WGMyVEpYc1lCUnQ1YmdIVHhMQkg2X0xsLWc4ejAyMldPZXhGZUltYl9OVmhUQ09nSktDMEplQzZveDFmYzF4T0g3LWkyd2hqdEd1TWcwR0tnNl9SQzZNQzJ0NDFOSW9hTGt3WFZ5VV9TS19mcG9fMFRMNG1XMnM3THZCaThUdG1JYWFzMGY0U21WQTJrNGxUM3ZBa2lYM0FQSThFQ2lCNW9BZ05aOXhpT2lxcDJRV0xZdTkwc29vb21iY2JWTmt5dHRNUWl0dWUzbDA5ZHl5OEzSAY4CQVVfeXFMTUtYYnkzazV3RHV0dzVzcWFuTmQ1N0tmYzVSVjl5X3dTRy1kRzhTOUdWM21pMXhmSGpnb2UxTzJJTmNBX1VVN0hkdFNrcGhJbXFCQmhXMGpFNmtHMXI1a1lLc19UTExNc09iNnhLSkE5TUZEaXl2VlU4aW9saUQ2c2E5YkRLWF9rcUhwWnJIbHhsOElUbUVYY2lCMGVtbjJjb2xReUVYeDFRNGxjbWpDRGotZXJKa0locU5WNEpsQUpVSjJlQVg3R016bXJILVZia3lHdzdGbWVNajF4eW0tNlBiLWdPb1NMM1VyTW5JZlF2OFNGTnBENzhjdDRXVXB6R2YybldSSC1XV3Q0UmxB?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "Launch headline, Dec 2026: \"Bambu Lab launches its first third-generation desktop 3D printer, the H3C, in India at Rs 3,69,999\" (The Times of India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVE8xRXJVbjQ5X0h4d2pMTWhjY3RlRjZ6UDV1akdyb3BKeS02TW4ydzZkMFpQeDRObTFQX2RGMVRMTEVIbXQ2ODZ2ZzFEa29FZm9ESUJvZm5WTGFyOVdqUzVPZ0JaVzMyY0xjYTYzb3pxdldrLU8xaUJQSWRpS2tuTl92cUxMUmk3b2RhWEstOWpDeEUxLUdycE95d2FqZVFLQkVmOEFfRTI0TXRFMm45aFViOElxcnRLRFFrdjlKLWxFXzlCNVlweWNESDlxZVRqUVlsVF9jMnJpUEZQUFNsYy1BazE2b0NMOGd0WmdIMjMxVk9RaTlTbUhHMkdJN1lHaXU1WHY4SXjSAYgCQVVfeXFMUFRPMUVyVW40OV9IeHdqTE1oY2N0ZUY2elA1dWpHcm9wSnktNk1uMnc2ZDBaUHg0Tm0xUF9kRjFUTExFSG10Njg2dmcxRGtvRWZvRElCb2ZuVkxhcjlXalM1T2dCWlczMmNMY2E2M296cXZXay1PMWlCUElkaUtrbk5fdnFMTFJpN29kYVhLLTlqQ3hFMS1HcnBPeXdhamVRS0JFZjhBX0UyNE10RTJuOWhVYjhJcXJ0S0RRa3Y5Si1sRV85QjVZcHljREg5cWVUalFZbFRfYzJyaVBGUFBTbGMtQWsxNm9DTDhndFpnSDIzMVZPUWk5U21IRzJHSTdZR2l1NVh2OEl4?oc=5",
-   "n": 7,
+   "n": 8,
    "text": "Launch headline, Nov 2026: \"Yamaha Music India Expands Its Festive Portfolio with the India Launch of Guild & Cordoba Along with New Launches of Keyboard and Pianos\" (TheWire.in)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0xwM1VxVVdVYzlEN05HMUR3cHJ6TWljWjJVaE1rU2g5UXhTSnNqckxZVlpRMG5PVGVSb3hrLXBsUWU2YUh2RUNsTnk4RTNyMlc2dklicFl5WFBfWkotLWNLTmt0NTV3VmpIdFpGTDB0cS1ta2NHZEwwQ3cwLUZxeHNRMndyOWFwMk5ncWlKSWpJOFlkMkhyVGVqa3ZBeEtVcnc1czFFak94TXMtajFQU0Z0bDJ1Z2tUbms1RDdRN0NSRkJp?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"APL Machinery launches screen printer, digital press at Loupe India\" (PrintWeek)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPajZ3YmVlRGFSaWZETlpycFNmTHljSDJ1NUl3ZFptWUxTNUNJN1BiT3ZtdnYyVmNWV3FRN3diVmlHYXphQ3hrUUxvNzU3MERvRVZ1LW9EU1VoUndsZ0ZjZkRRbHZhdGRYYWRYNEJwUVdtaTNqenQ2S0lhTGo4Y1dIRVMzc05RaUFlS2FzYzVndjA3cUhTQlc1b0NJZEw4aVVCaENFaHpmaVVfckxIN1pidV9sTmxKVzlhdHI5QmlfUUVpY3J5djJONUFDX0hhVGplMFFGd1Y5SDJ5X1NfelkydUVXVDlQdndIYXM5QXZtVlR2aU5HVWVXeWdjbWtjNTRPa0QzZTV3a9IBjAJBVV95cUxQdFVHenVSOFBEOFl6Q296N005LWViajFicXZFRlFkdHNSYnppdGhuMnJMN2hyaHNhbEtJbFhCbWpZVzVQbWdnN3dlNENtS2lZY3lRRHZ3TExQb3p1SjFUWHVzbEJhR2p1TmwwUnJiQ0dZUmFnNkhTRXU5UjdjMUsyUUpYM194NEVUSFh0aTZLWUlkY0hYQ1lJS2VqVkNnR18xbXFxbGg3RmltUjVnQ3Z1SWdhREFkSHgtUDNXSlFFNC1acFVnSHpHcEhWOFZKX1NIZXRzdFdWZmxCVlFULTg0RzFzN2VOZFlaZHpGNVVRbE53UmNNZFoxUzZicVdycjNJQXRVb3RNOXMzN1Zu?oc=5",
    "n": 9,
-   "text": "Launch headline, Sep 2026: \"Canon India launches imagePROGRAF TM Series large-format printers and multifunction printers\" (The Times of India)."
+   "text": "Launch headline, Nov 2026: \"APL Machinery launches screen printer, digital press at Loupe India\" (PrintWeek)."
   },
   {
    "link": "#entrants",
    "n": 10,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 4 new brands named for Computer accessories and printers."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 6 new brands named for Computer accessories and printers."
   }
  ],
- "facts_hash": "245064eb85c7",
+ "facts_hash": "692f0799d7e9",
  "id": "computer_accessories",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Webcam' fell by 22% in the last 12 months, yet Computer accessories and printers performed 5 points better than a typical product."
+  },
+  {
+   "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Computer accessories and printers changed -14% in the last 3 years vs the 3 before."
+   "text": "Research output on the topic changed -14% in the last 3 years vs the 3 before, with only 1 paper published since 2024 among 4 total papers in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "The most often named drivers of buying are usefulness and ease, advertising and promotion, and income, age and demographics."
+   "text": "Drivers of buying identified in research include usefulness and ease (technology), advertising and promotion, and income, age and demographics."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines include HP, Epson, Bambu Lab, Canon India, OnePlus, and OmniPad 12."
+   "text": "Companies named most often in business headlines in the last 12 months are HP (6), Epson (4), Bambu Lab (3), Canon (2), OnePlus (2), and OmniPad 12 (2)."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands called out in the news are H3C, Bambu Lab, Wireless Mouse MD105, and VM240 AiO PC."
-  },
-  {
-   "facts": [
-    6,
-    7,
-    8,
-    9
-   ],
-   "text": "Launch headlines mention Bambu Lab launching its first third-generation desktop 3D printer, the H3C, Yamaha Music India expanding its portfolio with Guild & Cordoba, APL Machinery launching a screen printer and digital press, and Canon India launching imagePROGRAF TM Series large-format printers."
+   "text": "New brands named for Computer accessories and printers in the last 12 months include H3C, Bambu Lab, Wireless Mouse MD105, VM240 AiO PC, Ki-Pad 5, and Portronics RAVN."
   },
   {
    "facts": [
     10
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 4 new brands named for Computer accessories and printers."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 6 new brands named for Computer accessories and printers."
   }
  ]
 }
