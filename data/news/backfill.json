@@ -375,6 +375,9 @@
  "brand:amazon basics": [
   "1y"
  ],
+ "brand:amazon basics sunglasses": [
+  "1y"
+ ],
  "brand:amazon beauty": [
   "1y"
  ],
@@ -561,6 +564,9 @@
  "brand:bigbasket (bb now)": [
   "1y"
  ],
+ "brand:bikaji": [
+  "1y"
+ ],
  "brand:bikaji foods": [
   "1y"
  ],
@@ -616,6 +622,9 @@
   "1y"
  ],
  "brand:box8 / mojo pizza": [
+  "1y"
+ ],
+ "brand:britannia": [
   "1y"
  ],
  "brand:britannia industries": [
@@ -708,6 +717,9 @@
  "brand:clinique": [
   "1y"
  ],
+ "brand:coca-cola": [
+  "1y"
+ ],
  "brand:coca-cola india": [
   "1y"
  ],
@@ -739,6 +751,9 @@
   "1y"
  ],
  "brand:dainik bhaskar": [
+  "1y"
+ ],
+ "brand:davidoff": [
   "1y"
  ],
  "brand:dbs": [
@@ -831,6 +846,9 @@
  "brand:et money": [
   "1y"
  ],
+ "brand:eyemyeye": [
+  "1y"
+ ],
  "brand:fabindia": [
   "1y"
  ],
@@ -856,6 +874,9 @@
   "1y"
  ],
  "brand:ferrero india": [
+  "1y"
+ ],
+ "brand:ferrero rocher": [
   "1y"
  ],
  "brand:fi money": [
@@ -1149,6 +1170,9 @@
  "brand:irctc": [
   "1y"
  ],
+ "brand:itc (aashirvaad/sunfeast/bingo)": [
+  "1y"
+ ],
  "brand:itc foods": [
   "1y"
  ],
@@ -1224,6 +1248,9 @@
  "brand:kay beauty": [
   "1y"
  ],
+ "brand:kellogg's": [
+  "1y"
+ ],
  "brand:kfc india": [
   "1y"
  ],
@@ -1296,6 +1323,9 @@
  "brand:lenskart (vincent chase / john jacobs / hooper)": [
   "1y"
  ],
+ "brand:lenskart air": [
+  "1y"
+ ],
  "brand:lentra": [
   "1y"
  ],
@@ -1321,6 +1351,9 @@
   "1y"
  ],
  "brand:lic of india": [
+  "1y"
+ ],
+ "brand:lindt": [
   "1y"
  ],
  "brand:loop health": [
@@ -1470,6 +1503,9 @@
  "brand:moneyview": [
   "1y"
  ],
+ "brand:monster": [
+  "1y"
+ ],
  "brand:mothercare india": [
   "1y"
  ],
@@ -1533,6 +1569,9 @@
  "brand:neeman's": [
   "1y"
  ],
+ "brand:nestlé (maggi)": [
+  "1y"
+ ],
  "brand:nestlé cerelac / nan": [
   "1y"
  ],
@@ -1579,6 +1618,9 @@
   "1y"
  ],
  "brand:nucleus software": [
+  "1y"
+ ],
+ "brand:nutella": [
   "1y"
  ],
  "brand:nuvama wealth": [
@@ -1656,6 +1698,9 @@
  "brand:park+": [
   "1y"
  ],
+ "brand:parle": [
+  "1y"
+ ],
  "brand:parle products": [
   "1y"
  ],
@@ -1690,6 +1735,9 @@
   "1y"
  ],
  "brand:pepperfry": [
+  "1y"
+ ],
+ "brand:pepsi": [
   "1y"
  ],
  "brand:pepsico india": [
@@ -1779,6 +1827,9 @@
  "brand:prada": [
   "1y"
  ],
+ "brand:pringles": [
+  "1y"
+ ],
  "brand:pristyn care": [
   "1y"
  ],
@@ -1834,6 +1885,9 @@
   "1y"
  ],
  "brand:rebel foods (eatsure)": [
+  "1y"
+ ],
+ "brand:red bull": [
   "1y"
  ],
  "brand:red bull india": [
@@ -2070,6 +2124,9 @@
  "brand:tata cliq luxury": [
   "1y"
  ],
+ "brand:tata consumer": [
+  "1y"
+ ],
  "brand:tata consumer products": [
   "1y"
  ],
@@ -2143,6 +2200,9 @@
   "1y"
  ],
  "brand:tvs motor company": [
+  "1y"
+ ],
+ "brand:twinings": [
   "1y"
  ],
  "brand:uber india": [
@@ -3132,163 +3192,203 @@
  ],
  "hair_tools": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "haircare": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hand_sanitiser": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hand_wash": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "handbags": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "handloom": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hardware_tools": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "headphones": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "health_devices": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "health_drinks": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "health_insurance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "healthcare": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "healthy_food": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "healthy_snacks": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "herbal_supplements": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "herbal_tea": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "high_protein": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_appliances": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_care": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_cooked_pet_food": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_decor": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_essentials": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_fragrance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_health": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_healthcare": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "home_textiles": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "homestays": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "honey": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hospitals": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hot_beverages": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hotels": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "housing_finance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "hydroponic": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ice_cream": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "induction_cooktop": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "innerwear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "instant_noodles": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "insurance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "intimate_hygiene": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "intimate_wellness": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "inverters_batteries": [
   "biz:2026-09",
