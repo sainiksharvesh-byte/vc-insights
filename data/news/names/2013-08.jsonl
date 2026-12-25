@@ -1,2 +1,3 @@
+{"at": "2026-12-25T12:27:22+00:00", "id": "2bf80083720df1f2", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Haier", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Aquatunes", "new": true, "parent": "", "role": "other"}], "published": "2013-08-01T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:10:47+00:00", "id": "a3b2a9f30b9706fa", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Uber", "new": false, "parent": "", "role": "subject"}], "published": "2013-08-30T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:01:09+00:00", "id": "d1e5a5c05982d663", "model": "qwen3.5:9b", "names": [], "published": "2013-08-19T07:00:00+00:00", "v": 2}
