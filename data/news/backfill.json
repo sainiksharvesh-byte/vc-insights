@@ -384,6 +384,9 @@
  "brand:amazon fashion": [
   "1y"
  ],
+ "brand:amazon fresh": [
+  "1y"
+ ],
  "brand:amazon india": [
   "1y"
  ],
@@ -561,7 +564,13 @@
  "brand:biba": [
   "1y"
  ],
+ "brand:bigbasket": [
+  "1y"
+ ],
  "brand:bigbasket (bb now)": [
+  "1y"
+ ],
+ "brand:bigbasket fresho": [
   "1y"
  ],
  "brand:bikaji": [
@@ -589,6 +598,9 @@
   "1y"
  ],
  "brand:blinkit": [
+  "1y"
+ ],
+ "brand:blinkit whole farm": [
   "1y"
  ],
  "brand:blue star": [
@@ -697,6 +709,9 @@
   "1y"
  ],
  "brand:chicco india": [
+  "1y"
+ ],
+ "brand:chivas regal": [
   "1y"
  ],
  "brand:cholamandalam finance": [
@@ -930,6 +945,9 @@
  "brand:flipkart super.money": [
   "1y"
  ],
+ "brand:flipkart supermart": [
+  "1y"
+ ],
  "brand:forest essentials": [
   "1y"
  ],
@@ -967,6 +985,9 @@
   "1y"
  ],
  "brand:gkb opticals": [
+  "1y"
+ ],
+ "brand:glenfiddich": [
   "1y"
  ],
  "brand:gnc india": [
@@ -1122,6 +1143,9 @@
  "brand:icici prudential life": [
   "1y"
  ],
+ "brand:id fresh": [
+  "1y"
+ ],
  "brand:id fresh food": [
   "1y"
  ],
@@ -1138,6 +1162,9 @@
   "1y"
  ],
  "brand:imobile pay": [
+  "1y"
+ ],
+ "brand:imperial blue": [
   "1y"
  ],
  "brand:indiamart": [
@@ -1182,6 +1209,9 @@
  "brand:ixigo": [
   "1y"
  ],
+ "brand:jameson": [
+  "1y"
+ ],
  "brand:jana sfb": [
   "1y"
  ],
@@ -1221,6 +1251,9 @@
  "brand:john jacobs": [
   "1y"
  ],
+ "brand:johnnie walker": [
+  "1y"
+ ],
  "brand:johnson's baby": [
   "1y"
  ],
@@ -1258,6 +1291,9 @@
   "1y"
  ],
  "brand:kims hospitals": [
+  "1y"
+ ],
+ "brand:kingfisher": [
   "1y"
  ],
  "brand:kissht": [
@@ -1374,6 +1410,9 @@
  "brand:mac": [
   "1y"
  ],
+ "brand:magic moments": [
+  "1y"
+ ],
  "brand:mahindra & mahindra": [
   "1y"
  ],
@@ -1441,6 +1480,9 @@
   "1y"
  ],
  "brand:mcdonald's india": [
+  "1y"
+ ],
+ "brand:mcdowell's no.1": [
   "1y"
  ],
  "brand:meat up": [
@@ -1644,10 +1686,16 @@
  "brand:ofbusiness": [
   "1y"
  ],
+ "brand:officer's choice": [
+  "1y"
+ ],
  "brand:ola cabs": [
   "1y"
  ],
  "brand:ola electric": [
+  "1y"
+ ],
+ "brand:old monk": [
   "1y"
  ],
  "brand:oneplus": [
@@ -1917,10 +1965,16 @@
  "brand:roadster": [
   "1y"
  ],
+ "brand:royal": [
+  "1y"
+ ],
  "brand:royal canin": [
   "1y"
  ],
  "brand:royal enfield": [
+  "1y"
+ ],
+ "brand:royal stag": [
   "1y"
  ],
  "brand:rupeek": [
@@ -2322,7 +2376,13 @@
  "brand:whiskas": [
   "1y"
  ],
+ "brand:whole truth": [
+  "1y"
+ ],
  "brand:wiggles": [
+  "1y"
+ ],
+ "brand:wingreens": [
   "1y"
  ],
  "brand:wint wealth": [
@@ -3392,151 +3452,188 @@
  ],
  "inverters_batteries": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "investing": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "jaggery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "jams": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "jewellery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "k12_edtech": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "k_beauty": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "keto_food": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "khakhra_regional": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kids": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kids_books": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kids_footwear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kids_nutrition": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kids_wear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kirana": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kitchen": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kitchen_disposables": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kitchen_storage": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "kombucha": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "lab_grown_diamonds": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "language_learning": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "laptops": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "lassi_buttermilk": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "laundry_services": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "lending": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "life_insurance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "lip_care": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "lipstick": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "live_commerce": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "loan_against_securities": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "luggage": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "luxury_fashion": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "makeup": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "makeup_remover": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "makeup_tools": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "makhana": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "marketplaces": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mattresses": [
   "biz:2026-09",
