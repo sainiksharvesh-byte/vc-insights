@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T22:27:01+00:00",
+ "at": "2026-12-25T13:53:25+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -13,22 +13,17 @@
    "text": "Companies named most often in business headlines in the last 12 months: Ochre Spirits (2)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcFExNGc4UklKMWprMkZTSjJEdGNRMS1NeDZqaUlNVFZralllWWt1ZktYYjA2ZGZXajVRRzNvbmYyYnJGTzdSOEo2RDVhLXlJQV9zbEswbG1FdXRSOUxvVzRaVGNkc1hINTAydTRtNU5TTVBlVW5LSHM2MFgxVFdsbV8zbWpNTm5XU0dVaGxsTldUNDEwcno1WUpqSUFBRnpHUzBaSEdibWh2VzZZNDB6RGh1ZGhqcjBTT1d2SHBBU1Q0UWVIZk1n?oc=5",
-   "n": 3,
-   "text": "Launch headline, Sep 2026: \"Ochre Spirits forays into D2C business with cocktail mixers, taps India’s high-growth USD 621M market\" (Asia Food Journal)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVzNRS1B0N3BfNlM2WnZZYURvek5xLTFaMy13U3dnWTVvVnAwYl9SUWZ3eHl0MGxxTF94YmJBZjVqVEZZUERvUzI0dFBtcG05ZXpoQWhjbFhIM1BKOEh4OVlkOHp4aXB1Um8wSDRGTGJldS11ZmpodFA5UVcxVVZWZ3V4VVJnVmVBX05hVVJ4cjludFZXak9ONVhvYU5hSGtNcGFzTjNrcDlYOVhUNjU0UUFsejgyU0EybFZNZEVOMFV1bjFaWFFYTtIByAFBVV95cUxNVzNRS1B0N3BfNlM2WnZZYURvek5xLTFaMy13U3dnWTVvVnAwYl9SUWZ3eHl0MGxxTF94YmJBZjVqVEZZUERvUzI0dFBtcG05ZXpoQWhjbFhIM1BKOEh4OVlkOHp4aXB1Um8wSDRGTGJldS11ZmpodFA5UVcxVVZWZ3V4VVJnVmVBX05hVVJ4cjludFZXak9ONVhvYU5hSGtNcGFzTjNrcDlYOVhUNjU0UUFsejgyU0EybFZNZEVOMFV1bjFaWFFYTg?oc=5",
-   "n": 4,
+   "n": 3,
    "text": "Regulation headline, Feb 2022: \"Lowest calorie tonic water brand in India with max fizz, crafted to be had with any fine spirit or by itself!\" (HospiBuz)."
   },
   {
    "link": "#entrants",
-   "n": 5,
+   "n": 4,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tonic water and mixers."
   }
  ],
- "facts_hash": "f9360abd02b0",
+ "facts_hash": "e6261984785b",
  "id": "mixers",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -36,31 +31,25 @@
    "facts": [
     2
    ],
-   "text": "Ochre Spirits is the only company named in business headlines regarding tonic water and mixers in the last 12 months."
+   "text": "Ochre Spirits is the company most often named in business headlines regarding tonic water and mixers in India over the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "In September 2026, Ochre Spirits launched a D2C business with cocktail mixers targeting India's USD 621M market."
+   "text": "A regulation headline from February 2022 highlighted a low calorie tonic water brand crafted to be had with any fine spirit or by itself!"
   },
   {
    "facts": [
     4
    ],
-   "text": "A February 2022 headline described a lowest calorie tonic water brand in India crafted to be had with any fine spirit or by itself!"
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tonic water and mixers in the last 12 months."
   },
   {
    "facts": [
     1
    ],
-   "text": "The English Wikipedia article 'Tonic water' saw 228,974 readers in the last 12 months, which is -36% vs the 12 months before."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tonic water and mixers."
+   "text": "Readership of the English Wikipedia article 'Tonic water' was 228,974 in the last 12 months, which is -36% vs the 12 months before."
   }
  ]
 }

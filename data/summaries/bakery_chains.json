@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T21:38:26+00:00",
+ "at": "2026-12-25T13:11:20+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -23,12 +23,17 @@
    "text": "Companies named most often in business headlines in the last 12 months: Aditya Birla New Age Hospitality (1), Julien (1), Theobroma (1)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOWlaams3OGEtNjY2Yk9nbXhuTjRkRm5MLWtOajBDcDRKeFAtdHZJYjhzWTBka044U1ZpMlB0Y1pmV3NXeUhzWGtOTVFHLWVDYnR4UjdiUnNmTGtKRzQ0dVNESWRfWGR0bzA2elRtYmJkNmhtYWJxR3AtaGNBVXJyWHZ6Vnp3WGdfajVDWThKTUtjckM3X3ozTlFrNVYxNzcwVFJ0ZlNqUXJPeTkwUjVjVUh1OHZiYmhRTWphMzc5bXktbkZ3SlZnRDk5WG1kblhsdEtyYlhOWW9ycmxWQTB2clF6V1ppdjhYY01EM3pKTdIB9AFBVV95cUxOMkR4OUNmRG4xU093WnM1eWFBY1M5MTZJRG9kSmQ3bUE0WEhXTGRvNTJfdnlTc3U4LXM5THpJWlBBbWdJMTk2U2Z1RXd3bDNfYlM4RDZNNmpJblFsT0NBa05hZ0xCd1VpZ3BPLVptTWpRNm9KRXFpaWRDSkVlQ040dW1TVzVBVy11V1FwNXFfb3dfTEdWeUR5RzA2dktVcXdwcHZYU2tJZmRuZV9Ld0tlN3BndTFsenp6UGVjX1Vmek1BV2JHZzMyMTVfMl9OX2RHOVlfNk0zWGhuSmRzNlB1WnVFMkZaMDZodU4xbFpTMHhSdXBJ?oc=5",
    "n": 5,
+   "text": "Regulation headline, Dec 2026: \"Cacaote brings its world of fine chocolate and patisserie to Mumbai this Christmas\" (ETHospitalityWorld)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bakery chains and patisseries."
   }
  ],
- "facts_hash": "6c363edb633f",
+ "facts_hash": "9ae9c22de820",
  "id": "bakery_chains",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -40,9 +45,15 @@
   },
   {
    "facts": [
-    1
+    4
    ],
-   "text": "Bakery chains and patisseries did 9 points better than a typical product while the median product changed -27%."
+   "text": "Companies named most often in business headlines in the last 12 months include Aditya Birla New Age Hospitality (1), Julien (1), and Theobroma (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A regulation headline from Dec 2026 states that 'Cacaote brings its world of fine chocolate and patisserie to Mumbai this Christmas'."
   },
   {
    "facts": [
@@ -52,13 +63,7 @@
   },
   {
    "facts": [
-    4
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include Aditya Birla New Age Hospitality (1), Julien (1), and Theobroma (1)."
-  },
-  {
-   "facts": [
-    5
+    6
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bakery chains and patisseries."
   }

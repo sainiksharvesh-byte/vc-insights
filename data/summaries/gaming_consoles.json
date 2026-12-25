@@ -1,6 +1,6 @@
 {
- "at": "2026-12-19T12:03:59+00:00",
- "dropped": 0,
+ "at": "2026-12-25T13:37:06+00:00",
+ "dropped": 2,
  "facts": [
   {
    "link": "#trends",
@@ -10,7 +10,7 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: GTA 6 (6), PS5 (5), Switch (3), Sony (2), GTA VI (1), Free Fire India (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: GTA 6 (6), PS5 (5), Switch (3), Microsoft (2), Sony (2), GTA VI (1)."
   },
   {
    "link": "#entrants",
@@ -53,43 +53,38 @@
    "text": "Launch headline, Nov 2026: \"GTA 6 Launch: When Can PS5, Xbox Players Start Playing In India?\" (NDTV Profit)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVWtQRVNxVm5VMEpRdUlSRExaZWZHZ3ZmU3l4ZnJrZlM4cjlJOEZEUHI1T0FldTNoQjNhWDA4YS1sODRON3YxNmxpUFR3ZUozQ0xZZHJ0ck9rMkZLd200amNXbHdaQUJuV0pRcGNoUDFvNlF3aGVwSXpRMEhJcW40VkdEMFhmTXd2RlJNSzljX2xNNGFaMC1TQU95aG9WZ1pzSWRWMjBrVlBRRkVsUkRYT0s2eVhMRmdHaGdZdFAzNTdLMnR1RU1zRjBqNWhmSDRQREVxMjJ2aWljWndUN09UM21wY0JSbnd0bmhCS9IB8gFBVV95cUxPVjNKcWNfS3hHeVhRQy1BQzNOUnVyeWpFTlhkM2Nud3Q4M0pGbWNMMXdoMHBiZFVTX3dULTlXclJDLVMyOVlKRUQ4dEVaVHF0bmRQWWxaV2laT1N5UUZzcE5Oby1ZdnBERXBfZC1TQktBN1FxNFM5XzhKUEtyQzBqU2pIRldGY3k0b2VycW85eXZpSmw4d1VSdTVoWDZBY2ZoOHd0Q3NtZHNRR0dVZmxFdzVpVVNfSk9KaV9YYUVUVXRvQVhwUUozLWFEMlA3cktJbEU2eWp6dUw1NFFPM3J1enhFZGxxVW1iUEN3UjByN25XZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUHlBQ3hGRC1yYkZMRmh3bzdmbTM2c2FIQ1JoY2ZzRUtDZ1FCVEY2aFBBVlZIRzYtaUVfU3lUT0pMTDZCVUZzbzJPZnV3bEtlRFBtQ29WdGZfN2hIYmhocm9tT1JtdmhYQmU1TDRpMjlvMWJsdU55YzM1ekZ5ZE9MZ2c1V3c4NlNVcjR6akFtRDdSeElIMFRXbVpHVnpYdzE1T3Y4TkR0a1A5VHV3d0ppbjRQa1lPRVlmeDk3MXZ1M0VLNFVaYjRua1FtT1hUaFJTSmNYVnNuNE7SAdgBQVVfeXFMUFB5QUN4RkQtcmJGTEZod283Zm0zNnNhSENSaGNmc0VLQ2dRQlRGNmhQQVZWSEc2LWlFX1N5VE9KTEw2QlVGc28yT2Z1d2xLZURQbUNvVnRmXzdoSGJoaHJvbU9SbXZoWEJlNUw0aTI5bzFibHVOeWMzNXpGeWRPTGdnNVd3ODZTVXI0empBbUQ3UnhJSDBUV21aR1Z6WHcxNU92OE5EdGtQOVR1d3dKaW40UGtZT0VZZng5NzF2dTNFSzRVWmI0bmtRbU9YVGhSU0pjWFZzbjRO?oc=5",
    "n": 11,
+   "text": "Regulation headline, Dec 2026: \"Italy regulator probes Google and Microsoft over AI and Xbox gaming\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVWtQRVNxVm5VMEpRdUlSRExaZWZHZ3ZmU3l4ZnJrZlM4cjlJOEZEUHI1T0FldTNoQjNhWDA4YS1sODRON3YxNmxpUFR3ZUozQ0xZZHJ0ck9rMkZLd200amNXbHdaQUJuV0pRcGNoUDFvNlF3aGVwSXpRMEhJcW40VkdEMFhmTXd2RlJNSzljX2xNNGFaMC1TQU95aG9WZ1pzSWRWMjBrVlBRRkVsUkRYT0s2eVhMRmdHaGdZdFAzNTdLMnR1RU1zRjBqNWhmSDRQREVxMjJ2aWljWndUN09UM21wY0JSbnd0bmhCS9IB8gFBVV95cUxPVjNKcWNfS3hHeVhRQy1BQzNOUnVyeWpFTlhkM2Nud3Q4M0pGbWNMMXdoMHBiZFVTX3dULTlXclJDLVMyOVlKRUQ4dEVaVHF0bmRQWWxaV2laT1N5UUZzcE5Oby1ZdnBERXBfZC1TQktBN1FxNFM5XzhKUEtyQzBqU2pIRldGY3k0b2VycW85eXZpSmw4d1VSdTVoWDZBY2ZoOHd0Q3NtZHNRR0dVZmxFdzVpVVNfSk9KaV9YYUVUVXRvQVhwUUozLWFEMlA3cktJbEU2eWp6dUw1NFFPM3J1enhFZGxxVW1iUEN3UjByN25XZw?oc=5",
+   "n": 12,
    "text": "Regulation headline, Aug 2026: \"Delhi High Court restrains Bihar-based firm from using ‘Nintendo India’ name in trademark dispute\" (Storyboard18)."
   },
   {
    "link": "#entrants",
-   "n": 12,
+   "n": 13,
    "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 6 new brands named for Gaming consoles and accessories."
   }
  ],
- "facts_hash": "810999046e03",
+ "facts_hash": "de0aa5b46530",
  "id": "gaming_consoles",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    7
    ],
-   "text": "Gaming consoles and accessories performed 3 points better than a typical product while readership of related articles fell by 24%."
+   "text": "In India, gaming console interest is rising relative to typical products as GTA VI launches in November 2026 with PS5 and Xbox prices starting at ₹5,999."
   },
   {
    "facts": [
-    2
+    1,
+    13
    ],
-   "text": "Headlines in the last 12 months frequently mention GTA 6, PS5, Switch, Sony, GTA VI, and Free Fire India."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "New brands named include GTA VI, Project Helix, XP Division, PS5 Pro, and GeForce Now with launch dates ranging from Feb 2026 to Nov 2026."
-  },
-  {
-   "facts": [
-    12
-   ],
-   "text": "The database holds 3 funding, M&A or IPO headlines and 6 new brands named for this category in the last 12 months."
+   "text": "The category shows 3 funding or M&A headlines and 6 new brands in the last 12 months, with readership for video game consoles dropping 24% yet performing 3 points better than the median product."
   }
  ]
 }

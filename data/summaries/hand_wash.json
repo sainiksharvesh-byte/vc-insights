@@ -1,6 +1,6 @@
 {
- "at": "2026-12-13T21:16:22+00:00",
- "dropped": 0,
+ "at": "2026-12-25T13:38:55+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -38,12 +38,17 @@
    "text": "Launch headline, Nov 2026: \"Dettol launches Original Foaming Handwash, promises 10X better germ protection\" (Indian Television Dot Com)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSVNndVFBM0F0QUJBNjFVNWZvMW9ETFRKQ1h6TUNnRUdBc2kyZjNYenB2SjQ5TjR4TE4zVktCUlVxcHYyRXB0MmJlVU5WUUoyVWhNZ1pGZkdmMXdJU3o4SEZQQlBfY1RZYlR5b0tReWNnZXk5cXVUQWtSczBBMXZxUmM2MFhEV2VMWjRMd041VWZOWVdCR3poZVV6dWxMYlZIZ2FPSkx5UXluOFpqbHpqMGpaRzdKXzNvTjhXVmI5WTM1bGxjZGdKYWdsTHJaX0U1VEpMaUhLS3oyS3NZWVNLSllDcUN4Rm9jdlNXcTgzONIB9AFBVV95cUxOOFhUbjdWM25RV0xra2hqUXRsVjZiaEtoMmlQZFpybGZLTnJ5WE1rTE9rWU5tR0VjWWZhdVNxdlZGeHdCWjR0X0M2bUhRWEdJQ3JKdXllVWNXMzdSZ0hmMW1ZUkRlX2MwQWFCc1VQMkIwNi1kYllpMHNQMDlGbzlkVGpNTnBCQmNNa2lQUEZYRFgtMmg4LUZyNWY5RkdkZWVENVA3NUdxUHBHeVdqNVN2VURGXzI0RW1OaWFPb1p6M0dGM1hYdVh3UVViY3RHZzFSeExjTWczZUVKSVBxblpSY3VXSGRNNGJuMHBfZWRzbmcydlZp?oc=5",
    "n": 8,
+   "text": "Regulation headline, Dec 2026: \"Drug regulator weighs cancelling hand sanitiser makers’ licences over misuse as liquor substitute\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Hand wash and sanitiser."
   }
  ],
- "facts_hash": "1376a9872a6f",
+ "facts_hash": "ff5b36749df2",
  "id": "hand_wash",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,24 +61,22 @@
   },
   {
    "facts": [
-    4,
-    5,
-    6,
-    7
-   ],
-   "text": "The most active company named in business headlines is Dettol (3), which launched a new Original Foaming Handwash in Nov 2026."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "According to research findings, habit and familiarity (2 papers) are the most often named drivers of buying, followed by health and safety (1 papers)."
+   "text": "According to research findings, habit and familiarity are named most often as drivers of buying, followed by health and safety and income, age and demographics."
   },
   {
    "facts": [
-    8
+    4,
+    5
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Hand wash and sanitiser."
+   "text": "Dettol is the company named most often in business headlines in the last 12 months with 3 mentions and was called new in Nov 2026."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Hand wash and sanitiser in the last 12 months."
   }
  ]
 }

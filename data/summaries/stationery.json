@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T17:37:30+00:00",
+ "at": "2026-12-25T14:19:18+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -38,14 +38,14 @@
    "text": "Launch headline, Oct 2026: \"XECH Everyday Organisers Launches Prakriti Stationery and Rice Husk Desk Accessories in India\" (PC-Tablet)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE9lUDREd3ZNeFhuOXpQM1hobjQwRzZodkd2U19pVS1aQ1BRWmpmazBmZFl4WXdCUXpSVHFhMEhPdl92TXFaa0h1R0dVTnk1bDUzcUZyblFIOW56dnh5NEd1RUZVZVVNMXgzRVhRaDVuekNIVURqUnlkbEhwMDh4ZER5XzFleEhZQTdWLXVBT1dzTjE5b0tmZGxMUmw2YlNZXzFOei00a0NiM2MxQnNMNXlzTUUyMGs?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQUx0eVlFLV9jeWZuVEl0bDV5LXdlcml6ajkyeW0wNkxSTTQtaVJ2d0pZVEI4OTR6c0lFb3Y0MTB0ZXBid3g3R2pNMFotR2JTUFNZUzFac1JGZC1kTEkydy1ONlh4dzEyWkw5ZWpDOF8zampNRHlLb1NBTmE3UGwzYXgtQTBKdTRmZ0RBR3dCSFVLZldBUURPVEdHVEpxc21zQXA2NWtiSmFRdDktY2ExNFpZSmU1VFJHU3hFbzl4ZFpzMmVxZl9mVVlTRWhfNjUxbzRXYkNMRE54RlY5bGNaZGJaQ2oxMDVDM1ZReUdTdnBSY0xmREJFY1BnOENtcW5SS0hB?oc=5",
    "n": 8,
-   "text": "Regulation headline, Jan 2026: \"Dr Reddy's gets regulatory nod to sell generic Ozempic in India, targets 12 million pens in first year\" (Reuters)."
+   "text": "Regulation headline, Oct 2026: \"EaseMyTrip founder Nishant Pitti pens emotional note after court orders interim injunction against offending publications\" (ANI News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhVFZDZ09HZFpJM3k5QWgxbThja19PVEQ3Q0Qtdy1zaXVjVHFvWV9Dd2ppSWRYUTFZVV91T3ctNWFtVk1tLVlxcjhBYUxMQU90YXlfNnIxRXhyUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE9lUDREd3ZNeFhuOXpQM1hobjQwRzZodkd2U19pVS1aQ1BRWmpmazBmZFl4WXdCUXpSVHFhMEhPdl92TXFaa0h1R0dVTnk1bDUzcUZyblFIOW56dnh5NEd1RUZVZVVNMXgzRVhRaDVuekNIVURqUnlkbEhwMDh4ZER5XzFleEhZQTdWLXVBT1dzTjE5b0tmZGxMUmw2YlNZXzFOei00a0NiM2MxQnNMNXlzTUUyMGs?oc=5",
    "n": 9,
-   "text": "Regulation headline, Sep 2025: \"GST: India makes ACs, tea, school supplies cheaper to mitigate shock of US tariffs\" (BBC)."
+   "text": "Regulation headline, Jan 2026: \"Dr Reddy's gets regulatory nod to sell generic Ozempic in India, targets 12 million pens in first year\" (Reuters)."
   },
   {
    "link": "#entrants",
@@ -53,7 +53,7 @@
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Stationery and school supplies."
   }
  ],
- "facts_hash": "e5cd24dfa046",
+ "facts_hash": "8249ba91592a",
  "id": "stationery",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -80,13 +80,13 @@
     5,
     6
    ],
-   "text": "M&A headlines from Jun 2026 state 'Reynolds Pens India: DOMS Industries acquires 'Iconic' brand's assets, stock zooms 6%' and Mar 2026 states 'DOMS Industries Completes Additional 6.5% Stake Acquisition in Pioneer Stationery for ₹5.54 Crores'."
+   "text": "M&A activity includes Reynolds Pens India where DOMS Industries acquires 'Iconic' brand's assets, stock zooms 6% in Jun 2026, and DOMS Industries Completes Additional 6.5% Stake Acquisition in Pioneer Stationery for ₹5.54 Crores in Mar 2026."
   },
   {
    "facts": [
     7
    ],
-   "text": "A launch headline from Oct 2026 states 'XECH Everyday Organisers Launches Prakriti Stationery and Rice Husk Desk Accessories in India'."
+   "text": "XECH Everyday Organisers Launches Prakriti Stationery and Rice Husk Desk Accessories in India in Oct 2026."
   },
   {
    "facts": [

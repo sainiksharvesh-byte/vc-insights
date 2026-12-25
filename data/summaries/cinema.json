@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T11:42:15+00:00",
+ "at": "2026-12-25T13:18:48+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Spider-Man (7), Sony India (4), FX5 (2), Ramayana (2), PVR INOX (2), Avengers: Endgame (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: PVR INOX (7), Spider-Man (7), Sony India (5), Ramayana (3), BookMyShow (2), KKR (2)."
   },
   {
    "link": "#entrants",
@@ -28,42 +28,52 @@
    "text": "Brands the news calls new in the last 12 months: Sony India (Nov 2026), Spider-Man (Aug 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHZyX3ZuQlpaV2RjaUhzUkNXMUhUVjVQWUwxSEVHUkdNTnRPNE9CS3hsQk16d29iZkRUZHJaU3JJUHduSkVsc0hrakJIZmhWZ1l0eHdxeDZwUDZzNkF5N0xOSFZOdUppcnFIMi1oY0FUUzdhQ1lweEU1N0Izd0h2YTlDNEZ2bHI0anJLN2U5blktMnJDYjZwMw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVGFneHBReU9yVi0tM2haQS1IU3FNSVp6Sk9DVmZfLUxyVkd1SkFQYWdGR044bDNJRDB2UmJPTkt4cktGS01iNUtyaVdYNFJ5RFo0M25nMGdxNEhrM0N0ZHMwa0RMZnFEVWFtcDNlcTA2aFNqd09KcTVTN1V3cTN3OUFsU1hjamdBcm5mWk8zRFZnaXQ1ZlBzdEQwdkU5T1dqbEdscV84cTVuVnJORUVjeGR0WmxaN3ZXMVMza09sSFhHbTgwU0HSAcYBQVVfeXFMUFRhZ3hwUXlPclYtLTNoWkEtSFNxTUlaekpPQ1ZmXy1MclZHdUpBUGFnRkdOOGwzSUQwdlJiT05LeHJLRktNYjVLcmlXWDRSeURaNDNuZzBncTRIazNDdGRzMGtETGZxRFVhbXAzZXEwNmhTandPSnE1UzdVd3EzdzlBbFNYY2pnQXJuZlpPM0RWZ2l0NWZQc3REMHZFOU9XamxHbHFfOHE1blZyTkVFY3hkdFpsWjd2VzFTM2tPbEhYR204MFNB?oc=5",
    "n": 6,
+   "text": "Funding headline, Dec 2026: \"BookMyShow valuation: KKR round at 32x profit, live events 41% of revenue\" (BMI)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaE9yamhMdUNSSlNHa0RLbVRyb2gyYkl1SVpfNHR1NmNSMEZJdWNCRnJ3TTVNVXA2c1o4VHBOZnIxXzJ0MW13aFQtdlpSc2xWVHF1Q0I5aU8wbTNGT2JpTUhOTXhDMjZtdkI5MWowZzdHTHFuRlExTTZMVHI3MDBQREV0QzFfOGZKMF9kZ3BZdTJramlt?oc=5",
+   "n": 7,
+   "text": "M&A headline, Dec 2026: \"India’s Zee Entertainment Acquires a Controlling Stake in White Fox for $2.3M\" (Digital Music News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHZyX3ZuQlpaV2RjaUhzUkNXMUhUVjVQWUwxSEVHUkdNTnRPNE9CS3hsQk16d29iZkRUZHJaU3JJUHduSkVsc0hrakJIZmhWZ1l0eHdxeDZwUDZzNkF5N0xOSFZOdUppcnFIMi1oY0FUUzdhQ1lweEU1N0Izd0h2YTlDNEZ2bHI0anJLN2U5blktMnJDYjZwMw?oc=5",
+   "n": 8,
    "text": "IPO headline, Sep 2026: \"NSE IPO gets green light, West Asia changes India's energy map and regional cinema shines -- Editor’s Picks from Moneycontrol\" (LinkedIn)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbkNCblJfRDJZODJEOTNNWWxVb2pPbzh1X0ZoanFPbEhHd2JvQ1p3a01wMGg5VEZucHpXdVh3MlR3V3F0eGpfbWtSQzRab1hFYVJEd0JQMmtQbnBPdS0zbm9WOUpZT3VVa05MMVBVZEgza0VxRFdmSmcwS2NDdllzNTJ4YV9SUTBxQndCWERxb1lQWHVtN0YtQnFsZ0huWnJJNXU5eEFLc0FTNFFjLTU0RGh4V3kzS2ttcWhUWWhRNm9uNFFDeUd3N1BsR3ExRVhVd2RJdNIB2wFBVV95cUxQc09fa05LQzRMRWdyd0k5cDdPNkJvTUJDcW5fdGhKdUd1MWpJWXBOUko0NGpuUlQzd05Gc1kwYW5MOVBpa2FrRTM2RVRxS1RNN0REeUNWdE11LW15NjV4SnZMdGFLaUdGRi1IZ2lpZnRhclIzUG1jMXNtX2JDT2VOSWk5SVIwcnBPTXlfQ2pCakFGeWxmdzkxeHhTS0pxalplZFRfaV9Bek55TnBJUjhDZFhla2QzM0h1NktzUEtaVWVBTEJzZnQzRWtrd2pXcXdESlJQU1dRankwM2M?oc=5",
-   "n": 7,
+   "n": 9,
    "text": "M&A headline, Aug 2026: \"KKR to buy minority stake in BookMyShow amid India’s live events boom\" (BusinessLine)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS196cFNVYWJsbXZ1dFVNU0dzVUhvU2tLcHo3aGRyOXA1TDg1VXpKTGdGSUdLMDd2UTEzbENvWng3dkJUWVlWZmFqZEFBb1hCeEViQW40eVlIQ21CdFFkVzlVSklnR1JoNFNETkNyemNhRVZCdjdmWlhROGFxRWd5NG94clFUX1ZnTXFPX1BYSjAwVTVBZm5RUmhR?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"PVR INOX Launches New Multiplex In Gurugram To Expand Screen Network\" (Sahi)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUVVUWlhiMFplUmpNODNlS0E1bW52YmpRMV90TEo2WXdHUl9DRFdUdS1YdlJwQXAyVHB0U3oxWU4zbHprOTQ5YUZzeTJ6djJRWDNRbnducHRJeWJRbS1lNHZKV3hIb2hnZWp3ZGZtUnM0VzZGU3NmbFpHaC1ldEVqQTF4a2x1YmVTMDhORUhJZERlVW94MHhwVDZuamlzNFJFeDRJZDVfNHBkSmsxSkFJQTJteTZNMEZPUk9DdVpZWjNPM3pCU0VUQ21MNHlreFps?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Sony India Launches FX5 Cinema Camera with A Lot of Firsts For the System | Asian Photography - photography\" (Magzter)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JdmJ5QS1ZX1dIbWoxWU1rOVBnVkh6R3pINjVjUndYaXVJVnNubmNuT3lwTTRJbVRjaU1ZWXNadWxmVEN3RjJZNnZ1TnppcXpIaW1FVWVtTWdYdGNlekJNbnY4bUJhMHM5UDJ5T2JIRVhiTjl6bW5aN21XRGE?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Cinnamon Box Office Launches Colombo’s New Event Calendar\" (https://safariindia.com/)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzZGZVhXSnJjc2ZjMEpSSUlyWW5WaHJUcDFpZV93QS1VbDN5Mi00b3dVYnY1NkFZQlAyU2pNYU1OVEJpWDlRZlNuNnVOdGYwR3Y4LXlRVGNtVm8weEFITnVoUkxwX0dQZjlzWmpqaU1QY0VfVWVmbnZ6RmdvRjRFNm9nNWFFRU5kdm0ya1hacTNkWXhIWUVfV3hzdEprT3JCSmI2dVFVR2dZeGl2aHNKNTNBYVEzWVdER0laYU5QdFpyaGhCWFlNZUxPUUI4MDUtRHg4UmRoMNIB1wFBVV95cUxPQzZGZVhXSnJjc2ZjMEpSSUlyWW5WaHJUcDFpZV93QS1VbDN5Mi00b3dVYnY1NkFZQlAyU2pNYU1OVEJpWDlRZlNuNnVOdGYwR3Y4LXlRVGNtVm8weEFITnVoUkxwX0dQZjlzWmpqaU1QY0VfVWVmbnZ6RmdvRjRFNm9nNWFFRU5kdm0ya1hacTNkWXhIWUVfV3hzdEprT3JCSmI2dVFVR2dZeGl2aHNKNTNBYVEzWVdER0laYU5QdFpyaGhCWFlNZUxPUUI4MDUtRHg4UmRoMA?oc=5",
-   "n": 8,
+   "n": 13,
    "text": "Launch headline, Dec 2026: \"Sony India Introduces FX5, a Cinema Line Camera with Internal RAW Recording and Open Gate Shooting\" (TheWire.in)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPams2ZnVJaE84Q3k3bDkxQ2tDb0lZLTFzV2xlcjJPcThjQW5mb3ZNMWtnUnlOQWFrRE82YjZRbDhDTDJpOU9VczhqYzk2aG8tS3hXVEctdFMtRnNZZ05sWk5CZVI4Qkx1bEsyblZFX3FZTVZGNzA1SmMyb2llOEFoWlg0S3JGNmZOaHBIMWhraE1UZy1OTkZVYnh1dGdTSUlZVDBZd3FIc1dZTnpvRmQteWFmRUEtLXRRbHdrS3dsVXlWdi0wRTVIUVBycw?oc=5",
-   "n": 9,
-   "text": "Launch headline, Dec 2026: \"Ramayana Box Office: Ranbir Kapoor and Yash Starrer Eyes Entry Into India's Exclusive Rs 1,100 Crore Club\" (Sacnilk)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaUpQNmZvUkphcnYxZUdvSUJWSFVTTXR1d2l3N3NqYVk0MmxXQ3VaVlJGNnVXYWxMaDF0Wm9Wd3BNN0VOVnNRc0ExNm11OTh6SkZOTkdUVkh0T3pTLWhtUG5nbGF1azNpOWI3YW9EajRnN0JoTE5rS3dvNDh3bHZUTmwzdWVBaXFzeWNJWk5nQzBGcEpXUjJnQVNvMENUN3pIejhfR2xNN3RETHZSdEhsWnpYSnVaZmp2VV9EODBUaXpVQ1FVS05HamR6QzNWSW5SR0V6aDN3bEx6TURiMllSNkswa1AzM1p2bUdPNlpVUGcwUEs2OVE?oc=5",
-   "n": 10,
-   "text": "Launch headline, Dec 2026: \"Dune 3 India Box Office Day 1 Advance Booking (5 Days To Go): With 40K Sold Tickets - Already Enters Top 10 Hollywood Openers Of 2026!\" (Koimoi)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSV9LM0NKTWItbFBvaDZKMUxiSlpPc3hLa2tzMVFxX3hpMWlCMDIyUHZDOWxRLVJQYVFaSHR3T0JWZzlFOGo2R2VUQkJ0UFhXY2xvbDRkTzNzVFlXTkdFVkVXZVBBWHNmdkJ1LThCbWdEeDVfa0FyMVh0dmo0dU1UTWhEVFpiY3BXMk9DUmp0NnFqR2tSbUM3SER4U25LUTdBZEtNbFJkWGxmY0dP?oc=5",
-   "n": 11,
-   "text": "Launch headline, Dec 2026: \"PVR INOX unveils new four-screen multiplex at HSR ARC Mall in Hyderabad\" (Business Upturn)."
-  },
-  {
    "link": "#entrants",
-   "n": 12,
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Cinema and live events."
+   "n": 14,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 2 new brands named for Cinema and live events."
   }
  ],
- "facts_hash": "dbf541356bf2",
+ "facts_hash": "5661c8a31bc1",
  "id": "cinema",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -83,7 +93,7 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Spider-Man (7), Sony India (4), FX5 (2), Ramayana (2), PVR INOX (2), and Avengers: Endgame (2)."
+   "text": "Companies named most often in business headlines in the last 12 months include PVR INOX (7), Spider-Man (7), Sony India (5), Ramayana (3), BookMyShow (2), and KKR (2)."
   },
   {
    "facts": [
@@ -93,9 +103,9 @@
   },
   {
    "facts": [
-    12
+    14
    ],
-   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Cinema and live events."
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 2 new brands named for Cinema and live events."
   }
  ]
 }

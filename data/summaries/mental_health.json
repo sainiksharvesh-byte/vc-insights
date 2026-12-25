@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:27:50+00:00",
+ "at": "2026-12-25T13:52:13+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,84 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Mental health and therapy apps are in the database; 2 were published since 2024."
+   "text": "9 research papers on Indian consumers of Mental health and therapy apps are in the database; 6 were published since 2024. Research output on the topic changed +227% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); price and affordability (2 papers); convenience and availability (1 papers); social media and influencers (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (7 papers); price and affordability (5 papers); perceived risk, privacy and security (2 papers); family, friends and social influence (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Kissht (1), Sychedelic (1), Cycle Pure Agarbathi (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mental health and therapy apps."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Kissht Mitra (Oct 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmRSRUtHZ1lCZlBmR214UmJ6SmoxZ1VWRFBwbDBsSzBiOWtzTkMxenZRYTVfRW5RQ2FFVzdndVo2Wk01MEl4azFKaUNWall0enlBYXZMWDFWZE5MRjdFTElIbkMwN3BTRWQ1dTk4X0twVTN0REQ5ajRubDNJaUZsQWZ4SXk4cWNXYlJMU0xvUDRmcXpYblM3RA?oc=5",
+   "n": 6,
+   "text": "Funding headline, May 2026: \"Sychedelic Bags $3.5 Mn To Build AI-Powered Mental Wellness Headphones\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjAxQzNKWlZkLXhFUEI3T2pCT0VHNmZic25BODh2UlN6VWh2U1NlRDhycGlvNjJXVjd4Tjd5c1kzQmMzWm9jT1FiR29yWV9QaGVfV1hHVHZReTVhd0dSekc5R1FDZ0RrMUJKTFJuTGVxRWpNQmRLTmVzdHYweURYbTRINERCcEM4eHhjMHpPZkZOSi1VTWZwb1ltd3AyOHBkbmc?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"Kissht launches Kissht Mitra, a mental wellness program for its employees\" (Newspatrolling.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Mental health and therapy apps."
   }
  ],
- "facts_hash": "98b0eae937d1",
+ "facts_hash": "e1e80af8b455",
  "id": "mental_health",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of English Wikipedia articles on online counseling fell by 48% in the last 12 months, with Mental health and therapy apps performing 21 points worse than a typical product."
+   "text": "Research output on Indian consumers of Mental health and therapy apps changed +227% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name health and safety as the most frequent driver of buying, followed by price and affordability, convenience and availability, and social media and influencers."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (7 papers), price and affordability (5 papers), perceived risk, privacy and security (2 papers), and family, friends and social influence (2 papers)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Mental health and therapy apps."
   },
   {
    "facts": [
     4
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mental health and therapy apps in the last 12 months."
+   "text": "Companies named most often in business headlines in the last 12 months are Kissht (1), Sychedelic (1), Cycle Pure Agarbathi (1)."
   },
   {
    "facts": [
-    2
+    5
    ],
-   "text": "There are 3 research papers on Indian consumers of Mental health and therapy apps in the database, with 2 published since 2024."
+   "text": "Brands the news calls new in the last 12 months include Kissht Mitra (Oct 2026)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "A funding headline, May 2026 states \"Sychedelic Bags $3.5 Mn To Build AI-Powered Mental Wellness Headphones\" (Inc42)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "A launch headline, Oct 2026 states \"Kissht launches Kissht Mitra, a mental wellness program for its employees\" (Newspatrolling.com)."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:43:14+00:00",
+ "at": "2026-12-25T13:50:20+00:00",
  "dropped": 1,
  "facts": [
   {
@@ -15,7 +15,7 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Riceē (1), Maybelline New York (1), Nykaa (1), Ro & Co Beauty (1), MARS Cosmetics (1), Cloud Kiss (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Riceē (1), Maybelline New York (1), Nykaa (1), Ro & Co Beauty (1)."
   },
   {
    "link": "#entrants",
@@ -48,33 +48,27 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Lipstick and lip colour."
   }
  ],
- "facts_hash": "46658b663c96",
+ "facts_hash": "4699596bbac9",
  "id": "lipstick",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Lipstick and lip colour readership on English Wikipedia was 52,513 in the last 12 months, which is -22% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Lipstick and lip colour did 5 points better than a typical product."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Riceē, Maybelline New York, Nykaa, Ro & Co Beauty, MARS Cosmetics, and Cloud Kiss."
+   "text": "In the last 12 months, companies named most often in business headlines include Riceē (1), Maybelline New York (1), Nykaa (1), and Ro & Co Beauty (1)."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Lipstick' was 52,513 in the last 12 months, showing -22% vs the 12 months before."
   },
   {
    "facts": [
     9
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Lipstick and lip colour."
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Lipstick and lip colour in the last 12 months."
   }
  ]
 }

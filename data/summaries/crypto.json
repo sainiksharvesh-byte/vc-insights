@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T11:46:10+00:00",
+ "at": "2026-12-25T13:22:53+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: BitDelta (5), Binance (3), WazirX (3), Coinbase (2), CertiK (1), CryptoQuant (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: BitDelta (5), WazirX (4), Binance (3), Coinbase (2), Strategy (1), MSTR (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: PQB (Dec 2026), Fireblocks (Dec 2026), Jio (Oct 2026), Binance (May 2026), BitDelta (Apr 2026)."
+   "text": "Brands the news calls new in the last 12 months: PQB (Dec 2026), Fireblocks (Dec 2026), Jio (Oct 2026), Binance (May 2026), upGrad (May 2026), BitDelta (Apr 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2lMMWtCTlZ3OGhtQUlyM1VWbmZrQlhoWmc0OExqZVJGdWNzdzZVWUNhcVFXSVN0bUNEVWVnTTVrVVJ6X1hsQ1lUeTNrS3FyUGQ1dnJDSTBweUxMcWFJVFhKVERHQmNCaXdkRDY5b2lrdHIzSm94MXpuaWR3RGRpb0tmaTV0TlViWUNmeTNFWmlfZ0R1aHN4eHpoRFk3ZmRxNTdZTUU2OFJuX1JFRDNKeHVLWQ?oc=5",
@@ -53,42 +53,42 @@
    "text": "Funding headline, Jul 2026: \"Is Crypto Funding India’s Cockroach Protest? We Traced the Money\" (BeInCrypto)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFlpU3pIUWtPWnZGZnFBVnhfMldTZlRjTkRuMXo4VEhUSnMwck1paWtDZVdvN05PRENtaUlLR1pnSGdpOEZnckVXQk5XdmN5blVKYVFxN05xdmdER0xqbXByNkZ2cHhaaDNkTDhpMGlUNFNWU0RmWi1BaDZxS0pKQnNNcGhBNFZDREVYQ3BYOXY5WkpFY2hjOHh4NjJlMW0yRFlZMjZ5UXlLY3JSOWJ6V05EMDJ5QXRVdW1hUUVKcjNOZi1kdGdKaExUT2JwVmJQMk12cVRnYzR1UzVuNU9NVG1yWWZoMW4xYjVxM3lTT1RuM0Y0YVIwMVBGd9IBggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnpNZExEZElXTlcyZDVYNTRrMW9LeGlPbGcybTRiZmxoTGZ6dGdZUEpfQnBBd2NTMXBsZ3ZlODY4UXhqbzFXeXBWcFg4UTVzWmxBS1dyV0pWRUd1RDRKaHliSUNUc0VJZ1BPOFdLQXpXOG5odXRGN2cwRXNwTWwtX1JOdHVTNlZYYktjTUR3TVpBV3NWdVNrTXBmS2x0dmt2LThUTzJhdDIzVWFCeURnSGpDMDNEVkVhRW5n?oc=5",
    "n": 11,
+   "text": "Launch headline, Dec 2026: \"a16z Crypto Launches Binary Jolt as a New Hash-Based Approach to Post-Quantum Proofs\" (The Crypto Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbjUwcTZJX19NMzN2SUlpZUhtZTBjZDh4TVdKS1ZHUjdpV2N1dDJWQThBSTJSTHNnUDQwTTF4NHZwVlNyb2g5elVoOXEwX295NUljeGxrR2ktUU5kOWRxNmMzdlNyWkRiU2JFRjJNUjZPT0I2ZjNzT0RVRnFpSUJWOV9pLXIxYmpMQW4xZEctNTh5ak5oUExNcGhiQ0JzU0dnLWQtZW00ZGY1TU5mdGctX044cDZxS2JOMjVDUUFDRWxFbERqY0RRVlpuV2t0TUF4NUw1dUN0MXdjYU1LQ016ZmxBcjdFVE13Z3dDbEhmcmNiMVBESWp1OTVNR20yeHpXWnQtbkZwWjZUUjdVWWfSAZMCQVVfeXFMTlp2WEh0anZnTUxZSXhWcjEzOVd2RDFIekRvalBoeUU5OUVoeDdmbmVkd3JjNDFpM2FWd2NxeVJyajJmMDdBa2dzbGVHWGtlWGIwcEQxdnRSMFdBNkgxOVNuTzlfM0dFVVJVU3FjU3ZMRnV6QkV5eW5Jc0VVcmhVRDlhem1XcTRUSFRvREgxU2hwMU1ZU0ZtY1dwUDg2YzBhSlg4Z1NVcXBmYjZ4SVVEbWRCdVltdVV6bnNyY0xmaHF6TDhVNV81TkhMWkREZVJZRHRMUVJLRENzX19fQnBHdl9jY1htTlFVSG5vdGFsem9GbFg0M0kxOS1vM1U4dENGeHBrZ0cyZnBibGp3elpGNmR0M0k?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Ledger Launches Nano Gen5 in India With Enhanced Crypto Security and DeFi Access\" (Gadgets 360)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFlpU3pIUWtPWnZGZnFBVnhfMldTZlRjTkRuMXo4VEhUSnMwck1paWtDZVdvN05PRENtaUlLR1pnSGdpOEZnckVXQk5XdmN5blVKYVFxN05xdmdER0xqbXByNkZ2cHhaaDNkTDhpMGlUNFNWU0RmWi1BaDZxS0pKQnNNcGhBNFZDREVYQ3BYOXY5WkpFY2hjOHh4NjJlMW0yRFlZMjZ5UXlLY3JSOWJ6V05EMDJ5QXRVdW1hUUVKcjNOZi1kdGdKaExUT2JwVmJQMk12cVRnYzR1UzVuNU9NVG1yWWZoMW4xYjVxM3lTT1RuM0Y0YVIwMVBGd9IBggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanc?oc=5",
+   "n": 13,
    "text": "Launch headline, Dec 2026: \"Binance launches $10 million program to help crypto prepare for AI-driven encryption threats\" (The Indian Express)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRVg4eFlTUUR3UVdTaVZVRVpMT2kwTE0tckNyWUpBejRiSTJ6T0pfNTR6U2w2QW5ObGItcmp3eTZ0b3NvdVhPb2gyU25QRGhWZXU4YUYwVG84bGdueFgyTldTVXhHSUExZndEZnBVRXFPTWlmNFZFMDdMQ25YQ0Fyd2V6UjVvRFJNWmhBN1ZTYXdYR0JodjkyX3Nnck5lWmt1TkFsRF9mNTV5T0RQSW1z?oc=5",
-   "n": 12,
+   "n": 14,
    "text": "Launch headline, Dec 2026: \"11:11 | RBI's 50 Bps rate hike, Bitcoin's slide, Starlink's India launch and more\" (LinkedIn)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTF8xb1ZXLU9Ra0RwaWgycGhVRWFXSEhId19lUjUwN0tqTUpkZHptYUVJUEhxUjlFam83WVRWcUFzc051eDhUNUVVbFR0alNmblFxYk9vM2hJWTk5eWw5NmVEa2RlRG1GLW42alFlVDgzMC1NYUg4SENKUTBGVG9zbmR1Z0pLZXBNWFdrYkw5LV94YnM1RGphdFJDXzR0UUZXVlo0Z3MwTQ?oc=5",
-   "n": 13,
-   "text": "Launch headline, Dec 2026: \"Fireblocks Launches PQB as Bitcoin’s Quantum-Security Debate Grows\" (The Crypto Times)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2MtMkxNZm0wUmZ3ajdLZzRhXzUyX1RKNzVyTlAzTHRaNHYtUkVvbUF1VFJXdWswUUpKY1pVS3NtYWdJNlJWNUE5X3FsM2kxckxOMVVOd0hQV3pQNE1MZ1dCb09JUUJuWHkxTmlfSUFrcEgzODM2MHBBc0FLZWQ2MWxaUGZ1ME9rTGNPdWZ4djhxUFB2bnVfRl92aG1COTdFcXVqcngwZnBBTHpwYktjSFJ5MHVDQlVSNDFrUWRId3pqWVB1TzJNRnNJN0RBdFk?oc=5",
-   "n": 14,
-   "text": "Launch headline, Oct 2026: \"Unocoin Launches India's First Bitcoin Lending Service with Multisig Wallet Security\" (ANI News)."
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRVVjQUxCTlR3Rk1XR2pMcjFFMm9WczdLRTJPc2VCR2dMMnB0UGpXcmlFRE5OeFE4ZVJiWVRkSHRTdng4eC05cHJnbDc4X3FPeTJwTEVhbzJ6QXlVT0Q0bDVFaE1BYkpFMHNfOGFCa181djhvb3BnTVBGNmpDLXpESkNkNFRkcUlzWm9lTkZNX0RBRmZJN3JQclZZWjRJbkc2cGpGc3dFM0pqN0tuUm5ibzNqSTFGbzZRQ0ttUEpncUp4cjRyT0ZGSWZYSjZyVnhWeXdpd3hXZnMxLXNDTUczQ1h1blE2UUZaeU5ZNENkS0tzNWY2U3lGQVBDdUN2TzFX0gGGAkFVX3lxTE9pQ3BnTGU1NXVZT2lla2lQRTR5ZmN1bFpPZi1DQmpEclFSM0VGZE9oWnI3NHJHR0g4Nkw5RGxjYTI4N0UtRVMyRmQ1V080NW1HOWVHdl9PWURfLUwyWV9obG9YVnlxTmI3bWJUc2EwclVPeEJrVWRqWVNIbjFkdmhJcEhRRUs2Z1RBUmpHTlQycFFJREVUXzZtbXhVaWVlTGJQRWp3RWphOW9NQzQ1ZHRHYm50STlsMFREdFk3dzBQVnhhV3N5MmVqbDlUaUYtMVgzOFE5RGFkY2hnb0p2QnQ0MU9mMlVVRGpWejdlY1lTbzQ0SHBRUElQNEY1cUtOcElrU0RaeVE?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"ED traces Rs 14,000 crore in crypto transactions; findings could shape India's crypto regulations\" (Moneycontrol.com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa096d0NKT2RKX0E5S2pJRjBZY2lmcUR2dUkweU4wSlR0blNvZHJUSkdYYmg2d0xLU3ZtLUx4WVp3UzJJWHRwMWQweVpqTVh5T1ZPTG9EaU1Lek9jU0xPNGJWWUJsU0dWS0FRMDN4MTR6WVcyMW5LdWFEeWU1SHFQLW9Qd1d6b1FsUVg3VndVXzFVNzRXUkVsWXRwQWgtb2JRX1Vib2ROZ1U?oc=5",
-   "n": 15,
-   "text": "Regulation headline, Dec 2026: \"SEC Clears Nasdaq Rule for GraniteShares 3x Bitcoin and Ether ETFs\" (The Crypto Times)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0ZGeVlVNU1mZm9XOENzSnpWdU93VE1PUUlDTUlhVVA0aHdxdkdobmJsRWtsc3RYeEh2cFhXTG5Ld053NzB3QlJlMzhIMTJjcm1RQzZiRFJMa0NfMnJCSUhUNEJsWnM0djJnWjRTMHREOURjNUZ4TGp0amJuSlRaazk5cDNHYjlMc1BxMS1KVC1WckpwUHVmV0lGMXR1bVdocGw0cTdMQUhINmdOeXRhRVk2dw?oc=5",
    "n": 16,
-   "text": "Regulation headline, Dec 2026: \"US Crypto Regulation Explained: Clarity Act, Crypto Voters & What’s Next | Carrie Lyn\" (The Crypto Times)."
+   "text": "Regulation headline, Dec 2026: \"SEC Clears Nasdaq Rule for GraniteShares 3x Bitcoin and Ether ETFs\" (The Crypto Times)."
   },
   {
    "link": "#entrants",
    "n": 17,
-   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 5 new brands named for Crypto."
+   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 6 new brands named for Crypto."
   }
  ],
- "facts_hash": "c18f853acf4d",
+ "facts_hash": "a4f4ed04ee75",
  "id": "crypto",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -102,19 +102,19 @@
    "facts": [
     3
    ],
-   "text": "According to research findings, perceived risk, privacy and security are named most often as drivers of buying in 45 papers, followed by innovation and new features in 20 papers."
+   "text": "According to research findings, factors named most often as drivers of buying include perceived risk, privacy and security (45 papers), innovation and new features (20 papers), family, friends and social influence (16 papers), and price and affordability (16 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include BitDelta (5), Binance (3), WazirX (3), Coinbase (2), CertiK (1), and CryptoQuant (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are BitDelta (5), WazirX (4), Binance (3), Coinbase (2), Strategy (1), and MSTR (1)."
   },
   {
    "facts": [
     17
    ],
-   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 5 new brands named for Crypto."
+   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 6 new brands named for Crypto."
   }
  ]
 }

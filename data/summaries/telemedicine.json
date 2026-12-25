@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:50:18+00:00",
+ "at": "2026-12-25T14:20:44+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "65 research papers on Indian consumers of Telemedicine and online consultation are in the database; 38 were published since 2024."
+   "text": "145 research papers on Indian consumers of Telemedicine and online consultation are in the database; 82 were published since 2024. Research output on the topic changed +46% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (31 papers); quality and performance (15 papers); perceived risk, privacy and security (15 papers); income, age and demographics (14 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (65 papers); income, age and demographics (35 papers); perceived risk, privacy and security (25 papers); quality and performance (25 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: BLDE (1), Firstsource Solutions (1), TeleMedik (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: TMC (1), BLDE (1), Firstsource Solutions (1), TeleMedik (1)."
   },
   {
    "link": "#entrants",
@@ -33,44 +33,43 @@
    "text": "M&A headline, Jan 2026: \"Firstsource Solutions Acquires US Telehealth Firm TeleMedik for Up to $3 Million\" (India Infoline)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaTBKRG5sMmxPLXVpTFlhc01BWXFuMV9MNzRxUFRkekxOQ1cxYmUxWkkxSll0SmtrWEF3UU03bzkzbUdvY3otR0gtVml4VnZYZGlJZ3VyY2VNZDZTc3E5QUktUXIyZFk3VU9tWHE1eWk4cGRXNEk5MC1IMi1fMXFKNkxCWTFaY2VNRFBSOTc0TXRHQWlwdFp2TnBRNGd4Nk8teTZhT0dFSWMzRmhPbF9rN3d3S1VhT3BNZDFjTjJWZ1piaDV4UElSSEx0UjlKMTIyWUg1WW11OUdDZnpRNGhnUFNPX2dENGJkMlltZzJLMlpyaGxEV2dvX2RqOFBMbFI10gGGAkFVX3lxTFBqWHZCdC11T215dVVOczdwemgxNmtNc09CVHhZb2tlekFjUXlucG5LbVFjal9RNFJ4V1ZCUWcxbG5hTE9GeE81c0NEMmtVZWNpNGFCWU81TU9jQkEzU01xTlBuSkhjU0hLRDZHQTNIVTZJN1o5MzFIbkNVMGltQVZULUN2bUZfbC1tMmQ2VV9ZMElRTFZpN2FVNlpOQ1Q1ZnA4MVZRRkgyUEhtLVM2VWdrYnJodHlmUm44dXlUUjZVSHhYZE5uUHQ5bk5YeGVSTUhYX1hKQVVXbmVVVlpycVAxeDFFSnR2WXI0c3NPd0NlY1F0cGNQNkdtYTNxWDd5TEszQTlhdUE?oc=5",
    "n": 7,
+   "text": "Launch headline, Nov 2026: \"Thane: TMC Launches Telemedicine Service At 3 Civic Health Centres, Offering Video Consultations With\" (Free Press Journal)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Telemedicine and online consultation."
   }
  ],
- "facts_hash": "deaca1f6f43c",
+ "facts_hash": "c663a7228191",
  "id": "telemedicine",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    7
+    2
    ],
-   "text": "In the last 12 months, the database holds 1 funding, M&A or IPO headline and 1 new brand named for Telemedicine and online consultation."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "The only new brand is BLDE, which launched in Aug 2026."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "A major deal occurred in Jan 2026 when Firstsource Solutions acquired US Telehealth Firm TeleMedik for Up to $3 Million."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Other companies named most often in business headlines are BLDE and Firstsource Solutions, each appearing once."
+   "text": "Research output on Telemedicine and online consultation changed +46% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name health and safety as the most frequent driver of buying, cited in 31 papers."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (65 papers), income, age and demographics (35 papers), perceived risk, privacy and security (25 papers), and quality and performance (25 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include TMC (1), BLDE (1), Firstsource Solutions (1), and TeleMedik (1)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Telemedicine and online consultation."
   }
  ]
 }

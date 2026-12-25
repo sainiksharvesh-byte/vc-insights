@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T11:44:03+00:00",
+ "at": "2026-12-25T13:20:33+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Durex (2), Smooth Glide (2), Bonne Sai Santé Healthcare (1), LOVE LIGHT (1), SUGANT SAS (1), BroCode (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Durex (2), Smooth Glide (2), SAATHII (1), Bonne Sai Santé Healthcare (1), LOVE LIGHT (1), SUGANT SAS (1)."
   },
   {
    "link": "#entrants",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Condoms and contraception."
   }
  ],
- "facts_hash": "0d0258159218",
+ "facts_hash": "9c2175a010a8",
  "id": "condoms",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -68,7 +68,7 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Durex (2), Smooth Glide (2), Bonne Sai Santé Healthcare (1), LOVE LIGHT (1), SUGANT SAS (1), and BroCode (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are Durex (2), Smooth Glide (2), SAATHII (1), Bonne Sai Santé Healthcare (1), LOVE LIGHT (1), and SUGANT SAS (1)."
   },
   {
    "facts": [

@@ -1,6 +1,6 @@
 {
- "at": "2026-12-19T11:35:39+00:00",
- "dropped": 0,
+ "at": "2026-12-25T13:09:55+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -33,9 +33,9 @@
    "text": "Launch headline, Dec 2026: \"Discarded flowers to abir, incense: Minister Agnimitra Paul launches ‘Pushpanjali’\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUldPRE9rd3d0am1XMzl2V0J6NWV2N29VeEU4bXVtLUxQcERraE9nM21VRFZob3g4Z2JjbVRGeGhDZkdvYjd1WjZYR0NaRnA1TDM0OFctZS1iZVJvSk5LenVNZ1hSN3JRN0lXRks1cnhmNkRuRGNKaHktZnhBYldHZ1AyN25pWklvaVdYYXJtVGtXZlZHU1JWeVdKSmRQem85WHNOdWNmTUItNnhHQmFjTWR4ZVdCdnNNRnl3S1FaSmN6Q1NTb1pFVU9ZMWF0NzJHNzVsN0YxQVZUWnkxQ0xWX3hSZ1RSam81b2Fqdm1aVzU1UW1nXzVIdHJiRVJOYWdURzhnUnhWbw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTnFaaUxmMEZ2TEstakR1bUw5ZFVFdVYwNUdUYTZkT0JzX3cyZUNjRmNkZ3RKN3pwZE9hdmw4emJYTWFDeUdPUE1hU3hHaXRnZXZpT0NjMUc3R3F4d1g4Wmx3cUdyeXppRTdBVWVXVG40Slllc1ZaWjNubDZZNHAtcGYxWnZJRHBYbXFMUmxrNGdKTVk2OFg2aWVIb3luN2NyNjJpZEhpN1NtcmJGWHpwV2hzWG5MakJQWmhVV1BwcnV0NHZyamwyQVUtQ3VlMzl4QV9xMl9EVjQ2VlZQWFZ4M2RaRVVsMEN1UnFuV2Y5SmxKLU4yREVFZlRXQUZ0QU5MZEsxWUtNVdIBiwJBVV95cUxNV1dfV04tSUlYeGJKZHE2QVpJZ2dXdFFRbjk0dms3SE44WkVPbzYyRFJ4YmNCM0kzY3pvTkwwUDVOeGEtbGhUVjh5b0VKY0hNYnFTWlZuQzI5UWkyVEItc1BwR2FXLUd2YVZ4U195UHJVeWpzQmlnS3cyaWEtOU5seUVVZW1JeVVkcjM0cHdzZlpsalBwWkJkSVlHZlhtTlBsdnBkWk1fOVg4MkpJM2JHQ3FXbFZXdjM3QVo4QmV3MzIyVG9GNmhSakhpREVaNVZYRTZjc1hXSW0wSm9ka1J0SHhZLW5ZdEdaczhaX290R0lKdnhyQlJPai1jQ0k4TUZQQUVZSGJja1Vpa1U?oc=5",
    "n": 7,
-   "text": "Launch headline, Nov 2026: \"Zed Black Agarbatti Strengthens Festive Portfolio with Premiumisation and Dhoop Expansion; Launches New Diwali TVC Featuring MS Dhoni\" (indiagazette.com)."
+   "text": "Launch headline, Nov 2026: \"Zed Black Agarbatti Strengthens Festive Portfolio with Premiumisation and Dhoop Expansion; Launches New Diwali TVC Featuring MS Dhoni\" (The Tribune)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZm9FYnFBbXZ5Y0paOTFNY1M1MmdpSWdzcVhYOVhUTlVPN2Y3bEliVnNxVGlKOVZLNXM4ODRVVHVCZ1JjVTJ3dDJfMGpKZ1hhdE16SVFDa1JzRE5QaVJTejJmaWZUZktiM2kzS3F5N2wyR0hvTVNCZzVDZEVVOXpPcTJTU1I1ck1iVXp0Y1owaHBuUzE4SEFNR20xVDU1T295UVlsM2VqX0JRY0xzcmZiaGhPVXZjNmhsMmRWeHpiTUpVRTB0TjFScUY4eVJhNTVDM2lBeldn?oc=5",
@@ -58,7 +58,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Attar and traditional fragrance."
   }
  ],
- "facts_hash": "eb177dbbbc6e",
+ "facts_hash": "ff2202c77659",
  "id": "attar",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -73,28 +73,20 @@
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are quality and performance (2 papers), income, age and demographics (2 papers), brand image, trust and loyalty (1 papers), and price and affordability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying include quality and performance (2 papers), income, age and demographics (2 papers), brand image, trust and loyalty (1 papers), and price and affordability (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Zed Black (2), abir (1), Pushpanjali (1), ITC Mangaldeep (1), Blunt Black (1), and MDPH (1)."
-  },
-  {
-   "facts": [
-    5,
-    6,
-    8
-   ],
-   "text": "New brands or launches mentioned are abir (Dec 2026), 'Pushpanjali' launched by Minister Agnimitra Paul (Dec 2026), and ITC Mangaldeep launching two premium charcoal-free Agarbattis (Oct 2026)."
+   "text": "Companies named most often in business headlines in the last 12 months are Zed Black (2), abir (1), Pushpanjali (1), ITC Mangaldeep (1), Blunt Black (1), and MDPH (1)."
   },
   {
    "facts": [
     9,
     10
    ],
-   "text": "Regulatory headlines note that TTD imposed a ban on three incense stick products (May 2026) and the Maharashtra Government banned 'Comfort' Agarbatti over use of excessive unapproved chemicals (Feb 2026)."
+   "text": "Regulatory headlines mention TTD imposing a ban on three incense stick products (May 2026) and the Maharashtra Government banning 'Comfort' Agarbatti over use of excessive unapproved chemicals (Feb 2026)."
   },
   {
    "facts": [

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:35:40+00:00",
+ "at": "2026-12-25T14:09:31+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -33,14 +33,14 @@
    "text": "Funding headline, Feb 2026: \"Indian regtech IDfy bags over $52m in Series F round\" (FinTech Futures)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTnVqMU5mTTgyelZTdDVzcWtheGpDUlozSloxSXNKSXZDVnZsdFpBeHNMZC1lN0YzVWpRQTJjTkpHNkZ0dnI2NzAtWGU0WWpMRlJzalQ0VjN0bE5PYWNQUnk4bE5sckxBbDZob1gxZ1VYZGNiVzhEdkNsV0QwOEtnbng1cUc3cFZHUjQ3VGJ5bE9iREd3X1Q3UmVjNlp3NktPc2I1VDBJZEx5SnFubUZHLTB0c3Joa2hqZnNCUjJPZ3A2LXg4d2dIRW42Qmh2TF9KZWxJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU2dqbTZJdXFTU1ZBU0VFZWVlNTR1UUtEcTk4SUM4WVcyclRYWTljZFZYdm1uNFJQZW5mWXpLM0ZiUWFOVkpIWks5Y1RTNU9TQkxrN0NRTmNLeE1CZTh5ek9rbUpmbEk2clNBQkIyUGg0UWFTNXl3YXJoOTNUODNIZ1MtWXlvN3E1U2NWUjloQ1J5MzBIQzZUS1lYS3pJV1pXMTcwMFY0UmFfOW82cGZaLUVLYzJRcFFocGZHeVA1QUpWWTh0WmlZcWh1SEQzZlE?oc=5",
    "n": 7,
-   "text": "Regulation headline, Aug 2026: \"SEBI Chairman inaugurates NISM RegTech Lab for technology-driven regulatory education\" (ANI News)."
+   "text": "Regulation headline, Dec 2026: \"IRIS RegTech Solutions Postal Ballot Notice December 2026\" (Kalkine India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPXzdEVHNuTThXaHVUSmdsaFo2T3N5QmQzVUltU0pFa0I1ZFNscGlhUXo2SjY3X3VSbXhjNnhXcVZ6N2ttbDMyYWRXRElfVlptVUJkTVNYMnppcWNOZWZIZXZ0NTJBdHc5NTNwUm1td25xOEs0N1F3aVRDaVBnTTIyQmFaQV9OVHRnX2lWRkNVcFZSLUVSMm16eW9RaFdaT3l0MUxQVFJHLXFiNmNYalNOb09WWnFQUXdrLXVhNkVMaWdFUy0zVkhwS9IBzgFBVV95cUxQX0JFdDhZdHRYLWVKZk1vQk80eVdIWFFUTWZYVzhfWW9yTGlIeWZQam50a1JjNGYzMUhjSmlTMkloMVk3RjhOY0dSMkswX0xncHdyZEhkbHFmTDB3LUZEMHhNVGpwMExQbmlpa21CQ05XWWJaVUtTVUZyeF9leTNpeHptejIzazVFN3hXZGo3RFhndnh4THNWTGhGVG43c0pMNG1mY05NTlNITDVOODJjRkFNN0NoZlNQdDZRZ3BidDVGdHZnbzlpUVo4NzVhdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTnVqMU5mTTgyelZTdDVzcWtheGpDUlozSloxSXNKSXZDVnZsdFpBeHNMZC1lN0YzVWpRQTJjTkpHNkZ0dnI2NzAtWGU0WWpMRlJzalQ0VjN0bE5PYWNQUnk4bE5sckxBbDZob1gxZ1VYZGNiVzhEdkNsV0QwOEtnbng1cUc3cFZHUjQ3VGJ5bE9iREd3X1Q3UmVjNlp3NktPc2I1VDBJZEx5SnFubUZHLTB0c3Joa2hqZnNCUjJPZ3A2LXg4d2dIRW42Qmh2TF9KZWxJ?oc=5",
    "n": 8,
-   "text": "Regulation headline, Aug 2025: \"Real-money gaming ban may hit payment, regtech businesses hard\" (The Economic Times)."
+   "text": "Regulation headline, Aug 2026: \"SEBI Chairman inaugurates NISM RegTech Lab for technology-driven regulatory education\" (ANI News)."
   },
   {
    "link": "#entrants",
@@ -48,39 +48,39 @@
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Regtech and compliance."
   }
  ],
- "facts_hash": "bd5814c42930",
+ "facts_hash": "e03462dea3be",
  "id": "regtech",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    9
-   ],
-   "text": "In the last 12 months, the database holds two funding or M&A headlines and two new brands named for Regtech and compliance."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "IDfy is the company named most often in business headlines with two mentions, while NPST and NYAI each have one mention."
+   "text": "IDfy is the most active company in business headlines over the last 12 months with two mentions, while NPST and NYAI each have one."
   },
   {
    "facts": [
     4
    ],
-   "text": "New brands include IDfy in Feb 2026 and NYAI in Jan 2026."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Research findings name sustainability and ethics as drivers of buying in two papers, with quality and performance cited in one paper."
+   "text": "New brands IDfy and NYAI were named in news reports in February 2026 and January 2026 respectively."
   },
   {
    "facts": [
     5
    ],
-   "text": "A headline from Feb 2026 states that RegTech startup IDfy will use a ₹476 crore fundraise for global expansion, acquisitions, and AI fraud tech."
+   "text": "In February 2026, IDfy announced a ₹476 crore fundraise for global expansion, acquisitions, and AI fraud tech."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research findings name sustainability and ethics as the most often cited drivers of buying across two papers, with quality and performance cited in one paper."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The database holds 3 research papers on Indian consumers of Regtech and compliance, with 2 published since 2024."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T17:34:24+00:00",
+ "at": "2026-12-25T14:13:28+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,36 +18,46 @@
    "text": "Factors research findings name most often as drivers of buying: social media and influencers (16 papers); brand image, trust and loyalty (12 papers); quality and performance (7 papers); advertising and promotion (6 papers)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbF81WklWamoycno5elR0aDgtbnJQZXBhQnFjOF9xN3kwVUVZVWZFQlhkNDRGc0hPYTdHbnIwX2g2RmUtSmxaaFljVWNDTTBGLUF6VmRlU0ZPUmZtMTRuZ0ZjZGVuNTVFRk5lN05jbUlrSW5zMldLekJ0Z2JxS2dnQmRWVmllNEExOC1EYzhpeG9vS0lxODdBd3BzTjJPdjFLTFVMS3d2clU4YmVBSTJrTnRQa3ZucF9YbDU1T3ZnaEJqYVlseUc5UDB1bkVhd9IB1AFBVV95cUxQQ0NHSlBCVmpmY2xaNHUwa1R2bW9KcTAwSlBLUGJobVNJTzBUbFhMS1hleDZLRkpzWmZibG5qU28waVlMRkJaT2JZVURmWUVrYnJLdlZ0ZTQtbkUtY2pFUkJRZlIzeWVjTXg1eXFkZnZMbGwyOERMdW14WEFYN3BvWFVvcDF4aWppa3NvSHpIbEdSRWRTVWZQLVdNc2Y4MGlzVXZ5LTNhNGRqMVMzRHVqNzRzaXI5UkhaYVM5ak5jaUU4eWYxeW1FRm5mVmVBVjNwN0ZHSg?oc=5",
+   "link": "#players",
    "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Tips Music (1), Nilkamal Homes (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbXMzTkptQ3pyVnQtSndwMzVWUERWWk5WamFzOEVuSFZLeFBDOHB5REZKSlQxbXg3SHgwUDh2Sm1lWE5HY1dfdFB4ZzFyUWtiREhuc21POVhiU1VCRHFKSzVQaU5NaHY0VTFZVHdRYUo2S09Nek9wZDIxaktBM2pBOWdyT1RyM0pMenBmTk5oNFpFcGQyY05jV05QZ1JQN3UydC1FUnZmZml3TXd5ajZ0MGE0QlFWcGxoX1BZVQ?oc=5",
+   "n": 5,
+   "text": "Launch headline, Nov 2026: \"APSECM launches state-level short video contest for students\" (The Hans India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUkpXd2UxTlFEZzljX21ucmt6cnpSc18xNDZlbXQyWFE1MlA1U1VvbHFsdXl3bTFseVp5cGVLXzAwMHFUQVl0Q3F6cUlmVzVoT2E1eTRZOE4tT3NoQk1fenU2bWNfTTNDWWZKNzFwTi1kNkFpNjZZTnRfNTdjX2hpZkV6XzcxY0JOQXBqQk9ENG1hZWdiWTc5eXQ3ZXNKdnY3b0VQalNSUFQ2SmxNU3QwdHVrRC13ZDN2R2dfdnZqek5Id0R0akVPR3VQVE84SXpLenZpNWZyNGw2Y3RPOS1SblhWSHo4OENnRjM3M1poTXJMNXdTQktDSXhtVzM0cXgtSUZFNWx2SdIBjAJBVV95cUxOVFljMG1ZSDhoS3VnbUlBVjlWUDAzN1gtRDNZei1sT0xKODZvZ2tlUGhZb2pVOWhzUnlXRkxfdDVBYU90UHdyS3IxU2JpdjhkeVRYUlZsak5pOGZWc3c4OXN3MzR0RjZ4dDdDLUQ0MlZUQkxMQlJYNEFpUVpYUGgyb0lLRUtOVy1Tc1JOVDA2WUcwQXc1T0YwbG9yRFpIai12cW1tZThOSUlhd1lBNlhmMkNGUEV6UGtDVmZJMFpuRXo4M3BibXlQNGRuM0Z1eTBmNVp6T3FkNE03Y1NTUE1OSVRWeXlmN05BNmNVVTdLMUJGR1BnZlVCNXlFWG1zY1M2eGo4TjlVM1FHdWZy?oc=5",
+   "n": 6,
+   "text": "Launch headline, Oct 2026: \"Zee5 launches Clips with Google Cloud to turn movies, shows into AI-powered short videos\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVEZObDVZUWltWkR3dnl6SlhXWG5XWERNOE0xMW50V3lBWHhuMVZZOGk2QlRIdXl3SjhFcmNjTFFqdF9kVmlTU1FyMWNlcEhhUDdoNGticDJYLXM1YUFCRVBXUUZ5NmxQWkpqd1ZiMjhnaWpBZUljUGxXOVpUbk1EUWNDNTR4NHJTOGFMdkwtbnpjbVRfOTVYaHhUbEZmRzFrelg3LVhjNFZmZnBma0V4SElpUGhRd0d0UFNlaHBJb0Z1eDBPY1JTNVVhUnRZaTE2SFZmOEptdXZEWTBPOHfSAeMBQVVfeXFMT3JITzlwejJYdm1LMTNFV1dtcy1LWTBfQU5GUWFTeG1nUXR0VDdwQ2VzMzNxdEp5MThjY0pPYzBHcGxWVTZETGlOaWF4alh5cTUzSUZwd2FNbC1FdkdNOUE1bW40Y2FEX3UzUTZpY3c1ZkxjTEdUNWNveG1BSE1QbUlrVFBPZHM4NVVBWk9iQkg4cUlKQmtRZS0xNUw2UFhSUFU3YVF0Qlk0RGcxcVRnZ1pHS3dRT1o0WUo0OXo5NzRmVkU1V2pBUW5YNElzTnFubGpmcXc3WjB0MlB5UHMyWkRpalE?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Mar 2026: \"India eases FDI rules for China: Could TikTok return and disrupt the short-video economy again?\" (Storyboard18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbF81WklWamoycno5elR0aDgtbnJQZXBhQnFjOF9xN3kwVUVZVWZFQlhkNDRGc0hPYTdHbnIwX2g2RmUtSmxaaFljVWNDTTBGLUF6VmRlU0ZPUmZtMTRuZ0ZjZGVuNTVFRk5lN05jbUlrSW5zMldLekJ0Z2JxS2dnQmRWVmllNEExOC1EYzhpeG9vS0lxODdBd3BzTjJPdjFLTFVMS3d2clU4YmVBSTJrTnRQa3ZucF9YbDU1T3ZnaEJqYVlseUc5UDB1bkVhd9IB1AFBVV95cUxQQ0NHSlBCVmpmY2xaNHUwa1R2bW9KcTAwSlBLUGJobVNJTzBUbFhMS1hleDZLRkpzWmZibG5qU28waVlMRkJaT2JZVURmWUVrYnJLdlZ0ZTQtbkUtY2pFUkJRZlIzeWVjTXg1eXFkZnZMbGwyOERMdW14WEFYN3BvWFVvcDF4aWppa3NvSHpIbEdSRWRTVWZQLVdNc2Y4MGlzVXZ5LTNhNGRqMVMzRHVqNzRzaXI5UkhaYVM5ak5jaUU4eWYxeW1FRm5mVmVBVjNwN0ZHSg?oc=5",
+   "n": 8,
    "text": "Regulation headline, Aug 2025: \"Winzo expands to US, turns to short-video content after India bans real-money gaming\" (The Indian Express)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVy1URU9nb2UzN0hsaVdXRVBjLVdZNDd4OUhBa2RKZndWV2RkeVRZT0szallqN1RMdDZpOVowdzNXVnptYkloRGJWSDV5M3ppcWFPajVjaHhYRnJxTlhfNWVDM0h6amc3SzEtaHR4MkNXcHZLM1IyQkpzRk9waEx6STNpNU0zV2R5eGhadjYtYWhheHlzeWxlRWwzOUVCY2FpX2NiLThNZzRjNnRwYU0wYlgyT25YZjZhTjVyX2h0VmpiLVNiLURjRkVnZ9IB0gFBVV95cUxNUldyckd3LWtGeVg2Z2V0WVpkTkRzeDZERFdJNDdLWFhmckw0VVRXRi1BVW9od2JVREYwd3ktOXFIbDNCUG05Nk1nQ2tLZENfWlJRb1RvdjY1VU9aeEhHVVAtZElpZmdHdnlnaU51QVVTNUp5cWZQRFoyQ3M1dnFWOWpfN3hIbFNxNVRGc01qNWtaNXdJdEc3QUFVYmtheUR1WmFtSVRnTjRwWlFrZURSMEtUMzI5QUZGbi05S3pvUDQ3eC1oTzUxbGZzbEZyVjdDWVE?oc=5",
-   "n": 5,
-   "text": "Regulation headline, Apr 2022: \"Josh, the short video app born after India’s TikTok ban, gets $805 Million\" (The Indian Express)."
-  },
-  {
    "link": "#entrants",
-   "n": 6,
+   "n": 9,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Short video and creator platforms."
   }
  ],
- "facts_hash": "c6715db61551",
+ "facts_hash": "fd2f3d55bc8f",
  "id": "short_video",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1,
     2
    ],
-   "text": "Research output on Short video and creator platforms changed +289% in the last 3 years vs the 3 before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Readers of the English Wikipedia article 'Short-form content' reached 106,165 in the last 12 months, +66% vs the 12 months before."
+   "text": "Research output on Short video and creator platforms changed +289% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Short-form content' rose +66% to 106,165 in the last 12 months."
   },
   {
    "facts": [
@@ -57,14 +67,14 @@
   },
   {
    "facts": [
-    4,
-    5
+    5,
+    6
    ],
-   "text": "Regulation headlines note that Winzo expanded to the US after India banned real-money gaming in Aug 2025 and Josh, the short video app born after India's TikTok ban, got $805 Million in Apr 2022."
+   "text": "Recent launches include APSECM launching a state-level short video contest for students in Nov 2026 and Zee5 launching Clips with Google Cloud to turn movies, shows into AI-powered short videos in Oct 2026."
   },
   {
    "facts": [
-    6
+    9
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Short video and creator platforms."
   }

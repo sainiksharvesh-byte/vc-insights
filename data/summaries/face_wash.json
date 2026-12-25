@@ -1,42 +1,69 @@
 {
- "at": "2026-12-05T04:18:28+00:00",
+ "at": "2026-12-25T13:31:27+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
+   "text": "Readers of the English Wikipedia article 'Face washing': 5,962 in the last 12 months, -19% vs the 12 months before; the median product changed -27%, so Face wash and cleansers did 9 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
    "text": "4 research papers on Indian consumers of Face wash and cleansers are in the database; 2 were published since 2024. Research output on the topic changed +10% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
+   "n": 3,
    "text": "Factors research findings name most often as drivers of buying: habit and familiarity (1 papers)."
   },
   {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Dove (1), Derma Face+ (1), Reliance (1), Brylcreem (1), Spotify (1), Garnier Men (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOV18wU2NoQjdHSnB3RzVUUURMeFVSWDNkRDBGRW52dUxPRXp2Y0FKR1UxYmVNeDR3ZHhjY3BxS2hlLW1abVJnc0VRdmNwQVA2WWFqYzY3ZVZPcklPTXBfREVUc0MxbnRoR3dfYk1GQy1pMGpJTjM1OU9vQlZ4YThqSXFIY2lDS3FCOHRpeEQ4cV9rU2tCekt4T3pHSzBpbUJyNGVTcEotclRTbEhHRnU5RktSLTREbkItTGFvVVkxWWpuZ3NROGNkc21sZXYxenBQQVd0SkRsMDJsX0thenpMR3Q5S0hxNldzX3dVYkIyQTlCZkhaWG1EN01qMzdZZVdHLWUxbA?oc=5",
+   "n": 5,
+   "text": "Launch headline, Dec 2026: \"Reliance’s Brylcreem expands from hair styling, enters face wash and deodorant segments for men's grooming\" (ANI News)."
+  },
+  {
    "link": "#entrants",
-   "n": 3,
+   "n": 6,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Face wash and cleansers."
   }
  ],
- "facts_hash": "f106ee951d9a",
+ "facts_hash": "d4aaa616629a",
  "id": "face_wash",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Research output on face wash and cleansers in India changed +10% in the last 3 years vs the 3 before, with 4 research papers on Indian consumers of Face wash and cleansers in the database and 2 published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying are habit and familiarity according to 1 paper."
+   "text": "Research output on face wash and cleansers in India changed +10% in the last 3 years vs the 3 before, with 2 research papers published since 2024."
   },
   {
    "facts": [
     3
+   ],
+   "text": "According to research findings, habit and familiarity are the factors most often named as drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Dove (1), Derma Face+ (1), Reliance (1), Brylcreem (1), Spotify (1), and Garnier Men (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A launch headline from Dec 2026 states that Reliance's Brylcreem expands from hair styling, enters face wash and deodorant segments for men's grooming."
+  },
+  {
+   "facts": [
+    6
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Face wash and cleansers."
   }

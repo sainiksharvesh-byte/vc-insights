@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05T15:38:50+00:00",
- "dropped": 0,
+ "at": "2026-12-25T14:25:31+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -10,50 +10,60 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Watches are in the database; 3 were published since 2024."
+   "text": "14 research papers on Indian consumers of Watches are in the database; 6 were published since 2024. Research output on the topic changed +9% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (2 papers); quality and performance (2 papers); brand image, trust and loyalty (2 papers); advertising and promotion (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (6 papers); brand image, trust and loyalty (6 papers); price and affordability (3 papers); advertising and promotion (3 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Titan (4), Timex (2), Bangalore Watch Company (1), DP World (1), Emporio Armani (1), Casio (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Titan (7), Casio (7), Timex (3), G-Shock (2), Emporio Armani (2), Tommy Hilfiger (2)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUJYemp2clowUUxzWWlRdnBFaWVKcGJoUzdKSjNpVXVaamZOWFNqUGd0N2MxcTJfclpGYThZUDd2NFBaQm1pUmJONHlQVU9nQ3VKeXpaajZiNm9fWE1XSk1lV1EwaWFWNmk5OHhTajdGSjNtYlFtNVlfMnM5ZVZoMng1VzRuM0RfSWNyWWllS2JweXhQaHh5ZkRud2d0aGxfaDBHOW5VblAycXJtaFZBcXlldHVQZnl4cWo0S01iSy1tdml0T2M1Wg?oc=5",
+   "link": "#entrants",
    "n": 5,
-   "text": "Launch headline, Dec 2026: \"Bangalore Watch Company Introduces India’s first Wristwatch with a Locket\" (The Northwest Florida Daily News)."
+   "text": "Brands the news calls new in the last 12 months: G-SHOCK 2500 Series (Oct 2026), Apple Pay (Sep 2026), Tudor (Apr 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uQTZWS2k0TEJQQWJEZl9QUU9yVTNTM3hyWW1STVVMR3dLbGJZeF9JQmdmVGVFbmUyRHJ1ZElTR1hkeHEwVHh2YWhrMHRGSlJyQV9wa2V0NmFNNmNJc25TTW9jQTJMZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPc3ByWk5uakI0cGlEMF9Ca2tYQmI3a1U3b2xZODVDaV9VS2hFZ2pxTVBRQmM0cEp1NUVNUDkwVGNnaHNtajFVSHp6eHJyWUlfcEJlNkRsMHNhdlhKc0c2QnVMRUxMTnU3SG5LRDAxNGl0Z1ZnTmpoeE1vYnRwbDdnLU14aGJjWVp4NFUwT21mWFNkamIzVk5xUnctTWZfdG5aNmhUVlZxenJDWEZRNEZHN0RrUjZJa3k5RmxHbU9oNTNSblg0N2tHbDBXajFzQTRsUmtLdFBIaTI3cmx1eVI5dEFhdUxmbl9ZWDhzYzJ5UDQ3aDJwanBRem0tamx5QXhhR25ueHZqazlLWU5Pc3FycVhqblJGUUJFWW1FWHJHYU9qeVXSAagCQVVfeXFMTXVVc2pqY3RyaFM2OUdjWVR1T25CN2o3anZOWWRsVEpaQ1BVdk01aElHNEZQREhQYWQ1a3FxaUhPaF9fTXNQSERjM3BCQjdkb3p1RDJKZWdMNVNGRW10QUIxblRrZ0FsdlE1eVJOYmdUQU5oSENfLWEtdEszamlBUTBZcEtJQ1lJUkxDcENVLUd1SURRSmJ1alJsMkF1VG1QZ0dSUWlBaWFsUmQ4aFgtT2JHZmdiR2RYSFJUcjFhQlV4X1BGb2NWVGdNS0ZrcFpObDhJSTFRZmhOU2hGTy1lS3NNX2s5VlVQbFJYYWFnSGRYV1RXc3pfYnhnM1lna1pHVWM5MTVTN09wNHExR1BfeVZaRDhIVzloRjBjS1VKc2VGeTJkZC1hMk0?oc=5",
    "n": 6,
-   "text": "Launch headline, Nov 2026: \"Just Watches Opens New Multi-brand Store On CG Road In Ahmedabad\" (IFAB MEDIA)."
+   "text": "IPO headline, Dec 2026: \"Tata Sons 'forced' listing a 'coerced transfer of control': Rahul Gandhi says India Inc watches like lambs\" (The Economic Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUJtTXNQc2M0ckRGYlJuRnBEX1RhamQyeUk0R2hHWFJVOS0wVS1wdDNGT1hPbnFLNTdkLVoxTm5jb0NUTWFfaUhLaXA4SEdwSEdxTGlydm10czEzNC1XcjNGbnB3Q1hiX0JEdmRxTzN5SlBsWDVGdVpjdDZmX19KdW9pZHk2R0x1Y3NSbktjYzBEME1KVURzeWtUWlQwbnFOMWx6ODVtWVBLMEk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakV6WWFKekZwNEJESVBYSHpjMnQwcVpfRFFhVTJmT3hrN3ExYm9CNlV3ZjRXaDFFSXZsUnlIeDlKTHhPTVAxUW5mRmZlMnIwV2FCYWpBM0lPT3VBWnh4Ri1rUmVxV25aNDZhMW9CTnVzdlB0R1NJeEF0a2dJdnlERA?oc=5",
    "n": 7,
-   "text": "Launch headline, Sep 2026: \"Timex launches premium Atelier GMT Premiere M1a Swiss-made watches in India\" (Gizmochina)."
+   "text": "Launch headline, Dec 2026: \"Timex launches three new Deepwater automatic watches in India, prices start at ₹48,995\" (Gizmochina)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVo4eDdtMmxaMUxEZTBiOG9aaFlXWmdnaUhKenh0V2RPMW1tVmE4SGV0a2VpbEJ5eHlJMk02NXZha1NubDJlRXA0U3pXbkdvTU1yMlhmQVlHbThma2VjWlQzNWMzbmhrQXFmSFBNQWZTUFFIUDlhc1hjODFZOHNtWFpROS15VWdPMkI0QU9pRGNUeEVqREJubjVDR3hRQlIzYzBvMUFuck5MRUNIZUVRVmFqUTFsbkJRX192YUpkQzY0M0xPdFl2Y0lkT0lEVjNTamVtclB1alN1Z0440gHqAUFVX3lxTE0zSjZkU1lpUTJITlMzZ21FeUYzZ3NmZXpHNUxBT0g0aFhlSFJ1LXc4eURjWFNnY1l6S3lwVEl4and3eFp3T2hweWtXR3BpdnVZeXRFcW5la2pMVV9YYlRFM3RpeWxybV8zamNFdEJzUkRJX1dHQmE2NWc2RGx0dVRfQnF2NGR5OGNTT3FkcnBDNkxnYmtiZnRmNlNxaGJTLW9aczlsRWdEcWd2SVNIV0R0cmVweW5icTV6bHNIMzc0b0dWYTExeW5hVDZNNmhXbTNIMkxYRXBzWVBobFZjZlFEMTh3cDlnNmdiZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVy1IRDFZdmF2Y252dEw4VExrc1NkdWNIQUFkNzdyV2Fmbkg2MXZPakQ4cTVHUlRCY3k0S0lKOE10V05xQ0VxWlpZNXI0SG5jRy14ZmQ1RHhsRk1ka3g2Q2ZxdFU1X1VtSlNUVzJSWWtfVWlaTzhhVUVGTTQwbUNDR0tfT1NWLUxWN19rcnZfREo2U2VNVDJnSzhLUGJCVjkxQUtB?oc=5",
    "n": 8,
-   "text": "Launch headline, Sep 2026: \"Casio MTP-E740 Collection Launches In India: Meet The Five New Watches\" (Esquire India)."
+   "text": "Launch headline, Dec 2026: \"Timex launches premium Swiss-made Atelier Marine M1a and GMT24 M1a watches in India\" (Gizmochina)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRDJwMl92WEFBZ0NtclEteEhodHFweDA5V2NEdFhJUklULTN2NE15MlVqWlJia2pEc2tERmhjOXktTGNEVHpHcGRmb3huUzQxZW1DQUlFbXRRNndLa1N4bDBucTgxQnB3TnUxa2NuQ3RZalhiSTktNUx4YzhpamtDRTJBZlhGSFpZMnd5NUYwNkRVaDFOcm4xa3dYNVpPejUzNEVUXzNNUzJmUU1NUzZoM3dCN3FaRUlFREIyU2RkNmdSaDVsME5ZazhGeU41NmxK?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Daniel Hechter to Launch Limited-Edition Batman and Superman Watches in India\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlpIUW9KQVFNVzVRTkRDU3FkM1UwVmExMloyYm5SeC14M2s0OFN6UDd2NWtxSnRTcHpCVmNVWmtGdm1zTUkwSER6R0JiREZkVWhZR0FPUkpDc21UWThPVkVOeVBkZlVOaE1EekVyTGstTWljRmM1bEZxTW1XUllIRUwxQVItbTJURXN1bFZ0MUhfb0hHazJXMG1wV09KRnI5d1ZQcVdweVRseDNiZm1KTWo4eWIyaGhGTEtVUnlMWE54enhrZjlPRjgtOUlpYTNtUEVR?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Bangalore Watch Company Introduces India’s first Wristwatch with a Locket\" (Montgomery Advertiser)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUnpWdjJPaVFXcFpMcHNqX3NMbS1mVV93X1MxdE40TEpyV25QZVJDZkVXaVp1dnBhaHFBVG95czh6anU2TlhNWkpXekxuS255bzVhb1Qxay1qMUtWeFVqQmkwUlhMeV93c0FaNWt0MXNOT1VCUmlzRlNqZFZybVBNUE9ZT0RlRjE0MEVhQU5SN1YyenZCMlNhZi1oUlM2aV83MnJvN190LVF6YjZjQ2xHYVVfeVNQZl9kYUZBSFZGN09xaVI0WlZOYmJvdDMxdw?oc=5",
-   "n": 9,
+   "n": 11,
    "text": "Regulation headline, Nov 2026: \"Jonathan Brinbaum On Bvlgari's Watchmaking Vision And India's Growing Appetite For Fine Watches\" (ELLE India)."
   },
   {
    "link": "#entrants",
-   "n": 10,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Watches."
+   "n": 12,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Watches."
   }
  ],
- "facts_hash": "3e5f7300b071",
+ "facts_hash": "ecee9a2addbc",
  "id": "watches",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -61,31 +71,25 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Watch' was 157,851 in the last 12 months, which is -11% vs the 12 months before."
+   "text": "Readership of the English Wikipedia article 'Watch' fell by 11% in the last 12 months, yet Watches performed 16 points better than a typical product with a median change of -27%."
   },
   {
    "facts": [
-    1
+    2
    ],
-   "text": "The median product changed -27%, so Watches did 16 points better than a typical product."
+   "text": "Research output on Indian consumers changed +9% in the last 3 years, with 6 papers published since 2024 out of a total of 14 research papers in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (2 papers), quality and performance (2 papers), brand image, trust and loyalty (2 papers), and advertising and promotion (2 papers)."
+   "text": "Drivers of buying identified most often are quality and performance (6 papers), brand image, trust and loyalty (6 papers), price and affordability (3 papers), and advertising and promotion (3 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Titan (4), Timex (2), Bangalore Watch Company (1), DP World (1), Emporio Armani (1), and Casio (1)."
-  },
-  {
-   "facts": [
-    10
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Watches."
+   "text": "Companies named most often in business headlines in the last 12 months include Titan (7), Casio (7), Timex (3), G-Shock (2), Emporio Armani (2), and Tommy Hilfiger (2)."
   }
  ]
 }

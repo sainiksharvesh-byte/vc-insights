@@ -1,71 +1,71 @@
 {
- "at": "2026-12-11T23:23:25+00:00",
+ "at": "2026-12-25T13:33:30+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "338 research papers on Indian consumers of Fitness and wellness services are in the database; 194 were published since 2024."
+   "text": "364 research papers on Indian consumers of Fitness and wellness services are in the database; 209 were published since 2024. Research output on the topic changed +31% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (131 papers); health and safety (98 papers); income, age and demographics (66 papers); sustainability and ethics (33 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (136 papers); health and safety (107 papers); income, age and demographics (75 papers); sustainability and ethics (34 papers)."
   },
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Yoga (11), Cult.fit (8), Google (6), Emma (6), ITC (5), Lenovo (5)."
+   "text": "Companies named most often in business headlines in the last 12 months: Yoga (20), Lenovo (9), Cult.fit (9), Google (8), ITC (7), Coca-Cola (6)."
   },
   {
    "link": "#entrants",
    "n": 4,
-   "text": "Brands the news calls new in the last 12 months: Cycling League of India (Mar 2026), Domicil Sleep (Feb 2026), Duroflex (Jan 2026), Amazfit (Jan 2026), Moto Watch (Jan 2026), Oppam (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: Cycling League of India (Mar 2026), Domicil Sleep (Feb 2026), DUSQ (Feb 2026), Duroflex (Jan 2026), Amazfit (Jan 2026), Moto Watch (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzM3S09Wcmt3QW9MRFdLRjhBdGpLMGZoT2lxdVkxaVZ0WjRUZmw2X3RUZl9HRTZ2OVJNUERZcWY5SWJnWjNTYVlSaXNuLUIwbThYOE9hWG5JUzhXLWFtakpLaDg5TlVHeE1uS0poMnFxV3lNWmphVTZJU3BIbTJBOU5DSmhZSGhlUmxZeldwTnExUndfbnJjVXRZV2o3VHZuWGs4dEdiaVVzV0xHOXE3dDBVQXZWOVV5VVBqTF9OSTZna1U?oc=5",
+   "n": 5,
+   "text": "M&A headline, Dec 2026: \"Kwality Wall's India Signs Deal to Acquire Go Zero Wellness Ice Cream Brand for TMICC\" (kalkine.co.uk)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSERraVpfMTVMUlNYVElyQW9xX2YtZWJWWTVMdVJNRkVLWE1GaW9DZDlMTlFxR2o5VTNHTVp4N2F3anEtMEJJRm0yQ1EyUGtIUTJoQUlRZXowSjVTSU13RGhCQmJQUnRYajY2OFhzYjEyN0lYLTQzeXlSSHR1ZVdlLVJWLWc0d0RGNjZtTWVleHJzZG5kMkpUcnhsdWlXRlB4LVI1bldqSTE?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"{Funding Alert} FreeFly Raises $2.2 Mn to Build Fitness Studio Network in India\" (Indian Retailer)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzJpa3JSVndwendmZmRoYUtqdk9vMDBaaGxoc2xnVkhHdFo5SW5pWFVsa0pZd3V0RzZWMjlsX3VEZ3hJbmNUeFdha1pBdm9VZ0tnR3lYRXV5dFE1NU5NVFZLVDN3d3AxN1hNdVpFUElDVnNpOHdnemhMZXAybEw4Znk0R3A2MXJ0TTVjbDNWdFZJSWJkT3hBNE50d3pSZEhqTkpNM1lMV0xNY1k?oc=5",
-   "n": 5,
+   "n": 7,
    "text": "M&A headline, Dec 2026: \"ITC In Advanced Talks To Acquire Tea & Wellness Startup Vahdam India\" (BW Disrupt)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkl4Y2pOYnB6b3FZN3VXcVRUZ19HV28tSHQwRC01aXZuVktyYXRnX2hEekZEQy1fM1lrNENDbEY2NlNNRjNXUWRKb3p2Z1hycjltaUJMTEZYNlhZSzE4VzZLUnJPcDZrRHBoUl8zeWVjVHFxWEhWVlpTQ3d6U0dWa2dpeE9MM3I5eG9JaTg1S3RRVHdmQUlzZ2FQZW9vQVlLWXZKQTZGRGJuUQ?oc=5",
-   "n": 6,
+   "n": 8,
    "text": "Funding headline, Dec 2026: \"ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report\" (Inc42)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMm5IZ1hOY0RybDZ1Q2lIYVhJNVZsRkV6Z3UxQ1I4QklSaGN5UWhadmNkT3N0Q0QtckFjYkVMWlJPQXRlYmtQakhULVprcF9UNW9kZVNlWGgzVGVEeTlyal9oWHRPbmxYSDdBNDlnazFwQ1ljb0VNN0tadVNBQTNZbEI5T1hmU2p2cTloRk16LUtpTnVpMmprOEUwOWNRa2JlX1R3U01IZ2NXa1ZReG1QMUxVVy1sbEdENFpjSXg5dW90NmkwdnhTWENiN2RiZmw1TXhiR1BjemM2WUQ4Qy1qY0dYTmNEczlDRnhtYg?oc=5",
-   "n": 7,
+   "n": 9,
    "text": "M&A headline, Nov 2026: \"ITC clears Yoga Bar maker Sproutlife Foods merger as it sharpens packaged foods play\" (food.economictimes.indiatimes.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeDJVWVVXOEw5MzVyTndNUFlmLUtKSlZvNHFBUWx1UFNBV1BCS0kzZ2JrbFRpdU9uMXdTT2JHOWFVZ0RvMW5tM2YyRlNwRFIxR0ltdThGSGxEZWQwX2NqcFdyWEFyXzFXdy15Y2xfMXRBYUhVbllVUVZjMkIzQW1CelBlS1FNckFZSTdValk1S2JNTklyZmk4bU9ENXE3eWROeGNBWVFvN0tlNTJiQXM0T2R4eERhQ01DbTNmYzJn?oc=5",
-   "n": 8,
-   "text": "Funding headline, Nov 2026: \"OBSESS Raises Angel Funding to Build India’s Unified Fitness and Sports Ecosystem\" (Indian Startup Times)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFpJMk5MalM0MEd6aEhkTHJuYXhvaXJ2bHF3MHZoSUtEYThUYWxVT3F5NWJEZlNVdTdTdkpvckNYUDlsVGVtN1RKS2R5ZUhseU03d2Z3dDVVZVFFeXk1QURzc0dqX0t1MUJjcjdGS0FVQkxDRDhwdVJWX2trUm1ZZGVHQjZwckxSX2UtVGdUOXB0M1B1dGhzRklnb1NDUQ?oc=5",
-   "n": 9,
-   "text": "Funding headline, Nov 2026: \"India's OBSESS raises $316K to unify a fragmented fitness market\" (Dealroom)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbEg5LVNOcUVHS3QyX3hXc1VBS2FUbmM3NXN6R3ZyY1dJV3JSTTdlOXRpNEk1dmtEMTQ2RUdEbVlTVFNjV0JHc3IxMC1MUGlRV2syamVYanJpTWtnOFJpUW85Y01YQWxhbnVpUGVoaU1nZWRFcXVQN3dBdm9ObVgySTB6VjRzbFJVeHNyTzZrSEFEVWd3eHJyaHlRbk9NN1F4SGxPYUxoWXhZOGFFOVYxSkdVdloxY25mQVd2dmxpYjdkbFp6MWRka0JIdlg4clJVT1VaeU0zd28wRTB0RzZOa1pHSG5IMk42NXRneXRuaHhtUFnSAfgBQVVfeXFMTXlaTVF0c1hhMUtpdmVFUzM0NXlBS0VCUXc2SEdXN0pWMGVUUFE3YkhTel9qNXJFcFdyd3M4SjkzMmZxc0huNVdUMmRlYXg0YjFvTEhkSDN5aEdZRWdyMXNPZjV6Rnc4MVA4Tm1obU5lNG4yblJUMUtUVHNxLWhjQUstUmkzX3QxeUJCTURBQng1U3BLbThBVHVZV2VsSzhmN2ZRNS0xVjNxUnNNemJxLTBaTVVSVHpsSWRCRm5xWlJpNjQ5NXhRNFNhQ0VqdXdNVkxNaERlZGlTNE4xZ1J3QWZ6YVdJLTR0WkVRWklMOTY2RTd3Z05LUGo?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN01zSnE3a3NzdGFKdU9FMTZDdTJ2anpQT0pCTUFkOGpaTXRNaWtoUHh2bE9kdnAtRkVQZ2EzNm04a2JwdVFQQ0ZmZ0Ita3QxY00teW9oQUxiUXZESEVZWEFHenJyNGFMSFVQaHMxd3BOT0R0bC1XQU9Uc1p2TkdEd0JiMWNpbVYzbVM5RERXd0U2dm1yRWxRRjBidVBUS2JTenBZVlpHYXFVcWg0NUZDQw?oc=5",
    "n": 10,
-   "text": "Launch headline, Dec 2026: \"TOTAL Sports & Fitness Expands South India Presence with Fourth Store, Enters Salem\" (Business Standard)."
+   "text": "Launch headline, Dec 2026: \"Kairali Ayurvedic Group launches fourth book by Gita Ramesh on holistic wellness\" (Media India Group)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41Vy0wUFJkemFEMllwZUNqNFVPNXN4NS0tNmJZR2h4X1o0MC0zWmVDdTRza3dxTnlUQTZTNXZPWU9yRENvYzJMVENlVXdpdW1BMl9Eb25sX1JoZVR3VGxOc2gwRzRUY0prbU1KU0ZDajgtNGVZYmpBOA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUWFsQ3AwZGhKZWNHNFhNMnpOaUJRdVllMVFpbE9VZVZDVjRaQ05PSFA5RVBiLTJQS3h1S3NfckVDX1ZSVmlld1ZNWmVlNWlib0FoQ1VzYUxUMkNfX3NBVml1cEJXRFVtWVR5SjhpbXlNU1VFQ2Z5b1gtXzZnQ3ZJZkN0bGxwOHJUQkVTZ3dhVTJaYWZJei1JeUFZN3hxUlVrWkhBdlJORERDLU53RUpQUUtBeUhjZ29BQ0ZPQ2pac2tUbUxBV01wU3lfTm82bUFNenl5dzVpb3FyazNWS25hYQ?oc=5",
    "n": 11,
-   "text": "Launch headline, Nov 2026: \"The Khyber Launches Summer Wellness Retreats in Gulmarg\" (safariindia.com)."
+   "text": "Launch headline, Dec 2026: \"Greenspace Wellness Brings India’s Botanicals Back to the Skincare Shelf with the Launch of Three Face Washes\" (Passionate In Marketing)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDRwQVdvTUhnTUdJaGxkVWtVSFFVelN0ZnUzaXltaERlWVJHY2hCcDU1dnZtUlJHWWhpZTBTYlFEVXhZWHVGaU94SDlkOTl4VGhoWmpvV3RHTWdvckhhQmRYTGhvZ0pmM2VicUhqd3lwVmk0Tmt6UG92Sk94R1hydDR0UFNCUzdWOXpHV0pWUUpuR0s2b0ZybC1tSF81YUFya042NWdud0tJRVZ2dGtjcERfTTlKMmlYdDVJOWRIbVbSAcgBQVVfeXFMTndweFk4TjZ5QXNUU19jel9sWVlUTTdPMXU5b3VUckpFQzZRRHVrMnlleG91WnFoUEdBbHN1dkZEREdfN3BzVFJQZ29KY09QWU0tVVhjTUFzZXVlM05ObF8wWEJ0a294U3IyZ0h3LXctbnVoNncwSko3Q1EzUGxKTUM3aG5SSkdNd3NPd2htcW8wanZPV0U2ckZueXVnQnlZNVVVYzhyN3RpaTFaZ085am92TEhncEFsWFZ6ZjRiMklHM2gyUWphS3g?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbi00MGpiaGtuVzk4UzJ5X3pzbUpuUGt2QTJabkUtZi1kTlFlT29nbV9hNXFfSEFCaU9PSTQ0UnhBV1FKNkZNSExaWVhILUxWRUR0MExnano3U0w1bjNJVDlRektIM1RFTjh1Ym1vWXlqeUxYaENweWhSUTFLN1BXTTRhZ0FzREFqb0Vtc1BybzNrZ3oyejFBMA?oc=5",
    "n": 12,
-   "text": "Launch headline, Nov 2026: \"Stock Market Today: This Smallcap Stock Plans AI Health App Launch. Do You Own It?\" (NDTV)."
+   "text": "Launch headline, Dec 2026: \"Coca-Cola India enters wellness drinks market with Nyte Don\" (Indian Television Dot Com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXy1iMTlselg1MUhTR2hQN0dZMExCQTh0Z0Z4akJzbHI3YkVfbXh6bm9DWDJLNnI2RDR0cGJiME5vRlBxLWlKRDVaT1ljcXVKc3NVUE9ZR3lQNGljVllIcFNHeVJRbGpFOTNnV1N6SXZMYjk0NUtfeUsteUZuTHRGbVIzTG5FNWZ6eEZ0SVV2SmhqcmhIbHdTSGJISzBJRE4weERidGxHWHdoNE5OeDBJR0xRRTFxZnNZdFdNcmlhRjM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2VScnE2eE1wNUlod2htaXotNGN4OWd4NXJYajdDV205OVFTTmhjRFVUT0MzTGRXTm1iNFlrLWxEc2pTMDB3VnFfX3BfeFVxem56V1F5cC1JbHZKdDdpa0tmNzFWcHNLVWRhdlA4My1rem1wTXpZSG1wWkpPT3ZoZUNuOTBIWDJGbDRPZnhGbXhoQlJtMVVfVWZpVTVPOEdDQnRTN192OA?oc=5",
    "n": 13,
-   "text": "Launch headline, Nov 2026: \"Aayush Wellness launches Himalayan Shilajit Drops for global expansion\" (scanx.trade)."
+   "text": "Launch headline, Dec 2026: \"Alkem Wellness Launches Alkem Vet to Enter India’s Animal Health Market\" (Machine Maker)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGRZN29uSjJSdDIwNVlJdGUwX2Nwa1pNYnRVVWUtU3N1cW51SXhXdl9hZDBuRHNfMHNndHFvQlRHSHZXXzI0ODBTcWpWNXc4TVZUSk80QXlyQ3JCUUthMFhFN0xPTHJXNGVyWVppNlltWm1UX0NHRTZMNzd6dFhuc3JobkJ4Zy1SNWJZdUtWSDduY1ZHakJjTQ?oc=5",
@@ -80,43 +80,36 @@
   {
    "link": "#entrants",
    "n": 16,
-   "text": "In the last 12 months the database holds 25 funding, M&A or IPO headlines and 31 new brands named for Fitness and wellness services."
+   "text": "In the last 12 months the database holds 39 funding, M&A or IPO headlines and 40 new brands named for Fitness and wellness services."
   }
  ],
- "facts_hash": "3f8f93edad6e",
+ "facts_hash": "d0a0d4b84139",
  "id": "fitness",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1
+   ],
+   "text": "Research output on Fitness and wellness services in India changed +31% in the last 3 years vs the 3 before, with 209 papers published since 2024 out of a total of 364 research papers."
+  },
+  {
+   "facts": [
     2
    ],
-   "text": "Research indicates that quality and performance are the most cited drivers of buying, followed by health and safety, income demographics, and sustainability."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (136 papers), health and safety (107 papers), income, age and demographics (75 papers), and sustainability and ethics (34 papers)."
   },
   {
    "facts": [
-    3,
-    4
+    3
    ],
-   "text": "In the last 12 months, companies such as Yoga, Cult.fit, Google, Emma, ITC, and Lenovo appear most often in business headlines alongside new brands like Cycling League of India, Domicil Sleep, Duroflex, Amazfit, Moto Watch, and Oppam."
+   "text": "Companies named most often in business headlines in the last 12 months include Yoga (20), Lenovo (9), Cult.fit (9), Google (8), ITC (7), and Coca-Cola (6)."
   },
   {
    "facts": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-   ],
-   "text": "Recent activity includes M&A talks involving ITC acquiring Vahdam India at a ₹1,200 Cr valuation and the merger clearance for Sproutlife Foods, alongside funding rounds for OBSESS and store expansions by TOTAL Sports & Fitness."
-  },
-  {
-   "facts": [
-    1,
     16
    ],
-   "text": "The database records 338 research papers on Indian consumers with 194 published since 2024, while the last 12 months contain 25 funding or M&A headlines and 31 new brands."
+   "text": "In the last 12 months the database holds 39 funding, M&A or IPO headlines and 40 new brands named for Fitness and wellness services."
   }
  ]
 }
