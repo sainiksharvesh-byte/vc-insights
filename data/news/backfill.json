@@ -765,6 +765,9 @@
  "brand:crocs": [
   "1y"
  ],
+ "brand:dabur": [
+  "1y"
+ ],
  "brand:dabur foods (real)": [
   "1y"
  ],
@@ -844,6 +847,9 @@
   "1y"
  ],
  "brand:easemytrip": [
+  "1y"
+ ],
+ "brand:ensure": [
   "1y"
  ],
  "brand:epigamia": [
@@ -972,6 +978,9 @@
  "brand:franklin templeton": [
   "1y"
  ],
+ "brand:fratelli": [
+  "1y"
+ ],
  "brand:fratelli vineyards": [
   "1y"
  ],
@@ -1017,6 +1026,9 @@
  "brand:google pay": [
   "1y"
  ],
+ "brand:greater than": [
+  "1y"
+ ],
  "brand:grey goose": [
   "1y"
  ],
@@ -1042,6 +1054,9 @@
   "1y"
  ],
  "brand:happilo": [
+  "1y"
+ ],
+ "brand:hapusa": [
   "1y"
  ],
  "brand:havells india": [
@@ -1105,6 +1120,9 @@
   "1y"
  ],
  "brand:himalaya wellness": [
+  "1y"
+ ],
+ "brand:hipbar (select states)": [
   "1y"
  ],
  "brand:hk vitals": [
@@ -1189,6 +1207,9 @@
   "1y"
  ],
  "brand:indmoney": [
+  "1y"
+ ],
+ "brand:indri": [
   "1y"
  ],
  "brand:indusind bank": [
@@ -1407,6 +1428,9 @@
  "brand:lindt": [
   "1y"
  ],
+ "brand:living liquidz": [
+  "1y"
+ ],
  "brand:loop health": [
   "1y"
  ],
@@ -1611,6 +1635,9 @@
  "brand:national insurance": [
   "1y"
  ],
+ "brand:nature's basket": [
+  "1y"
+ ],
  "brand:navi": [
   "1y"
  ],
@@ -1767,7 +1794,13 @@
  "brand:parle products": [
   "1y"
  ],
+ "brand:patanjali": [
+  "1y"
+ ],
  "brand:patanjali ayurved": [
+  "1y"
+ ],
+ "brand:paul john": [
   "1y"
  ],
  "brand:paytm": [
@@ -1929,6 +1962,9 @@
  "brand:rainbow children's": [
   "1y"
  ],
+ "brand:rampur": [
+  "1y"
+ ],
  "brand:rapido": [
   "1y"
  ],
@@ -1975,6 +2011,9 @@
   "1y"
  ],
  "brand:reliance trends": [
+  "1y"
+ ],
+ "brand:revital h": [
   "1y"
  ],
  "brand:roadster": [
@@ -2058,6 +2097,9 @@
  "brand:signzy": [
   "1y"
  ],
+ "brand:simba": [
+  "1y"
+ ],
  "brand:simba craft beer": [
   "1y"
  ],
@@ -2121,6 +2163,12 @@
  "brand:state bank of india (sbi)": [
   "1y"
  ],
+ "brand:state corporation exclusives & duty-free travel retail exclusives": [
+  "1y"
+ ],
+ "brand:stranger & sons": [
+  "1y"
+ ],
  "brand:stripe": [
   "1y"
  ],
@@ -2128,6 +2176,9 @@
   "1y"
  ],
  "brand:sugar cosmetics": [
+  "1y"
+ ],
+ "brand:sula": [
   "1y"
  ],
  "brand:sula vineyards": [
@@ -2161,6 +2212,9 @@
   "1y"
  ],
  "brand:swiggy instamart": [
+  "1y"
+ ],
+ "brand:swiggy/zomato (permitted states)": [
   "1y"
  ],
  "brand:taco bell india": [
@@ -2391,6 +2445,9 @@
  "brand:whiskas": [
   "1y"
  ],
+ "brand:white owl": [
+  "1y"
+ ],
  "brand:whole truth": [
   "1y"
  ],
@@ -2437,6 +2494,9 @@
   "1y"
  ],
  "brand:yubi (credavenue)": [
+  "1y"
+ ],
+ "brand:zandu": [
   "1y"
  ],
  "brand:zandu care": [
@@ -3652,103 +3712,128 @@
  ],
  "mattresses": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mayonnaise": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "meat_seafood": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "media": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "menopause": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mens_grooming": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mens_jewellery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mens_skincare": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mens_wear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "menstrual_cups": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mental_health": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "merchant_payments": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "micro_dramas": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "micro_insurance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "microfinance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "microwave_otg": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "milk": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "millets": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mithai": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mixer_grinder": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mixers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mobile_accessories": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mobile_computing": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mobility": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "modern_retail": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "modest_wear": [
   "biz:2026-09",
