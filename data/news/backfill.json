@@ -294,6 +294,9 @@
   "biz:2026-06",
   "biz:2026-03"
  ],
+ "brand:1mg": [
+  "1y"
+ ],
  "brand:360 one wam": [
   "1y"
  ],
@@ -376,6 +379,9 @@
   "1y"
  ],
  "brand:amazon basics": [
+  "1y"
+ ],
+ "brand:amazon basics nutrition": [
   "1y"
  ],
  "brand:amazon basics sunglasses": [
@@ -520,6 +526,9 @@
   "1y"
  ],
  "brand:bajaj auto": [
+  "1y"
+ ],
+ "brand:bajaj electricals": [
   "1y"
  ],
  "brand:bajaj finance": [
@@ -702,7 +711,13 @@
  "brand:ccavenue": [
   "1y"
  ],
+ "brand:cello": [
+  "1y"
+ ],
  "brand:cello world": [
+  "1y"
+ ],
+ "brand:centrum": [
   "1y"
  ],
  "brand:cetaphil": [
@@ -751,6 +766,9 @@
   "1y"
  ],
  "brand:coopervision": [
+  "1y"
+ ],
+ "brand:corelle": [
   "1y"
  ],
  "brand:corona": [
@@ -838,6 +856,9 @@
   "1y"
  ],
  "brand:duroflex": [
+  "1y"
+ ],
+ "brand:dyson": [
   "1y"
  ],
  "brand:dyson india": [
@@ -1008,6 +1029,9 @@
  "brand:glenfiddich": [
   "1y"
  ],
+ "brand:gnc": [
+  "1y"
+ ],
  "brand:gnc india": [
   "1y"
  ],
@@ -1062,6 +1086,9 @@
  "brand:havells india": [
   "1y"
  ],
+ "brand:hawkins": [
+  "1y"
+ ],
  "brand:hawkins cookers": [
   "1y"
  ],
@@ -1098,7 +1125,16 @@
  "brand:healthians": [
   "1y"
  ],
+ "brand:healthkart": [
+  "1y"
+ ],
+ "brand:healthkart hk vitals": [
+  "1y"
+ ],
  "brand:heineken": [
+  "1y"
+ ],
+ "brand:herbalife": [
   "1y"
  ],
  "brand:herbalife nutrition": [
@@ -1129,6 +1165,9 @@
   "1y"
  ],
  "brand:hopscotch": [
+  "1y"
+ ],
+ "brand:horlicks": [
   "1y"
  ],
  "brand:hp india": [
@@ -1189,6 +1228,9 @@
   "1y"
  ],
  "brand:iifl finance": [
+  "1y"
+ ],
+ "brand:ikea": [
   "1y"
  ],
  "brand:ikea india": [
@@ -1602,6 +1644,9 @@
  "brand:muscleblaze": [
   "1y"
  ],
+ "brand:muscletech": [
+  "1y"
+ ],
  "brand:muthoot finance": [
   "1y"
  ],
@@ -1932,6 +1977,9 @@
  "brand:priyaasi": [
   "1y"
  ],
+ "brand:protinex": [
+  "1y"
+ ],
  "brand:puma": [
   "1y"
  ],
@@ -2217,6 +2265,9 @@
  "brand:swiggy/zomato (permitted states)": [
   "1y"
  ],
+ "brand:swisse": [
+  "1y"
+ ],
  "brand:taco bell india": [
   "1y"
  ],
@@ -2227,6 +2278,9 @@
   "1y"
  ],
  "brand:tata 1mg": [
+  "1y"
+ ],
+ "brand:tata 1mg supplements": [
   "1y"
  ],
  "brand:tata aia": [
@@ -2263,6 +2317,9 @@
   "1y"
  ],
  "brand:teachmint": [
+  "1y"
+ ],
+ "brand:tefal": [
   "1y"
  ],
  "brand:testbook": [
@@ -2317,6 +2374,9 @@
   "1y"
  ],
  "brand:ttk prestige": [
+  "1y"
+ ],
+ "brand:tupperware": [
   "1y"
  ],
  "brand:turtlemint": [
@@ -3837,123 +3897,153 @@
  ],
  "modest_wear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "modular_kitchen": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "moisturiser": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mosquito_repellent": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "motor_insurance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mouth_freshener": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mouthwash": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "msme_credit": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "muesli_granola": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "multivitamins": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "music_streaming": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "mutual_funds": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "nail_care": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "namkeen": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "natural_beauty": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "neem_datun": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "neobanking": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "nicotine_alternatives": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "non_alcoholic_beer": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "oats": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "omega3": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "online_degrees": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "online_gaming": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "online_grocery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "online_travel": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "oral_care": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "organic_food": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "otc_medicines": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ott_video": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "outdoor_gear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "paan_corner": [
   "biz:2026-09",
