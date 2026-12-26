@@ -1,6 +1,6 @@
 {
- "at": "2026-12-15T00:35:09+00:00",
- "dropped": 0,
+ "at": "2026-12-26T12:49:07+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Coca-Cola (1), Nyte Don (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Coca-Cola (2), Nyte Don (2), Wow! Momo (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmQ5V3NROU82aVNPNnBxM1FKakVuOW8yV3RTN19TWUJyZU5HUnRvSzh4N1RTMEE0amoxdHlCa3Fabm9WeDM4TXJYT3NTTHpSb1lWZ2l0WkRBeUpscVJCcVQ2Snhma1I5OXI5Vld5MVF2MFY0cExDdkpRbE9mR1dUdTNxYw?oc=5",
@@ -30,15 +30,20 @@
   {
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWJETGNUVVBBd1dXSGxMVGRvRHJiTlA0QWh5aGV3bkxZTkJGR2FUMEEzWW9HdjZMMmk3OWs2Z3BlZi1NdnktZXFTVDZpMEZCLVVkNzB4dmhnNUFKamZ5T0JLZzBiQzlLQzQ2S05zTFRqT1FLbVRjMUVzaFk3QTlhMmRTSjVjZXRieFlxUUdESm1uQlZDdjRMeW8yMFFlaUNFM1R5dGdxZGJKTlJvNHZQb0ljaFlpMWJlTGlvbnQ4ak1LYlhVODM0R1V3Qk1iZw?oc=5",
    "n": 6,
+   "text": "Launch headline, Dec 2026: \"Coca-Cola Enters Men's Wellness With Nyte Don, Betting On India's Expanding Functional Drinks Market\" (Inventiva)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWJETGNUVVBBd1dXSGxMVGRvRHJiTlA0QWh5aGV3bkxZTkJGR2FUMEEzWW9HdjZMMmk3OWs2Z3BlZi1NdnktZXFTVDZpMEZCLVVkNzB4dmhnNUFKamZ5T0JLZzBiQzlLQzQ2S05zTFRqT1FLbVRjMUVzaFk3QTlhMmRTSjVjZXRieFlxUUdESm1uQlZDdjRMeW8yMFFlaUNFM1R5dGdxZGJKTlJvNHZQb0ljaFlpMWJlTGlvbnQ4ak1LYlhVODM0R1V3Qk1iZw?oc=5",
+   "n": 7,
    "text": "Launch headline, Nov 2026: \"Coca-Cola Enters Men's Wellness With Nyte Don, Betting On India's Expanding Functional Drinks Market\" (inventiva.co.in)."
   },
   {
    "link": "#entrants",
-   "n": 7,
+   "n": 8,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Functional and wellness drinks."
   }
  ],
- "facts_hash": "aa30aec371f2",
+ "facts_hash": "6529c5e15025",
  "id": "functional_beverages",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -58,19 +63,13 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Coca-Cola (1) and Nyte Don (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Coca-Cola (2) and Nyte Don (2)."
   },
   {
    "facts": [
-    5
+    8
    ],
-   "text": "A funding headline from Mar 2026 mentions Indian startups raised $1.4B in February with a focus on Brewing authentic kombucha."
-  },
-  {
-   "facts": [
-    7
-   ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Functional and wellness drinks."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Functional and wellness drinks."
   }
  ]
 }

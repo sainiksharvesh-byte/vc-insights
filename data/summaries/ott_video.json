@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:25:11+00:00",
+ "at": "2026-12-26T13:12:44+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,102 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "73 research papers on Indian consumers of OTT video streaming are in the database; 55 were published since 2024."
+   "text": "197 research papers on Indian consumers of OTT video streaming are in the database; 128 were published since 2024. Research output on the topic changed +116% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (27 papers); quality and performance (23 papers); convenience and availability (17 papers); brand image, trust and loyalty (12 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (54 papers); quality and performance (43 papers); convenience and availability (41 papers); income, age and demographics (29 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Jio (4), Eyeline Studios (4), Prime Video (3), Flipkart (3), Meta (2), JioStar (2)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for OTT video streaming."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Pluc (Apr 2026), Cineflicks (Apr 2026), Eyeline Studios (Mar 2026), KLIP (Mar 2026), Knowledge Networks (Feb 2026), Ormax Media (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDh2NTdQaTJ5MTJhZHluSC12Ui13RWZDb0U5eU9DRTBlWU83RHozakpsTFhVYk4tN0s1eDZKdHVGR1JXOGVxSElKbWxIRmNyNmVFR2J3bzNTbms1NkRCZnBEZmdYbE11Z1Rla3ZOaC0yS19zdUJsUkhmZHd5N0JUVURZV1hxczlGQXhTX2JKQWtyLUdLY0tHVTI0S2YyX045VU9hOGhzQlprZkJ4Y0Qw?oc=5",
+   "n": 6,
+   "text": "M&A headline, Nov 2026: \"JioStar marks two years since merger, JioHotstar crosses 1 billion downloads\" (Adgully)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcG55T3BtR3Y0N2s1RW10TkRpWGxIWTZ4dHBiOVJSQjVoUXlPS3Z0NXczc3NhaXZnSlhlVjZCeFRhYnRUYUZzOTQ1UDEzb3UxRkZ6c19CS3BQOVRrQUR1azhtS2tyMHFfRlV6cEhxbnFpS0U2SGUzWjN5elJyaVJ3VXBqd2NwMHFoSHFPLVQ3SlFaazBBZTlCdklpcHBEZFp5Q3BGNXZJU00?oc=5",
+   "n": 7,
+   "text": "M&A headline, Jun 2026: \"Netflix acquires Samay Raina’s YouTube comedy talent show India’s Got Latent\" (C21media)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUZvMkJvaGJuaXZOZkRYUHFJd0VmRzRIX0ZjYjlwSmJxaDRJTTVIclFaVmxXbFBtOGhMcUgyY3hOREoyajJYSUtOYlZMZWNJSjFYV1M1TUxGMGZ0bUw0aUItZThCTks3Q0RMM3R6MUJ0b2tiYXNMRnJ6TEp1WGlMdzUxemJuWGo4ZkQ2T2luYUJsRUQxQnV5TXc4ZmFYYnVuWWs4alZ4NFlKSGpqbDR3V0dHOWRzRVE?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Regional OTT in 2026: From language-led consumption to a new entertainment economy\" (Adgully)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGpneWI1dXZKdzJfcnZCdVYyV2tSQzRiOVh1OEJQOEdYQldQVmdQdXllRzJfUWlKNk9DZEQzcUFGTE9UblVJTFgwVTBuNFRYRW1QVWZYLTdhRmFvZXN3aHE2SXhJYV8xanhmZnhkYWZTZGlNTUxlNnZ2YzRLd3BSVWFuOVhLYkpBSURBc2d2dFJQeEI1T0JUcGpoaUFfdm0zSVZoTUFvTQ?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"YRF Entertainment’s Akka clocks seven weeks in Netflix India’s Top 10\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkthY01VRzdWRWFNVHVpNGFkc0g0LWJpQkxjOUkycEtLaGlzNnNVbWNrWUFwaGd6VWpSX25INEtrWlNWcXBhd2NRd1FTejdGMTFkLXYxR0s1Ump6eWNjYWpXNEh6akZfQjhUT24wTmV5MTFmOVNTWE1halRYNUlSSmFXam56eVFZM3JZNW9VNzZwd1ozVnlSdkhfLTlhUE05WDJkd1ZqZElIUVZoZXhFaVJR?oc=5",
+   "n": 10,
+   "text": "Launch headline, Nov 2026: \"Netflix to debut first Pakistani original series amid a silent ban in India\" (Global Voices)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObUNRUzk3MV9WcE5Gc29JaEJRRDFrNlFPX3Z5UEtVS0hJMnZ0MmRlTHNxRzQ5aGV0ZF9OQThaN2U4TkxPV2E3ZGJWeGdQMjFkRWhSSnZ4OXo5dm1YYTY1TUpYZjh4cGpISVdjblplbExUb2d4cEJBaTRoYVpES1p5THpZazdIWUJ2V2daRE1qRWxqaXRwV0JZTFR6WVY1RHQ3NURYT3lITEsxNmFFVjI4enM3cXdOTnByWW5QcW9IY1gzM1ktaGJqOVljd1QxN2pSbHl3cW9hVVVCdXJWVjFvcnpoRzdVVVVvMk1DQjRNbTlyZEd2dlJJcDAyY3Q5dnpwNjNRSWF3Nmg?oc=5",
+   "n": 11,
+   "text": "Launch headline, Nov 2026: \"As India mourns the dead of the dreaded 26/11 terror attack by Pakistani terrorists, Netflix India gets ready to launch a Pakistani serial on its platform\" (The Pamphlet)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRGxQRUFsQXVKS2l4V0dxWEFUS3VlOE5FaG5qSFRYbnhtSkpHUF9YLU1qcjlrZ0VreEhQbllHS1NhVVRzQmVENzh3dk5MNjZ3WmFpak1ySzVlczkyWGJkdWNXN1c4UjhqNTFCd3BoWDYxTWxZV1dMQXQxYUh5bE44d2NmZ2laQTM0MWlLM0FTMThJbzkxMXY1NmpiRFZuQWxxdXhWV2piZ3RSYmM5WFlHX1RJUzlZVF9SNFZrbkxyQ2k1eWhZcFNqazRvbjFsRnNtUXE2Y2lNOHZGd9IB4gFBVV95cUxNcVc4bWNESy1TUXVIZXphR0JCMWxCSmZ6TWlWbFc5anZWRUtYVlBDS2FIVGVWREs3X2pwckZpOFVlaGdfeDFMeHFsdGdFMWxyazczWjUtWnlWUlBYMUd0Ylk3NmNhWUZfelJLWHljQlB2YmVweGZaUDZEZ0o4VkZRSVdkcjBtSEpHRDJGQUl1RmVYSXFLcVh2T2JJUlFyVUlkQ21NY3JUMWZYR200ck1PS3RyaG83NDJCQVl5eGszeGdGalc2aG1oX1pZUDVSbVVGekw1RDIxbkpxLWY0YVQyTnZR?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Dec 2026: \"'What About Dhurandhar?: Mahira Khan's Remarks On Pakistani Netflix Series Ban In India Spark Backlash\" (NDTV)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeXlsVXJNak5NR2p2cmw1c19MTzNJeTdFSl8zMWZIU2syTnNwcmlYWk9iTjUtNEUxLXhGOFJZZjFMRUVId2hPS3FCV3BxZFhUc1h5bnFoeUVoQlNQUW5pOGYzTGN1TFEzcUtkM2FjVWI3bDI3ay1WOW9uSkZkaTlCR2FCWW1CMWgxb3JWT3Y5R05vU2FkbGNWcWRKWVZjWnRFVjFTeS1B?oc=5",
+   "n": 13,
+   "text": "Regulation headline, Dec 2026: \"Pakistani stars speak out over India's reported Netflix series ban\" (Bol News)."
+  },
+  {
+   "link": "#entrants",
+   "n": 14,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 7 new brands named for OTT video streaming."
   }
  ],
- "facts_hash": "67f9fc320dd2",
+ "facts_hash": "d8569395d47a",
  "id": "ott_video",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of English Wikipedia articles on streaming television rose by 7% in the last 12 months, with OTT video streaming performing 34 points better than a typical product."
+   "text": "Research output on Indian consumers of OTT video streaming changed +116% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings identify price and affordability as the most frequent driver of buying, cited in 27 papers, followed by quality and performance in 23 papers."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "The database contains 73 research papers on Indian consumers of OTT video streaming, with 55 published since 2024."
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (54 papers), quality and performance (43 papers), convenience and availability (41 papers), income, age and demographics (29 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for OTT video streaming."
+   "text": "Companies named most often in business headlines in the last 12 months include Jio (4), Eyeline Studios (4), Prime Video (3), Flipkart (3), Meta (2), and JioStar (2)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are Pluc (Apr 2026), Cineflicks (Apr 2026), Eyeline Studios (Mar 2026), KLIP (Mar 2026), Knowledge Networks (Feb 2026), and Ormax Media (Jan 2026)."
+  },
+  {
+   "facts": [
+    14
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 7 new brands named for OTT video streaming."
   }
  ]
 }

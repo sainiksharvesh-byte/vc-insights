@@ -1,44 +1,72 @@
 {
- "at": "2026-12-05T15:15:04+00:00",
+ "at": "2026-12-26T12:31:58+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Beauty e-commerce are in the database; 1 were published since 2024."
+   "text": "3 research papers on Indian consumers of Beauty e-commerce are in the database; 3 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers); quality and performance (1 papers); advertising and promotion (1 papers); innovation and new features (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (1 papers); price and affordability (1 papers); quality and performance (1 papers); advertising and promotion (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 3,
+   "text": "Companies named most often in business headlines in the last 12 months: The Open Press (1), Reliance (1), AJIO Beauty (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Beauty e-commerce."
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: The Open Press (Nov 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zYXdpR1BpOGx6eFVBQTZ3WUExUDN6eDRQOE1oQ3I0MEVpZjBJY1RsTWpQNi1kcHZzd2x1dlRtZS1HMG5kbnRpeDBXWXhEN3A3a2U2MVl0Q1NTYTlRTUJaZVdaV25EaWkxa3RXckU1QWc4bGJvWWxHaA?oc=5",
+   "n": 5,
+   "text": "Launch headline, Nov 2026: \"The Open Press to Launch India’s First Online Beauty Pagean…\" (theopenpress.in)."
+  },
+  {
+   "link": "#entrants",
+   "n": 6,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Beauty e-commerce."
   }
  ],
- "facts_hash": "4dfb3e343d69",
+ "facts_hash": "58522f0fe895",
  "id": "beauty_ecommerce",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1
+   ],
+   "text": "Three research papers on Indian consumers of Beauty e-commerce are in the database, with three published since 2024."
+  },
+  {
+   "facts": [
     2
    ],
-   "text": "Research indicates that price and affordability, quality and performance, advertising and promotion, and innovation and new features are the most often cited drivers of buying in Indian beauty e-commerce."
+   "text": "Research findings name convenience and availability, price and affordability, quality and performance, and advertising and promotion as drivers of buying."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months, there have been 0 funding, M&A or IPO headlines and 0 new brands named for Beauty e-commerce."
+   "text": "Companies named most often in business headlines in the last 12 months are The Open Press, Reliance, and AJIO Beauty."
   },
   {
    "facts": [
-    1
+    4,
+    5
    ],
-   "text": "The database holds only 1 research paper on Indian consumers of Beauty e-commerce, with 1 published since 2024."
+   "text": "The news calls The Open Press a new brand from Nov 2026, following a launch headline titled 'The Open Press to Launch India's First Online Beauty Pagean…'."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Beauty e-commerce."
   }
  ]
 }

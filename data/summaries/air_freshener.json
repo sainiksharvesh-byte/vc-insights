@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:24:02+00:00",
+ "at": "2026-12-26T12:26:55+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,12 +18,17 @@
    "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (1 papers); social media and influencers (1 papers); advertising and promotion (1 papers); price and affordability (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVmIzM2FmQlpma2dpMmRySzNQZXZ5bGNVLTRxWGtRZmE0bmlyNXR5d19PQzBpQXdzMVI2eXhVWVBVWFk0clY1NlU1ME1aTG5tSno1UDVOWmh6X0xGd3psb09vZGp2MEdycVRyTmU5VHZUQUZ0LVlmd0Jyd3NBUjhzSGJNa0hIWDNLZHBTRmlTZzRwbTFnVUdlQnFEbGVJMUJJLURLc3hTRHJaamtTUFdMZ2ZXUElXNzlXWkF5b1VsV2xXSFVtazhZV3hzcU1HMlE0UDM1d3dYZ2hPM0tjbHlfZVdraEpLQjZpWEhVWjNwbXFmRWY00gH6AUFVX3lxTFBfakp1NTUtQkwxTU9IQkJfUzVJR0l4Q1NZak5TNG83RzZkWVBCZEhNUGs0SjdDWHVWUGFiVWFoSFZiVzI1RXMxV3lINVVQQTJkbDNrakVhTmgxWFBSYXNfb1k4bFE3VVVzRktYZzZXM1Z5dHMzUnpuc3BQRlZWN0RYZ3JZRDN1VFJCdlpRVGwzLVNUcjF0d1g5TUtsQ2ZOcXBMX3ZLWmZSZTV3QS0wT1AyRHVmYVYxcjZHdHhIMnlJRnlENS1KTWRJbXNfNWVOam1mdFhRLXdnSFhtVlAxZDNnU3BmeXZLblpTSW8wcWR3LUU5S2tOZU8zZ0E?oc=5",
    "n": 4,
+   "text": "Regulation headline, Nov 2017: \"GST rate cut Impact: Dabur slashes prices of shampoo, air freshener, skin care by 8-10%\" (The Economic Times)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air fresheners."
   }
  ],
- "facts_hash": "d8e830eae62e",
+ "facts_hash": "4b4dc334b77f",
  "id": "air_freshener",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,23 +36,17 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Air freshener' was 21,952 in the last 12 months, representing a -22% change versus the previous 12 months."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Air fresheners did 5 points better than a typical product."
+   "text": "Readership of the English Wikipedia article 'Air freshener' was 21,952 in the last 12 months, showing a -22% change versus the previous year."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (1 papers), social media and influencers (1 papers), advertising and promotion (1 papers), and price and affordability (1 papers)."
+   "text": "Research findings name brand image, trust and loyalty (1 papers), social media and influencers (1 papers), advertising and promotion (1 papers), and price and affordability (1 papers) as drivers of buying."
   },
   {
    "facts": [
-    4
+    5
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Air fresheners."
   }

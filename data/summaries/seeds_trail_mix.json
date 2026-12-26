@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:13:07+00:00",
+ "at": "2026-12-26T13:20:36+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -18,12 +18,17 @@
    "text": "Factors research findings name most often as drivers of buying: social media and influencers (1 papers); convenience and availability (1 papers); sustainability and ethics (1 papers); income, age and demographics (1 papers)."
   },
   {
-   "link": "#entrants",
+   "link": "#players",
    "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Cornitos (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Seeds and trail mixes."
   }
  ],
- "facts_hash": "75f9a0bf07fe",
+ "facts_hash": "1f061cc59dc7",
  "id": "seeds_trail_mix",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,25 +36,25 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Trail mix' reached 94,806 in the last 12 months, representing a +21% increase versus the previous 12 months."
+   "text": "Readership of the English Wikipedia article 'Trail mix' reached 94,806 in the last 12 months, showing a +21% increase compared to the previous year."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name social media and influencers (1 papers), convenience and availability (1 papers), sustainability and ethics (1 papers), and income, age and demographics (1 papers) as drivers of buying."
+   "text": "Research identifies social media and influencers, convenience and availability, sustainability and ethics, income, age and demographics as factors driving buying decisions."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Seeds and trail mixes."
+   "text": "Cornitos is the only company named in business headlines for this category in the last 12 months."
   },
   {
    "facts": [
-    2
+    5
    ],
-   "text": "Only 1 research papers on Indian consumers of Seeds and trail mixes are in the database; 1 were published since 2024."
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Seeds and trail mixes in the last 12 months."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:46:08+00:00",
+ "at": "2026-12-26T13:13:42+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,43 +8,53 @@
    "text": "Readers of the English Wikipedia article 'Peanut butter': 232,780 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Peanut and nut butters did 5 points better than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "1 research papers on Indian consumers of Peanut and nut butters are in the database; 1 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: ingredients, natural and chemical-free (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
    "text": "Companies named most often in business headlines in the last 12 months: Nutrica (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 5,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Peanut and nut butters."
   }
  ],
- "facts_hash": "0f21c3703f34",
+ "facts_hash": "3597e2b1f52f",
  "id": "peanut_butter",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4
    ],
-   "text": "Readership of the English Wikipedia article 'Peanut butter' was 232,780 in the last 12 months, representing -22% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Peanut and nut butters did 5 points better than a typical product."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include Nutrica (1)."
+   "text": "Nutrica is the only company named in business headlines regarding Peanut and nut butters in India over the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Peanut and nut butters."
+   "text": "Research findings identify ingredients, natural and chemical-free attributes as the most often cited drivers of buying for this category."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for Peanut and nut butters in the last 12 months."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Peanut butter' was 232,780 in the last 12 months, which is -22% versus the previous 12 months."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T22:38:32+00:00",
+ "at": "2026-12-26T13:17:23+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Horlicks (2), Amul (1), Wellbeing Nutrition (1), Optimum Nutrition (1), Project Protein Thali (1), Marico (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Horlicks (4), Killer Labz (1), Predator Pro (1), Amul (1), Herbalife India (1), Unilever (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Optimum Nutrition (Feb 2026)."
+   "text": "Brands the news calls new in the last 12 months: Predator Pro (Dec 2026), Horlicks (Sep 2026), Optimum Nutrition (Feb 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX3lUOXdBSi02MG5iQklPSjhtbk1nRzQtejJnbGNCa2lVOXg4UU1aVHZlZmxIY3Z0d2N3OFJPdHo1ZmxoRGFUZkktdVNMamlaMzM5QklyWmhBeUdVOHd6YlAwNlVCT0dnWW8tYXVtUjg4WlNjSkM5YzVLeXlHNW9uZFowQVVsT0Y0MXBhRVVCajkzMkpxYnY1UWRqUm9CTy03WV9DOTdVQ3VGYVBrZ3ZjZTRPZzJOTTQ3eEpEUEQwbGJHZmpXRS1acldDWDY2c0xGbG1PUFo5NmR0UmfSAd8BQVVfeXFMTVVxZk9VWmJrT1JFWmhOLTZVTFlPSW5uR2Roa29yM1UtbHY3alJiV21BWUJ3SS1mY0w0ZUtxOFBkRGZWZGNXOXF4NUJndjIxcVpXdmMwYXpCcjQtYnVVaFVwRE0zNUpQWFlOaGJfMUsyaXVhUzdNc1FXdUVndFduZVFtcEE2alRITkVBcl9QaUtUNF9SOGpENnVDVEhvQmd1bjVOYU93X0xIb2QweHZtTnFGQ1otNnMtYmkzWG0tU25iQWNway1BOWVWNVFmUGZGRDBqSFJhcHBkTkhkaEgtVQ?oc=5",
@@ -33,27 +33,32 @@
    "text": "M&A headline, Feb 2026: \"Marico to buy majority stake in plant protein supplements company Cosmix\" (ET Manufacturing)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFRlQmp4MlJuUzAzcGJQdlFWc2ZlRTBhdlJwZF9iRTFfNy0zTEtHSzIxSzR3ZWFpVmgtS05DZXNTbFFvNHNRM1c0QTdVbUFVZFhRRmpEYTNyNmE4ajh6N2d2aXNXVUlBamtoaW41VkxHcmotc1duQzBuVFhnOG80a1Q5SEhCUG5tTWVYNzdHM0Jua1F1dnE2M2c3UHZ4YjFqVkhVaHp1X1VFQV84MWczNEQzYUdKNDhHVlN2YklhZ2tyMVFjQk10VzI3OWNITUg5b2d4NmpNb3o?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYi1CVHEyenlmbVRBMlVneDcwVlpTQmRSTVNTcnZ3a0hzUGhCQS1aWHA0cmhtMl8tTTJlNWMwLWV5cFJlcS1nM2hLclJVUDAzcWx5ZW5FTzZ1azlabWk5Rm9TYlR3UWRBdEVzZGR1VkhETUtEeEI0blRzajJhdlk0TFFaTC02czRuWjhrZHJRTzhaVm9CazhrbGJMRUhXUWRid2pXTTN6WkhYU3NhREpLc0VHcDVDZF9hb1c3TlphSWZzME1xemc?oc=5",
    "n": 7,
+   "text": "Launch headline, Dec 2026: \"Killer Labz brings back Predator Pro protein powder and debuts it in India at IHFF\" (NewsBreak: Local News & Alerts)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFRlQmp4MlJuUzAzcGJQdlFWc2ZlRTBhdlJwZF9iRTFfNy0zTEtHSzIxSzR3ZWFpVmgtS05DZXNTbFFvNHNRM1c0QTdVbUFVZFhRRmpEYTNyNmE4ajh6N2d2aXNXVUlBamtoaW41VkxHcmotc1duQzBuVFhnOG80a1Q5SEhCUG5tTWVYNzdHM0Jua1F1dnE2M2c3UHZ4YjFqVkhVaHp1X1VFQV84MWczNEQzYUdKNDhHVlN2YklhZ2tyMVFjQk10VzI3OWNITUg5b2d4NmpNb3o?oc=5",
+   "n": 8,
    "text": "Launch headline, Oct 2026: \"Amul To Launch High-Protein Snacks Tomorrow: 'Protein Content Comparable To A Scoop Of Protein Powder'\" (NDTV Profit)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWNUbWYwQXUwekNoODZmeUJMamFHM3RPYk9PUkJaQnVSZGJDSGFXdDBSSUhtcFVFMy1WUHJJZUhLZHlKS0lLeVFEeEdCWmpRVlVqdjI0dkJwVnNXUnpRYkV1bXJWbEpZOFh2QkhINEtjaGtQdlBCUWpNanpReEd5WjlVdVZwY1J1bWk2UmFvc1pFbF9UV2MzUWdLZkw1ZVdMODFpVVh3M012dnBjR3pMblRkbGVPMU9kZUVfUldXS0I5VlctX0R3NUVBZFpod9IB0wFBVV95cUxNemswaTIwUFJCaXhwQ1Y2cjZhUHFrYTJuWkNjQUhhdjJCWUxIVW9KOGgyWG5hbzNRM1o1M0JBYXJYMl9uTjVESklscklzZnZzcFdJOHkxbDVtN0xCTlRUcGU0NmlST3NPS1RiVTAwVU9vRUQ0RXFFbWZpaVBvclpLempQSWpPYTFTSXlMdERONlVicm1ubkFNa0wzeTFUZktGSHljSjdnZjlfMEhaemFCQ0laQVdqeU5XeUhsLU1VT1pRRnNYUzhnS1NhRmtMaWhLdnRB?oc=5",
+   "n": 9,
+   "text": "Regulation headline, Dec 2026: \"Protein Powders In India: How To Read The Label Before You Buy\" (News18)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdVFLVFJjbEFZNDNlMzRSN29EX3lneFZtMGM0RE5HYVRZdTFKbG5IcXdpZnBBVFRjWUl2UkRlR2JKUlNNczhURDRPandtTnFSd1BiT1FLTGhnSnBWUjVwTzAzaHhCQ0pBOTAtbG1HeVpUTXVab3MwNnQ4X3dyeDFtU3lSMFJGTGctSks0ODFDSUU5Uzhmeld6RzlNc3lvRXFHeVA4MmJiVVZKU09lQ2ZYMUd0ajhpNlVKeDZzaUxOc18zUmVlcUtPeg?oc=5",
-   "n": 8,
+   "n": 10,
    "text": "Regulation headline, Dec 2026: \"Maharashtra FDA Checklist: 7 Things To Check On Your Protein Powder Label Before You Buy\" (NDTV Profit)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPc056SndPMlVYMjFBMkdiNHpaOUhydXA5NzExNkRTMnBtY3o2UXRpMEhjSEllYzVJSEk4WXI2VndqYVpXTXZ4Ykg4ejJJcnNMSGNadTZ1NTFJLTVMMVVzSnFwV25Ub1Q2ZF9TQndNMnRKTzdadHExMU5YRUUtaTBqdHA0aWdIc29fa1JHc055OUhuT2tnZWJvUUc3cmJFaXh2ajNTa3pqOU5kc1NqY3p5aERBU1p1VWZ6Z084OTBLSFZYSlFjeFZvbnVsLXI2WlljLXY4d2VmOENfempNYWUxWHNOMXdPOWdjdDdobngyeDJOSVpXNDFtbVFfa9IBgAJBVV95cUxQQUF3LTJJdi1Od2VfRkwxS1RlWFp0MEV3WU84SHR0aURUUEVqaXZNUGpCeDZxbG92VGVHLWNnTGI3MFVlUmpPQl85NmM3b0FqRE9XSy0zN1pvejBUUWxTRlhqQnltNktPYkNWa0ZXRDhMc3hLa0FrOFFhQ2Q3TjdJTTlvVkFxb0REWThfcTBxYWIxZ2p2VVVCc3VXTU9vZ184d3hFWTludjVYV3B5SXZrV2ZQcFRfVnM3Y0prTXBlN3ZrRGd6dzFxbEpwM3psTldQYWM4dUlQLUhVLTVLakVyeWczWThnc0pIbWZHSXdQSUNDbkpUWndiNWlRNEdzOUdZ?oc=5",
-   "n": 9,
-   "text": "Regulation headline, Oct 2026: \"Can't tax it as drink because consumers mix it with milk: What Supreme Court said about protein powder | India News\" (Hindustan Times)."
-  },
-  {
    "link": "#entrants",
-   "n": 10,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Protein powder and sports nutrition."
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Protein powder and sports nutrition."
   }
  ],
- "facts_hash": "c8a68a3b57d0",
+ "facts_hash": "a1cace117aeb",
  "id": "protein_powder",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -62,7 +67,7 @@
     1,
     2
    ],
-   "text": "Research output on Protein powder and sports nutrition in India changed +79% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Protein supplement' did 9 points better than a typical product."
+   "text": "Research output on Protein powder and sports nutrition changed +79% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Protein supplement' was -18% but did 9 points better than a typical product."
   },
   {
    "facts": [
@@ -74,28 +79,28 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Horlicks (2), Amul (1), Wellbeing Nutrition (1), Optimum Nutrition (1), Project Protein Thali (1), and Marico (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Horlicks (4), Killer Labz (1), Predator Pro (1), Amul (1), Herbalife India (1), and Unilever (1)."
   },
   {
    "facts": [
     5,
-    6
+    8
    ],
-   "text": "New activity includes a launch headline for Optimum Nutrition (Feb 2026) and an M&A headline stating 'Marico to buy majority stake in plant protein supplements company Cosmix' (ET Manufacturing)."
+   "text": "New brands or relaunches mentioned are Predator Pro (Dec 2026), Horlicks (Sep 2026), Optimum Nutrition (Feb 2026), and Amul launching high-protein snacks comparable to a scoop of protein powder in Oct 2026."
   },
   {
    "facts": [
-    7,
-    8,
-    9
+    6,
+    11
    ],
-   "text": "Additional headlines cover a launch of high-protein snacks by Amul (Oct 2026), a Maharashtra FDA checklist (Dec 2026), and a Supreme Court ruling on taxing protein powder (Oct 2026)."
+   "text": "M&A activity includes Marico buying majority stake in plant protein supplements company Cosmix in Feb 2026, and the database holds 1 funding, M&A or IPO headline and 3 new brands named for Protein powder and sports nutrition in the last 12 months."
   },
   {
    "facts": [
+    9,
     10
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Protein powder and sports nutrition."
+   "text": "Regulation headlines from Dec 2026 cover 'Protein Powders In India: How To Read The Label Before You Buy' (News18) and 'Maharashtra FDA Checklist: 7 Things To Check On Your Protein Powder Label Before You Buy' (NDTV Profit)."
   }
  ]
 }

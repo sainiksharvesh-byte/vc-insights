@@ -1,6 +1,6 @@
 {
- "at": "2026-12-18T13:15:33+00:00",
- "dropped": 0,
+ "at": "2026-12-26T13:29:25+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -15,7 +15,7 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Dreame (13), MOVA (3), Kärcher India (2), L50 (2), Milagrow (2), Haier (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Dreame (13), Dyson (3), Milagrow (3), MOVA (3), Kärcher India (2), L50 (2)."
   },
   {
    "link": "#entrants",
@@ -23,32 +23,32 @@
    "text": "Brands the news calls new in the last 12 months: Dreame (Jun 2026), MOVA (May 2026), Milagrow iMap Max W300 ULTRA (Apr 2026), Dreame D20 Ultra (Mar 2026), Dreame L40 Ultra AE (Mar 2026), Dreame Technology (Mar 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSl9YVjNtQ2JLWDVJcmFsU2V4QUVVbUF4M09lUTgwMkVZZlJ1Z2lkRFJQdUh1aGpUV1RqMGJ0cl9VMnh5NDlCbmFvNjBONHdmYWctRU94YVhabGMxWnZiMHE1S1BfOU1uMmhyT21FTzdCbU9sVGhNTkE2UG1kTThXSXp3VUtlTWlvQW5iX3R2bk5GdUh2aEtMc25XVmtUWU5GLXAwQ2kwSXk0UGVNTHhINHdjRGdWUjA1eVVGdWFaN3oybnByRlNSY1hfLXJUSEJ3MzIyckY0a1l0LWk4aC03bFpmb2ExVXFY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWF3RWlULUpsWmVoVVU1dnlIZUoyMDV0Y1RGbzVfV3lwNDN2LVNZYjVPZGJaWG12d25rWXdaMjQ3cFJpcXRINE9JaDBwVHVZMHZycnlaQTFRT0NXM0dQU2JsSDBJa29vWnJxZ0dNb1lGX1BNdDhXdGV6cDlNQm95dlhIYXBWeTh3bk5wVXBFVXU1Qlk1V1daOGhIbWE3emNFMVRlcC1td1FjMUJ1Y1czZVpIR1l6aW15VWNmZ2VWNNIBxgFBVV95cUxQYkVDSk9jVTFramdaV3ZKQUM1aXY2ZVAyelRLNGlRd2FJUklIYTgzVXpNZ2lidTFZMHV6dWZLRW5hU09JVHRWZk04YmRRV0ZhV3ZfZXZrUXBMeHMtR1ZCeHlxNUFmbkFuWGlkWWQydEIxVEctb0p3ekw5MWVGb1JWZVRrMnF6ZnZpSnBoWTVuUXNyNXFGcTNQeW10RGtJZEhHWFlwVEFMVGJmd0J1dXFXbkM0NDlNTGl5a0dKTXNZdzNCTHY5NlE?oc=5",
    "n": 5,
+   "text": "Launch headline, Dec 2026: \"Dyson launches V8 Cyclone vacuum cleaner in India\" (The Hindu)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSl9YVjNtQ2JLWDVJcmFsU2V4QUVVbUF4M09lUTgwMkVZZlJ1Z2lkRFJQdUh1aGpUV1RqMGJ0cl9VMnh5NDlCbmFvNjBONHdmYWctRU94YVhabGMxWnZiMHE1S1BfOU1uMmhyT21FTzdCbU9sVGhNTkE2UG1kTThXSXp3VUtlTWlvQW5iX3R2bk5GdUh2aEtMc25XVmtUWU5GLXAwQ2kwSXk0UGVNTHhINHdjRGdWUjA1eVVGdWFaN3oybnByRlNSY1hfLXJUSEJ3MzIyckY0a1l0LWk4aC03bFpmb2ExVXFY?oc=5",
+   "n": 6,
    "text": "Launch headline, Nov 2026: \"Haier Launches CIVIC AI MAXX Robot Vacuum Cleaner in India\" (Passionate In Marketing)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMEZfTFBRTXdmOXc0VGRGOUZTZEd5VkRxUms5dVRZNXVYQWtlb0xBejdCZndlOGVmYVc0QUhqMi1lcTQ1ek12UzNBM1c2X19mNzUxMGJ5WnVySFQ4Z1hQUEswTTEwSFEtT0VlTHc2SVVwc3hZb2JrcklkamlIeFZEcEFja0hmM0toVEgxWm41ODgxVFBDM1JIeXVrcTRFeFV0NTdUcVRSSW9zNW1EY1l1VWhLX0oya2k4UEx6bGZPdUlidVpfWFRCbWpTaFVhMW1wSVhCaHgzemJQNkdnSnpkMUc4TmpRMnBWWXg3ZEVPaVB2eWc?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "Launch headline, Nov 2026: \"Kärcher India expands smart home range with twin robotic vacuum launches\" (facilities.economictimes.indiatimes.com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbkpOUmtFeDBzYkxHYjBFR01GeDJoVmh0VDhWMG55eDI0U0lmdmU5WVgwQUxSZ3gwanNYcHpIMV9XRWRKTXA3ek5MT1ZrSEdtSkxVSGxWbjRnWjZxU2JMS1VBQ2lwc2tSVlVDZHlkVHdXWURjQS1yZ3BpNjNvb3NUWVlQNlNhWkRuOHMtdTM0QW1UX0RLWk1NYTZMVTFTS0EtdzZuempNMEFyTzdncnJwTi1aR1U0bFl0V0hVS1B2NnBhNlpkREtyNDdqZXlSQQ?oc=5",
-   "n": 7,
-   "text": "Launch headline, Nov 2026: \"XECH launches V-Gun Ultra II vacuum cleaner for cars at Rs 1,999\" (Motown India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa1hKUENsc3hqRFJkMzdCRWpSWk9xSVcxRzEyRG51bmtabFloVnJXNHpiLS01b0pFMTVBYzdndU9CdHhFU25pUEQyN0t2VXJpOF9PU2R5M0IwNklIbWhVaDdjNWdyWmdKeG9tYXQySm1TOXA1RGhZSHoyTXFRdEVfTjRTYkYxQVo2QU42MktDNjVIT3BKaW9kTjRoWFk3UHRiZ2Y0Q2hiMkVRV1hfcUdtamw3Vy1aUVB1dGRtbQ?oc=5",
    "n": 8,
-   "text": "Launch headline, Nov 2026: \"Kärcher India Announces Launch of RVC 3 and RVC 3 Comfort Robotic Vacuum Cleaners\" (Passionate In Marketing)."
+   "text": "Launch headline, Nov 2026: \"XECH launches V-Gun Ultra II vacuum cleaner for cars at Rs 1,999\" (Motown India)."
   },
   {
    "link": "#entrants",
    "n": 9,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 13 new brands named for Vacuum cleaners and robot cleaners."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 15 new brands named for Vacuum cleaners and robot cleaners."
   }
  ],
- "facts_hash": "0078e9a1b164",
+ "facts_hash": "5488fe2536af",
  "id": "vacuum_cleaners",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,35 +56,19 @@
    "facts": [
     3
    ],
-   "text": "Dreame, MOVA, Kärcher India, L50, Milagrow, and Haier are the companies most often named in business headlines over the last 12 months."
-  },
-  {
-   "facts": [
-    4,
-    5,
-    6,
-    7,
-    8
-   ],
-   "text": "New brands and launches include Dreame (Jun 2026), MOVA (May 2026), Milagrow iMap Max W300 ULTRA (Apr 2026), Dreame D20 Ultra (Mar 2026), Dreame L40 Ultra AE (Mar 2026), Dreame Technology (Mar 2026), Haier CIVIC AI MAXX Robot Vacuum Cleaner (Nov 2026), Kärcher India twin robotic vacuums (Nov 2026), Kärcher India RVC 3 and RVC 3 Comfort Robotic Vacuum Cleaners (Nov 2026), and XECH V-Gun Ultra II vacuum cleaner for cars (Nov 2026)."
+   "text": "Dreame is the most active company with 13 mentions in business headlines, followed by Dyson, Milagrow, MOVA, Kärcher India, and L50."
   },
   {
    "facts": [
     9
    ],
-   "text": "The database holds 13 new brands named for Vacuum cleaners and robot cleaners but 0 funding, M&A or IPO headlines in the last 12 months."
+   "text": "The database records 15 new brands named for this category but holds zero funding, M&A, or IPO headlines over the last 12 months."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Vacuum cleaner' was 105,356 in the last 12 months, which is -24% vs the 12 months before."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "There are 1 research papers on Indian consumers of Vacuum cleaners and robot cleaners in the database, with 0 published since 2024."
+   "text": "Wikipedia readership for vacuum cleaners declined by 24% while this category performed 3 points better than a typical product."
   }
  ]
 }

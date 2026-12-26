@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:39:33+00:00",
+ "at": "2026-12-26T13:22:26+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Duroflex (4), Google (2), Fitbit (2), Emma (2), YAAP (2), Portronics (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Duroflex (4), Google (2), Fitbit (2), Emma (2), YAAP (2), Orion (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Fitbit (Oct 2026), Circadia (Jul 2026), Domicil (Mar 2026), Duroflex (Jan 2026), Amazfit (Jan 2026), Moto Watch (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months: Circadia (Jul 2026), Domicil (Mar 2026), DUSQ (Feb 2026), Duroflex (Jan 2026), Amazfit (Jan 2026), Moto Watch (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2hTOXRHaFdHeUt1aFVQd29BdUFWWVYzWC1XNXAtdWtyc3prRGNZMUFfb1ZvMGhkXzhMNDZ5MXh5S1NIVmo3WWx4enVXOU9pTi1NXzMzQ0lvUFRKVUI4Wkw3azdoMWcxaXEtRWJyc2RSOGNROExvUzNvc1hFdld5WkU4OUVPeFJn?oc=5",
@@ -33,32 +33,37 @@
    "text": "Funding headline, Oct 2026: \"The Sleep Company Startup Deep Dive: Funding, Model, Risks\" (Indian Startup Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEdQc0JiWUVCNlo2alpJNlAwV2xOYXNScHctb19QeWhicWZKUm5JWXNVV3QyWDFHSEZ6M1NuNEU3aFBBNXdGTWx5a2ctU29yU2JGYzJHV0x6ZEJ0RlU0bkdpVl9wMVVTVDdNRGtNWVFlZkxWc0JieDZxbnVad1BWYXNpUDhzeUk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWndlZENteTVvVmNmWVV5YnNMbWtKTWtqMFVZWkFqZVJmM2dhMWhlM3RYQ180Zl9oVXNBa2MzaGlpOFVhVWN4YVFFVFJ0MnJuRHBZU0RyVGRkbmJDM09GRHotUmxrZzBaMUd4WXExMWhmRDM0VFFsRnA3bkljQ08yYlVGOFN6SHpXSTZaT016YUxiOG53ZzVaeG9nbDI5aDR5YW1zZDRkTHJSV1JwS3dLVGM0UU5ra3p2MS1fcVZ0YW5CTkNNbnhwSENHcl9ZdEJSQW5QbTB2VkFKQlZ2cTRtWHJIUWdiLW1qaGlhTnFkajZDdw?oc=5",
    "n": 7,
+   "text": "Funding headline, Feb 2026: \"Indian Sleep-Science Startup DUSQ (formerly InnerGize) Raises ₹24 Cr to Challenge Global Sleep-Tech Leaders\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEdQc0JiWUVCNlo2alpJNlAwV2xOYXNScHctb19QeWhicWZKUm5JWXNVV3QyWDFHSEZ6M1NuNEU3aFBBNXdGTWx5a2ctU29yU2JGYzJHV0x6ZEJ0RlU0bkdpVl9wMVVTVDdNRGtNWVFlZkxWc0JieDZxbnVad1BWYXNpUDhzeUk?oc=5",
+   "n": 8,
    "text": "Launch headline, Dec 2026: \"Portronics Twins Sleep A1 earbuds and Portronics Doze Smart Eye Relaxer launched in India\" (MobiGyaan)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmNZYmp3N0pMSmdTaGdNNS1PekZhaEo2Q0EzOGFvMWcyVEZTQnVENTUxREZnMTNMc2RxOW9hVEMwWS1uOXlBZmFPOGxSdWlwdXRzUmVMYm9WWksydGU4YXRBcmRObndxR3pXZG5mR0N6enNucU4wVF9zTnNxUE9yQk81RDJzU1lpYmR6aktvQ3pIUnhuSFJ6UlRIQXJ3QXVQY0VNNlZLWlB4LTVCMm9wZFBIN2kwVnPSAcQBQVVfeXFMTXhhM1VnM0lrMXJQd2xaU2xnMm5yZ18wME5wS0M4OGJjd0pidFZneTFUWmFPdktiWnF2VDd5X29HMkVaNldEcDlfMEVlQ0NNWkFFX1JHb0pReUtKZXBtTDFsMzh6MG9ZUUtDSEVCaUtZd3l2blZpbEVqMmZZYUJIa2ZGazZsZEd3U1lfT2VfUmhvbU8tUVRoa19fMTlJMzBOTWRENnBCb2ZvLVdKVnl1S3FZTEEyZ2V0eG82MkFzd2pKZ2ZQbg?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"Why Britannia isn't losing sleep over Reliance's entry into biscuits\" (Fortune India)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWHd3cXJZdmZCbUJjWjFObC1jT3Zselh1cnlQN25XdUZZVnFxYXlpR1p6WTh5YVZRbVVjaUppMDk0VkVqdXdSSnhSZm5iWUpGbmhxaDRKQ2NEbDh5MTRxd2ZudnhkZmRIRlJCV2M4UF9BZjVjb1I0RHNFTTNQNnZaWm02aXBMcHk3Q1FITEZlRVMydVhHdmhtSWFtem03emFDQmczZ2tVTmR5VFdqQ1JicjR2czNQcFBHSFJReFY4N0pUMHB4TkpuTW9oV2Zubm5iVHY1cF9CbERjenJoMnRHNU94QmNjZw?oc=5",
-   "n": 8,
+   "n": 10,
    "text": "Launch headline, Oct 2026: \"Philips Strengthens Its Sleep and Respiratory Care Portfolio With the Launch of Oxygenate 5 in India\" (ANI News)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3NQUUV6N19ITFI0NjZwM18xUUNtY2ozakFna1ZIcDZMUFBXdTVoNU5NcklWYzNXdVdBbnBGdEtqUkJJUnQ1QlQ3TkhHcXRoWF90ZXF3OU4yczN0Ql9YdFVEVDBQbGtoaURRMEdzakxtQUJEQzdDM0hyOVRDRks1Q2dsdzNwcmxEcXJ2RFpiQzROYkdtTmVMeUdZNnZkVFdvenNBSGMtbmZQRkt1TGhocWg4TzU1SmRjZ3VmekVjenJmcDDSAcgBQVVfeXFMTWhISHBnaFpkVXdCMXdXZVM3UUtzcnRSY3RqWm9jMlNBV1FtaWlfakNxOXN4ZVF1WWJPbzB2S2I3TkhGd1pmQUZXaDBIT0tPV3pVR2V5VXllQ1Y5VUFiX0NLQWV3M1lXU182X2ViMlBiLUdFM0pHNnRPc2ZPeXNGcjMtSHY3ZHNqT0Q0NktzbUpWUVU3R3VOWnh0TDNheHFCZFh5M1drX2dEMHdndkRURTR1QXlqLXRYMExnaTRSWWN1Q3RjUDVvX0k?oc=5",
-   "n": 9,
+   "n": 11,
    "text": "Launch headline, Oct 2026: \"Garmin Cirqa Smart Band Launched in India With Screen-Less Design, Advanced Sleep Tracking: Price, Specif...\" (Gadgets 360)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNZUFxQ0tYUGEwbHVHcHJMU2hZT1BrMFBRaFhaSzhGYlpIOWN3UlVoS3hQQVpaeHkyZ0oyc0tMa0dseHNKRlFHQURLM3cxSGdxNXVGME16YTNndGlpQlB6VkdrUWppb09IOUhhdXNmN0p5TzJGel9raU5uNDJSNTlIRkpBZ0VLR3hLV2ZvNXhGWEpGYTJOQmk0aFJ3WkYzNVgwXy1kemctNjA1akExWG9SV0VlQ0pRdVh2eVhKTXVHeVIydFdBaGxrYm5KNllpMmxUU21OMzUxenBOeWpyMmNaYjVWb3BtQ2tCc05XcVdRanVWemhuZkV3d3Y2cDFFWFp6RzJVSUE0LUpCYmZEVzF1RURWX3J6R1dId2U3bmQtNy1hdzllUFVVN3V3YUZDVXl0Y2FsbHhfYl91N0luOGNrN29ucmRSTG91WWfSAc8CQVVfeXFMTkxDUGxER0JfSzEyd3Q1X2FhVW1jbnpXLU5KV213bFJIYVFEemxvMVhFaUh4SnZ0Z3NLUlpOalVVZFBPNG9EVWVHWS01RlNweFdwMTFxSHRUTFNmQ3lKbmxWY3R3Q3FRYldfZzRLZmxhTEk0c0VSZDFxdWtoSTVTZmtqZk1HT2NjTlJTMkduUWJReV9hUEdEM1BVaVVYY2VhWmVOcDNacHRWa2ZHTjFSRlUyeUt6Y09kZEpOZ28zdTkxbkV0S3BPeDYwV0RFYjB2cklsUmxuUnA4cVREYmtuYk5CSXA2NENTZGV4ZlVOR2VkX1JVTmd0eDZYb2F0STM1ZFhFeHRGMHlYUk15cmdmSE95YTE4NU0tRnJnRG5iOU9TaE9feVRBYUFXTHM5b2VFWXRNZVp5eTVZdmFmRGxnVlNIUS1PY2k4dS1uZXVBMVU?oc=5",
-   "n": 10,
-   "text": "Launch headline, Oct 2026: \"Google Fitbit Air launched in India with sleep tracking, heart rate, SpO2 monitor and 7 days battery life\" (The Economic Times)."
-  },
-  {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 9 new brands named for Sleep products and sleep tech."
+   "n": 12,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 11 new brands named for Sleep products and sleep tech."
   }
  ],
- "facts_hash": "93027b06b026",
+ "facts_hash": "901e252464c7",
  "id": "sleep",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -66,31 +71,31 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Sleep products and sleep tech changed +148% in the last 3 years vs the 3 before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Readership for the English Wikipedia article 'Sleep' was 289,072 in the last 12 months, which is -17% vs the 12 months before."
+   "text": "Research output on Indian consumers of Sleep products and sleep tech changed +148% in the last 3 years vs the 3 before, with 93 papers published since 2024 out of a total of 130 research papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are quality and performance (80 papers), income, age and demographics (37 papers), health and safety (32 papers), and appearance, self-image and status (11 papers)."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (80 papers), followed by income, age and demographics (37 papers) and health and safety (32 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Duroflex (4), Google (2), Fitbit (2), Emma (2), YAAP (2), and Portronics (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Duroflex (4), Google (2), Fitbit (2), Emma (2), YAAP (2), and Orion (1)."
   },
   {
    "facts": [
-    11
+    5
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 9 new brands named for Sleep products and sleep tech."
+   "text": "Brands the news calls new in the last 12 months are Circadia (Jul 2026), Domicil (Mar 2026), DUSQ (Feb 2026), Duroflex (Jan 2026), Amazfit (Jan 2026), and Moto Watch (Jan 2026)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 11 new brands named for Sleep products and sleep tech."
   }
  ]
 }
