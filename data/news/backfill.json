@@ -348,6 +348,9 @@
  "brand:ajio beauty": [
   "1y"
  ],
+ "brand:ajio home": [
+  "1y"
+ ],
  "brand:ajio indie": [
   "1y"
  ],
@@ -394,6 +397,9 @@
   "1y"
  ],
  "brand:amazon fresh": [
+  "1y"
+ ],
+ "brand:amazon home": [
   "1y"
  ],
  "brand:amazon india": [
@@ -517,6 +523,9 @@
   "1y"
  ],
  "brand:baidyanath": [
+  "1y"
+ ],
+ "brand:bajaj": [
   "1y"
  ],
  "brand:bajaj allianz": [
@@ -783,6 +792,9 @@
  "brand:crocs": [
   "1y"
  ],
+ "brand:crompton": [
+  "1y"
+ ],
  "brand:dabur": [
   "1y"
  ],
@@ -811,6 +823,9 @@
   "1y"
  ],
  "brand:derma co": [
+  "1y"
+ ],
+ "brand:desidiya": [
   "1y"
  ],
  "brand:dhan": [
@@ -1068,6 +1083,9 @@
  "brand:h&m": [
   "1y"
  ],
+ "brand:haier": [
+  "1y"
+ ],
  "brand:haldiram's": [
   "1y"
  ],
@@ -1081,6 +1099,9 @@
   "1y"
  ],
  "brand:hapusa": [
+  "1y"
+ ],
+ "brand:havells": [
   "1y"
  ],
  "brand:havells india": [
@@ -1404,6 +1425,9 @@
  "brand:l'oréal paris": [
   "1y"
  ],
+ "brand:la opala": [
+  "1y"
+ ],
  "brand:lakhani": [
   "1y"
  ],
@@ -1471,6 +1495,9 @@
   "1y"
  ],
  "brand:living liquidz": [
+  "1y"
+ ],
+ "brand:livpure": [
   "1y"
  ],
  "brand:loop health": [
@@ -1656,6 +1683,9 @@
  "brand:myntra beauty": [
   "1y"
  ],
+ "brand:myntra home": [
+  "1y"
+ ],
  "brand:myntra hrx": [
   "1y"
  ],
@@ -1789,6 +1819,9 @@
   "1y"
  ],
  "brand:onsurity": [
+  "1y"
+ ],
+ "brand:oppo": [
   "1y"
  ],
  "brand:oppo india": [
@@ -1968,6 +2001,9 @@
  "brand:prada": [
   "1y"
  ],
+ "brand:presto!": [
+  "1y"
+ ],
  "brand:pringles": [
   "1y"
  ],
@@ -2088,6 +2124,9 @@
  "brand:safari industries": [
   "1y"
  ],
+ "brand:samsung": [
+  "1y"
+ ],
  "brand:samsung india": [
   "1y"
  ],
@@ -2151,6 +2190,9 @@
  "brand:simba craft beer": [
   "1y"
  ],
+ "brand:simmons": [
+  "1y"
+ ],
  "brand:simplilearn": [
   "1y"
  ],
@@ -2172,6 +2214,9 @@
  "brand:smallcase": [
   "1y"
  ],
+ "brand:smartbuy": [
+  "1y"
+ ],
  "brand:snapdeal": [
   "1y"
  ],
@@ -2179,6 +2224,9 @@
   "1y"
  ],
  "brand:solethreads": [
+  "1y"
+ ],
+ "brand:solimo": [
   "1y"
  ],
  "brand:sony india": [
@@ -2203,6 +2251,9 @@
   "1y"
  ],
  "brand:standard chartered": [
+  "1y"
+ ],
+ "brand:stanley": [
   "1y"
  ],
  "brand:star health insurance": [
@@ -2469,6 +2520,9 @@
  "brand:visa cybersource": [
   "1y"
  ],
+ "brand:vivo": [
+  "1y"
+ ],
  "brand:vivo / iqoo": [
   "1y"
  ],
@@ -2497,6 +2551,9 @@
   "1y"
  ],
  "brand:westside": [
+  "1y"
+ ],
+ "brand:whirlpool": [
   "1y"
  ],
  "brand:whirlpool of india": [
@@ -2530,6 +2587,9 @@
   "1y"
  ],
  "brand:wow! momo": [
+  "1y"
+ ],
+ "brand:xiaomi": [
   "1y"
  ],
  "brand:xiaomi / redmi": [
@@ -4047,163 +4107,203 @@
  ],
  "paan_corner": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "packaged_sweets": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "packaged_water": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pain_relief": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "paints": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pancake_mixes": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "paneer_cheese": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "party_supplies": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pasta": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "payment_gateways": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "payments": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "peanut_butter": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pensions": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "perfume": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "period_panties": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "personal_care_accessories": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "personal_loans": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pest_control": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_accessories": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_adoption": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_beds_apparel": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_boarding": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_food": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_grooming_products": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_health": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_insurance": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_pharmacy": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_services": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_tech": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pet_treats": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pets": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "physiotherapy": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pickles": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pilgrimage": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "plant_based_meat": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "plant_milk": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "plus_size": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pms_aif": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "podcasts": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pooja_items": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "popcorn_nachos": [
   "biz:2026-09",
