@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T11:54:32+00:00",
+ "at": "2026-12-27T12:53:58+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: VinFast (9), Ampere (4), e-SPRINTO (4), Honda (4), BGauss (4), Yamaha (3)."
+   "text": "Companies named most often in business headlines in the last 12 months: VinFast (10), e-SPRINTO (5), Ampere (4), Ather (4), Honda (4), BGauss (4)."
   },
   {
    "link": "#entrants",
@@ -28,114 +28,103 @@
    "text": "Brands the news calls new in the last 12 months: River (Aug 2026), Ather (Jul 2026), Honda QC3 (Jul 2026), E3 Electric.AI (Jul 2026), Vinfast Viper (Jun 2026), CollarEV (Mar 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUG1WSUFKV0R6QTZtUDdZalZZYXhDVUQ2QXVaNXV5NnV4Tk9rNVM5azljQnEyMXlGblhvd25NcDlKczJVN2diSXZUd1VGYWREOWdLSWU4ZUpIczY2R0p0a1F2MktnUXlJN29jLVdNYnhlWmJNM0NTRVNwcW9mbm5yNHprTHhGbjlTZFp1UDhybWs1NGtKbjc2ZW9xelBJdGtzUkJEZmhwVFpDNkxpVHNsclhSZTRvMGlNZWZoNkN1WUJxWmN1MkJV0gHMAUFVX3lxTE5xRnpJMXVEOVFra0poeXhtbC1oY2tueTctay1LY3NVUHZYMlo0ZHJLcU5Bb2VTS3YwZW5xZWd0VEhOWmNEalBsUzZTUG5qTHlQTWRiX2JPdFEzODFiYXRGM0lmZGVZQU1PNlozaUx1bVFFdmdiVDBBaTduTUx6eVNmQlVZQkY2c1BMdmZVbGQ2ektPVS1sZEJkUS11bGxJUjBCYkVDbTFzeDFyNnJXZlRHNUs2M3lRN0ZrWTI0Y3BQV25GQlJqNk1JVHIyYQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnAwRmpNSGFYbHcyeUVnTzBGVnR5NzVfY19IcTdMUklndjJVY0UwWFAxU1R2Y0VQNklFMmNPcmNLUG1kTkFNakJwbXBmT1RJM3F6WlhPSTJXWXJIc2taVVhQc0pNdHFVWF9PWHBwaURtWVNjbWFkdGUwdEJhd1loaWJ5cWJiWTJMelhxTzY0SURFWGhoczVabQ?oc=5",
    "n": 6,
+   "text": "M&A headline, Dec 2026: \"Eicher Acquires 4.8% Stake in Electric Two-Wheeler Rental Firm Bounce\" (Mercomindia.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQdUFLR0R3djloUVNKdzJPNkZSbUcyWnVDVjJDOXBMZ2duMjZkOFhMdzRuWUdyWEF2MG5yQk12MjZxZ1F6bmpTa3pnTmU2cGdRQTdTYXNvVjczazA4SEJua200WFRJTE5UT3d4MnpPU1N2anp2T2hWN0VMVmVOcktBZ3VUaFR1VlpEQVlIRlUxYmJDWnpYTUQ5VWdVUXdjYVViVmxlUF92Y2JhQjc1bmgxZTI5V2RwZkQzV1IyalFxWmxyNXpxOF9oRFBqdzV0SjZ2TmRkQ0VpTGpsbzhDWmZxSnhPT0NYcFdrUENidGxBYlJkSk9kU212Nlh3aXlwTkZrendjSzNURE5XckpjVXNRRHRuY2RILVpfQUZmcFMwYmJQSElvb1hKZGIzbzc5ZEVsSHF0UTJn?oc=5",
+   "n": 7,
+   "text": "M&A headline, Dec 2026: \"Turnaround Story: How a Ratan Tata-Backed Acquisition Made This Small-Cap Stock a Multibagger and Its EV Arm One of India's Top 5 Electric Two-Wheeler Manufacturers\" (Dalal Street Investment Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUG1WSUFKV0R6QTZtUDdZalZZYXhDVUQ2QXVaNXV5NnV4Tk9rNVM5azljQnEyMXlGblhvd25NcDlKczJVN2diSXZUd1VGYWREOWdLSWU4ZUpIczY2R0p0a1F2MktnUXlJN29jLVdNYnhlWmJNM0NTRVNwcW9mbm5yNHprTHhGbjlTZFp1UDhybWs1NGtKbjc2ZW9xelBJdGtzUkJEZmhwVFpDNkxpVHNsclhSZTRvMGlNZWZoNkN1WUJxWmN1MkJV0gHMAUFVX3lxTE5xRnpJMXVEOVFra0poeXhtbC1oY2tueTctay1LY3NVUHZYMlo0ZHJLcU5Bb2VTS3YwZW5xZWd0VEhOWmNEalBsUzZTUG5qTHlQTWRiX2JPdFEzODFiYXRGM0lmZGVZQU1PNlozaUx1bVFFdmdiVDBBaTduTUx6eVNmQlVZQkY2c1BMdmZVbGQ2ektPVS1sZEJkUS11bGxJUjBCYkVDbTFzeDFyNnJXZlRHNUs2M3lRN0ZrWTI0Y3BQV25GQlJqNk1JVHIyYQ?oc=5",
+   "n": 8,
    "text": "Funding headline, Sep 2026: \"Simple Energy raises ₹1,750 crore as it targets India’s mass-market electric scooter segment\" (CNBC TV18)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOREloaHBtcmtlNkRadU1JRjVTOWU4dTI0M0VMMlBIY1hEY1ZVREduNXJMT0x1Zl94OVdTaVVKaGpoLWFXSERDa2N1a1pWQ3FzbVd5S090Mnp4WENfTDg4QTVMVWU3RGZtdTVIc3VaQXlERDFKNU9kd1FXTGZTaDdTQWZUMlVpeFR5MkJuNnZ2bw?oc=5",
-   "n": 7,
+   "n": 9,
    "text": "Funding headline, Aug 2026: \"PM E-DRIVE Electric Two-Wheeler Subsidy Extended Till March 2028; Allocation Raised to ₹2,767 Crore\" (Autopunditz)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbWx1d2Q0X3c4cFlDTUhfYms1SEkyMDRBWkhRbGNkN01NOERTS3ZPVkRRVWtWRXlzNnJYVU82WkVCb19kZ1hPN292clN2SmpUQ2NiQzhvVExmRTlJZjQtMWVvYUM0emJQcjVXakc5LUszVi1kenVTZmNTUDJld0d4N3BvNHNjSURXSmxON0FfbkhuTC15blFB?oc=5",
-   "n": 8,
+   "n": 10,
    "text": "Funding headline, Aug 2026: \"River raises $120 million to scale electric scooter production in India\" (THE PACK – Electric motorcycle news)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTVpTX0NGalgtQVgybEtCMkRZcDZLMTFOZ3dVQ1lhNl8waXJNTmdMZzR3YWw2TDRFVWsydGR0QWpCbW5Ob1FrakFWNFllVndfczB2SHU5Yk4xaUE3T0pjSVh6LS1nMm5mR0tMSXN0aEktak1COG04eEpxMk0yNzdEOHNHQkM1aDIxdTRSTVZwYW1NbkFxczkzQnMtbnkwWHllX0k0c3lwanN2MU9zODk5bUpQVGtBUW9rdWtXdjFMOVgtai04UVhWR3VoS19SZFRLcXdzWUJXUzNqZXZOSXZDMUNhTTBqQTlnZGdqRnZ30gHzAUFVX3lxTE9YTXF1WDE4ZHpSZGZIS0JabFV2aDF4T0dpUXQ5VHhZZzBwT3VkSlJvNGZXMHB0MThLTXdCVlhJQ01KN0dKQmRRQWN4eU5TX05RdWR3TlpGbzJ4TjI0dmg5MThvOVA5Nm5HbjN5MWktdjE0RGtwdE5MemtuTjh3Y3ZwUDhZeG0xUERtdmZSdzhrVnNjaURvdkdITEZjU0lkVDJDZDRPWHk4TmdsLXhOZWFqS0h5NU9DRS1QWlhWTk1UWUY4ZHBiY1VJVlREQzZ2aE1WRF9vczY0R0UxTGNBU0t0TEJKcWlSS1RsdGhvV1FvS3BwMA?oc=5",
-   "n": 9,
-   "text": "Funding headline, Jul 2026: \"E3 Electric.AI raises ₹100 crore Series A to launch AI-powered electric scooter\" (ET Auto)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb1NYMFdMZXF5LXNTSEt4LWdOX2NjcUVXNmRjVGF4WFo2N1RRM3ptdTU2MGpQd3FQdWRzWHczaW5jdlV5VTVqX1YzbkcwSDZTREVzVU1uaDFZYUo5VGZIeFRWZ2stN01kRVQ0b21VNEUtZ3E2TFNvdHNSSHZRSDF2Y1ZPVGZ2dlQtV0lHbk5SVm5NR2RZTHpTQk8wek9QWkRjMFZhZmc3RDFkZjhjTmtMMVF3dnZNME50U1NrQWVZNUVYazlIa1d5TDNKbmcyTnPSAcsBQVVfeXFMUEF0Q0RWNjVjTTV1dXliMXpYbTczUGpVWjg4OC0yWXR1a1JheDR4YlBkOUU0Y2Y5Uk5WbWRvUnUzMVJJRWwzZGpHeWkwaFV6V2s0MHAyTFVJSEVYXzJmcHhUM2pHS1RnTjJiM1ZxM1BSa1pEWUJFNGdrU0Vra3NRWnAyT2ZKZ0ktbGs3YmVKOXNNVmtjUFpOVWRPU21DZ25Pa1JVODBZQ1RrcUhDMUpibkRqVWFtVkNkeUtuTmxtaE82SlhQM0h3T2QxMWc?oc=5",
-   "n": 10,
-   "text": "Launch headline, Dec 2026: \"Ampere Electric launches Magnus Pro electric scooter, priced at Rs 73,990\" (ET Auto)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMy01NTNGam8ySFZNNHFjU1JtVU5vTTRVTmxIblJQckxFMUtLWngzTWtuR3U3WXQwbVdyUUdaRkkzTDF1cEltU1F3TFItRUhwYU92S3R0SldUZEFTaXZwNWN1dnNZODgyMWtZMVVsTC15Q2xjRGpIcjlwbVlZLWdPSm1jNXU5Q2p6MG1QQkFqS28?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONDdwbVMwcHo3TGdCemhVckV1TUlYa0NhcU0wdjMtYjlBZWZFSE1zU0NYQkZyb19fNXhGM1dhdVJPNlRTaXZlczQtLXZoRHgtNERTUm5BTExpXzdfYm1wYkV4YnVKTm5PLU5LR3NEZjJXanFuQzQtWDZrN0RUOGRwN0FJTHNHSmJkdnVmZDJnT3dwT3R0SmlYY1pBdjlzMlFnT1VHNklETmY4TkExOUpvb3F4cWJQbnA0R0piZVZVSlJZaUM3RFdId002RTFwblJMU3A1RHAybHd1NkpJcGZpWWxkYzJsRzJ5a3lN0gHwAUFVX3lxTFBobzBkQk5KVm1aZ0Vzd0dWQVVLZ2dISmVsWjNJa2FUT0EzcHYyZ0c3N3lEdndXaVl2Y3lpZEprRlRVdVRvUnRtWnJBVndIaG1Lb0NsZDlCRWpuZ0E0ZlZQMV9xSFFjSjVxbjYtTnlic0Z5VjBxWVJJZWJZR2h5VnA1TFU0LTZfM1FveWhRZGlNMFNvX3VSS0FIRnZXS2NMdTFGTUdyWkh0alJ2UUIyemh5MUtxd2pWVDZWNmxxcGsxX3VEbEFBZk1tanFsN19NN0UxU2FncUVYaWNvNktKRnVQQmphSS1NaW95NHM1bmNSUw?oc=5",
    "n": 11,
-   "text": "Launch headline, Dec 2026: \"Ultraviolette Tesseract Electric Scooter India Launch Next Month\" (BikeAdvice)."
+   "text": "Launch headline, Dec 2026: \"ElectricPe launches five electric scooters in India, targets budget buyers with ₹40,000 starting price\" (Livemint)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV0l4RDZ6eEg2WWRpZER5THg2MjU5ZWtneDBGN0t2dGI4Qm4wMVZFQ0llWUJUbUVuNDczQ1hRdFNiSmllbjNMS3JZNUtOQzl4YlFyMmc2bmJIUlJmb2JVRmxpM2xrRjdVYmZqSzVvN2ZWckNpN1NXQ3RJcm43MElpWDBOQjQtMHlncGZVdXJPN3hHb3NVSF9nU2wxblU0OTlzWjFMVTRCQkVYTGhXcDVxN2NjZGFMTTYyaEdsZW03MWR3aUZneHdCaDFSaGtKQ2s3cU9jRk8yel9xQdIB3wFBVV95cUxQazRXZDFEOUhxV1VhcGc2SVFNMkIxSlFfSTJCbVZPeU9ORktDWFp1cHZlWm1FQWpRaU1kVDhyV2d2TnRfb0ZUNXBRWVA3NDlVaGZQdG93RlJqWjdGSFU4M2pQTGhsMjVfRnFKQlhsWXhkN2c4YUNUeXJ3eU53bU1Gbi0tWmhvS19mZVhMSkZ1RVNyWno0eDg5Ni0xTDQ4ZG1Gczc2MmlSeUdnYlhXRTM5am1Wd2djRTNmVVJ6MVFjZUd0NS1QaEZ1TWFFM01KY1N1cFF0RDlqRy1nMkVUMHJj?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFRfY2hCcnc5VGdFWXd4cEp3N01rZGFRWVFUZ0pwNHhiMEZLZTllM2Nrc2FZNEx3NGZXMHBzV29mMFcxWkpxVGo1SnFPUTNNeURwellsVnlhWGN2bENmdnpkVFpkU3AxUVkxeHJGMTJ5YWlpeUpBN2l1aTROc2ZQRndiMExnZzJFWVpNYl9YMHkybWZnWWRkeXhNX05UY2Vqc2xHNDQ0YXhmclhxQk1xUUF3a3l3dkNqZ2Q0Zk82Tmk1UTBxaDdR?oc=5",
    "n": 12,
-   "text": "Launch headline, Dec 2026: \"Greaves to launch rare-earth-free electric two-wheeler within four months\" (Business Standard)."
+   "text": "Launch headline, Dec 2026: \"VinFast Evo, Kyo, and Kinet Electric Scooters First Ride: Specs, Features, and Launch date for India\" (iamabiker.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUzJLcmJ2ZXR3Sm9EZDlWcFp4cVVyaEhEVjFUcUNYUFotNkI0LUxIdWR4MkRCcUN3bFJzLVVKcFdPQ2NOWVNmOU9VQjVKMVQ3b3hBWTFmcWNOVUtQNlY2MnVjTmFCMFVsRGlySDFUbUZSWXFTTFdzSC0xcjQyLTB6dGc1U1FaNDd4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUFdIVm9wMXU1RllFbWlmLVNYc2FrZ2c4REZGQl9FYWhmN2hjVF9qcHNLUzd3NnNrU0IyMFUwZnYwaG42NTdPS1ZtSkJKSmZxMWhYSldXY0VsT1ItdGpJNkJXQmRETHJPZVFFNTgxOWNUcXlIMEhiSmxEaVVUSE9XU3BJaWduZERqdHp6S2VJcmw2TWt1ak9yeE1xUElYZnZFaFljYUdZRFpyNFB1NGVveXR5Z3lUY1JGSGI1cXJBX3BoRW1fbWNWSzZ4MjNkbUdqOHZRRXhTODFIOFF0TlJtUlZBbF9FZVZiT0VJZkh0ZXFrNWZOb0ZtMlJ3TdIBgAJBVV95cUxOMlFfZXBQbnUzclNNSERaNDZmY0Q4OUhrLW1zRUhCa2xXR2dZRlV6LVJ3SmZqM3pERXJvbGw5c0o0ZTlEMlhGczdnQ0ROMzNWLUVkTTJ3YXZlVXVrbTk5Rm03aE1uWkJBOURkcFZFQlp1cHgxTFNLbkgyNERRaTlSQk1tZEJ0T1dTeDh3YUdiYnR2R2gzZExISldkSi1Sem4zR0JBUHpIZjhIRi03eHZPT3M4XzZGbUJXTXBDaHBWa3pEWFQ4d0RqUWFEZXJ3ZGVRUndTUXNBU0JYOEl1VDlndll2RkpIcmgxUjU2UDExci1lMHItOGZNS0pHYlNPaDF5?oc=5",
    "n": 13,
-   "text": "Launch headline, Dec 2026: \"Motovolt Launches URBN X Electric Scooter at ₹57,999\" (TimesTech)."
+   "text": "Launch headline, Dec 2026: \"ElectricPe formally enters electric two-wheeler market with five scooter models starting at ₹40,000\" (ET Auto)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnlENnU0cUVoT1VTVW9DNTRVSzdZZnJrMlJiTjdGdVMyQVRxTVdYUGlDM1hEckdHQUJrdGlRMGJBTFNaZUNSQXUzU01aSXR5eVZNNy1MdU53UllZMDFPY0duNlQxci1RM0Nwc0t3eDVoR1U5YnVzWjRyYkF3UlY4N05aUXoxbGR4eXc2YkVSekFjT1ZxMzU4bEFvN3MyZW5ON2cta3pZVEM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RN0N1d1NHcy1qNEhrOWZ6eHMyS2V1VTF1dnM2dXVBeF9xRVFfbUlkOWtWSVZUT2tpcWVGTVl2eDM5MHgtd2xndGZrdW9kRU42ak92d1d2V3Z0Y2dlM0VSRlhSQlRYcEEtOUJvMHRvOV9ESUdKbzRDQ0Fn?oc=5",
    "n": 14,
-   "text": "Regulation headline, May 2026: \"Income Tax Benefits For Electric Two-Wheeler Buyers in 2026\" (CAclubindia)."
+   "text": "Launch headline, Dec 2026: \"Simple Wave Electric Scooter Launched in India with Up to 243 Km Range\" (LiveChennai)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUmpHWXNCQjhaUlJmU00tbkpOZFlUMllLTXN2UWtPd0gxdms1Z3hHOUcxR2VJRHFwWWktaDBtZVI1MHRFZmdtWC1JdXNZLUZkUVp2ZkQ1MWU2b0ZPYWVYaFVnOTJvYmRPSklWUUFiNThmVlM2emNxMGJ4SXJGM2hpNzkyWm92VE42ZlZiSks0dS1PbzZqNW54Z1QtNi1yOVBkME53ZkowNzl3anNkVVdCTTdlMDFGaVJmWFh2VzdCRTJDSFJ2SnBiZF9PdVFSU3F3eGZVUlE1V3RLRjhqdi1jQnJGRlpkcThGNGZQSzBiV2xVTXlSRjA4eV9lUk8zV2hXU1dnMmoxeEhZS2xDN1o5V0FR0gGXAkFVX3lxTE9xczBaeVZiWEF4SUM0blFCWmVXdkc2WnVOSzZBaDlyb0xhMmpYMmJaYWJpS2p6OUh2dmsxYWUzTWtiQUZqMVAzZ1lQQ1lrQ1AtbWZHd0VIUkJ2TDBicmZ6RFZFRW1LMzZQeldvSXFoSWZJOEZqRHhjN01DZVFBR3U0eUl1WTQ5amtkWmY3Y3JYQ3NvRkVCU3ZmR3FQbjVndjZ2Zl9nWTBKcm9fTFp2Y0Z1ZTQyX3o4WS0zeVl4amlyODBkZ01TaGp6ZlZXREFhdzNhZV9rWWhrUVBqREduVXNYVVk3S3ZpcHJBVTF2eFVoRjRUWGhzM1BVdUJkNW5wVE5RNnBjdWpFcTcxcUFhQjBDQVZpaHhCRQ?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Gwalior consumer court: Flipkart, dealer told to pay ₹10,000 over wrong-colour electric scooter booking dispute: Details\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZTJDUm1VUGtxNURjcmFqSVlUMlB0UzRxVURmdUJmQ2pOOUpkZG9fbkJLZ0luTE1KVVFTZHhfZC1CeGZNdC1yUWxkNXJrSkNjQlVyaVhfd1loU3FOMFdOZ1BhZFlQMWhTSUM1dEo0c0lkQXRwTFJ4T011bFcxeFpZOV9wRnVfVGMyQV8ybWZWYTgyZGVSYk02TmVSUENQcVVNSEpjOU85U0pkQjNOeHo1Z05xVUxvaHBDRzYyX2xPVnNKSW1wbndhOEpGdEFsWi1CbHRFNHhpekhIeTTSAeABQVVfeXFMTW1mVnA4dmJDdjZoLU1kU093cUpmVGFpemVDLXFrUlJHMnJIdnJPZ2VROHJqN251Nm9ZNFphVDFXbnJDYnFkUklFWjU2ZS1pc0I3ekR6N0lTcGxUcnpWRExqaXptODlDc2pQNURpSVBGV2RSREp3a21xWTNzUExsMjZrNTFzUlpvTl9aWHE2NWt2Z2p6a2k5ZVZXNjh5VEx6VWZGR3VvXy00SDB5N1lQcVlwTHZ1M3p1bHNfblp0WksteENwMnpoZmxqa0hRdGl0VmFDcmIwdzNlbDd5Q3BRSWs?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"India's No-Licence E-Scooter Rules: 2026 Draft Norms And What Riders Must Know Before Riding\" (Asianet Newsable)."
   },
   {
    "link": "#entrants",
-   "n": 15,
-   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 21 new brands named for Electric two-wheelers."
+   "n": 17,
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 25 new brands named for Electric two-wheelers."
   }
  ],
- "facts_hash": "830220647fe2",
+ "facts_hash": "cffb1182d51c",
  "id": "electric_two_wheelers",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
     2
    ],
-   "text": "Research output on Indian consumers of Electric two-wheelers changed +188% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'E-scooter' was 30,766 in the last 12 months."
+   "text": "Research output on Indian consumers of Electric two-wheelers changed +188% in the last 3 years vs the 3 before, with 46 papers published since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (24 papers), sustainability and ethics (17 papers), quality and performance (17 papers), and income, age and demographics (16 papers)."
+   "text": "Buyers are driven most often by price and affordability (24 papers), followed by sustainability and ethics (17 papers) and quality and performance (17 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include VinFast (9), Ampere (4), e-SPRINTO (4), Honda (4), BGauss (4), and Yamaha (3)."
+   "text": "Companies named most often in business headlines in the last 12 months include VinFast (10), e-SPRINTO (5), Ampere (4), Ather (4), Honda (4), and BGauss (4)."
   },
   {
    "facts": [
-    5
-   ],
-   "text": "New brands called out in the news for the last 12 months are River (Aug 2026), Ather (Jul 2026), Honda QC3 (Jul 2026), E3 Electric.AI (Jul 2026), Vinfast Viper (Jun 2026), and CollarEV (Mar 2026)."
-  },
-  {
-   "facts": [
-    6,
     8,
-    9
-   ],
-   "text": "Funding activity includes Simple Energy raising ₹1,750 crore in Sep 2026, River raising $120 million in Aug 2026, and E3 Electric.AI raising ₹100 crore Series A in Jul 2026."
-  },
-  {
-   "facts": [
     10,
     11,
     12,
-    13
-   ],
-   "text": "Launch headlines from Dec 2026 cover Ampere Electric launching Magnus Pro electric scooter, Ultraviolette Tesseract Electric Scooter India Launch, Greaves to launch rare-earth-free electric two-wheeler, and Motovolt Launches URBN X Electric Scooter."
-  },
-  {
-   "facts": [
-    7,
     14
    ],
-   "text": "Regulation headlines mention PM E-DRIVE Electric Two-Wheeler Subsidy Extended Till March 2028 and Income Tax Benefits For Electric Two-Wheeler Buyers in 2026."
+   "text": "Recent activity includes funding for Simple Energy raising ₹1,750 crore and River raising $120 million, alongside launches from ElectricPe, VinFast, and Simple Wave in Dec 2026."
   },
   {
    "facts": [
-    15
+    17
    ],
-   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 21 new brands named for Electric two-wheelers."
+   "text": "The database holds 6 funding, M&A or IPO headlines and 25 new brands named for Electric two-wheelers in the last 12 months."
   }
  ]
 }

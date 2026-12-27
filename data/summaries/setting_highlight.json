@@ -1,6 +1,6 @@
 {
- "at": "2026-12-18T13:04:55+00:00",
- "dropped": 0,
+ "at": "2026-12-27T13:20:21+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -10,12 +10,12 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Staze Beauty (2), LOVETC (1), Alter Ego Cushion Foundation (1), Vestige (1), Vellino (1), UNFLTRD (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Staze Beauty (3), LOVETC (1), Alter Ego Cushion Foundation (1), Vestige (1), Vellino (1), UNFLTRD (1)."
   },
   {
    "link": "#entrants",
    "n": 3,
-   "text": "Brands the news calls new in the last 12 months: UNFLTRD (Jul 2026), Zoe & Tapsi (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months: Staze Beauty (Oct 2026), UNFLTRD (Jul 2026), Zoe & Tapsi (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlR3MU9YSUphVjNhY25VNHRzdHZjMlBPakZka2NKazZFdDh6c2xnRW1tWjgwd3IxVWFscDA4QzB2eHBIWVNzcVVHVVUzcGhycGtaOVo1ZVJyTWQ4UFlTWmFpSkd5LTRVTDFaZEFaWmJBanlCR2ZuemNITmJtUHRtWlptcjd5T1lISVY1U0NIR2JKR21JRW5kYUtmUlZMalhkM0hsVGp1WHY0bG5JdzBMbA?oc=5",
@@ -33,63 +33,48 @@
    "text": "Launch headline, Oct 2026: \"Staze Beauty and Rhea Chakraborty Launch ‘Caught Blushin’ Inspired by Viral Blush Trend\" (Indian Retailer)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFRyQXFRaV9ZckRKYUdEZzRqaS1HbXVwd0VzR3NMdjRnU1hIN0ZBMlRvOTBQSS1lRVRLYU5RQ1pKQnRMM2tiV2owZ2MxMEtLOHJpY3BEWDM4aVBEZi1QcDBCQXgyNmp6cEpFMF9zVjhMMmU5MjFrSVZVYi1GcGZxb0ZHbS1xbkplcXJzckZaQk9POWlNR2ZsQlJQcXItdEJ2a2tNV3BfbUZRYjVfRVkxV3ZRWDNBVlVHYy05aE9zMVlrWHVDZzZ0ZURtM3Z4enlaTmUwVE1R0gHcAUFVX3lxTE1lUEo4M3BmSEhJcWdWV3BlSDRJM2pSLTJXcTVSTTRpZ1p0WjVXUDByRUg3X1Z0eFhwWE1WdjRHY0luVWxzQUpUZ0xicF9jenlURmlQWmZBU3RxVS1zRmk0Rno3NlkxaXI1M1FSR3A1Mnc1OWE0OWhGZmxfMFhzZkV0M01ESUZjQ2JSelBzM2hBN0VtX1gwdjdNWXd3YXBhRWtNYWYzSlVDN2d6NlgteDdwOUZqQkNIMU9TMlBwR2NOdjFrNFhVMEN2LWNBTWU1TmpGX1N2cHVmUEViRmI?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGtRa2RKSUFqZUtPcWtLMG4xNjhyRFFYYlZwYktzUTdiS2h2WXQyVnJYZG4tekQyTE5lSWUwY3NhRjZUcTVIbTF4eHpneEM3QjlGUzZRTXlBU2kxVDBjRnhHclhFNC1kRkgwZ19YNGFCTmUxclRScTctalFpUDFOWFFnWW5CS2JRQ292ZGo5ZVpkak9HMFEzRXJnYWJVdW9hc0QwRTlwOUJMYWJhZFg3WXhPZ0dfa0xCYlVNSWlIaDZ1OUhKUHZUZUtoZG1ZdnJzdm0ybWhqMA?oc=5",
    "n": 7,
+   "text": "Launch headline, Oct 2026: \"Staze Beauty and Rhea Chakraborty Launch ‘Caught Blushin’ Inspired by Viral Blush Trend - Brand License\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFRyQXFRaV9ZckRKYUdEZzRqaS1HbXVwd0VzR3NMdjRnU1hIN0ZBMlRvOTBQSS1lRVRLYU5RQ1pKQnRMM2tiV2owZ2MxMEtLOHJpY3BEWDM4aVBEZi1QcDBCQXgyNmp6cEpFMF9zVjhMMmU5MjFrSVZVYi1GcGZxb0ZHbS1xbkplcXJzckZaQk9POWlNR2ZsQlJQcXItdEJ2a2tNV3BfbUZRYjVfRVkxV3ZRWDNBVlVHYy05aE9zMVlrWHVDZzZ0ZURtM3Z4enlaTmUwVE1R0gHcAUFVX3lxTE1lUEo4M3BmSEhJcWdWV3BlSDRJM2pSLTJXcTVSTTRpZ1p0WjVXUDByRUg3X1Z0eFhwWE1WdjRHY0luVWxzQUpUZ0xicF9jenlURmlQWmZBU3RxVS1zRmk0Rno3NlkxaXI1M1FSR3A1Mnc1OWE0OWhGZmxfMFhzZkV0M01ESUZjQ2JSelBzM2hBN0VtX1gwdjdNWXd3YXBhRWtNYWYzSlVDN2d6NlgteDdwOUZqQkNIMU9TMlBwR2NOdjFrNFhVMEN2LWNBTWU1TmpGX1N2cHVmUEViRmI?oc=5",
+   "n": 8,
    "text": "Regulation headline, Feb 2025: \"Sassy Shark Tank India founder makes Aman Gupta blush, convinces Kunal Bahl to bend personal rules: ‘I love what I do yaar’\" (The Indian Express)."
   },
   {
    "link": "#entrants",
-   "n": 8,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Blush, highlighter and setting."
+   "n": 9,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Blush, highlighter and setting."
   }
  ],
- "facts_hash": "6464673189bf",
+ "facts_hash": "6b6b04b2971e",
  "id": "setting_highlight",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    4
    ],
-   "text": "In the last 12 months, readership of English Wikipedia articles on 'Highlighter' was 23,398, showing a -2% change compared to the previous year."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Blush, highlighter and setting did 25 points better than a typical product."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "Companies named most often in business headlines include Staze Beauty (2), LOVETC (1), Alter Ego Cushion Foundation (1), Vestige (1), Vellino (1), and UNFLTRD (1)."
+   "text": "LOVETC introduced Alter Ego Cushion Foundation and Creme-To-Powder Matte Blush in Dec 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "Brands the news calls new are UNFLTRD (Jul 2026) and Zoe & Tapsi (Jan 2026)."
+   "text": "New brands named for this category include Zoe & Tapsi in Jan 2026, UNFLTRD in Jul 2026, and Staze Beauty in Oct 2026."
   },
   {
    "facts": [
-    4,
-    5,
-    6
+    1
    ],
-   "text": "Launch headlines include 'LOVETC Introduces Alter Ego Cushion Foundation and Creme-To-Powder Matte Blush' in Dec 2026 and Staze Beauty and Rhea Chakraborty launching blush inspired by viral look in Oct 2026."
+   "text": "Readership of the English Wikipedia article 'Highlighter' was 23,398 in the last 12 months, which is -2% vs the 12 months before."
   },
   {
    "facts": [
-    7
+    9
    ],
-   "text": "A regulation headline from Feb 2025 mentions Sassy Shark Tank India founder makes Aman Gupta blush and convinces Kunal Bahl to bend personal rules."
-  },
-  {
-   "facts": [
-    8
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Blush, highlighter and setting."
+   "text": "The database holds 0 funding, M&A or IPO headlines and 3 new brands named for Blush, highlighter and setting in the last 12 months."
   }
  ]
 }

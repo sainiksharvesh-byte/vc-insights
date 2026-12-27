@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T21:33:55+00:00",
+ "at": "2026-12-27T13:19:15+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Parag Milk Foods (2), Coca-Cola (1), Fuze Tea (1), McDonald's (1), Mogu Mogu (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Parag Milk Foods (2), Coca-Cola (1), Fuze Tea (1), McDonald's (1), Mogu Mogu (1), Tata Coffee (1)."
   },
   {
    "link": "#entrants",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Ready-to-drink tea and coffee."
   }
  ],
- "facts_hash": "227d6986e1c2",
+ "facts_hash": "938fb56060ae",
  "id": "rtd_tea_coffee",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -47,19 +47,19 @@
    "facts": [
     3
    ],
-   "text": "Fuze Tea was also named as a new brand in news reports from December 2026."
+   "text": "Fuze Tea was also named as a new brand in news headlines in December 2026."
   },
   {
    "facts": [
     2
    ],
-   "text": "Parag Milk Foods, Coca-Cola, Fuze Tea, McDonald's, and Mogu Mogu were the companies most often named in business headlines over the last 12 months."
+   "text": "Parag Milk Foods, Coca-Cola, Fuze Tea, McDonald's, Mogu Mogu, and Tata Coffee were the companies most often named in business headlines in the last 12 months."
   },
   {
    "facts": [
     6
    ],
-   "text": "The database holds zero funding, M&A or IPO headlines and only one new brand for this category in the last 12 months."
+   "text": "The database holds zero funding, M&A or IPO headlines and only one new brand named for ready-to-drink tea and coffee in the last 12 months."
   }
  ]
 }

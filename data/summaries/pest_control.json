@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:35:17+00:00",
+ "at": "2026-12-27T13:15:35+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,40 +10,91 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "3 research papers on Indian consumers of Mosquito repellents and pest control are in the database; 1 were published since 2024."
+   "text": "31 research papers on Indian consumers of Mosquito repellents and pest control are in the database; 11 were published since 2024. Research output on the topic changed +77% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: family, friends and social influence (2 papers); quality and performance (1 papers); price and affordability (1 papers); perceived risk, privacy and security (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (11 papers); price and affordability (9 papers); quality and performance (9 papers); brand image, trust and loyalty (7 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: PI Industries (6), Granuvia (4), Parijat Industries (3), Pioxaniliprole (2), BASF (2), CARVINT (2)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mosquito repellents and pest control."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Pioxaniliprole (Oct 2026), Bayer (Jul 2026), Godrej Agrovet (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONjRvVEpyVnVwVlhUaS1nUlA3cTJ2WDVWNHItSEZjQjVDUHk4Z24zWktFV3VCX1lCVmJxN09SUF9IT2ZqZ24yaUpGLWJSdURlemlsdko0NFpEb08wY1BkMXVGV0dvdks0dW12SGYtaUdqenJSTnNWTk82cjNFYUpoSzFWaTFQX2MwdTZPRkNBRXd0X3NBeE9sT0Q5LWthWVFOa2NjTjVOdw?oc=5",
+   "n": 6,
+   "text": "M&A headline, Apr 2026: \"Rentokil PCI acquires Pecopp to expand pest control footprint in India\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3hsVEZISFI2eTVza3BUNldncm5ock9SUWNSU0VvM3BJbTVybE9wVEU5Z3FrSTFaVktWXzRxQnRzV2x2VWpMSWpfcjRfQ1E5NWg0WC1CRTh4Zzc1d3JmWTVYNm1YQVB0VEtMNUFuTkNFTTExWENaM0xvazhBalNCTGdEZHRfWFdTNkdFdlllcy0xc09WcndYeURyRUlULVNWXzZ5YzVmaDhfTjZYdnJZOGw4c1ZrSmo1dWZUR25RbUQ?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Crystal Crop Protection launches advance insecticide for Maize and Soybean\" (AgroSpectrum India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVFRajVYaXI4MzhDOGdtUmxIeUZwTlVKdjc2a0xPZVhEZ2pPMDZKMDI1OXRibHNaZ2owY0NQM2hZQjdLOTZnVGlDTTZUXzBkdFo4U3RWcllRTXRuZmNOQ21lLURHN1QxcDZpel9YNmdiVTRxcFJ5eDBSdWt1NU9zUmRjeWZVTEVvWmhrb3hZcFBiczVLaVN6ZU5tSURyYmZ1SjF2N2QtUDBZZTI2ajdCY2VOZVo2ZGRvcjhsRm9nMlk1bnljR1g5U0JXbTFYWFp0enFCUjFPdS14cnpxVUxxTFFrMWbSAesBQVVfeXFMT1RINWhaR1RlczQxNW1sRFBXRGVVTF9tZTExT25sX0FCVmExUnA3VXNXZUNieTBpcmNpLUxjSFVIZHc5b2JzcGFjVF9lVndpeVlaV2tNemV6b0w0Yl8zTmhkTkdNWlNOUUsyck1CTkxmZ1JaZ2xzYjJBajktWXZEYXNJS1ptSkFiZHhuZmpPZUNLRW5MLWdGbVhfQ3ZZYjFObzZqbFd4TDZYYW4tU2pfQlM3SGVPa1JsV09Za0EybHhQV0hJRnJBalZkX0VuM0g2Z1FDVHM3ZTllX3c0SWMxcUd1a2V3VWpGZjJ2cw?oc=5",
+   "n": 8,
+   "text": "Launch headline, Nov 2026: \"PI Industries unveils India's first indigenously discovered insecticide molecule after decade-long research\" (Indian Chemical News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmdpQTBLRVFWZHRnU0tTd3lTRXdOOXoxR3Fxc0kwUHRTcHNGSnU3bERFQWNlam9wYXR3VXlMSzB6aXlZcG9DRU41eHg2cDFsOUJDSVE0M1F2ZUQ4cHVDMjF6QXc5ZGxrNEpnd2VQbGFId0RtU2NvZE1sajN6VVRSUTN6bjNGSG5Jdk9CamNmbEFqUDVtZktGMUhLZTBnUHQwTFBLRTBTNmtPR3UzZmdERklCUjVmSkhTQVhMdzNxUGR2QkFtTExv?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"PI Industries launches Pioxaniliprole, India's 1st indigenous insecticide molecule\" (NewsBytes)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcFR2cVBFdU45M1M5eW5PeWVFQ2pmY2JRMXQyb0hxUWdvWDdLU0R2Y0NieDlUSVlpU0ZfN0U5c2psVkdMRUVMVnFLT0R1TERGVHRIUUdxc1kyRXFEajdrejBwbG9KaDNEWTg2OXBLQjZuZWgxTDJFeXRNQVRCY1VYbFh1ZTJabWpwUndVTHBkb0pTYkVfQ3pNVzVjS3A1Y2lfVFR3ZS01cWo4Tmt2Y19adnVVVHVuZk5sQjNzT1ByblJwQXNxc2lxR0V2Tzlnd0RKVXJuQm1feTBJeFlKVElLU2g5b2VTZFVCd3h30gHyAUFVX3lxTFBPTGlSRElNay1scHB6Y3ZvaEd1VUc5cGd0NFZSUmEybUVaYXROYkV1Mm9HOU40VDNya1oweG9Cc1d4clJKTkNvY0NfNWF6bVdTaFlFcGR0c2JFTnZnWWctZzB6a2dZbTE2bloxcGFpVmlHNWJmWl9BcGRLdkc3SF9NdElQOHZqZkxLZVQ0RzkwaVlBbU40YUFlRG03N3V0eC0xdllnT0djbW1SLVRNb2FuVU4xY3dycnRmMmlQODJmaGpzbXVpMHZaTlNhdUd2d3JVNXduc0NfTnp6Sm9sNVdNZUlKQkFuUW5rUklYeENQUjJR?oc=5",
+   "n": 10,
+   "text": "Launch headline, Oct 2026: \"PI Industries to launch insecticide Pioxaniliprole this rabi season in India\" (BusinessLine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLTc3QTRubXlsbG42RUdNNWVpNFRRa3hHejFUNlhIYl9YUmFfc3ZicDMxN0xjelUzUjZEaGVnc3hwVlh6YzBYOTVCVGVXYldNRm1wbXE0a2hIbVRqSkIzVnV6LV9QNlJ0RVEyTXFOQVB3UEEyUG5WT3BZcElsUjF2YWdDUUZUQ0E1OUhrVUVoSW9aREtGUi1oRkFpaXhtVXVWa1Itcy1laDA1OEJVV3c4?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"Mosquito Repellent Refill or Spy Camera? Delhi High Court Steps In\" (First India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc1YxbFZmSDJjMGRyM2JBcDhkeVQzdmJmbV82Tm1lZ3k4ZWI4RzNuVWN1SkNGOVZSZUcyR1gyMXlEQkFHQmZ4NldBaDMzamZPYVNNYzc4Yl9zVmVMUmFFc1V1Wmdzc2tadlFKdGpwbGwwZjdfVGVLbjg3cEFVSS1iaHNQNFdBRkRlSVp3LXl0S0I3REhkLWRNQW9yMFQwNlNLVDJxMUllLWFKNmd6cGlXQWRsUHdNZGg0cHpCMGdlOTRzeFJ1X1E00gHUAUFVX3lxTFBNQkVBYmlEb25iRmJuQXl0MHNNVWNBOUJIVW4wWVkwMEY5V3E3N1lIMFRSdU16QTdoSDRDcVBlcFVTUkdFVEJXMUMyUjFXTVRFTHVPaldoREFtd0EyUG9oaVRJTkpkR3AzWk9ick1aZWxHZG12QnQ5bk5XV2hrNXZTWll4NTNUdXZIMms1Szc0dmhFSllOU3dZZXJsN2J6eGtQQ2NBYjAyY1VUd2NXQ1k3d3RCdzY4U3p1UFpYcndXN014V3U3dkFldTFkdUJnckF0Tm96?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Aug 2026: \"Centre proposes complete ban on Carbosulfan insecticide used for paddy, cotton\" (The New Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 13,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Mosquito repellents and pest control."
   }
  ],
- "facts_hash": "95ac7caa1728",
+ "facts_hash": "165be8ebd677",
  "id": "pest_control",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Pest control' was 88,563 in the last 12 months, representing a -30% change versus the previous 12 months."
+   "text": "Research output on Mosquito repellents and pest control changed +77% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name family, friends and social influence as drivers in 2 papers, while quality and performance were cited in 1 paper and price and affordability in another."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (11 papers), price and affordability (9 papers), quality and performance (9 papers), and brand image, trust and loyalty (7 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Mosquito repellents and pest control in the last 12 months."
+   "text": "Companies named most often in business headlines in the last 12 months include PI Industries (6), Granuvia (4), Parijat Industries (3), Pioxaniliprole (2), BASF (2), and CARVINT (2)."
+  },
+  {
+   "facts": [
+    13
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Mosquito repellents and pest control."
   }
  ]
 }

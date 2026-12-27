@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:46:13+00:00",
+ "at": "2026-12-27T13:22:00+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Apple (4), Mijia (4), Xiaomi (3), Panasonic (2), Amazon (2), Artifax (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Apple (6), Qubo (5), Mijia (4), Xiaomi (3), Panasonic (2), HomeView (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Apple HomeView (Oct 2026), TP-Link (Aug 2026), Echo Studio (May 2026), Amazon Echo Dot Max (May 2026), MagicBox (May 2026)."
+   "text": "Brands the news calls new in the last 12 months: Apple (Oct 2026), TP-Link (Aug 2026), Qubo Dashcam Pro 2K (Jul 2026), Echo Studio (May 2026), Amazon Echo Dot Max (May 2026), MagicBox (May 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNlJrcUstN3hpSlNFdUt3eUZJYXhZNkEwdnFkTF9pTjVuZVJ5emM3WE5WUzVxSWlDbi1VbDVYMnBfeXNfLVc0MkRvSXpWQ1hvSWpHOEJaSjFLY0s0RXI0emlfZHBnLUxVaGloTnZtR2ZncUVmMXhfSC1wOWotbXFmX1BzTlRZR255MnczTjF3M0lsc1hoYXNOZGpKU3ZvcWItNWhxTzQ1ZEdlWkM5VEs4SkxUX215bmtIQWh6NGJoeUM2SDI1NF9QZHBnRzFjNXBKWHRyMGx0aXpYS0VmNDJ2azlmTFpDZ3ZVemhONnJKbzYwcFd1c09fUDdwM0RMUEtFbWE2dGpJbnRWWm5tUmdMRFdn0gGXAkFVX3lxTE0tVktGWV9LUmhaOWlSWDdtSjlSWWZ3ZmxoNExwMC1VTnRHVnhJWVp2MUl6Y1dPNzFMb0lCY21xLWFITVE5aDFpbkxUMDlsOWxxc19tY2h2OUhYandTcThCMDF1cFJVTnJqbnVrM2k1Qk9vUnJzOW9YcktGeHUyWVpQeDBtMFpqOU9RdzFKc3B3LWdrMmFpRUFqdjR4VUlyZzktNFNoMmNvUjE1RDVNRFVqdW5LYkQwdzFPdkt3YjdGbEVDYTVHcDVvcFI0YUFVcFZUa0JZcDIzbF9xUWlQQ3o0cXJ5U3dSc0FNV1ZzVlkwX20zNjdjLVZGbU11cFplMUNSNXlVckNnMEpsS1o0Wm50SDlBYUxJWQ?oc=5",
@@ -33,24 +33,24 @@
    "text": "M&A headline, Mar 2026: \"Planning to buy a CCTV camera? India is banning some Chinese companies starting April 1. Here's what you s\" (The Economic Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnFzcEF5T3dDWjNPdXpyeGJ0VWE5M2JoUTRsQ0xsWFNTLWt4cXNldE1ER0t6Vjk1eTNkLVBWbktYTHlpZHkyTTBlODc1ZnBsNUFmaG9hdkhuRnlVWE43dTFqdVZYSDBCNWtBdjNtcjcwdW5zOHpaU3lKcDhwb2djcndFOHVNdWtoM2J5azdOQXV6eW5PdG1zRWVBMXpWWjJoUzVuQjZMb0ozRzNUWUxqT2V4bl9OUlhDU3QtWEhBSER6M1c5Mzl5Yzk1SdIB0AFBVV95cUxPX3lrZUFHZ0hGbC10UjdkOTBRWlZUSGsxci1Lajkwb25BYl8xRVk5RnYzZ3ptUkVZVGtoMnNsUXlTakc2dGxoV3VBQWszTHJyajlTSnd5WjYwamQtUWVCUFBVVjhvV3hYNHp2RkctZms1MnEyMmRRclRzbEx5NE1USkpFQzhxc2xnM09MaHpVTFUxM1VWbnBFeDhYVWlVWU43Rk82U2QzMkxkVm5iUnFUdWpORXBldDl0OEc5dUVrYUFJdXdSbDRJZXlyVS1Tdjl1?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPRl9oSHp5OXBIWHdzYlpCbm9ZbHQxSHM2ZnpKc1p0dXg5UzNVc2VBbVNEZUtveklreGhoOE9SdldKM3lQYV9wZW8tOVFHZGN5cTZwWE5fV2dCVDBhTjZLZllrMElnV3NQdDhxNkRTWHdpZDB1NzV2eGprTzdnQXBUWEVOYTJ2WGNPVXcwZHY3YWRuVkJ2d2VzZkZTNm1fUVphcUFnWElyTTZETlc1SVpZTVdiTlNWTE5LcnAyRGNvSlBydTI1TTd0SDRTa21MSV9jdEdsSll6STFxZW41eTNTWnBzZjV2dGRCU2VOYkp0WlJfWUdXN3NhUHFCQWtiVGYtS1Bja29SUGI3ZERsNEVwLXB3QlJQOEszQUxYVDRlVnZrczN6Ukl6OF9QV2lZZlBm0gG3AkFVX3lxTE1WUmZ2MUZuMFNYbFpEXzdYQnVmdFM3WHdVakdXTnVkOGkxb19FQTltVUJaaFRxSk9QWFd6c1F5QjY1c1dwTGtXRkdJLXYzdXZXY0FKdy1Id0dqUThUWnE2QWtLT2RyOVAzbmlHX21vUll0MW9uSW4wTnkwUzBDN2hFaTFTQ1Fzb2FiYWVpdEF6aWNodDZWLTg4aDdjQ1Z1MW1vNGFHYmNCdnlma0lmeXZXdUU0bnEtaGppb19iMzNJLVpFeFBFT3N0dWZ2clpMdnlkZE90N3lxbGotSEpLVXE0TVVWUUJ6eWJ3MVQ1ZTFLZWxocXdYd2RoQllwZnJyNlpLX3VBNE9hczNtS2l2R3R2eVd2X3VYVkZrX3VseEZMSERZRDIyX2lEZUszWm43bGZpUVBFMTBB?oc=5",
    "n": 7,
+   "text": "Launch headline, Dec 2026: \"School Assembly News Headlines for December 23, 2026: SpaceX Launches Starship V3, India vs SL 1st T20I, Smriti Mandhana No 1 ODI Batter, Delhi Park CCTV Plan and Other News\" (Jagran Josh)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGprY1dpcV9xM3VqWGZmU1N1Mm5UaWlEQzdzV0tUVmxwUnljeTZyYjRmZl8zbGxDS3EzTVBZRkl4U0EzcUhQZVg2UXl0VnVxeXFuUU5HREJTR2d3ZDVhWDVySnVCX0UwYWF6R0JQaE14Z1Ztc3NlRExpLUlpa3V5NVVfdmd0WVpuWllpNXNUQ0MybHQ0LU1kNTh2b2VOYTRZeHljeE1zdlZWN3J2SGRfMGFyLXM?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Noise Launches Noma to Expand Into India's Smart Home Market\" (www.siliconindiahomes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnFzcEF5T3dDWjNPdXpyeGJ0VWE5M2JoUTRsQ0xsWFNTLWt4cXNldE1ER0t6Vjk1eTNkLVBWbktYTHlpZHkyTTBlODc1ZnBsNUFmaG9hdkhuRnlVWE43dTFqdVZYSDBCNWtBdjNtcjcwdW5zOHpaU3lKcDhwb2djcndFOHVNdWtoM2J5azdOQXV6eW5PdG1zRWVBMXpWWjJoUzVuQjZMb0ozRzNUWUxqT2V4bl9OUlhDU3QtWEhBSER6M1c5Mzl5Yzk1SdIB0AFBVV95cUxPX3lrZUFHZ0hGbC10UjdkOTBRWlZUSGsxci1Lajkwb25BYl8xRVk5RnYzZ3ptUkVZVGtoMnNsUXlTakc2dGxoV3VBQWszTHJyajlTSnd5WjYwamQtUWVCUFBVVjhvV3hYNHp2RkctZms1MnEyMmRRclRzbEx5NE1USkpFQzhxc2xnM09MaHpVTFUxM1VWbnBFeDhYVWlVWU43Rk82U2QzMkxkVm5iUnFUdWpORXBldDl0OEc5dUVrYUFJdXdSbDRJZXlyVS1Tdjl1?oc=5",
+   "n": 9,
    "text": "Launch headline, Dec 2026: \"Panasonic launches made in India CCTV solutions\" (electronics.economictimes.indiatimes.com)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR29ic3Zkc0NHZFpQZXN6VFVoYzd1U0pIMk5RaVdGVjcwNXBlbm55YllGaTBCeVV1RVNyakZvNG5HdFFvUjNpaHJPSkx6U3o4MHJQNi1RQUxEOVgyRG5WX1Z3NU1hN01HSnBGRGFyQi1ZaWo0V3lnNGo3Tlg2THZpcjFjXzVZSUloaWRoSFp5aTJ5bFJKbWpUQWVLdFFfakxfcFdTTjY3Zkc3RnhTUmozeFFKWUFHd9IBuwFBVV95cUxORFE0eUhFN0F4d2psOWpTZEl5M2FYZzFCVklfRV9lMVJ2MlB1QXRlLThPT193MVN6WUdZSEY5T0JQTXRsdVBOanRQUzRqaWhkUGxkd2EwYTM5R3JIQW1jN2tpd0h1WkFvQWl3Znl0QUF1dlBRYXlyMGIzWTJuX29zSXE5MUJMN01OUTB4ejh1TzVyS0lSclliNU5xWk01emo4T2g0di1Yb1FlbXZBUmxxNnEzUXdnbGx1RjM4?oc=5",
-   "n": 8,
-   "text": "Launch headline, Dec 2026: \"Panasonic launches ‘Make in India’ CCTV cameras at IFSEC India 2026\" (News9live)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS0FPSkZKNldDVnQtOXhMY3ExRXhwLWRkRkI1TGRuSkE3MlNERmJZcnNvcGY3RmFNNVJLNUJHbDMwZXdZdFAwVGZneHhURnRVRXlVbUtHdWdGUGFQNFhueHVMUWdVZ0dlTlRsX1J1UU50Y0NON3o2OUE4dmotTGZkYzZXZmxRNjlwTFMtbEFva0dVWlVkbTNFeGRCMzYybm1Bci1WWUlpalhPZHVqS1pTYUQ0YjUxX1ZNbXBaakZIenI0NzlrWmh5N0NaN0p4dFps0gHWAUFVX3lxTFBxalQ4RVhDbTFwd0xoZ3lnQkF3cm9OX3hpbVk2SWxQNTRzUzVNYkJnS0J6TDU0emlCdUZqdC10WmtrX1p5NjJiTTZWS0dWZVQ4Wm5WMlF4T3hJMlUwLVFxYk1JVkVUSTZpVzFDSmZFUktVM3p3Wk90R3diQXdLOXdOTmtYUmxJSm5CNEt2VVBjSjJyS0NleFV4eTFCMFU2U0I3UjFNalo2LUtCbmt1YWNZeG9wcVl1b2lNUUtuVE5SM09ldmVnU2xFclE2dGVfYjBIMHR3NFE?oc=5",
-   "n": 9,
-   "text": "Launch headline, Nov 2026: \"Artifax Launches STQC-Certified, Made-in-India CCTV Camera Range, Entering the Surveillance Market\" (TheWire.in)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZUlUWkdkWGJDU1ZQQjJyS19fd2MzUEN3S2ctSk9wdG1NM3JfZVZadTdoUnI3QVp5OUdHek5YZzNXODc0eVE4cGctQ091SDF4Y21fZF9lSmNDQjh5cXNHSUdZQ3c4cFNVWXhKVHMxOU5IaDI4N3lZVTFocXg0OVdrM2tB?oc=5",
    "n": 10,
-   "text": "Launch headline, Nov 2026: \"Apple HomeView Launches in India and Other Select Markets with Siri AI-Powered Smart Home Features\" (Indianweb2.com)."
+   "text": "Launch headline, Dec 2026: \"Panasonic launches ‘Make in India’ CCTV cameras at IFSEC India 2026\" (News9live)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWVFbjBQVTBsbUZ3b01ZWTRTQ3pwOWdFVVM4M1pEWGVaTThWTlNldVhkQlVSbGRhNHhQaDF1QkU0dTFlZFdwVmFLcHlpWUJ1eWJucnZqODFwQ0tHdnRQVjBOSVBGVTdPMmR0VUR1OVBLVWRKb1BleTJGSGUzQzZEdjFB?oc=5",
@@ -65,10 +65,10 @@
   {
    "link": "#entrants",
    "n": 13,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 5 new brands named for Smart home devices and security cameras."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 8 new brands named for Smart home devices and security cameras."
   }
  ],
- "facts_hash": "641d1398b654",
+ "facts_hash": "e2c0587be36e",
  "id": "smart_home",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -77,34 +77,33 @@
     1,
     2
    ],
-   "text": "Research output on Indian consumers of Smart home devices and security cameras changed +82% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Home automation' dropped -39%."
+   "text": "Research output on Indian consumers of Smart home devices and security cameras changed +82% in the last 3 years vs the 3 before, while Wikipedia readership for Home automation fell -39%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include quality and performance (6 papers), convenience and availability (4 papers), perceived risk, privacy and security (4 papers), and price and affordability (3 papers)."
+   "text": "According to research findings, quality and performance (6 papers), convenience and availability (4 papers), perceived risk, privacy and security (4 papers), and price and affordability (3 papers) are the most often named drivers of buying."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Apple (4), Mijia (4), Xiaomi (3), Panasonic (2), Amazon (2), and Artifax (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Apple (6), Qubo (5), Mijia (4), Xiaomi (3), Panasonic (2), and HomeView (2)."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands launched in the last 12 months include Apple HomeView (Oct 2026), TP-Link (Aug 2026), Echo Studio (May 2026), Amazon Echo Dot Max (May 2026), and MagicBox (May 2026)."
+   "text": "New brands named for Smart home devices and security cameras in the last 12 months are Apple (Oct 2026), TP-Link (Aug 2026), Qubo Dashcam Pro 2K (Jul 2026), Echo Studio (May 2026), Amazon Echo Dot Max (May 2026), and MagicBox (May 2026)."
   },
   {
    "facts": [
-    7,
     8,
     9,
-    12
+    10
    ],
-   "text": "Recent headlines mention Panasonic launches made in India CCTV solutions (Dec 2026), Artifax Launches STQC-Certified, Made-in-India CCTV Camera Range (Nov 2026), and a government easing CCTV hardware rules as memory chip shortages hit manufacturers (Dec 2026)."
+   "text": "Launch headlines from Dec 2026 mention Noise launching Noma to Expand Into India's Smart Home Market, Panasonic launches made in India CCTV solutions, and Panasonic launches 'Make in India' CCTV cameras at IFSEC India 2026."
   }
  ]
 }

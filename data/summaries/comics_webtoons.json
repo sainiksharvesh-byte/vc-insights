@@ -1,24 +1,59 @@
 {
- "at": "2026-12-05T15:15:56+00:00",
+ "at": "2026-12-27T12:48:11+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Comics, webtoons and anime are in the database; 1 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Webtoon': 128,729 in the last 12 months, -35% vs the 12 months before; the median product changed -27%, so Comics, webtoons and anime did 8 points worse than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "12 research papers on Indian consumers of Comics, webtoons and anime are in the database; 8 were published since 2024. Research output on the topic changed +50% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: social media and influencers (1 papers); brand image, trust and loyalty (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); quality and performance (2 papers); advertising and promotion (1 papers); packaging and labelling (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Crunchyroll (9), Times Prime (3), Canvas (2), Wendy's India (2), Naruto (2), Sony LIV (2)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Comics, webtoons and anime."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: BULLET Microdrama (Aug 2026), AniBiz (Jul 2026), Charged Pro (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDBSZlJlYjBCRTNWZW1uQ3M2STFGNzNhWlljLThfNlRFc0U3TGIyUFpXeDdQQV9kaW5NQU9JWng5d1BBN0syS0dkYl9iQVUtaGhWVC1nSXVqNmlzSWhLTFFpSk9uWk9tN1cyaVVUR0o2dGVERUFYd2tiSHl1bmxpYmQ4bjMzUXN2MktUWllPQzFLSDFWQWRhd1lmZnFXZw?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"GIGABYTE Launches Anime-Inspired AORUS ARI Series in India\" (Passionate In Marketing)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGR2Y3VXR2o4RTFvZ3pCUEVYX3o0ZmhwTjVHeFg2Yi1JMld1VVI3dHFib0ItVmRaeU1kNXhueFpqOFNSYVY3VWJKYkFxNE91X0gxa1Y3V09USEJJeG5qbUwwRFNvUDN0X3NBWWhuRldwQXFkYzByTHRXVTJxNi1vMlJ2VkMyVzJSWmp6ZzZSVktYTkRBRGROWVN2Zm1BLUFDaUVHVURUanZ3MXcyd1cyNUJwNk9RWDc4SnpjVnFnRE9udw?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Crunchyroll Partners Visteon To Launch Anime Streaming In Connected Cars In India\" (Motoring Trends)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlVKR2xfQ2FSNWZDT295M01EdVpJemFTZ0Nha1hmZHB3MlFGMmtQSV9pb2ZWUS1mdVFoTVZiNDQ3LTNpTDRCQjI3Y1laaHlsa01NUzNITzBndEx5VDRpVG1aNl9Tbmxod2pzdnJ6RmJCQ0hzM2NwcG41WjVhaER5SFRMeVVKeDNBWC1RT2hn?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Netflix rolls out dedicated Home of Anime hub worldwide\" (varindia)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOWJCeFhHQy1jdjhaY1YxSF80Y1RpRkdvMkNvdTF2QWt4TTFoT1hUQ19WMWZlYlMzM1dUMTN0NFhrNHotcU1Od3BCaF82ZFQyeHBCZ2Y5VFB3elZ3ME1xNXU1dUhSYk5RSUlBQ0hHazh6a3BXTkdBb3RMS2FkUERJV3JNem9BelpCNEpFUUprVjlURUNfTmN2OFJQaE1Sa3RZQlE?oc=5",
+   "n": 9,
+   "text": "Launch headline, Nov 2026: \"The Nippon Anime Awards to Launch in 2027 | UNI India\" (uniindia.com)."
+  },
+  {
+   "link": "#entrants",
+   "n": 10,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Comics, webtoons and anime."
   }
  ],
- "facts_hash": "6268b6d373ba",
+ "facts_hash": "769ae21ca40b",
  "id": "comics_webtoons",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -26,19 +61,31 @@
    "facts": [
     2
    ],
-   "text": "Research indicates that social media, influencers, brand image, trust and loyalty are the most often cited drivers of buying for Comics, webtoons and anime in India."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "In the last 12 months, there have been 0 funding, M&A or IPO headlines and 0 new brands named for this category."
+   "text": "Research output on Indian consumers of Comics, webtoons and anime changed +50% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     1
    ],
-   "text": "Only 1 research paper on Indian consumers of Comics, webtoons and anime is in the database, with 1 published since 2024."
+   "text": "Readership for the English Wikipedia article 'Webtoon' was 128,729 in the last 12 months, -35% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Comics, webtoons and anime did 8 points worse than a typical product while the median product changed -27%."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Crunchyroll (9), Times Prime (3), Canvas (2), Wendy's India (2), Naruto (2), and Sony LIV (2)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Comics, webtoons and anime."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:51:38+00:00",
+ "at": "2026-12-27T13:23:09+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,83 +10,94 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Specialty and filter coffee are in the database; 1 were published since 2024."
+   "text": "3 research papers on Indian consumers of Specialty and filter coffee are in the database; 2 were published since 2024. Research output on the topic changed +86% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: advertising and promotion (1 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Third Wave Coffee (2), First Coffee (2), Blue Tokai (2), Vantara (2), The Coorg Coffee Club (1), Coffee Island (1)."
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Third Wave Coffee (3), First Coffee (3), Blue Tokai (2), Vantara (2), Cococart (1), Cafe (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "Brands the news calls new in the last 12 months: Coffee Island (Oct 2026), The Coorg Coffee Club (Oct 2026), Third Wave Coffee (Aug 2026), First Coffee (Aug 2026)."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: The Origin Box (Oct 2026), Coffee Island (Oct 2026), Third Wave Coffee (Aug 2026), First Coffee (Aug 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VZU41UWNGM2ZfUFQzcnFNOGRWWFdZUktSbE5GQS1WNGNyVUJ0dDVqVlQzVHFxOWZPRGNrekxleVhNNDA1UlJtQ2hXTjUxdmxLbWRTTGNidHo2WlBL?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "M&A headline, Nov 2026: \"Filter Coffee Is Having A Cultural Takeover, But South India Has Been Brewing This Story For Centuries\" (ScoopWhoop)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTUR1dEN1azRFbWd0RTYwU2lOYXFISVlqd2tSSUtidHlrTkRtcTFsYm9kWGRWTVBVNmd1aFJleU1vd0FJU2tZOHRtNGZtNGY2MnpPVEo4VGVpcTAtcExJcGZnY2VVc1pIVU5oUEJNRUVDR1dac0ZXUk1SendfVVlnR1lTbGxTcTVZVzl6WGFCRHZyRnFoU25XUHVBaTUwQTF6N3hXS0NyWEoxTF83a2lWcmQ4ZE5kVURiLThpRUxUNnBHS1BYcXBaRlJfSkPSAcwBQVVfeXFMTU1EdXRDdWs0RW1ndEU2MFNpTmFxSElZandrUklLYnR5a05EbXExbGJvZFhkVk1QVTZndWhSZXlNb3dBSVNrWTh0bTRmbTRmNjJ6T1RKOFRlaXEwLXBMSXBmZ2NlVXNaSFVOaFBCTUVFQ0dXWnNGV1JNUnp3X1VZZ0dZU2xsU3E1WVc5elhhQkR2ckZxaFNuV1B1QWk1MEExejd4V0tDclhKMUxfN2tpVnJkOGROZFVEYi04aUVMVDZwR0tQWHFwWkZSX0pD?oc=5",
-   "n": 6,
-   "text": "Funding headline, Aug 2026: \"Indian specialty coffee QSR Third Wave Coffee raises Rs 408 crore to scale operations\" (Indian Startup News)."
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGF0ZDY5SmNSTmdyZXpnZWdXTkdLNzY1T0M5bEs2dmtPTGdFQkJVYUtvSFQ5OENxWTVtb1QyM1ZOS3J3VDVUaGF1bFJDYURXSXh4R1JUTEstNXZBRk1TY1I0SDRLanBYS2U0Y2ZRcHRZN1lLRFcyWjQ2X0I4QkFzMDBkV1YybFB1QzkyQk00Q2tTNHA2UWMtUWxzSUNSR1Fs?oc=5",
+   "n": 7,
+   "text": "Funding headline, Aug 2026: \"Third Wave Coffee raises Rs 408 crore to fuel 500-store expansion\" (Indian Television Dot Com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDUk04NnFVWmJRUFNaYUVMdENoc0JmR2VpbjczV3BLNnVMdzlUcWhJOUlWcldyRDA5ZXpIZVl5TnVMNEdoX29iUm1RUXZVY3VYbS1xT3VB?oc=5",
+   "n": 8,
+   "text": "Funding headline, Aug 2026: \"Indian specialty coffee QSR Third Wave Coffee has raised Rs 408 crore ($43 million) in a funding round led by existing investor WestBridge Capital, as the brand steps up its expansion in an increasingly competitive cafe market. Third Wave said the fresh capit\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOEFhcF9hVGZ1YVRwNTZIVEFfYjJJYVFaT0JFYXBPS1VJX1RkRVZjZ1RrNk85ZDdtenpLV0h0QVgySWcybVRiLU5pM1B1dzhBTE84d19pN1FXMXFQV3NYZE96a21mcDVUUTBUTC1oVEFyS1NTLUtIR25NUmRLd3ZQRlh5d0xXbFB6ZkRzWUtteGstZ0l0ODlJbEJkS0ZoT1hmWDBCeXozc1A3bXo5QnJ6TnZ1NmtrdXlRTkRuTXVvUDlZckw1Y0JaY3ZmLWQ1MUkyMkdxQWlyVjJWc2FRa1RXV0RfMC3SAeoBQVVfeXFMTjRWWDVzcFRLbUpDUWFWNnY4NUxldGJJZlRxVmRSMkRRUkdzVDNxSHV5V01QV1NiN19DXzVhaG03OVZ1aVN3ekM4eV9Cc1ZySmJKVjNBVmhCSVhzbV9aNzRLLVd5U0l6QVg5TzkzV3lLZ2xweXppV2VhRjVGcVFmZWtNMmc4WWR4VnFNaXZaNXE2a3c0SDQ5YUoxNm5yTkc2TFZTb05YTkxNYWNIOVFEczFPNWszdkZNcmFEdm8wWEwwcVFXUTZYanM0NW9yeENEZmFRT191SkNoUm0tM3pXN1d0cEFCN3lMakRB?oc=5",
+   "n": 9,
+   "text": "Funding headline, Aug 2026: \"First Coffee raises $1.3 million to fuel national expansion\" (ET Retail)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUV9NaHNaNFZRNzRzdWRLNFR6RWpKMUJ5bllJQmlJU1Z1MGtlRnJIay1JRGRESnJhejd2V1ZxcVVudk51R3NJTmJKS3NUMURoTjhBcENBMkpKOFNyT0NwQlBsdHVaeTh4eHJzRUJyZXdYSVQzZHFzLWl1Vk9KMUFRYjV3bWdTMTZFVVFSXzBHQnpqTnRyNm80?oc=5",
-   "n": 7,
+   "n": 10,
    "text": "Funding headline, Aug 2026: \"First Coffee Raises $1.3 Mn as DG Daiwa Ventures Makes Its First India Specialty Coffee Bet\" (ascendants.in)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM2RGbDVfWnZEbnFLMENTeE9iSWNGa0ExeVJvaDBLNjdWLXI5YjlWMjRPYThpVEdmMkx5UWhvc1ltaGlxWGk4dm5GMXpEMWpjNWxIZ2hOaW1ENWtOOXJWRWtHdjNJeDJVcG1teGE1S3l1bzUtS3NncEY4MnVBNXVmY01tU1B2RE1seVNfYThIdUhjb3BYNHAwNG1vaW1Mb2dHNEJtb0pyN0VnVGFjRU1lSG5jY3V4aWJialI2V1gyWDFJaXRq?oc=5",
-   "n": 8,
-   "text": "Funding headline, Aug 2026: \"Fresh funding for First Coffee as India’s specialty coffee segment gains momentum\" (World Coffee Portal)."
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNDd4WEF5c3RuS0dSVTNERDhpOEtjTUFSZmJhSTUtTl9INkp1cEhfdEJUeXFkUlBOam9YLTViMDRHcUVxVHZta3oxWk8taDEtcEhFOWhyanl2dXp4cGNWXzNHbmQxZU53MEZPdjlycmdqUWpRU21VQUFfcUxkT0NGMTVLZk5YZVhzU3Fya2s0MlF6UE04SlNYUnBaVzJ0am9OUC1fTlltQ19LWXBTZEVNZ2hvdDd5eko2d0JSTWZHMmhhQTJCWEJzYlhxVTcwUDVxZS1fcXJ6Z1cwOFAyYU1GUtIB5gFBVV95cUxQSlg1Mi1KRktlbGxuWWJfZlU2RWpvNHF0VkJjaV95VWV2Z3ktd3lkU3d3M1hRQldyc2dqX3BGNF9SZGtGcElfQTBzZm9UeDhYMkM4b0JvMVBhMEpEdVUwR01YY1M5QmtXV1dOdHBvWW1zbmhEUzdYWndyMWN0NWhfQ1I3ekJWd2hYRHhPYUVjWFlzRFhXT1UzU2dacE1EUFpKb3ZsZjNDNGt6dG9KS2ZMTjVKTHZSOFFZM3ZEWC1vVjQ3NkJFMFhCNDBYdFZPNFZpbkZieUEwNWpqaUFtOXhLM3ZLWXY4dw?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Odisha Makes History With 5.43 Lakh Coffee Beans, Enters Guinness World Records For THIS Unique Feat\" (News18)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVkVPQ195bEZSNWR3ckJxZm9CTVVYd0MtZzVnNjRYeVg3S0ZUcEdlaWJNNFNCbFVXZ3FLWVU1X2RoelpBMGJodllTLTBrMTAwRkhvNnJfLTNjWnB3UnJVcVo1TEo3aXJ3WWhBMjVRbjBjdHhlVDloYi1DZEx4YU1zMGEwVHNLY2cyczQ4alZJeGZBM1Q4V25vbkJublhNanRwdk5POGFESWFoUzZQUW5BM21TTU91T1VKNENHQWFBb1lFYmVWai1jbkJhYVhwbGliSzh3aUg1WWVsSUxDbnAwWFdRMl8wWGE1OTI2bW10bWZFUzgwM0RBT2hVVGhhY1dnTEHSAYcCQVVfeXFMT2xjMFp2QlYxNHlSVnV6SVNiRXdyYnh1a0NUMGlRdG42cm1ZX0dKOWFsLWkyc2RNb0NORVNidl9OTVVQWTAyRXAtalZoUm1DQzJSMjFWSHl2V3FIX0Q3VDFIX1VpWXo4TVRyVTY0M1llMTZoQ3dJd09xbFFyRE9LcmNvdGJhR25qVngwZUxzVFUwVXJxRDBMMmZOTWFZUllGMDg2amlBQkpuUG1UdW5IeThTZ05jTXNWM1pmU2RKZHd1d09MM2FMUmVid2UydEQ5NlJad2ZEcXIxR3RWdnBGNnhrRzJza1ZpbV94TU4tcGt2UUdYM0ZfQ0diZ0d5dHpobV9COWt2NWc?oc=5",
-   "n": 9,
-   "text": "M&A headline, May 2026: \"Bikaji promoter family office picks 35% stake in The Filter Coffee parent, plans up to ₹100 crore more infusion\" (Storyboard18)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdGlsS1VPWW12RHdLck92ejBaT1AtM1ZyUlppbTlHVS1TQ3BRS0FBRDYyVFhMNGZvU1RUbjd4bTZucmg3VkdkZ2hQNnBxbkp5b044RG12N0hnSlItdU92eW5VdEYxWWpmR3liWHRiZWNEa1l0MUpXS2VHcWg3aE81WUlscWExSU1fVU1GbGJ0cUcxUWJ5RWhlYnRlb2QyWThoOUtRd09oYlJJUzVGa09yWlRRU2ZmMHhPUTJYTDVyVk5OYkJrWk1LRm5Fc3NCVUQ0RFhjeHdBdEs5RTlPbDdsTUUxbU94VVhjUW9wMExLTml5SXFwR3I5SEQ2c3VaMlpOV0dGQmp1N2lGUDBjVHFyY2Q0d2zSAZgCQVVfeXFMTlpKYUVSYXFpMHgwdTNpZ2lCa0VqazVZaXYxbl9hRWlXUUlLSHNvemZoanhKVUcyV3RBbXNxMmUycHlieFhpX2VlMWlodFJNVUVHd3gxUWppSk1IdFVmTGFUQVZYX244TjJNdUdfSkdWcGNxVlJzSnAxZmowRmItNlFDZ3NPUmV5eVN6TUlvbmFUb0VrTVRYcnlZeXRiZmMzaUpZd2xiTGFIejd1VXpaZ1R4MVZoY0dZaE1GZHBBUGNlczRGdWViS1FRUmxjeDlpeUsyRkRoVS11V1dSSHF3Y1FmQXcyRVdQZ2xxblpYY0hqNlRkdWNnUks2RXBBZ0tzMHRlRFdHbC1LWUJ4Smpfc290MGJRNjd5RA?oc=5",
-   "n": 10,
-   "text": "Launch headline, Oct 2026: \"Indian Specialty Coffee Reaches More Than 400 Stores in Greece and Cyprus as The Coorg Coffee Club and Coffee Island Launch The Origin Box\" (The Tribune)."
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRzQ0V0tmcU5QYy04cC1vVVk0SG5WUTVER3RDdUxEUXdHeGN0VWg3WWVNdW5VYzN0Sk5EcURwWllKcHlUUVBYXzYta21JNEFKaDZmTjE1eEJFamg3RHhjdDQ5QTBxTzliWHBLQm1waEUyWE9rSllQSl9jZ3NJZFp1amlibGtWMkdoWmpwbFhTTTY4UzljY1dTNm1hNDc4bHRiV1d4dzhwdzA3cWlZMDdZRklsWERHUXpnTkNOTmxlRFpzNHk3WHpGOWVzemE1QU14VUQ0RC1yNldNbHhtNkxpME8yVm0tNWJoa0ZnOG03MjE1LUQyTVRXSklOY0lvWEFHNkk5SVRDUFlKQldmVVE4b3pDOEVmVjVr?oc=5",
+   "n": 12,
+   "text": "Launch headline, Oct 2026: \"Indian Specialty Coffee Reaches More Than 400 Stores in Greece and Cyprus as The Coorg Coffee Club and Coffee Island Launch The Origin Box\" (ANI News)."
   },
   {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 4 new brands named for Specialty and filter coffee."
+   "n": 13,
+   "text": "In the last 12 months the database holds 8 funding, M&A or IPO headlines and 4 new brands named for Specialty and filter coffee."
   }
  ],
- "facts_hash": "9ffbec1fd7cc",
+ "facts_hash": "fdd46219eee1",
  "id": "specialty_coffee",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    3
+    2
    ],
-   "text": "In the last 12 months, Third Wave Coffee (2), First Coffee (2), Blue Tokai (2), Vantara (2), The Coorg Coffee Club (1), and Coffee Island (1) are the companies named most often in business headlines."
+   "text": "Research output on Indian specialty and filter coffee changed +86% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     4
    ],
-   "text": "New brands include Coffee Island (Oct 2026), The Coorg Coffee Club (Oct 2026), Third Wave Coffee (Aug 2026), and First Coffee (Aug 2026)."
+   "text": "Companies named most often in business headlines are Third Wave Coffee (3), First Coffee (3), Blue Tokai (2), Vantara (2), Cococart (1), and Cafe (1)."
   },
   {
    "facts": [
-    6,
     7,
-    9
+    8,
+    9,
+    10
    ],
-   "text": "Funding activity includes Third Wave Coffee raising Rs 408 crore to scale operations, First Coffee raising $1.3 Mn with DG Daiwa Ventures making its first India specialty coffee bet, and Bikaji promoter family office picking a 35% stake in The Filter Coffee parent."
+   "text": "Funding headlines from Aug 2026 report that Third Wave Coffee raised Rs 408 crore ($43 million) led by WestBridge Capital and First Coffee raised $1.3 million with DG Daiwa Ventures."
   },
   {
    "facts": [
-    11
+    5
    ],
-   "text": "The database holds 5 funding, M&A or IPO headlines and 4 new brands named for Specialty and filter coffee in the last 12 months."
+   "text": "New brands named for Specialty and filter coffee include The Origin Box (Oct 2026), Coffee Island (Oct 2026), Third Wave Coffee (Aug 2026), and First Coffee (Aug 2026)."
   }
  ]
 }

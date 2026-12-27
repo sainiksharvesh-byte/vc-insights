@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T17:42:39+00:00",
+ "at": "2026-12-27T12:45:45+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,50 +10,65 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "8 research papers on Indian consumers of Books and publishing are in the database; 3 were published since 2024."
+   "text": "25 research papers on Indian consumers of Books and publishing are in the database; 6 were published since 2024. Research output on the topic changed +10% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: social media and influencers (2 papers); family, friends and social influence (1 papers); perceived risk, privacy and security (1 papers); quality and performance (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (3 papers); quality and performance (2 papers); family, friends and social influence (2 papers); social media and influencers (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Google (1), PRHI (1), Kuku FM (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHdRTGEwcnVjWmcxMEJBcGwtd0xvSEoyMmhWN0tFeTZ4dElsdDE4cUNBcWJNdnk4dHdjTm9TWWcxcVVWZUpoeFZLajFGWF9maUxDdW15dzlnY0ctS0NVTnk1eHRoVkJGT2dFeU8yeW9aX1lyQm5BNzVOeGFLdWxITUtrSFdWb3NEUWpvUmtnV213YVdmdzJDdzFVV3d2X3M4Q3ZJQzM5QjhlVEV6Z1dNMXZkSWROS2FIYmFkVHA4MzZVOHZJZVJYNDA1NNIB0AFBVV95cUxNUHNfbXFTWHpqWXI5THZyZVRZTjkxM1BOcmtlRTZRRTN0ZDFMd2NtVUN4VFFwVWNiM1ZBRXRCdm9BaTRrSHFIYlFlUXlNRHVacWJtUklJdk02RFVSZ3Y3dXcwYllJVjBmU2czakN6WWNEVDBacVdrWlFRUjdCb0tXZUxnRzBqSkY0U2NLU2xvSVM2UHpUUHd1Y2lWX2VybGljVXNlNVplUVk3NEd4UlBNck1pcjk0UXFWTFVrMU5SZVBnRW5wMTdkSm8xeWlVR1NK?oc=5",
+   "n": 5,
+   "text": "Regulation headline, Nov 2026: \"Google Gemini may infringe publishers' rights, EU court adviser says\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVlVPODlSbDBFQXc3Z3ptZ1dwNDNzZm9rVnh1VjN1WFZlbUlaLUFzaXhWVTFHVk9YaFBGVTlBU3JpcHBaQnVnNnBiZE1xbWg5V0liV3RsdXR3NjF6djhsRXNhcVRUSnFRSUlXcDZzaW9lZU9TVXNoRVRtbWtDeW5Pa25ONzQtNW5ZeGR2Z3BoQVZQQkdLWEhOYmlWbTRWQVV4VFV0dmdBbkp0cUk0Z1NpTWlmZnZQcTNBWms1R2dwSE13cGxRTWc?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Oct 2026: \"21 News Publishers Challenge Privacy Law in Supreme Court, Cite Threat to Investigative Journalism\" (varindia)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Books and publishing."
   }
  ],
- "facts_hash": "a9c11d96ee48",
+ "facts_hash": "3f5a9133f218",
  "id": "books_publishing",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Publishing' was 81,757 in the last 12 months, a -14% change versus the previous 12 months."
+   "text": "Research output on Books and publishing changed +10% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     1
    ],
-   "text": "This category performed 13 points better than a typical product while the median product changed -27%."
+   "text": "Readers of the English Wikipedia article 'Publishing' were 81,757 in the last 12 months, -14% vs the 12 months before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name social media and influencers (2 papers), family, friends and social influence (1 papers), perceived risk, privacy and security (1 papers), and quality and performance (1 papers) as drivers of buying."
-  },
-  {
-   "facts": [
-    2
-   ],
-   "text": "The database holds 8 research papers on Indian consumers of Books and publishing, with 3 published since 2024."
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (3 papers), quality and performance (2 papers), family, friends and social influence (2 papers), and social media and influencers (2 papers)."
   },
   {
    "facts": [
     4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Google (1), PRHI (1), and Kuku FM (1)."
+  },
+  {
+   "facts": [
+    7
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Books and publishing."
   }

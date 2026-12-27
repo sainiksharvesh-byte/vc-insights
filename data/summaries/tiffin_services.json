@@ -1,11 +1,11 @@
 {
- "at": "2026-12-12T00:12:53+00:00",
+ "at": "2026-12-27T13:25:38+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Tiffin and meal subscriptions are in the database; 0 were published since 2024."
+   "text": "1 research papers on Indian consumers of Tiffin and meal subscriptions are in the database; 0 were published since 2024. Research output on the topic changed +160% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -15,47 +15,63 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Panchkula (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Wellfed (1), Panchkula (1), Zomato (1)."
+  },
+  {
+   "link": "#entrants",
+   "n": 4,
+   "text": "Brands the news calls new in the last 12 months: Wellfed (Nov 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IQjF5WW5QcXV0RGcxRDNOMmtrT3JfTG9sLTFzbl9UTS1zMWtka3FsTF9hQ2ZPbzNFOTA1U0hUMjlrTF94RjZhblBqcTlxQmFKMUE?oc=5",
+   "n": 5,
+   "text": "Launch headline, Nov 2026: \"They were searching for affordable, home-style food. Instead, they found a business opportunity. Bengaluru-based IT professionals Diya Krishnakumar and Adithya Natarajan quit their jobs and launched Wellfed, a healthy meal subscription startup, after strugg\" (Instagram)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVFBMnVRelA3S3hSeEJ0OWJmMEdzTVJiV3NNT0VzSlRkblJkeWNPMWJWV19oUGg2eU1CSTVaTTNPWEJSX2w5bVZUa3hsR0cyTzFjRTdKMzQ2c3dYczJsdEEzRTg0SmNNcnpxblNwblBVay1GU0VETDBBbXlvN3VnMmRqOGRSa1B4MFRvcFZHNVk4eDlkYmowNzhHQWtDWHFCaUF0MzM0eWFvLVVXcDYyNm1jVW5tN0drMjF5bmpn0gHCAUFVX3lxTE9YRkNtaFZIeVNha1hRRjEwOWQwaENlRVBZcFdXR3lUM2JJOHFGX19qVUkteF9MQUpYMnVvTG1naXNyMU83MFRwMWxkcHVSWVF6dTBMaG5FNXljQlVfWmp3TzF6cWcxNWdVOTZLVTNhcjI5djg2emNEYk1IOWNZeXVGRF9qck5QM0RsUzZISG1TV2ZEZWxrWEh5RnZXWWR1LUlHQkxMdnIwTG1jU0Z6SHpJN1oxOTZHaWtyQjRkRVYwMTVR?oc=5",
-   "n": 4,
+   "n": 6,
    "text": "Launch headline, Oct 2026: \"Navratri gift for elderly: Panchkula launches tiffin service for 156 households\" (The Tribune)."
   },
   {
    "link": "#entrants",
-   "n": 5,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tiffin and meal subscriptions."
+   "n": 7,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Tiffin and meal subscriptions."
   }
  ],
- "facts_hash": "7794ea3f9ccb",
+ "facts_hash": "c1dd0e1512e5",
  "id": "tiffin_services",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
+    1
+   ],
+   "text": "Research output on Indian consumers of Tiffin and meal subscriptions changed +160% in the last 3 years vs the 3 before, though only 1 research papers are in the database and 0 were published since 2024."
+  },
+  {
+   "facts": [
     2
    ],
-   "text": "Research on Indian consumers of Tiffin and meal subscriptions shows that convenience, availability, usefulness, ease of technology, and social influence are the most often named drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying include convenience and availability (1 papers), usefulness and ease (technology) (1 papers), and family, friends and social influence (1 papers)."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months, Panchkula is the company named most often in business headlines for this category."
+   "text": "Companies named most often in business headlines in the last 12 months are Wellfed (1), Panchkula (1), and Zomato (1)."
   },
   {
    "facts": [
-    4
+    4,
+    6
    ],
-   "text": "A launch headline from Oct 2026 reports that Panchkula launched a tiffin service for 156 households as a Navratri gift for the elderly."
+   "text": "Brands the news calls new in the last 12 months include Wellfed (Nov 2026) and Panchkula launches tiffin service for 156 households (Oct 2026)."
   },
   {
    "facts": [
-    5
+    7
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Tiffin and meal subscriptions in the last 12 months."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Tiffin and meal subscriptions."
   }
  ]
 }
