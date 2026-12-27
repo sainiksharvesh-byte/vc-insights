@@ -1,4 +1,5 @@
 {"at": "2026-12-17T09:51:24+00:00", "id": "0988350ddc0520a1", "model": "qwen3.5:9b", "names": [], "published": "2015-07-16T07:00:00+00:00", "v": 2}
+{"at": "2026-12-27T10:53:27+00:00", "id": "32d2a46dd5c07294", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Digital India", "new": false, "parent": "", "role": "other"}], "published": "2015-07-05T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:43:32+00:00", "id": "55497b04ea5e1445", "model": "qwen3.5:9b", "names": [], "published": "2015-07-02T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:54:14+00:00", "id": "63d039c37abd5026", "model": "qwen3.5:9b", "names": [], "published": "2015-07-10T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:51:44+00:00", "id": "65b416b472d1d8b7", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "HDFC Bank", "new": false, "parent": "", "role": "subject"}], "published": "2015-07-03T07:00:00+00:00", "v": 2}
@@ -7,4 +8,5 @@
 {"at": "2026-12-05T13:55:31+00:00", "id": "c452f06128cf2ccb", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "JoybyNature", "new": true, "parent": "", "role": "subject"}], "published": "2015-07-21T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:02:32+00:00", "id": "cc37c261029b654a", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "freedom", "new": true, "parent": "", "role": "subject"}], "published": "2015-07-16T07:00:00+00:00", "v": 2}
 {"at": "2026-12-12T18:58:37+00:00", "id": "e310d794faaaf6bd", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Joybynature", "new": true, "parent": "", "role": "subject"}], "published": "2015-07-21T07:00:00+00:00", "v": 2}
+{"at": "2026-12-27T11:41:57+00:00", "id": "eea061631b1a3f0f", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Cre", "new": false, "parent": "", "role": "other"}], "published": "2015-07-09T07:00:00+00:00", "v": 2}
 {"at": "2026-12-09T17:51:53+00:00", "id": "fb2197d1b89d7cc3", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Dabur", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Hajmola drinks", "new": true, "parent": "", "role": "other"}], "published": "2015-07-25T07:00:00+00:00", "v": 2}
