@@ -612,6 +612,9 @@
  "brand:beardo": [
   "1y"
  ],
+ "brand:behrouz biryani": [
+  "1y"
+ ],
  "brand:bewakoof": [
   "1y"
  ],
@@ -948,6 +951,9 @@
  "brand:drools pet food": [
   "1y"
  ],
+ "brand:dunkin'": [
+  "1y"
+ ],
  "brand:duolingo": [
   "1y"
  ],
@@ -964,6 +970,9 @@
   "1y"
  ],
  "brand:easemytrip": [
+  "1y"
+ ],
+ "brand:eatsure (rebel foods)": [
   "1y"
  ],
  "brand:ensure": [
@@ -994,6 +1003,9 @@
   "1y"
  ],
  "brand:eyemyeye": [
+  "1y"
+ ],
+ "brand:faasos": [
   "1y"
  ],
  "brand:fabindia": [
@@ -1290,6 +1302,9 @@
  "brand:hk vitals": [
   "1y"
  ],
+ "brand:homely": [
+  "1y"
+ ],
  "brand:hopscotch": [
   "1y"
  ],
@@ -1531,6 +1546,9 @@
   "1y"
  ],
  "brand:kreditbee": [
+  "1y"
+ ],
+ "brand:krispy kreme": [
   "1y"
  ],
  "brand:kuku fm": [
@@ -1779,6 +1797,9 @@
  "brand:mohan meakin (old monk)": [
   "1y"
  ],
+ "brand:mojo pizza": [
+  "1y"
+ ],
  "brand:mokobara": [
   "1y"
  ],
@@ -1837,6 +1858,9 @@
   "1y"
  ],
  "brand:namma yatri": [
+  "1y"
+ ],
+ "brand:nando's": [
   "1y"
  ],
  "brand:nao spirits (greater than)": [
@@ -1984,6 +2008,9 @@
   "1y"
  ],
  "brand:oswaal books": [
+  "1y"
+ ],
+ "brand:oven story": [
   "1y"
  ],
  "brand:oyo rooms": [
@@ -2157,6 +2184,9 @@
  "brand:presto!": [
   "1y"
  ],
+ "brand:pret a manger": [
+  "1y"
+ ],
  "brand:pringles": [
   "1y"
  ],
@@ -2226,6 +2256,9 @@
  "brand:rebel foods (eatsure)": [
   "1y"
  ],
+ "brand:rebel foods eatsure exclusives": [
+  "1y"
+ ],
  "brand:red bull": [
   "1y"
  ],
@@ -2281,6 +2314,9 @@
   "1y"
  ],
  "brand:safari industries": [
+  "1y"
+ ],
+ "brand:sagar ratna": [
   "1y"
  ],
  "brand:samsung": [
@@ -2424,6 +2460,9 @@
  "brand:star health insurance": [
   "1y"
  ],
+ "brand:starbucks": [
+  "1y"
+ ],
  "brand:state bank of india (sbi)": [
   "1y"
  ],
@@ -2481,6 +2520,12 @@
  "brand:swarovski": [
   "1y"
  ],
+ "brand:swiggy": [
+  "1y"
+ ],
+ "brand:swiggy bowl company": [
+  "1y"
+ ],
  "brand:swiggy instamart": [
   "1y"
  ],
@@ -2488,6 +2533,9 @@
   "1y"
  ],
  "brand:swisse": [
+  "1y"
+ ],
+ "brand:taco bell": [
   "1y"
  ],
  "brand:taco bell india": [
@@ -2575,6 +2623,9 @@
   "1y"
  ],
  "brand:tiffany & co": [
+  "1y"
+ ],
+ "brand:tim hortons": [
   "1y"
  ],
  "brand:times of india (bccl)": [
@@ -2727,6 +2778,9 @@
  "brand:wellbeing nutrition": [
   "1y"
  ],
+ "brand:wendy's": [
+  "1y"
+ ],
  "brand:westside": [
   "1y"
  ],
@@ -2824,6 +2878,12 @@
   "1y"
  ],
  "brand:zoho marketplace": [
+  "1y"
+ ],
+ "brand:zomato": [
+  "1y"
+ ],
+ "brand:zomato everyday": [
   "1y"
  ],
  "brand:zoomcar": [
@@ -4687,127 +4747,158 @@
  ],
  "silver_jewellery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "single_malt": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "skincare": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sleep": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sleepwear": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "smart_glasses": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "smart_home": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "smart_rings": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "smartphones": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "smartwatch": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "snacks": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sneakers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "social_commerce": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "socks": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "soft_beverages": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "soft_drinks": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "soups": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "speakers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "specialty_coffee": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "spectacles": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "spices": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sports_equipment": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sports_shoes": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "spreads": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "staples": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "stationery": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "stock_broking": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "study_abroad": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sugar_free": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sunglasses": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sunscreen": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "superfoods": [
   "biz:2026-09",
