@@ -354,6 +354,9 @@
  "brand:ajio indie": [
   "1y"
  ],
+ "brand:ajio kids": [
+  "1y"
+ ],
  "brand:ajio own": [
   "1y"
  ],
@@ -519,6 +522,9 @@
  "brand:avaasa jewellery": [
   "1y"
  ],
+ "brand:aveeno baby": [
+  "1y"
+ ],
  "brand:aws marketplace india": [
   "1y"
  ],
@@ -571,6 +577,9 @@
   "1y"
  ],
  "brand:barbeque nation": [
+  "1y"
+ ],
+ "brand:barbie": [
   "1y"
  ],
  "brand:baskin-robbins india": [
@@ -765,6 +774,9 @@
  "brand:chai point": [
   "1y"
  ],
+ "brand:chicco": [
+  "1y"
+ ],
  "brand:chicco india": [
   "1y"
  ],
@@ -819,6 +831,12 @@
  "brand:crocs": [
   "1y"
  ],
+ "brand:croma": [
+  "1y"
+ ],
+ "brand:croma private label": [
+  "1y"
+ ],
  "brand:crompton": [
   "1y"
  ],
@@ -829,6 +847,9 @@
   "1y"
  ],
  "brand:dabur india": [
+  "1y"
+ ],
+ "brand:dabur lal tail": [
   "1y"
  ],
  "brand:daikin india": [
@@ -990,10 +1011,19 @@
  "brand:firstcry": [
   "1y"
  ],
+ "brand:firstcry (babyhug / cute walk)": [
+  "1y"
+ ],
+ "brand:firstcry babyhug": [
+  "1y"
+ ],
  "brand:fis": [
   "1y"
  ],
  "brand:fiserv": [
+  "1y"
+ ],
+ "brand:fisher-price": [
   "1y"
  ],
  "brand:flexiloans": [
@@ -1011,7 +1041,13 @@
  "brand:flipkart fashion": [
   "1y"
  ],
+ "brand:flipkart marq": [
+  "1y"
+ ],
  "brand:flipkart minutes": [
+  "1y"
+ ],
+ "brand:flipkart miss & chief": [
   "1y"
  ],
  "brand:flipkart mobile protection plan": [
@@ -1224,6 +1260,9 @@
  "brand:horlicks": [
   "1y"
  ],
+ "brand:hot wheels": [
+  "1y"
+ ],
  "brand:hp india": [
   "1y"
  ],
@@ -1339,6 +1378,9 @@
   "1y"
  ],
  "brand:ixigo": [
+  "1y"
+ ],
+ "brand:jam & honey": [
   "1y"
  ],
  "brand:jameson": [
@@ -1479,6 +1521,9 @@
  "brand:lead school": [
   "1y"
  ],
+ "brand:lego": [
+  "1y"
+ ],
  "brand:lego india": [
   "1y"
  ],
@@ -1573,6 +1618,9 @@
   "1y"
  ],
  "brand:mamaearth": [
+  "1y"
+ ],
+ "brand:mamaearth baby": [
   "1y"
  ],
  "brand:mamypoko": [
@@ -1771,6 +1819,9 @@
   "1y"
  ],
  "brand:nestlé (maggi)": [
+  "1y"
+ ],
+ "brand:nestlé cerelac": [
   "1y"
  ],
  "brand:nestlé cerelac / nan": [
@@ -2145,6 +2196,9 @@
  "brand:relaxo footwears": [
   "1y"
  ],
+ "brand:reliance digital": [
+  "1y"
+ ],
  "brand:reliance trends": [
   "1y"
  ],
@@ -2436,6 +2490,9 @@
  "brand:the derma co": [
   "1y"
  ],
+ "brand:the moms co": [
+  "1y"
+ ],
  "brand:the moms co.": [
   "1y"
  ],
@@ -2563,6 +2620,9 @@
   "1y"
  ],
  "brand:vetic": [
+  "1y"
+ ],
+ "brand:vijay sales": [
   "1y"
  ],
  "brand:vijaya diagnostic centre": [
@@ -4367,163 +4427,203 @@
  ],
  "popcorn_nachos": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "power_banks_chargers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "prepaid_gift_cards": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "preschool": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "probiotics": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "protein_bars": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "protein_dairy": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "protein_powder": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "pulses": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "qsr": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "quick_commerce": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "rail_bus": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "rainwear_umbrellas": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ready_to_cook": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ready_to_eat": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "refrigerators": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "refurbished_phones": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "regtech": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "resale": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "rice": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "ride_hailing": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "rooftop_solar": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "rtd_cocktails": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "rtd_tea_coffee": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "rum": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "salons": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "salt_sugar": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sandals_slippers": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sanitary_pads": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sarees": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sauces": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "savings_accounts": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "security_cameras": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "seeds_trail_mix": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "setting_highlight": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sexual_wellness": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "shampoo": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "sharbat_syrups": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "shaving": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "short_video": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "silver_jewellery": [
   "biz:2026-09",
