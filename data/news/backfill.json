@@ -315,6 +315,9 @@
  "brand:acana": [
   "1y"
  ],
+ "brand:accor": [
+  "1y"
+ ],
  "brand:acko": [
   "1y"
  ],
@@ -370,6 +373,9 @@
   "1y"
  ],
  "brand:alcon": [
+  "1y"
+ ],
+ "brand:alibaba (b2b sourcing)": [
   "1y"
  ],
  "brand:allen career institute": [
@@ -441,6 +447,9 @@
  "brand:amazon pet supplies": [
   "1y"
  ],
+ "brand:amazon prime": [
+  "1y"
+ ],
  "brand:amazon prime video": [
   "1y"
  ],
@@ -457,6 +466,9 @@
   "1y"
  ],
  "brand:amazon vedaka": [
+  "1y"
+ ],
+ "brand:amazon.in": [
   "1y"
  ],
  "brand:ambrane": [
@@ -933,6 +945,9 @@
  "brand:domino's": [
   "1y"
  ],
+ "brand:domino's app": [
+  "1y"
+ ],
  "brand:domino's pizza india": [
   "1y"
  ],
@@ -973,6 +988,9 @@
   "1y"
  ],
  "brand:eatsure (rebel foods)": [
+  "1y"
+ ],
+ "brand:ebay global": [
   "1y"
  ],
  "brand:ensure": [
@@ -1149,6 +1167,9 @@
  "brand:ghar soaps": [
   "1y"
  ],
+ "brand:ginger hotels": [
+  "1y"
+ ],
  "brand:giva": [
   "1y"
  ],
@@ -1284,6 +1305,9 @@
  "brand:hi-attitude": [
   "1y"
  ],
+ "brand:hilton": [
+  "1y"
+ ],
  "brand:himalaya": [
   "1y"
  ],
@@ -1333,6 +1357,9 @@
   "1y"
  ],
  "brand:huggies": [
+  "1y"
+ ],
+ "brand:hyatt": [
   "1y"
  ],
  "brand:hyperverge": [
@@ -1587,6 +1614,9 @@
  "brand:lego india": [
   "1y"
  ],
+ "brand:lemon tree": [
+  "1y"
+ ],
  "brand:lemon tree hotels": [
   "1y"
  ],
@@ -1702,6 +1732,12 @@
   "1y"
  ],
  "brand:marks & spencer": [
+  "1y"
+ ],
+ "brand:marq": [
+  "1y"
+ ],
+ "brand:marriott bonvoy": [
   "1y"
  ],
  "brand:marriott india": [
@@ -1986,6 +2022,9 @@
  "brand:old monk": [
   "1y"
  ],
+ "brand:ondc (magicpin / paytm)": [
+  "1y"
+ ],
  "brand:oneplus": [
   "1y"
  ],
@@ -2011,6 +2050,9 @@
   "1y"
  ],
  "brand:oven story": [
+  "1y"
+ ],
+ "brand:oyo": [
   "1y"
  ],
  "brand:oyo rooms": [
@@ -2286,6 +2328,9 @@
  "brand:reliance digital": [
   "1y"
  ],
+ "brand:reliance jiomart": [
+  "1y"
+ ],
  "brand:reliance trends": [
   "1y"
  ],
@@ -2331,6 +2376,9 @@
  "brand:saregama india": [
   "1y"
  ],
+ "brand:sarovar": [
+  "1y"
+ ],
  "brand:sbi": [
   "1y"
  ],
@@ -2374,6 +2422,9 @@
   "1y"
  ],
  "brand:shining diva": [
+  "1y"
+ ],
+ "brand:shopclues": [
   "1y"
  ],
  "brand:shriram finance": [
@@ -2721,6 +2772,9 @@
  "brand:vaseline": [
   "1y"
  ],
+ "brand:vedaka": [
+  "1y"
+ ],
  "brand:vedantu": [
   "1y"
  ],
@@ -2773,6 +2827,9 @@
   "1y"
  ],
  "brand:wakefit": [
+  "1y"
+ ],
+ "brand:walmart (flipkart parent)": [
   "1y"
  ],
  "brand:wellbeing nutrition": [
@@ -2866,6 +2923,9 @@
   "1y"
  ],
  "brand:zepto": [
+  "1y"
+ ],
+ "brand:zepto relish": [
   "1y"
  ],
  "brand:zerodha": [
@@ -4902,11 +4962,13 @@
  ],
  "superfoods": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "supplements": [
   "biz:2026-09",
-  "biz:2026-06"
+  "biz:2026-06",
+  "biz:2026-03"
  ],
  "surface_cleaners": [
   "biz:2026-09",
