@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T12:56:01+00:00",
+ "at": "2026-12-28T16:33:57+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -15,7 +15,7 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Apax Partners (3), iD Fresh (3), MTR Foods (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Apax Partners (3), iD Fresh (3), MTR Foods (1), Suzu Agro (1), AajPakao (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRGxueVBoZjQ3Nmw5b1hzVTh3cUNXeTh2MVo3SGI4X3B2SmRhc0oyZDlwRUtiMnJjblFRNjFLN1d6eUo1X1FFN0hIX2ptc2tKN1ExbWRZNmN6bERaeWpOVzAySzRkVlZnbjFRSlhjRV91amVLNzBRZE9XNWhuUEpaSFIxVC01Z1dtV0xEOHNTa3Jhc2g3eVhMdGNJekVBTHRPTjluYUFQSkxaOG9JaEtadnU0VGpDRnlrRkJYWVl4LU5TdWpzNFljT20yamlJcXpmNFB4eDVmUzdTTHhYTFZVcGZR0gHnAUFVX3lxTE9IVFFXVlJIREdLUXJaS2V1T2tiM1NNWURyNk9Oei0xTkdvTFFuMk9GWmpYZkVlYjlBM1lFek5iWi0yMU1OeHJRX0xJMUVmT1d1ZHhlRmhxSlJQUE85TkZ0OHQxbXhSUEtXbXNTNVhhNndRdWVnc3dSMHBhTlZIMTJKZ1FxMVEweHNhdHlXZTVSaGIxZC1FaEZoblNBeEwwMVFHQjB3N3Y5TVlwX2dWYjNTM0R4REx3S3pCVVRvN05ucGxPQVM4b3hvWnhUQ3RUTnMyUlNGM3BYSC11MXQ0XzRqWVZjbXNpbw?oc=5",
@@ -38,7 +38,7 @@
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Ready-to-cook mixes and batters."
   }
  ],
- "facts_hash": "520597a4c433",
+ "facts_hash": "3e2d8a843f59",
  "id": "ready_to_cook",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -58,14 +58,14 @@
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Apax Partners (3), iD Fresh (3), and MTR Foods (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Apax Partners (3), iD Fresh (3), MTR Foods (1), Suzu Agro (1), and AajPakao (1)."
   },
   {
    "facts": [
     4,
     5
    ],
-   "text": "M&A headline, Jan 2026: \"Apax Partners makes strategic bet, acquires minority stake in iD Fresh Food\" (Business Standard) and \"iD Fresh scores big as Apax Partners bets Rs 1,300 crore for quarter stake in ready-to-cook breakfast bran\" (The Economic Times)."
+   "text": "M&A headline, Jan 2026: \"Apax Partners makes strategic bet, acquires minority stake in iD Fresh Food\" (Business Standard) and M&A headline, Jan 2026: \"iD Fresh scores big as Apax Partners bets Rs 1,300 crore for quarter stake in ready-to-cook breakfast bran\" (The Economic Times)."
   },
   {
    "facts": [

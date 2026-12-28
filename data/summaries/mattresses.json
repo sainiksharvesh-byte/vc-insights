@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T13:52:13+00:00",
+ "at": "2026-12-28T16:17:43+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Aadi Foam (2), Sleeply (2), HostMyGuest (1), Interio (1), Godrej (1), Domicil (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Aadi Foam (2), Sleeply (2), SleepyCat (1), HostMyGuest (1), Interio (1), Godrej (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTE9mbXdMd0Vua3JraW1EbEQ1a3RnNjg2V1d2YXg0Y0VZSml0RGhOSGxrTk1UcklzNlljY3FLcUJ2bHpOVFVtQlVRMmF1WEpZR0Q3bkJySE00SkVtWWRNYTBnSWFfakl0OUdodHd5TENMVDhnUTlUV2NwRU84OWhFVWNaZlFLa0VNT2dtaXVxeEt4ZHBqZG1kQ2VfZ2U3T3p1dEJEWEJNVy1mSXVocmlCeDcwMm9DWnk2N1ZBWGlYZWdYYmJtQ2hPazZ3eFZWVU03blp3dU1pdFRrcTlnOHptaHhNa1FrWlBrTUl30gHwAUFVX3lxTFB5dDRDaWZmTGFaejhvTmJhN3haNndKNGtCU0xmMUNvRndHNFJMZXdyRGpjNVJvY2NjcDZqZEVVUVVUTmx4ZVFyV0NLUG9ZWkhCT3MzQ2Z2OFA4dVIzbE9naG5BeHAxVURqZG1Qal91R1RldU4tYkl6ckFnU00xTEpQbXBuOWkxTjlPdFN4VDU5Z0UwZm96WnZhLVdRUEJDSDRNWE5pV0k1MUsxbTNpSWxwT0YyTHpEb0h2aWxqelNtdUcwYTE4eFpKUXIwUVJTLWJyLU1rWjZtUmFFeFJ4ZS1xaEptVmpQUWIxcUd5c2I3NQ?oc=5",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Mattresses and sleep."
   }
  ],
- "facts_hash": "006fe6b67736",
+ "facts_hash": "4fb4dc1e7dff",
  "id": "mattresses",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,26 +51,26 @@
    "facts": [
     1
    ],
-   "text": "Mattresses and sleep performed 12 points better than a typical product while readership dropped -15% compared to the previous year."
+   "text": "Mattresses and sleep performed 12 points better than a typical product in the last 12 months, with readership at 47,391."
   },
   {
    "facts": [
     4
    ],
-   "text": "The most active companies named in headlines are Aadi Foam, Sleeply, HostMyGuest, Interio, Godrej, and Domicil."
+   "text": "The most active companies named in headlines are Aadi Foam (2), Sleeply (2), SleepyCat (1), HostMyGuest (1), Interio (1), and Godrej (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Research findings name quality and performance, health and safety, social media and influencers, income, age and demographics as drivers of buying."
   },
   {
    "facts": [
     5,
     6
    ],
-   "text": "Recent activity includes a headline from Oct 2026 where Springfit Mattress brand of VFI group acquires 100 per cent stake in Serta Mattress India and another from Aug 2026 stating Sleeply Enters India's Mattress Industry backed by 36 years of expertise by Aadi Foam."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Research identifies quality and performance, health and safety, social media and influencers, income, age and demographics as drivers of buying."
+   "text": "Recent headlines include an M&A deal where Springfit Mattress brand of VFI group acquires 100 per cent stake in Serta Mattress India and Sleeply entering the industry backed by 36 years of expertise by Aadi Foam."
   },
   {
    "facts": [

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T12:30:09+00:00",
+ "at": "2026-12-28T16:49:59+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,66 +20,68 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Haier (8), LG (6), Acerpure (5), AKAI (5), Hisense (5), PINOKI (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Haier (8), LG (6), Acerpure (5), AKAI (5), Hisense (5), Whirlpool (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: M70 LED TVs (Oct 2026), Hisense India (Jul 2026), Hisense (Jul 2026), LG (May 2026), Thomson (Mar 2026), AKAI (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months: M3 (Oct 2026), Haier In-Vista (Oct 2026), Hisense (Jul 2026), LG (May 2026), Thomson (Mar 2026), AKAI (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbktiWHE2WEVuWE9aSTdjQWNnVGlDb0ZQRTdreG1EM00tWERsaGlSeFZUUFZtdkRUMkxXYWMzX0szS2xVNExUd25BTEN2LXJzem11QnNLNEg3SXd3d0FVNDNSMlJ1bmhXQ3ktSkdVeF9aQk1oNE9adTExZkdDSjMyRWRMRDhWQjh6RGRoRWcyeVZWdEdsQzVVSVBDZkZMTTl2WDFiajJ1cWZMcE8xcmFiSlQxcTJQaXBVWjVPenNsTUFGcGMwc3ZDcVhPY0pwaFJmUGcyYkFfb0dzcEXSAeABQVVfeXFMUHdBTnhyTzA4TllOWTlfajNXaDVNNzhYaTlXSlQ2TG44UGVoc3lWbDJ1WEx6aVhuNF9kQUZSbDdwLUJOeHd3RGhDQ2VaUnBMNVhUT1VnRXV2QnFMTnZ0Und3T0JqNS14SUUyRkdtN3hsOXFlZFotdWJJWTJ4UEU1MHdDNGdmVkxuRnZkaVlwdGVxOEVMY0RfaWhpdXNOV1FqM0ZuN1F2aWJMVUhJamF4bF9OaFpUbW9aazZaQ0Vlc3AxTFl0UHhBOFRENDNUTzZpRjQ0TFdRSWhuSmJ1WWpTb3k?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"Whirlpool Power 360 Semi-Automatic Washing Machines Launched In India: Price Starts At Rs 17,695\" (News18)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWmdtcW40dDJfSElWZmhNTWFMeVM0a21wVm5kMjc3b21QY1ZiRUVBeDlkRzBSVG1KNzVLWE5lOTQ1MG9GR2dqVDEwUE1FNUVmMHFOejFLS3kzMG9kRWhOWXdfUC1pMDR5eUd3NjJBNDVYMnRjbmtPTjRGV013OG5PYXdpRTZZRFJzemE5Vmp0MFJac1ZUQ3NOYUlNSEJzMmRZQ3VxOUtaQlFiWGFmS0NfODRZNXhjeXZ2YjYzTXRtcGdoYTkxSDZWU0NPWng4QncwY1VONUJNM2tMVWJfM3cwVTV3U1pid9IB6wFBVV95cUxPMGFOekdsQ0MzS2JBc196NE1nRXZtMjBRcDRlZW5nMkVRZENtMVNJUDRTQWZVcUlsc2FDRGs1MjNxNndYcVQzZU5laUJTd0xmN3hyRkJfQjFBOERpcmo4b0t4b2IzSExmUDdjVDMzTTVPZVJPdVUyb295SVdJcFB1bl8tRFcyNzdkbEpoRWFYMy1uQndmWHY0Y3BWenBmSU51Y2Z3dHNmRGhTa3JncXV4MnN1UFh2NWVESVN6N1BHdjNqNzFmVkFweUZpeFpCZ1d1OURMWUR2TEhUaDVfNjBjLTc0Y1JhcDJOanV3?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "Launch headline, Dec 2026: \"Acerpure Launches Semi-Automatic And Fully Automatic Washing Machines In India; Price Starts At Rs 9,999\" (News18)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMEU3Z3ZhTUVMcXFDcEl2Rkcxc0YtVkNaUTJtZ1NaSEdGNzlGT19yVTdFOHB1Z0gzdk5oenN2bWdoekQtaTFnTEpQMXV2b2pMVUo1LUpveTlWMG9ZZEQ1LVY4SXdiLVJYZDd6dWdpVWE5NF8yc1NZbDFza2tpVFYyVUp0aVBrTEQ2MFZORDZ4YzZFMkxxUVZGNl9QaDZLR0p2dUxNaHM1dThUaTZYQXd4a1EzUjBqVkpqcXlGM20xaE9wd1h0Q1ZHTXlSLUYyQjVWbDl5dk54Z2E0LUd6VkFJUTdkWFBBdDVISzc1Wm1IMkJ0R3pkenVnaDJjaExIb21XR0ZWQlkzbmxHand4a1BVNWFRRURXWkM3bzliemdOVFdhNmRadkhTN19qR3LSAbICQVVfeXFMTTY1R0FFRVJnZEVnS1ZacWVPdUNIRzZOek9zcG9vQ3dpTDcyTEFYekVMYmNFVzgyUXFTbDJmRDVtVHF5MndqdHpybUY4OEI2dTA4UkhFRHJtY0Q3dFRtV3AzalJpZ1RsZjFpaXlBN1h5MmpjLXBjbkFudkkzS3gwZzRFWXNHNXN5X3hkTjdQVFMxWWZsbUkxZG9LSy1GUjk2VG43WjBuSml4QUp3V3ZxM3JZSU5kdk9iV2FSLXB6MlVDb2RwdmpwVlZwblJDYk5FZ0U3OExTSTlxX3lNRkprSGpBcDM1SVpoektxbkY1cGtRelh1Z1g1R0hnNXBMeVB2aVFEVndsRXFkVWtxQ1RLZGI4MGFVTFN5S2sxQkROY2ROTHFMZDFyZ1BfOXU1LTRTcEZn?oc=5",
-   "n": 7,
+   "n": 8,
    "text": "Launch headline, Nov 2026: \"Acerpure launches its first-ever washing machines in India, starting at Rs 9,999 and Chill AC range with\" (The Times of India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSm9nRmk0djZEOUVxdTQwRHBNVjRUejVmZ2tzM0RiTnZQTE1VZFZINDZmVTFZbHFCUGkwUlBOSVRPOFgxU04xZkdpY0tqYU5xdm9hNVVqVncyM21Hc2hsWDZ4OURTQkZ3YVV5TFlhelEzeEZ3cXU2OW5XaUdKRUk2LUhRbFNfNjNNR085bnYtbGpLT1Zqc2NPSW9McVZ5YkNCTFR0RGtYRkI2b0YwbEs5bjRvdTlUNThQS2c?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"Acerpure Enters India’s Washing Machine Segment and Launches New PINOKI-Powered Air Conditioners\" (IT Voice Media)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWjU5VVB6RU1wNzFtOUtBOUVsSVh2di1tZTl3eUdGSUhzOEFxSWE4SWJsRHR0bnhjVGtwM0JUTk1PNGxtNHhtVnFsUGhIUnlTclRoVXFmeGNQS2dZcU1ZOU0wU3BaY0FLOUdBT21Hc2xGLU9ldHROd0tTc2s4V2NxVEN1YVpYZGY3SHBHOVNnbmJ0OS0tYzZIaUE2Q19MRG1jTENURDIzOWF6ZGRHZUhNWWJtLTJ2OVRkcmV3WjcxS3FfU2ZO0gHKAUFVX3lxTE1ibDhSUFBrVTVUODRLamZpb2tCOTg1Y0lwTkc3MlBPTGROT0VTZjBndEhNREdzRU1wZExOZUsyT2RiZUkyOVoxZ2F4UWNRdDk0LWhwMkMwX0VKbE1NNHI4bkRyNzM5QjI5ekhJS3l2RzQ4NUkzb0NLMlRhUDRjSmplWkExYUpHUENFOEZxSE5tX08xMFE4SXZSMmlwMW1hMkFLWnBqb1BzTDIyd1BabUFhWXdaRDJ1UnNvU2JCaEdCRDNDeERzUm9mZ2c?oc=5",
    "n": 9,
-   "text": "Launch headline, Nov 2026: \"Acerpure Care washing machines and PINOKI-powered Acerpure Chill ACs launched\" (FoneArena.com)."
+   "text": "Launch headline, Nov 2026: \"Acerpure Enters India’s Washing Machine Segment and Launches New PINOKI-Powered Air Conditioners\" (IT Voice Media)."
   },
   {
    "link": "#entrants",
    "n": 10,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 7 new brands named for Washing machines."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 9 new brands named for Washing machines."
   }
  ],
- "facts_hash": "86c18cb666dc",
+ "facts_hash": "d214793345eb",
  "id": "washing_machines",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4,
-    6,
-    7,
-    8,
-    9
+    1
    ],
-   "text": "Acerpure is the most active company in recent headlines, launching its first washing machines in India in November 2026 with prices starting at Rs 9,999."
+   "text": "Washing machine interest is rising relative to other products as readership of English Wikipedia articles on the topic improved by 6 points compared to a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Haier, LG, Acerpure, AKAI, Hisense, and Whirlpool are the companies most often named in business headlines over the last 12 months."
+  },
+  {
+   "facts": [
+    5,
+    7,
+    8
+   ],
+   "text": "New brands entering the market include M3, Haier In-Vista, Hisense, LG, Thomson, and AKAI, while Acerpure launched semi-automatic and fully automatic washing machines starting at Rs 9,999 in November 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research identifies brand image, trust and loyalty as the most frequent drivers of buying, followed by quality and performance."
-  },
-  {
-   "facts": [
-    4,
-    5,
-    10
-   ],
-   "text": "While seven new brands are named for washing machines in the last 12 months, the database holds zero funding, M&A or IPO headlines for this category."
+   "text": "Research identifies brand image, trust and loyalty, quality, performance, income, age, demographics, advertising, and promotion as the primary drivers of buying decisions."
   }
  ]
 }

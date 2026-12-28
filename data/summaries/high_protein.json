@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T12:03:33+00:00",
+ "at": "2026-12-28T16:09:46+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -15,7 +15,7 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Amul (4), Provilac (4), Alpino (2), Country Delight (1), Temasek (1), Milky Mist (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Amul (4), Provilac (4), Alpino (2), Goat Life (2), Country Delight (1), Temasek (1)."
   },
   {
    "link": "#entrants",
@@ -43,9 +43,9 @@
    "text": "Funding headline, Sep 2026: \"Provilac raises $14M to scale high-protein dairy in India\" (Dealroom)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVi1LTmNKWmtvcFV1XzJNUy1oRl9kUzJUQi12YjhFaGJxcjNHX1JYaG0yb1NxNkFEX3NIa3FJNHN5VmlZaGZIYUdQRXhXV1FQS25HWHg3Ql93NG1QY0pINFNSRmVJcUtxcXFWMm5GYjRWMnVueDJPd19ZbW5Ic1MwbUJrSFJRZ0xOOHZ0Z0E4Ui11VmJkX2xjRm1uUW1aYXozUzMtTFJJV3JqUEUtQzZ1bkMyMFhsVW1YRDNwQUtMYW5qaEdGQUE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeEZFNFBVZWRqVm1FZmlaTFp6TFBiQ1ZjVnNpd2Z1cV9ZOUlSYVJPVmJ4SlJhcThQamg1VDh6TF95dHFhUEJKdlVmZXpWLS1pdUVtNk9fWHpnS09hVlRBTEdyVjd6Q19WdU9SWVVER3hHWkZSdGJwbFBoeEdSekhreXEyVVlpenlUbE5fSFdMc21TZmhFcWhXZ1NKQjRQOUxuOWlIVHNEYlNfUmFBNExYdXVaeVZ2dw?oc=5",
    "n": 9,
-   "text": "Funding headline, Jan 2026: \"GOAT Life Raises Pre-Seed Funding to Boost Quick-Commerce, High-Protein Breakfast Range\" (BW Disrupt)."
+   "text": "Funding headline, Jan 2026: \"{Funding Alert} High-Protein Oats Brand Goat Life Raises Rs 2 Cr on Shark Tank India\" (Indian Retailer)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbjAtRXNxYk5FdnJjcjlLZjczWng5VkdYNElFT3A5WE12Qk9wQnVhOTlvZGQ1WDk3OEpnNFJERUdGUVoyMm5xTFktSTk5aHBhS21hNFRtZ0xmNGVxc2tTWk92aUFFcDZYbGlKd3RtVk1scnZYWDdrRWU3WlF6cWxRNUJHbmk?oc=5",
@@ -80,10 +80,10 @@
   {
    "link": "#entrants",
    "n": 16,
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 4 new brands named for High-protein foods."
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 4 new brands named for High-protein foods."
   }
  ],
- "facts_hash": "3fa4b1a0fcef",
+ "facts_hash": "dce1a1428cfe",
  "id": "high_protein",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -91,7 +91,7 @@
    "facts": [
     1
    ],
-   "text": "Research output on high-protein foods in India changed +25% in the last 3 years vs the 3 before, with 12 research papers in the database and 7 published since 2024."
+   "text": "Research output on high-protein foods in India changed +25% in the last 3 years vs the 3 before, with 7 of 12 research papers published since 2024."
   },
   {
    "facts": [
@@ -103,43 +103,13 @@
    "facts": [
     3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Amul (4), Provilac (4), Alpino (2), Country Delight (1), Temasek (1), and Milky Mist (1)."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "New brands called out in the news are Athena Protein (Sep 2026), Life Health Foods India Pvt Ltd (Feb 2026), Provilac (Jan 2026), and GOAT Life (Jan 2026)."
-  },
-  {
-   "facts": [
-    5,
-    6,
-    7,
-    8,
-    9
-   ],
-   "text": "Funding activity includes Country Delight raising $25 mn from Temasek, Athena Protein raising a pre-seed round from Campus Fund, Provilac raising $14 million from Panthera Growth Partners, and GOAT Life raising pre-seed funding."
-  },
-  {
-   "facts": [
-    10,
-    11
-   ],
-   "text": "Product launches include Amul Unveils High-Protein Cubes in Dec 2026 and Amul Launches High Protein Cubes With 25 g Protein and 150 Calories Per Pack in Oct 2026."
-  },
-  {
-   "facts": [
-    14,
-    15
-   ],
-   "text": "Regulatory updates note that BMC Ingredients' Rhiza high-protein mycelium secures FSSAI approval in India and a Delhi nutritionist shares label checks regarding health claims."
+   "text": "Companies named most often in business headlines in the last 12 months include Amul (4), Provilac (4), Alpino (2), Goat Life (2), Country Delight (1), and Temasek (1)."
   },
   {
    "facts": [
     16
    ],
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 4 new brands named for High-protein foods."
+   "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 4 new brands named for High-protein foods."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "at": "2026-12-20T11:59:19+00:00",
- "dropped": 0,
+ "at": "2026-12-28T16:04:47+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Racold (5), V-Guard (4), Crompton (3), Orient (2), Signify (2), Bajaj Electricals (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Racold (5), V-Guard (4), Crompton (3), EcoLink (2), Orient (2), Signify (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: V-Guard Zio Prime (Dec 2026), Orient Electric (Dec 2026), Solarium Blaze Dark Edition (Dec 2026), Orient (Dec 2026), Pronto Dark 5L (Sep 2026)."
+   "text": "Brands the news calls new in the last 12 months: EcoLink (Dec 2026), V-Guard Zio Prime (Dec 2026), Orient Electric (Dec 2026), Solarium Blaze Dark Edition (Dec 2026), Orient (Dec 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWdtR2szRW5VaEFFRzVPSkEtWWlYZmJabVFqZU5abDZCVnZOZV9OUjRVcG50U2RBRngta2I1SHRxakdEWXZ4QUlqTkx1LWRqMXBpM0JmVFVJV3EwZE1oaHVJc256VzhqZ19qM1B5Uk1LdktnalJ2aE1OTnY4SlVnQTh2UnNUMTRiQW9FRFNDMGlEUzJEeVd0ZlRlanVfMl9zaWdwMWhUakx0czFKa2R3dUUzSEo?oc=5",
@@ -33,32 +33,37 @@
    "text": "M&A headline, Sep 2026: \"Wonder Electricals NSE:WEL Geyser Plant Acquisition 2026\" (Kalkine India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsYUM4dFQyVlR1bmY3WjRnRnZqclV1VGJFenZ5TWhrUG83cUlvYUxoVFNmR0dDQ0V5VW9yU3NmdzktQ1l3SE01R0dMUVBOeTZUNDlIRzNaM2lsVVhiX1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT0ZqdUJvbHVSSlhUcVpBUnVZR2tQUXJRRHl1WjgwUmNVVzVNY1lIc2VBOUhLZlFVODBaSUlNT09UVV83SWU5eF8zazJ5YnNCbFlfOWZwbGthcC00TlJmU0NxTnhYNUJtVkVzY0hUdXBqNTlhUFpFdjZRd2F3TlZVcjIyNVREMmdxNEhoSnVMcnBHZGtUeE1KZFFUS3Z3YVlQQzk3MTdNeDdSQUVTbGduWjNIdXNmWVJKRXAzZQ?oc=5",
    "n": 7,
+   "text": "M&A headline, Sep 2026: \"Wonder Electricals Limited Approves Acquisition of Geyser Manufacturing Plant for ₹16.50 Crore\" (EquityBulls)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVmQwNW9EZENpUEpiSGpHOHJWMEl5UU5JLUExQkJwZ3hfY1RjVkl6TlIxaGVhMGtUNkt6dmNMYno4VDZJbjdRTXdCSWVNM1Jtc1RLSEdKTi1CaXp4THNNQ3pKSkpVZllGSjN2RjN2ZE42YXFfelBXWnU1OU1Id3kxRTQzLWhYTUFZVXNTTEQ2cXRPYVlBRWdFZF9mMmplMWFzYWpOT3FLWEhxWFM5N3MzZkxLT0RZMm05MHNXTnVrZ01WMENIQXhwVjFLcWpXWVJUTEVmQWVHWXZ4eEZhNjVWdjZrY9IB6AFBVV95cUxPQjJELVJIaGp5QlRsREV6WGtJTi1fMjBVVFlLdC1HTTRXaFRTRHpxaDhuVkZBb2kwdWktckRXMW5saUhfZWNhYk9Mci1GYmNEZ2RnZUE1bjBjSFd4YjJZZEVrTm51ejNaWk42RUljcXk1U2l5Vy15V2cwQjJnQzMycXBUTFRKWnVsNUVGWk9pUlhxc1EzVjJoNElMSVNqc0sxdENlR2Vud1pidUhuOGJoa0VSOVBGMm03QXN1elpBZ0dyT1REaVZVcFB3UUpzbkJTVk81dlpsLVQ4clA3YnNCd29wYXJxNVlO?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"EcoLink Launches ThermoQuad Geyser with Stylish Square Design and 10-Year Tank Protection | Hindustan Times\" (Hindustan Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsYUM4dFQyVlR1bmY3WjRnRnZqclV1VGJFenZ5TWhrUG83cUlvYUxoVFNmR0dDQ0V5VW9yU3NmdzktQ1l3SE01R0dMUVBOeTZUNDlIRzNaM2lsVVhiX1E?oc=5",
+   "n": 9,
    "text": "Launch headline, Dec 2026: \"V-Guard Zio Prime 5.9L Instant Water Heater Launched in India: Price, Features and Warranty\" (TechnoSports Media Group)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObzlSdFgxNFM2QlRzUlhqanhyT3QxRWI5dVgxQ0pvak9TUkNJMWRmb1U3cUd4d0pLdmQ0ZUoxcUk5Q2VHRjNLbUxPajdnRjIxX1YwVEJZMFdVWFBFNkJIeGlQZERmeGhhYjBQTlFEZWR6TGZoRDg2WldkeWR2YTJVVDdGc0szUXN3bjFSMkJ6UnFUNi1Hc3pnNTFKTQ?oc=5",
-   "n": 8,
+   "n": 10,
    "text": "Launch headline, Dec 2026: \"V-Guard Launches 5.9L Instant Water Heater From ₹4,000\" (India Business Trade)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZjlBanU5VGlhMFVyVjNySzlwVUhEZ2hKMm9FVVlrWmZaMW1vZEk3NG15TlBURFpyMEtFUWJILXZzalBTWVh6SWJSeGxjSjZ5eGFvaEFma1EzTTF4N2p5Y3lGX1hxd0p6R2pmc2dBS2VmRjJOUE1Tc3Fkck5INWJzXy1uSUVaYkxqSWhOam4xNDBqRG43WndhNHlkMjRpOWc4WmttUkpJZmp3SDJrbTJUNVEzZG5HcGNyVVFybThnMnZuLWlhYnJMbFAzTUllWXZ5X3IxbW4tckh4bjZTUjNHQldnb0xEalBSdkpaUWx3QUlfUDFPVXJKM2QxUC1GSk5F0gGGAkFVX3lxTE9mZjdOby14M1h3em1GNnAwczFNbktCUUExUElVUkJPZHE4Y1hjODhqelJtQ1FoTTBWc29WODQzS0sxZy11OWhvTFlJTWZ0RDVBdEVGd2FQNW15MFJ1SGljZHM2Nml6WVQ2OHBYV0twcUtrVEJkT3RsWU1SMnNTUWRLc2VnUlNyYnpXM3VBcmRPU29uRGtUcXdEdjRwbTNPYVlFUm5lVWhha09iS092ZjlNcHplVWh3MDRkM09oN0tYdmFqTHdwaXB6VWhlYVNQU1dxOXFaa1JNU252MmtLOTE0a0hzYWZ5VU1hU1QtX3Z6bVNtNE5zV1VZMUtPQk5TTTQ5Y0hVaEE?oc=5",
-   "n": 9,
+   "n": 11,
    "text": "Launch headline, Dec 2026: \"Orient Electric launches four new water heaters with faster heating technology in India\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNOXptS251V043aXZnY2NNbzBWa0kwUVlRWWNVU2o1QURJNUdTQzdqcUlyZ2U0anZJeWhQQURkXzJiYUJGSGhaSlZsWXNYMllUUU1hN2ZtZXA0WkJWbmNEM3doVHljNnhJY3ZReW5nQUxtN05VRHVPRVNYN1VyV0JmajZxclBlU0JHLUhpSXVaUE5WZUxfeXd4OG93b2FqYjZ3MjUzSnJGVmJCNUpaMm56TC1rODVoXzFSVzFwa1FjQ0dqUUJxVXdpVnpCTUpqVnlVOTkwNFh6RTlfNEZNSlpmWWEyQWtCd1FxVDBES05RMmRwQzl3eFJ2VFdLSjliSEZJNmh0cEptc3BiZTRhOVJKVEYwVGZDZ2tFQ2pHWQ?oc=5",
-   "n": 10,
-   "text": "Launch headline, Dec 2026: \"Crompton (NSE:CROMPTON) Launches Solarium Blaze Dark Edition Water Heater\" (Kalkine India)."
-  },
-  {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 5 new brands named for Geysers and water heaters."
+   "n": 12,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 5 new brands named for Geysers and water heaters."
   }
  ],
- "facts_hash": "7a1b47c225bb",
+ "facts_hash": "6d0a3ef330ce",
  "id": "geysers",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -66,29 +71,19 @@
    "facts": [
     1
    ],
-   "text": "In India, interest in geysers and water heaters is rising relative to other products, as this category outperformed the median product by 13 points over the last 12 months despite a 14% drop in Wikipedia readership."
+   "text": "Interest in geysers and water heaters is rising relative to other products, as this category outperformed the median product by 13 points despite a 14% drop in Wikipedia readership."
   },
   {
    "facts": [
     4
    ],
-   "text": "The most active companies named in recent headlines are Racold, V-Guard, Crompton, Orient, Signify, and Bajaj Electricals."
-  },
-  {
-   "facts": [
-    5,
-    7,
-    8,
-    9,
-    10
-   ],
-   "text": "Recent launches include the V-Guard Zio Prime, Orient Electric models, Solarium Blaze Dark Edition, Pronto Dark 5L, and four new water heaters from Orient Electric featuring faster heating technology."
+   "text": "The most active companies named in recent headlines are Racold with 5 mentions, followed by V-Guard with 4, Crompton with 3, and EcoLink, Orient, and Signify each with 2."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research identifies price and affordability, quality and performance, family and social influence, and usefulness of technology as the primary drivers for buyers."
+   "text": "Research identifies price and affordability as the most frequent buying drivers, alongside quality, social influence, and technology ease."
   }
  ]
 }

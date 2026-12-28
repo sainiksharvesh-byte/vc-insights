@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:23:22+00:00",
+ "at": "2026-12-28T15:55:56+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -53,14 +53,14 @@
    "text": "Launch headline, Oct 2026: \"Arunachal Pradesh kiwi enters Dubai market, opening export opportunities for growers\" (ET Government)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1RCQ1FpUWRjMTVxNWJMcmxHVUw3SGZCZWoxLWJFTkNZSE1TNTBWVmdMbmoyT093RUtmS2xHSGw3M0Yzd3Y4cDNXckZmcG9CWXgyME43OXFmUVU0am1DV3dqOHJOLV9hOFdmQnlWTno3X29VeFVEMkdJQzNmUEE5T1BTeTFXUHVnUUtTc01nbC0xZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zZzlKelYxNnRTY0FObnRTWmFrTE5IdXdwVHF4bDRPa0ZoeWhqLW1mbWZROXJ5R0x3bm9qeVZodGhxTTY2bHBZcHdZbzZzT0o3R0ViZ0pZZw?oc=5",
    "n": 11,
-   "text": "Regulation headline, Mar 2026: \"IRDAI approves Allianz Jio Reinsurance and Kiwi General Insurance\" (Life Insurance International)."
+   "text": "Regulation headline, Mar 2026: \"IRDAI issues licenses to Kiwi General Insurance and Allianz Jio Reinsurance, approves draft regulations for new SBSR Act\" (Asia Insurance Post)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPekIzOU1yRVFLaFVkUFVyTjZ6RGNWdXhiREgwSjZ4dFUxcUI0VFRpbXhIQmlVQm9sTzFlZ21RME41MERiVWNyUVNRTEZTdHQxdVpkbmFGSTM0V25BM1BGVTQ4NkRlaU52QS1MOVV6Zk9NSzBTX21JQU8xLWZvU1NKVkdiU3gzQU1FWnNsTmdVNVJjM0lRN2RuYlZZOGlpT1F3Z0lEckhPQW5xdjItaUxoMDg2RjQzSWlXTnhTeGlQS3hoZzZmNGxsZ0lJVHFKLThwQUQ5QWU4Y3ROQzTSAeABQVVfeXFMT013MGM0dkt3d3ZBS1FZR2ZVTm1SOVhhVUFrRVF1aTMycUs1WTRQLWlNajB1QWdsRTgyLXlHSUZvbVNwNjhSc081WU9uRk1ScnFxSlZsTGZ5YWtmVWZwQUNHNmJRVnhidWNpVV96bGtXNmk4eEVxRF91akgxd0lmVnJIVXZlWHk0VUpUYUVIc250cWNSckp6VVdyUmlVR0tQS0FQc2tJV1hPa2hiRTRpNEtzc3RoRXpocXNrdDZ2VWhUbWdEcUc4QXFOeWtFSks1OU1YQXFjckRGb2dxemZvb1Y?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVJlaU1fQURVYi1ESUtNWEp5TS00ZDk0SS1ORHNGOWRsZDhTZXRzRGZPc1JDWHpWQS13U0RDSVc2enUtbElOZnMxdUJZbU1uZUF1dEMxV3dnLXVuTk81X2Zmd3ptS1ZHQWRZVndnNEZvczRpWkNzWnF3Zml3SE9ybUdDMklGZkxhRXMtZlo2MnJqaG1Id3Z1NWxvRUZIYjJVdk96aEhBcmNaaEY0dFJGdGNMU1ZVSkpMRzRSc3B1em0wa0JQQndj?oc=5",
    "n": 12,
-   "text": "Regulation headline, Jul 2025: \"Irdai may curb Kiwi Insurance's retail health plans over promoter links\" (Business Standard)."
+   "text": "Regulation headline, Jul 2025: \"IRDAI, Consilium, Kiwi General Insurance, Starr, UIB India: 10 APAC insurance people moves of the week\" (InsuranceAsia News)."
   },
   {
    "link": "#entrants",
@@ -68,7 +68,7 @@
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Exotic and imported fruits."
   }
  ],
- "facts_hash": "e6611c2ff4d6",
+ "facts_hash": "5df4718321f2",
  "id": "exotic_fruits",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -76,7 +76,7 @@
    "facts": [
     2
    ],
-   "text": "Research output on Exotic and imported fruits changed +148% in the last 3 years vs the 3 before."
+   "text": "Research output on Indian consumers of Exotic and imported fruits changed +148% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
@@ -92,9 +92,9 @@
   },
   {
    "facts": [
-    4
+    1
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Dot & Key (2), Deep Dive (1), Prosus (1), Oolka (1), Westfalia Fruit (1), Yes Bank (1)."
+   "text": "Readers of the English Wikipedia article 'Avocado': 632,271 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Exotic and imported fruits did 2 points worse than a typical product."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:23:41+00:00",
+ "at": "2026-12-28T16:22:34+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Gravity (2), Material Depot (2), Tata Aeris (1), Anarock (1), DSP Design Associates (1), Agent B Studio (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Gravity (3), Material Depot (2), 3one4 Capital (1), Info Edge Ventures (1), Tata Aeris (1), Anarock (1)."
   },
   {
    "link": "#entrants",
@@ -33,42 +33,37 @@
    "text": "Funding headline, Oct 2026: \"Gravity raises $15 mn to scale home interiors materials platform\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1RDSGhBQm9TUnR2cDVCbW8tYW5DTkdqbEFrNktMVEVtUWp3dTU3NFVnSThocDVGcUtQSjZfdDJnWlhSdExNNDVMVy05ZDR3THhCRjRIbENjVjYxSlZMVnVkV1NvakdKREtpZWc0M1VJVVhsVjFXUzJXc0xjUUxhX2NTS0dYR1ExN0hQN1dVcEc4MVkxSWd0eVM3ZGNpeTZGUVM4cW1JZjNlOHVGUjJSRmV3V0tKNk5HRWNhazQxTjQ3UExMeTJvVmxoSlBlR0plNUQ3bTFfMm9USFHSAeABQVVfeXFMT2ZMeHVVNllCYzJDaFZHX3htVk15QlV2Z2lIOHhYSUkzYUxkVlRJUW5zU2NiRmhpenhaaFJYV1l2Tk1JRndLSC1jQm9MczE5N3JqaEhUVXc5OXlwRTFzUlFaTnFJeVFEMVd0VjUyaTRIV3ZZSUJkOC00blU4THUtUG9qUFhaTnJrSWYzbDBUUWJVSHF0Umh5VDBOSVUyVUFKeFNaYm1hWGk2U2pWOG5PblhhVEpTbnBQZlFWUlN5OEdKMk8tbG0tVHJYQ0FNdGNLbnpyWUhOOVVvSXJjQzBRdGU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYXJyWV91NDFVcDdQNWV4NFJMUVhVb0ptWFgtOW9UYkNreHl0MkpMQ3loVklVRXJJUDNBUnl4aXYyYUctZ2NvOHJzSHpldzRFNnFwT0tnaUc0QmhDUUdTOVVLdEk4Y21iQ1kxakdLS080cV9xOFotT29mUnJVaUl2N0dTZmktZkxicUU0V19HRXgwWV9DaHZMZHhIRm1iTE1ybENkZk56Rm5BZ3h0aXh5S21oQnpfQm1EeHJ3RkJSVQ?oc=5",
    "n": 7,
+   "text": "Funding headline, Sep 2026: \"Home interiors startup Gravity raises $15M led by 3one4 Capital and Info Edge Ventures\" (YourStory.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1RDSGhBQm9TUnR2cDVCbW8tYW5DTkdqbEFrNktMVEVtUWp3dTU3NFVnSThocDVGcUtQSjZfdDJnWlhSdExNNDVMVy05ZDR3THhCRjRIbENjVjYxSlZMVnVkV1NvakdKREtpZWc0M1VJVVhsVjFXUzJXc0xjUUxhX2NTS0dYR1ExN0hQN1dVcEc4MVkxSWd0eVM3ZGNpeTZGUVM4cW1JZjNlOHVGUjJSRmV3V0tKNk5HRWNhazQxTjQ3UExMeTJvVmxoSlBlR0plNUQ3bTFfMm9USFHSAeABQVVfeXFMT2ZMeHVVNllCYzJDaFZHX3htVk15QlV2Z2lIOHhYSUkzYUxkVlRJUW5zU2NiRmhpenhaaFJYV1l2Tk1JRndLSC1jQm9MczE5N3JqaEhUVXc5OXlwRTFzUlFaTnFJeVFEMVd0VjUyaTRIV3ZZSUJkOC00blU4THUtUG9qUFhaTnJrSWYzbDBUUWJVSHF0Umh5VDBOSVUyVUFKeFNaYm1hWGk2U2pWOG5PblhhVEpTbnBQZlFWUlN5OEdKMk8tbG0tVHJYQ0FNdGNLbnpyWUhOOVVvSXJjQzBRdGU?oc=5",
+   "n": 8,
    "text": "Funding headline, Sep 2026: \"Home interiors startup Gravity raises $15 million to expand beyond kitchens and wardrobes\" (CNBC TV18)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdmJFcHV0aHJkU1FfSU93QUJGNXJrTU1yZHJsOWd3ZmRxeGlfTk1JVVNmc0M3eWpLdk1zdVlDM19LZmI0MVh2akhTMERrUUlmSmxJOUJObGNBWTNlY0pQWHFQclNHblJWMlRseVcycThIZEFFZmNnSDVNeVJKS2NkUENKdFlscWZINVRkUFdoZDNtaEdpQXFSWEdxd3JudlBKZVVsSzFmdEFlUEdGVnRFRURpNnJJXzAzZkxsMmlpM0tTNEg0eU5ackw5M3R5NW13cHJWSVZibw?oc=5",
-   "n": 8,
+   "n": 9,
    "text": "M&A headline, Sep 2026: \"Anarock Acquires 51% Stake in Architecture & Interior Design Firm, DSP Design Associates\" (ANI News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSnpLdVpUSmdLMXpRRlcxLXNEdm4xYVc5d2ZIWFFldmFMOTFoQzVmVVdteWIwUFhxUmhyNWY1Tmx3NXBYOGY2TEF2V3QwbThxM25ZRldTSnVnNEY1emVDdy1ueFdpV0R1NVFhbktKUTQwMHJ0MWVMWmtRdHpWZFlOd25oaWlFMjJJNlcxSTNIZlBocG5MT0lnalMtUnR1NzJmSUJpMmJwN3U0VWFyWXdLWEJzbEhKVXZOMkE?oc=5",
-   "n": 9,
-   "text": "Funding headline, Feb 2026: \"Material Depot Raises $10 Million to Expand Home Interiors Platform\" (Realty Plus Magazine)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1E5c2d5cVBEZUtDR19zUmNlM195T05xcTV3cmNlWFFoM3RFcjZGQzZuR1pSU2V5OEJsaklCX2VBZ2c4elMzT1hCZXk3SDM2OXJOR2QyQk5NdVRfalBBRllBMXZIV3JsUG9ETnpWc3Ftelo2UXpNc3RGQWFBRXNvMzdDdTBDRllRQU93WHVCSF9TU1g1VG53Sm5IcGpIVG5HRjY2OHlCN2JzY21LMFNFN2w3V0Y2NUVxOVliSERR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTBCM1hvdUlmMEdaMU13OTNERVl2WU4xV0tfSzQyRWJ4X0lKcDVwZ1hOZmxXc0FsdEpIdWREQmlLdVh6N1hNY0loSW9Oc1Nydm1EcTdHVXo0WTdieVNCNk1qdDhhQWxwS3Y5b3pGRGRabXVQUXBTUkpiclB0WlVZemc5UTZBbFk2YmtaYTRwa18zWDZkdy1KQnBsZ21jR1E?oc=5",
    "n": 10,
-   "text": "Funding headline, Feb 2026: \"Home interiors platform Material Depot raises $10M co-led by Accel and Stellaris Venture Partners\" (YourStory.com)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQN1Q0U3hCVjhvenEwUVdUNUZaZi12SWd6NnVFYm90YzhNSHZtZ3BHMHd3Q2RmT25hZVpyVUY4Q3RqbzRJeE56dVVhWmxQeGNBMUpQV01pSnBzTHl1bXRSNURTODhOX2NIckV0Y01kMGQ3Y2dzMExyMlA4YkozSlhpRkhaMDNIOEwwY1RJM1huSEljdDBHTXFVRGpFcGJUVHBwQVlVMGhzekhTSi1scVJ1VXJZR2Jzdk5Ic2ZzNHJGSFE3X29BVmtoU29ieU5zWVVQaWZjWlVCUlhqaE9Zb2ZhSExmS2ZfdlV0ZTdUZm5WSVVrNmR3QTNsd1BNLTZ4dHd2Ym1BSjJ6bzBObzUtbjQ5QVVvYldvelBnUHl2My1iak9PajTSAagCQVVfeXFMT1dEcmhyMXFORkxwellyVjVLaHBoa29Gc0JXWE41YWp5WVo3ckwzel9RQ0tJZTVhb084dU9UdWtSenE4MVJNTWZnRWlaLWRLTWlNMUdsQndPN0ZXQ1dQY1R4RHZhOWVaZDhQZTI4ZllNN2F1Um1wd0JCaG1Bc3dpMmx6cXZiNkhvM2N3cEpIUm4xbmNtdm5meXdia1h6MzdvOTZFaVVuRjY3endjRFJQamVkN29HbFJic29PYjdGTFotMGh2T3ZfZE5sZ0F3QmFnWXlhTHQ3WEE1WFRtYnBuaU4tUGN1TzREN2ZmbzZxT2VuaU51MGJ4X1NxeFF2WFo1TExCdkgwNUJRaVgzVGRNZmk5WmZaTnNGZDRITXJGUU01Si1YX3p3a0I?oc=5",
-   "n": 11,
-   "text": "Launch headline, Sep 2026: \"Tata Aeris Launch Today: Specs & Features Reveal – Check Interior Design, Petrol, CNG, Power, Speed, Engine Performance, Expected Price & What Buyers Should Know\" (The Sunday Guardian)."
+   "text": "Funding headline, Jun 2026: \"PharmEasy Cofounders’ Home Interiors Startup AllHome Raises ₹200 Cr\" (Inc42)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYmw3ZThtbEJjcXVBUGlFSUVFQ2kxMndHZUo0MFhKX1hOejV1cjVPZVhzZ0FQZ29Na2lkOThaZ3c0dm40b2ZaYUMxRXplUm03QlRxeUJWelFKQjV0ak44TG9JbGpDLUNQcFNkU2tvZktfU2U5bzZFYkFQaUlOZzFlWFJtTTc0R0E5MGN1SHMzM3lqcFY4MzZSMVktRGNRTFpyenFGbzhVYVBjX1p5cE1nS2NITjVhMzBIRnBKTXdKWVNZUDdnTDhkV2JLbmpVRGpoT0FoLTYtMUFVR2pXcVA3T0REU05Ha3I3NTYzNVdTZXRDWFlTdEhN0gH8AUFVX3lxTFBsZ1psRi1tWmhiVm9WdUhVcmtMNzJyZWp3VDNNODNaWUJXaldmV0tnNWhIWmhsSVJmVWNyS2szU3BRZVh0Si1BdlZGTWdkejhnT19POXJUX180V3JhYjRteGdaUW52ME44MnRtT0pSRlgxQVZzWl9jaXNuUXUtUjBmY3NYVnVaTXVaM0g1YS1zdUtIRFhSTEQzd0tSOWdmX0EwZGYzMDVETTJaYk5mb3Fub1VOX0dnSTVQWWZOdlV2ZzQ2V0tSQ1RsZnpiUjRjWXQ2WUpEYzkxOWJOY1VyanRIY0RraXV5QmVELW9WNjlLS1JnbFJpaE9ZdkNUQg?oc=5",
-   "n": 12,
+   "n": 11,
    "text": "Regulation headline, Oct 2026: \"India’s interior design industry needs regulatory council: IIID Delhi Chairman Hemant Sud\" (ET Realty)."
   },
   {
    "link": "#entrants",
-   "n": 13,
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 3 new brands named for Modular kitchens and home interiors."
+   "n": 12,
+   "text": "In the last 12 months the database holds 7 funding, M&A or IPO headlines and 3 new brands named for Modular kitchens and home interiors."
   }
  ],
- "facts_hash": "13de39429a08",
+ "facts_hash": "c95f3fdbca24",
  "id": "modular_kitchen",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -94,13 +89,29 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Gravity (2), Material Depot (2), Tata Aeris (1), Anarock (1), DSP Design Associates (1), and Agent B Studio (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Gravity (3), Material Depot (2), 3one4 Capital (1), Info Edge Ventures (1), Tata Aeris (1), and Anarock (1)."
   },
   {
    "facts": [
-    13
+    5
    ],
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 3 new brands named for Modular kitchens and home interiors."
+   "text": "New brands called out are Gravity (Sep 2026), Tata Aeris (Sep 2026), and Material Depot (Feb 2026)."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "Funding headlines mention Gravity raising $15 mn led by 3one4 Capital and Info Edge Ventures in Sep 2026, AllHome raising ₹200 Cr in Jun 2026, and Anarock acquiring a stake in DSP Design Associates in Sep 2026."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "The database holds 7 funding, M&A or IPO headlines and 3 new brands named for Modular kitchens and home interiors in the last 12 months."
   }
  ]
 }

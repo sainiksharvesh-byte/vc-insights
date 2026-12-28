@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T20:55:54+00:00",
+ "at": "2026-12-28T15:38:18+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,17 +10,17 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of B2B e-commerce for retailers are in the database; 0 were published since 2024."
+   "text": "5 research papers on Indian consumers of B2B e-commerce for retailers are in the database; 1 were published since 2024."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); brand image, trust and loyalty (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (2 papers); brand image, trust and loyalty (1 papers); income, age and demographics (1 papers); price and affordability (1 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Titan (2), redBus (1), NOVA (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Titan (2), Udaan (1), redBus (1), NOVA (1)."
   },
   {
    "link": "#entrants",
@@ -28,38 +28,44 @@
    "text": "Brands the news calls new in the last 12 months: NOVA (Jan 2026)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDdvenZNX2cteVZ0eTM4Tjd6RjNYV2Z3d0NlZXRwM0RJUndkV0p0dlM2Y19LdHJmYTdOdWkxTXY1djdvYy1DUWhHeTM2eDNfaW5xVkMwc0k5NDUyTmhRVE9IcXlUVzNmQzJjZ3p3X3BlaTkxaXI4a0V3QnpsWXQyOE96M0FlZjlWY1JOaXZsMEpGdw?oc=5",
    "n": 6,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for B2B e-commerce for retailers."
+   "text": "Funding headline, Jul 2026: \"Indian B2B E-Commerce Firm Udaan Raises $160 Million Ahead of IPO\" (Briefs Finance)."
+  },
+  {
+   "link": "#entrants",
+   "n": 7,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for B2B e-commerce for retailers."
   }
  ],
- "facts_hash": "9326ff28723f",
+ "facts_hash": "6eb6f2fba91c",
  "id": "b2b_ecommerce",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    5,
+    6
    ],
-   "text": "Readership of the English Wikipedia article 'B2B e-commerce' dropped to 8,262 in the last 12 months, a -53% decline versus the previous year."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Research papers name quality and performance (1 papers) and brand image, trust and loyalty (1 papers) as the most often cited drivers of buying."
+   "text": "Udaan raised $160 million ahead of an IPO in July 2026, while NOVA was named a new brand in January 2026."
   },
   {
    "facts": [
     4
    ],
-   "text": "The companies named most often in business headlines are Titan (2), redBus (1), and NOVA (1)."
+   "text": "Titan and redBus were also mentioned in business headlines alongside Udaan and NOVA over the last 12 months."
   },
   {
    "facts": [
-    6
+    3
    ],
-   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 1 new brands named for B2B e-commerce for retailers."
+   "text": "Research identifies quality and performance as the most frequent drivers of buying, with one paper each citing brand image, income demographics, and price."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Interest in this category is falling relative to other products, as Wikipedia readership dropped 53% and B2B e-commerce for retailers performed 25 points worse than the median product."
   }
  ]
 }

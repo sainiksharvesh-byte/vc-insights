@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T11:59:42+00:00",
+ "at": "2026-12-28T15:59:11+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -48,9 +48,9 @@
    "text": "Funding headline, Jul 2026: \"IVF chain Iswarya snags funding from OrbiMed in maiden external round\" (VCCircle)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWG4yeGdfNGgzbE1aX3NjbHdXVFVFNVo0M0VQLV9ib0FjQjh5NVRScW9qR2RqZzUySFdNWTBrTWNpeHJER1dmdmRFRkJUOVBXekNjRDk2ckQzeVZTWk9wWnhnZl95RC0weEJ2blFpMEhiNmdjRUJVQ1YwVUJkbW9lX2FRZG9rQ3FoNFBzaWdVOTdlX2ZHN1VSdi1iSXJ4SHA3NDBnQVVyQUlFR2V3eG9EZllGYUVCZHhmZzZJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFlTR3ZkNTkwUWwzNzZNVThjWVFIMkRURV8tNVo2Vmd0cHJtbnVEQUNQaEpxWDVNQ1F3T0NxUnZNNkx5TWV6QTlGeXhPeFJQUmt4ZTJnNmprellzcjAyYU5rZ0RaemtWaTVlTWpyblp3UUhHNUhuYmYyZWw0VGNuZDhxd3dJeTIzNTZFZ0tPV21YUmFYZVk4RlR0Qm1hT205b1ZtMXVJZVJGVnhsdzFSY1hkZnpEMmd5R1o0dmg2RXl2eVp4bGZwNF9VQUlrQQ?oc=5",
    "n": 10,
-   "text": "M&A headline, Mar 2026: \"Nova IVF Buys Majority Stake in Kerala’s CRAFT Hospitals\" (Voice of Healthcare)."
+   "text": "M&A headline, Apr 2026: \"Redcliffe Labs divests Crysta IVF to Moon Care to strengthen focus on diagnostics\" (BioSpectrum India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0cwdW9hZS14QXpQb3F5dGF2RTBhV3ZaQVp2MTBvbVQ0NVNmRVliQzMwZmtvR2xFSlhUWkdQcU9NMEV3TVJ0MzlWZ2Roci1jN1hwV09PcUZySGNCcXFXRjJlLUZmX0NTMXE3c0lQUzlMamdJWU1HbnpHLXpac2RDajJNTWtlbEVYcGg4MW12WkZyby00dlVWb0tNQ0ZVdw?oc=5",
@@ -70,10 +70,10 @@
   {
    "link": "#entrants",
    "n": 14,
-   "text": "In the last 12 months the database holds 24 funding, M&A or IPO headlines and 5 new brands named for IVF and fertility."
+   "text": "In the last 12 months the database holds 27 funding, M&A or IPO headlines and 5 new brands named for IVF and fertility."
   }
  ],
- "facts_hash": "6f534781d188",
+ "facts_hash": "94c8f241ebe2",
  "id": "fertility",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -93,13 +93,13 @@
    "facts": [
     4
    ],
-   "text": "Sabine, Cognizant, Akasa, Nexus Venture Partners, Kotak Mahindra MF and Rossell Techsys were the companies named most often in business headlines in the last 12 months."
+   "text": "In the last 12 months, companies named most often in business headlines include Sabine, Cognizant, Akasa, Nexus Venture Partners, Kotak Mahindra MF, and Rossell Techsys."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands include Iswarya from Jul 2026, Oval Fertility from Jun 2026, JM Financial AIF from Feb 2026, Aye Finance from Feb 2026 and Fractal Analytics from Feb 2026."
+   "text": "New brands called out in news include Iswarya (Jul 2026), Oval Fertility (Jun 2026), JM Financial AIF (Feb 2026), Aye Finance (Feb 2026), and Fractal Analytics (Feb 2026)."
   },
   {
    "facts": [
@@ -107,7 +107,7 @@
     7,
     10
    ],
-   "text": "M&A activity includes Indira IVF in talks to acquire Sabine in nearly Rs 1,300 crore deal in Oct 2026, Kotak Mahindra MF acquires 5% stake in Rossell Techsys and Carnelian sells 0.7% shares in Gaudium IVF in Aug 2026, and Nova IVF Buys Majority Stake in Kerala's CRAFT Hospitals in Mar 2026."
+   "text": "M&A activity includes Indira IVF in talks to acquire Sabine in nearly Rs 1,300 crore deal, Kotak Mahindra MF acquires 5% stake in Rossell Techsys, Carnelian sells 0.7% shares in Gaudium IVF, and Redcliffe Labs divests Crysta IVF to Moon Care."
   },
   {
    "facts": [
@@ -127,13 +127,13 @@
     12,
     13
    ],
-   "text": "Regulation headlines include India's push to regulate IVF and protect patients and IVF, surrogacy clinics must renew licences under new rules both in Jul 2026."
+   "text": "Regulation headlines note India's push to regulate IVF and protect patients and that IVF, surrogacy clinics must renew licences under new rules in Jul 2026."
   },
   {
    "facts": [
     14
    ],
-   "text": "In the last 12 months the database holds 24 funding, M&A or IPO headlines and 5 new brands named for IVF and fertility."
+   "text": "The database holds 27 funding, M&A or IPO headlines and 5 new brands named for IVF and fertility in the last 12 months."
   }
  ]
 }

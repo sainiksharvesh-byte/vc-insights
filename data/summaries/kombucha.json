@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:27:50+00:00",
+ "at": "2026-12-28T16:15:45+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Karigari (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Wow! Momo (1), Karigari (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmQ5V3NROU82aVNPNnBxM1FKakVuOW8yV3RTN19TWUJyZU5HUnRvSzh4N1RTMEE0amoxdHlCa3Fabm9WeDM4TXJYT3NTTHpSb1lWZ2l0WkRBeUpscVJCcVQ2Snhma1I5OXI5Vld5MVF2MFY0cExDdkpRbE9mR1dUdTNxYw?oc=5",
@@ -33,33 +33,33 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Kombucha and fermented drinks."
   }
  ],
- "facts_hash": "fe80d26c1865",
+ "facts_hash": "7c54843d6a68",
  "id": "kombucha",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Kombucha' fell to 641,535 in the last 12 months, which is -54% vs the 12 months before."
-  },
-  {
-   "facts": [
     3
    ],
-   "text": "Research findings name health and safety (2 papers), price and affordability (1 papers), and ingredients, natural and chemical-free (1 papers) as drivers of buying."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Kombucha and fermented drinks."
+   "text": "Research papers identify health and safety as the most frequent drivers of buying, with price and affordability cited once and ingredients described as natural and chemical-free cited once."
   },
   {
    "facts": [
     4
    ],
-   "text": "The company Karigari is named most often in business headlines in the last 12 months."
+   "text": "Business headlines in the last 12 months name Wow! Momo and Karigari as companies active in this category."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "The database holds one funding, M&A or IPO headline from March 2026 regarding Indian startups raising $1.4B for brewing authentic kombucha."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds zero new brands named for Kombucha and fermented drinks."
   }
  ]
 }

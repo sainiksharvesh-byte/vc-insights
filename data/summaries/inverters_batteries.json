@@ -1,11 +1,11 @@
 {
- "at": "2026-12-07T18:24:39+00:00",
+ "at": "2026-12-28T16:14:32+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Backup battery': 6,171 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Inverters and home batteries did 3 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Backup battery': 6,171 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Inverters and home batteries did 2 points better than a typical product."
   },
   {
    "link": "#players",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Inverters and home batteries."
   }
  ],
- "facts_hash": "839ccf9f1ffe",
+ "facts_hash": "1d9e47e433a1",
  "id": "inverters_batteries",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -65,7 +65,7 @@
    "facts": [
     1
    ],
-   "text": "Readers of the English Wikipedia article 'Backup battery': 6,171 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Inverters and home batteries did 3 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Backup battery': 6,171 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Inverters and home batteries did 2 points better than a typical product."
   }
  ]
 }

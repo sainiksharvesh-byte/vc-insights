@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:13:49+00:00",
+ "at": "2026-12-28T15:45:57+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -33,9 +33,9 @@
    "text": "Regulation headline, Nov 2026: \"FSSAI flags collagen claims, FDA seizes Patanjali ghee\" (Newsband)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFhGNDRPN3hKakotSnpBQi1Pa2xBdmFXcWYzbDR0b2hRUjdHZkVQZU5yRVY4aTFGMmN1VVZKaEtxbW9FeGJSSW40NlNMNDBJOTVMU3NnaHVqRklYWkgxTEVqbVEtVWhTRWVCeUYtQVBPUjFsdUtZUUlMR0tpNFNRTkY0VXY0OWlINi1IUmlBNFlLb08xQ3l0d29sblBtNGFqNHVfZG9YdlN1SzdSOVlVcjlfbUNQR0dTRlA5Y2UzUjYxeDlIY1HSAcwBQVVfeXFMTW1hVGx6bGdmOFRkcjhzX29XRktVMFZDXzU0aUZZcDZGbGxYQnVGaktNUE83OU9zRzRnSFFfeDFzU3FLel9nX2oxRC1Pd1M4dUVWUGZGd2NpVXZ2Vy1GOVRBcVJNNmF2LTNONDBpUFlWLS1CQ25tTEYxV0ZEZU1UbURrOHplQU9BRkJWX1RwdXZabUtrSVZQTmxweXhiUDY5eVd3NVhCbHRFb295TGhVQV9wcDNHSkJzZ0tGWXlqaHdXS1Nwb1BMUXhvMERk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU0ZUM1c2SUs1TjlZbkRnYjBGeWlEMUJUY0VlekF2V2E0MEdsMEV4bXlzQWVsMUVEN0p2WDd5aGt0ZHc5TEhWUk96ajQ3RHZzcVhaSE9YbVM4S3BWUUExeTA2RkhSY0hmakQteXpvZmZ6MmJFVE43eEswSU45ajBfQkNjU1dIX3ZtNjZGLWlmOEJMSmVscW9JUERTTnQ5VkFoNlVPUEh1RndLOG5nVGhETnBmbFlrZHZPUDdSMjNwbGpwWjRSN2NBTnlHWEVGRW1CaEs1cWdGT183d9IB4AFBVV95cUxQRmIyTVpIclQxal83UXhwYThjVnBGVlR4amdSdWM1ZENHZGVJbW9mUzByMU5PWDg3cXFwOXZzRTg3eUZOVTdFY2VJMHZYRFRWbTV5MXpsVEJoc0FXODk0aEtrOWxMc29WRVplRERtNGpsMEhGZzNJNl9rSC1EY1ZsaU1WR3Jub25KS2VIMDA4VFVNWXB1RlZ2bnFhZWpWU2wydllMVnpJSFdqeTdRc2w1WUdtaTUwNlNqdXMzUW0wTnNlalV1cGZJR1JOZS1rYVhORFhMMi1heGlJd0h1cGY2ag?oc=5",
    "n": 7,
-   "text": "Regulation headline, Sep 2026: \"FSSAI moves against Nestlé over baby formula claims and biotin test\" (The Indian Express)."
+   "text": "Regulation headline, Nov 2026: \"‘Glowing skin’ lands Amazon, Tata 1mg on FSSAI radar; marine collagen powder under scanner\" (The Indian Express)."
   },
   {
    "link": "#entrants",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Collagen and beauty supplements."
   }
  ],
- "facts_hash": "c21d77eba283",
+ "facts_hash": "e953b3b731da",
  "id": "collagen",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,27 +51,39 @@
    "facts": [
     1
    ],
-   "text": "Interest in Collagen and beauty supplements is falling relative to other products, as Wikipedia readership dropped 44% while the median product declined by 27%, meaning this category performed 16 points worse than average."
+   "text": "Interest in Collagen and beauty supplements is falling relative to other products, as Wikipedia readership dropped 44% while the median product declined by only 27%."
   },
   {
    "facts": [
-    2,
+    2
+   ],
+   "text": "Research output on the topic increased 147% over the last three years, with one paper published since 2024."
+  },
+  {
+   "facts": [
     3
    ],
-   "text": "Research output on the topic increased 147% in the last 3 years, with findings citing health and safety as a primary driver alongside appearance, self-image and status."
+   "text": "Buyers are driven by health and safety factors as well as appearance, self-image and status according to research findings."
   },
   {
    "facts": [
     4,
     5
    ],
-   "text": "HK Vitals, RESET, Wellbeing Nutrition, Entod Pharma, and Amway India are the companies most often named in business headlines, with HK Vitals and RESET identified as new brands launched in Aug 2026 and May 2026 respectively."
+   "text": "HK Vitals, RESET, Wellbeing Nutrition, Entod Pharma, and Amway India are the companies most often named in business headlines, with HK Vitals and RESET identified as new brands in Aug 2026 and May 2026 respectively."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Regulatory attention has risen with headlines from Nov 2026 noting that FSSAI flags collagen claims, FDA seizes Patanjali ghee, and marine collagen powder is under scanner on Amazon and Tata 1mg."
   },
   {
    "facts": [
     8
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and only 2 new brands named for Collagen and beauty supplements in the last 12 months."
+   "text": "The database holds 0 funding, M&A or IPO headlines in the last 12 months alongside 2 new brands named for Collagen and beauty supplements."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:33:05+00:00",
+ "at": "2026-12-28T16:23:53+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -23,9 +23,9 @@
    "text": "Funding headline, Feb 2026: \"Nail care brand Nailinit raises pre-seed round\" (Entrackr)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWXl5MDhTNEJmQm9lTjIwaVFyQVBwRG96akNjWEtqZ1NpbGFXWHFnTTBsU1duOEpicGMzRXBPMWNVUEtQZ3NtNkZZYnpiZy1iVVVIbE5VT3pTVEVpWEtVeERWU1Nka3Nza1hHVWw1cFE4V0VnY29EQXhtejhEUEgtS1NLdFhfMWc1bVRnQ3ZDZDRLNjJ0MVRzWWZNeDdVQkNqMlVfVXZRX1gyU2l1Y1loN1hVU1ZOanYwQlJTZlNvZ1ZiS3hyTzlueHBkT3ZUTGU1M2oxNGM2VVUzX2NpbVE1U1B5ekpnamE4cUFpajgtY2xYX1oxZERIaHl1XznSAYICQVVfeXFMTk5TclZvX0xoSHBmT3EzR2d3RXltTDVCbE1ua2NHY2xyRFNzZVZldVFzV0dUdGk2OG5XVk5CcXlGRm9WOVl5dEx4QmkyNDVocDRoa2hhTm1GTTgxeWVhMTNta3FpaWYwbjVxVVAxaDJBNEJ0cThDOVh3ZVQxUFQ2aFZTanNrbGhZRnVnYzMycGtfODd2emtmWWxSbmNtWDRDa3FaaTZvcHJQaF9wcllDTThtd2JOaHRzR1NTNVdVampDQnZrYVZ5T3Nxa3ExR1lMdEdDa1FRX0NmTEZTWTlJVzh6d29Yak9iU3J0Z05CZmROcmxlVWJycHd6b29SVVhOeGNn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZ0JXOUNoZHJOcXE4eHk3SktVdWxSY1RTTFZtU3R4dlFXX2w3U29ySmdqTjdqaEQ4VUh5WlpNd0Q1M25fSE1Id1czZHgzNEZ0U1NvSzBCRzJaTVVOQnJ0eGxVcmNCWTlJY2hqUHhLOVYxRjZmT0ZSTEFpb0lNdUhqNHlyekhhbzl0STBCaDRpQVFqSTMtUU9zZk1wS0xwVHczY090WVlpbnNYSXpOSW51ZkMyc2hSNVpCNEYzT24yelkzUFJYekpUaDM5Y2oxR2dScnFPb05EUGhBb3lSQk1LaW5HZ0NQTEp0c0Z6dFpGSnRhWHRYaE1kLU9vczhKSnhoSXFEYW9PUmI2ekMwakE?oc=5",
    "n": 5,
-   "text": "Launch headline, Oct 2026: \"MEROO Launches Professional Nail Care Products in Bengaluru, Bringing Four Years of Research and Development to the Salon Industry\" (TheWire.in)."
+   "text": "Launch headline, Oct 2026: \"MEROO Launches Professional Nail Care Products in Bengaluru, Bringing Four Years of Research and Development to the Salon Industry\" (ANI News)."
   },
   {
    "link": "#entrants",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Nail polish and nail care."
   }
  ],
- "facts_hash": "52093f093150",
+ "facts_hash": "e689cb9d7cd6",
  "id": "nail_care",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -60,7 +60,7 @@
    "facts": [
     1
    ],
-   "text": "Readership for Nail polish on English Wikipedia was 76,197 in the last 12 months, which is -24% versus the previous 12 months."
+   "text": "Readership for Nail polish on English Wikipedia was 76,197 in the last 12 months, which is -24% versus the previous year but 3 points better than the median product change of -27%."
   }
  ]
 }

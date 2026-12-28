@@ -1,61 +1,109 @@
 {
- "at": "2026-12-05T15:18:05+00:00",
+ "at": "2026-12-28T15:50:53+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Dentistry': 92,229 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Dental clinics and aligners did 2 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Dentistry': 92,229 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Dental clinics and aligners did 1 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Dental clinics and aligners are in the database; 0 were published since 2024."
+   "text": "49 research papers on Indian consumers of Dental clinics and aligners are in the database; 24 were published since 2024. Research output on the topic changed +52% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (19 papers); income, age and demographics (12 papers); quality and performance (10 papers); appearance, self-image and status (7 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: MakeO (3), Toothsi (2), Singularity AMC (1), O Shreeji Dental Healthcare (1), Aurradent (1), Happiest Health (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dental clinics and aligners."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: O Shreeji Dental Healthcare (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaEZkY2pWRVNmaGliR2d0MlBuem9OOG5BamZlVHkyNlFhSFMxS2dSRFZ2UEtucUZiclhhYlZNUEYxUTl1WUx6cjA1V2dLUDMwSDlYRDYwZTkyejc4cVp4T0VKV1o3c3JfdVI5TUdLVjlzbkRuM3Y5THFvWTJpVU9xdXo1VUhiaDE4MFBqbWx1dENPN1RPaXB5M0RGcjNPQkhKWWRycTZtdkRDQ1VLSWRlMnh3NnMyOXk3WEg5NTY3NWt3VzNvV1VOYXRSWDdZQ0otZm1qctIB2gFBVV95cUxPWlNpeDhnR1liVWdJVnJkSnQyQ05RejIxZWpsR0xPa3AwZkl1SHJqUk9PUVdrOUd2Q1kwN1o5ejZoY0JfTTlVYzZpdUdTbnRlY0wzV0tNYmRqYzJyb0FIc0g5YWQ3b3ExNXo5aDA4SjFGcXNtOHd3UFRhVUZnWTd6Q1k4d1Z4NHZHaV9lRGdUV0xyRWJCYmlNTWs4N1VfVklxSjVNVGZ3LWwxUE1wWW0teG1SVV9Vd2Fpb3BLdjc1UjNheTljV0F3NnRZYjVTd1d4LUo5alhyZDBpUQ?oc=5",
+   "n": 6,
+   "text": "Funding headline, Oct 2026: \"Toothsi parent MakeO raises ₹90 crore to expand dental care operations\" (Business Standard)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDhBRzgweVpEU1hnM0hFbzNhMEpZYmt3R2VraFB3ZjdsNzNDNG9tVUZzdDduWldUeFRPLXlqSS1zZFBYN1pqYUVpeEVOcm82NFlCYjNQN0pIcTJqRFY1c3dEZnVZSWZqOGNHa0JUUEhXak0ybWwtMFlZM2F1Wm5jYVJ1dlJpZjNzbkgxc0dfMlNnXzJIb3fSAZ4BQVVfeXFMTjVCNnF4SU10RlBTbzRuc1Z1SnpyeVFWUC1yZ0s5ZWxUX0hmcURWbVJzX2R1NHJEZW5XSnVWLVhLb0tzZ3ItbWxrZzlvY3pVUXZ3enV4WlZhazRxdDk4RURaZ25JeTY2ajBVVlB4cE1nZG9ZUHVQRm5QVFFOcFhmY0l2c3NMNGpmeXBFZnROeEZLeHF2ZGNER000bm5LNGc?oc=5",
+   "n": 7,
+   "text": "Funding headline, Oct 2026: \"Singularity AMC leads fresh funding round in dental care firm MakeO\" (VCCircle)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU242WGNYWEUzU0lkUUFnOUhKUUhjeFlWenRIMjhDa2NxYk1xbkdISHhNX0xscXBaajhod3pvTnJ0OWhfbjZqaDh5bFVSaExYTUROVWhTVVotNjVDX3FwMVZaSEVoYlhTOGxZVVpWbUF6aTJxYjRLV2lxTm5mN1FjLVo2NDJGZWJXdFY4dWFLRGI0Z2xSelpJZVNn0gGiAUFVX3lxTE15YlcwVVlSMHk1bzA2ME15UW1OckJHaEJRcmV4N1FYcUZfY0JSZGRKN1JJSkhtZ0VWLTZBRE1yM3k3VUJvRDdSaHJiT2tvQVdTQ1NLSW9pVXcteXhXUW83aHNuWVRaSndoOXBDUGxpT1p0TUpiMTFqNVIwREp6alpfNnQzRzB1d1lyYk8wanRFa1JNSWswT29CcmFZMGVHZWtQQQ?oc=5",
+   "n": 8,
+   "text": "M&A headline, Feb 2026: \"Toothsi parent makeO to acquire Peak XV-backed dental care firm Zenyum\" (VCCircle)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVlptNW9OQkRIeXF4azlSek5Ob3V2YXNudEFtTVcxODA0a2RDWEhGYkNnUkhqNWI5U1c3OVlEZE9LRjJwTEdnMFhaU0dSaU5uZkRSeVJLZHdWam5WcUQtRVdZNUtTTDB4SktjVFJqc0g1UlI4cG03MmNvdXRoVlhyLVo3ZW52b1RzOHd1UnJ6OU5LTWo4M0lDQzltbHNVaVBWc1lEQktteDd3azVWdjkyQmhlbWUtdE8xWXVtUlB6S1dIRG5rQUVNeld30gHPAUFVX3lxTFBtSFNvY045MERXTEdTR08zU1lWZEJIaTB1SEZEVUJGbUp6NDVBUjVjSzdaNmdZYWZyWF9ua2NXRFdOb256aEVwMWVpYzRzMjZyelRacGhYWVEycGlVMTJfTk1kZUp3eEVNMDJjZWRaT080MXFxMGRrQVVjOXExM1BEZEVYUy0wb1NxTFFsZkpDRU5YNnVNb2lnUnNhRnkzSU5rQ2ZIN01Kb004clB6ZlU4NC14TUhVblloOWZTZmY0NTlvMDVmNTVmN3F5RnNlVQ?oc=5",
+   "n": 9,
+   "text": "Regulation headline, May 2023: \"Patanjali gets legal notice for using ‘cuttlefish bones’ in dental care product marked vegetarian\" (ThePrint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 10,
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 1 new brands named for Dental clinics and aligners."
   }
  ],
- "facts_hash": "31f4e9e34888",
+ "facts_hash": "295232d684ea",
  "id": "dental_clinics",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Dentistry' was 92,229 in the last 12 months, -26% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Dental clinics and aligners did 2 points better than a typical product."
+   "text": "Research output on Indian consumers of Dental clinics and aligners changed +52% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying are health and safety (19 papers), income, age and demographics (12 papers), quality and performance (10 papers), and appearance, self-image and status (7 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Dental clinics and aligners."
+   "text": "Companies named most often in business headlines in the last 12 months include MakeO (3), Toothsi (2), Singularity AMC (1), O Shreeji Dental Healthcare (1), Aurradent (1), and Happiest Health (1)."
   },
   {
    "facts": [
-    2
+    5
    ],
-   "text": "1 research papers on Indian consumers of Dental clinics and aligners are in the database; 0 were published since 2024."
+   "text": "Brands the news calls new in the last 12 months are O Shreeji Dental Healthcare (Apr 2026)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "Funding headline, Oct 2026: \"Toothsi parent MakeO raises ₹90 crore to expand dental care operations\" (Business Standard)."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "Funding headline, Oct 2026: \"Singularity AMC leads fresh funding round in dental care firm MakeO\" (VCCircle)."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "M&A headline, Feb 2026: \"Toothsi parent makeO to acquire Peak XV-backed dental care firm Zenyum\" (VCCircle)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 1 new brands named for Dental clinics and aligners."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:12:07+00:00",
+ "at": "2026-12-28T15:43:41+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -53,9 +53,9 @@
    "text": "Regulation headline, Oct 2026: \"From cheese to pizza... FSSAI's crackdown will shake the ₹200 lakh crore market! After all, who will pay the price?\" (Speaks Media)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHR4a0R1WTRKLXktNWFhc3NpNVNfTF9RWXNEYmxBVkdIenR5bjh3X3lGYm1JQU41cXRGYWo4MU5UbVp1R0I5ZTI4NUFPR0Nra28zcGRwbklmLXNFRVdoRGN3aDU4eDlLLVZXVVYtbmUyVUIzR0dacUx6UXN5Q0VReWlGZnZ3Rjc2WllxbTBsUVNabHhiY25ZeUZ4MUVxdkZuR2NlZUUwYVpjZUtpYnV0Z1JYUjZPWk1oSDNaNEFOdDBZT2NOQU4wa0M1RzN6VWZIRkFIUWlweUR0QTJXU05GdG1Rb3AySzBmT0JSN1JDczRZUzliTU45NGJZM0RwYTE5N25kcVk3eVhvQdIBjwJBVV95cUxPMmp1MGwtdVlFMnNELUVNblk1cV8yclQ1dUcxS2RfZEZVdlFZbEJNVDlDSWtUSktNM0pMMlMxNEQtTVo0NzBHMkJqNWFkU3lZaHdMell6RHFZNkZQQ3lFbnhKVUJJNF9TaDJYOG9VdVJ2c1cwenZ3dUpVYlNJNkl5WGQtaGRpZ1hVbmdkN240V0E0M3liY1dRSDNDZjhVNHlhRXV0ZVBOQWlJaTNyajNlaDF4QmRQQ2FoSk90OEJKYW9kTG1JODBNa1AwTV9jU1B3bjA2aUhCMHcwQzhjMjlPendYeERSeC1GcnluX1ZlSTYtTm8zOFVYbU5yTG5JVFVtem9ha3pkVHMzUHlLNGtJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2VfdF9TVTJDYk9yNTdWcVJ6dENIcE15RHpwSENSUFcyZjlLaWNTXzNxaG1iOWowTmt0UHdUaEE5cTNDdmNleUE5SHJfNnpfWVM2R1UzOXhSSnJaa09zaWR2Z2xPOTI2ZnprZDA2UWZHYVZaZktYRFhwYWxwVmZOaW5NX19nZ3E4c2hGekVqWmgyaXZFY2JmY00yellJMFhZdjBkbC1jVnVYSmR6T2NZMWFMWkpDenZ1?oc=5",
    "n": 11,
-   "text": "Regulation headline, Aug 2026: \"Dairy danger: After Maharashtra, Gujarat also bans producing analogue paneer, cheese and butter\" (The Times of India)."
+   "text": "Regulation headline, Sep 2026: \"Zomato bans analogue dairy: What’s behind the big crackdown on ‘fake’ paneer and cheese?\" (Open Magazine)."
   },
   {
    "link": "#entrants",
@@ -63,7 +63,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Cheese."
   }
  ],
- "facts_hash": "de4645ac02f6",
+ "facts_hash": "73c014688f38",
  "id": "cheese",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -88,9 +88,16 @@
   },
   {
    "facts": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
     12
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Cheese."
+   "text": "Headlines from Sep 2026 to Nov 2026 mention an M&A headline,"
   }
  ]
 }
