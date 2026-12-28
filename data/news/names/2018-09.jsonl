@@ -18,6 +18,7 @@
 {"at": "2026-12-07T14:45:22+00:00", "id": "71c794d4e7815ffb", "model": "qwen3.5:9b", "names": [], "published": "2018-09-23T07:00:00+00:00", "v": 2}
 {"at": "2026-12-09T16:52:42+00:00", "id": "73eca2ac7cb04b89", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Canon", "new": false, "parent": "", "role": "subject"}], "published": "2018-09-21T07:00:00+00:00", "v": 2}
 {"at": "2026-12-08T15:06:55+00:00", "id": "7e62a5355a4dd98f", "model": "qwen3.5:9b", "names": [], "published": "2018-09-16T07:00:00+00:00", "v": 2}
+{"at": "2026-12-28T12:24:08+00:00", "id": "8f0377e5079e722c", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Modicare", "new": true, "parent": "", "role": "subject"}], "published": "2018-09-25T07:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:12:19+00:00", "id": "916b3269edc63a0c", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Mondelez India", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Bournvita", "new": false, "parent": "", "role": "other"}], "published": "2018-09-17T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:58:04+00:00", "id": "99bf236ac6cfffe7", "model": "qwen3.5:9b", "names": [], "published": "2018-09-08T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T13:28:32+00:00", "id": "9c68fa3b6c4d8668", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Tata Power", "new": false, "parent": "", "role": "subject"}], "published": "2018-09-12T07:00:00+00:00", "v": 2}

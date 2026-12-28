@@ -15661,7 +15661,8 @@
  "Q137049618": {
   "cats": [
    "Shopping malls in Delhi",
-   "Shopping malls in India"
+   "Shopping malls in India",
+   "Shopping malls in India by populated place"
   ],
   "industry": "",
   "title": "Unity One Elegante Mall"
@@ -17336,6 +17337,16 @@
   "industry": "media_entertainment",
   "title": "Aga Aai Aaho Aai"
  },
+ "Q141301463": {
+  "cats": [
+   "Entertainment companies of India",
+   "Sony Pictures Networks India",
+   "SonyLIV original programming",
+   "Television production companies of India"
+  ],
+  "industry": "media_entertainment",
+  "title": "Tryst with Destiny (TV series)"
+ },
  "Q141301756": {
   "cats": [
    "Online mass media companies of India",
@@ -17586,6 +17597,16 @@
   ],
   "industry": "mobility",
   "title": "Mahindra XUV500"
+ },
+ "Q141534472": {
+  "cats": [
+   "Online mass media companies of India",
+   "ZEE5",
+   "ZEE5 original films",
+   "ZEE5 original programming"
+  ],
+  "industry": "media_entertainment",
+  "title": "Riwaj"
  },
  "Q141534476": {
   "cats": [
@@ -17893,13 +17914,6 @@
   ],
   "industry": "media_entertainment",
   "title": "Lo Chudail Chali Sasural"
- },
- "Q142381350": {
-  "cats": [
-   "Cars of India"
-  ],
-  "industry": "",
-  "title": "Honda Alpha"
  },
  "Q142392783": {
   "cats": [
@@ -18213,95 +18227,6 @@
   ],
   "industry": "wealth_broking",
   "title": "Oil and Natural Gas Corporation"
- },
- "Q143184097": {
-  "cats": [
-   "Entertainment companies of India",
-   "Sony Entertainment Television original programming",
-   "Sony Pictures Networks India",
-   "Television production companies of India"
-  ],
-  "industry": "media_entertainment",
-  "title": "Indian Game Show"
- },
- "Q143184280": {
-  "cats": [
-   "Online mass media companies of India",
-   "ZEE5",
-   "ZEE5 original programming"
-  ],
-  "industry": "media_entertainment",
-  "title": "Rangbaaz: Khauf Ka Khel"
- },
- "Q143184286": {
-  "cats": [
-   "Dangal TV original programming",
-   "Enterr10 Television Network",
-   "Entertainment companies of India",
-   "Television production companies of India"
-  ],
-  "industry": "media_entertainment",
-  "title": "Rimjhim – Choti Umar Bada Safar"
- },
- "Q143184808": {
-  "cats": [
-   "Hospitality companies of India",
-   "Indian companies established in 2015"
-  ],
-  "industry": "travel_hospitality",
-  "title": "The Hosteller"
- },
- "Q143184843": {
-  "cats": [
-   "Entertainment companies of India",
-   "Mass media companies of India",
-   "Sun Group",
-   "Sun TV original programming"
-  ],
-  "industry": "media_entertainment",
-  "title": "Thulasi (TV series)"
- },
- "Q143184861": {
-  "cats": [
-   "Cars of India"
-  ],
-  "industry": "",
-  "title": "Toyota Hilux (eighth generation)"
- },
- "Q143184894": {
-  "cats": [
-   "Online mass media companies of India",
-   "ZEE5",
-   "ZEE5 original programming"
-  ],
-  "industry": "media_entertainment",
-  "title": "Uppercut (TV series)"
- },
- "Q143185379": {
-  "cats": [
-   "Hoichoi",
-   "Hoichoi original programming",
-   "Online mass media companies of India"
-  ],
-  "industry": "media_entertainment",
-  "title": "Jaha Bolibo Shotto Bolibo"
- },
- "Q143185735": {
-  "cats": [
-   "Motorcycles of India"
-  ],
-  "industry": "mobility",
-  "title": "Sooraj 325 Diesel"
- },
- "Q143189456": {
-  "cats": [
-   "Entertainment companies of India",
-   "Television production companies of India",
-   "Zee Entertainment Enterprises",
-   "Zee Tamil original programming"
-  ],
-  "industry": "media_entertainment",
-  "title": "Mass Pasanga Vs Class Ponnunga"
  },
  "Q1433174": {
   "cats": [
@@ -23179,13 +23104,6 @@
   "industry": "",
   "title": "Manikchand Group"
  },
- "Q17071931": {
-  "cats": [
-   "Bharti Airtel"
-  ],
-  "industry": "",
-  "title": "Gopal Vittal"
- },
  "Q17071953": {
   "cats": [
    "Entertainment companies of India",
@@ -26473,14 +26391,6 @@
   ],
   "industry": "banking",
   "title": "Keki Mistry"
- },
- "Q19670967": {
-  "cats": [
-   "Public sector banks in India",
-   "Punjab National Bank"
-  ],
-  "industry": "banking",
-  "title": "Everest Bank"
  },
  "Q1967805": {
   "cats": [
@@ -41795,13 +41705,6 @@
   "industry": "",
   "title": "Airtel Africa"
  },
- "Q4699035": {
-  "cats": [
-   "Bharti Airtel"
-  ],
-  "industry": "",
-  "title": "Cirkle (telecommunications)"
- },
  "Q4699094": {
   "cats": [
    "Entertainment companies of India",
@@ -44371,7 +44274,7 @@
    "Television companies of India"
   ],
   "industry": "media_entertainment",
-  "title": "Skydance Asia-Pacific Middle East and norte Africa"
+  "title": "Warner Bros. Discovery Asia-Pacific"
  },
  "Q488076": {
   "cats": [
@@ -47327,13 +47230,6 @@
   ],
   "industry": "media_entertainment",
   "title": "Zee Bangla"
- },
- "Q5270580": {
-  "cats": [
-   "Bharti Airtel"
-  ],
-  "industry": "",
-  "title": "Dialog Axiata"
  },
  "Q5270612": {
   "cats": [
