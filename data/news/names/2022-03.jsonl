@@ -3,6 +3,7 @@
 {"at": "2026-12-05T13:36:40+00:00", "id": "072757183729c48d", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Hershey India", "new": false, "parent": "", "role": "subject"}], "published": "2022-03-10T08:00:00+00:00", "v": 2}
 {"at": "2026-12-08T14:53:39+00:00", "id": "08b466a930fa7031", "model": "qwen3.5:9b", "names": [], "published": "2022-03-17T07:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:32:47+00:00", "id": "0da99f8e925a40ce", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Redmi Watch 2 Lite", "new": true, "parent": "", "role": "subject"}], "published": "2022-03-03T08:00:00+00:00", "v": 2}
+{"at": "2026-12-29T11:07:56+00:00", "id": "0f1d30d5c50832c5", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "L&T", "new": false, "parent": "", "role": "subject"}], "published": "2022-03-09T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:25:16+00:00", "id": "11859b18d43e0321", "model": "qwen3.5:9b", "names": [], "published": "2022-03-16T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:14:54+00:00", "id": "126f3e44dca91b98", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Kitchens@", "new": false, "parent": "", "role": "subject"}, {"kind": "company", "name": "Kitchens Centre", "new": false, "parent": "", "role": "other"}], "published": "2022-03-02T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:04:26+00:00", "id": "16d0721f44c35193", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "LG", "new": false, "parent": "", "role": "subject"}], "published": "2022-03-22T07:00:00+00:00", "v": 2}
