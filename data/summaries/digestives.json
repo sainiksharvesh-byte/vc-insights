@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T20:01:18+00:00",
+ "at": "2026-12-29T14:56:07+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,12 +10,12 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Digestives and antacids are in the database; 0 were published since 2024."
+   "text": "4 research papers on Indian consumers of Digestives and antacids are in the database; 1 were published since 2024. Research output on the topic changed +0% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (1 papers); convenience and availability (1 papers); perceived risk, privacy and security (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); brand image, trust and loyalty (2 papers); health and safety (2 papers); advertising and promotion (1 papers)."
   },
   {
    "link": "#players",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digestives and antacids."
   }
  ],
- "facts_hash": "b8b2538e24f3",
+ "facts_hash": "3bc2945ffc85",
  "id": "digestives",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,26 +41,31 @@
    "facts": [
     1
    ],
-   "text": "Readership of English Wikipedia articles on antacids fell by 46% in the last 12 months, with Digestives and antacids performing 19 points worse than a typical product."
+   "text": "Readership of English Wikipedia articles on antacids fell by 46% in the last 12 months, performing 19 points worse than a typical product."
   },
   {
    "facts": [
-    6
+    2
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digestives and antacids in the last 12 months."
-  },
-  {
-   "facts": [
-    4,
-    5
-   ],
-   "text": "Companies named most often in business headlines are Bayer and Alka-Seltzer, while a regulation headline from Apr 2025 mentions Dabur India's Hajmola facing a tax rate question of 12% or 18%."
+   "text": "Research output on Indian consumers changed +0% in the last 3 years versus the 3 before, with only 1 paper published since 2024 out of 4 total papers in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name quality and performance, convenience and availability, and perceived risk, privacy and security as the most often cited drivers of buying."
+   "text": "Drivers of buying identified in research include income, age and demographics; brand image, trust and loyalty; health and safety; and advertising and promotion."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Bayer and Alka-Seltzer."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digestives and antacids."
   }
  ]
 }

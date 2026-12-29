@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T13:48:32+00:00",
+ "at": "2026-12-29T15:15:41+00:00",
  "dropped": 1,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Xiaomi (7), Mijia (7), Insecticides India (7), Snabbit (7), DREO (6), PI Industries (5)."
+   "text": "Companies named most often in business headlines in the last 12 months: Xiaomi (7), Mijia (7), Insecticides India (7), Snabbit (7), DREO (6), PI Industries (6)."
   },
   {
    "link": "#entrants",
@@ -28,89 +28,94 @@
    "text": "Brands the news calls new in the last 12 months: Portronics (Apr 2026), Lizol (Mar 2026), LaundryMate (Feb 2026), Godrej Agrovet (Feb 2026), Godrej (Jan 2026), Kimirica (Jan 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRTNGTmtzRjk3eURZNWpjTHVtNGFzQUFaRVdfMUl3eDBwd0pCVmVoTlVaRlItTkpzcEY3amJ3cWw2RFFLOHA3WTNSa1Y3RzlHTDRPbDZCVUtXUUg4akFUOXVYVWRrQjRLVHB6VDdqbXMxS0t0QWV0WjdWTFB6VmJvMWt2X0xBd3E1V0tKLXR2Y1ZtS3NaQ09BVkE0UUdhamhmZy1hT0kyRTRiejJBdzlkcko2ZW9SVVAyLXRaSm13?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORl80cHk1Y1RpelVIMDhSdXI5UHI3QXJfcTRIcGlzVmV5V3pONjdmbEg4Z3JRX3lXYUJvUGpTcTJ0UmExby04YnZLTl9QcnZtWE5TT3hhUUN4c3BtMUJrLS0yOWd5eG5YOFhsVGs5T1g1eFpSOGlfT1k3UTJsX2ZjUmdZeEFkMGFuTXlZbVk2SWx4eFRjMmdlazhLQXFsYjRVNmtXM01jWkpXTVgycnNMeWFKWQ?oc=5",
    "n": 6,
+   "text": "Funding headline, Dec 2026: \"{Funding Alert} Home Care Startup Kleenest Eyes $3 Mn Investment from Sharrp Ventures\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KX2RLeEJtVm9NN2wwX1pLZVFyRjI3dHc4aHJ6cUJ1cEFJdENCSm1lUkp4YnI4ZUFHY2k5R21uVlM3c1lfQVdmb0MzZkpqRHY1U0E?oc=5",
+   "n": 7,
+   "text": "Funding headline, Dec 2026: \"Sauce-backed home care startup KleeNest is in talks to raise ₹28 crore from Sharrp Ventures, the family office investment arm of Marico’s founding Mariwala family, sources told Indian Startup News (ISN). Founded by Sumit Batra and Jatin Mahendru, KleeNes\" (Instagram)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUY4TVBLRldwNUlKNFlhSXZzZlpjb2xCVHBERTJhMXNOVHQ1V014dndlN3JodG1iWGhnRHdtMDk0YkFkaWJicGdTTzJnMU5XQU1RbDJWTlRiYlNmRXZxUkhhUk9Ga1BmZTdFemFyWHlDTUE2MkF6aHNnYk83Zy10NjgwWEhPY21wSDJxSlVhdDUwWlBaNG5uUl95dUpEQ2R1bmZFLWtFRUhqSGFlcmFtVElBTldCSjdFOXdrTm5FZFdqVVZMTnMxekV5RHg0WDN0SldHZFkxZVlxWTZzNER6aUJR0gHiAUFVX3lxTFBVRjhNUEtGV3A1SUo0WWFJdnNmWmNvbEJUcERFMmExc05UdDVXTXh2d2U3cmh0bWJYaGdEd20wOTRiQWRpYmJwZ1NPMmcxTldBTVFsMlZOVGJiU2ZFdnFSSGFST0ZrUGZlN0V6YXJYeUNNQTYyQXpoc2diTzdnLXQ2ODBYSE9jbXBIMnFKVWF0NTBaUFo0bm5SX3l1SkRDZHVuZkUta0VFSGpIYWVyYW1USUFOV0JKN0U5d2tObkVkV2pVVkxOczF6RXlEeDRYM3RKV0dkWTFlWXFZNnM0RHppQlE?oc=5",
+   "n": 8,
+   "text": "Funding headline, Dec 2026: \"ISN Exclusive: Sauce-backed home care startup Kleenest in talks to raise Rs 28 crore from Sharrp Ventures\" (Indian Startup News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRTNGTmtzRjk3eURZNWpjTHVtNGFzQUFaRVdfMUl3eDBwd0pCVmVoTlVaRlItTkpzcEY3amJ3cWw2RFFLOHA3WTNSa1Y3RzlHTDRPbDZCVUtXUUg4akFUOXVYVWRrQjRLVHB6VDdqbXMxS0t0QWV0WjdWTFB6VmJvMWt2X0xBd3E1V0tKLXR2Y1ZtS3NaQ09BVkE0UUdhamhmZy1hT0kyRTRiejJBdzlkcko2ZW9SVVAyLXRaSm13?oc=5",
+   "n": 9,
    "text": "Funding headline, Nov 2026: \"Urban Company QIP: Funding Its Home Services Expansion\" (Kalkine India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUJvT3ktc2tiWTFDaHYyMnlnRGRZVHUtX2RHWFpiNjY3TlVQbUpZbEd0MGJTdWw0cWt2NXVzY3l2QzJUU0NmUlVUS1FkcEY5VkhiTzFGVTJBTWZYNDZKRVNaNEJuRTc3S0JKeW5QVUluU3hYWEh6VUlubF91WUlVa1VCTjZEcVJDNTBzdEFRWGdjQl9qLXJ0U2ZmVnRid1RUMC11SjZqam9XeVNCOEFBQzlyaEdpZ3dUOGJyTGZTY2hGQdIByAFBVV95cUxQcnVTTHBGUjl2cFd5azlQY1hrUTZEUkpGd0NsUWR4Z1J6d0YwcDhYcUNTVEQzMDlKU0djXzhkWmJuYUdNWDV3RkFaMXZ3N21kRWRRZW40a1Boa1Bma2dWMkxpQ1BaVEI4RmxGaXlSY2M2SFlOVUJORm1HNDROcWIxS2lPSldmYnJsMkIxTVNsZW5fWWgyVlJQWXAyVHdtZGpDUHZWMnByOGxZYXo4RUx4X3U4TFhqWWh6ZnJDUjhrWldMZ25YemJVcQ?oc=5",
-   "n": 7,
-   "text": "M&A headline, Nov 2026: \"Top 6 air purifiers to buy under Rs 30,000 to beat winter pollution\" (The Financial Express)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVVMQjl0SWIwcE1YdnBDVzBFTmhtNW9nWl9HcUpZNXZpREFEZUV5Nkg5WXFKWFRva0dReERBU3E2ZXQxNkJPNVI2YTUwTDJOMWUwSndVS0MzT2xITkJKenJtSnhnak5RNzMzTEdRZVRzVl9nSmNRX1d0eEhRaHVyWGpXd3hPLXJoMHNMa2Q5YUFMQ0NydDcxU1Bkd2JZUzRYQkNMQlZ2T0M0QU91bFVr0gGvAUFVX3lxTE1FVUxCOXRJYjBwTVh2cENXMEVOaG01b2daX0dxSlk1dmlEQURlRXk2SDlZcUpYVG9rR1F4REFTcTZldDE2Qk81UjZhNTBMMk4xZTBKd1VLQzNPbEhOQkp6cm1KeGdqTlE3MzNMR1FlVHNWX2dKY1FfV3R4SFFodXJYald3eE8tcmgwc0xrZDlhQUxDQ3J0NzFTUGR3YllTNFhCQ0xCVnZPQzRBT3VsVWs?oc=5",
-   "n": 8,
-   "text": "Funding headline, Aug 2026: \"Home cleaning products startup Scrubsy raises Rs 27 Cr from V3 Ventures\" (Entrackr)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTlrX19obDZMYkh4aWlCSFFIY2xMNEtqQkN3dC0tRjJnTXdSQkJMVjFsVmFaQ3FmX3MxMTdaNU1UbTVUcGNMcWNVdExVUU8yeTlaTE82X2p3NDhHMmM0d2hsM0hJdmNoczVuWUlVNHJCUno3LXhwdm1tbE95SzJVVEhvVzhVT3lrc1JZbEZaM254TmhWZjFORUdiWXFMeWpINEtEalNKZjN2SUNi?oc=5",
-   "n": 9,
-   "text": "Funding headline, May 2026: \"Pronto Raises $20M as India Home Services Race Heats\" (Asia Business Outlook)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLUMwOVU5UXN4U2FiWkswd2xFWDN3MEdwaENDNFNicjFpUEZJR2pHbnVmLVRVM2RaamM2ak9pVDVoSzdtakZnZDdXVlRzcEItQWxnSE90aFFhY2pIanNtcGxHcjk5cEZHQklJWmt0NmJycGFxeGlnT0FZWWgyRTg0clU0bjk2RmV6NHhwTzYxNnc3SU42d3I1akNmVUdQN0FrR1RJZE5UTzdEMXlJeVY0MU9EX2VBcDhKeEZJSF9KQWt6R2FsWnc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTC1ybmxTS3FLOEVyZXZyOXpoejJ4QWdtLWdJa3phZXQxN0psYnU3ZGVucUNIb3dyV21NMnRsUzZQem83ZUtqTDBvRzF0SE0wbmgwdmNKaVJ5SkZ4M2liSXhLbHUtV0I1WmhvbmpPVTAwOFBYcHhoS3NQcm0xbkFveUJjemhLNHZMeDJqa3lpTGR3a2Q2SjRQRmVYX2QxODZNaVNIeUpWUVRyUdIBsAFBVV95cUxQRlFZckFWVmgzQUREbzJRNktSMHoyMS1UNHZPMGZnenVTdnFjQVBHZmZrUUdzZWNjSm81VzNzNFJuYnI3QkY0OGFBSjZmN3NnRjBjLVZIQ1Y3WHhydlhfN1FNdWFqZ1VpZXhOX0NDeWFqV3dROXpydGstVjVleUE3YVg4QXJHcDBFajJxWEJzWDdHZVlwT3FQT1EyaFN1Um1EWTBiSURya2IxTS1nRGN2dw?oc=5",
    "n": 10,
-   "text": "Funding headline, May 2026: \"Indian instant home services startup Pronto raises $20 million as valuation doubles from March\" (Reuters)."
+   "text": "M&A headline, Nov 2026: \"Top 6 air purifiers to buy in India this Diwali (2026)\" (The Hindu)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQa2xPb3VMSmJhT2lkRmRCRTRLenUxVGtIamZwckZBLW9Td09jeHFwU3RkV2xSZFZ6aDc2ZWxmR2Nzc2UtY1pKY0lEeEFKSEp2NnF3MzZFRmlBTkJMX0FXcEUzWWtFZVB1X3hBZnpwRTZYRXJoSUhfSGZOVjdEWDdDM3NBay1PZnpVd0xpRmxBdHgwZzBESXNYNXZOYzNVdnViNUlzOHlVYmxYT0RWa202cTI3RDlUTHhCajVsU1FIV05DZG0tVVNQNlFZbm5yTkRFS2FlSFNmUm9oTGhBTEtia0VvSmdNRzZMMWRR0gHwAUFVX3lxTE56RGNlejAwN1Y3LVNQVlRmNXRic2s5Q3ZvR1JyeGg2SDd2alQ3TFpCdVdFSjZxMEVtNFpQSElWeXNTb3dTRzAtS0ZKWDRDUjZYWjIwWE9DOF9GRV9sWVlISjNCNGpCcTQtSlhHWWZid1liY25VUVhGVzFxYnpMTW83Q0g5WHRqcGQxa0EyM2NhSnlCRDlSdXphSS1RNmZjMnVOcWVFdHhHSG1ZR1dnS3N3MXI5elhmNkRNeldQRjVETUlYZi01NzloNUgxbDBfM2lRSTRjdG5YTW5rcWZRS1BndTZYa3M3X2l4RU9CU1A0eg?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"MILAGROW Tyson Tablet Air Purifier With HEPA 13 Filter, 650 Sq. Ft. Coverage Launched In India: Price, Feat\" (News18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRGRuRUdnSEZPb3pOSDhBbXdJNWJZUGxpcGFfbjI2NWtjQ2ZjZ0Q3MEpIOWVUTVZxaEtDcmE2NzdhR050WW1sRDhVa1lTSUNETkxDYm1TampFVFBNajlobGVvUHhTR1AtWXlCcHQydzlmeGRKMk9BeUVpMTgzYnU5U3BoLWpHM1VreW9sU1hCcVZXOTRlOVNLS1dXT19oRlVyby1ScE9wQ0RsUzlwZk9mWnF4Y1NneS1QRlpXS2M1R0ZNX2JPY21tc0pSQkNLWURXbmdVSUFNeW4zdTJN?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"IRIS Home Fragrances Launches IRIS Voyage: A New Collection Inspired by the Scent Stories of Four Global Destinations – This Week India\" (This Week India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd0NDdDlvSENSLTIxbUZzVV9NX3AybDBySUFZbWZPaUJrUkx0TXZoRVZHTjJERjZZd3Y0dlNSbTVscWtvd2xRU1NfOFB4amc4ZnlUNDVteDFmUDVrSjNYMjhDc3JRcnhDdjFEaWZpNTh2S3p3WEVqWFpIQ2RqeXdYcXRob3NzMTZ6dXF3MTlKTk5kWnNhU0dzYUtLNmc1dF9haHJUb0hqRHZBSThLSTZ1bnRnMi0wTGo5?oc=5",
-   "n": 11,
+   "n": 13,
    "text": "Launch headline, Dec 2026: \"Noise Launches NOMA Home-Tech Brand In India, Makes Debut With Smart Air Purifiers\" (Mashable India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcmtyX3RRS2NKVDJxNmpQaHRtUk1tWVh5UWFrRTc1M09HY2ZmcHN1N3RwdFVXUms5Z3pqTmZaa0ZGUjZQX2x5YUhHczRRbUQxSW00UG1GOEtPa0JyWjNxaWVsZWdiZHdaZ2pLUDF6Vlp4UmpOY2hkbXE3Q0JqVUNaclMxZUVlTjZBRWdyWkdwTHduQnQ4OUZqRGR1cjFlc09GQUJrZWdMZFRSejJmSGd1c3ozSWV2ZzFDbVRLSDAwUjVfTFlWQ3lTWFNNS0JmTlYtUFp0TTdPeHJoWEEybTY2UW5lOXI4amlfa0I40gHyAUFVX3lxTFBsT1NfdV9WTTZsbGtGQmVHUUdSLVc4cXZreWRpX3lYN3lnQ2VtMlBOUDZzRWhocG1RbVl4aVZOWkcxMGFMSHhQb1JvQU0zVk94YUN0QXNQUWdHZXRpMnRkMnMwZXRiNlo3TThVWUVGOHZXWGVoRXM5NU55a0cxa2Ytcm90ZENsamN2WEJJeE55TVBvbWdMZmJCcTNnZHpUa3YwZDN0VHBxc2FfQ2NhY1R6bUdWMmhJcVVMUzlrLUNsZEJyQ2lSZXkyMWZoQ0RCSkFLcEtRQmJYVWh5bFBMVzE0VzBkRExJQ0l6S1JFLWZabXpR?oc=5",
-   "n": 12,
+   "n": 14,
    "text": "Launch headline, Dec 2026: \"Noise enters home tech market in India, launches NOMA IntelliFlow air purifier range: Check price and features\" (Digit)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQS2YxakR4N1dTa3djZlRGVlQxbWJMTVdtelVsR3FBMDlvRlVpY0pVS3BvTEJ3eDE5RmhtLXk0ekdIRVpLc3JzOExPTF9QdnFvWGdPY3lVNHljd050dFBYc3hOQV9udnpaNmQ3akdTTWFTakoyZHRMcnZWdjFTMWVHRS1saE05Vm9qTHBaQmhfTHFVT3B0cGdxck5JQUduSDNnVHhsZ1dFOEVmNFJjQjNEOU5aTElnOUhqaUVJR1ZfX2Q0NldtZU1SUVQxVlp3WEZyTFFNV3VSVmZTUjJIMDZtTHp1TFFIM2ZGQWt4SGdfUXlJM09nMF9XWmF3aDHSAYICQVVfeXFMUHM0ZG5XWjVaRWdyR2szTV92M05vU1J0OVdpemFScjRFTXQ3czRCdXBuNnVxT21GSWprbnpiLWZZYzBFeVlVa1R4UWZUMWJNdVZZS3lfZ3RpWVROYUNYaV9vS3c0Y3MyQTZIODNGV20xVGNocVZiQ2lpWXJWRXQ1ekZxd2x2Q2FBZUVfanR3aG9PMGdKNU9hc0VqQ1hqUGQzdzhSS3BGOGd2c1lLa2ZSNU1WX0hWYUZGcy1XTUU2SXJ2d3VsR1FoYjFYcnVNdzV2bXBGSFJRV3JVZGo4YTY2UTJNeU9ZMktyX2RvQ2dUc2tHUTllYjNyNzQyVDRkbTB1V013?oc=5",
-   "n": 13,
-   "text": "Launch headline, Dec 2026: \"Noise launches NOMA IntelliFlow air purifiers with AI features, PM2.5 sensors and four-stage filtration\" (Livemint)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHRWNWVxT0EwNzh3d0liRGowdFdWVlNaTVZyc1dPVGI5ZjZoQTNKWnF0NzN1RGZzT0tKczEwdTJPZHhjUFRMSkE5ajQtUVk1dXJoQ1dZNHJSLVRfOEU0NUMtYlpsODBuTWFUQmFRdk5rSE9uZG01a1lIWVFhbnBQMlpmVm1mQUNDWS15SlpSRTFSWm5pWmlhcmVyYWRnYzB3WWtaTFJrSXZXcnNKUzhrV0VR?oc=5",
-   "n": 14,
-   "text": "Launch headline, Dec 2026: \"Jyothy Labs WOZ Toilet Disinfectant Cleaner Launch 2026\" (Kalkine India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWXZmMXhhNHlua21za2xLOGFQWFZ2Z1Q5NlRhR2YyZEQ3QUZqYmVfNDRkQVNxcHQ5RmhZbzN6eXEtNXdzTFpQeWJiTlZIdXo2bkl3YlZySXhkZFdwR2w1bnlVT0JzQXRSdXNJVDY1blFIaFBFVUNxR1h0U3hYTmFvdmdQT3lNNFE2eU5hTTU1LUo4dkwtcVJjeUM1bXhfSDNiTm9SblFYZmt0V0JseGVxQ25xYWg5VGdXSGhBWWluWWlqN2k3RWQ1cjF0NHNQLWVpUUN6YWF1VFQ2aG5mNG5KaNIB5gFBVV95cUxNZFZ5bG9IbkFxblMyZnBHaGtPVzJwM1BjQ2FRVUdKLWN2S1FaaGMzTmlZTElUTE11a0ZkMy1xQzNDTjMzYnR3TE94dmU5MWQ0NG1aR3JBZEthNEg1Wlc3WHl4V3Z0LW1lbGhjYU5ZNHcyVGhHYU16RThWYnowWlM4MnhDVDM0OURvMnFGVUdvM1l6RkpFbXBUVXBDWFpFcnRERVk0QzVvNmNXdHJFN0FkT0ZlUTNRa2hyZ1E3U2gxZTFMdm1BUWNzb0dfZmFrQVFOclNxWDN3ZXQ4Q3dtVS1SODJ2Q0lxZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGVBazhmVnpjNEtCd0N1UVBEb2oxQkFUQTd4OVZ4ZTViSy1ORkt1ZUhTNDY5SzB4YTRydkRfVWduTjlSTW9Sbm9GY185a3BWQXZnSjRmdHRhbUlFb0ZFU1NDTlA1SnBnbzRDNWNDRVB5QXFfb0dzUzIwZnFFRXI1NGpXMThYSXR3NlQ5YVpMQS1OOVZxbktQMXhKT1VEamlvelJ1WlhsTU1kSldvRlMxLXh0TG9FdTd3aUd3?oc=5",
    "n": 15,
-   "text": "Regulation headline, Dec 2026: \"Delhi: Construction ban till January 20 amid poor air quality; extension possible\" (ET Realty)."
+   "text": "Regulation headline, Dec 2026: \"Delhi High Court Restrains Sale of Maxo Mosquito Repellent Machines Fitted With Hidden Spy Cameras\" (Law Trend)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNnYwQUQtX1NpMnpwV3FsZVptYTJfTW5LMlUyby1pQXE4NklZVnVQeEJ5ZkZwcVhRc1I0Q2swZGRzTWJTN1pPVmZiLXB4WjM3cGRwaFhoaWtwaWY0emhoeDFsMTFxT0lfaEhGQ1drQng0WllWOXFqWTVaQVh4dFp1WlBXSjhYeFQ0dGVPZFFGenRxdXc5Ukxmei1QV0dtZ1l2UVdVNGFnenA1ZUtKYlRCdFJpVEUzUFNxZ0s3V1l0elQ4REM1Y0VTUmhNSEZfczlSSmUxYk1BZmdzcG4tN2tMNWJvZUtXRE8yWnhuOTNPSXXSAfcBQVVfeXFMT0h2LUhOeDBwdFRFVm5pQkUyWl9MY3d5RkxPWW9TOGprYk9RdDEwbEpkekIzVUpOWUF1Q1BWWG5RYjJ6MktOLVNfTk5EdzNoaW91M3Nfcks0VmNxOGtrWUhBaUU0WHh6NHh4Vy1qZ3lvcWNTd1B2RTh3VUU1MzBabGtjYmdfRW16d3lRWXZZN3RSa0toeTNTZ0J6WkQtOUswdnEtdV9YaTZBM0dCWWlzcTBCdjkySHM2LTBMTWZqRGp5VGYtSFdWQ2ZDU1RrUm1hRTJOVEx0QzlHcVNtdlZWcDhvb1pJM1drVUNCTExic2s5UkN3eXpwdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTVZOUEFBMnh1Tjk2b1lFRW9VX3V4eUJPZFl6LURBa1c0aXV4TzZkalZua3ByLXc1cmVjc0dyLWo1SF9UREl1TjNORTNrbTVvWXo3NkU4Q211ZU90Q3Y0b1RFZ2tQeEJFRXJZTUZ2OGF0bDNGUXpBTXh3YlVGUGtqdXdCWlM4VWQ4UEVjNlRBbUw2b1hmaDRDd2I1Vk9iLVU4RVpaR2RhS0RWeVc5eDVIeFIwMEpZS0w5V0NPbVhQYlZGdW13SGNhZUM4RTlyMlEzak5VNzBWVzNqUmIzMjdVQWV3N3l0cVpURnYyNU9fR1p6dkE4SGZsT0h30gH_AUFVX3lxTE55dU1pRjNBZjZEMjJ2NWplN1BNTXpQUW1qbVVUSGtsX24zUWV1UDRLdDBmWDhNZS0yU1lZM2R1d3lnVFl0R2RsVmdhRjc0dlFXdzlTWEs1dmx5Wl9FOXYtak5UMVVPZXlJZzFkSVZOcy1Jck5NWl9raVVVX2s1ODBOVzJCR0pnbU5hNXF6UUFPX0prYTgyUHdMOG9mU0ZZbU0wQlhBRmIxRU5HMlFyRDN4M0JfTlpMSU8wWmhqRWdLWW12T2NCcEpGejVkM29qZGV2YlByMjRTSGQ0b0dNWG1POXJ5aVh3LXBlMFVUZDVmWHZXdkQzcXRMUTJ2NW4wVQ?oc=5",
    "n": 16,
-   "text": "Regulation headline, Dec 2026: \"Dhoop Kinare to Dar-e-Nijaat: Why Indians keep going back to Pakistani dramas, ban or no ban\" (The Indian Express)."
+   "text": "Regulation headline, Dec 2026: \"Parl panel pulls up Centre over air pollution safeguards, reiterates demand for GST cut on air purifiers | India News\" (Hindustan Times)."
   },
   {
    "link": "#entrants",
    "n": 17,
-   "text": "In the last 12 months the database holds 15 funding, M&A or IPO headlines and 25 new brands named for Home care and cleaning."
+   "text": "In the last 12 months the database holds 19 funding, M&A or IPO headlines and 28 new brands named for Home care and cleaning."
   }
  ],
- "facts_hash": "ec76419fc6af",
+ "facts_hash": "e1bdeac2497d",
  "id": "home_care",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4,
-    5
+    17
    ],
-   "text": "The most active companies named in headlines are Xiaomi, Mijia, Insecticides India, Snabbit, DREO, PI Industries, Portronics, Lizol, LaundryMate, Godrej Agrovet, Godrej, and Kimirica."
+   "text": "In the last 12 months, 19 funding, M&A or IPO headlines and 28 new brands were recorded for home care and cleaning in India."
   },
   {
    "facts": [
-    3
+    4
    ],
-   "text": "Research identifies income, age, demographics, quality, performance, sustainability, ethics, price, and affordability as the primary drivers of buying decisions among Indian consumers."
+   "text": "Companies named most often in business headlines include Xiaomi, Mijia, Insecticides India, Snabbit, DREO, and PI Industries."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands identified by news outlets are Portronics, Lizol, LaundryMate, Godrej Agrovet, Godrej, and Kimirica."
   },
   {
    "facts": [
     1,
     2
    ],
-   "text": "Interest in this category appears mixed, with Wikipedia readership for Home care dropping 45% while research output on Indian consumers changed only -3% over the last three years compared to the previous three."
+   "text": "Research output on the topic changed -3% in the last 3 years vs the 3 before, while readership of related articles dropped -45%."
   }
  ]
 }

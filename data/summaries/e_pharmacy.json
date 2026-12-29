@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T11:51:27+00:00",
+ "at": "2026-12-29T14:58:22+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -25,7 +25,7 @@
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: PlatinumRx (Nov 2026), Plazza (Jul 2026)."
+   "text": "Brands the news calls new in the last 12 months: PlatinumRx (Nov 2026), Plazza (Jul 2026), AffordPill (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTRINFVzZU50LTNhc2FSX0NHd0lBR3BOaG1pbkROeGdzMTF2RjZwMlFEa2d2cWluVHU1M0NUSl9HTmgtOEFEZ1VsYVdwTVdZOUFGTEhJa0tQSEZxTi00MFV5Y1ZxckNDU2puMHdMYXc1Ty1kZ3MxY3VDSDFHSE16bmNqaXVqYTBTNFVFdl9Ib0M1NFd3MWhMb2VyZDlyRm1YTDltc0J1UUVrcjlZU0RweG1zaWVEc1k3aEh6a3Y2ZkQ?oc=5",
@@ -48,17 +48,17 @@
    "text": "Regulation headline, Sep 2026: \"Centre plans to retain doorstep medicine delivery rules, seeks higher safeguards\" (Livemint)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUpoT3RHU1JZX1R6c0NoYS15UF9tU3JVbHV1RGNrVXlnd3FYSUlFSzRQM3pEQWRSNjZHN25NcUQwTEdrZ2FkdERoNngxekh5ZkgxUDR6Ni1xS3JmbTRUeXlzRXJFakJGNVU0SzF5NkhwNUFTWmNueS1rNDV3YnVOdnZ2VUdsQURMV2lRSE5yUjlObjU4NzQxOVBDWkcxWGNpWVpUVEhZalFJbUxrQmhNUDAwc2HSAbsBQVVfeXFMT0hmc0ZpZUw4dXNZTUpIQURsSklIbzd4VS1Rb184LVVJRk1QZHFTcGhsNHJmTzNHa203UGIwM25XUTRoQ1BMdHNXUHRwcFdjdzRDZGx1OU8xbmxZUGVpMEFEU0xocDBQLWJtNjZkbG9FYUJhVGE1d0hqcEk3aURMTGgta1kyUjBQX2FlWWZYYXNyRzFNMHhKa2Q0SGh4WThOUTlKR3BWQk1IZllUU1dlVmsxOHdqa1VLM2RxRQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMHlYVWlZbHRKZHlqS1FRQXJWMlNMdHJPV0RiVWFxQ1E3M3pGN2Zmb3RJLTVueFljUHJlUzFSNGlaUVdYVjZRdmJqa1YyaHpBZDN5dTh0YlNDSVRhOTF6YW5qR04yNUpDOE5kakhlVmE0NEFLNGNvTkc3SG9HWENQdDVnRFlVR0pmUElUYkYyelVVX3owa0wxdXUwMTFZRzlDYmV3V0N5YmYzYldzbnlvYQ?oc=5",
    "n": 10,
-   "text": "Regulation headline, Aug 2020: \"Explained: How India’s online pharmacy market is regulated\" (The Indian Express)."
+   "text": "Regulation headline, Apr 2023: \"How The Evolving Regulatory Landscape Is Shaping The Future Of E-Pharmacy In India\" (Inc42)."
   },
   {
    "link": "#entrants",
    "n": 11,
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for E-pharmacy."
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 3 new brands named for E-pharmacy."
   }
  ],
- "facts_hash": "a8615f42c2d2",
+ "facts_hash": "9b17fbfc7611",
  "id": "e_pharmacy",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -77,26 +77,24 @@
   },
   {
    "facts": [
-    4,
-    5,
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months include PlatinumRx (Nov 2026), Plazza (Jul 2026), and AffordPill (Jan 2026)."
+  },
+  {
+   "facts": [
     6,
     7,
     8
    ],
-   "text": "Brands the news calls new in the last 12 months are PlatinumRx (Nov 2026) and Plazza (Jul 2026), with funding headlines noting PlatinumRx Eyes $32 Mn Funding Led by Sofina Ventures, Plazza secures $15 million to expand AI-powered medicine delivery, and Instant medicine delivery startup Plazza raises $15 Mn led by Accel, Elevation and Nexus."
+   "text": "Funding headlines mention PlatinumRx Eyes $32 Mn Funding Led by Sofina Ventures, Plazza secures $15 million to expand AI-powered medicine delivery, and Instant medicine delivery startup Plazza raises $15 Mn led by Accel, Elevation and Nexus."
   },
   {
    "facts": [
     9,
     10
    ],
-   "text": "Regulation headlines include Centre plans to retain doorstep medicine delivery rules, seeks higher safeguards (Sep 2026) and Explained: How India's online pharmacy market is regulated (Aug 2020)."
-  },
-  {
-   "facts": [
-    11
-   ],
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for E-pharmacy."
+   "text": "Regulation headlines note that the Centre plans to retain doorstep medicine delivery rules, seeks higher safeguards, and discuss how The Evolving Regulatory Landscape Is Shaping The Future Of E-Pharmacy In India."
   }
  ]
 }

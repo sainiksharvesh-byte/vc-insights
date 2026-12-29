@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T14:05:31+00:00",
+ "at": "2026-12-29T15:53:46+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Spinny (8), Cars24 (4), Kia (3), CarTrade (3), OLX India (2), Landmark Cars (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Spinny (8), Cars24 (6), Kia (3), CarTrade (3), OLX India (2), Piramal Finance (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTlFyRlJZRktoM1NOVDAtZGkxWE9BOEdDTzhhU3lKUUpuU2hJYTJnNURCVjdaU3hFOENIaUJVNEZ3ejdIUHhYRE9uUVpWNWhyWGc?oc=5",
@@ -53,14 +53,14 @@
    "text": "Launch headline, Dec 2026: \"Spinny opens new used-car facility in Ludhiana\" (Autocar India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcm54N1pZUDlLM1UweU9VWTRmc01YWGFvZzlaTTNmaXhjN3RzbW1vcXpvVnBVMnZtSDc0Z2dsMldTNV9LZkVGejV3NVlHdGRiUmpkOG5Mdmo1U1J1MHJwQTNLZ0JWam1leWlRM3FHdmV2NE0zWTQ5MnNRYXdOeDhhV1FwbVlCdzdWREt6c1pqa0w3R1VjUlJGWUN6eWROOTgwd2xBV1pkcThnaE1LSzRxUFIyUVBNa1hxT2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTZ0MGc3UEVVMTBYbUQ1WUdUbzNEVmtBZDhVcm5zTXZZMjUyeWVtWDhwUlowY3Z0VWhmSjlBMDlfUDNZa1ZiZVVMbU8yOFZiYWhTZ2t5bVZ0b2FhbTRFa0VsZ0VLNUNwTkdEb0ozSmg1QlBOeUdWeGhsSjk5Qk5hWnhodWxsbzRjQTAyQzNkZ0U3dzcxU2ZVeWpYeEdZM2hvV1g2WVN1UHZQRnhvcHhDbnZDOFhESUtCMUxzcHJjWV84VGvSAdABQVVfeXFMUEJ2Wi1peHFQRDBlNnVhaXROTFdMcTZCd3ZxbjlQMjB2WlZ2M1g4MWNTZm4tcmIwemNZQUFEeXEzSzk0ZWlDQzlrTWJHMk13NDMzWU9BSVAzaU1VVEcxQXdDbnI5MW1ycHlhckR5U1ZrVHRNb2JRZEhYTVFmbzl0QVVwZXV0cGZBci1CelJoMkxLbEo2ZklHMVpoV3JkWExGQ01zQ000WUJxRHlRemgwaU1tUUpFUFIwSFRKejZLYWJqdjBkQmpyYWZlTVdwb0JtMA?oc=5",
    "n": 11,
-   "text": "Regulation headline, Dec 2026: \"India's new used-car rules from January 2027: What changes for buyers, sellers and dealers - CNBC TV18\" (LinkedIn)."
+   "text": "Regulation headline, Dec 2026: \"Centre’s new used-car rules put resale value of some models at risk\" (The New Indian Express)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UQVlMLUlBTmtjRFVnSDFuZzdXOWptOUF5QXptaEJjT3NJNnVSSnpmMkY4ckZMcTdfMFBBN0dCRHFrck0yLTRtZDBUbU8xdzh6V1ZFMmJuWkJSeGh6X0pSWUgwQW11cU50YTNTSEkxaHFjQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcm54N1pZUDlLM1UweU9VWTRmc01YWGFvZzlaTTNmaXhjN3RzbW1vcXpvVnBVMnZtSDc0Z2dsMldTNV9LZkVGejV3NVlHdGRiUmpkOG5Mdmo1U1J1MHJwQTNLZ0JWam1leWlRM3FHdmV2NE0zWTQ5MnNRYXdOeDhhV1FwbVlCdzdWREt6c1pqa0w3R1VjUlJGWUN6eWROOTgwd2xBV1pkcThnaE1LSzRxUFIyUVBNa1hxT2c?oc=5",
    "n": 12,
-   "text": "Regulation headline, Dec 2026: \"Changes in UPI Rules from January 2027\" (Udaipur Kiran)."
+   "text": "Regulation headline, Dec 2026: \"India's new used-car rules from January 2027: What changes for buyers, sellers and dealers - CNBC TV18\" (LinkedIn)."
   },
   {
    "link": "#entrants",
@@ -68,7 +68,7 @@
    "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 0 new brands named for Used cars."
   }
  ],
- "facts_hash": "1c114064ff2f",
+ "facts_hash": "35e9f61c3f2f",
  "id": "used_cars",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -82,13 +82,13 @@
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (5 papers), brand image, trust and loyalty (5 papers), income, age and demographics (3 papers), and convenience and availability (3 papers)."
+   "text": "According to research findings, factors named most often as drivers of buying are price and affordability (5 papers), brand image, trust and loyalty (5 papers), income, age and demographics (3 papers), and convenience and availability (3 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Spinny (8), Cars24 (4), Kia (3), CarTrade (3), OLX India (2), and Landmark Cars (1)."
+   "text": "Spinny is the company named most often in business headlines in the last 12 months with 8 mentions, followed by Cars24 (6), Kia (3), CarTrade (3), OLX India (2), and Piramal Finance (1)."
   },
   {
    "facts": [

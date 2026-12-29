@@ -1,72 +1,72 @@
 {
- "at": "2026-12-06T15:19:29+00:00",
+ "at": "2026-12-29T14:49:58+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Science, technology, engineering, and mathematics': 170,941 in the last 12 months, -34% vs the 12 months before; the median product changed -27%, so Coding and STEM for kids did 6 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Science, technology, engineering, and mathematics': 170,941 in the last 12 months, -34% vs the 12 months before; the median product changed -27%, so Coding and STEM for kids did 7 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Coding and STEM for kids are in the database; 1 were published since 2024."
+   "text": "5 research papers on Indian consumers of Coding and STEM for kids are in the database; 4 were published since 2024."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (2 papers); quality and performance (1 papers); health and safety (1 papers)."
   },
   {
    "link": "#players",
-   "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Fermi.ai (1)."
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Prayogtvisha (1), Fermi.ai (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
+   "n": 5,
    "text": "Brands the news calls new in the last 12 months: Fermi.ai (Feb 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOeFNtV0IzQ3hoMHRCWHA4SHRielJiQm5Pby1WV2R5WEJEX09mV2hPaEdVYjVjVmUtSXN6cTZlNllqdU53am9xeGZfc2k3QWpWeGpqY0lFVkM0a3F0MnZDME13eDlrUUdnRzQwa2liNnBDMXRQazUyX1RObHkyM3pORWJGOGdBc3gyeE5CbElaNzFIWUdpWVF5bngxVUNZX2stbVB4NF9fY0ZwZmRwNm9TRWNpU0ZFRkczRHpFOFpvdEdJTF95a0czTU5WcFF6RF9uU2U4Wk9CVEFkMERKdTJoaFg3ZHBsVlhkUTU0djRlRzFOa19tZEtTRXZsVEgyTlppMEtJUG5ZeE1QX2tHM0xCeGJPVDBDOFYzRE90OFBHeW54TTdyM1hyY3JrVnpyNWNyNkNqN0JyWnlET0NjRHgtTUFPcm12SUNZTHBrYl9ORUpoQUl0Z0Z6T2dzbl9NeGPSAeQCQVVfeXFMTkp1ZVhxMWFieGM4SEVhYlAtQ0JLZXdtSmhBOWpiR2hkR2lIRjNfUXZscEV6T2ZXUFVla1hyU0NOcmt0Y2JLX3VuOUZ6WlpUZVU5bkppajFjSFpJcDhEUDdaMnRtLURlamUzZV9IbnV4RVZjN21zbVNSSmI3Q2VUNTlvTXpTamJ6bWNjTEZhbExweEFNamcwZUpVaFZ4bWstTm1DNV9lc1QzMVFyc29fT082MDk0QXlibmkwMnlsQ21Gc3hzVXBzdkZWUWkydkxHejJDUkFXZWF0Z01sckFIQnRxODhVc1hPTUlwX2J5enFoakYtYnF4RzhFQ0dSdkhwY0d6cDlIQlJ1ZjhuMFVWSTdZSW5pSk04TUJBbWJTUDVpZVRielBEQ2Q2OHFMd0RiMFZva3VSM2d2bU41U1NLRUQyaVpXY0Jpb2c3V3dPMFVzTE00TXh2Nl9aTXJrb1paSzJXckk?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "Funding headline, Nov 2026: \"Tiger Woods’ foundation secures $20 million in funding to expand STEM education opportunities for Atlanta\" (The Times of India)."
   },
   {
    "link": "#entrants",
-   "n": 6,
+   "n": 7,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Coding and STEM for kids."
   }
  ],
- "facts_hash": "bb530c6e6444",
+ "facts_hash": "1e3470fdc20c",
  "id": "coding_kids",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    3,
-    4
-   ],
-   "text": "Fermi.ai is the company most often named in business headlines and was called a new brand in February 2026."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "One funding headline from November 2026 mentions Tiger Woods' foundation securing $20 million to expand STEM education opportunities for Atlanta."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "The database holds one funding, M&A or IPO headline and one new brand named for Coding and STEM for kids in the last 12 months."
-  },
-  {
-   "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Science, technology, engineering, and mathematics' fell by 34% in the last 12 months, with Coding and STEM for kids performing 6 points worse than a typical product."
+   "text": "Research indicates that interest in Coding and STEM for kids is falling compared with other products, as Wikipedia readership dropped -34% and the category performed 7 points worse than a typical product."
   },
   {
    "facts": [
-    2
+    4,
+    5,
+    6
    ],
-   "text": "Only one research paper on Indian consumers of Coding and STEM for kids is in the database, with one published since 2024."
+   "text": "Fermi.ai is the most active company, appearing in headlines regarding a new brand launch in Feb 2026 and being named in a funding headline from Nov 2026."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "According to research findings, buyers are driven by income, age and demographics, quality and performance, and health and safety."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "The database holds only 1 funding, M&A or IPO headline and 1 new brand named for this category in the last 12 months."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T11:32:52+00:00",
+ "at": "2026-12-29T14:37:01+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,55 +20,60 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: DREO (6), Xiaomi (4), Noise (2), NOMA IntelliFlow (2), Boon (2), Mijia (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Xiaomi (7), DREO (6), Mijia (5), Wozoyo (3), Noise (3), NOMA (3)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: AIRCUE (Jun 2026), Alan Scott Vajarashakti (Jun 2026), Wozoyo (Jun 2026), Haier (Apr 2026), Portronics (Apr 2026), Rhoyu (Mar 2026)."
+   "text": "Brands the news calls new in the last 12 months: Cummins (Jul 2026), AIRCUE (Jun 2026), Alan Scott Vajarashakti (Jun 2026), Wozoyo (Jun 2026), Haier (Apr 2026), Portronics (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTC1ybmxTS3FLOEVyZXZyOXpoejJ4QWdtLWdJa3phZXQxN0psYnU3ZGVucUNIb3dyV21NMnRsUzZQem83ZUtqTDBvRzF0SE0wbmgwdmNKaVJ5SkZ4M2liSXhLbHUtV0I1WmhvbmpPVTAwOFBYcHhoS3NQcm0xbkFveUJjemhLNHZMeDJqa3lpTGR3a2Q2SjRQRmVYX2QxODZNaVNIeUpWUVRyUdIBsAFBVV95cUxQRlFZckFWVmgzQUREbzJRNktSMHoyMS1UNHZPMGZnenVTdnFjQVBHZmZrUUdzZWNjSm81VzNzNFJuYnI3QkY0OGFBSjZmN3NnRjBjLVZIQ1Y3WHhydlhfN1FNdWFqZ1VpZXhOX0NDeWFqV3dROXpydGstVjVleUE3YVg4QXJHcDBFajJxWEJzWDdHZVlwT3FQT1EyaFN1Um1EWTBiSURya2IxTS1nRGN2dw?oc=5",
+   "n": 6,
+   "text": "M&A headline, Nov 2026: \"Top 6 air purifiers to buy in India this Diwali (2026)\" (The Hindu)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUJvT3ktc2tiWTFDaHYyMnlnRGRZVHUtX2RHWFpiNjY3TlVQbUpZbEd0MGJTdWw0cWt2NXVzY3l2QzJUU0NmUlVUS1FkcEY5VkhiTzFGVTJBTWZYNDZKRVNaNEJuRTc3S0JKeW5QVUluU3hYWEh6VUlubF91WUlVa1VCTjZEcVJDNTBzdEFRWGdjQl9qLXJ0U2ZmVnRid1RUMC11SjZqam9XeVNCOEFBQzlyaEdpZ3dUOGJyTGZTY2hGQdIByAFBVV95cUxQcnVTTHBGUjl2cFd5azlQY1hrUTZEUkpGd0NsUWR4Z1J6d0YwcDhYcUNTVEQzMDlKU0djXzhkWmJuYUdNWDV3RkFaMXZ3N21kRWRRZW40a1Boa1Bma2dWMkxpQ1BaVEI4RmxGaXlSY2M2SFlOVUJORm1HNDROcWIxS2lPSldmYnJsMkIxTVNsZW5fWWgyVlJQWXAyVHdtZGpDUHZWMnByOGxZYXo4RUx4X3U4TFhqWWh6ZnJDUjhrWldMZ25YemJVcQ?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "M&A headline, Nov 2026: \"Top 6 air purifiers to buy under Rs 30,000 to beat winter pollution\" (The Financial Express)."
   },
   {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQa2xPb3VMSmJhT2lkRmRCRTRLenUxVGtIamZwckZBLW9Td09jeHFwU3RkV2xSZFZ6aDc2ZWxmR2Nzc2UtY1pKY0lEeEFKSEp2NnF3MzZFRmlBTkJMX0FXcEUzWWtFZVB1X3hBZnpwRTZYRXJoSUhfSGZOVjdEWDdDM3NBay1PZnpVd0xpRmxBdHgwZzBESXNYNXZOYzNVdnViNUlzOHlVYmxYT0RWa202cTI3RDlUTHhCajVsU1FIV05DZG0tVVNQNlFZbm5yTkRFS2FlSFNmUm9oTGhBTEtia0VvSmdNRzZMMWRR0gHwAUFVX3lxTE56RGNlejAwN1Y3LVNQVlRmNXRic2s5Q3ZvR1JyeGg2SDd2alQ3TFpCdVdFSjZxMEVtNFpQSElWeXNTb3dTRzAtS0ZKWDRDUjZYWjIwWE9DOF9GRV9sWVlISjNCNGpCcTQtSlhHWWZid1liY25VUVhGVzFxYnpMTW83Q0g5WHRqcGQxa0EyM2NhSnlCRDlSdXphSS1RNmZjMnVOcWVFdHhHSG1ZR1dnS3N3MXI5elhmNkRNeldQRjVETUlYZi01NzloNUgxbDBfM2lRSTRjdG5YTW5rcWZRS1BndTZYa3M3X2l4RU9CU1A0eg?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"MILAGROW Tyson Tablet Air Purifier With HEPA 13 Filter, 650 Sq. Ft. Coverage Launched In India: Price, Feat\" (News18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd0NDdDlvSENSLTIxbUZzVV9NX3AybDBySUFZbWZPaUJrUkx0TXZoRVZHTjJERjZZd3Y0dlNSbTVscWtvd2xRU1NfOFB4amc4ZnlUNDVteDFmUDVrSjNYMjhDc3JRcnhDdjFEaWZpNTh2S3p3WEVqWFpIQ2RqeXdYcXRob3NzMTZ6dXF3MTlKTk5kWnNhU0dzYUtLNmc1dF9haHJUb0hqRHZBSThLSTZ1bnRnMi0wTGo5?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Noise Launches NOMA Home-Tech Brand In India, Makes Debut With Smart Air Purifiers\" (Mashable India)."
+  },
+  {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcmtyX3RRS2NKVDJxNmpQaHRtUk1tWVh5UWFrRTc1M09HY2ZmcHN1N3RwdFVXUms5Z3pqTmZaa0ZGUjZQX2x5YUhHczRRbUQxSW00UG1GOEtPa0JyWjNxaWVsZWdiZHdaZ2pLUDF6Vlp4UmpOY2hkbXE3Q0JqVUNaclMxZUVlTjZBRWdyWkdwTHduQnQ4OUZqRGR1cjFlc09GQUJrZWdMZFRSejJmSGd1c3ozSWV2ZzFDbVRLSDAwUjVfTFlWQ3lTWFNNS0JmTlYtUFp0TTdPeHJoWEEybTY2UW5lOXI4amlfa0I40gHyAUFVX3lxTFBsT1NfdV9WTTZsbGtGQmVHUUdSLVc4cXZreWRpX3lYN3lnQ2VtMlBOUDZzRWhocG1RbVl4aVZOWkcxMGFMSHhQb1JvQU0zVk94YUN0QXNQUWdHZXRpMnRkMnMwZXRiNlo3TThVWUVGOHZXWGVoRXM5NU55a0cxa2Ytcm90ZENsamN2WEJJeE55TVBvbWdMZmJCcTNnZHpUa3YwZDN0VHBxc2FfQ2NhY1R6bUdWMmhJcVVMUzlrLUNsZEJyQ2lSZXkyMWZoQ0RCSkFLcEtRQmJYVWh5bFBMVzE0VzBkRExJQ0l6S1JFLWZabXpR?oc=5",
-   "n": 7,
+   "n": 10,
    "text": "Launch headline, Dec 2026: \"Noise enters home tech market in India, launches NOMA IntelliFlow air purifier range: Check price and features\" (Digit)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQS2YxakR4N1dTa3djZlRGVlQxbWJMTVdtelVsR3FBMDlvRlVpY0pVS3BvTEJ3eDE5RmhtLXk0ekdIRVpLc3JzOExPTF9QdnFvWGdPY3lVNHljd050dFBYc3hOQV9udnpaNmQ3akdTTWFTakoyZHRMcnZWdjFTMWVHRS1saE05Vm9qTHBaQmhfTHFVT3B0cGdxck5JQUduSDNnVHhsZ1dFOEVmNFJjQjNEOU5aTElnOUhqaUVJR1ZfX2Q0NldtZU1SUVQxVlp3WEZyTFFNV3VSVmZTUjJIMDZtTHp1TFFIM2ZGQWt4SGdfUXlJM09nMF9XWmF3aDHSAYICQVVfeXFMUHM0ZG5XWjVaRWdyR2szTV92M05vU1J0OVdpemFScjRFTXQ3czRCdXBuNnVxT21GSWprbnpiLWZZYzBFeVlVa1R4UWZUMWJNdVZZS3lfZ3RpWVROYUNYaV9vS3c0Y3MyQTZIODNGV20xVGNocVZiQ2lpWXJWRXQ1ekZxd2x2Q2FBZUVfanR3aG9PMGdKNU9hc0VqQ1hqUGQzdzhSS3BGOGd2c1lLa2ZSNU1WX0hWYUZGcy1XTUU2SXJ2d3VsR1FoYjFYcnVNdzV2bXBGSFJRV3JVZGo4YTY2UTJNeU9ZMktyX2RvQ2dUc2tHUTllYjNyNzQyVDRkbTB1V013?oc=5",
-   "n": 8,
+   "n": 11,
    "text": "Launch headline, Dec 2026: \"Noise launches NOMA IntelliFlow air purifiers with AI features, PM2.5 sensors and four-stage filtration\" (Livemint)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGJzUFgwVmZmOHV2dk5qTl9SNkdtTTc1Q1V2ZTVtNmxiSzJBMml5OGV3am01bDVpTWljRlo3eERUTnduOG1XcHBNOVNwclB4UFRIUlpkNmZ5N3hfb0hGamU4MEZvclBBanItVEk3YlllQkxfQ3JFNU5xbzVZa0VBclVqMzBGYzZfR3MxMFc2N01lQl8zTWRxQUxqTnZMc0k?oc=5",
-   "n": 9,
-   "text": "Launch headline, Dec 2026: \"GM Modular Launches Portable Cleanvio Air Purifier in India\" (Passionate In Marketing)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVVmUHZ2bUZTT1dqSlhNVEpWR1R5eE96dTdZTC12Z1l3bjV6bno1Wi02MlRicXNxOXBocnNMWVFtWjZQazVyaklveG8zejFrMjFra3ZZck5HSG45SHQta3MwMUJyZlphX2hzV1FOUFpYSi1OcmFuMTR2dlBwSEtrbkFFckpabmJSc1F2SkVMR2czTXJwRzVwcF9oeTNjSWJtSkRwaXB0Wi16TFlMcHpOWkk1Z1lOOFJyZnBvM1NtSFJPQkMxMTlLNE9NZlBjNm1XQjVsTtIB2gFBVV95cUxPUTJpbFNiWi1Bb2tXWGZicG9oSHhibUNjQUtaLVVkZG1WVHY3dkx4OFp5R0V6SERCeUVacDA1bGxDc2xFQ3NpeXRubnliN2NyY2tNemFhenI0dVVFUTFZMGViNFJ3WTdFUG1VbEV6WllNZmxTemNTdS1KWGxfMlVyWjJUOHBDbmEwS2Ixc3JjTXN2U1NqSmUzSVFiS29kdVBoVWtjNkQ4RkhwaVkyTlZkSHExOWhYclNVaWw1cEpDeUJTakVkanZMMlNkNjNhWG1jR3R5bkZLeDE1QQ?oc=5",
-   "n": 10,
-   "text": "Launch headline, Dec 2026: \"Boon launches Airvana air purifier at ₹14,900 with dual HEPA filters\" (The Economic Times)."
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTVZOUEFBMnh1Tjk2b1lFRW9VX3V4eUJPZFl6LURBa1c0aXV4TzZkalZua3ByLXc1cmVjc0dyLWo1SF9UREl1TjNORTNrbTVvWXo3NkU4Q211ZU90Q3Y0b1RFZ2tQeEJFRXJZTUZ2OGF0bDNGUXpBTXh3YlVGUGtqdXdCWlM4VWQ4UEVjNlRBbUw2b1hmaDRDd2I1Vk9iLVU4RVpaR2RhS0RWeVc5eDVIeFIwMEpZS0w5V0NPbVhQYlZGdW13SGNhZUM4RTlyMlEzak5VNzBWVzNqUmIzMjdVQWV3N3l0cVpURnYyNU9fR1p6dkE4SGZsT0h30gH_AUFVX3lxTE55dU1pRjNBZjZEMjJ2NWplN1BNTXpQUW1qbVVUSGtsX24zUWV1UDRLdDBmWDhNZS0yU1lZM2R1d3lnVFl0R2RsVmdhRjc0dlFXdzlTWEs1dmx5Wl9FOXYtak5UMVVPZXlJZzFkSVZOcy1Jck5NWl9raVVVX2s1ODBOVzJCR0pnbU5hNXF6UUFPX0prYTgyUHdMOG9mU0ZZbU0wQlhBRmIxRU5HMlFyRDN4M0JfTlpMSU8wWmhqRWdLWW12T2NCcEpGejVkM29qZGV2YlByMjRTSGQ0b0dNWG1POXJ5aVh3LXBlMFVUZDVmWHZXdkQzcXRMUTJ2NW4wVQ?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Dec 2026: \"Parl panel pulls up Centre over air pollution safeguards, reiterates demand for GST cut on air purifiers | India News\" (Hindustan Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWXZmMXhhNHlua21za2xLOGFQWFZ2Z1Q5NlRhR2YyZEQ3QUZqYmVfNDRkQVNxcHQ5RmhZbzN6eXEtNXdzTFpQeWJiTlZIdXo2bkl3YlZySXhkZFdwR2w1bnlVT0JzQXRSdXNJVDY1blFIaFBFVUNxR1h0U3hYTmFvdmdQT3lNNFE2eU5hTTU1LUo4dkwtcVJjeUM1bXhfSDNiTm9SblFYZmt0V0JseGVxQ25xYWg5VGdXSGhBWWluWWlqN2k3RWQ1cjF0NHNQLWVpUUN6YWF1VFQ2aG5mNG5KaNIB5gFBVV95cUxNZFZ5bG9IbkFxblMyZnBHaGtPVzJwM1BjQ2FRVUdKLWN2S1FaaGMzTmlZTElUTE11a0ZkMy1xQzNDTjMzYnR3TE94dmU5MWQ0NG1aR3JBZEthNEg1Wlc3WHl4V3Z0LW1lbGhjYU5ZNHcyVGhHYU16RThWYnowWlM4MnhDVDM0OURvMnFGVUdvM1l6RkpFbXBUVXBDWFpFcnRERVk0QzVvNmNXdHJFN0FkT0ZlUTNRa2hyZ1E3U2gxZTFMdm1BUWNzb0dfZmFrQVFOclNxWDN3ZXQ4Q3dtVS1SODJ2Q0lxZw?oc=5",
-   "n": 11,
+   "n": 13,
    "text": "Regulation headline, Dec 2026: \"Delhi: Construction ban till January 20 amid poor air quality; extension possible\" (ET Realty)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUlpDYWcwZkNtZ3RuS0NkLU0waDV2d0ZRX3gwaDdsLXk4TGROaE5ZSGJLZ01ocnZnR01XRmF2cFdFdjJVd2p3NFB1bFQ3cDZXZ3VWcVFxd3k4MGpYYWdXczkyYUlRMFVGUmJHdGl4VmxRejV5X1VVTDRGZzJsUlRpc3gtUENtR3p0MlphQlN2ci1ueGRidUIyRXZSSHBVR2JxMUxuWkJJQ1N0ZUVjalRzOV9menJMUEFiUnkwSUNlNTFWeHZkU3dEVGp2bWZTd9IB0wFBVV95cUxPcHpNclZFRUtLYURuNmMxUUxyOFlFaGlDVlFKMGpndE16NFcwUlJvX2ROUXd1SHI4RkxTQTNnUlNKazZPVzdhd3liWTNLRmxrYXAwcEI3ZzVvWGlzRmc2YjdwdWI4OEpEMWdHZ2ZNWnF1WG9YM3YtWDNIcC1xLXJ6d3JZek1qREdzYjhCN3lRbC1TZmJKaUxJTVJSLVlsWmNqUDZSX19TRk56RmpuSW5GVTgyamc3U2x0YzRRMENnTlMtVWtoUHI3dDJQakp4aF9qT1k0?oc=5",
-   "n": 12,
-   "text": "Regulation headline, Nov 2026: \"Delhi AQI Crosses 400, Air Purifier Demand Jumps Fivefold As Traders Urge Centre To Slash GST\" (Free Press Journal)."
-  },
-  {
    "link": "#entrants",
-   "n": 13,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 13 new brands named for Air purifiers."
+   "n": 14,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 9 new brands named for Air purifiers."
   }
  ],
- "facts_hash": "f062c2493a19",
+ "facts_hash": "98d26ff40509",
  "id": "air_purifier",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -76,33 +81,25 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian air purifier consumers increased by 122% in the last three years compared to the previous three, with 7 of the 15 research papers published since 2024."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "According to research findings, quality and performance are cited most often as drivers of buying in 8 papers, followed by sustainability and ethics in 7 papers and health and safety in 6 papers."
+   "text": "Research output on Indian consumers of Air purifiers changed +122% in the last 3 years vs the 3 before, with 7 papers published since 2024."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include DREO with 6 mentions, Xiaomi with 4, and Noise, NOMA IntelliFlow, Boon, and Mijia each with 2."
+   "text": "Companies named most often in business headlines include Xiaomi (7), DREO (6), Mijia (5), Wozoyo (3), Noise (3), and NOMA (3)."
   },
   {
    "facts": [
-    5,
-    13
+    5
    ],
-   "text": "New brands named for air purifiers in the last 12 months include AIRCUE, Alan Scott Vajarashakti, Wozoyo, Haier, Portronics, and Rhoyu, while 13 new brands were named total."
+   "text": "New brands identified by news include Cummins (Jul 2026), AIRCUE (Jun 2026), Alan Scott Vajarashakti (Jun 2026), Wozoyo (Jun 2026), Haier (Apr 2026), and Portronics (Apr 2026)."
   },
   {
    "facts": [
-    11,
-    12
+    3
    ],
-   "text": "Demand jumps fivefold when Delhi AQI crosses 400, and a construction ban is in place till January 20 amid poor air quality."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (8 papers), sustainability and ethics (7 papers), health and safety (6 papers), and income, age and demographics (5 papers)."
   }
  ]
 }

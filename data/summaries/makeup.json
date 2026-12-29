@@ -1,6 +1,6 @@
 {
- "at": "2026-12-11T23:43:45+00:00",
- "dropped": 1,
+ "at": "2026-12-29T15:24:56+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -10,106 +10,112 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "51 research papers on Indian consumers of Makeup and colour cosmetics are in the database; 22 were published since 2024."
+   "text": "218 research papers on Indian consumers of Makeup and colour cosmetics are in the database; 118 were published since 2024. Research output on the topic changed +79% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (12 papers); sustainability and ethics (10 papers); brand image, trust and loyalty (8 papers); price and affordability (5 papers)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (50 papers); quality and performance (46 papers); sustainability and ethics (44 papers); social media and influencers (35 papers)."
   },
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Reliance Foundation (3), Razorpay (3), JioBLAST (3), Marico (2), Riceē (2), Chariot-1 (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Nykaa (5), Reliance Foundation (5), Tira (4), Razorpay (4), Reliance Retail (3), SLF (3)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Hyundai Motor India Foundation (Jul 2026), Mercedes-Benz India (Jun 2026), Unnati Foundation (Mar 2026), Nailinit (Feb 2026), Zoe & Tapsi (Jan 2026), The Good Side (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: UNFLTRD (Jul 2026), Mercedes-Benz India (Jun 2026), GoodSide Beauty (Apr 2026), Unnati Foundation (Mar 2026), Nailinit (Feb 2026), Zoe & Tapsi (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT0pETGJjTW5hb2l6MEYtVHhRUklBTE1BUzJ3blhDMnVGSHdaRmxUdEpWalEya3NUOU5qYWROMTFOV3Vob25Ibk5OcXh6S2FIWmNWRDZIQWx5QUloZEFydkZzZzFINi1YeWN6bU11UnlMS0VwRDRjd2dhTDRyVDRHdFJGVzl1bHFOSmpieGZRQ0h5MDEzM29TM1BlS2ZuM0k4amNaeGdrNDBSRmM5dnNR?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"{Funding Alert} Rio Innobev Set to Raise Rs 41.26 Cr as S.R. Foundation Takes Control\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mcmlCZjNHRnlod0hESEd3LWFpZmdJMHR2ZDZ5MElDa0lUX1dScGJmTm5EOGstTHI5ajh5VHVnRklyVE0zXzA4VjBWdTlRMXIyT1JfdzlfRjRUMElWMUd5MllB?oc=5",
+   "n": 7,
+   "text": "M&A headline, Dec 2026: \"Nykaa Acquires 82% Stake In Simply Nam, Adding Makeup Brand To Its House Of Brands\" (IFAB MEDIA)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdUhYWFB2cUVveC1Ea202Z3ptZVVPOGFCSE5KTEdsbFdmY2p1Z1IxZGFyM016Qy1hVlhTbzFpTW9TVzNqU2FzcVdjd3FyMFdlcm1hSi12Q1BzRklzcW8tdFJyZm1hWHJ1S2NlT0ctdGlvb3RBRHJzT1A3THdudmo4bnc3Vjd2VjVTMjlGT0d0T2tBekdMR3YwcmJERlI4WV91TzI0VDVrRTM5NEtOVWZ6YXdYZzlsZUpXTWNsNWxSX1FCT29yRkwwcHVwbmNTc0Z3TW5qd3BJR2RMVzFOT0czczdfZ3cwVWp6dnRWdG1nbDlxLTVBMUw0a2JSUE5XcFotZ3EwbTlqUGHSAY4CQVVfeXFMTWRIdENFX1hNc0xXY1hkNlpUeGRkR28tSHFldEQ2Nmo3cGFyYWhLS290bUU3VkQweVF0NG5PZ19fc0xFajZPMlpKRVVXU05qb2g3X1NGWnNhODVVbUxma1k2bmsybjdYSV9qeWZUemtkTTRrakVFbDlIMDR2VklZelNSNFMxdkh1WW9ZcjlJRjI0WHZfUU1KeEkwemhrT0t0Q1hNUmpFNFRXNUNyaVl5bUdsOWZCa0RWdmlCSmZsZWJiNlE5UFdkdEdPQzk3RTJmdks0aUlqa2lSblFvc0lBVTk4ZmI5Y01wSmdiTlN5V2NBdVJJWVhFcEpKTkJOUENVNndCSnBESVk2c0NFOWR3?oc=5",
+   "n": 8,
+   "text": "Funding headline, Dec 2026: \"Blur India Cosmetics raises funds in a seed round led by The Chennai Angels\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbjhjbk56T1VCa1hFbENWY3VtcEtsSDgxWmh2UVdvQzFXZ3dRZ1ZZWEp3bWdfZEEtQTJmMDZHdExmRWpJamRwamNMM1A1T3loMnZvZlZCYUFicEtGSUhXWWJlTmJSbDAwLXp5NDZGNllwRkVwbDFhb1VsRDNQMGZDU3k2LWVXX0Z2X3dRQWI0S0F5OUVWM19NVll5MHpwZzZnaXNRanlPVU5VMHd5TGhiV1RXbEFsY3B3RDVFZjF5OVFIYUEtcTdkT201aw?oc=5",
+   "n": 9,
+   "text": "Funding headline, Dec 2026: \"Namma Yatri Parent Moving Tech Raises INR 270 Million From Michael & Susan Dell Foundation\" (Motoring Trends)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNazZHTHQwU1JSaE05MnNSaTlDTjlnQ3BPZ21oMGVxcHpYTjNHMUZFVmNGOTNHREF6ZVVaZW5DaU83QUdiYW5XN0k5cHIzYjNhSm1WancySzB6Rm5LNDZFeElDWGMxUTBTSHA5ZmdYNzk1R05qczNRQjVUNWN6RG0wbURsNzFDUXR0OWowTVdzSFFLNGwzUkc0SzVKZ1FSM2NXcTA5RGFGenJ5cGJRS1pWRE5qRTN2OVFhSl9kcEJtdVFCVzZxMVEzSmhIcS1SNzlkU2fSAdcBQVVfeXFMTUFlWFlEQ2dVaHEydUNYa2x5bVFpclFmSXRyS29fSERqb09vYjc1T0tNT21IZ05SNWNSMGpacmxUb2RFVW1ibkF0WFE5WmJkQjhHNW8zR21DZFB0bkh0Mmw2NTk3MVVLWTRFQW85Z1kybVh1WTU1N0pnQkJDYmdCSk9LOFdkaFhObnpIR2xXZ0k3ZUFoS1F0OUd4YlloSHpfSzB1dS1sdWFocVd6aThTRFZWZjVLOFM1RVlHb3BSVkdGNnowTHdzeC1GeDMzZGtQMzk1QlF5SVE?oc=5",
-   "n": 6,
+   "n": 10,
    "text": "Funding headline, Dec 2026: \"Blur India Cosmetics Raises Funds in a Seed Round led by The Chennai Angels\" (The Week)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU3VhdXB6cDY5aEFXSF9GbTZUcnZvdFR3SlR6MkVKY3E1OWw1MDUtM0hDcnUwb3NZRUNjMnM1amhFdERwc21ITzdMcDYweHRjaDVzRlRGSG9yRXhBWWJNR3BqYTFKbjdIQ0dJNjJ2QW1YcnFBbkhDTGpLd1V6NTZYMEstSU5QVVEtRHNRNDdrTjFZNXM3cmhxa3VxN3lZQUJIOEFURzFFb0NvS2haaFd4NEhmRkFFMm9LN1NrZU10aUJYWUV2ZmMySWZjRmwtdG0tMDdrSGRORTNTZVQxS3hDMTN3?oc=5",
-   "n": 7,
-   "text": "Funding headline, Dec 2026: \"India's Soket AI raises USD 27 million to develop AI foundation models, releases 26-billion-parameter EKA-1\" (Telecompaper)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWDhGMEhYTDZ1Z0lRYUx6amxYeVE4dThyeWp6X19xV3JlUjRxZW0zbmdXcTUxRHIyeE1ZWXEtT2NJMlNqaC1QM3ZMTnBKWU1LdFdtcE5WSWdaNmk1SzhpZGhIZThMSVFiVVdQeFNwQ3hpRUswaktQNzkyVWhIWTBXY2szN3NReks4UllBbzhuYWhrUEFUY3p1d2dXazhNQVNzUV9iTWI0Qmhaczd5TEhuLXNWT2g2QXRqdm54dHRhaFlseTQzclBWamh3Mi16LWRfSF9WRXNCLXozOUJSX2c?oc=5",
-   "n": 8,
-   "text": "Funding headline, Nov 2026: \"Vidyakul Raises ₹10 Crore Debt Funding from Dell Foundation to Expand Hindi-Learning Platform\" (Entrepreneur India)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTBfVEZaRmJJSFZmY3U1WVpNRE9fMjB3VUhjTWtPSjJpdlgySVZJQzJaNnBYeWxUcW80VnNJTTdwX0NDQVU5MWFuUEdYMjBWSFNJZVR3SHRSWG9fU01sQllHMTdaNEZFU2xhTndjRi1WQ3NGRFhRSnVZUnVwbzdiNks3N3hhNDdNUzZSNGp1ODZPQ2lMTGVuQWZjTWN3YVVENTlMdkxBQkY4Nm5jRTV5ckdyLTdHajV0M2FiQmJGSU5OVHBPakQwVjl3?oc=5",
-   "n": 9,
-   "text": "IPO headline, Oct 2026: \"boAt's Aman Gupta cheers Zetwerk's IPO, says India's manufacturing foundation is finally being built\" (Indian Television Dot Com)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcm9HQ1NDOERLLUVoSTRJS3AyMXdMNW9rbUUyLWpqWXFKWXMtUi1IYmZ6NjdHaUg2VXVpOVJjdFpWTFVPdDU2TnhTTW92MDNRbkZEYkU3TGhXVjZkc2pzc2ZLM0dlbXdaYXRtNTJhREhNYXdOaFNGMXBiUkg3aE9Ba05rbXB1TlQ4cFpoellsa3Nybk8zTjVlUkJYNDROSkx3RkUtOW9oaUpGUWpYVHlIcDdURlBSc2Z5N1B6NVltVGVub0I5QUVUYURlZXDSAcwBQVVfeXFMT3JvR0NTQzhESy1FaEk0SUtwMjF3TDVva21FMi1qallxSllzLVItSGJmejY3R2lINlV1aTlSY3RaVkxVT3Q1Nk54U01vdjAzUW5GRGJFN0xoV1Y2ZHNqc3NmSzNHZW13WmF0bTUyYURITWF3TmhTRjFwYlJIN2hPQWtOa21wdU5UOHBaaHpZbGtzcm5PM041ZVJCWDQ0TkpMd0ZFLTlvaGlKRlFqWFR5SHA3VEZQUnNmeTdQejVZbVRlbm9COUFFVGFEZWVw?oc=5",
-   "n": 10,
-   "text": "Funding headline, Sep 2026: \"Sugar Cosmetics raises Rs 144 Cr at Rs 755 Cr valuation; early investors seek steep discount exits\" (Entrackr)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSnhET19DdG9rbFkxOEY3ME0zSkRBa0FLcll5VnE2MWVERURFNTNSVE9WYU9wbTlUMkNHeVEzc0JCLTVWY0V6ZFJnSHJ6cE5SZmliZVlHS1BQT0VGOGhXMVhWd1U1dld5S1l3UVZ6WFh6RDdmVDZOZ2NQYl9MaDR0YnU3OHNUcElzVWRBZ0wxdXNlZjU4TDhGM2xWVXo0aDJuYk9lX29pZ19vOEtnRXJSWHROM1ZMcFJpdlRfTERqTXVrMy1pUUN3cGl2Ni14X3hzY3BwVEhodkZrNFdJSjM3RdIB5gFBVV95cUxONGNiMmY5Zk9MUzlHTDV3Vi10S0Z1R09fN0tnNTdXX2gzc0lkMDZNSEkxNG1LakpyVklORVktMjlnSW1WUFNzR2dKUGJwMlM4cWZGZWw4em80MkgxM0xHZEw5MzF5ejdFSHlPVGhqX3ZSSU1jT2dId2VvWFJWSFROT2xMNjlFUHV0em1ULTVkTW5kVnlneGZQV1hsRzhmY3d4QmY3dHN2ZEdkWTZ5d3dMRXEzdlZEalF0VEFUNG53N0RjejhWWk5pYXZDS1d2SUU3YUdZSDRKQXAtNGFXamxFWXVCc0lNQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZExLVFdxNEIxaExKeVI1ZFNnUTRZeG1fNGptRU9YSlQ3MUpzczhfaDJCZmNhbnZoLWJsNkxKMmhENGhseWlUdWRvTVRCSVhGUUZGTE0zc0xNOHJheHBWTmpUTG1qMzF0SFlmOTBfbDhSZXNPNkdEMWt6d1ZpUW5nbnlXbVFLS2tVVFdpczNyX3BORzA4WDA2TFc4R25oNG94UG94emxpQkY3Wk0yMnFFZ2JmZDRHWXFuNGMwYjY4bl9Sc05CN2lzZDgtZk56QUE5QkF1dXV2UnJMMHc?oc=5",
    "n": 11,
-   "text": "Launch headline, Dec 2026: \"Mehta Foundation launches Ireland-India PhD scholarship for medical research\" (ET Education)."
+   "text": "Launch headline, Dec 2026: \"Skinoro and SW International Launch K-Beauty Clinic and Korean Cosmetics Retail Experience in Mumbai\" (Punjab Kesari English)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPX3hST2dTQzZqejFNY1VYeFZGaDJPWmJIaFNBWVNoTnlSMzlhdW9FZExBQlpQbjVNaUJYcHl4MWNrejdyVlFhdlRSaUx4Y2VEQWpBYko1LTJ2U1REd19LWnNmaGpTNG83R3JTdEhVb2hkdkh1ZTZ2NFMwWDY4VFo5d1VyUlFfZFV5VVFqN0gybmJEbmNyOTZnOUgyZ1BKY3BlVFIta29rN0g1TEVrUk5xbGYyMzc0clhQUXhFV3N5NERVd1JwVmhXOXpWa0ZmUmxEaVRsSVJEWUpkQVdrNGY2cnpHYXhLS0RDTWpZYUhiOU9YSXk2dDVfNHBYc3JZRGRveDF0NzlYQnVBd9IBigJBVV95cUxPX3hST2dTQzZqejFNY1VYeFZGaDJPWmJIaFNBWVNoTnlSMzlhdW9FZExBQlpQbjVNaUJYcHl4MWNrejdyVlFhdlRSaUx4Y2VEQWpBYko1LTJ2U1REd19LWnNmaGpTNG83R3JTdEhVb2hkdkh1ZTZ2NFMwWDY4VFo5d1VyUlFfZFV5VVFqN0gybmJEbmNyOTZnOUgyZ1BKY3BlVFIta29rN0g1TEVrUk5xbGYyMzc0clhQUXhFV3N5NERVd1JwVmhXOXpWa0ZmUmxEaVRsSVJEWUpkQVdrNGY2cnpHYXhLS0RDTWpZYUhiOU9YSXk2dDVfNHBYc3JZRGRveDF0NzlYQnVBdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObFZBTmtHOHE5ckZCUzgxSVptNm9vQ1RVYlFHUlRXd0RsSUpOQk12WTdMVHRmY3VieDdLYmN5MUJzNFRfT3VQZlFnSTlrRlRqeDAzQjVHbFJCd0VUaW1kMkR2cVA0c2FCT3A5Uks5OEdhbHhLajE1a2RPd0lFYnZSUUhCNWd0bjljVUV6bFdpU3ZNRzl6NWtwRnlWY0xESzJZb2h1V1BFSl9xazg1bjZORTNZbGZwLUI3YzZHblVJYzRINDdBbHA1bm9BM0FXemhITlHSAdcBQVVfeXFMTWFuRUVvOGYwODdCa2JqU0RFdjVIWF85M2hDa0kyQThiUVlsUDQ2MXczOGl5dUV4V1Q3VWk4OWRpOExfanlkd3NIU1pXTVVBMHJhNmhMYXJoLTA1QVF1eDlaYi1tTDNsQjRnNWt3eW5hdWpfWlVLM2Mwb0hRQ3F0NDY5a2NOMlhpd200eUt3ZTNSWVhZa3VIUTdZZEJlRWlpb2VoY2lWWjc4NXRUUWZtNWdWTTBqcWw5b25PeWNMbV8taE9KRGJMNnc3dkNSY2pWLWVCYzFtRjg?oc=5",
    "n": 12,
-   "text": "Launch headline, Dec 2026: \"AssisTech Foundation, NIEPID Join Hands to Launch India’s First SensATe Centre\" (Deccan Chronicle)."
+   "text": "Launch headline, Dec 2026: \"Tectura India: Building the enterprise digital foundation in the AI era\" (Forbes India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNVW1nZ3QzODh5aTZKdGpsdVE4Q3RHTGJiNVN3ZHhVdnA5S3dLSmtYQlBKU0E2U0hBd3JfbWREZUYtNmVmX2ZFUW9YV0dySzFxU3c5WXA4bHUxbDBKWjF6Yy1jcXNFREozMXBWd0lhcXBCQ0c5a2o3MkpCQlFRSl9LcjJxYXprUzd6UzMxbTA5ZzRHUS13V2tHMTZBcUY1azhTTjNCV3U5Q0J0VDJlSlcxZTZmSmNKM3dhWTdueGxqQzBhMXRiZlFMR0JmbXA4TUpQY1RzdDUzb182OUdsZE1mRFVxMFFyb1pJb05NazBnOW8xamRlNXdjbTFZMFpOOGFZYUl0bXBxUFRiNGptYnNmT21DNVZEYk5jZW1yOTU5Z2t2X2JUQlc2WEFIVWU2U1NIWFlkLTdmZFhsV2tmWW4zZnFIUUJnRFV4Tjhpa3ZQSmVyRS1ic3dMRkZXZU5PcTlLX3pucDhtR084WTNnbTJHVUh3bFk0NGtnb3JuQ0xqN3dUN0FzdDloblFkQ2xRZFFwaTVSMGR30gGbA0FVX3lxTE1vTDVmeFQ4QVl1M1JMdUVfOXNtT0VJUWJVMkdhczJLN3h2bTMtNEgtM2xRdHNhUm1MMUp0QU9xTExjOGxLbnpzY0xtanYwZzFCcUVtdlA2S21IeVVZX3c4TWhNWUlvMEJmdm04N25nQXZZN2RjY0NKbjJTeDQzaXpGaU9ESnhGTXpDall5bXlURkk1Ym9UUHMydTFjT0NiTnZEeE1PNEpqYmxWUnYxcm9jYmh3OEN1RUZPTHJtUTJfS0o1TTkzVVRRY3VZY3lrX0xTZVRUc29VSnRkV0RCeUhxa1ZXbWZ6TjRMMHRuWlpLbFQ4MGtsUDhoREpRZUdCaWtyZEx3Y0dpcGFxSEd4VWdRRlFFUHViVGE2RlJnTDBFRmJWLW83cVRIZHlBYy16RmpWaG5LSWlVbDhjZUV1V3pyZV9aNFRNM0RDMDlYTElMOThFcDRLU1BhdjdwYjZPVzhvazBZdTdCT3FKMjNkQVBpWW5rSC1zUDJUbmZpQ21wWEVGY0hlbktER2JmZm9JY1JnMHBFa29haXpjaw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd0tsanByYXRPaTJnRGlLcHZucGx0VklfczFUVndvcTVyS0RRTXljS05JNGpyOXBKajl0UUlrQU5kNzN1TGdBMDAyemI0OWtnVG9DRS1GTmN1MmVuVWs4SUdNQm95M1RtUVUtRXhwckxmTjlpQWIyY29TT2RXeUNTckdMYjRvTXlvQldzY0FhWk1WLVc3dmY3U0hGcDRPX2xHUVlXaFlmcmx1Skd0MlV5UzNOOXNTbHMxN1VwQUR2NEkzakhxUkJ1QnlB?oc=5",
    "n": 13,
-   "text": "Launch headline, Dec 2026: \"In 1993, basketball coach Jim Valvano helped launch a cancer research foundation with ESPN; 33 years late\" (The Times of India)."
+   "text": "Launch headline, Dec 2026: \"World Gold Council collaborates with Pahle India Foundation to launch ‘Gold Mining in India’ report\" (The Retail Jeweller India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3NZTkVYRzhhSk1rdWU0Q0VkcXd1UHRlWEpBd0xjcWZLSFV3cmxSc01NbW9rRVFDaFdmSV9zWGZ0MmRjRTZqU3E2Qm9XaXZxeXJKVHUxNFVCdEMzXzNhMTc5d0l3emFwczZnTC1yNmtISFdxMnF1NGZxYzNKS3JjMVBVMG5FVVFrWmRncFhGM0Z6aFJRLThaSllENklwNXpWY0RTMzRPY2FaWE9mcWhYOXJQUUJtcmtqTWNXeFVhb9IBvwFBVV95cUxPX3NZTkVYRzhhSk1rdWU0Q0VkcXd1UHRlWEpBd0xjcWZLSFV3cmxSc01NbW9rRVFDaFdmSV9zWGZ0MmRjRTZqU3E2Qm9XaXZxeXJKVHUxNFVCdEMzXzNhMTc5d0l3emFwczZnTC1yNmtISFdxMnF1NGZxYzNKS3JjMVBVMG5FVVFrWmRncFhGM0Z6aFJRLThaSllENklwNXpWY0RTMzRPY2FaWE9mcWhYOXJQUUJtcmtqTWNXeFVhbw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmJiNGFTWVZtd0Z0NzA4V2FrNUsxUWJXdVMzbzV4X09FbC1TSmphU0RaNDhHSkxYTzY2Zi14ZE1FaTRYS2FYVTVFb0J5eTlYX3JYMEVXWEFCRWE4eTJyLTBiRDE3R05XS3IzeENmb1N2WkxWN0cwalFyeHdaeUdmSw?oc=5",
    "n": 14,
-   "text": "Launch headline, Dec 2026: \"GSFC University launches foundation course\" (The Times of India)."
+   "text": "Launch headline, Dec 2026: \"Jahn+cosmetics+india+launch\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMmE2UkVoa19zWHJXZjFORXZNTnAwWkdIeW93SnpTdERlWVZSOFQ5V3hCbV8yY2YzcXFfY2w5M0xjWjJPaU1fZG16Sk5UUlFVdnlLbmhxc2FvSHYybWNId29Ga2tuZEx5UjJ6cVduUGhxUXhXUGJDYXhDd0NkYWY1ank1S0doeW1zSzJHZlFaY2U5dkI0ZHNneHRVcUNKdTVGOHBJbzJfalhNUmtxTzNvcGxud2ViYmc?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Giriraj Singh reaffirms push to transform India’s cotton sector at CCI’s 56th Foundation Day\" (DD News)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYlA4RG14dzBoaGhkVWlSWDM3Q2c4aVMtSDZBMFpYdjg1c0FRQ3U3ODl0akZiaW5iX0NpVXFLUFhsZkJhOXMtY1JOUm5jZ2NSalhGYmItVGVvemtBQlVTb1ZJRVBLZ2x2NkRIQ0oyX0hEaFNFbjdteGVDSUJjSFdpYkdTQS02bUNHUVZ2b0pfekhOcThOaUFkSmgyLWJxbGdzWC1aNWpzQWVzUmtIZHl5akcyOU02LTR1bTM1bkozOXBhWUxpQ1VzczkxZXNGYWpOMVlwU1lEaEdqYWRjaHhENktleGh1RUxuOFg1bkxzRDhmVXpPWkVvSGY4djhVZ9IB_gFBVV95cUxNYlA4RG14dzBoaGhkVWlSWDM3Q2c4aVMtSDZBMFpYdjg1c0FRQ3U3ODl0akZiaW5iX0NpVXFLUFhsZkJhOXMtY1JOUm5jZ2NSalhGYmItVGVvemtBQlVTb1ZJRVBLZ2x2NkRIQ0oyX0hEaFNFbjdteGVDSUJjSFdpYkdTQS02bUNHUVZ2b0pfekhOcThOaUFkSmgyLWJxbGdzWC1aNWpzQWVzUmtIZHl5akcyOU02LTR1bTM1bkozOXBhWUxpQ1VzczkxZXNGYWpOMVlwU1lEaEdqYWRjaHhENktleGh1RUxuOFg1bkxzRDhmVXpPWkVvSGY4djhVZw?oc=5",
-   "n": 15,
-   "text": "Regulation headline, Dec 2026: \"‘Exciting feature,' Kajal Dhochak backs Pro Wrestling League's Power Minute rule; targets Olympic gold at LA 2028\" (Livemint)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZTBvd2VFdDc3cmNzVy16Qi1lZlJkVm44OGRzNC0xQi1yd2lIVGJzQWJUcndObHBDeDdJbEdIS0tYek1FbkFyV2ZOb2J5Umk0UzZWY1J1QnhxSlB3eGhXSm5OWXpRRXZQTW1EOU9TNWR0Ym1IczVWcHByRGRCdl9kajRMcmtnVENic1hycUR3UVd1UWp2QkhNR1UxaEtRZmhwdmZ2NXFqVTlWOEs2bmlzbkgzaVIzcWNRRXJCdHdHeElNMXdfQTRSNk9FWENnNGVYV1FNZFRfWTZEemdCcGhVeDFLNjLSAeoBQVVfeXFMUFNua1I4WkVVMVpWNndqTUJlNFdEUkM0ZmhtVlNzRE9xVG8yNElVWVFrWlNfMTRsMU1kMXRqdjBnWHZ6ejQtd0pITURFOWZYckFXckZTOTMwMjlVRW1xTWtlVFNhcmZkWm5jbHVaZDNrRjVoRXkxZEZkcU85VGt3ZzRxOUJud3pZb0VkbmgzNWtOZnhsNFdMbURCVnV5cl82eDJNeFI1YUR5RTlCYzl4Y2g5YUpnTU4yYXJoRHJrTUlrYWVpdENtTnZSRFdwTDhaT1dzREZJdmgyelUzSUVJdk53MG5wRGd3UFR3?oc=5",
    "n": 16,
-   "text": "Regulation headline, Dec 2026: \"Power Minute rule encourages wrestlers to think differently, take risks: Kajal Dhochak | Hindustan Times\" (Hindustan Times)."
+   "text": "Regulation headline, Dec 2026: \"‘Exciting feature,' Kajal Dhochak backs Pro Wrestling League's Power Minute rule; targets Olympic gold at LA 2028\" (Livemint)."
   },
   {
    "link": "#entrants",
    "n": 17,
-   "text": "In the last 12 months the database holds 16 funding, M&A or IPO headlines and 13 new brands named for Makeup and colour cosmetics."
+   "text": "In the last 12 months the database holds 38 funding, M&A or IPO headlines and 20 new brands named for Makeup and colour cosmetics."
   }
  ],
- "facts_hash": "58d9890a1c69",
+ "facts_hash": "f7a7c5cf0771",
  "id": "makeup",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    17
+    1,
+    2
    ],
-   "text": "In the last 12 months, the database holds 16 funding, M&A or IPO headlines and 13 new brands named for Makeup and colour cosmetics."
-  },
-  {
-   "facts": [
-    10,
-    6
-   ],
-   "text": "Sugar Cosmetics raised Rs 144 Cr at Rs 755 Cr valuation in Sep 2026, while Blur India Cosmetics raised funds in a Seed Round led by The Chennai Angels in Dec 2026."
+   "text": "Research output on Indian consumers of Makeup and colour cosmetics changed +79% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Cosmetics' dropped -35%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name quality and performance (12 papers), sustainability and ethics (10 papers), brand image, trust and loyalty (8 papers), and price and affordability (5 papers) as the most often drivers of buying."
+   "text": "According to research findings, brand image, trust and loyalty (50 papers), quality and performance (46 papers), sustainability and ethics (44 papers), and social media and influencers (35 papers) are the most often named drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Nykaa (5), Reliance Foundation (5), Tira (4), Razorpay (4), Reliance Retail (3), and SLF (3)."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 38 funding, M&A or IPO headlines and 20 new brands named for Makeup and colour cosmetics."
   }
  ]
 }

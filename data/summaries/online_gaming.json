@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T12:50:49+00:00",
+ "at": "2026-12-29T15:32:52+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -33,14 +33,14 @@
    "text": "Funding headline, Apr 2026: \"Spill Games raises $3.1 million to build a systems-led global mobile gaming company from India\" (Storyboard18)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUdnS0ZaU2o5SU8wODNHOHFyTXZNcHVaNF85dHNEazJQSlI2ajA4V1R3SjVpdF9MajdfQmlsYXlCc2RhVnNybG1oaFdzVFpDZ2I2VkFTeHBoaUtfc0hRR3J5bG1DOERacUNWOVllWUc2ZXpxRDhwLWx4YVJIMHVTYm4ta2J1WVBuOFNILXRONVdPVV9pWUFPYmRiaWNGZG9FVG9qNXNB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUdnZHJyNFJyVnFvZVo2LWs2b0tmVWVmcEVXZkZEd0IzTktLU2ZYWEJvc0pEMDV4SlJCdmJ0cUNLZnIyVFJSNE1Jd0lxOEJ2REpPS1Z1ajYwZnZjdFFDcFdfb1dfRVp5Z3lkMGh2bmxycFNfbjh3UDZRT2xfYlRFVGZiQkRYT0lnc1d0YUlmY1VFTkFuYklDMzRuUXNQcGh3R052VXgxRkhJd09qeVROeU1Md3RzS1k?oc=5",
    "n": 7,
-   "text": "Regulation headline, Dec 2026: \"India Redefines Online Gaming: Ban and Challenges for 2027 | Analysis - SoloAzar International\" (www.soloazar.com)."
+   "text": "Regulation headline, Dec 2026: \"Infosys, NHAI, online gaming firms among top companies linked to GST irregularities: Govt\" (IBTimes India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVGFLZy1MYXNyMkxuNjFqUXd1VlF0bEo3TDhuV2pDWjlDLWYzQi1keVM2V3RpQy1oR09oRjMxdElMOWZoODNsWFUwc1ZLNmppZVlwRG8wX1dScXB4UHpuVENrMmItek1xbF8xeGhNdVFhZ05OaGFzaTNBdzJsZ1FINWtPVjg0b0ZZZ0ZLakVxLXFuWldwcWMzYjkyT0IyRERNZklTYi04MjNUR1JFT3VvQnQ2dndtM1plSjQyRFhkS0UwT3hrTmNlMktwcTN4ZmxQckVSWWhraVJJX1dndzFMX2syaG96b0hHWWJWbzVjbFFEMzh40gH6AUFVX3lxTE1fMkloLWluWktISWZiRUNTbVJMMGs5Tm92N2pKUXVFWlNycGZZY2t2TEUxQndkUko1TFRmM000TGJCeDRscmRTbS1sTEoxamxTdHVFdk5xcFhnS2RtTFFwV1FyRzVTLU14Tm5ud2R6UG1xczBFQXo4RlozNUx3UEJDYnZZQVZrdUZsanVCWEpXT3JvXzlBZnJGTWtjVVpfYmI5cXRwYnMtbF8zamFKNi14MDRWdzh5OTdBYXZVblBEQXd6T3RES292eFgtMjAwUlZDOGE5cm1FRUxRc2dKQUR3eEVYcXdWTVhEZXcxTm9PUGJNSWVsNWtpNWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZUdnS0ZaU2o5SU8wODNHOHFyTXZNcHVaNF85dHNEazJQSlI2ajA4V1R3SjVpdF9MajdfQmlsYXlCc2RhVnNybG1oaFdzVFpDZ2I2VkFTeHBoaUtfc0hRR3J5bG1DOERacUNWOVllWUc2ZXpxRDhwLWx4YVJIMHVTYm4ta2J1WVBuOFNILXRONVdPVV9pWUFPYmRiaWNGZG9FVG9qNXNB?oc=5",
    "n": 8,
-   "text": "Regulation headline, Oct 2026: \"‘Big relief’ for online gaming: Sanjit Bangar flags sharp GST demand cuts, no director penalties\" (Business Today)."
+   "text": "Regulation headline, Dec 2026: \"India Redefines Online Gaming: Ban and Challenges for 2027 | Analysis - SoloAzar International\" (www.soloazar.com)."
   },
   {
    "link": "#entrants",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Online and mobile gaming."
   }
  ],
- "facts_hash": "390374c3d862",
+ "facts_hash": "fde91a10a85d",
  "id": "online_gaming",
  "model": "qwen3.5:9b",
  "sentences": [

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T13:09:48+00:00",
+ "at": "2026-12-29T14:39:53+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Dabur Chyawanprash (5), Kapiva (4), Forest Essentials (4), AIIA (4), Amway India (3), ACE Veda (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: AIIA (5), Forest Essentials (5), Dabur Chyawanprash (5), Kapiva (4), Amway India (3), Estée Lauder (3)."
   },
   {
    "link": "#entrants",
@@ -88,7 +88,7 @@
    "text": "In the last 12 months the database holds 8 funding, M&A or IPO headlines and 5 new brands named for Ayurveda and traditional wellness."
   }
  ],
- "facts_hash": "244972b2e8c9",
+ "facts_hash": "71c689ab2dc1",
  "id": "ayurveda",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -109,7 +109,16 @@
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Dabur Chyawanprash (5), Kapiva (4), Forest Essentials (4), AIIA (4), Amway India (3), and ACE Veda (2)."
+   "text": "Companies named most often in business headlines in the last 12 months include AIIA (5), Forest Essentials (5), Dabur Chyawanprash (5), Kapiva (4), Amway India (3), and Estée Lauder (3)."
+  },
+  {
+   "facts": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "text": "M&A headlines from Mar 2026 to Jul 2026 mention 'Estée Lauder to acquire Ayurveda brand Forest Essentials', 'Emami acquires 100% stake in Axiom Ayurveda', and 'Marksans Pharma acquires German OTC distributor ABCnow GmbH for €892,384'."
   },
   {
    "facts": [

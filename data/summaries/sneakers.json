@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T13:50:29+00:00",
+ "at": "2026-12-29T15:46:39+00:00",
  "dropped": 1,
  "facts": [
   {
@@ -15,7 +15,7 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Comet (13), Gully Labs (3), Zaydn (3), adidas Originals (2), Myntra (2), CHK (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Comet (18), Gully Labs (4), Zaydn (3), adidas Originals (2), Myntra (2), Chupa Chups (1)."
   },
   {
    "link": "#entrants",
@@ -48,48 +48,67 @@
    "text": "Funding headline, Sep 2026: \"Exclusive: Sneaker brand Comet raising Rs 99 Cr at over 3X valuation premium\" (Entrackr)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUUs4ejhYdnMwWTc4ejFrYk9kVmhGNGROUTJ1TGt2aG1vZVFlYnFmN2Vmc21Yd09OT1pwZ3Yzd2lfN0VOMEw3azFuMXNWSERTcV9GOGJ1SmVFbXhJQ1h1bHJNUmRmY0hOR0U3MHh5UkZObUduY2pOWnMtYWFmdENIX2pnZjR4TFl5XzB5UmRkNU1hZ044YlpUMEdqaUxsalFuV05WMjhJU1pvSTg3N3JpVzZuLUJpUlhWZTJnTURSTFo5UENfbXJKb2hYTGhJaWM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDR2aE1WaGVuTS1xNFlEXzlKQjlTcm5DeGhNZFlITFRrWkdQWkw3MHYtdEVtamtpSm1FUjhYU3pDSGpjYmtSUUkxMXgwQkh5Ylo5MEdyenBCUk1wbndQai1XMmhMamxNUDRGWDM1TDRoX1RQWUg0cmNxTi1HdUluTlNQTnFFNUxxWXF0ZThyNUk1TEZmV3huZWZpLUZ0RHpYdEZZWkxUdEdzLUtmLV9WdTFRdUd4NmNlUVJUMTRCb0IxdDA1WHVLNVJNU0k2Zw?oc=5",
    "n": 10,
-   "text": "Launch headline, Sep 2026: \"Homegrown Footwear Brand Comet Introduces Delhi-Inspired Dilli Sneaker\" (Indian Retailer)."
+   "text": "Launch headline, Dec 2026: \"Chupa Chups Enters Sneaker Culture with Exclusive Footwear Launch in Gurugram\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeFZPUVRmVGpENWRNdE11cGY4NFdnNGlsVl9PZFJCTzlycXlPdlhYMHVOSWZEQkMxZEt2aFFGckUtUGtHN2Z3dWwyd2x4QVdCUWVsSGxKejJjem5vQ3FTMU5iUDlmWVhubi1iSDB1T1ZsWnk1MXRoVkFSLVlSWFRoanVQZXNoYUVaakVqRFk2bWhyVFM0SGFjU3FqQ1U0a01NUDZoejBPOFBQOXItVXZvOFpkOC04QlJBRy1RdVF3SndMcmxPNklRaXF3?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Comet Partners with Marvel to Launch Character-Inspired Sneaker Collection\" (Indian Retailer)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa3p4bjZ6VWFzRmVvUVVneGFtNzkyMlIwM3VDTXFhTEhkX1lzZlowd3dLb3o3b24xUGpLY3ItMERhS0xsSGRiV2VYSDhXV0pyQmxQUUl6cExLNGpHemNaMERVckpBY0ZhajZ6MjNQdFlLSjlBcXpTN0YtMXpZN0NuUHFZTi1HclhyZFpfeXlFWQ?oc=5",
+   "n": 12,
+   "text": "Launch headline, Nov 2026: \"Comet launches Astra in Lace, its first women-exclusive sneaker\" (MediaBrief)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUy0yVm1QVXdLZC1BUGFrb095YmJ2c1N3b05XSUNyQy1uNlBtY1Q5WGlkR1VEc2hoTS0tVlQ2RjZaYXRWSGZqaUYwZmcyZEp6NWI5TVQtMFFqalp4c0Rzb21KRHFlTUxJWlFtUmJlbWlzVEdvTVhrdE1pbjdndWNCYUgtbE9VWnY3SmdFU3JqMkFlbVJTaElNR3NqUUtvNVYyMlZLUGxCc1lpRWNhZWFfVlc5ZmdlV2ZBcHN4Nk5UWUdzbUNhRUhJMlFvM0w0TzYtMnhTcVNHcHRrV0lwT2dwalRJczRDb0ZMRU1qVjhoTVRaTml0R3R6NUpQNmdHbVdUS2lrYdIBiwJBVV95cUxOd0EwVkFxNTB4bG5JdDQ2STFFSjBtLXZiVXlaRC1QcUVTLUdPakdIXzMwY3h1ZXV3RnJyZlN5VXg2d1BYUXFzeUJEeTE3SmY1bXF5UGk5TlBBTE5ITHdSWDhrTlZVZURtbW5xenpRcnNNRENwWThVS2kzRS1VWEhEOWV1OFV2ZDBHMzk4VUpaakdhT2lnZTZCX2RITXNLaFQwSEdSbWN6enBBWm1PQnAxc1Q2eXpwM0xoWkFsV1k5eC1XZzMyNWJXMVFyWjlXVS1yM1dvSEVYM3lRM1p0V05zZ2xWWHA4X29ieUwyeXBKSEx5WTAzX1JWdFZZMEZNeU1EdVdUS002clYyakU?oc=5",
+   "n": 13,
+   "text": "Launch headline, Oct 2026: \"Royal Challenge Packaged Drinking Water Unveils a Limited-Edition Sneaker Designed by Gully Labs for Those Who Choose Bold\" (ANI News)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNXVSbGVVbjd2R1laZXFlSlQtQW11NjMzVTVlOGhVVXkwNUVtTDdjaTFrVG9OS2VvT0pMbkYwaGF0TFM5VjJYRHYtRUpSYWFnM05TR2lJSHRLOUxDVDl1MDV6UHVLcVA1RmJMWlVvNGZ0elBtRUlXcDdTaURDd05kbkROSGRQSXUwdk5vRjRoejU3cG1qU2ptRXJqbVhTLVhFa0piTEEtZ05oNXUzRjdnOWN1TF9oalZpR1h5S3RCc3ZIZWczeTJVbTQyWUF1YnoyMWhINVRKUUVSbDAzTzlnOGJwT1lyUzNpcFJOcXRR0gHzAUFVX3lxTE9VWDllSktMWG45ZlRUMVZtTTVlZ1JyLWlZeWJWcC16cHc4b05JUGNzM3lqWTEweXhtREl5aTJJN2pGSU5XclJfcWJVTlNUYlBxQ2hRMUNvYURacUd2YjJCdmNwem5HNllNRG5NYUpUSURBTko3WkpWYTllWUJLNmxjWTBaeW1pRmVNNV9id1BzOUZDSEVmbVhxRjl4YmMwLTRwell1RzNzNnJ3M2dtX0R2X3l5TG1wMzdSbTYzUVBVM3MtOF9waW9UUEc0LUJMSGpUNjI0UTZuRENyUHhGV2JhMERPOXp6dkJINjRnUVNoRkFsMA?oc=5",
-   "n": 11,
+   "n": 14,
    "text": "Regulation headline, May 2025: \"How new age sneaker label Gully Labs is eying to become a Rs 100 cr brand\" (ET Retail)."
   },
   {
    "link": "#entrants",
-   "n": 12,
+   "n": 15,
    "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 7 new brands named for Sneakers."
   }
  ],
- "facts_hash": "6ffebf9fa403",
+ "facts_hash": "9b5615301cd7",
  "id": "sneakers",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    3,
+    4,
+    15
+   ],
+   "text": "Other active companies include Gully Labs, Zaydn, adidas Originals, Myntra, and Chupa Chups, with new brands like Tether, Almost Gods, Nexus, Comet, and Gully Labs appearing in headlines."
+  },
+  {
+   "facts": [
+    12,
+    11
+   ],
+   "text": "Comet also launched its first women-exclusive sneaker Astra in Lace and partnered with Marvel for a character-inspired collection."
+  },
+  {
+   "facts": [
+    10,
+    13
+   ],
+   "text": "Chupa Chups entered the market with an exclusive footwear launch in Gurugram, while Royal Challenge released a limited-edition sneaker designed by Gully Labs."
+  },
+  {
+   "facts": [
     1
    ],
-   "text": "In the last 12 months, 119,739 readers viewed the English Wikipedia article 'Sneakers', which performed 11 points better than a typical product that changed -27%."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "The most active companies named in business headlines are Comet (13), Gully Labs (3), Zaydn (3), adidas Originals (2), Myntra (2), and CHK (1)."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "New brands include Zaydn (Aug 2026), Tether (Jun 2026), Almost Gods (Jun 2026), Nexus (May 2026), Comet (Apr 2026), and Gully Labs (Jan 2026)."
-  },
-  {
-   "facts": [
-    12
-   ],
-   "text": "The database holds 11 funding, M&A or IPO headlines and 7 new brands named for Sneakers in the last 12 months."
+   "text": "Research indicates that Sneakers performed 11 points better than a typical product, outperforming the median product which changed -27%."
   }
  ]
 }

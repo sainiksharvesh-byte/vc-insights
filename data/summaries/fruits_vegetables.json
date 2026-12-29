@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:22:58+00:00",
+ "at": "2026-12-29T15:09:20+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Handpickd (1), Science-Less (1), GSP Crop (1), CTPR insecticide (1), Origin Fresh (1), Bartronics India (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Handpickd (1), Science-Less (1), GSP Crop (1), CTPR insecticide (1), Origin Fresh (1), BigBasket (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNmxsc20tbEROT01mTkE3d2U3cEZrUU1JZ3Myb1o5Y1NUQ0FpVjAweHJTX1ZNT1RnMWl2MnFYRUFoV250T0JCUFhNSW82dkNQc0NzMENxUnZhRXg1eUxSakF1UVhERGRGQ2s5bzdXb0dsdEdqUEpCa0FXOThQZVAtck5OQUswTUp1aHo0TGFjSkV3NFYwZ29zSURSS09rMHFzcUlhRHNOZ3hCZ1RHTjN1M0lfb1owT2FOR2h3UWEyT1pVMUNtajJXNS1jaHc4c21IeFFFVzNIcTJZZERFUGVyNw?oc=5",
@@ -38,7 +38,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Fresh fruits and vegetables."
   }
  ],
- "facts_hash": "5f14b18bf606",
+ "facts_hash": "c85aee71c8b0",
  "id": "fruits_vegetables",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -52,21 +52,26 @@
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (46 papers), health and safety (39 papers), price and affordability (31 papers), and quality and performance (27 papers)."
+   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (46 papers), health and safety (39 papers), price and affordability (31 papers), and quality and performance (27 papers)."
   },
   {
    "facts": [
-    4,
     5,
     7
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline involving Bartronics India receiving approval to acquire 51% stake in Fresh Produce Aggregator Ayou, and 0 new brands named for Fresh fruits and vegetables."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline regarding Bartronics India receiving approval to acquire 51% stake in Fresh Produce Aggregator Ayou."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Handpickd (1), Science-Less (1), GSP Crop (1), CTPR insecticide (1), Origin Fresh (1), and BigBasket (1)."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Produce' was 21,397 in the last 12 months, which is -22% vs the 12 months before, so Fresh fruits and vegetables did 5 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Produce' numbered 21,397 in the last 12 months, showing -22% vs the 12 months before."
   }
  ]
 }

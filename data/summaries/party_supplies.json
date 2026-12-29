@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T18:08:13+00:00",
+ "at": "2026-12-29T15:34:14+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Amazon India (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Amazon India (1), Oyo (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS09DVW4tNVI4c0dWbnVEVFVNMmtrb2k5VTJBZnhjQldxR2tMVDF0WWRNbU9wUzF2MWdoN052RWJMenY3QmQzVlhTTzNBUXI3NVhnMzJQODRjU05Oc3VtRWlfUmM2YVB2eUhockowaGFmYzhxV3BlODdxOWZjRGlPUUNLSl9WOTc5V1ZLR0FwWXBPY1RaNjZERHJrOWpsd29aclJyLTlWWndGMVhLUy1OcGZsbXhqQm1PamQyTTdyT0VXcW5ZanpId1laRUd4NjJCVDZsZTVjd3pRM1doOVllOHVncHfSAesBQVVfeXFMTm5TR19mVnk1YUIxQ2xBZXZkanRaQ1diaG00TzhfTG5EZ0ZKRWh0cWVsci10c3dRLXlmVnRHYnJjSzg5QXE1NGlZZzlnUU1XN3k1X2ZqVzJ6a2tycjBXZmRjLVF4SjlnODdiTEVoeFFtTGN1WmZVV3ctWVhYVUh6dGNtYXpJOU51dFN2dFRieG0ydlVUdW1sUTlfTjVIWHJudDVKZ3pwYWhTSU1jQUdCSmFoNzl6SWJldzFpQnQ4VFJzNmNyRHNmRlQ5OWVBSXM5emdUWHJRS0JGdnI3NjRzVnFTRmwyd3RHblBvWQ?oc=5",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Party supplies and decorations."
   }
  ],
- "facts_hash": "afed1275bc03",
+ "facts_hash": "b251da52c9fe",
  "id": "party_supplies",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,19 +41,19 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Balloon' was 82,950 in the last 12 months, representing -18% vs the 12 months before."
+   "text": "Readership of the English Wikipedia article 'Balloon' was 82,950 in the last 12 months, showing a -18% change versus the previous 12 months."
   },
   {
    "facts": [
     1
    ],
-   "text": "Party supplies and decorations did 9 points better than a typical product while the median product changed -27%."
+   "text": "Party supplies and decorations performed 9 points better than a typical product while the median product changed -27%."
   },
   {
    "facts": [
     2
    ],
-   "text": "Amazon India is the company named most often in business headlines in the last 12 months."
+   "text": "Companies named most often in business headlines in the last 12 months are Amazon India (1) and Oyo (1)."
   },
   {
    "facts": [

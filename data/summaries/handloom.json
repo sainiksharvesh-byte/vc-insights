@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T13:47:25+00:00",
+ "at": "2026-12-29T15:13:10+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Weaves of India (1), Tulo (1), Swadha (1), Femina Miss India (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: NDDB (1), Weaves of India (1), Tulo (1), Swadha (1), Femina Miss India (1)."
   },
   {
    "link": "#entrants",
@@ -43,9 +43,9 @@
    "text": "Regulation headline, Mar 2025: \"Delhi Label Hindostan Archive’s Distinctive Menswear Is Handwoven & Homegrown\" (Homegrown)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM2RDVGROMXBZLTBaZC1EREpxS0Jod2FJaHFoU0xILVRuVEJIbjBxTzFqajNKcDNQTDVOckh4dDlVZllhRnlaUkZJbVRpdU9TSFF3SENoazBfN1hWaEhLeFVxWHVDZVdCQV8ydzlBYU1SNGJZcFlCZWtsR0lGUTV1M3RQWFFxU3daNVdiS09CemRta3BoOVZGa0dPTE5NVnZldWp3NkdMMktSX3JBbGt6WmRpRHR0blA4X1pZTFZQZHBVcmtQNW1MNEFHNXpuOERBOFRIaNIB2wFBVV95cUxPZ0ZfdUpaY0Z2Y2QyNnlJRFlPVko5UWJ6b3Vmbkd2TndIQlEybGdaaUsyenplTVlVbXd5QnBmdk12TEUwR1hKU0JCNGhHS2U3eDFqV2JMRkNGQUJEZmRWdWNRdmJWTXlFRGZTbHV6S0l6TGUtc1RCeFhhbkZ5R0xha1FfYXBIX1g0c0hWLXVlMm4yV0JEMktGOU84YjFBU1dSN2JQeHRLWnBad3c2M0N2NHJNVzVkbFBVMnVzSmtJbXRxRDJXV2dXdmw2UnA3d2NtLWRGTGdiek16X2s?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFVBWHd2ck1KSW1qVGxVTVVzbnJxck5pT1V1aFYxc3ZmTUl5dkFQTk02bXJaSmxORnZOOGE3eTl4RDMxejR0elNvQ2tHZklpSl9IZXRXb2tJanV3X0VsaHZZZkZIYVNpOTI2VDVWX2NBSU5HOTJ5WFl6QXlXUTBfdVg4ZWdrR000aGN3bXdJQkhnQ2hnYmhVUTdoWncwTU94dE5MZWxCQ0s1SDlVdTdYNHJB?oc=5",
    "n": 9,
-   "text": "Regulation headline, Jan 2024: \"Delhi HC bans website illegally selling ‘Ram Mandir Prasad’ under ‘Khadi’ brand\" (The Hindu)."
+   "text": "Regulation headline, Jan 2024: \"Delhi High Court Cracks Down On Misuse Of 'Khadi' Brand In Ram Mandir Prasad Scam\" (LawChakra)."
   },
   {
    "link": "#entrants",
@@ -53,7 +53,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Handloom and handicraft textiles."
   }
  ],
- "facts_hash": "f4161251640c",
+ "facts_hash": "33177e6dd979",
  "id": "handloom",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -71,16 +71,22 @@
   },
   {
    "facts": [
-    4,
-    5
-   ],
-   "text": "Brands the news calls new in the last 12 months include Tulo (Jun 2026), while companies named most often in business headlines are Weaves of India (1), Tulo (1), Swadha (1), and Femina Miss India (1)."
-  },
-  {
-   "facts": [
     10
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Handloom and handicraft textiles."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months include Tulo (Jun 2026), while companies named most often in business headlines are NDDB (1), Weaves of India (1), Tulo (1), Swadha (1), and Femina Miss India (1)."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Khadi' were 31,768 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Handloom and handicraft textiles did 4 points worse than a typical product."
   }
  ]
 }
