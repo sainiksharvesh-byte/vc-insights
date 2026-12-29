@@ -242,62 +242,74 @@
  "bath_body": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "bath_salts_scrubs": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "batters": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "beard_care": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "beauty_ecommerce": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "beauty_services": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "beer": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "besan_sooji_poha": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "bicycles": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "bike_taxis": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "birds_small_pets": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "biscuits": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2025-12"
  ],
  "bnpl": [
   "biz:2026-09",
@@ -475,6 +487,9 @@
  "brand:amazon kindle direct": [
   "1y"
  ],
+ "brand:amazon minitv": [
+  "1y"
+ ],
  "brand:amazon pay": [
   "1y"
  ],
@@ -566,6 +581,9 @@
   "1y"
  ],
  "brand:apple india": [
+  "1y"
+ ],
+ "brand:apple music": [
   "1y"
  ],
  "brand:apple pay (nfc)": [
@@ -916,6 +934,9 @@
  "brand:coca-cola india": [
   "1y"
  ],
+ "brand:colors": [
+  "1y"
+ ],
  "brand:comet": [
   "1y"
  ],
@@ -995,6 +1016,9 @@
   "1y"
  ],
  "brand:digit insurance": [
+  "1y"
+ ],
+ "brand:district": [
   "1y"
  ],
  "brand:district by zomato": [
@@ -1513,6 +1537,9 @@
  "brand:ikea india": [
   "1y"
  ],
+ "brand:imax": [
+  "1y"
+ ],
  "brand:imobile pay": [
   "1y"
  ],
@@ -1588,6 +1615,9 @@
  "brand:jio finance": [
   "1y"
  ],
+ "brand:jiocinema sports (ipl/cricket)": [
+  "1y"
+ ],
  "brand:jiomart": [
   "1y"
  ],
@@ -1598,6 +1628,9 @@
   "1y"
  ],
  "brand:jiostar": [
+  "1y"
+ ],
+ "brand:jiostar (jiocinema/hotstar)": [
   "1y"
  ],
  "brand:jockey": [
@@ -2065,7 +2098,13 @@
  "brand:nestlé india": [
   "1y"
  ],
+ "brand:netflix": [
+  "1y"
+ ],
  "brand:netflix india": [
+  "1y"
+ ],
+ "brand:netflix india originals": [
   "1y"
  ],
  "brand:netmeds": [
@@ -2368,6 +2407,12 @@
  "brand:pret a manger": [
   "1y"
  ],
+ "brand:prime originals": [
+  "1y"
+ ],
+ "brand:prime video": [
+  "1y"
+ ],
  "brand:pringles": [
   "1y"
  ],
@@ -2653,6 +2698,9 @@
  "brand:sony india": [
   "1y"
  ],
+ "brand:sony music": [
+  "1y"
+ ],
  "brand:sonyliv": [
   "1y"
  ],
@@ -2665,10 +2713,16 @@
  "brand:spinny": [
   "1y"
  ],
+ "brand:spotify": [
+  "1y"
+ ],
  "brand:spotify india": [
   "1y"
  ],
  "brand:stable money": [
+  "1y"
+ ],
+ "brand:stage": [
   "1y"
  ],
  "brand:standard chartered": [
@@ -2717,6 +2771,9 @@
   "1y"
  ],
  "brand:sun pharma (revital h)": [
+  "1y"
+ ],
+ "brand:sun tv": [
   "1y"
  ],
  "brand:suntory global spirits": [
@@ -2857,6 +2914,9 @@
  "brand:tim hortons": [
   "1y"
  ],
+ "brand:times of india": [
+  "1y"
+ ],
  "brand:times of india (bccl)": [
   "1y"
  ],
@@ -2933,6 +2993,9 @@
   "1y"
  ],
  "brand:united spirits (diageo)": [
+  "1y"
+ ],
+ "brand:universal": [
   "1y"
  ],
  "brand:upgrad": [
@@ -3016,6 +3079,9 @@
  "brand:walmart (flipkart parent)": [
   "1y"
  ],
+ "brand:warner bros": [
+  "1y"
+ ],
  "brand:wellbeing nutrition": [
   "1y"
  ],
@@ -3082,6 +3148,9 @@
  "brand:youbella": [
   "1y"
  ],
+ "brand:youtube": [
+  "1y"
+ ],
  "brand:youtube india": [
   "1y"
  ],
@@ -3128,6 +3197,9 @@
   "1y"
  ],
  "brand:zomato": [
+  "1y"
+ ],
+ "brand:zomato district": [
   "1y"
  ],
  "brand:zomato everyday": [
