@@ -1535,6 +1535,12 @@
   "name": "Camlin Fine Sciences Limited",
   "symbol": "CAMLINFINE"
  },
+ "INE052I20024": {
+  "board": "main",
+  "listed": "2026-12-28",
+  "name": "Camlin Fine Sciences Limited-RE",
+  "symbol": "CAMLIN-RE1"
+ },
  "INE052T01021": {
   "board": "main",
   "listed": "2024-04-10",
@@ -8339,6 +8345,12 @@
   "name": "Emmvee Photovoltaic Power Limited",
   "symbol": "EMMVEE"
  },
+ "INE1CBG01019": {
+  "board": "sme",
+  "listed": "2026-12-29",
+  "name": "Eco Fuel Systems (India) Limited",
+  "symbol": "ECOFUEL"
+ },
  "INE1CCX01012": {
   "board": "sme",
   "listed": "2025-10-01",
@@ -8608,6 +8620,12 @@
   "listed": "2026-08-28",
   "name": "Tempsens Instruments (India) Limited",
   "symbol": "TEMPSENS"
+ },
+ "INE1L8901028": {
+  "board": "main",
+  "listed": "2026-12-28",
+  "name": "Anjali LabTech Limited",
+  "symbol": "ANJALILAB"
  },
  "INE1M2N01020": {
   "board": "main",
@@ -19492,6 +19510,12 @@
   "listed": "2026-04-20",
   "name": "Shri Krishna Devcon Limited",
   "symbol": "SHRIKRISH"
+ },
+ "INE997Y01035": {
+  "board": "main",
+  "listed": "2020-04-29",
+  "name": "Mittal Life Style Limited",
+  "symbol": "MITTAL"
  },
  "INE998H01012": {
   "board": "main",
