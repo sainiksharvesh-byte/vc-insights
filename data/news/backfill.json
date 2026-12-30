@@ -314,17 +314,20 @@
  "bnpl": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "board_games": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "body_lotion": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "body_mist": [
   "biz:2026-09",
@@ -451,7 +454,13 @@
  "brand:amazon": [
   "1y"
  ],
+ "brand:amazon auto": [
+  "1y"
+ ],
  "brand:amazon basics": [
+  "1y"
+ ],
+ "brand:amazon basics car care (softspun/shinexpro)": [
   "1y"
  ],
  "brand:amazon basics electronics": [
@@ -622,6 +631,9 @@
  "brand:au small finance bank": [
   "1y"
  ],
+ "brand:audi": [
+  "1y"
+ ],
  "brand:aurelia": [
   "1y"
  ],
@@ -775,6 +787,9 @@
  "brand:blusmart": [
   "1y"
  ],
+ "brand:bmw": [
+  "1y"
+ ],
  "brand:boat": [
   "1y"
  ],
@@ -799,6 +814,9 @@
  "brand:borosil": [
   "1y"
  ],
+ "brand:bosch": [
+  "1y"
+ ],
  "brand:bose": [
   "1y"
  ],
@@ -806,6 +824,9 @@
   "1y"
  ],
  "brand:box8 / mojo pizza": [
+  "1y"
+ ],
+ "brand:bridgestone": [
   "1y"
  ],
  "brand:britannia": [
@@ -824,6 +845,9 @@
   "1y"
  ],
  "brand:burger king india": [
+  "1y"
+ ],
+ "brand:byd": [
   "1y"
  ],
  "brand:café coffee day (ccd)": [
@@ -1204,6 +1228,9 @@
  "brand:flipkart": [
   "1y"
  ],
+ "brand:flipkart auto accessories": [
+  "1y"
+ ],
  "brand:flipkart axis bank card": [
   "1y"
  ],
@@ -1372,6 +1399,9 @@
  "brand:hawkins cookers": [
   "1y"
  ],
+ "brand:hdfc": [
+  "1y"
+ ],
  "brand:hdfc amc": [
   "1y"
  ],
@@ -1451,6 +1481,9 @@
   "1y"
  ],
  "brand:homely": [
+  "1y"
+ ],
+ "brand:honda": [
   "1y"
  ],
  "brand:hopscotch": [
@@ -1688,6 +1721,9 @@
   "1y"
  ],
  "brand:khan academy": [
+  "1y"
+ ],
+ "brand:kia": [
   "1y"
  ],
  "brand:kidzee": [
@@ -1960,6 +1996,9 @@
  "brand:melorra": [
   "1y"
  ],
+ "brand:mercedes-benz": [
+  "1y"
+ ],
  "brand:metro brands": [
   "1y"
  ],
@@ -1973,6 +2012,9 @@
   "1y"
  ],
  "brand:michael kors": [
+  "1y"
+ ],
+ "brand:michelin": [
   "1y"
  ],
  "brand:milton": [
@@ -2186,6 +2228,9 @@
   "1y"
  ],
  "brand:officer's choice": [
+  "1y"
+ ],
+ "brand:ola": [
   "1y"
  ],
  "brand:ola cabs": [
@@ -2596,6 +2641,9 @@
  "brand:sbi card": [
   "1y"
  ],
+ "brand:sbi life": [
+  "1y"
+ ],
  "brand:sbi life insurance": [
   "1y"
  ],
@@ -2666,6 +2714,9 @@
   "1y"
  ],
  "brand:skechers india": [
+  "1y"
+ ],
+ "brand:skoda": [
   "1y"
  ],
  "brand:sleepwell": [
@@ -2944,6 +2995,9 @@
  "brand:tommy hilfiger": [
   "1y"
  ],
+ "brand:toyota": [
+  "1y"
+ ],
  "brand:treebo": [
   "1y"
  ],
@@ -2956,10 +3010,16 @@
  "brand:turtlemint": [
   "1y"
  ],
+ "brand:tvs motor": [
+  "1y"
+ ],
  "brand:tvs motor company": [
   "1y"
  ],
  "brand:twinings": [
+  "1y"
+ ],
+ "brand:uber": [
   "1y"
  ],
  "brand:uber india": [
@@ -3062,6 +3122,9 @@
   "1y"
  ],
  "brand:vogue eyewear": [
+  "1y"
+ ],
+ "brand:volkswagen": [
   "1y"
  ],
  "brand:voltas": [
