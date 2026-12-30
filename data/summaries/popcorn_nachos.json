@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:46:38+00:00",
+ "at": "2026-12-30T14:19:28+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -15,7 +15,7 @@
   {
    "link": "#entrants",
    "n": 3,
-   "text": "Brands the news calls new in the last 12 months: Doritos (Jul 2026)."
+   "text": "Brands the news calls new in the last 12 months: Doritos (Jul 2026), Khloud (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa3lDVkZUeXhVbFZ2ajhGQzJZU3QyQUJkbU9Bakdqd0hKS3F2OFZ5Qi0zemhVMmlWNldXcVFGRi1IU3RlMDA1NFZQYzJ6UkpuU2FXVlZ1TjFDV0dibGpicmtyVFFfOFlLNThnSDhFY3NGdTVkUVhEV0Rxbm4yZGtEbWlYVi1TUEtkWEQ2RmZNekZXTkpuWVR4WnR2SmJoYnFCWjE3X2VKNTFnQ0Jrc3B0X3lsNEFMRTVhcEVnMHR0Qk5YRzFmUk82MkhiVVVwa3fSAdQBQVVfeXFMT3R1aHlySE0tT0xvVm45aGVUR2Z1QjE2Z3pIWHhQcklDRUtIYWpDZzRvWTYzRjNjdE9TRjg2YkFPODU1WTZtV2pvOVZnQjdtRkxiaFNkRDM2TnJrWW1MOENEUi1HcGx5SEVfeVdWdTBMb1E1YWVPWWZNUi0xbjUxdXoxWTFIR0t2RllmaEd2TXhlYlVkRVVuZ05QenJLTEw1RWVpWGJhVFR0aWM2MWlLdEFSeGdVY1gyd2tHMVF3VUNvNmFzU2dzMUJsam9wUEd1bnFLTHA?oc=5",
@@ -40,38 +40,66 @@
   {
    "link": "#entrants",
    "n": 8,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Popcorn, nachos and puffs."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Popcorn, nachos and puffs."
   }
  ],
- "facts_hash": "683259349920",
+ "facts_hash": "4535c66d5faa",
  "id": "popcorn_nachos",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4,
-    3
+    1
    ],
-   "text": "In the last 12 months, Marico bought a majority stake in popcorn brand 4700BC from PVR Inox, while Doritos launched a new item in Jul 2026."
-  },
-  {
-   "facts": [
-    5,
-    6
-   ],
-   "text": "Smoke Lab and AABBCC launched India's first Popcorn-Flavoured Vodka in New Delhi in Nov 2026, and V-P Radhakrishnan launched India's first non-GMO high-expansion popcorn maize hybrid seed in Andhra Pradesh in Dec 2026."
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Popcorn' was 293,330, which is -18% vs the 12 months before."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership for the English Wikipedia article 'Popcorn' was 293,330 in the last 12 months, which is -18% vs the 12 months before, and Popcorn, nachos and puffs did 10 points better than a typical product."
+   "text": "The median product changed -27%, so Popcorn, nachos and puffs did 10 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Doritos (4), Cinépolis (4), PVR INOX (2), 4700BC (2), Smoke Lab (1), and AABBCC (1)."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Brands the news calls new in the last 12 months are Doritos (Jul 2026) and Khloud (Jan 2026)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "An M&A headline from Jan 2026 states 'Marico to buy majority stake in popcorn brand 4700BC from PVR Inox'."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "A launch headline from Dec 2026 reports 'V-P Radhakrishnan launches India's first non-GMO high-expansion popcorn maize hybrid seed in Andhra Pradesh'."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "Another launch headline from Nov 2026 says 'Smoke Lab and AABBCC Launch India's First Popcorn-Flavoured Vodka in New Delhi'."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "A regulation headline from Dec 2024 quotes a startup founder saying 'Leave India where they will even tax your popcorn ...' to Indians with high salaries."
   },
   {
    "facts": [
     8
    ],
-   "text": "The database holds 1 funding, M&A or IPO headline and 1 new brand named for Popcorn, nachos and puffs in the last 12 months."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Popcorn, nachos and puffs."
   }
  ]
 }

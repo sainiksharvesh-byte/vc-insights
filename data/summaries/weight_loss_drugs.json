@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T14:06:30+00:00",
+ "at": "2026-12-30T14:30:06+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Dr Reddy's (12), Novo (7), Natco (6), Sun Pharma (4), Alkem (4), Eris (4)."
+   "text": "Companies named most often in business headlines in the last 12 months: Dr Reddy's (13), Novo (9), Natco (6), Sun Pharma (5), Torrent (4), Alkem (4)."
   },
   {
    "link": "#entrants",
@@ -68,7 +68,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 11 new brands named for GLP-1 and weight-loss drugs."
   }
  ],
- "facts_hash": "5d0feb4c5a4e",
+ "facts_hash": "4ee12910a63b",
  "id": "weight_loss_drugs",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -81,21 +81,15 @@
   },
   {
    "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines are Dr Reddy's (13), Novo (9), Natco (6), Sun Pharma (5), Torrent (4), and Alkem (4)."
+  },
+  {
+   "facts": [
     3
    ],
    "text": "Factors research findings name most often as drivers of buying are price and affordability (2 papers) and income, age and demographics (1 papers)."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include Dr Reddy's (12), Novo (7), Natco (6), Sun Pharma (4), Alkem (4), and Eris (4)."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "Brands the news calls new in the last 12 months are Eris (Mar 2026), Torrent Pharma (Mar 2026), Dr Reddy's (Mar 2026), Natco (Mar 2026), Zydus (Feb 2026), and Sun Pharma (Jan 2026)."
   },
   {
    "facts": [

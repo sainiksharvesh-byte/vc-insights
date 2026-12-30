@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T12:23:57+00:00",
+ "at": "2026-12-30T13:45:04+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -38,63 +38,64 @@
    "text": "Launch headline, Oct 2026: \"Doctors Foodstore Launches Longevity Flour, India’s First Atta With a Published Protein Quality Score\" (TheWire.in)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdjRWZnhUQU9CWExibGRhZjFJV09jbGNzZEdIRk44TlF6TWRyemdGNUJVeGU2SHVXODczRUNFTGI2S1B5bWhFdHhpMlI3VDZPOGgtTF85cndxQzdjYkpxNnJrRDBVemhWQ2xhNVV4bk8wSmxLWXhXeXlWX0dYNXFDcDRKVU5WVzlPTmdncUZVcFFWTG5DWlRybHhXSV9jN2M3SzV0RjJFdUZwV3FjRGZtMkJ0TjBvczVBZVhqNU94aXVtUUZIZlRSRXVOUkM?oc=5",
-   "n": 8,
-   "text": "Launch headline, Sep 2026: \"Two Brothers India farms launches small-batch fasting Atta range ahead of Navratri\" (AgroSpectrum India)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQanIwaFZkcktCMlhiV0dIRVBldlZUNkMzdFltRjdGeWdMZ1FHc0tPN3c0QUlkYXZuVkZ6STNVMGZSZDBKb3gxMTlHcjYxaXozQ1ZIaDZRVDhKOURZVDFaWVA4OTYzelVSa19KWVd6MU5wd0hNeTRRVVRscENXOHhISEMxVmo0a18zelQxSmgxM3JEdEJKVjFwWDRTWGpqS2w5RGh0cVRGcHpEZHExc2laakhDcUdPM3RLSjhZNWlWXzUzMzh2d0tpcTZ2Z3FDcVpQbktLcld5WWR0YnhxcnA5OFd3?oc=5",
-   "n": 9,
+   "n": 8,
    "text": "Regulation headline, Aug 2026: \"For Two Decades, Aashirvaad Sold India The Promise Of Pure Atta. Now The FSSAI Wants To Know What “100%” Really Means\" (Inventiva)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWDRLSEZMQ0w4dUZfd21md3VkX3FaM25fc0wxREc5WTVtZmplazJkQy1CZUlHQzJEYnRuOHdnS3g0R3lSTm5sVWlzMFc4TndHZnZlS1BMYmlxc0J0T3Y5Wk9wTC1hMXN6STJkTXdlTVFuOVNXOExORE9JY2RCc1dkSTNOM1JMUkN2ZEtBV0tjZ2ZBNWJRQVpucFhvV05ZWUFod0JIN2NJVUF0Rk5SdElWSWlFbWx5SVlrWGxSUl9JYmdDekZVendvMmdlNXkzVjE5bGg1Z0FiR0FNLVlTLUxlcjQ1QTlqSTdMWHEtZ0xWVGFJUWIxOXhFd0VDM1Q?oc=5",
-   "n": 10,
+   "n": 9,
    "text": "Regulation headline, Aug 2026: \"How India’s biggest atta brand sold “100%” purity to a nation — and why the food regulator finally called the language a lie of impression\" (Inventiva)."
   },
   {
    "link": "#entrants",
-   "n": 11,
+   "n": 10,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Atta and flour."
   }
  ],
- "facts_hash": "ab61353b1402",
+ "facts_hash": "277b59f37d1e",
  "id": "atta_flour",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
-    2
+    1
    ],
-   "text": "Research output on Atta and flour changed +15% in the last 3 years vs the 3 before, but readership of the English Wikipedia article 'Wheat flour' dropped -40% in the last 12 months."
+   "text": "Interest in Atta and flour is falling relative to other products, as Wikipedia readership dropped 40% and the product performed 13 points worse than the median."
   },
   {
    "facts": [
+    2,
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are health and safety (2 papers) and family, friends and social influence (1 papers)."
+   "text": "Research output on Indian consumers changed +15% over the last 3 years, with health and safety cited in 2 papers and family or social influence in 1 paper."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Doctors Foodstore (2), Longevity Flour (1), Two Brothers India farms (1), ITC (1), Fortune (1), and 10on10 Foods (1)."
+   "text": "Business headlines most often name Doctors Foodstore (2), Longevity Flour (1), Two Brothers India farms (1), ITC (1), Fortune (1), and 10on10 Foods (1)."
   },
   {
    "facts": [
     5,
     6,
-    7,
-    8
+    7
    ],
-   "text": "Brands the news calls new in the last 12 months is 10on10 Foods (Mar 2026), while launch headlines from Oct 2026 mention Doctors Foodstore launching Longevity Flour and Two Brothers India farms launching a small-batch fasting Atta range."
+   "text": "New brands include 10on10 Foods in Mar 2026, while Doctors Foodstore launched Longevity Flour in Oct 2026."
   },
   {
    "facts": [
-    11
+    8,
+    9
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Atta and flour."
+   "text": "Regulatory headlines from Aug 2026 discuss Aashirvaad and FSSAI scrutiny of purity claims."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brand named for Atta and flour in the last 12 months."
   }
  ]
 }

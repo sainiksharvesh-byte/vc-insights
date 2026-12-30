@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T13:27:58+00:00",
+ "at": "2026-12-30T13:51:42+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Fazer (3), Shellz India (2), Lindt (2), Ferrero India (2), Mondelez India (2), Omnivore (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Lindt (3), Fazer (3), Shellz India (2), Mondelez India (2), Omnivore (2), Galeries Lafayette (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Shellz India (Oct 2026), Mewaz (Aug 2026)."
+   "text": "Brands the news calls new in the last 12 months: Shellz India (Oct 2026), Lindt & Sprüngli (Sep 2026), Mewaz (Aug 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcERDcUdJcXg0QVRlWEhvYVNJYWR1ZkVSUXVKNlp5eGZkWVg4dEJ4YTZoSjNaV2s5MnRkS01aY29fM3Z4eEkwa0R6RFlpdDJySUZaQllNdFppYW1ScHl5WXJuN2l2Q1Vac2tFSU5ta3dxMHluUWhCM1JrMEc5a3NkSmYxRTIzSTlZN1ZnbU0yTkFWaVQ1MkctQ2x2bldMMHhzOVlkMUNtR0xiSDdPeUxrdzhRZmk0a3pVZnZGMXp3b3VKbDlnMV9VMlpjdVU5T052XzNSWFhRODk3eng5eGRFMkxENzdUTGhrTUl4VkdReTBkdWVNYWdRaWRVZ9IBgAJBVV95cUxQa0ttVzAtaHVoS2xXSzNoYWFrWGxfalg2MEZLZ19MVW92OHlneHlxQTJ1Tk9OOTMtb2lTaXVBSlNNUmlWSU1YRkstLVF4d1otNl9sNTVVQ3gtT0pXamtSQ0gtcktNMmY5bkxHaUFvUllUaHNqY2ExMFI4c2JZVWdxUjJhNTBuOVh0UGlGMVlRYzZybmVNWGR3YzJBUG5BMmFzVy1rXzRRZDIySmQzZkhHc2d1Ry1sX0tnYXJjeWZxY282WExNUHBMMzBXZ0JlYzItZjdjaGt2RkhFeVZWQzIyelNvV00zMkE1WFRqanV2Y25EUUI4akhvS1k4TGIxSFV6?oc=5",
@@ -80,10 +80,10 @@
   {
    "link": "#entrants",
    "n": 16,
-   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 2 new brands named for Chocolate."
+   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 3 new brands named for Chocolate."
   }
  ],
- "facts_hash": "0ec2daa4c765",
+ "facts_hash": "80debda1d4a2",
  "id": "chocolate",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -91,32 +91,38 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian chocolate consumers changed +4% in the last 3 years vs the 3 before, with 9 papers published since 2024 out of a total of 40 research papers."
+   "text": "Research output on Indian consumers of Chocolate changed +4% in the last 3 years vs the 3 before, with 9 papers published since 2024 out of a total of 40 research papers in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "Drivers of buying identified in research include brand image, trust and loyalty (6 papers); income, age and demographics (6 papers); health and safety (6 papers); and family, friends and social influence (4 papers)."
+   "text": "According to research findings, factors named most often as drivers of buying include brand image, trust and loyalty (6 papers), income, age and demographics (6 papers), health and safety (6 papers), and family, friends and social influence (4 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Fazer (3), Shellz India (2), Lindt (2), Ferrero India (2), Mondelez India (2), and Omnivore (2)."
+   "text": "Companies named most often in business headlines in the last 12 months are Lindt (3), Fazer (3), Shellz India (2), Mondelez India (2), Omnivore (2), and Galeries Lafayette (2)."
   },
   {
    "facts": [
-    5,
-    11
+    5
    ],
-   "text": "New brands named in the news for the last 12 months are Shellz India (Oct 2026) and Mewaz (Aug 2026), alongside a launch by YouTuber MrBeast coming to India, to launch chocolate brand."
+   "text": "New brands named in the news for the last 12 months include Shellz India (Oct 2026), Lindt & Sprüngli (Sep 2026), and Mewaz (Aug 2026)."
   },
   {
    "facts": [
-    16
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ],
-   "text": "In the last 12 months the database holds 9 funding, M&A or IPO headlines and 2 new brands named for Chocolate."
+   "text": "Recent activity includes an IPO headline for Shellz India in Oct 2026, funding headlines for Manam Chocolate in Jun 2026 and Aug 2026, and launch headlines for MrBeast, Mars Celebrations, and Cocoa & Katli."
   }
  ]
 }

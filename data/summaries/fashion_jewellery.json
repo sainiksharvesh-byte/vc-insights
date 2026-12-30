@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T12:37:08+00:00",
+ "at": "2026-12-30T14:01:40+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -33,9 +33,9 @@
    "text": "Launch headline, Dec 2026: \"VEIA Prepares for June 2027 Launch with a Focus on Silver and Demi-Fine Jewellery\" (ANI News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWE9RTEE1VnI3VXlkczh5dXE2cFVNWlhXSkFlUnJGbUZNb29wN2lqQ1puQTc5VHhnWDN6NVFHSV80RW5SSENhZE5iNld1a3NTM2NiV29qdk8zS0k2NnVnODlYbEQyOG1UTU8zalViNHBlZ3M1SmlYZnhXREhRMjVuV2dTYzFWX01aRjJGemx4eHIxYlZjTGdiaWRtcmljSmo0ODZVeW96LUQteDRmRk9QZVAzZjk0N19HOWp3c0V2a2QyV0M3ZlB5cDlISzByMTRzaVNKbDlWSzhGQlHSAeABQVVfeXFMTnNuNmt2ajBhdzAwTmJmQ0c0VkFONFZQZGVUQ2taLUlIQ3FLT2ItRVY3NFhjNnFmcHdTZFpCNU5hNDFPdVJGbUluODQ1ZDYyaEpFVWpjNXdLd2xtX3Q0M0RqT3JrYjczeEZveFp2SXgwWXR6U2o4VFdyc292Z19mTkNEdVVucE1ReUlBUUpEaWxScXl1RnJNX2VpYUE2S3NlajRNcFoxU2ExTGdEUHliOW5HajRrNk1PQU1iNWoxbkl3X011b2FlT1o3TkVNamo5Rk01NVBlODRDVkp1YjhGTHc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQUo2Y1BxMmdfWUNEVzJsZjgyZVpBRGlPUlI3UUdzWGstMllwZVZfM3NwZnVCVkJydFBnTEpyLThOWExmV2E3Z29ROHVKc0xTLTNmUVl0REMtYzJaVU5UWkVBVktibW1TM0c2UV9rUUM5SnBoTURSMXZLYV9mSUlHZ0UyQmlSMkVBNnY3NmdpMWpVSEplRmE0YWVjdEZ6TW1CNWVpMkpGV0lJV1J5djZFdktzcF9SakpuMGxhX2oxMGF0YzZmd1VYN0JfN0tFS09fcklZV1diU0xoSDJxZHZpRA?oc=5",
    "n": 7,
-   "text": "Regulation headline, Dec 2026: \"VEIA Sets Sight on Redefining Everyday Luxury with Upcoming Silver and Demi-Fine Jewellery Line\" (ThePrint)."
+   "text": "Regulation headline, Dec 2026: \"VEIA Sets Sight on Redefining Everyday Luxury with Upcoming Silver and Demi-Fine Jewellery Line\" (ANI News)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZTV6aU9WMDR0a1phWWxGWmJJOE9QLTRQWTVSd0lZc2tLeVlwM2Z0RWlhTFpTVFRIQk1xS1dOcXlIUUdSeW9kQmVzdWlGbVdKQU9pOHhjaE8zeVhOOXpaTG5kbnlTRnd4Wlc2Z0ZkTWZsanl0TTBpcFNfMGtXWE0wZGpDaTJBaGJ3R3lqNmt0b2Jja1dGVVV0Z0d4ZUJXTFZRS3V6WmFRa2gwazNYSlZScDg3MnVzdHNhUThCYWFPX2hJdVU?oc=5",
@@ -48,34 +48,40 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Fashion and demi-fine jewellery."
   }
  ],
- "facts_hash": "729155bbf01a",
+ "facts_hash": "e4ddd2557bf0",
  "id": "fashion_jewellery",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    3
+    1
    ],
-   "text": "Research indicates that income, age and demographics are the most often cited drivers of buying for this category."
+   "text": "Fashion and demi-fine jewellery in India performed 51 points better than a typical product while Wikipedia readership rose +23%."
   },
   {
    "facts": [
-    6,
+    3
+   ],
+   "text": "Research identifies income, age and demographics as the most often named drivers of buying."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Palmonas (2) and VEIA (1) are the companies named most often in business headlines alongside GIVA (1) and Voylla.com (1)."
+  },
+  {
+   "facts": [
+    5,
     8
    ],
-   "text": "Palmonas is scaling an omnichannel demi-fine jewellery business with 75 stores, while VEIA prepares for a June 2027 launch focused on silver and demi-fine jewellery."
+   "text": "New brand activity includes VEIA (Dec 2026) and Palmonas scaling an omnichannel demi-fine jewellery business with 75 stores."
   },
   {
    "facts": [
     9
    ],
-   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Fashion and demi-fine jewellery."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Costume jewelry' was 31,897 in the last 12 months, showing a +23% increase versus the previous year."
+   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Fashion and demi-fine jewellery in the last 12 months."
   }
  ]
 }

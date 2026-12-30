@@ -1,44 +1,80 @@
 {
- "at": "2026-12-05T15:34:32+00:00",
+ "at": "2026-12-30T14:21:47+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "10 research papers on Indian consumers of Digital savings accounts are in the database; 7 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Savings account': 52,538 in the last 12 months, -9% vs the 12 months before; the median product changed -27%, so Digital savings accounts did 18 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "26 research papers on Indian consumers of Digital savings accounts are in the database; 16 were published since 2024. Research output on the topic changed +271% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); perceived risk, privacy and security (3 papers); price and affordability (2 papers); quality and performance (1 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (6 papers); income, age and demographics (5 papers); quality and performance (4 papers); price and affordability (3 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: India Post (8), HDFC Pension Fund (1), Aditya Birla Health (1), HDFC Bank (1), AU Small Finance Bank (1), slice (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital savings accounts."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: atom (Jun 2026), India Post Payments Bank (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFpQZVZmRVpDQXBzNHBXYmR3VktUQ1d6aEF0V0gwMzlMUlgzMmlsc0VrZFRfUEhiTjFnTHMzUUF6TWV4WFFCV19WcGhybk5IVy1leXJDak9YOF9mVGZZbkw0dmozWm9tUFVXZWhVU3kxUW5lYzYtMlp3OS13Q1NQQmpYYWhkbTVwbUl6Ym1jSjA4N3RVV3RVLXBWekhXd2J5RkRrQmM4aXV0dngyVzN0czBiV0R3NWY1czZUQmtkc1B4bTRqZlVLYkt1VXhPQkU?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"India Post Payments Bank launches zero-balance SHG savings account to boost rural women’s financial inclusion\" (DD News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTGdEWjVrOFRtcmdEandTTEQ0eThDbzdrS0xrVDdtODBHYzdZNmhTSGd5U0tIWFNnVmlGX2RyaXAyOXF6dXhjUjU4WkFPM0FIdDdrcS10ZW5aY3RJalcwSUVLYUZLbF9OaFBCdE42eTZnRnAyb2g3NTJMXzRYU05nNzd4cUp4YW5rWS1xdFhSd3ZiTjNkSXptUmViRzlHTTZrYVJydEN3T2htOTFGekk3V2RiUVVUMXFXTG16bXpONDBqNU8yb3ZEODg1eVNvU3l3aXV2TjdERjdJZS1lV1ZEdHhJZDJnTkhxR2JhWG1uVE1fcXIzcTdGR21mSdIBgAJBVV95cUxObkQ2X1FpdExhdmRuTHotZzd4blg2UnJGZWxvaExVd3c2anJHYW9wakZSM085ek5Pc3JQbXdSVzBJbGRvLXRrSnJPZTlaeHNYZ3NiYVpRVXVmVnphUzMzWUJSeVBmRTBNWUJxOVRid29hUDRIR2l5Y00zRjZCVXM0VUFUdWJoSHdfZS1uRnpaYVBMRGExSzRiT1BPbzdabGExQ3hVSDN3UVdHTU9ZNE0yMDk0RUI4dHp2amF4VjE0LVg2VFhSMGlVT1dxRnR2a2VDMzBKdTA3NHFNSFN5a3V3Mlp5eWg4N2pXQy1YYTFfWEVlTFVDU2xZUHBENjZ2VHQy?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Dec 2026: \"Woman sold property for ₹2.25 cr, kept gains in savings account instead of CGAS deposit: Why ITAT allowed tax relief\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOWmhwb0ZSelBEWERBVm8wa3pWNmdUSDZFNDl3NlNKMGFPekk3czB2ZzRIUTBaMG9mQUwwMW9TODMwZXZmTnllUXQ2RExrLWJ4TDc0M1piRExSbnJjZ3VhYlpqOTRRTkk0bFhObkZLZW8zTmREYmV6dlNwVG5XODJCcVpwVXg5eTkwZ2xrTnE2RllsR0FqMDg2SE5RaTZGbkxXQlBEeWF6ZV9EaUxKUk1jM2FrTU9aSDdOQlRaMjVVZ01wUm1zZG5UTEtsNVdHc0hfRzhuTjQ2d2JabEotWUhnQXBIRV9lVWMtMzRMYmFpT1BCaURoTzUySXVWWGZLZDNCdmJROGJZRkNCQndWWTJ6c1haTTQ0QdIBmwJBVV95cUxOc0xtUHl1X0FEWTZpM3pXNzFMMzcxRm55NnRuNVJ2QUVVbVlQVjNEeG5hci0tb2hhSVV5amtIS1BJdkI3cTczV2l1aDBINmxvak5EWkd4MmQwVkk0SWNNNTNKaTRlQUprV3dtbm5FU1IxVHVwX0pZQW8zb3VxZ0szeUhQMXZJV1JGUV83WDlxdzU4VHNCU0lSdE5KQ3dQVVkzME5NRHBMWDhHSDJ2clp0RmprNUs0Z0EwUGR5TGxrd2FDZEV3S3A0NDNrVzRoemtkTHF6QlZXOTBKR3hEQ29reWFHT3VsVUxtekZiRFJUV0dVME1WQ3FteGctd0pqaTJHdG96cmszMWJ2U2FQbTdhSDJ0anBzS0VNVlhR?oc=5",
+   "n": 8,
+   "text": "Regulation headline, Aug 2026: \"India Post RPLI eligibility opens to scheduled bank savings account holders: What applicants need to know about new rule\" (Livemint)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Digital savings accounts."
   }
  ],
- "facts_hash": "c9f419d69a10",
+ "facts_hash": "f6ba69771047",
  "id": "savings_accounts",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Ten research papers on Indian consumers of Digital savings accounts are in the database; 7 were published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (3 papers); perceived risk, privacy and security (3 papers); price and affordability (2 papers); quality and performance (1 papers)."
+   "text": "Research output on Indian consumers of Digital savings accounts changed +271% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital savings accounts."
+   "text": "Factors research findings name most often as drivers of buying are perceived risk, privacy and security (6 papers), income, age and demographics (5 papers), quality and performance (4 papers), and price and affordability (3 papers)."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Digital savings accounts."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are atom (Jun 2026) and India Post Payments Bank (May 2026)."
   }
  ]
 }

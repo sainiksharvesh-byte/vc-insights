@@ -1,44 +1,126 @@
 {
- "at": "2026-12-05T04:29:24+00:00",
+ "at": "2026-12-30T14:03:10+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Online food delivery are in the database; 6 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Online food ordering': 26,320 in the last 12 months, -21% vs the 12 months before; the median product changed -27%, so Online food delivery did 6 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "221 research papers on Indian consumers of Online food delivery are in the database; 134 were published since 2024. Research output on the topic changed +138% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: convenience and availability (5 papers); price and affordability (4 papers); quality and performance (2 papers); packaging and labelling (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: convenience and availability (114 papers); quality and performance (59 papers); price and affordability (53 papers); income, age and demographics (31 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Flipkart (14), Swish (9), Blinkit (5), Instamart (4), District (4), Meta (3)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online food delivery."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: multi-restaurant ordering feature (Oct 2026), Pixxel (Sep 2026), Flipkart (Jul 2026), Swish (Mar 2026), Temple (Feb 2026), Toing (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1JJYk9oRW1iQlJ1dnByNmtwa2xVUjlkZzUtc2tWU1I3MWdyTTV1Zm5aZ3hSOFBfMklMMXZJdVIxTk55SlQtX3BMby11YzVPTk51WTNqZWotd2VmSmtNWmtWNlhpUjdHa3ZMUzhOVC1Qb2toOVlKTVVzeGtLSjl1VjdtckJ2TTczQnJSb0p6M3EtQm5ndzFZT3NyM1FYVnFyUTNPNXE1WDh1aHI2SjZoVUJzN3FpR3YtZ0E?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Stocks to buy today: TVS Motor, Bajaj Finance, Cummins India and Swiggy among analysts' top picks - CNBC TV18\" (LinkedIn)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VR0ZMNDFJeVBUbzdmYVcwYmk4aWZ4dGVhdDBzREFHbVRDQ0dJZUpwTnN5ejl2YnBZSnRpZ29KWUE4NDJvaGNnUUMwTW52c2xt?oc=5",
+   "n": 7,
+   "text": "IPO headline, Dec 2026: \"Zomato IPO Date, Review, Price, Allotment Details\" (IPO Watch)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNE8wRFppWnUzMGZCdFRTTUJ0ZUlBcUhyZ0ZMUGprRDVoNmNEM2gwLVVJdDZTNWtsSWtIYmhoQ1M3NUpJUW9aOFo3WklfRkk3akVTc20wd0NzWEtOR1YxRzZiUWtOcXpjSjhua2xmSEw4Y0lNbFFJOHY0NmlIeFY3US1FV1d0Vm9CeVV6YlVYbFhkSUFjckRVUmhuRW1UZHFfSDFiNjdYcjF4V0p3R0NqZTBpLVd1elhGWnc?oc=5",
+   "n": 8,
+   "text": "M&A headline, Oct 2026: \"Nippon India MF raises stake in Swiggy to 5.17% via open market buys\" (scanx.trade)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNHRoNWJQUnh3QnpISW9WdU5UcFJSMGZmT1Y3UUxuZG1sbXhKcDNONVk2M3M3dVNJQ1NJcTB0eGE0dHZtRU5Kd0Q1ZHNHWEVLQ0U5RzFNVi1MN0ZvSHNEbmlDdHV5X3RKOVhlZHZxVkFfX3loZlRyMFBaOFl0TmtmYVNJR1lTRWFkUjFUTjR0MFlKeGVJblR6WTZ1bDVId0dMREpqNVFsVXhaaGExNzZudEpiVHdlRjNWZ3J2ZUpHczl1ejdmYmxrX1JKWjVNRUZKcFkzeXltVUM4ZnJOOUhIQ0h3NFpMSm50dlRpbkxKdFRvYjI1V2xiREJPQUdvRXAtOXZCVVlsSXJpaXkzakZXV2QtSWbSAZoCQVVfeXFMTXVrLXpGZkpzbmoyMFZfbVZ0d0pXdGY3T3hUSFVTMmZITVh6R3VUVklGOE1JVmlFcTkzaGNUQzhFN1ZkWm9RLXcwN3pEdWR6MUowY0FoVTJJYkxvUS13eXpDR0NMNEpuekxKZk83YVR6QlZwY25QRmVXbjhLWnYxMzlXNlk2NFlaU0VVc2hzVS1DTGxuemNrUnJfbW9DWlVVRVVTSlllZWwwNXlrRG9HNjlRTDNNWm5yR01YUVZjOTZxcldmbVNseF9tbWpfbmx5X1NqR09WQl9rdVFsZDVscWlhQnY1YzA3eXFGYnpEempFQkFRMkJleUZpajVFSUN2dmNKVnc0RlM0a1R6aUMyOUVKSDZlcjAwTlR3?oc=5",
+   "n": 9,
+   "text": "M&A headline, Oct 2026: \"Swiggy vs Eternal shares compared: Which is better stock to buy post Q2 results? Jefferies India explains | Target price\" (Livemint)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGlLdU0tQmpkOUpYTjh5M0NkcWdtaEhER2ZBZTZBc1VaT1VHOHV3QU5wZjYtME50enlJVjBteUppWFJUM3NwQ0VPTjZTQkR2RnRDVmlMa2UyZFpiR1ZrdXZ2ZzJvX24yUFo4MjdDYlNlQlk5cmlSRDhDbklXTFhnS2NzLWZnbUk4MlVTRUJxWHRsMG1ZMHpiaTdRTnBzc1FWTjEw?oc=5",
+   "n": 10,
+   "text": "IPO headline, Oct 2026: \"Jio Platforms IPO Day 3, heavy rain in Southern India, Swiggy crashes, Brazil elections, AI worries and more\" (LinkedIn)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMTFBTmg0V3pQYzBtajh0Z2JaWGczbEptMGxqSHBzeUlwbTI1Umk3bGk1SVBIWlRYV21JTWN3OVFIQkk2Z3M1cFVkZ1VNWW5pVGZJZHU3SUd0NTJrajE5b0lfdDIxZFFjU2pxR3NLVS1KX3FqWjliRnBSRzhRU0hqWFFFUjJ0LXFjUlVGRkJPam9RaEhkNDYwN0JoMW5VNE9fWHZscDk1N2VZeGxqVGZuNi1OUExxemkxNFNYdFZUM0RDb29WS0JBcXluMUlCUEQ5ZmFyZWRFT0J0c1NJemFjTFZqRC1uVkMycjhWbU9hSmR6WnFTUzJzaHB30gGAAkFVX3lxTE5rUWhuUF9aTVFhQkVFUUQ1aEpLV3dpT25sQ21hT3ROUlRFcVlRVzUwMFJpYzZVaUh1eUZHZ3BBQ2V6U1ZSQWNUcXNrLWFKSWpISmF6MXlpNnEtUXM0OXJXSkFsMHZXQ05ZYTY5LUxmWFpLSUNHdGV2M0ZIdlR0ZFNQTUtMZWp4VnpJWlU4cEhSa1dYRFdYRERLZ0RXOEJiV2pydG9zS3l6aUFQZ3VtNjIweU9oT3lieUVsUkNkVk1pTnVlSVAxU0pJRHRMRl90MWd0amtXWmpqczdxMjlJamxJT3d0WHl3R05RTU5Vdms3clZXdmJCX0lfSUFFczBzT0I?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"Meta Launches Muse AI in India: Book Flights, Order Food on Zomato and Swiggy, Pay Using UPI; Check How It Works\" (Jagran Josh)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbExOQ2RiaEl1YjgzNE04ODVFSEM0V0VqVWM3Y21WWXRsZGphYm5HMnFIYnBKVFE1ZUJGQVAtVTFILWluWWRKdm9GOU9pTWpZQ25QU2F3dGtfRmZXOW90UEFPUGpvaDFPLWJlWnNZM3FyOEJJQ09JeVFvYXZqNVdpOFhRUmpEMmtPNmpCLWFYU3RrOW1CVnpEdl9OcnJLMkp0ZVFoWmNaYXFqb2RxVG5HQjRIcDJtYmpOWTdz0gHAAUFVX3lxTE4wMXNZRzR6VlA4Z25NZFRzdU0ycTNKNWRaWm54THp3cTE1X1JmRGxCM1BSbC1aQ3p5aHUxclFjRE55Y3FHeGJnVWpkTGQ0S281cGNFMTNfUjE1QUVQR3lYd1lzVi1MdlV6V1JiY05ub3hCQnlGY01mNER0V19iQy13SFN1bUpBX2REMWNSaC1HbDdJRzlMM2Q5cUowM2poTlR6T3BpMUZQcl9ocHhfLXVya2FUcmN3RjVMNExqeDEwZA?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Meta Muse AI Agent Launched in India With Zomato, BookMyShow, MakeMyTrip Integrations\" (Gadgets 360)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlhtVmxXazUzTFR0OU9QTkduSzNPNllMdlZEcWZ2ZlhLMFVNNDFEVmFxakdzN3lRLVlzRVBsLWw5ZGo5R1ByTEd6b2hIN2JiU21pSy1mcWhUTFY4R2t0RDliYkFpTjB2cmxZNm1fRWIyeDBqZ2VfalFxMmRSOVpKQmFadmZHcXdOaGZNbUJxNERUQWdoLW84Z25HOU05V1VZa2VPdFlrNWNSVTFBOTZNNkZ3ajVWM01DTTdPTjV2cw?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"Rebel Foods Strengthens Food Delivery Portfolio with Pan-India Launch of The Sandwich Factory\" (MediaNews4U)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjJ4b2FiYllJdTBqVFlrd3ZCdVBtSmRzNnBmUkJjV0hkQ1VNQ1lIUlNyYU5peWFtdTYyZEJoYnBjR2hiM1VTeE12aTVCcHVQdjRON1RtZER6WXMxT2JTS2puRnJGSTkwRF92eENLOGdmODlhWndhM2pPYVhqZG9DT2dNREs3UTdidXRuYUVVRjlTVVJiZzJ6aG5qSThaQ185d1BaV1h6TmIzTnVrdmRkVWdNZFN5RTFLYVNfUA?oc=5",
+   "n": 14,
+   "text": "Launch headline, Dec 2026: \"Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers\" (Analytics India Magazine)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzRBcGc4NUQya2tMeHdvUzdyTHl4eTI5T01NTnZiUHZwX21jS2pEUXkxOG5hbktuRlM5UU5zb3NmWTFlRktKc0RuTHJoN1Zfd3dHaGE5ZDdXYTdGQk5VaVZKVXZZQWVFWV8xTlNOTmpKNUVqV1pRcDRuaU94aVNEV1QwMUNtZlZoQ0cxeGlJeEl6TWZ5cFpOWGhDY18wQjMtb0dscjV1MmpTaUlWTHRwWWZBRzBHUEZ6RGZnV3ZxVVRkdw?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"Zomato parent Eternal faces ₹98.51 crore GST demand from Maharashtra tax authorities over alleged short payment; company to file appeal\" (IBTimes India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSnJQUC1kUzF1SUlfYlBYSVRrcnJZVld5UEs3NXpOWjkzTGx1WTd2dDRaRG0xc1RzeFRkMXA4VkZMZWtkZ0hoRjRmRDR6OS1oem1GeWR4WkR4WGVUWV9JS0FuX0VwYjVzY1VQZm1DZnhWZ0hxZ0oySlV4VTF1ZXA0Q0U0N0pKa0Nsek5Sa1I2c21EbjlGOE91U2Y3TkdIRGRjeEN1NHhRZTYwa1NQV0lUMWZXTmwyREdiMURlMHBvRXFWRHRJaGx4bjlTdGU2ZTB1UW9PajBfcVJNeml3Sl84?oc=5",
+   "n": 16,
+   "text": "Regulation headline, Dec 2026: \"KFC outlet fined Rs 10,410 for failed food delivery in Andhra Pradesh\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 17,
+   "text": "In the last 12 months the database holds 28 funding, M&A or IPO headlines and 8 new brands named for Online food delivery."
   }
  ],
- "facts_hash": "90cdb61bb424",
+ "facts_hash": "f33d96ea2a8e",
  "id": "food_delivery",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Six research papers on Indian consumers of Online food delivery were published since 2024."
-  },
-  {
-   "facts": [
     2
    ],
-   "text": "Research findings name convenience and availability as the most often cited drivers of buying, followed by price and affordability."
+   "text": "Research output on Indian consumers of Online food delivery changed +138% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Online food delivery."
+   "text": "Factors research findings name most often as drivers of buying are convenience and availability (114 papers), quality and performance (59 papers), price and affordability (53 papers), income, age and demographics (31 papers)."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months include Flipkart (14), Swish (9), Blinkit (5), Instamart (4), District (4), Meta (3)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "Brands the news calls new in the last 12 months are multi-restaurant ordering feature (Oct 2026), Pixxel (Sep 2026), Flipkart (Jul 2026), Swish (Mar 2026), Temple (Feb 2026), Toing (Feb 2026)."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 28 funding, M&A or IPO headlines and 8 new brands named for Online food delivery."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T18:28:30+00:00",
+ "at": "2026-12-30T14:14:56+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -8,65 +8,77 @@
    "text": "Readers of the English Wikipedia article 'Insect repellent': 32,000 in the last 12 months, -31% vs the 12 months before; the median product changed -27%, so Mosquito repellents did 4 points worse than a typical product."
   },
   {
-   "link": "#players",
+   "link": "#research",
    "n": 2,
+   "text": "5 research papers on Indian consumers of Mosquito repellents are in the database; 3 were published since 2024. Research output on the topic changed +67% in the last 3 years vs the 3 before."
+  },
+  {
+   "link": "#buying",
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: income, age and demographics (4 papers); health and safety (2 papers); quality and performance (1 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
    "text": "Companies named most often in business headlines in the last 12 months: Godrej (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
+   "n": 5,
    "text": "Brands the news calls new in the last 12 months: Godrej (Jan 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09MR2djM3N0amh2amIyb1RDN2ZRaWJWRFdicEs3blh3SEc0aFMwUENwdGItMzBuRDl3SzNpNks1dlE1RWxNczIwN3dtZ1JIUzhlTDVVaFdTdHkwUVFqV3c3TFZyS2x1M2tyQ0ZDbGpUTlhmeTdBU002QUpuMVBDNTlUSFFiT25nWkxBR0wyVXdlNDhXejIzNGNWVk8tMlVLelZwZzU4ZE9EZnk1MnpiSUJjNm4yUlJyM0hBRUQxbm1ielhkbzJmZWhmWTVmZng2ems0UjIwSQ?oc=5",
-   "n": 4,
-   "text": "Launch headline, Sep 2026: \"Maharashtra: Panvel Municipal Corporation launches special anti-mosquito drive amid dengue, malaria risk\" (Mid-Day)."
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGVBazhmVnpjNEtCd0N1UVBEb2oxQkFUQTd4OVZ4ZTViSy1ORkt1ZUhTNDY5SzB4YTRydkRfVWduTjlSTW9Sbm9GY185a3BWQXZnSjRmdHRhbUlFb0ZFU1NDTlA1SnBnbzRDNWNDRVB5QXFfb0dzUzIwZnFFRXI1NGpXMThYSXR3NlQ5YVpMQS1OOVZxbktQMXhKT1VEamlvelJ1WlhsTU1kSldvRlMxLXh0TG9FdTd3aUd3?oc=5",
+   "n": 6,
+   "text": "Regulation headline, Dec 2026: \"Delhi High Court Restrains Sale of Maxo Mosquito Repellent Machines Fitted With Hidden Spy Cameras\" (Law Trend)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTN4X2FrNTRndlczWTQ3SzdjdVpMVmJmd0oxbFFXVk5mUU1LcmtabTQyeDFSZkNlT1JZVFkySE1IRV9zOEpKblI5b3ZXYkx6TlAyck1Fd0hrMktxQ3Fpa25QQ1NEbjZ4R2c4OGZ4LWdrVlVqOHdMMkhWVjJYU3dlV2k5WG9xaFN2U3VhTXBBNU1XeG1hNHhLeTN3cFBfZ2dsbnBqUnhuSW9jQQ?oc=5",
-   "n": 5,
-   "text": "Regulation headline, May 2026: \"Supreme Court Backs GST Classification of Odomos as Mosquito Repellent Using Common Parlance Test\" (TaxCorp AI)."
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOENkUjlhcE8wblQxeURDdl91YWtLejR4bXJuTW5XbjZCV2pUNDdLLXZ3S2VWNFpVbWEzRmJXZVM0NTluSkxma3dfNXRuUktvS2hzdkdhT2VEVWFPMjdfMzdnVWFJajJKX0NQLW91RWlLYmxNdGlVOGFGMWRDZDdYRW4yV0thNjJodVY4X2dMWm1CRE8yNkExSmRNLUpsdWFuelpVYmlRV2tBZ0U1MFZDOHhiSFR4STh5VTQyTFBXNU5PVUtIbmhaY2licWw3TzFqeGhRUXUwOGFObHphYzJ1VVZoNjBQLV9xZ3lBWk5vOXo4MmFNWkVZ?oc=5",
+   "n": 7,
+   "text": "Regulation headline, Dec 2026: \"High Court bans 8 companies for installing spy cameras in mosquito repellents.\" (Dailyhunt)."
   },
   {
    "link": "#entrants",
-   "n": 6,
+   "n": 8,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Mosquito repellents."
   }
  ],
- "facts_hash": "c03bf7576eb5",
+ "facts_hash": "cd6f7e6bb16c",
  "id": "mosquito_repellent",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    2
    ],
-   "text": "In the last 12 months, readers of the English Wikipedia article 'Insect repellent' numbered 32,000 with a -31% change versus the previous 12 months."
+   "text": "Research output on Indian consumers of Mosquito repellents changed +67% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Insect repellent' was 32,000 in the last 12 months."
   },
   {
    "facts": [
-    2,
     3
    ],
-   "text": "Godrej was the company named most often in business headlines and launched a new brand in Jan 2026."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (4 papers), health and safety (2 papers), and quality and performance (1 papers)."
   },
   {
    "facts": [
-    4
-   ],
-   "text": "A launch headline from Sep 2026 noted that the Panvel Municipal Corporation launched a special anti-mosquito drive amid dengue, malaria risk."
-  },
-  {
-   "facts": [
+    4,
     5
    ],
-   "text": "In May 2026, a regulation headline stated that the Supreme Court Backs GST Classification of Odomos as Mosquito Repellent Using Common Parlance Test."
+   "text": "Godrej is the company named most often in business headlines in the last 12 months and launched a new brand in Jan 2026."
   },
   {
    "facts": [
-    6
+    8
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 1 new brands named for Mosquito repellents in the last 12 months."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Mosquito repellents."
+  },
+  {
+   "facts": [
+    6,
+    7
+   ],
+   "text": "Regulation headlines from Dec 2026 include 'Delhi High Court Restrains Sale of Maxo Mosquito Repellent Machines Fitted With Hidden Spy Cameras' and a ban on 8 companies for installing spy cameras in mosquito repellents."
   }
  ]
 }

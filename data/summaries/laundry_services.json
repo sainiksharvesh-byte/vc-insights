@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:30:13+00:00",
+ "at": "2026-12-30T14:10:44+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,46 +10,91 @@
   {
    "link": "#research",
    "n": 2,
-   "text": "5 research papers on Indian consumers of Laundry and home services are in the database; 1 were published since 2024."
+   "text": "8 research papers on Indian consumers of Laundry and home services are in the database; 3 were published since 2024. Research output on the topic changed +18% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); income, age and demographics (1 papers); quality and performance (1 papers); perceived risk, privacy and security (1 papers)."
+   "text": "Factors research findings name most often as drivers of buying: quality and performance (3 papers); brand image, trust and loyalty (3 papers); income, age and demographics (3 papers); convenience and availability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Snabbit (7), Pronto (3), Urban Company (2), LaundryMate (2), Redseer (1), Housecaller (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laundry and home services."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Pronto (May 2026), Snabbit (Apr 2026), LaundryMate (Feb 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRTNGTmtzRjk3eURZNWpjTHVtNGFzQUFaRVdfMUl3eDBwd0pCVmVoTlVaRlItTkpzcEY3amJ3cWw2RFFLOHA3WTNSa1Y3RzlHTDRPbDZCVUtXUUg4akFUOXVYVWRrQjRLVHB6VDdqbXMxS0t0QWV0WjdWTFB6VmJvMWt2X0xBd3E1V0tKLXR2Y1ZtS3NaQ09BVkE0UUdhamhmZy1hT0kyRTRiejJBdzlkcko2ZW9SVVAyLXRaSm13?oc=5",
+   "n": 6,
+   "text": "Funding headline, Nov 2026: \"Urban Company QIP: Funding Its Home Services Expansion\" (Kalkine India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTlrX19obDZMYkh4aWlCSFFIY2xMNEtqQkN3dC0tRjJnTXdSQkJMVjFsVmFaQ3FmX3MxMTdaNU1UbTVUcGNMcWNVdExVUU8yeTlaTE82X2p3NDhHMmM0d2hsM0hJdmNoczVuWUlVNHJCUno3LXhwdm1tbE95SzJVVEhvVzhVT3lrc1JZbEZaM254TmhWZjFORUdiWXFMeWpINEtEalNKZjN2SUNi?oc=5",
+   "n": 7,
+   "text": "Funding headline, May 2026: \"Pronto Raises $20M as India Home Services Race Heats\" (Asia Business Outlook)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLUMwOVU5UXN4U2FiWkswd2xFWDN3MEdwaENDNFNicjFpUEZJR2pHbnVmLVRVM2RaamM2ak9pVDVoSzdtakZnZDdXVlRzcEItQWxnSE90aFFhY2pIanNtcGxHcjk5cEZHQklJWmt0NmJycGFxeGlnT0FZWWgyRTg0clU0bjk2RmV6NHhwTzYxNnc3SU42d3I1akNmVUdQN0FrR1RJZE5UTzdEMXlJeVY0MU9EX2VBcDhKeEZJSF9KQWt6R2FsWnc?oc=5",
+   "n": 8,
+   "text": "Funding headline, May 2026: \"Indian instant home services startup Pronto raises $20 million as valuation doubles from March\" (Reuters)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXoxUHlSX2xUSGNtQ0VZZmFzRzJIZ2VINWwwQkwwOElGSlhmdmJHY1AxcFI2eDl5S2tLX01JYTRyUXEyNjBRRW1zRUpEQzAyeGtrT1d0WWpKeGxHdHVPbzRjX3JySV9CRUFPcHQzNmVOLXladnZ6YXdfX1FPU0pWMFI1eDRveEFWTE9pQ0N0NEJ3R19BcXl0NXZHeXkycl9xMThwdmNnVElOVUQzZUxYSDJDcXBjcTI4ZFZKNkFPdGlRU1FpaEtOSjVua0dzN3dxRWVTY0lqZHdVX3ZpTXVoSjAwT1VmMHRZc2ZRVEdDa9IB9AFBVV95cUxNZ3pOUTlGc01BTDFzemJWNFpBdDJOM2daMUdYZVhraktYSHdEdTlQLWs1SVU1TEhuUTNITkVPOVloNFZXbFNpdjNQNnNwam5Vdk1vaDdhNElqVXdEbVNfRHhwVEFmR2l0bHZSMzVOdHEzblNDdFRyWF8xcERhWGtuN1dJZThEOG8xSEJrbmNQWGY4NHlEb2JoNWRfUDlYSnA1QUwzRV9tenRmcXVRaVlWdjBLcElvbzR4a1ZyTXJiT0piaWIxbmdxWDQ4cmh0bTRWc3Z3QTNwSUN5TnZpMHprN3VBczVweUlhQnNfOGhQVTlnWVk2?oc=5",
+   "n": 9,
+   "text": "Funding headline, Apr 2026: \"Snabbit raises $56-mn funding led by Mirae Asset, SIG as instant home services race heats up\" (Moneycontrol.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkpZYk1hb1l4bG16X3VUTlRhb2VOTjFETUZwYl9HOEZtWTI2NDZQY3VwaG5PZEJtTVdMcllKaUtZS0p0d1ZiREFpVS0xRnZFdFhmaXRMVGdvNXNvSFljZnZCOFVjaUNRYUhFWjJqZG9jTkd6WkprZnNfenphMU9GZDluQ3lTX2tBTjgxSUFTWWY2VnBqUkVBSkpR?oc=5",
+   "n": 10,
+   "text": "Funding headline, Apr 2026: \"Snabbit raises $56 million to own India's quick home services market\" (Startup Fortune)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLU5UUWZ3elZNaDRYSkV2UFd5eUxtUWxQMm1aWG9RZHl2Uk1vbTdob2MzSmotYUVKT2J4ZUJnTWRMbFN5REQ5SVFwSndqUG5Hc3RBa2lTVlByZTZWSzdqTkJuckNMUWZWUWFSUHJHYjZGb3pkUXRUOU9ScHBvYmRTVjJUMHpuSEZiRklUeHNWODVGN1JieUdZOE1SdjlXT1BBc015OHllejFtZllRWUszZmNoNHl2M1I3TjhyaldVQ3lmUmcwRzN4Zl9tSjc5SHBsTjJRNGZyWnRZNlpSMTdoM2g1bVd0NWFYXzF2S2kweWRVeFpzMGk0aElVSGU0aXRTTzJTdnpVY2xRT21nUWFiTmQ1OEQxN0pvNUF3?oc=5",
+   "n": 11,
+   "text": "Launch headline, Oct 2026: \"Housecaller (Wagzen Technology Pvt Ltd) to Launch in Six Cities in November 2026, Expanding Its AI-Powered Home Services Footprint Across India\" (ANI News)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 11 funding, M&A or IPO headlines and 3 new brands named for Laundry and home services."
   }
  ],
- "facts_hash": "4a1e03a8287f",
+ "facts_hash": "b362ebb45e4d",
  "id": "laundry_services",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    12
    ],
-   "text": "Readership of the English Wikipedia article 'Self-service laundry' was 32,467 in the last 12 months, representing a -37% decline compared to the previous year."
+   "text": "In the last 12 months, 11 funding, M&A or IPO headlines and 3 new brands were recorded for Laundry and home services."
   },
   {
    "facts": [
-    1
+    7,
+    8,
+    9,
+    10
    ],
-   "text": "This category performed 10 points worse than a typical product while the median product changed -27%."
+   "text": "Pronto raised $20M in May 2026 while Snabbit raised $56-mn funding in Apr 2026 led by Mirae Asset, SIG."
   },
   {
    "facts": [
+    6,
+    11
+   ],
+   "text": "Urban Company is named in a Nov 2026 headline regarding its QIP for home services expansion and Housecaller plans a launch in six cities in November 2026."
+  },
+  {
+   "facts": [
+    2,
     3
    ],
-   "text": "Research findings name brand image, trust and loyalty as drivers of buying in 3 papers, with other factors including income, age and demographics in 1 paper, quality and performance in 1 paper, and perceived risk, privacy and security in 1 paper."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Laundry and home services."
+   "text": "Research output on the topic changed +18% in the last 3 years vs the 3 before with drivers including quality and performance, brand image, trust and loyalty, income, age and demographics, and convenience and availability."
   }
  ]
 }

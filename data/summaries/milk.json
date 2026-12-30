@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T13:38:19+00:00",
+ "at": "2026-12-30T14:13:42+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Mother Dairy (5), Heritage Foods (2), Amul (2), Reliance (2), Milky Mist (2), Mondelez India (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Mother Dairy (5), Heritage Foods (2), Amul (2), Nothing (2), Reliance (2), Milky Mist (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Ghee (Aug 2026), Milky Mist (Aug 2026), Mother Dairy (Jun 2026), FruBon (Apr 2026), Provilac (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months: CMF (Oct 2026), Ghee (Aug 2026), Milky Mist (Aug 2026), Mother Dairy (Jun 2026), FruBon (Apr 2026), Provilac (Jan 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOM1Y5M0Exd2pIQlhqT3Z6SlRtbWhfbXY1aHEwUDlSakZxbGZrUGZjNnlKTzNHdUNZNmlVVE9ZZDFwUTI2M2R2WjhhYjViY0hfRlF5SUFjZkJQS3NNZGsxa3BPYkNlcVdNeXFpSGxBTDljNmRHekNxTlNlQ0JmRHBUTEdqVzBDaWZuaUhRNGM1RjZrSlpEOGo0U2dxSVJhSDBHWGMwdHFYaWZQV1pDdE85akt5dmh5MDZ6T25uSWhGcGFibnVuTlpsTi0zZzJXU2EwQkwyZTV2T1lvNEp3dmlyTFJHbC0zZDhpSjUwbVZzNzYxazR2ZVBzVjhVQ1N6MFl1dkxxQtIBigJBVV95cUxNM1dmdnlmblRoUkhCSTR1TDlqd1BYdklmZDQyWGdHdFNhME41UWpFeWd0YVFiTHpuR3VXa0JXV3NIWko1TFRVbTJ6Y1Q4YW0yTjdZUy1ZUm1DUTZPcjJqc25IZDZJY21USC0tMks4dWhZekllRXFiWVZHc2NiUXp1Vjl2WTBYb1otektFVHgwZ2gtbHVkSk94UjVDWTQtdU1Rbm13T1hlRkM0bERNTWtTMGMyMzZTY3NrQ3RaX1FjU0xZXzJjV2h3eGJIVkV6MDZBazRNUnhxVk55NVhvdm8zZEhYZ3ZjcHBab2JLUzdiTmYxdnRhdVQ5b1ZKWktVd0xKT2VTUzZpWHBsQQ?oc=5",
@@ -85,10 +85,10 @@
   {
    "link": "#entrants",
    "n": 17,
-   "text": "In the last 12 months the database holds 10 funding, M&A or IPO headlines and 5 new brands named for Packaged milk."
+   "text": "In the last 12 months the database holds 10 funding, M&A or IPO headlines and 6 new brands named for Packaged milk."
   }
  ],
- "facts_hash": "c404e24b8d87",
+ "facts_hash": "25f4cf81d17f",
  "id": "milk",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -96,36 +96,35 @@
    "facts": [
     2
    ],
-   "text": "Research output on Packaged milk increased by 28% in the last 3 years compared to the previous 3 years, with 94 papers published since 2024 out of a total of 247 research papers."
+   "text": "Research output on Packaged milk increased by 28% in the last 3 years compared to the previous 3, with 94 papers published since 2024 out of a total of 247 research papers on Indian consumers."
   },
   {
    "facts": [
     3
    ],
-   "text": "The most frequent drivers for buying identified in 65 papers are income, age and demographics, while health and safety is cited in 58 papers and price and affordability in 53 papers."
+   "text": "The most frequent drivers for buying identified in research are income, age and demographics (65 papers), health and safety (58 papers), price and affordability (53 papers), and quality and performance (45 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines include Mother Dairy with 5 mentions, followed by Heritage Foods, Amul, Reliance, Milky Mist, and Mondelez India each with 2 mentions."
+   "text": "Companies named most often in business headlines include Mother Dairy (5), Heritage Foods (2), Amul (2), Nothing (2), Reliance (2), and Milky Mist (2)."
   },
   {
    "facts": [
+    5,
     6,
-    7,
+    7
+   ],
+   "text": "Recent activity includes new brands such as CMF, Ghee, Milky Mist, Mother Dairy, FruBon, and Provilac, alongside M&A where IFC sells over 4 pc stake in Parag Milk Foods for Rs 199 crore and funding where Parag Milk Foods Raises Rs 131 Crore Via Preferential Allotment."
+  },
+  {
+   "facts": [
     8,
     9,
     10
    ],
-   "text": "Recent activity includes funding for Parag Milk Foods raising Rs 131 Crore via preferential allotment and an IFC sale of over 4 pc stake in Parag Milk Foods for Rs 199 crore, alongside price increases by Saras and Amul."
-  },
-  {
-   "facts": [
-    11,
-    13
-   ],
-   "text": "New launches include Mother Dairy unveiling India's first naturally degradable milk pouch in soil and Himachal Pradesh launching a farm for donkey milk at Rs 7,000 per litre."
+   "text": "Price changes are evident with Saras raising prices by Rs 2 per litre from December 16 and Amul milk getting costlier across India with prices raised by up to Rs 4 per litre."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:43:19+00:00",
+ "at": "2026-12-30T14:26:11+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Foxtale (3), Dot & Key (2), Fixderma (2), Lotus Herbals (2), Pilgrim (2), JungleBerry (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Dot & Key (3), Foxtale (3), Fixderma (2), Lotus Herbals (2), Pilgrim (2), JungleBerry (1)."
   },
   {
    "link": "#entrants",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Sunscreen."
   }
  ],
- "facts_hash": "f1aab7b1bce8",
+ "facts_hash": "d98afcba0bb0",
  "id": "sunscreen",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,32 +51,32 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian sunscreen consumers increased by 75% in the last three years compared to the previous three, with 18 papers in the database and 11 published since 2024."
+   "text": "Research output on Indian sunscreen consumers increased by 75% in the last three years compared to the previous three, with 18 papers published and 11 released since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "Buyers are most driven by health and safety according to five research papers, followed by income, age and demographics in four papers, and ingredients, natural and chemical-free in three papers."
+   "text": "Buyers are most driven by health and safety factors according to five research papers, followed by income, age and demographics in four papers, and ingredients or natural options in three papers."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines include Foxtale with three mentions, Dot & Key with two, Fixderma with two, Lotus Herbals with two, Pilgrim with two, and JungleBerry with one."
+   "text": "The companies named most often in business headlines in the last 12 months are Dot & Key, Foxtale, Fixderma, Lotus Herbals, Pilgrim, and JungleBerry."
   },
   {
    "facts": [
     5,
     6
    ],
-   "text": "New brands identified by news sources are Yuthika launched in May 2026, Fixderma in Mar 2026, Pilgrim in Feb 2026, and JungleBerry which launched Wild SPF in Oct 2026."
+   "text": "New brands identified by news include Yuthika launched in May 2026, Fixderma in Mar 2026, Pilgrim in Feb 2026, and JungleBerry which launched Wild SPF in Oct 2026."
   },
   {
    "facts": [
     8
    ],
-   "text": "The database holds zero funding, M&A or IPO headlines for sunscreen in the last 12 months while three new brands were named during that period."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Sunscreen."
   }
  ]
 }

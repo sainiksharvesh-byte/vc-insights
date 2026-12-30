@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T12:16:04+00:00",
+ "at": "2026-12-30T14:17:51+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -38,9 +38,9 @@
    "text": "Launch headline, Oct 2026: \"Pine Labs Launches Unified Merchant Payments Platform in Singapore\" (Fintech Singapore)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGQwWDJzUHI4elM2Rlpuck9rWUJRRzlTc1AzcFktNzVJaEh0ZnRfTURvd3NEcnhjNjRHdlpQeXAxOEpja3RzVmNoVEdWMm5velpwRTI1YVVJMGhJaVJaOGpQVmI0M3BRRUFSd2twTzlhemd5MTRoOE92V1Vma2NyXzBic2ZSSXJDQUoxUEo1T0VYNGRJQVh3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdWFiSDRtTmYwb1VQNmU4QnFVTks4dTdfanJJSk53cndSMUdvM2NIYUFVUWk3STZ4eVEwV0tmdkczZVVUdDF4Tk1YTGZzcFFiNHVCVnFIdlBFeFp3S1E0Ul9wRzlmS0xOQXFHeENoY2xSaXgwbEc4eVRfbEJPZw?oc=5",
    "n": 8,
-   "text": "Launch headline, Sep 2026: \"UPI Introduces MDR for Large Merchant Payments\" (varindia)."
+   "text": "Regulation headline, Dec 2026: \"BharatPe secures RBI authorisation for offline and online payment aggregation\" (MediaBrief)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYTkwWXNJZFMzSDNPRDhzQnNfbFVOSmNZNDNjWlJIdDl5NTB0UHBZTW1EeWRuVC1MTHAtalN6S0RNbUlFd2ZkcU9QaFJtZC00VjctS2lhcmkzYkIxUWN2alNYRjc1c0pQeEdMUU9yN3h4XzNmTUp5R0h0ek1PTmN6SWZxU0lTVENISHVVbFZwQzhGWk9mTWR2aTVUUVNOWjdEek1rRTFTZjRJb1hDVlF4OFJpSW9TQ2pzc0F3Q1ZoOFBFcUVVVVFWYTQ1b0JRVHpWeDh3enRHOG00SUNIRkFMNW9pazBjVDlJMXM4bE9PNTNlTUtuTlZnbW81QdIBgAJBVV95cUxOZ2piOE1VRWhhSWVlNUs2QklaeURlZ0lEWGVNQWZzT0dIdmhXc1NHVGRMX3o3bG9mZmMxdXlCUkpZVDQ0QWVHb1JoRlVVQUYyMFVXVkRpVmU0NzFDWXdQcTFQNEpLb1RQaFJtRUZwMXdINXk0Z0d4NlRBNWZ3MURoUnRKUlVvWGdMSmFNc0NXb2VnbXFKVVBKZGdTR0l1bXBiWERQeDh0ZGFBbHhPdzE0b1pfdHZpLUNJWllMdmZlcjJEOHNxd084TU1VaWtLZ3JLamRmNzBTajVtVWlrcVFWT2hUbDYwemx4RnVGd2JUc19SeWdQNjJRSUN0R0ZwYTF3?oc=5",
@@ -48,25 +48,21 @@
    "text": "Regulation headline, Oct 2026: \"Axis Bank's Freecharge gets in-principle RBI nod to operate as payment aggregator\" (The Economic Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkdxdWtLMV9VWUMxaGtrSkhOZzVyeE1vbkJyTjZXcS1VRGllQ2h6NF9FY3RqZHFvMzlqQUV6QlBFdk4xLUhYdVExNFhfUVcwLXhGazdiS2lwNHp5RXZLMGwwOUhMT1NNUVlpblEtS1ZqNEZpcE16dHZTbFlxY2pqak84SDdwNHBEaGpxYm9GQV8tTUJ2ZF9oOUFwNWtIdHItMFcya0hTU3V3SzFuUWRLdDRkU1QyaFhtZHhIdlBibHFGNzFTbUgwMExHRWhsdUdjdnNBbnVUNA?oc=5",
-   "n": 10,
-   "text": "Regulation headline, Oct 2026: \"DBS Bank India Enables Customs Duty, Central Excise, and Service Tax Payments via ICEGATE 2.0\" (Telugu Times)."
-  },
-  {
    "link": "#entrants",
-   "n": 11,
+   "n": 10,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Payment gateways and merchant payments."
   }
  ],
- "facts_hash": "584f463ad69e",
+ "facts_hash": "1fe759f20369",
  "id": "payment_gateways",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1,
     2
    ],
-   "text": "Research output on Indian consumers of Payment gateways and merchant payments changed +87% in the last 3 years vs the 3 before."
+   "text": "Research output on Indian consumers of Payment gateways and merchant payments changed +87% in the last 3 years vs the 3 before, while Wikipedia readership fell -56%."
   },
   {
    "facts": [
@@ -82,9 +78,18 @@
   },
   {
    "facts": [
-    11
+    5,
+    7,
+    8,
+    9
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Payment gateways and merchant payments."
+   "text": "New brands or launches noted are Pine Labs (Oct 2026) for a unified merchant payments platform in Singapore, while regulation headlines mention BharatPe securing RBI authorisation for offline and online payment aggregation (Dec 2026) and Axis Bank's Freecharge getting an in-principle RBI nod to operate as payment aggregator (Oct 2026)."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 1 new brands named for Payment gateways and merchant payments in the last 12 months."
   }
  ]
 }

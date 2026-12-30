@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:42:01+00:00",
+ "at": "2026-12-30T14:20:51+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,50 +20,55 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Vingo (2), Truva (2), Circle (1), SonicWall (1), Porsche India (1), Spinny (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Spinny (4), Truva (3), Kia India (2), Circle (2), Vingo (2), JSW MG Motor India (2)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Circle (Nov 2026), Vingo (Aug 2026), Recello (Jun 2026), Rhone (Jan 2026), Truva (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months: Circle (Oct 2026), Vingo (Aug 2026), Recello (Jun 2026), Proho (Mar 2026), Rhone (Jan 2026), Truva (Jan 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMlpPY2dZMlFGdURKNVVxOFFweEtlVnNLc3NWTEdxb0tXaGhoRnlDWmRuSzAwS01QX0szTGJ2SGJyclNmYzczMVFDOElUVjBGUUlhcnhoU3J2VTlHblJpZUNtVV9XOG4zbGJwUjlYMUVyaTIyWHNIdnp5ZWRtLVZlRUNEUWc0QTJ1Ti0tb3ZHVFg4akw5elM0VGI3aGR2NUJmZXlQRDYxOHUwVnNDd3FyMjFGRWhaVHJ6X3IxcTAzcnlqUVBSZ0ZYZ01UamZXZFdLNW01VGFIWmlCLVRBVVlnNDNkeTlPQTdM0gHuAUFVX3lxTE1XeDRnR2hmdmtqSC1OTWxaemdUc2I4VmR0UnBENUhJWFI4RDBUNm1FTnJKQ0VSWHQ1OWl5MUNya0xnRVVzRjlUMkFUbWl1OXVnRThlQXVnNlBTVzZtYWUwcnJpa1BLRGQwelgyTmZpZ2pNbktzQ29iTEU3N2VXYTJBbmk2clZwY2FfR1padE5PQ2cwR0NnWnF1empFZXo3ODFBMkZlZGJITVR5ZEZVc0Rwc0d6b1RnODJQbHdodlZsR1c3OWJ6UEsxNzV1Z3RuZ29pRnFMN2N4dFNmYy01VlloVEFaU0tVaXZUaUJ5YXc?oc=5",
+   "n": 6,
+   "text": "Funding headline, Dec 2026: \"Tata Elxsi, ACKO partner to explore use of battery data in EV insurance, resale valuation\" (ET Auto)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFo2eFBUMHlyQTJPQ2NVWmxndXhvYlBPcVFES2JjZVA2SmMzUzA2aWVwS0dhbVg1MlUtWHd1UzZ0TGNtOGd3ME5wMENRM3BNRTMtdEZSa2c3ZGh3bzlUY2piYW83bHNXakN2NGR6TUFtbEVzUi1tMXhZLVdpOHlQdDhtQUs1eG1BajRZVTJaV2VwTnR5QzBlZGxjNDlOeC1ZY1BYX1ZnNXkzMngtWUdYSS1SSFg2RlJTLWh0dHJDdmx0MDTSAdABQVVfeXFMTU5rUFlLLXNIcC0tc1R0cW1YLXVOeHBrbEdlZlpvdlAwRmdYWVJadWoyUFRVRDRWSnExWnZieG5BRHIyUG9uQ1E1Zm40MTdRTGRDNzl4NmlXY3lvbUZjNC05c3owOElldXU1SGtmNE4zcWE1bTNBMFA5cDh1TGFEZHExcEtLVnQ1MV81SGxKQWJhU3lhTE9OUXlaY1l2M09nLVZZNG9VakN1dlpUbnlsVFhPNWJCeWdlcWd4NnAxd2U4VkJkSzROV1l2MFItaWVvUw?oc=5",
+   "n": 7,
+   "text": "IPO headline, Dec 2026: \"Battery Smart IPO: Supplier dependence, battery resale risks cloud growth story\" (Fortune India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNdnNfN3V2RjlwWEpGU2NIU3VKSGJwRDFQQUVFNHd3S3dHeWFILU85S2EyZXJIMDVoNUI3M3RuSWRnbS1sYUZGNHNodXh2UURDYURDQmhHc2ZrZkpqb2xnQVh5b3NjaDduVVE0cGJqc1lEdnVXVGhWR21mZzBlVldHRl9HaDlkNFFIOVo3dERHa0dPay1mMWxoNkVwQVNIME54aC1pZHVyelhZSjE0UG9OMWtVWnhwTjIxZjl6UTFnUThPRTVSa3RhLVdXWHdSNEl0ckNwUVhPSVltNXRfNFNVTnh5dlVwRVRlUDYyT2xFU0pIRFNKaG1iU2lmTy0yNnNVRUV3RzRmOWxRY3RmLXRRTkRsWVJ0WDVYcGkteUhlOTFhenNnOWRLbmIyNFJ5M3RuRG13RkZkVkxERXJmV2gzdkE0QzFZUnBJZXB3NXFvUnFTcnA2a0ZHYtIB3gJBVV95cUxOLWs4b0U1YVRGUjAzZy1wLVVHTi14UFM1eVdlYUw0WE9GU1lEN2xZQ01fdldTT1JZNDVseWNqQ3RoRjdvN2tiTU5SNnhqNFVRaS1XS25HYlZEODAtSmFHVjg0RWphM2phSTItUjdkMF92UTRTajF6dk41MDFKR01aRXQtZHgybjd3NDhXZC1wZV9kOFRqN2V1Wks2SDdtZjdzaWZ6OUR1THRxZWQxdHdOSHdsMnVsTVZVVWViamVmN1RwdUt4cGFKdWpjSEh2Q3BSS1o4QmJITWFFQTVNOE5MYXZ5Skp4cllMOF95d2xNRmw2V2lMQkkycVZGZGViOVkxWGZpTURDeGNxdWxub19aN3lkOGpXakZaaEQ0VEhCbkptMzduVF9KSUdjTWZUOEc5cFEyc1lpeXpzSHd5QTIxWXVwSEloWWR1Wm9HSGhVNXhERlllel9xeUc3d1BJUQ?oc=5",
+   "n": 8,
+   "text": "Funding headline, Dec 2026: \"An 18-year-old California student sold 261 second-hand clothing items on Depop and raised $1,654; her ini\" (The Times of India)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGVCdXZxSGd4d01YZFBQVmZmQnBxd1pXMVlsZ08yXzVsQ0ZHVUFmTXN4U0NXQjdLNFZQYjFQR05HdHFIY2ZDbTd3eElkRlFBeE9qZ1Nuc0RnTEtqS0tOd2lCeEJ6SVgzRmFiSUktOXVPeE40d2U3OFBuLVpBcDVXVjA0LWNBTWh4V1FlVTVPX3pOaUpZX296THppbHZWM2M0WWJfT3BhVWNtaVE?oc=5",
-   "n": 6,
+   "n": 9,
    "text": "Funding headline, Nov 2026: \"Circle raises $2.62M seed to build India's AI-driven pre-owned marketplace\" (Dealroom)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWHJuYWtsektTbm1TMTFtRVNzWi15TzMzUllTbTQzZmEweHcwX250bkItUGVFRjRZa25WYjRCUUJDczk1MFRMNVRiMjR2OTVDUEY1SXBaT1UyMnBUcVd6dVRoRG9WenBJQ1VCU1hGdXJxUjBmaWhqTTBHSDdtdXFZYkVWRUF5NS1Sb2pMRGNtazdwVHVXM1dCNDFB?oc=5",
-   "n": 7,
-   "text": "Funding headline, Aug 2026: \"India's Vingo raises ₹10 crore seed round for recommerce push\" (Dealroom)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZFlJbWNTUFhuQ1gyRWRYZmdqQ1BramtXY3paSnpibTlIRk9lSFZ0bmVUY0s0aG8zQm5sVmtoSHhvRGlQakpwb04ya3NKTS1yQWtLNjdMMUZ2NDI1dlVBd05fWjdGSGtEXy1tclhiZjRlVk5zcWxoZHA5T3NCS2h4Mzl4WHhfaTVBaHhJSVoyYTlNMWp3QzhqUDRhRTA5UTVzU0c5cHlXU3FsUXhybkV4d0ZUTmxOZG1hcThIV2MwT0F5REpqbDZYR2RWZzNPc1phQ3lIeUl0d1hjTk1UQU9UdmluLW5jSDM3dTBkOEQxQnVMZ9IB9wFBVV95cUxNaWxSSFdsdDNpWE53ZF9RMjFrSEhpZHA1cWtOY3pDaHl2aDFiX0VWdXQ3d3dJMUxIVTU4MnBDdy1FRERuX19LSExIeXVzalhhV3JMNE01bGVPUTd6Z1JiX084VVUxTTZGS1RreldfcWtIMHdzaER0QjQ4QkwtUFlIU2xhQkFNWWl6YmlwQ00wZjdHMlFxcW42OHByN1RVYkR1c1lDelQtT0xZR2ZPNEZIM3hDSjNMb1lJam9odndOOUF0dEJOUjl5TndlbVdad0FNZFZoU3lWWFVvbVFmZ2FzbXgzbUJ5anFkblVjUUJwWkFjNzVfMS1z?oc=5",
-   "n": 8,
-   "text": "Funding headline, Aug 2026: \"Vingo raises Rs 10 crore seed funding to build India’s pre-owned goods marketplace\" (The Economic Times)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOW80OWNBYlpneWdtZ3V1YXRxQ2I2NnpzRFBOVzFfVnEya3FYVGZrQjVWWHR4b1B6WW1pcFhlOFV2U0toUGM5VnVScldrQWNGUFY3UUFkb2xwZ0ZNRTA1cTNSdFNrMlFpTVFtZG9RYUpKOWh3M3FaMGxYOVFVZU1xWmNzOWZPX1FHYkZ6RkQ4NDBkSDVUaFZWTzYxTEZlVUd2a1VVTDBGaE1IZDRvN3c?oc=5",
-   "n": 9,
-   "text": "Funding headline, Jan 2026: \"Truva Raises $9 Million to Rethink How Indians Buy Resale Homes\" (Indian Startup Times)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc0dPZFRZY0dqc1FIZ2x5ZjZ1NVVteHZHSVFoMGY5d0o4clBQVkd4T3VKZzl4ZXQ0cTduclZMUFRMTi04Und5SFZXbHRVVkZOSmFTdE1od2pMOVNRempqeVoybk5YS283ZUtTc3YyaWNnRUlkMGNpd0JaTmV1YU1aRnF6RGlMb3Z1UkxQS2NrR3FTOUhNbGtkRnROdG1yUFZQSl9QZ2hnQXd5Y2FkYldaWFJB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb0swWk5JLUg5U0pYZ0V5MXNfRGowX3UtcDlHeFcxUmlfd1ZvSDV5OVFubXNTQkFsMklFVjVieGZaYmJsNTRsUDRCUGRlbWdqU2wwa0gzcXFxZTNzS1lWVktSU3daZXhPSy1Pbk5rc2xUSnJ2czNLb2NaMFZaZjBzTWVxTnlUa1BlR05VblVMWld6VW1UVU4xTE9OT0stSFV2elZSNG9nWDJVU2ZUdDNCcDhkX1JrODIzanhMOGozZGRVb2loSnNTUURTRE5Qam9CdS1MQUQxWldhc053MTl2Qzh0S2RyZ9IB6wFBVV95cUxONi1obUNLSWtvVFA0WGcxbUJxZF9VTmFzdzJ5TlBQR1hCTVRFX2ljZnhoX3ZyY3lhcFZtakdiZnhUek5wcU1reVdJbElNOHN5aC0xV01LMWZ2NmNfWTBpd2kwT1FtOFhHRFlvbXl2MnRsUXhyTFZvcEYwa2JPSW90aDkzbUZoZlFoM29LY3RhSlFfV0l2TjhrQkp1V0FaMHM1d3E2eVVuMG1pMU10TjdOYVFHRGkwT3dUSEVLNDZ5cGtaUkpRTmtTRkJ4Y18zdjM5bEU1TDRXTUpUTERTR3pfYWdPTWw4d0xPaThr?oc=5",
    "n": 10,
-   "text": "Funding headline, Jan 2026: \"Truva Raises $9M to Scale Resale Homes Platform in India\" (Asia Business Outlook)."
+   "text": "Funding headline, Oct 2026: \"Pre-owned goods marketplace Circle raises Rs 25 crore led by Nexus Venture Partners\" (The Economic Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQSzNYZWJlM3ViU3RxMzR5Y0hfLTVHNlhxVUYyczNYckthOTd2WWRRa1p6bGpiOS0yOGZoVFk4UVQtMDNZWTVoblVaVFotUjN5bVJPZTBJbkxwN2RzVTl3ZDlLSGpKdkFkRXZvZjBCNnBoSlluTTRlNklOUUYzOWt5TV94WEwySkl0YktrRkNOSjd3T2FqbWx3ZDZfb2tNcVFOOHRjQXI2ZUpWNGY4YnJPQlFqRDU2Z2ZISnJZc1piTFppZUtFS01kY1MtR3hGRUx0UnplRVJVTEFIOWdiMXN1RkRoY3hZNi03WDBFNTRpdFpEVXN1SlVnaVYtaUpSREMtT213VTNTaW5GZ2liZ05KbGxCaW5CTDJTY2JLWnczblFqT3Zxdkk1MHQ5NGp0UdIBswJBVV95cUxPcFBQdUZjYTJZWmxEMG1FdTVzT3lNRXV0cDhvTE9naGx2R1d5YUFaODZtUTAySkRYNDJJTEZ4QncyRmlZdWZHNlcwbkhGUlRoUFlQQ25nOUVrakZvVWN3MVV3WGVpdEhGVDV6bl9wbnIwR0Q1bFRoaTRvZVNUd3V5VjJNNjZKSVUxd1dQSC1jTGhRckdhSVRac2JFU1lieFF2NkthV3ZDSGl4TGplZ21UVUtuOU9MR3cxbHZPdjZvWGlyRnZzSTFuS2cxVU1rWk1nU2dtYkRkcVF5UGlITThzN0hOMmRFMTlQcUJHRjFSWFhtU09HMWgzazBOSUVuZ3hsSHJjTjdtTHNhNFdRMnFCOElSWXNGdW9HaTJUWmRNWTVLOFBqbEg4SDhIMzZGUnJnODA0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTZ0MGc3UEVVMTBYbUQ1WUdUbzNEVmtBZDhVcm5zTXZZMjUyeWVtWDhwUlowY3Z0VWhmSjlBMDlfUDNZa1ZiZVVMbU8yOFZiYWhTZ2t5bVZ0b2FhbTRFa0VsZ0VLNUNwTkdEb0ozSmg1QlBOeUdWeGhsSjk5Qk5hWnhodWxsbzRjQTAyQzNkZ0U3dzcxU2ZVeWpYeEdZM2hvV1g2WVN1UHZQRnhvcHhDbnZDOFhESUtCMUxzcHJjWV84VGvSAdABQVVfeXFMUEJ2Wi1peHFQRDBlNnVhaXROTFdMcTZCd3ZxbjlQMjB2WlZ2M1g4MWNTZm4tcmIwemNZQUFEeXEzSzk0ZWlDQzlrTWJHMk13NDMzWU9BSVAzaU1VVEcxQXdDbnI5MW1ycHlhckR5U1ZrVHRNb2JRZEhYTVFmbzl0QVVwZXV0cGZBci1CelJoMkxLbEo2ZklHMVpoV3JkWExGQ01zQ000WUJxRHlRemgwaU1tUUpFUFIwSFRKejZLYWJqdjBkQmpyYWZlTVdwb0JtMA?oc=5",
    "n": 11,
-   "text": "Regulation headline, Feb 2026: \"Dubai’s new property resale rule 2026: What UAE residents, expats should know about tokenised assets, sec\" (The Times of India)."
+   "text": "Regulation headline, Dec 2026: \"Centre’s new used-car rules put resale value of some models at risk\" (The New Indian Express)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTml4alM1MzVxSFFLalBiOEJaYkFtcnFpUzdzUXUyWGMtMDZ2a09iMWF3bHBhTGVOM3E1RWFnZFlNNHcwUHFmRVVXR1pscnJsY090NTdxa2tuMHNaVWdsaGZxSG1QWVZzN0xmYmNLOGREWF9tRHFLM3BzempvQVp5UFlBdHUyRWVCOTQ0d2pmSFpGR0o5dFJ3aHVFR1RaREh3TGVFQ1pjaHluZ1BURVljZHZwWlNnRWNQck95NWpFVXN0MElIWnVDd3dYbVVKVUJfU1Qxb9IB2gFBVV95cUxQOXUwaV9wODA3VWY3NmN0WEdBVU0tSXlVaHhGaWlBS2w2UV9WSXkzSUxwWkU1STNieTF0WE56ME50MHJqell2WFRMbkR1WkJZcmtNUG8wb0dndnVSRlNReHhUWFJ5VTJZYzdmc19XYTYxNm05N082S2xtMEdoS3pranVoWmc1RkhnbnJCR0lseW1lZE1GcW5OMnYzcUJLSVNTWGRkZjNTa3p3YWxKMEs2ZlFmQ3l5QWVtUzh3WkNkdXhsRC1kNWlMZDU2eVo5X1VYeUJTOHB0TWQzQQ?oc=5",
+   "n": 12,
+   "text": "Regulation headline, Jun 2026: \"Polestar US ban jolts buyers, raises resale and service concerns\" (ET Auto)."
   },
   {
    "link": "#entrants",
-   "n": 12,
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 5 new brands named for Resale and recommerce."
+   "n": 13,
+   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 6 new brands named for Resale and recommerce."
   }
  ],
- "facts_hash": "bfc35051c2e0",
+ "facts_hash": "f1d5576fc201",
  "id": "resale",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -81,25 +86,21 @@
   },
   {
    "facts": [
+    13
+   ],
+   "text": "In the last 12 months the database holds 12 funding, M&A or IPO headlines and 6 new brands named for Resale and recommerce."
+  },
+  {
+   "facts": [
     5
    ],
-   "text": "Brands the news calls new in the last 12 months include Circle (Nov 2026), Vingo (Aug 2026), Recello (Jun 2026), Rhone (Jan 2026), and Truva (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months include Circle (Oct 2026), Vingo (Aug 2026), Recello (Jun 2026), Proho (Mar 2026), Rhone (Jan 2026), and Truva (Jan 2026)."
   },
   {
    "facts": [
-    6,
-    7,
-    8,
-    9,
-    10
+    1
    ],
-   "text": "Funding headlines from Jan 2026 to Nov 2026 mention Circle raising $2.62M seed, Vingo raising ₹10 crore seed round, and Truva raising $9 Million."
-  },
-  {
-   "facts": [
-    12
-   ],
-   "text": "In the last 12 months the database holds 5 funding, M&A or IPO headlines and 5 new brands named for Resale and recommerce."
+   "text": "Readers of the English Wikipedia article 'Reseller' were 15,656 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Resale and recommerce did 5 points worse than a typical product."
   }
  ]
 }

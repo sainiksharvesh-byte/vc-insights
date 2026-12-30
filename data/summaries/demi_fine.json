@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T12:31:48+00:00",
+ "at": "2026-12-30T13:55:44+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -28,14 +28,14 @@
    "text": "Launch headline, Dec 2026: \"VEIA Prepares for June 2027 Launch with a Focus on Silver and Demi-Fine Jewellery\" (ANI News)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWE9RTEE1VnI3VXlkczh5dXE2cFVNWlhXSkFlUnJGbUZNb29wN2lqQ1puQTc5VHhnWDN6NVFHSV80RW5SSENhZE5iNld1a3NTM2NiV29qdk8zS0k2NnVnODlYbEQyOG1UTU8zalViNHBlZ3M1SmlYZnhXREhRMjVuV2dTYzFWX01aRjJGemx4eHIxYlZjTGdiaWRtcmljSmo0ODZVeW96LUQteDRmRk9QZVAzZjk0N19HOWp3c0V2a2QyV0M3ZlB5cDlISzByMTRzaVNKbDlWSzhGQlHSAeABQVVfeXFMTnNuNmt2ajBhdzAwTmJmQ0c0VkFONFZQZGVUQ2taLUlIQ3FLT2ItRVY3NFhjNnFmcHdTZFpCNU5hNDFPdVJGbUluODQ1ZDYyaEpFVWpjNXdLd2xtX3Q0M0RqT3JrYjczeEZveFp2SXgwWXR6U2o4VFdyc292Z19mTkNEdVVucE1ReUlBUUpEaWxScXl1RnJNX2VpYUE2S3NlajRNcFoxU2ExTGdEUHliOW5HajRrNk1PQU1iNWoxbkl3X011b2FlT1o3TkVNamo5Rk01NVBlODRDVkp1YjhGTHc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc0lpYmpsRmhNWlZMWGtlMF9BdFlTRW1FVEpyTzRDbENKdjhDam5rRE5nZGJtTnZWSTZQc0doRGdYZ0RGcWdXYjZ0dkt4S1Zib0N4NUNDbnFwN3pVMXFEbmVOREZYejhWT3NNeHBHa0tWRXV1dDJsRjJKVEtBWlJyZ2xQbzZKd2tzZ2pieDdKQTc5RzZ4ZGJVdmxQQmxQODZiTjJHOEJkdFRYcjg4cEZ2QTJmYUFjakpaUDh1MTIySy1rX2NzVHBGVUhEOW1jMWVhWjVQRUp5UWxXc3F3dVhtM25MdlpRbENweldlbkFnZUluUkdrWlJVOE94czNXR3pfQnc?oc=5",
    "n": 6,
-   "text": "Regulation headline, Dec 2026: \"VEIA Sets Sight on Redefining Everyday Luxury with Upcoming Silver and Demi-Fine Jewellery Line\" (ThePrint)."
+   "text": "Regulation headline, Dec 2026: \"PC Jeweller (NSE:PCJEWELLER) Approves Rs 750 Crore Investment in Subsidiary for Demi-Fine and Lab-Grown Diamond Retail Expansion\" (Kalkine Media)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDZJWW85d0E5b09CVWJHSkFWaGNNWTAtTFI3MS03QmZINDdqallFei00N1p5TUN1VVN6UklkVnFjNnJTT1dpWkhIOS02ekxjWXpBS0hqZGl2VEVMZWl6eElsQ1RyaUxQVXptZDA1ZW90dUNQd3E4bVJJeFM5bE5hQ2VsVl9HZTlqSVVjUm9hZ1NGN2FXNDNpd2Z1MFUxQ2hobUFZN0xn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQUo2Y1BxMmdfWUNEVzJsZjgyZVpBRGlPUlI3UUdzWGstMllwZVZfM3NwZnVCVkJydFBnTEpyLThOWExmV2E3Z29ROHVKc0xTLTNmUVl0REMtYzJaVU5UWkVBVktibW1TM0c2UV9rUUM5SnBoTURSMXZLYV9mSUlHZ0UyQmlSMkVBNnY3NmdpMWpVSEplRmE0YWVjdEZ6TW1CNWVpMkpGV0lJV1J5djZFdktzcF9SakpuMGxhX2oxMGF0YzZmd1VYN0JfN0tFS09fcklZV1diU0xoSDJxZHZpRA?oc=5",
    "n": 7,
-   "text": "Regulation headline, Aug 2026: \"How is the Demi Fine Jewelry Segment Growing in India?\" (Indian Retailer)."
+   "text": "Regulation headline, Dec 2026: \"VEIA Sets Sight on Redefining Everyday Luxury with Upcoming Silver and Demi-Fine Jewellery Line\" (ANI News)."
   },
   {
    "link": "#entrants",
@@ -43,34 +43,36 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Demi-fine jewellery."
   }
  ],
- "facts_hash": "6c95683d7ae7",
+ "facts_hash": "9accba3b2002",
  "id": "demi_fine",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Research on Indian consumers of Demi-fine jewellery is limited, with only one paper in the database published since 2024."
-  },
-  {
-   "facts": [
+    1,
     2
    ],
-   "text": "According to that research, income, age and demographics are the most often named drivers of buying."
+   "text": "Research on Indian consumers of Demi-fine jewellery identifies income, age and demographics as the most often named drivers of buying."
   },
   {
    "facts": [
     3
    ],
-   "text": "In business headlines over the last 12 months, Palmonas appears three times while VEIA appears once."
+   "text": "In the last 12 months, Palmonas appears in three business headlines while VEIA is named once."
   },
   {
    "facts": [
     4,
-    5
+    5,
+    7
    ],
-   "text": "News identifies VEIA as a new brand in December 2026 and reports a launch headline stating 'VEIA Prepares for June 2027 Launch with a Focus on Silver and Demi-Fine Jewellery'."
+   "text": "News headlines from Dec 2026 report that VEIA prepares for a June 2027 launch with a focus on silver and Demi-Fine Jewellery."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "A regulation headline from Dec 2026 states that PC Jeweller (NSE:PCJEWELLER) approves Rs 750 Crore investment in a subsidiary for Demi-Fine and Lab-Grown Diamond retail expansion."
   },
   {
    "facts": [
