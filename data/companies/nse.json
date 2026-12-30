@@ -3251,6 +3251,12 @@
   "name": "V Marc India Limited",
   "symbol": "VMARCIND"
  },
+ "INE0H1W01021": {
+  "board": "main",
+  "listed": "2026-12-30",
+  "name": "Sagar Defence Engineering Limited",
+  "symbol": "SDE"
+ },
  "INE0H4201019": {
   "board": "main",
   "listed": "2026-09-15",
@@ -3850,6 +3856,12 @@
   "listed": "2026-10-23",
   "name": "Tonbo Imaging India Limited",
   "symbol": "TONBO"
+ },
+ "INE0LDS01021": {
+  "board": "main",
+  "listed": "2026-12-30",
+  "name": "Supreet Chemicals Limited",
+  "symbol": "SUPREET"
  },
  "INE0LEG01024": {
   "board": "main",
@@ -8620,6 +8632,12 @@
   "listed": "2026-08-28",
   "name": "Tempsens Instruments (India) Limited",
   "symbol": "TEMPSENS"
+ },
+ "INE1L6W01015": {
+  "board": "main",
+  "listed": "2026-12-30",
+  "name": "Krishna Buildspace Limited",
+  "symbol": "KBUILD"
  },
  "INE1L8901028": {
   "board": "main",
@@ -14541,7 +14559,7 @@
   "board": "main",
   "listed": "2016-12-15",
   "name": "TCI Express Limited",
-  "symbol": "TCIEXP"
+  "symbol": "TCIEXG"
  },
  "INE586X01012": {
   "board": "main",
