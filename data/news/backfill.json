@@ -332,24 +332,31 @@
  "body_mist": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "body_wash": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "bonds": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "books_publishing": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "brand:1mg": [
+  "1y"
+ ],
+ "brand:360 one": [
   "1y"
  ],
  "brand:360 one wam": [
@@ -359,6 +366,9 @@
   "1y"
  ],
  "brand:ab inbev india": [
+  "1y"
+ ],
+ "brand:abakkus": [
   "1y"
  ],
  "brand:abbott": [
@@ -628,6 +638,9 @@
  "brand:atomberg technologies": [
   "1y"
  ],
+ "brand:au sfb": [
+  "1y"
+ ],
  "brand:au small finance bank": [
   "1y"
  ],
@@ -710,6 +723,9 @@
   "1y"
  ],
  "brand:bausch + lomb": [
+  "1y"
+ ],
+ "brand:bausch+lomb": [
   "1y"
  ],
  "brand:bayer (advocate)": [
@@ -854,6 +870,9 @@
   "1y"
  ],
  "brand:calvin klein": [
+  "1y"
+ ],
+ "brand:campus": [
   "1y"
  ],
  "brand:campus activewear": [
@@ -1037,6 +1056,9 @@
   "1y"
  ],
  "brand:dhan": [
+  "1y"
+ ],
+ "brand:diageo (mcdowell's/black dog)": [
   "1y"
  ],
  "brand:digit insurance": [
@@ -1516,6 +1538,9 @@
  "brand:huggies": [
   "1y"
  ],
+ "brand:hul (dove/clinic plus)": [
+  "1y"
+ ],
  "brand:hyatt": [
   "1y"
  ],
@@ -1541,6 +1566,12 @@
   "1y"
  ],
  "brand:icici lombard": [
+  "1y"
+ ],
+ "brand:icici pru": [
+  "1y"
+ ],
+ "brand:icici pru amc": [
   "1y"
  ],
  "brand:icici prudential amc": [
@@ -1615,7 +1646,13 @@
  "brand:irctc": [
   "1y"
  ],
+ "brand:itc": [
+  "1y"
+ ],
  "brand:itc (aashirvaad/sunfeast/bingo)": [
+  "1y"
+ ],
+ "brand:itc (sunfeast)": [
   "1y"
  ],
  "brand:itc foods": [
@@ -1696,6 +1733,9 @@
  "brand:juspay": [
   "1y"
  ],
+ "brand:kalyan": [
+  "1y"
+ ],
  "brand:kalyan jewellers": [
   "1y"
  ],
@@ -1748,6 +1788,9 @@
   "1y"
  ],
  "brand:kotak mahindra bank": [
+  "1y"
+ ],
+ "brand:kotak private": [
   "1y"
  ],
  "brand:kotak securities": [
@@ -1922,6 +1965,9 @@
   "1y"
  ],
  "brand:manyavar": [
+  "1y"
+ ],
+ "brand:marico": [
   "1y"
  ],
  "brand:marks & spencer": [
@@ -2167,6 +2213,9 @@
  "brand:new balance": [
   "1y"
  ],
+ "brand:new india": [
+  "1y"
+ ],
  "brand:new india assurance": [
   "1y"
  ],
@@ -2201,6 +2250,9 @@
   "1y"
  ],
  "brand:nutella": [
+  "1y"
+ ],
+ "brand:nuvama": [
   "1y"
  ],
  "brand:nuvama wealth": [
@@ -2363,6 +2415,9 @@
   "1y"
  ],
  "brand:performax": [
+  "1y"
+ ],
+ "brand:pernod ricard": [
   "1y"
  ],
  "brand:pernod ricard india": [
@@ -2647,6 +2702,9 @@
  "brand:sbi life insurance": [
   "1y"
  ],
+ "brand:sbi mf": [
+  "1y"
+ ],
  "brand:sbi mutual fund": [
   "1y"
  ],
@@ -2786,6 +2844,9 @@
   "1y"
  ],
  "brand:stanley": [
+  "1y"
+ ],
+ "brand:star health": [
   "1y"
  ],
  "brand:star health insurance": [
@@ -2999,6 +3060,9 @@
   "1y"
  ],
  "brand:treebo": [
+  "1y"
+ ],
+ "brand:tribe amrapali": [
   "1y"
  ],
  "brand:ttk prestige": [
@@ -3286,182 +3350,218 @@
  "brandy": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "bread": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "breakfast_cereal": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "breakfast_convenience": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cafes": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cakes_bakery": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cameras": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "canned_food": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "car_care": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cards": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cars": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "casual_dining": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cat_litter": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cheese": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "chewing_gum": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "chimney": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "chips": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "chocolate": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cigarettes_tobacco": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cinema": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cloud_kitchens": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "coconut_water": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cod_returns": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "coding_kids": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "coffee": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cold_cuts": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cold_pressed_oil": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "collagen": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "comfort_footwear": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "comics_webtoons": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "computer_accessories": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "condiments": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "conditioner": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "condoms": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "confectionery": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "contact_lenses": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-07"
  ],
  "cookies": [
   "biz:2026-09",
