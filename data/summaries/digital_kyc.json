@@ -1,44 +1,105 @@
 {
- "at": "2026-12-05T04:16:55+00:00",
+ "at": "2026-12-31T14:20:29+00:00",
  "dropped": 0,
  "facts": [
   {
-   "link": "#research",
+   "link": "#trends",
    "n": 1,
-   "text": "15 research papers on Indian consumers of Digital KYC, identity and fraud are in the database; 13 were published since 2024."
+   "text": "Readers of the English Wikipedia article 'Know your customer': 196,138 in the last 12 months, +28% vs the 12 months before; the median product changed -27%, so Digital KYC, identity and fraud did 55 points better than a typical product."
+  },
+  {
+   "link": "#research",
+   "n": 2,
+   "text": "52 research papers on Indian consumers of Digital KYC, identity and fraud are in the database; 48 were published since 2024. Research output on the topic changed +448% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
-   "n": 2,
-   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (7 papers); brand image, trust and loyalty (5 papers); income, age and demographics (3 papers); price and affordability (2 papers)."
+   "n": 3,
+   "text": "Factors research findings name most often as drivers of buying: perceived risk, privacy and security (26 papers); income, age and demographics (12 papers); brand image, trust and loyalty (11 papers); sustainability and ethics (6 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Anna Seve (2), Razorpay (1), Yes Bank (1), Invincible Ocean (1)."
   },
   {
    "link": "#entrants",
-   "n": 3,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital KYC, identity and fraud."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Razorpay (Dec 2026), Anna Seve (Oct 2026), Invincible Ocean (May 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrTHM4cV9QOFF5X3Q4b3MzT0tsTmhWcWFSdXlweFI4bHk0OEhENExlQ2ZYUV9NTDZZS1VWak9HWEFkMnI5MVFYSzBCcTNBb3F2RWFFblZWODNueVRkd0tGcVlIdEk3bDlEYUQ4VnRXM3M0bnJYd1htNEJ5Yw?oc=5",
+   "n": 6,
+   "text": "IPO headline, Dec 2026: \"Razorpay files updated IPO papers, flags Rs 76 cr cyber fraud losses in Oct-Nov 2026\" (MediaNama)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVVJaDROUUtDZHF2NnpZSEkxTDkzLXJCTlVuOUI4T1c1VlM1X25mOWdVZGc5d3M4SGQ4WVpSeUNxdWktbjUwUDhpckxJQ0JWVVRpcE5URlRDajFDVDdXcnR0ZEVYV0V5TWNZQmprZTBkd3FVMjlxM1pvakRpZW9qbGx5VDlYTVc4RjJubXBnX2EzcF9LZkJTeHlxZTdaQ2w2dVVDNVdTY3Q3aVU0QzljeU1kREEtZEh0QWhfZndVaEhzY25KSE1pV0FKMVFOeUnSAdQBQVVfeXFMTVkzWHRzMjFrLUp1YTJiQUQ5N0tla09OUUJlMFJYcGN2Y1Iwa0tRR2JqbW53R2ZVYU1nODdUdTVJbnNDUWpZWGlVaktQMml4WjFJMHhsSnBWNi0wUk1rclh1aXBsN0poeVdudWdmTUNnQTJPbXJRZGtqeW96bm5zbEFySWllbXdzNzJqd19SNlpnUmpDZUZPMzAtUC1lUDUwaHg4a09ZeGJJMkRtZWRmMFpLU2tXNkF3NXhtRTh3OHk4Q3IwQTFrRzR3blNteEs4c1BkdkI?oc=5",
+   "n": 7,
+   "text": "Launch headline, Oct 2026: \"Panvel Municipal Corporation Launches Free Ayushman Card e-KYC Camps For Eligible Beneficiaries\" (Free Press Journal)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUWJiOU01bUJCZTdLSTBlMVlyMGg3TXY0VFVLX0Y1QzAzQmpCXzN2c3VhcnMzQkRRWGFJVlpjbS1objhvYXBXNlFtRHplU1BFbTNOaXEtZWdRU1RaSWJfWDJBTFNNbTltUmt1dEZteTdkRkFDaXRSNmZZclVZWW9GSWUzVGRuem9xeFQxYmgzbXVVQkQ3azFCTi10MFp1QQ?oc=5",
+   "n": 8,
+   "text": "Launch headline, Oct 2026: \"Karnataka launches Anna Seve app for ration card e-KYC\" (Inshorts)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUWJiOU01bUJCZTdLSTBlMVlyMGg3TXY0VFVLX0Y1QzAzQmpCXzN2c3VhcnMzQkRRWGFJVlpjbS1objhvYXBXNlFtRHplU1BFbTNOaXEtZWdRU1RaSWJfWDJBTFNNbTltUmt1dEZteTdkRkFDaXRSNmZZclVZWW9GSWUzVGRuem9xeFQxYmgzbXVVQkQ3azFCTi10MFp1QdIBowFBVV95cUxPSEZKMUMyYW1mbG5qcGlGaTItNk8xZlA2TGlnY09jSERFb3ZwUnRwbmFXOFQzeUt4STE3ckZ1bUVjWDVxbXQ2NllaT0xvazNlVlozMHEwdHVIaG5hdEcxX1BWcDFWWTBCLUFrakU0REdob3RKZm5pUUZMSXdVSm0yWkpLaXlzTy1CZXBBWTd5Q01maE9ncDYwckNLY3FkVFFESlZF?oc=5",
+   "n": 9,
+   "text": "Launch headline, Oct 2026: \"Karnataka launches Anna Seve app for ration card e-KYC | Tap to know more | Inshorts\" (Inshorts)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kM1VGbGZIaXc1a3BoT3JNQVh1amZSYTNNWUk3Q0RCcVVmSTdLa212OTl4Y2Jib2tlZTBjd0Y2XzM0WVQ0NVRqZHU5SVJkWG1mMVRuQ1RQeVFlYzFTVkJhLUs1MjNKb3FVbGo0dzhXMFM?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Dec 2026: \"LPG New Rules From December 1: 8 E-KYC Changes for Indane, HP Gas and Bharat Gas\" (LiveChennai)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFxdXpnNG05VXhWVmRCSVZzdHFxZXNmS2dId1RYb0J1ZkozVDNUNGYydzJDNHNHUE1qNTk1Z0pDLVNseVNJWS1ucTZieVZXRzVxa3FXQ1d2VW8yeWlua2M2dHg3cTVLWDA5aS1Dc0Rtc011bHNHdEUtOEI2Y3RNZ01CaEJ1SXVkTjQwdy1nMmJlU3UyU3hNa1ItNThUZG1jc1E?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2026: \"Customers’ prior consent mandatory for use of Aadhaar-based e-KYC: IRDAI\" (Elets BFSI)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 3 new brands named for Digital KYC, identity and fraud."
   }
  ],
- "facts_hash": "7dad547fb935",
+ "facts_hash": "d2a71788587b",
  "id": "digital_kyc",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "The database contains 15 research papers on Indian consumers of Digital KYC, identity and fraud, with 13 published since 2024."
-  },
-  {
-   "facts": [
+    1,
     2
    ],
-   "text": "Research findings name perceived risk, privacy and security as the most often cited drivers of buying, appearing in 7 papers."
+   "text": "Research output on Digital KYC, identity and fraud changed +448% in the last 3 years vs the 3 before, while Wikipedia readership rose +28% to 196,138 in the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Digital KYC, identity and fraud."
+   "text": "Buyers are driven by perceived risk, privacy and security according to 26 papers, followed by income, age and demographics in 12 papers and brand image, trust and loyalty in 11 papers."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Anna Seve, Razorpay, Yes Bank and Invincible Ocean are the companies named most often in business headlines in the last 12 months."
+  },
+  {
+   "facts": [
+    5,
+    7,
+    8,
+    9
+   ],
+   "text": "New brands include Razorpay (Dec 2026), Anna Seve (Oct 2026) and Invincible Ocean (May 2026), alongside launches like the Karnataka Anna Seve app for ration card e-KYC in Oct 2026."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "The database holds 1 funding, M&A or IPO headline and 3 new brands named for Digital KYC, identity and fraud in the last 12 months."
   }
  ]
 }

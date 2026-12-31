@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T12:13:47+00:00",
+ "at": "2026-12-31T14:48:16+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -38,17 +38,22 @@
    "text": "Launch headline, Oct 2026: \"Aayush Wellness launches calcium, vitamin supplements; enters $16.3-billion bone & joint health...\" (Moneycontrol.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcW5uYlJackhGZUYyUlpITkxBT0lGZ0xBbHk3MlNRSjM2S0w1VElVa0FLd3Jzbkl6WXVjdUtOWHFjd1h6bFFLT0dlYmp4UmpfN1lvcEhLWi1oRGVaaFRCVlZqZHVqQzAtZzEzeW1NWExBR3haN2VJVUx1WEFXOGFJS1J5ZngyU204M3dsblNxNFl1ZXFVeWEwR2tjeWxvcGduaEo0dkZlMWVJbUVlSi1tLVM4cjlGVlNoS05WbkJ30gHDAUFVX3lxTE1QNXQwWUxSc0ZWN2R4S3EzNjNrQ3J1S0l2c3ZsVmlZRGpEWkpiV2MzWU4tZEFaYzFldUFTaGMtU0kwMEVwRzRCdmZvaWlibzh0ZUNrMlo2RWQ5TVpOOC1ZVnROc2dqUF9SR2FRR05LeFUtNl9hbzRtUlVfckNGcUNqLW9QT1dZbHp4T1ZmbjEyT25qZHJvNGNzVUNzVUVpYU1jQlVXTXZCekFmSnotaEF3UVpFWnNkSURtelhpVVo4SVNQZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOak53OTBucHZnVWZVNmhNV0txVDY3dm9wRF9ROFpQdWRMZWN5OC0tVURDWUlNanZPcnRwc200V29Ba25ubEFIQWNFN0hzRVlXdnJHa0RJWGxYUzV0SXBrbC1qb3N5V2Y2cXVIeWpLWUlnZmNpY1dTcG1yZF9XY2wzYlZOVDdCYmhxMy03TU9xc2ZQbThTOFYxRFZjOWpQcy1PYzFLZHJma2xuelVHQ3ZHZXZwR0NRQVpUWHVyTkhVTE5HbXpoQ3NLMnM2dEdrMGNWTWE5a0lucnbSAd4BQVVfeXFMUEZqb0FrOGRhaUVJOTJfcm9yWGphcjlzS3pOc0ZHaURPZkNZMzViMjJnMmcyTGZRTjFYQjA3V3dIcktuNU52dGQ2dnZoUDM3YW5ralk4RFZ2UnN2QmNGd2RZYW9xa0hVaW9RZjVqSm5FdkxlemxwazFmRHhKTGJQMWNkUmxxR3B6MkJqX1JvcW1jN0dPTTM1bXBSWjQza3g4bHM1OVAyLS1QNlN4bHdxNms4NFZlTDFKclJzWGxuUlQ1X2lTS243SjJ2LW1haFlzNTE1NlJiSU1xdXRkbTRR?oc=5",
    "n": 8,
+   "text": "Regulation headline, Dec 2026: \"Buying Vitamin D For Winter? What To Check On The Label Before You Pay\" (News18)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcW5uYlJackhGZUYyUlpITkxBT0lGZ0xBbHk3MlNRSjM2S0w1VElVa0FLd3Jzbkl6WXVjdUtOWHFjd1h6bFFLT0dlYmp4UmpfN1lvcEhLWi1oRGVaaFRCVlZqZHVqQzAtZzEzeW1NWExBR3haN2VJVUx1WEFXOGFJS1J5ZngyU204M3dsblNxNFl1ZXFVeWEwR2tjeWxvcGduaEo0dkZlMWVJbUVlSi1tLVM4cjlGVlNoS05WbkJ30gHDAUFVX3lxTE1QNXQwWUxSc0ZWN2R4S3EzNjNrQ3J1S0l2c3ZsVmlZRGpEWkpiV2MzWU4tZEFaYzFldUFTaGMtU0kwMEVwRzRCdmZvaWlibzh0ZUNrMlo2RWQ5TVpOOC1ZVnROc2dqUF9SR2FRR05LeFUtNl9hbzRtUlVfckNGcUNqLW9QT1dZbHp4T1ZmbjEyT25qZHJvNGNzVUNzVUVpYU1jQlVXTXZCekFmSnotaEF3UVpFWnNkSURtelhpVVo4SVNQZw?oc=5",
+   "n": 9,
    "text": "Regulation headline, Jul 2026: \"Fermenta Biotech’s Vitamin D supplement gets FSSAI nod\" (ET HealthWorld)."
   },
   {
    "link": "#entrants",
-   "n": 9,
+   "n": 10,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Vitamins and minerals."
   }
  ],
- "facts_hash": "39ce6cccf789",
+ "facts_hash": "5702af51e217",
  "id": "multivitamins",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,34 +61,33 @@
    "facts": [
     2
    ],
-   "text": "Research output on Vitamins and minerals in India increased by 24% over the last three years compared to the previous three, with 11 of the 22 research papers published since 2024."
+   "text": "Research output on Indian consumers of Vitamins and minerals changed +24% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "According to research findings, income, age and demographics are the most often named drivers of buying, followed by health and safety."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (8 papers), health and safety (7 papers), appearance, self-image and status (3 papers), and family, friends and social influence (3 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines include Sunfeast, Alkem, Vestige, Aayush Wellness, Revital, and A to Z Daily."
+   "text": "Companies named most often in business headlines in the last 12 months include Sunfeast (2), Alkem (2), Vestige (1), Aayush Wellness (1), Revital (1), and A to Z Daily (1)."
   },
   {
    "facts": [
     5,
     6,
-    7,
-    8
+    7
    ],
-   "text": "New launches and regulatory approvals include A to Z Daily in Apr 2026, Vestige launching Veslim Multivitamin in Dec 2026, Aayush Wellness launching calcium and vitamin supplements in Oct 2026, and Fermenta Biotech's Vitamin D supplement receiving an FSSAI nod in Jul 2026."
+   "text": "Brands the news calls new in the last 12 months are A to Z Daily (Apr 2026) and Vestige Launches Veslim Multivitamin to Support Everyday (Dec 2026), while Aayush Wellness launches calcium, vitamin supplements; enters $16.3-billion bone & joint health... (Oct 2026)."
   },
   {
    "facts": [
-    9
+    10
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and only 1 new brand named for Vitamins and minerals."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Vitamins and minerals."
   }
  ]
 }

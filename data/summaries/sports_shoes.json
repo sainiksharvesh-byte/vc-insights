@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23T13:51:44+00:00",
- "dropped": 1,
+ "at": "2026-12-31T15:02:38+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
@@ -48,38 +48,42 @@
    "text": "Launch headline, Oct 2026: \"Nike launches first running shoes designed for India. What makes it different? Price, health benefits, top features\" (Livemint)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQlZaZC1remJFemZtZEprOVZNcHJCUUxZQnFIVDlOUThNWkpPV18zTThkSnNMTWFoTzVnelhnVDIxT0hObEJsUUowMVlFTHlvWjZrWmFQdFltX2pJY1pNcEhPNFN2eGwwX1R5Z19JWDRtTmd3SHU4bEVPU2FSdDhMLU02QlVqWVZkdGR5OU4ycmxtaEpmMFgxTlJoclBleU9yWnhlam1pOHBCcThLbjN4XzI0SE1zaEUyS0tkUUhZaXBoMDA3T010LWVJZ3R1LWNQRWM4am5FbUV0YkNrcng2a3c1QndVTS10MHBWTXZCb0tFUl9fbWpNU1VPalgyRTF0RWctX3k4MzRYR2pJT1pDeG1Ic0R1dUXSAZwCQVVfeXFMUDA5dHlDTTRmY1gyOXFwblpPR0xFOTMwM3A0UFlYQzhOUG1iRFZQamMtbzhRZXBwSnlNSC1GZVNPN0ZveWJ4QjZ6YnJKMWlWNjQ3aWc0bHRNOXhKUU5CbTM1Yks0b0ZhOERsdm1xRXVNT3gtejZ1X1hRckpOa1lhckxNTXYwSGpIdFlxVzdXNkN3T0pBZkhteWc0Z1hWVVF5U185QmJoWDd0TGdyWHRQUXViRjRNNjhQMnc4LW9wX1dVSDh6VXJwWUNpdm90d2E5dTNPdy0xSFFMcWVHdThRRFRnU1NpdHhwOG5nOTJOLTMwTGRRN2FzUEhxbi1LQlFpdFN2UHd5cWZQb3hsTjBVQmU2T1lTTDB2b2lySDA?oc=5",
-   "n": 10,
-   "text": "Launch headline, Sep 2026: \"Decathlon Launches Kiprun, Powered by 17 New High-Performance Running Shoes: Built for every runner's journey\" (Business Standard)."
-  },
-  {
    "link": "#entrants",
-   "n": 11,
+   "n": 10,
    "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 0 new brands named for Sports and running shoes."
   }
  ],
- "facts_hash": "fa7f5c044768",
+ "facts_hash": "38a009694cfa",
  "id": "sports_shoes",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    6,
-    5
+    4
    ],
-   "text": "Decathlon acquired the global sports footwear brand SPRANDI for India, Nepal, Bhutan, and Sri Lanka markets in April 2026, while a December 2026 headline asked if Sachin and Virat could drive Indian sports shoe sales."
+   "text": "Nike, Decathlon, Kiprun, Agilitas, THE:KIT, and HOKA are the companies most often named in business headlines regarding Sports and running shoes."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "text": "Recent activity includes RedTape acquiring SPRANDI for India, Nepal, Bhutan, and Sri Lanka markets, and launches from Agilitas with THE:KIT and HOKA, Brooks returning to India, and Nike releasing first running shoes designed for India."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research papers identify advertising and promotion as the most frequent driver of buying, followed by appearance, self-image and status, brand image, trust and loyalty, and price and affordability."
+   "text": "Research identifies advertising and promotion, appearance and status, brand image and trust, and price and affordability as the most often named drivers of buying."
   },
   {
    "facts": [
-    1
+    1,
+    10
    ],
-   "text": "Readership for sneakers fell -16% in the last 12 months, yet Sports and running shoes performed 11 points better than a typical product which changed -27%."
+   "text": "While this category performed 11 points better than a typical product with 119,739 Wikipedia readers in the last 12 months, the database holds only 2 funding, M&A or IPO headlines and 0 new brands named for Sports and running shoes."
   }
  ]
 }

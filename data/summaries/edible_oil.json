@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T14:19:38+00:00",
+ "at": "2026-12-31T14:22:32+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,17 +20,17 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Fortune (1), MCX (1), Hesthetic (1), Saloni (1), Stayfit (1), GEF India (1)."
-  },
-  {
-   "link": "#entrants",
-   "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Hesthetic (Apr 2026)."
+   "text": "Companies named most often in business headlines in the last 12 months: Sunpure (1), Fortune (1), MCX (1), Hesthetic (1), Saloni (1), Stayfit (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPNDBKNjIwelZDZlIyc3RzVHlHcGxnd1FBbzhyMGkydm8ya3lHRXdyQ3h2MjRKOG5FNGhYQVcxWjQ3UmlsRDlLVHRZOFBsTUQ0aHJOZ2VKY2N5S2l5bGZTdjJGSi1EOElXZEpCc3QzSVdlQTFUZ1BWLUdwVllneUlhM2VxcTVrVUpLSjNnXzRlcHNmS29PUFlSb1M0R0dTWXh4emJPdlZKQkMtbWZWd1dzbUZVTkw5NVpiUmU5aWdfYVRNX3VqeGhiMEZhMTJPMHBkRHY4bHBkQk5kUVNCMmh4dVNTWjdObmdycmlKbEhOakYyNG5sUk40aTd6Z1N4VF9aNGRodFZWUGQ3cW9LdjU4ZlBFT0xnT040VHNXYk5yWlBENjA3V080?oc=5",
-   "n": 6,
+   "n": 5,
    "text": "IPO headline, Dec 2026: \"Gujarat-based edible oil company with a diversified product portfolio & established regional distribution network opens its IPO on December 3, 2026\" (ANI News)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXp5M1RpcHB2cEtfcGJrQmFudHZLRld4LXlGUDhfWTFSUlZ3eW14aDZFejMzTERGZGVsVzdkVUE3UFRSWUhmM09FTUZkcGZERTFuc2dRdHV0aGNOZWw3TjhWSXM2cU55NDc2aVhsc0FFU19LZG42cUNXYkhvSmp1RW12T0JiLUVKUUpfT0lhM21NSGJ6YzNYLVdJWlZ6WTRTT0JRVWkxME40N0ZRbjdMRUFsTnNqREJzS1Bz?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"South India’s edible oil brand Sunpure forays into spices market\" (NUFFOODS Spectrum)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1ZMeWtFQ0lUcFpqUk5Lc2k1MDdMZ3YzdFRuTzZPLVptdVhnV01NcGVSSTJGaVpNb1A2QnNWbjQ0bXE5cG9TM0tGeWlmYVdRWmVwWURVSUhNcmpZUkhuaFBwX3k4MFRRQWlmZWdXd2JndUdfRXBRZVhpaUpBeWs1dDJTaE9jZTExNTk5cGpGd0s3MEtU?oc=5",
@@ -43,27 +43,22 @@
    "text": "Launch headline, Oct 2026: \"India to launch sunflower oil futures trading\" (УкрАгроКонсалт)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUtEMjhFblJoRGpUcHE5UG9iWXpFMy15eklEbVB2Sml3R2U1dFc1eWppWXJrdUlyeXZ1U3ZmU24zRnluc0xZWDdiSEpWeVRJM3FtMkQ1NmpXSHNKLV9HS0x0SDFxUFJySFFVeEk4ak1DX2owYW95dUxjZ0ZsenNtTmFBX05MX2JZRExBNDJNSdIBlAFBVV95cUxOWlh3R1I4Rm9YM19Md1hQNjUtcFpVVEc0RjI5Z19uOEV6VDU0M0huSnZXUWVMMHhnc3ZUOTloQ3lqZTRLcTNqdnlKM1QtQkdLMk4tdV9SU0plSW5LSDhqT3dpQXdmSFQ5WU1KdHdIQXhpLTA5bWZ2MG9qMDdzZkVTSjFtbHJOYVpYYVB1d29RY3VUdzR5?oc=5",
-   "n": 9,
-   "text": "Launch headline, Sep 2026: \"Bengal to launch own edible oil brand, says minister\" (ThePrint)."
-  },
-  {
    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPSXNoZVR0ejVUWGRNVmFlOXk0VGZVcWVvUjhjNXhIRjRmczJyd3dFMU5wTi1EQms0SFhrVGtMemRncTdCYW9wOUFoaWF5d2hHQzZiT0pEZ1owNUxMX29LcXhOVVhKd1dCbUs2N2pwVUUwUlhOTFZ1VFFsVDlUVnZNS1JTakZEa2xtVEJjWVF2ZXR3WHc5U2NxLWJ4eWpCLVU3cldWUy1sV01CN3EwVTdjS0toNGN6d19TeGNpeU5GUDRNbVJrUlg1OFJQVEZaSVV6WTBZR1liQy1RN1JHVFNqQW4xY2pDX0ZHWmlaMlJHSGh4akxHclJoY2x5VHlRODVDUGFTUFpFeHUxZ2x0RmQwbWtDNWZHSnNUR1dTOHZ4YmlxRXRnNmtpVU41NjNQYURBdHdXNFoyTmF6Z9IBvwJBVV95cUxNNFN5allpTmFWRW45dEg1bjFEMDlWVHo5LWhJdGhiNjFlNFIza2c2MkVmc3YxREEyVTFfSXdQTkxwVFllN2ptYjVCSHdXdFY1QzNTclRZYndYSnFrWS1FNzFzVkFHMVJpM3JobWJZZWgtaGdDdU5ER3RIT0RrN3FvVDlkZzlnNUJqZXpxcmllVmtfMm8yTk9QN2NiMGNic1lPQ0FROUtVYTZXcy0tLUZyZkN3aHRWVEk4aURrR3JUNlFWcW5UbDl4dllfc2JXV09DTGZBUlV2TGdBaExwMXpQTmQtTGdVMllaSEFMSXM0cVVoNDJ6RGtxekpEWkNiQ2poTUM5aUJsaVFOcUFrR1VBWUxoTnlLUkRQOEJZdDNSS2x3LUNnbWdNMHhMWWV1X3VPN0dOZm9halA1YmNQaXF3?oc=5",
-   "n": 10,
+   "n": 9,
    "text": "Regulation headline, Dec 2026: \"Unsafe Dmart flour, India Gate rice to Jayshree mustard oil: FSSAI cracks down on food brands over pestici\" (The Economic Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM3lZNElnZnhNUU95ZnlYNmtFSG56Z1I5R1JhZTlickF0RGwzZ3poSktmdE93WkQ3LTdvT1dHenRMVHhvaGgwLU81Y3NoTHloUXVueklSZ0UyM3ZhZ2xzMVREWEVwdUJLWS1aS09lbTBvWjRxUjBQeDliV1NNT1RQOE1nbWlaMDNQa09qaEZaMXJUeDJ0Q2FaSFI2YjRESllEdXJzRjEtX0NjbUp0NmdtMzh2cmp2WjFkbFpadXNmNG9naGdMM0ZMMmhNazZsSm5Sc1dPNjNHb9IB3AFBVV95cUxNbnp0eFNpNW5ra3ViRUxub2dHWV9XSEFEd05XTHJXOWNTa1RrckdTM2FzMjh1ZFdpNkdnTkFjMEkxR1B0dkszeE5LeTZQdXQ0WE5FVlY4RFFGaTdoZGdFaXV2aEFyV0NheWI4NDVuTlhiTFh6Y2o1a1NkWlV3S0FmVzZwUF9RaGhLeHczT2xraUlkVUtGTlF3ckhyLVBEMXduNEZCbDEwZ2pfNVY1bDNpOWhNVWVac3hNZzczMTduN3l3SjVDWW5xU3V2WUhBVWIxOGg4OGt5VkZ6eHF2?oc=5",
-   "n": 11,
+   "n": 10,
    "text": "Regulation headline, Aug 2026: \"FSSAI penalises Fortune-maker AWL Agri over substandard fortified sunflower oil\" (Storyboard18)."
   },
   {
    "link": "#entrants",
-   "n": 12,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Edible oil."
+   "n": 11,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Edible oil."
   }
  ],
- "facts_hash": "386e7090de44",
+ "facts_hash": "754ef9a3ac3c",
  "id": "edible_oil",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -71,13 +66,13 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Edible oil changed +66% in the last 3 years vs the 3 before, with 17 papers published since 2024 out of a total of 46 research papers."
+   "text": "Research output on Indian consumers of Edible oil changed +66% in the last 3 years vs the 3 before, with 17 papers published since 2024."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership for the English Wikipedia article 'Cooking oil' was 70,371 in the last 12 months, showing -36% vs the 12 months before and performing 9 points worse than a typical product."
+   "text": "Readership for the English Wikipedia article 'Cooking oil' was 70,371 in the last 12 months, showing -36% vs the 12 months before."
   },
   {
    "facts": [
@@ -87,9 +82,15 @@
   },
   {
    "facts": [
-    12
+    4
    ],
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Edible oil."
+   "text": "Companies named most often in business headlines in the last 12 months are Sunpure (1), Fortune (1), MCX (1), Hesthetic (1), Saloni (1), and Stayfit (1)."
+  },
+  {
+   "facts": [
+    11
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Edible oil."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:45:12+00:00",
+ "at": "2026-12-31T14:44:07+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,25 +20,30 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Sirona (1), Ruthu Thare (1), Justhuman (1), Riitara Wellness (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Lonsae (1), Sirona (1), Ruthu Thare (1), Justhuman (1), Riitara Wellness (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Ruthu Thare (Aug 2026), Riitara Wellness (Apr 2026)."
+   "text": "Brands the news calls new in the last 12 months: Lonsae (Dec 2026), Ruthu Thare (Aug 2026), Riitara Wellness (Apr 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVQxd01GWDc1RllybGZUR19WdFpBWW5kb3dNc29kNlNFM1JkaU9DRFBnT3NBeUlLcldRUXYtNWFSN25vRkJobWZVbTQ4MDB6VFc1R3Y2OExPUHJMRWlVRW1tQXlPaTdsNS02T3lRQllJbFlfRDMwSGxSdTgwbGZrRXU2YWV0TmstWUl4dGdqc3RzZw?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"Lonsae launches menopause wellness app\" (https://www.metroindia.net/)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaUJDaWVub2tOV3VCVkJLQUE0S0tiaUZRME9WejNIaUlJNVBaU01NamtTNm5aNGtfSDI3MHR0QUdLVk5RZTl4aDBLQUs1Y0RWamU4UmxGdzd5WjJTZjh0VlhzdWpKWTJkZFpxQm9fYkxDZVNhektmamxuWHVOSVJTaWRhUExVZTlsVXFwNWs1QkhRUWk3SElDcTRsWWE4cnlienV0Z0pTaXZ5blR4dDJpeEdiY3pxMldXdUt3R3lhRUlQUXhUVjNMMGI1QnhmUHdvY1VIbXNJYkU5THo4VEMwYzBvVFFRZWRHNDNuUnRyUWQ5czdCZEHSAfsBQVVfeXFMTVFmbTR5aVctSzNhdXlpVktqdFhjSUJaTC1CTHhxWjZDcEdaSDB3QkpNVl9LWkdEWDlSVFhmaUFuTEdOdzcyT0gyRHcwX29CZDlpcXR3V3FYTFRBUmlQMkNnR3ZpZnR3dndYXzRXNElEYVBFWENxb2E2WER3TXQ0RF9TLUVaYTBkY3pKX19JeWJvT3F0Z0ZFcHVna0d6ZndCLXE3b3o3b05YN29CM25NQV80R19seUxhdDVib2d1eEkzZTA1a0V3dUJNTkxiN01wRTFWN0FOWXlFMzlNTzN0SVAxanAtY0xaR0Jtbl9sX2ZoVXlVdDh2amprTzA?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "Launch headline, Nov 2026: \"Karnataka launches three-month pilot of menopause health programme in Dakshina Kannada\" (The Times of India)."
   },
   {
    "link": "#entrants",
-   "n": 7,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Menopause care."
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Menopause care."
   }
  ],
- "facts_hash": "97ba4bd924a3",
+ "facts_hash": "2c463eb9a163",
  "id": "menopause",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -47,32 +52,33 @@
     1,
     2
    ],
-   "text": "Research output on Indian consumers of Menopause care changed +66% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Menopause' was 176,145 in the last 12 months."
+   "text": "Research output on Menopause care changed +66% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Menopause' was 176,145 in the last 12 months."
   },
   {
    "facts": [
     3
    ],
-   "text": "Drivers of buying named most often by research findings are income, age and demographics (2 papers), appearance, self-image and status (1 papers), health and safety (1 papers), and family, friends and social influence (1 papers)."
+   "text": "Drivers of buying identified in research include income, age and demographics; appearance, self-image and status; health and safety; and family, friends and social influence."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Sirona (1), Ruthu Thare (1), Justhuman (1), and Riitara Wellness (1)."
+   "text": "Companies named most often in business headlines are Lonsae, Sirona, Ruthu Thare, Justhuman, and Riitara Wellness."
   },
   {
    "facts": [
     5,
-    6
+    6,
+    7
    ],
-   "text": "Brands the news calls new in the last 12 months are Ruthu Thare (Aug 2026) and Riitara Wellness (Apr 2026), with a launch headline in Nov 2026 stating 'Karnataka launches three-month pilot of menopause health programme in Dakshina Kannada'."
+   "text": "New brands include Lonsae (Dec 2026), Ruthu Thare (Aug 2026), and Riitara Wellness (Apr 2026), with a launch headline in Dec 2026 stating 'Lonsae launches menopause wellness app' and another in Nov 2026 about Karnataka launching a pilot."
   },
   {
    "facts": [
-    7
+    8
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Menopause care."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Menopause care."
   }
  ]
 }

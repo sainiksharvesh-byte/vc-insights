@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:49:35+00:00",
+ "at": "2026-12-31T15:04:20+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Jyothy Labs (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Jyothy Labs (1), Dyson (1), PencilWash (1)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHRWNWVxT0EwNzh3d0liRGowdFdWVlNaTVZyc1dPVGI5ZjZoQTNKWnF0NzN1RGZzT0tKczEwdTJPZHhjUFRMSkE5ajQtUVk1dXJoQ1dZNHJSLVRfOEU0NUMtYlpsODBuTWFUQmFRdk5rSE9uZG01a1lIWVFhbnBQMlpmVm1mQUNDWS15SlpSRTFSWm5pWmlhcmVyYWRnYzB3WWtaTFJrSXZXcnNKUzhrV0VR?oc=5",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Floor, toilet and surface cleaners."
   }
  ],
- "facts_hash": "a5b8df4d6056",
+ "facts_hash": "fbf6c3605ef9",
  "id": "surface_cleaners",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -47,7 +47,7 @@
    "facts": [
     1
    ],
-   "text": "Readership for the English Wikipedia article 'Cleaning agent' was 21,202 in the last 12 months, which is -43% vs the 12 months before."
+   "text": "Readership for this category did 16 points worse than a typical product, with the median product changing -27% while this category saw a -43% change in Wikipedia readership."
   },
   {
    "facts": [
@@ -59,13 +59,7 @@
    "facts": [
     4
    ],
-   "text": "The only company named most often in business headlines in the last 12 months is Jyothy Labs (1)."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "A launch headline from Dec 2026 mentions 'Jyothy Labs WOZ Toilet Disinfectant Cleaner Launch 2026' (Kalkine India)."
+   "text": "Companies named most often in business headlines in the last 12 months are Jyothy Labs (1), Dyson (1), and PencilWash (1)."
   },
   {
    "facts": [

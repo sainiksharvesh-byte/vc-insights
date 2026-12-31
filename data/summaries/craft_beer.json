@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:15:09+00:00",
+ "at": "2026-12-31T14:16:22+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,52 +20,65 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Simba Beer (1), Japanese Brewery (1), TGI Fridays (1), Effingut Breweries (1), Ironhill India (1), SMOOR (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Ironhill India (2), Mysore Mallige Beer (1), Simba Beer (1), Japanese Brewery (1), TGI Fridays (1), Effingut Breweries (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeE5HMmpmVzVVZVA3V2hMLUlKNjdPNFA4Y0RSa3hDRWRjeXBTTVl1emQ5SlpiYmRRSmF4X2JmRXZULVBCcElhMkVGb09CeWZxOGg0ZWdraFpYWHVPWFVwMjViSWI1MWZ5cHI1RHIwb0t3aTk3b2pIN1E2TmJiV0JIY0lKZjBua3ZxaDZvT2Nrc29DSnI0RTU4V0hKcTViRGtJa3BqcXJOQjBPT0tJcFVoRnJPS0Izbmh0TWhBalpsSnRPdw?oc=5",
+   "n": 5,
+   "text": "Launch headline, Dec 2026: \"Ironhill India Opens Its First Microbrewery in Mysuru, Introduces Exclusive Mysore Mallige Beer\" (Brewer World)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlphMmRFU3ZYRjZQTVFid0RQQ3VkaUpqdzB4UFUyMmpORWZCbVNJMDRvdG1JRjg0bVBBcmZoMTI0d05EVkEzWnVKc3F4bWhoWU04d2hwX2ViYy1kOVoyUUZMQm1nLXJudUtGbWRMMzJPR0ZuckthQ3B1RmdwS2pSczhxTzFFdXJPdkx3ZDNkVGxKYmlPeTRQMEZMVmcwY1pqQ0ViMl9n?oc=5",
-   "n": 5,
+   "n": 6,
    "text": "Launch headline, Oct 2026: \"Simba Beer Launches Simba Wild to Expand Premium Craft Beer Portfolio in India\" (Aabkari Times)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNenRwNG5jX2puNXp3dF9yVUxqcXJ1WmdGakplTUpHZWQ2ZEk0UERCblVrMmpkdEtBNXo1N194akdXSmYya1VVcHY1bXM1Uk9PTlRBRE5KOWxSbThFVWdJckpXZjZXcjhTSno3LVF6U0VuREdDWGJnQzRYTVFiVGgzMW5WUkVWbmVCaXZnREFGVHJETms0c0thVVowRVVPRE1qSzB5TGx2REZyUQ?oc=5",
-   "n": 6,
+   "n": 7,
    "text": "Launch headline, Oct 2026: \"Japanese Brewery Launches Craft Beer Production in India, Aims to Elevate Local Beer Quality\" (Aabkari Times)."
   },
   {
    "link": "#entrants",
-   "n": 7,
+   "n": 8,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Craft beer and microbreweries."
   }
  ],
- "facts_hash": "079f68aa3cc2",
+ "facts_hash": "1d6e0b7334c1",
  "id": "craft_beer",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
-   ],
-   "text": "Readership of the English Wikipedia article 'Craft beer' fell by 44% in the last 12 months, performing 16 points worse than a typical product."
-  },
-  {
-   "facts": [
+    4,
+    5,
+    6,
     7
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Craft beer and microbreweries in the last 12 months."
+   "text": "Ironhill India opened its first microbrewery in Mysuru and introduced exclusive Mysore Mallige Beer in December 2026, while Simba Beer launched Simba Wild and Japanese Brewery began craft beer production in October 2026."
   },
   {
    "facts": [
-    5,
-    6
+    4
    ],
-   "text": "Launch headlines from Oct 2026 mention Simba Beer launching Simba Wild and Japanese Brewery starting craft beer production in India."
+   "text": "The companies named most often in business headlines in the last 12 months are Ironhill India (2), Mysore Mallige Beer (1), Simba Beer (1), Japanese Brewery (1), TGI Fridays (1), and Effingut Breweries (1)."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research papers name brand image, trust and loyalty as drivers of buying, while other factors include income, age and demographics."
+   "text": "Research findings name brand image, trust and loyalty as drivers of buying in 1 paper, while income, age and demographics are cited in another."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership for the English Wikipedia article 'Craft beer' was 38,287 in the last 12 months, which is -44% vs the 12 months before."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Craft beer and microbreweries."
   }
  ]
 }

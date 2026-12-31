@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T15:27:46+00:00",
+ "at": "2026-12-31T14:57:18+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -10,7 +10,7 @@
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Twisted Tails (1), AABL (1), Kultur (1), The Chennai Angels (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: AABL (2), Kultur (2), Twisted Tails (1), Associated Alcohols & Breweries (1), The Chennai Angels (1)."
   },
   {
    "link": "#entrants",
@@ -23,17 +23,12 @@
    "text": "Funding headline, Apr 2026: \"Barneys Hard Seltzer Secures Funding from The Chennai Angels in Pre-Series A Round\" (TheWire.in)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTklSaHllaHhNSExwa3JTS05OQUYyQTFTdHVqcTYwQXUyemxPc3RGUUFpSWxkcDVVUk93UE93MDd2S1ZvTUJwR1dJSkdLU09UVnhuYXNwbTJoTmZ3VWtONjBZMEt5QVBSbWhYQ0NxTEdpWFltRl9Nb1d6Q1VnNzZqUDZKanZpRXVTX240OXg3RnRreWRKQ0luSXdpQm9Zdw?oc=5",
-   "n": 5,
-   "text": "Launch headline, Sep 2026: \"Non-Alcoholic RTD Brand Twisted Tails Debuts on Swiggy Instamart\" (Indian Retailer)."
-  },
-  {
    "link": "#entrants",
-   "n": 6,
+   "n": 5,
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Ready-to-drink cocktails."
   }
  ],
- "facts_hash": "007c1e06a834",
+ "facts_hash": "8005d264ee8e",
  "id": "rtd_cocktails",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,24 +36,23 @@
    "facts": [
     2
    ],
-   "text": "In the last 12 months, companies named most often in business headlines include Twisted Tails, AABL, Kultur, and The Chennai Angels."
+   "text": "In the last 12 months, companies named most often in business headlines include AABL, Kultur, Twisted Tails, Associated Alcohols & Breweries, and The Chennai Angels."
   },
   {
    "facts": [
-    3,
-    5
+    3
    ],
-   "text": "New brands identified by news sources are Twisted Tails, which debuted on Swiggy Instamart in September 2026."
+   "text": "New brands identified by news sources include Twisted Tails from September 2026."
   },
   {
    "facts": [
     4
    ],
-   "text": "Funding headlines from April 2026 mention Barneys Hard Seltzer securing funding from The Chennai Angels in a Pre-Series A Round."
+   "text": "Funding headlines record one event in April 2026 where Barneys Hard Seltzer secured funding from The Chennai Angels in a Pre-Series A Round."
   },
   {
    "facts": [
-    6
+    5
    ],
    "text": "The database holds one funding, M&A or IPO headline and one new brand named for Ready-to-drink cocktails in the last 12 months."
   },

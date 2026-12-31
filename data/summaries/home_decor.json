@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:23:45+00:00",
+ "at": "2026-12-31T14:35:20+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -43,12 +43,17 @@
    "text": "M&A headline, Apr 2026: \"Where to Buy Antique Home Decor in India: 5 Curated Platforms On Our Radar\" (Homegrown)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcEVlWkZ3Y2E4RG83NDl0WHQyNHNwTzRsX2MwNDBsQzZ3cVhOX3NKR3Q5SFEzM05ieEpFUl95TzBWLV9DejZmMGpFVjhsRENqaXBmaW9TNFc1d3VYVVFjcGdLMDBjQVB5b0w1X01FeWRqMDBkRU1uWk9Sc1h3Z1JNYXAzWEMyUnpoRl95TFZhaXFheURuWjhiYlJHY0JyYWJfMDJ1dnR4Mk9YVm1YZXFfemlVWkFkOTFkdmc?oc=5",
    "n": 9,
+   "text": "Launch headline, Dec 2026: \"India-US trade deal to open new export opportunities for textiles, MSMEs and home décor sectors\" (SME Futures)."
+  },
+  {
+   "link": "#entrants",
+   "n": 10,
    "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Home decor."
   }
  ],
- "facts_hash": "4e327f4f5c66",
+ "facts_hash": "e0cc170c74be",
  "id": "home_decor",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,49 +61,32 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Home decor changed +140% in the last 3 years vs the 3 before."
+   "text": "Research output on Indian consumers of Home decor changed +140% in the last 3 years vs the 3 before, with 4 research papers in the database and 3 published since 2024."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Interior design' were 122,581 in the last 12 months, showing Home decor did 23 points better than a typical product while the median product changed -27%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are sustainability and ethics (2 papers), packaging and labelling (1 papers), innovation and new features (1 papers), and price and affordability (1 papers)."
-  },
-  {
-   "facts": [
-    9
-   ],
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Home decor."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "Brands the news calls new in the last 12 months are Vaaree (Aug 2026) and Just Corseca (Apr 2026)."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "Funding headline, Aug 2026: \"Home décor and furnishings marketplace Vaaree raises Rs 65 Cr in Series A funding\" (YourStory.com)."
-  },
-  {
-   "facts": [
-    7
-   ],
-   "text": "Funding headline, Aug 2026: \"Home Decor Marketplace Vaaree Raises ₹65 Cr Led By Hero Enterprise\" (Inc42)."
-  },
-  {
-   "facts": [
-    8
-   ],
-   "text": "M&A headline, Apr 2026: \"Where to Buy Antique Home Decor in India: 5 Curated Platforms On Our Radar\" (Homegrown)."
+   "text": "Factors research findings name most often as drivers of buying include sustainability and ethics (2 papers), packaging and labelling (1 papers), innovation and new features (1 papers), and price and affordability (1 papers)."
   },
   {
    "facts": [
     4
    ],
    "text": "Companies named most often in business headlines in the last 12 months are Vaaree (2), Encompass (2), Just Corseca (2), Sounddrum TWS (2), apparel (1), and gifting (1)."
+  },
+  {
+   "facts": [
+    5,
+    6
+   ],
+   "text": "Brands the news calls new in the last 12 months are Vaaree (Aug 2026) and Just Corseca (Apr 2026), alongside a funding headline, Aug 2026: 'Home décor and furnishings marketplace Vaaree raises Rs 65 Cr in Series A funding' (YourStory.com)."
   }
  ]
 }

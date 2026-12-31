@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T14:02:23+00:00",
+ "at": "2026-12-31T15:00:55+00:00",
  "dropped": 0,
  "facts": [
   {
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Garmin (3), boAt (3), Vivo (2), Titan Smart (2), GoBoult (2), Mustang (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Vivo (3), Garmin (3), boAt (3), GoBoult (3), Mustang (3), Titan Smart (2)."
   },
   {
    "link": "#entrants",
@@ -28,65 +28,64 @@
    "text": "Brands the news calls new in the last 12 months: NoiseFit (Apr 2026), Amazfit Active 3 Premium (Apr 2026), Amazfit T-Rex Ultra 2 (Feb 2026), GoBoult (Feb 2026), Boat (Feb 2026), Moto Watch (Jan 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS3lmR2VSVUdzSnFvSkxHMGNlVXBhc0VpS2lDYW5ZZWZxT3YxZzN4ZENCaUFkQnVXNmZDazNKOG1MYW9sOHNIa25id3FFeDFyeE56Vmx4YlpOcno1WHFtUWlRMGRzanNZMVhsTFJpcndHZWFmZXprUHU1X2VFbU00cUpBUnN2R0J5UjVoZnY1N3piazdoZ2JkcDFtbi1HWkJyZW5INDZfRnlFUllNZnZEQjlvRndUdU9aR3ZJcExzdGVzcmZ1aklHVDRaaGhvYUJfVWZBTFVtQXhxMGdueU83dzNCMEbSAeQBQVVfeXFMT0t5ZkdlUlVHc0pxb0pMRzBjZVVwYXNFaUtpQ2FuWWVmcU92MWczeGRDQmlBZEJ1VzZmQ2szSjhtTGFvbDhzSGtuYndxRXgxcnhOelZseGJaTnJ6NVhxbVFpUTBkc2pzWTFYbExSaXJ3R2VhZmV6a1B1NV9lRW1NNHFKQVJzdkdCeVI1aGZ2NTd6Yms3aGdiZHAxbW4tR1pCcmVuSDQ2X0Z5RVJZTWZ2REI5b0Z3VHVPWkd2SXBMc3Rlc3JmdWpJR1Q0Wmhob2FCX1VmQUxVbUF4cTBnbnlPN3czQjBG?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDFNSEItNEh2MEJtMkU5bEo4LVY4VnNDRGtDaklpZGZab1VvUExPaXYzeUNLUnRDX1RiWEhwbWFtZEJJRU1YNDJvNlB6cUpDMFpqdkVnQk8ySWdrMHgtdUZ3MzFPblZEa3BVM21KN3JVbWRoYUlMdEZjM0ZKR2ZlbDB3NFJJVDR5T1pr?oc=5",
    "n": 6,
+   "text": "Launch headline, Dec 2026: \"Indian YouTuber 'Tech Burner' launches his own smartwatch, what are the features?\" (TechPana)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS3lmR2VSVUdzSnFvSkxHMGNlVXBhc0VpS2lDYW5ZZWZxT3YxZzN4ZENCaUFkQnVXNmZDazNKOG1MYW9sOHNIa25id3FFeDFyeE56Vmx4YlpOcno1WHFtUWlRMGRzanNZMVhsTFJpcndHZWFmZXprUHU1X2VFbU00cUpBUnN2R0J5UjVoZnY1N3piazdoZ2JkcDFtbi1HWkJyZW5INDZfRnlFUllNZnZEQjlvRndUdU9aR3ZJcExzdGVzcmZ1aklHVDRaaGhvYUJfVWZBTFVtQXhxMGdueU83dzNCMEbSAeQBQVVfeXFMT0t5ZkdlUlVHc0pxb0pMRzBjZVVwYXNFaUtpQ2FuWWVmcU92MWczeGRDQmlBZEJ1VzZmQ2szSjhtTGFvbDhzSGtuYndxRXgxcnhOelZseGJaTnJ6NVhxbVFpUTBkc2pzWTFYbExSaXJ3R2VhZmV6a1B1NV9lRW1NNHFKQVJzdkdCeVI1aGZ2NTd6Yms3aGdiZHAxbW4tR1pCcmVuSDQ2X0Z5RVJZTWZ2REI5b0Z3VHVPWkd2SXBMc3Rlc3JmdWpJR1Q0Wmhob2FCX1VmQUxVbUF4cTBnbnlPN3czQjBG?oc=5",
+   "n": 7,
    "text": "Launch headline, Dec 2026: \"Apple indefinitely delays launch of some AI-powered smartwatch features: Report\" (ET Telecom)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbU1pRzhKcl8yYThvWW1RQi1Vb3lqRGRaMUdpbmZ6YVkxNnoxd1EybTdLYUJDc2NxOG9KS2RzMERVT2dpR0hXc05nTjgxMFZCRkN6dVl0aklpc3Zpc2h6WjB2OS1NWWplcmtOaGNHNkVyWkpiVklCdU5CeUN0SjY5ZWZ2ejUwcVljcWVSamVBcVhwaGs1ZjRMNm1vVGNyZWN3ZWfSAacBQVVfeXFMUHppRnBIS1BWZXJ1ZTEzRm5STkFiSE9uV0hpTGRqQ1U5bmtzVFZjMzNWYTVlVHI1elJRems4aE9TN0E1aGo0RUtpNFVFT0lHeFVJNjEyWFBBaUVvSU9CMmtGSHk1RWZ4a2VsY214Y0Zub2FUc1VZZWYzdkJfY0JFc0U2S3ZWS3lSTVJDcVI3OFpPUlJhcl9qSHVFVlRPNDE4VVphd2lPaGM?oc=5",
-   "n": 7,
+   "n": 8,
    "text": "Launch headline, Dec 2026: \"REMAX debuts in India with power banks, chargers, TWS earbuds, smartwatches and accessories\" (FoneArena.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXplZUdmZHFQdEpJdENwcmpra1ktcVZZc1QwS2NSTE1CcjE4Sk1mUm90WndqUVBqeG5kZlZIZV9IWXltOGFmUzRFcVVMQTRWZDhyeW1XNjMtODVWbHZZT243bUxyeVFIZzZlYWF2dWlHU0sxVlUySmE5bnpxdzMyX09sd1Z3TVZLM0N5Z0dOWEw?oc=5",
-   "n": 8,
-   "text": "Launch headline, Nov 2026: \"Garmin ECG App Launches in India: Which Smartwatches Support It?\" (TechRepublic)."
-  },
-  {
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVVdzWDJKWkJMZ3lZODg2enFjblBPTFdIRy1WU2R5VC1mN2hFbEFBU0gxUGlUZ1V0UTJaN1hnUDJVZXlndHQyQXVpemtEc1M3QlMwTl8tSWlGRUwzMVNSeHhTU0VOWWl1U042MGM2dFRFcHFkY2JrOTVHa2pCV0stN1ptalcxWFBWTnB4X3J5cDZoek9WT3dWeGxrb0R1ZVAtQ3BYVXZ6c05ZNkpOV3hUNGVEUE1rZGJzcDh2dGVPZDB6Z2NkSl9mU1JJaDVERkdZTEJCLWxaV1RKS016QjBIN29BcTRqc21WamZ0SXVsSG40TUthanZ4OFNZMjFwcGdTMlFZUEVKQdIBjAJBVV95cUxOdEdobW9RWFY0SGNjRms4Rm0yX1hRVVRlc2otby1yMVRWb29ET2hWOUYtYnNPT29IVE56cTNHWjhNQTZTRzBNUF9HeG5CMWpoeVZRclhpLWxWN09NY1VEcWtCekwyOURtSUhnYmdIOVBXY3NneTNmeklvbHo3dmw1TUZRdVBsVFhESHdfa3BGTXRreDNXc1NOaTY5VFl4OTZEc3ZqSXJLeWFhTmNWVFg5LXlSeXBxWlVBR0dNczExMlhIcFJzN1lObDNtOV9ncTN5UEJZOEV2QVZqeXNlWGw0ckZDcDlabW51aTJpUnJ4WWVBak9fLVlMZW1ma0VYU0FwTmw5U0h0cjZmNk1y?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0lYVFNKcjZFcU9HWVpNai14MF9Ra0V3ZDdNaWZFOVI5dElhQWNyYmVZelFRWDYxNVR3NV8zZ094YUNWTVFBZWNkbC15ejdQUm5ManR2d3A2WGpLbnljdlFpbTJfSHZibjZ0VzN3Q2ppbHNzbkhIcmhLZmhBT2docXVmVmJVb2tWdnVIRlhxSi1ScFlETGc?oc=5",
    "n": 9,
-   "text": "Launch headline, Nov 2026: \"Vivo X500 Series India Launch Confirmed, Smartwatch and Telephoto Lens to Tag Along\" (Gadgets 360)."
+   "text": "Launch headline, Nov 2026: \"Vivo Watch GT 2 Debuts in India as Vivo's First Smartwatch at Rs 14,999\" (Beebom Gadgets)."
   },
   {
    "link": "#entrants",
    "n": 10,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 10 new brands named for Smartwatches."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 12 new brands named for Smartwatches."
   }
  ],
- "facts_hash": "9d8d8aa6c864",
+ "facts_hash": "218edec7087a",
  "id": "smartwatch",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
     2
    ],
-   "text": "Research output on Indian consumers of Smartwatches changed +45% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Smartwatch' dropped -36% over the last 12 months."
+   "text": "Research output on Indian consumers of Smartwatches changed +45% in the last 3 years vs the 3 before, with 8 research papers in the database and 5 published since 2024."
   },
   {
    "facts": [
     3
    ],
-   "text": "According to research findings, the factors most often named as drivers of buying are advertising and promotion (3 papers), price and affordability (2 papers), social media and influencers (2 papers), and quality and performance (2 papers)."
+   "text": "According to research findings, factors named most often as drivers of buying are advertising and promotion (3 papers), price and affordability (2 papers), social media and influencers (2 papers), and quality and performance (2 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Garmin (3), boAt (3), Vivo (2), Titan Smart (2), GoBoult (2), and Mustang (2)."
+   "text": "Companies named most often in business headlines in the last 12 months include Vivo (3), Garmin (3), boAt (3), GoBoult (3), Mustang (3), and Titan Smart (2)."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands named for Smartwatches in the last 12 months include NoiseFit (Apr 2026), Amazfit Active 3 Premium (Apr 2026), Amazfit T-Rex Ultra 2 (Feb 2026), GoBoult (Feb 2026), Boat (Feb 2026), and Moto Watch (Jan 2026)."
+   "text": "New brands named for Smartwatches in the last 12 months are NoiseFit (Apr 2026), Amazfit Active 3 Premium (Apr 2026), Amazfit T-Rex Ultra 2 (Feb 2026), GoBoult (Feb 2026), Boat (Feb 2026), and Moto Watch (Jan 2026)."
   },
   {
    "facts": [
     10
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 10 new brands named for Smartwatches."
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 12 new brands named for Smartwatches."
   }
  ]
 }
