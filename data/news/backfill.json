@@ -365,6 +365,9 @@
  "brand:aakash institute": [
   "1y"
  ],
+ "brand:ab inbev": [
+  "1y"
+ ],
  "brand:ab inbev india": [
   "1y"
  ],
@@ -447,6 +450,9 @@
   "1y"
  ],
  "brand:alibaba (b2b sourcing)": [
+  "1y"
+ ],
+ "brand:allen": [
   "1y"
  ],
  "brand:allen career institute": [
@@ -585,6 +591,9 @@
   "1y"
  ],
  "brand:angel one": [
+  "1y"
+ ],
+ "brand:apollo": [
   "1y"
  ],
  "brand:apollo 24|7": [
@@ -935,6 +944,9 @@
  "brand:centrum": [
   "1y"
  ],
+ "brand:cessna": [
+  "1y"
+ ],
  "brand:cetaphil": [
   "1y"
  ],
@@ -1169,6 +1181,9 @@
  "brand:et money": [
   "1y"
  ],
+ "brand:eurokids": [
+  "1y"
+ ],
  "brand:eyemyeye": [
   "1y"
  ],
@@ -1296,6 +1311,9 @@
   "1y"
  ],
  "brand:flipkart travel (cleartrip)": [
+  "1y"
+ ],
+ "brand:footprints": [
   "1y"
  ],
  "brand:forest essentials": [
@@ -1451,6 +1469,9 @@
  "brand:hdfc securities": [
   "1y"
  ],
+ "brand:heads up for tails": [
+  "1y"
+ ],
  "brand:heads up for tails (huft)": [
   "1y"
  ],
@@ -1587,6 +1608,9 @@
   "1y"
  ],
  "brand:idfc first bank": [
+  "1y"
+ ],
+ "brand:ihcl (taj)": [
   "1y"
  ],
  "brand:ihg": [
@@ -1784,6 +1808,9 @@
  "brand:kiwi": [
   "1y"
  ],
+ "brand:klay": [
+  "1y"
+ ],
  "brand:kotak 811": [
   "1y"
  ],
@@ -1961,6 +1988,9 @@
  "brand:mango": [
   "1y"
  ],
+ "brand:manipal": [
+  "1y"
+ ],
  "brand:manipal hospitals": [
   "1y"
  ],
@@ -1974,6 +2004,9 @@
   "1y"
  ],
  "brand:marq": [
+  "1y"
+ ],
+ "brand:marriott": [
   "1y"
  ],
  "brand:marriott bonvoy": [
@@ -2156,6 +2189,9 @@
  "brand:nao spirits (greater than)": [
   "1y"
  ],
+ "brand:narayana": [
+  "1y"
+ ],
  "brand:narayana health": [
   "1y"
  ],
@@ -2190,6 +2226,9 @@
   "1y"
  ],
  "brand:nestlé india": [
+  "1y"
+ ],
+ "brand:nestlé nan/cerelac": [
   "1y"
  ],
  "brand:netflix": [
@@ -2307,6 +2346,9 @@
   "1y"
  ],
  "brand:oppo india": [
+  "1y"
+ ],
+ "brand:optimum nutrition": [
   "1y"
  ],
  "brand:optimum nutrition (on)": [
@@ -2594,6 +2636,9 @@
  "brand:realme": [
   "1y"
  ],
+ "brand:rebel foods": [
+  "1y"
+ ],
  "brand:rebel foods (eatsure)": [
   "1y"
  ],
@@ -2634,6 +2679,9 @@
   "1y"
  ],
  "brand:resonance": [
+  "1y"
+ ],
+ "brand:revital": [
   "1y"
  ],
  "brand:revital h": [
@@ -2822,6 +2870,9 @@
  "brand:sparx": [
   "1y"
  ],
+ "brand:speciality restaurants": [
+  "1y"
+ ],
  "brand:spicejet": [
   "1y"
  ],
@@ -2844,6 +2895,9 @@
   "1y"
  ],
  "brand:stanley": [
+  "1y"
+ ],
+ "brand:star": [
   "1y"
  ],
  "brand:star health": [
@@ -3051,6 +3105,9 @@
   "1y"
  ],
  "brand:titan watches": [
+  "1y"
+ ],
+ "brand:toi": [
   "1y"
  ],
  "brand:tommy hilfiger": [
@@ -3303,6 +3360,9 @@
   "1y"
  ],
  "brand:zebronics": [
+  "1y"
+ ],
+ "brand:zee": [
   "1y"
  ],
  "brand:zee tv": [
@@ -3566,202 +3626,242 @@
  "cookies": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "cookware": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "coworking": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "craft_beer": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "creatine": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "creator_economy": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "credit_score": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "cross_border": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "cruises": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "crypto": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "curd_yogurt": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "cut_fruits": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "d2c_brands": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dairy": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dairy_cream": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dairy_whitener": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "demi_fine": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "denim": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dental_clinics": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "deodorant": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dermatology": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "detergent": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "diagnostics": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "diamond_jewellery": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "diapers": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "digestives": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "digital_gold": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "digital_kyc": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "digital_news": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "digital_wallets": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dips_chutneys": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dishwash": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dishwasher": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dog_training": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "drink_mixes": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dry_fruits": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "dry_masala_pastes": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "e_cycles": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "e_pharmacy": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "earbuds": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "earned_wage_access": [
   "biz:2026-09",
