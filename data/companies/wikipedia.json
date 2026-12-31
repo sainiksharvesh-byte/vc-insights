@@ -12719,14 +12719,6 @@
   "industry": "",
   "title": "Chaleya"
  },
- "Q130329053": {
-  "cats": [
-   "Hotel chains in India",
-   "Indian brands"
-  ],
-  "industry": "travel_hospitality",
-  "title": "The Postcard Hotel"
- },
  "Q130342038": {
   "cats": [
    "Indian record labels",
@@ -16923,6 +16915,16 @@
   "industry": "media_entertainment",
   "title": "Warrant: From the World of Vilangu"
  },
+ "Q140243121": {
+  "cats": [
+   "Entertainment companies of India",
+   "Sony Pictures Networks India",
+   "Sony SAB original programming",
+   "Television production companies of India"
+  ],
+  "industry": "media_entertainment",
+  "title": "Hastinapur Ke Veer"
+ },
  "Q140245981": {
   "cats": [
    "Automotive companies of India"
@@ -18378,6 +18380,25 @@
   ],
   "industry": "media_entertainment",
   "title": "Crest Animation Productions"
+ },
+ "Q143395661": {
+  "cats": [
+   "Shopping malls in India",
+   "Shopping malls in Kerala",
+   "Shopping malls in Kochi"
+  ],
+  "industry": "",
+  "title": "Hilite Boulevard Kochi"
+ },
+ "Q143395848": {
+  "cats": [
+   "Dangal TV original programming",
+   "Enterr10 Television Network",
+   "Entertainment companies of India",
+   "Television production companies of India"
+  ],
+  "industry": "media_entertainment",
+  "title": "Mehak Tere Ishq Ki"
  },
  "Q1436646": {
   "cats": [
@@ -44427,16 +44448,6 @@
   "industry": "alcoholic_beverages",
   "title": "Beer in India"
  },
- "Q48805205": {
-  "cats": [
-   "Entertainment companies of India",
-   "Mass media companies of India",
-   "Television broadcasting companies of India",
-   "Television companies of India"
-  ],
-  "industry": "media_entertainment",
-  "title": "Skydance Asia-Pacific Middle East and norte Africa"
- },
  "Q488076": {
   "cats": [
    "Cars of India",
@@ -49074,6 +49085,7 @@
   "cats": [
    "Book publishing companies of India",
    "Entertainment companies of India",
+   "Indian companies established in 2015",
    "Mass media companies of India",
    "Publishing companies of India"
   ],
