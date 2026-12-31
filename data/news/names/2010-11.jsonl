@@ -1,0 +1,1 @@
+{"at": "2026-12-31T12:48:59+00:00", "id": "f7dcb75ad3f436dc", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Coca-Cola", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Nestea", "new": true, "parent": "Coca-Cola", "role": "other"}], "published": "2010-11-16T08:00:00+00:00", "v": 2}

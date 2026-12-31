@@ -1,11 +1,13 @@
 {"at": "2026-12-06T12:03:53+00:00", "id": "053c3fd13dd8cf70", "model": "qwen3.5:9b", "names": [], "published": "2024-02-28T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:28:04+00:00", "id": "082dc044a341835d", "model": "qwen3.5:9b", "names": [], "published": "2024-02-26T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T07:38:34+00:00", "id": "0cc055ae8044f390", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "KISNA Diamond and Gold Jewellery", "new": false, "parent": "", "role": "subject"}], "published": "2024-02-09T08:00:00+00:00", "v": 2}
+{"at": "2026-12-31T10:50:27+00:00", "id": "0f59e124b649a93c", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Saffola", "new": false, "parent": "", "role": "subject"}], "published": "2024-02-20T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T08:59:16+00:00", "id": "17c011dd95344d64", "model": "qwen3.5:9b", "names": [], "published": "2024-02-11T08:00:00+00:00", "v": 2}
 {"at": "2026-12-05T13:13:12+00:00", "id": "1ad9227bcc635867", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Dal & Atta", "new": false, "parent": "", "role": "subject"}], "published": "2024-02-06T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T13:13:56+00:00", "id": "1b6ec5591812baeb", "model": "qwen3.5:9b", "names": [], "published": "2024-02-19T08:00:00+00:00", "v": 2}
 {"at": "2026-12-06T12:37:22+00:00", "id": "1f1e5cbd2fb52028", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Aether Mindtech", "new": true, "parent": "", "role": "subject"}, {"kind": "brand", "name": "evolv28", "new": false, "parent": "", "role": "other"}], "published": "2024-02-20T08:00:00+00:00", "v": 2}
 {"at": "2026-12-16T14:59:02+00:00", "id": "226c9fa5a19a81cc", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Ghost Kitchens India", "new": true, "parent": "", "role": "subject"}], "published": "2024-02-23T08:00:00+00:00", "v": 2}
+{"at": "2026-12-31T12:33:48+00:00", "id": "256c153734e759bf", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Ghost Kitchens India", "new": true, "parent": "", "role": "subject"}, {"kind": "company", "name": "Gujarat Venture Finance", "new": false, "parent": "", "role": "other"}], "published": "2024-02-22T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T13:13:56+00:00", "id": "26a9c6b979a45b2e", "model": "qwen3.5:9b", "names": [], "published": "2024-02-07T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:18:56+00:00", "id": "2a1ba7ff8f155c3c", "model": "qwen3.5:9b", "names": [], "published": "2024-02-02T08:00:00+00:00", "v": 2}
 {"at": "2026-12-07T14:12:46+00:00", "id": "2b92b1f4d359d7ff", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Byju's", "new": false, "parent": "", "role": "subject"}], "published": "2024-02-05T08:00:00+00:00", "v": 2}
