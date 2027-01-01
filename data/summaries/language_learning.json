@@ -1,16 +1,16 @@
 {
- "at": "2026-12-22T13:51:24+00:00",
+ "at": "2027-01-01T15:00:49+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Language acquisition': 52,651 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Language and English learning did 5 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Language acquisition': 47,740 in the last 12 months, -37% vs the 12 months before; the median product changed -31%, so Language and English learning did 5 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "25 research papers on Indian consumers of Language and English learning are in the database; 12 were published since 2024. Research output on the topic changed +119% in the last 3 years vs the 3 before."
+   "text": "25 research papers on Indian consumers of Language and English learning are in the database; 7 were published since 2025. Research output on the topic changed +80% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Language and English learning."
   }
  ],
- "facts_hash": "58e85f4487f0",
+ "facts_hash": "663333ec9849",
  "id": "language_learning",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,7 +56,7 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Language and English learning changed +119% in the last 3 years vs the 3 before."
+   "text": "Research output on Language and English learning changed +80% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
@@ -66,15 +66,21 @@
   },
   {
    "facts": [
-    4
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include Talented (2), Visa Paath (2), Samsung (2), iPhone Duo (2), Pokémon (1), and Motorola (1)."
-  },
-  {
-   "facts": [
     9
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Language and English learning."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Language acquisition' were 47,740 in the last 12 months, -37% vs the 12 months before; the median product changed -31%, so Language and English learning did 5 points worse than a typical product."
+  },
+  {
+   "facts": [
+    4
+   ],
+   "text": "Companies named most often in business headlines in the last 12 months are Talented (2), Visa Paath (2), Samsung (2), iPhone Duo (2), Pokémon (1), and Motorola (1)."
   }
  ]
 }

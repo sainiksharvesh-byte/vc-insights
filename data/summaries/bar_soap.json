@@ -1,11 +1,11 @@
 {
- "at": "2026-12-13T20:56:54+00:00",
+ "at": "2027-01-01T14:36:30+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "13 research papers on Indian consumers of Bathing soap are in the database; 2 were published since 2024. Research output on the topic changed -23% in the last 3 years vs the 3 before."
+   "text": "13 research papers on Indian consumers of Bathing soap are in the database; 2 were published since 2025. Research output on the topic changed -5% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -15,7 +15,7 @@
   {
    "link": "#players",
    "n": 3,
-   "text": "Companies named most often in business headlines in the last 12 months: Alife (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Alife (2)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmVUZVl3SmtFYTYtNUlUTU1tVmlNalhHcDktOGI0ck1uS3FCOVhNV3NDSHJPM1ZqUWRFM1dWMUVwT3A0eWZwNGI1Qm9BTE9OSkYwYXUwdlhQMjNJSDBEUTBzVXhPa0hzbGliX1l1SmxsY3lKc0RfYnEtOExySUd2SXNVdXpRaUVsc1lwTnBFX0hkNXBCQXI5RHdMR1FzdWh1WWtUeg?oc=5",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Bathing soap."
   }
  ],
- "facts_hash": "ce1cb287e106",
+ "facts_hash": "c8067f7add60",
  "id": "bar_soap",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,7 +41,7 @@
    "facts": [
     1
    ],
-   "text": "Research output on Indian consumers of Bathing soap changed -23% in the last 3 years vs the 3 before."
+   "text": "Research output on Indian consumers of Bathing soap changed -5% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
@@ -59,7 +59,7 @@
    "facts": [
     3
    ],
-   "text": "The only company named most often in business headlines in the last 12 months is Alife (1)."
+   "text": "Companies named most often in business headlines in the last 12 months are Alife (2)."
   }
  ]
 }

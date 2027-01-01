@@ -1,16 +1,16 @@
 {
- "at": "2026-12-21T14:11:01+00:00",
+ "at": "2027-01-01T14:33:58+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Alcoholic beverage': 170,043 in the last 12 months, -38% vs the 12 months before; the median product changed -27%, so Alcoholic beverages did 11 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Alcoholic beverage': 152,243 in the last 12 months, -42% vs the 12 months before; the median product changed -31%, so Alcoholic beverages did 11 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "240 research papers on Indian consumers of Alcoholic beverages are in the database; 66 were published since 2024. Research output on the topic changed +28% in the last 3 years vs the 3 before."
+   "text": "240 research papers on Indian consumers of Alcoholic beverages are in the database; 49 were published since 2025. Research output on the topic changed +50% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,109 +20,108 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Carlsberg (20), Sula (12), Amrut (9), De Beers (8), RADICO (8), Diageo (8)."
+   "text": "Companies named most often in business headlines in the last 12 months: Carlsberg (27), Sula (16), Pernod (10), Diageo (9), De Beers (8), Indri (8)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Mahura (Jan 2026), Kohinoor Reserve Dark Rum (Dec 2025), single malts (Dec 2025), premium rum (Dec 2025), vodkas (Dec 2025), BuzzBallz (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: Longitude 77 (Jan 2026), Amrut Distillery (Jan 2026), Amrut (Jan 2026), 50th Single Malt (Jan 2026), Amrut Distilleries (Jan 2026), Mahura (Jan 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOeXhzSWF1UWIxTVYteDFXYmZqN0p0eUZBNUFrcWVUZVp5eG83NlE3cXBuVGNWbjItMjJ0QXJtNW9RalhLV0lEc2NUODhTVVpBSmdINjZtLXZZb0NnU0tqem55Z0NSZlJfbXFNZnp6Q190SDBKbnRsYlV1a281TFpYbTd0MU9vdW9LOUxOQ1NIQzJJdU1Xc1hvYjhwZTF4eXhwRnZYMHRpV214UVI5VHNNa0t4UjRVeENHWEw1TlBLVXRta19Oa2w4d29RckRjNFd0LU1FM2FyNnZ4RENwYVlfMGZ1RXhOT19Ub2hzeU5JMHo5ZWRjdGs1ekg5OTBCXzA2RmVaU1Znd1FkTWpuS2lNZ9IBlgJBVV95cUxOSk5aWndWWnFzYVJsWEpBck94ZVRGUWw1SHNMcHBDMURDY2oyMGhrdVpZZkN5Slo5czlmM200QndZMzk3T1FLTXpvSHdFVjBPVDdoQ2tFd0FkNGVSU2R3cmlEUG9Yd2Q2NXRrZEFOT3ZNVUJrSU8xcWVvWmFhQmtXNkxoN0FYZDMzeFMyRDFaQXBzWEVHYkp3X1Frc0lBTmc4YzRSQU9pMHYtSUgxUEhsNFE2ei12VWpsbUxhLWxwVE4yTGxXQUhscmdndExUWTNRU1hFNzRVZGNyNnZuX09HeEVjbHlNMTRIMDdia3lrVjlacUVTUERpNEUtQkMzVjUwaDBtWmQ4YXNock5OUkt4b3ZGd0RfZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWnN3THotUnFMYXN6cU1uaDg5NlF2OFZ5UXIyZ0pESmV3dmZGYWIycW54d3RvdnhSVmp4N0loWlNzcThwZEg2eVAzM0Riamlyc0F6N2ZkUC1ia3VKcHVfRkJNUVNwYUdOYkxYWWd2T1pXUGVoQ2t5U1ZYcEpIaVY1VDdPeTFWMTZKWVRWcUJTT2x3N1h5eURuNkxlbDhEMWlwU3FFUnlfNEctUnJ1LS1SN1d5U20?oc=5",
    "n": 6,
-   "text": "IPO headline, Dec 2026: \"DeVANS moves IPO timeline to 3 years; expands brewing capacity, bets on gin, herbal liqueur and RTDs\" (ET Retail)."
+   "text": "IPO headline, Dec 2026: \"Carlsberg India Debut and the Coming Liquor IPO Wave\" (Kalkine India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0thNVJQa0dpTk16aktiNzFRWm1UOVJNcEN6MGNmVzFKcE5mdlozSU0yZ1R3U2puZVA5NVNxRGJNclZ4aFBsNjdZWThWLUVReVdYZ3QyYlZOOHctY2ZLaVBaWDVEUEdFVXFnLXNHd05YRlFOUEJZSmYzOHpnNTlEbzQ5ZUs0NVk4ZmJvNUtXSkF4cjhyWXhrTFZUM2tZdFEyT1kwd1g3YlRZWGx6alBRaURtWl9jQmM4VXZsdk5Fcw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHI1TmY0dnFOLVhEY19UbmRjaGtUN1Bzd1lvcTgyaHRINzVNNXJxZmZMcHNsQUtYSk1RRkRpYTA0U281S3RDS1BReVhKcHBHbnd5dXBrVjZZUU5xWFZDTFlPU196M2c0X2pESzVmZk5tSDNTZTVPR3ZTeHNta2RIWGRJcksyS1BnSTI4NTRLcjEwTnE4OVJLem42RXU4TmdrbW9NbWpjNFVxN1Ju?oc=5",
    "n": 7,
-   "text": "IPO headline, Dec 2026: \"Carlsberg India IPO fully subscribed as investors bet on premium beer market and growth prospects\" (Tekedia)."
+   "text": "IPO headline, Dec 2026: \"Carlsberg India IPO Listing to Set the Stage for Alcohol Industry IPO Wave Amid Premiumisation Boom\" (Aabkari Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPLUNYUWVXSUN4Z1BJLVE3SDhZWFdIYl9GdHZtYS1sNVJKVmZ4QWgtdk1XbURUbzNXc2luVXRmdTFzdEhFNmZkU2VTZUxWNUlTSWVsR2JXZUZiMnYycTY5ZHVTalEyOHRWcG91cTRQTkF4OFY2cmplQTJFMjBqa0hDRHpwY19RNDRiT2F0NkNBQVVrT1F4OWJ3UjFkcW9OSTJkN29yVWtyUHVFM0NlVXdDelVXM0kxNmdoNi0tUklnd29VNVNXY29LLVFXUXlOSXRCWTFWeEZVcllmbk9MLVpvbFVTdWxmSXVFSDlqektkdGJHbWdHdTJFdGdwUTE0eVFBbnNkMk9R0gGLAkFVX3lxTFBDZElIQkpzejlIeENfdTY1eDRnTExnanJXZ0VXRkNlU0ZObERhbS1JWDV5alJRLUp5RUQydDdKNHFMZDlZSjVKbFAtRUJpWEFFZ0tBeVI3MnpsMGllcTI2bmNnb29wbnBIbDRjUFN4WjZ3cWowem5WMUxrSHhtbUZZSFNPcVI1RHJGZ3d3bjhIdWFOVFdFV3pza2NWUGlTT3cwNlJQS3FkVVRGTXRqeFlOeEhYSXVtTTJKckNMWEhpX082R0Z6RXdBODk0U3kwQXY2akN5b2F1RXRWRHEzYzlVVGNQUWFsSGtKQzR4QUFMaG5ydjJWcjZMdzllWHJQQjZvZmJ5Yzljdk13SQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDhtai1KU0pxQlVRd3Nsa0lydEpKVkN5S19sMlJmMEM1OTlaZjlUd2dOVUZRQWE4Z25HQXczZXBKT2xjdW8tdE50MC10MmdZYkZTV2k1bUZZdG4wcklHbUw4WXZqREg3U1ZmZ3FuRDlaMHlnSFVJMzNtVWlYdWg3VzlZT2dqSVJQVHIwVFBlQUppYUx5cmJTaENWOFB0V2huUFYw0gGoAUFVX3lxTE1YSG1OeElYejlFTUR6T2R0LWxMb3Y4UkMzSWd4dXZBZS0zaUp3YzdxQ0RRMnpBTHJ1Wno1NWd6d2lyamdoWVlHUk5hU2oxbmNkcWs4Mjhza1dFcFB5T2w4aEd0cUFaWXlBMXNqTUR2cmJCLWVJZlg5cEppd1ZteDhKUy1kdUQxSGRzbWVtOEI2a3BURHVUOUt6c3gtam5UYjJMOUtlQUM5Yg?oc=5",
    "n": 8,
-   "text": "IPO headline, Dec 2026: \"Carlsberg India IPO booked 1.48 times by Day 2, NIIs lead demand; Should you bet on the beer major’s issue\" (The Economic Times)."
+   "text": "IPO headline, Dec 2026: \"How did beer-maker Carlsberg India stock perform on Day 1? | Its ₹3,672.80-cr IPO was subscribed 64.75 times | Inshorts\" (Inshorts)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPLUNYUWVXSUN4Z1BJLVE3SDhZWFdIYl9GdHZtYS1sNVJKVmZ4QWgtdk1XbURUbzNXc2luVXRmdTFzdEhFNmZkU2VTZUxWNUlTSWVsR2JXZUZiMnYycTY5ZHVTalEyOHRWcG91cTRQTkF4OFY2cmplQTJFMjBqa0hDRHpwY19RNDRiT2F0NkNBQVVrT1F4OWJ3UjFkcW9OSTJkN29yVWtyUHVFM0NlVXdDelVXM0kxNmdoNi0tUklnd29VNVNXY29LLVFXUXlOSXRCWTFWeEZVcllmbk9MLVpvbFVTdWxmSXVFSDlqektkdGJHbWdHdTJFdGdwUTE0eVFBbnNkMk9R0gGLAkFVX3lxTFBDZElIQkpzejlIeENfdTY1eDRnTExnanJXZ0VXRkNlU0ZObERhbS1JWDV5alJRLUp5RUQydDdKNHFMZDlZSjVKbFAtRUJpWEFFZ0tBeVI3MnpsMGllcTI2bmNnb29wbnBIbDRjUFN4WjZ3cWowem5WMUxrSHhtbUZZSFNPcVI1RHJGZ3d3bjhIdWFOVFdFV3pza2NWUGlTT3cwNlJQS3FkVVRGTXRqeFlOeEhYSXVtTTJKckNMWEhpX082R0Z6RXdBODk0U3kwQXY2akN5b2F1RXRWRHEzYzlVVGNQUWFsSGtKQzR4QUFMaG5ydjJWcjZMdzllWHJQQjZvZmJ5Yzljdk13SQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjN0aXpQdURuX0I0cHdTbkh5cjNxN3Vzc0lsVnRSTXJWZ0c5dnhaMUVhMHpIYl8wb2hULWliMnFPWTIxTmNYaUl5NDlxcVNvaXhxUGJ4T2gtXzBObTJ3TkhGVlJpQW90Z1hsS2ZjRHRuaVVKYXpUVDRlLXlqS1gxWFBfcVl0cE9lWVZYUk5Td29FWXZZYmtWUWZ1a2UwVXdJRWtKNEx2bTdvMk54UTNjM29rUkVfOFdiMHcyQkxkMXh1X0xERk15NHRubEJnSVFTNlhRatIB2gFBVV95cUxPaUpHbURqY3FQN0J3c3p3RkZIMHh6c3EyamJjZ0FGYmVaN041MWNIOGYwd3d0SEt3X1Fvc1F0a1JFSmF5RF9XS2hOUzVaTUNOeXpycncyU0dlanFRSGhYSnRZTDFKcUxuc2dIbE13Z2VpQWxvUnBEMnhqRVUwYVNfaVNLSjh6dWVNSzhnNXhnODdQQmM5UlVOZ2tHUm5YeWZsVXRKZjJ5QWtLV1pUNTN3cjFSX1RzOE5qQTJ1ZDNKNU1tS0xOVWFzNTVVcTRxLWY5dTNoWEo5ZDc0Zw?oc=5",
    "n": 9,
-   "text": "IPO headline, Dec 2026: \"Carlsberg India IPO subscribed 2x by Day 2, NII portion booked 5x ; Should you bet on the beer major’s iss\" (The Economic Times)."
+   "text": "IPO headline, Dec 2026: \"Carlsberg India set for debut as liquor makers prepare to tap IPO market\" (Business Standard)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzBhQUg2b3p0cGg1RURkUDFWRWVVZXEzdWFIOXdTU2lQS0JOTDZkWFRhLTVqR1lBdTZ2eDVxMnNOQ2xzQ1Z6MXZTdGFLWURsaFlHekhLWmVDTDdmZjdCZ1lCaGEyLUluMk1TMDFnRS13N3pFeGM4R2l2dVdKdHYxd2JKbXZQMWlQbzdWblZ5TzJlOV80ZHFBQjBJS09LUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdndLaHNCOU9LU3I4WVk2c1lqb3hQZG9iRUczaDduaUtQRGNfM2cwMVdCTVNQcmVQSk01VWpRR2xSblVWRTNSeXUxNUNCS0RvQndWX2dsS2JxWG5vVEZfVDFGUUpkUUxNTXNPc015Z01QVjc5VHRXZXc5bkJfWTFKSUpmSTFaaTcxSU4yQWJ6eGVOS0IyTHF2aEQyQU1jVERWUGpWcGJmWmJmTzlQVy1hZndCVQ?oc=5",
    "n": 10,
-   "text": "Funding headline, Dec 2026: \"Carlsberg India - IPO - Subscribe - A structural beer growth play at an attractive relative valuation\" (EquityBulls)."
+   "text": "IPO headline, Dec 2026: \"Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges\" (Bloomberg.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOSnN2SE8wcUNmU2hReTdIamlxdG1yZHM5d1ZiQTVmS0hyQXJSOVR4V3B3OHM4ZHVjRzdwcHFTZVZvVVZxVzZ0dkUyQmNKTG8za3p1UUJOWUhObDA1UV8tUl9raDBYeUM5ZV95TVFSZTRLX2N5bDVrd1Y4ZDdWWXNWWTAxUFRVbUx3cUYtZjhaQWVLNzVnajVuY0xYaC1MNXZvQl9MNGQ4dHM0UXpBcnJfbjRKODMwR2xSYWk4SHNDUkk0V1VDRV9tUFBKR29OMUt4dll6Sm5VTkNsN2czY3JkSlhlbXNqd3p6NXdMbVlpbWd6bi1QcG8zUXRILTJnOUxkY191azBjSGJVZXZCakt1LXNTWUZLYjJTMmtHcldhT2pkbGdMUlHSAasCQVVfeXFMT2RfVW9XNmRnMUZOamFydXg3d0RvMGdiVXlvTV9uLXYxR1hxblhvbURIcEFOQkpwR2paWG5keHAwVzZ6d2VWNEF2VjZxX3FfOWlxUDhST1NhVkZ3bTZFV01JSURfMGk2aTZaNmZRa0FsTmJrTFVfZXYzQmdoLTBfYm9VWlh2czRXVHAxWVNzTnBUcHVUeVd3QXBvRjB6NFBHZmw5aTJzd0dVVHFWRFp3VmZ0d2NCajU5Tk1Mby1VOGZpd2V0S2U0TVJYSFhySDdENDlJMWVuX0JxZGpkUTdyX1FHNFJqajlCMmtHSGNfSGI2cEpaVG8tSUVUWWZsWFdYNHZ6YWc5MU5ZREFRV2t3UTI3T19GRkZRcUlkektJUGdpbkppcHFBRThmTWs?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbVZ6aXpJUDlHOG15TkdzTWkxLVVKM2dGVHpiZVVzVmkycGgwMXRiNDJwY0ZJYzhKamFiT1FpOFliUGc3c2pUWXRfbU9OeXdIMldSNkhoSGQ2NDZaNXNIYzIwdnRLeDRZUGp5TzdEa3hQa1c4akhkUFdTc1JOMnRTWFhDNWtHLS0xVU8wRjFqd1A0S3pLeWZaMWRmN2FsbzVIaWRJbU5odzgybGRw?oc=5",
    "n": 11,
-   "text": "Launch headline, Dec 2026: \"Varun Dhawan-backed VICE targets Rs 150 crore revenue by FY28, enters RTD alcobev market\" (ET Retail)."
+   "text": "Launch headline, Dec 2026: \"India-UK Trade Deal Opens New Opportunities for Scotch Whisky Imports Amid Customs Classification Dispute\" (Aabkari Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1BRRmtSbGpJakVIMDNNeVRoN0l3di1lWTE3Y184TmNtbWowUkJsa05LRnVvZmZORjJWcWJxM1FXalMtNjJwMVdEQllabWU2aHJfbkN0ZWl2SDdfUXFGcXB2N284WjE5aGtRVURBQnNVc3c5MW9MWWJ0Tm5KeVQxZ3dKQjNxU1dWQVRvNGlUMm1FVk9kVGZzLWRpNFdJbUhtT2lSd3JiejRjN2xRcEp3dkdiUDVDNmliOC1jcmNkMThjdUZ1VXVqSGJEZVpGWGllUHdxYTZjTHbSAeABQVVfeXFMUFNHQmVBbkxsVDh0aVhMZThPSy1RSENhVFlOMFVMblhlaV9fWGNNVk1ibmphMkdFTWY3Z1pubmJJVGZmdFQ3NnVzRy1jbURpMGlXWkpGR1ZHMnpUekZYUkphRnZSMmN5WGdXTk5NckV1STNQTHhYR0RtaXZLWm1NekJIYXBkZkNrR0pYdTY4SUVqWU42M1BqRl9nWm9aWDFBWHhTUjkyYndRS25sLUpieVJ0VnQtRVpQMnVzeXBlLTk0NHlaTlpQZVZIb081ZXhnUUpBVWl6eE53WjNtcEtKQXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeE5HMmpmVzVVZVA3V2hMLUlKNjdPNFA4Y0RSa3hDRWRjeXBTTVl1emQ5SlpiYmRRSmF4X2JmRXZULVBCcElhMkVGb09CeWZxOGg0ZWdraFpYWHVPWFVwMjViSWI1MWZ5cHI1RHIwb0t3aTk3b2pIN1E2TmJiV0JIY0lKZjBua3ZxaDZvT2Nrc29DSnI0RTU4V0hKcTViRGtJa3BqcXJOQjBPT0tJcFVoRnJPS0Izbmh0TWhBalpsSnRPdw?oc=5",
    "n": 12,
-   "text": "Launch headline, Dec 2026: \"Assam Minister's 'Safety Over Revenue' Pitch After Backlash Over State Launching Liquor Brand\" (NDTV)."
+   "text": "Launch headline, Dec 2026: \"Ironhill India Opens Its First Microbrewery in Mysuru, Introduces Exclusive Mysore Mallige Beer\" (Brewer World)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWJCT3pIeXlVQUkxSk9VeVhoRFlkYjhaYjhaVFRMekd4Nlk3UlBTeVdjZXF5S1JIOHVRLVVvdzZ5QW5QYWhFdkFCX2VFbWxyOHV3T05lLVJVS3g5Q0U1UDVBcVd2ZHlPVjJJeURodGMtMy1jZDlfRG04MmlpQVl1T05aNlktdm4zU015bW9ycUNiZEFi?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdG9xcXJrYmFzRnd0aXFsLVR4Nks4VDlUdU1xdXFzUjBCSkd3eU05R2NoQ3dhQk5OUjhCaVl0REVYcUR4c3BqMU1ZdmJuYl9waWNtOGo3Ul9ncy13aUR1Q2xpdGt6YlhzZzNLMXFHUzZ5QnRqWFF5NUZCLUQ2NzJMLU1CaEJDV0QzaS0zUHBtTkU1Y21mdnhBQ19Hak9MQTdSRGxLZWRtVFNFZWxy?oc=5",
    "n": 13,
-   "text": "Launch headline, Dec 2026: \"Hendrick’s Launches Another Hendrick’s Gin in India\" (The Whiskey Wash)."
+   "text": "Launch headline, Dec 2026: \"Vanaha Artisanal Forest Gin Enters Delhi Market, Targets 100 Retail Outlets\" (Aabkari Times)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUm1USVRqNzd3YU1Ib1JHMENmaTFfM2U0aGozVVF2Nzl5MkFZc1R3SEt0c1JvSzVwRzdZT1gwZEF1b0xSTFlBMUItb0ExMVlVTEF3czBCRDF5SW5FdllPaUJJdnFkVWZPMTlkX0VHWFZOclNqeGxLLWpkdHgxaS1pSDBiSV9PQ1B4bk5xMHA1NFJVYjZfcHVNYTdIVzNSV2txV1p4OXJ1dXRuc0FVMExqWFo1VlZ0UXdhMDg1c2U0czhlUTJSakloRVh0TnF5c1JCa0pZbElzbnpmVERqaTBsNtIB5gFBVV95cUxPbUZQX0JXMl93WGZrelVHbnp1RVNFMC1jQWFnRjVhUWIxSU1OZjBBNjdtTjY1MUQ2bm9YUThENHByWnQ3a1MxamRRbEp6eW4wclA5N1FJWnFUSG0tbi1DUmd3dXpiaW5HNnYxQ1htbjFhU0pINEM2WHBIbXE5UlBXRXFySjZxbTVORF9ySWgzYnBiSEZKU1djYnkzTVctYlRoTmVFbmhKT3puZkZEUS1oNVk4RnhoVEhmbnF6QnVYeDg4RUlXTkFuODhGT2RveFU2TVRDR1VyODJXMnNJZEctS3JkYkZhQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanF3a19LdV84c1JuMzNrWTctM19OOVVhT1BxWlZOcHRnUU9uS0x3eER3MnBVWG1iWDloZXJvMlpaZEdLQnFjT25ZVXpnSkFZeW01NkwtWUhJOXhzbDNRaHV4ejByV2NNOF9DUlFVZXlnbFA3cW9TSFljRGtIYjdENkZVOENncFlrdkt2RUJtd2paLUJkOXJ5NnVZbXFhRFNBOUFSVjBKaWh0NlQwX3c?oc=5",
    "n": 14,
-   "text": "Launch headline, Dec 2026: \"EU FTA sets up working group on spirits; Indian wines get duty-free entry into Europe\" (Moneycontrol.com)."
+   "text": "Launch headline, Dec 2026: \"Carlsberg India sparkles on debut, boosts interest in liquor IPOs\" (Nikkei Asia)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOM2NGS3huLWwyM2dBRERySTlnTlM4SkJOcGlSdGtUUHJTc09kTjROTk03LWU4YmMyNUh6VlFESzRXMTZpYWJCcHBqNFFlZ1JUVHdNVVdrdlo5SWsyTzRBM2pVYlIzMGJnMUprUUZiY243QmFpcy1sNUF1N3FVclg0UFZVTndWNXkzWTlpcTBZMlBLYWh5OWFaemo1dlFUUmZHNzJjQXBSX3JBTU1sSk9sbEE2dTJSd2REZnhCLVlYUnNoSjNubFZpU08tN1VWTy1BZGRhcUNVTzZ0Y2t4T1I2NExrbkp3QVZ3V0tHOWhlZnY2Rmc2U2ZmZ3hEOXA5aTdDMXBXYW1B?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWDZZWktnQW1VdWIyQi1Mdk9MY1NLY0J4RnZ3Q0ZaMnBVemN6d2ZHRElITVBSOXdMMVFDTFQ4cHB1VklUVkp2eGNLbTh1cjFvS21tNmpXREFQS2g1dHhnSF9lOEpSS3gzYy1wTVlVZzFVTUhFVVNaY1hRSnhESnBMN3psbWVzaUxGc3Q5eXV6ajBHT3U4X2owZjNNSHd4S1k4U0FldFlzUDE0SG8wMjF0QzVxeVA4MU9hcUZ6YjcyU05BR2VIeE9VeFltZkh6eDNw0gHWAUFVX3lxTE5ZemdEaTBHa3J4LXVEZTJNUGlwRWdVYjhCVU9Yb2JiQ2J2d3VnTUNJSDFwMmw2dlIxMkJoMDkxLVJ1UnYwVDdqZVV3NnhYN1NNaFp5XzBOOG1yYkw3ZzctVVFwRWF0d3QybmpBbmw3Vm1YSTNMeHp1R2k1NU8zczlYdmV1Zi1Cak5QQ0hWYW51SjhMVjNlSlVCbVVWLS1JRURuNXhCZU50ZTRJR2tITjJ1NWlmeW5NbklZa3BsWTd3RVd1dm85b3AtQkRLSEJLTzF4QWMwYVE?oc=5",
    "n": 15,
-   "text": "Regulation headline, Dec 2026: \"How Much Scotch Is Actually In Your Indian Whisky? Diageo And Pernod Ricard Would Rather Keep That A Secret. The Regulatory Battle With FSSAI\" (Inventiva)."
+   "text": "Regulation headline, Dec 2026: \"India Reviews Whether Whisky Labels That Highlight Scotch Must Say How Much They Contain\" (Vinetur)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGVNQ19Kbjg1REtlRzlVOHBoeWViSDhyTzFvWnRfN0htUGlYQUFsaUNiOGV6SG11bldGZXdTS0U4UGQ5aWEtS01jcXRYTTNiMVlzamExcVAyUlkzY2xvOU56WVUxeXpTSVZzaXNaTXAxT3k0ald5X0FDdDNaSS1OZmphYkJ2YkUyZVNJcEd3V0NJZGl6c0JGV2VEYjFBcjZWa0ZfLUNGdUtkcjkxSnFPYmlZQjN3dFBhc2FJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ud05mZVVQejBrMy1BVzZTU3paNkFRa1o1SnVwZUlNcVZYbGlVREZNakIydHpBYTVtVVVNRjIwNFdPM0s5X2dYQllMU0I?oc=5",
    "n": 16,
-   "text": "Regulation headline, Dec 2026: \"What’s really in India’s whiskey? Drinks giants fight disclosure rules\" (CTV News)."
+   "text": "Regulation headline, Dec 2026: \"India Offers Canadian Whisky a Lifeline as US Import Ban Continues\" (The Whiskey Wash)."
   },
   {
    "link": "#entrants",
    "n": 17,
-   "text": "In the last 12 months the database holds 38 funding, M&A or IPO headlines and 39 new brands named for Alcoholic beverages."
+   "text": "In the last 12 months the database holds 54 funding, M&A or IPO headlines and 40 new brands named for Alcoholic beverages."
   }
  ],
- "facts_hash": "a0bde6ef9d07",
+ "facts_hash": "7bd7f138513f",
  "id": "alcohol",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1,
     2
    ],
-   "text": "Research output on Indian consumers of Alcoholic beverages changed +28% in the last 3 years vs the 3 before, with 66 papers published since 2024 out of a total of 240 research papers."
+   "text": "Research output on Indian consumers of Alcoholic beverages changed +50% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Alcoholic beverage' dropped -42%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Buyers are driven most often by income, age and demographics according to 64 papers, followed by perceived risk, privacy and security in 42 papers and health and safety in 41 papers."
+   "text": "Drivers of buying identified in research include income, age and demographics (64 papers), perceived risk, privacy and security (42 papers), health and safety (41 papers), and family, friends and social influence (28 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Carlsberg (20), Sula (12), Amrut (9), De Beers (8), RADICO (8) and Diageo (8)."
+   "text": "Companies named most often in business headlines are Carlsberg (27), Sula (16), Pernod (10), Diageo (9), De Beers (8), and Indri (8)."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands called out in the news include Mahura (Jan 2026), Kohinoor Reserve Dark Rum (Dec 2025), single malts (Dec 2025), premium rum (Dec 2025), vodkas (Dec 2025) and BuzzBallz (Dec 2025)."
+   "text": "New brands called out in the news include Longitude 77, Amrut Distillery, Amrut, 50th Single Malt, Amrut Distilleries, and Mahura."
   },
   {
    "facts": [
-    7,
-    8,
-    9
+    17
    ],
-   "text": "Interest is rising as Carlsberg India IPO headlines note it was fully subscribed, booked 1.48 times by Day 2, and subscribed 2x by Day 2 with NIIs leading demand."
+   "text": "The database holds 54 funding, M&A or IPO headlines and 40 new brands named for Alcoholic beverages in the last 12 months."
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
- "at": "2026-12-22T13:43:54+00:00",
+ "at": "2027-01-01T14:51:11+00:00",
  "dropped": 1,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Fine dining': 40,693 in the last 12 months, -38% vs the 12 months before; the median product changed -27%, so Fine dining did 10 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Fine dining': 38,991 in the last 12 months, -38% vs the 12 months before; the median product changed -31%, so Fine dining did 7 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "11 research papers on Indian consumers of Fine dining are in the database; 2 were published since 2024. Research output on the topic changed +9% in the last 3 years vs the 3 before."
+   "text": "11 research papers on Indian consumers of Fine dining are in the database; 2 were published since 2025. Research output on the topic changed +7% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Air India (5), Be (1), Karigari (1), AnnYatra (1), Amrut Distilleries (1), 50th Single Malt (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Air India (5), Be (1), Karigari (1), AnnYatra (1), Brookfield Properties (1), Paytey (1)."
   },
   {
    "link": "#entrants",
@@ -63,7 +63,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Fine dining."
   }
  ],
- "facts_hash": "f3d9127eab37",
+ "facts_hash": "8509209b837e",
  "id": "fine_dining",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -71,7 +71,7 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Fine dining changed +9% in the last 3 years vs the 3 before."
+   "text": "Research output on Indian consumers of Fine dining changed +7% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
@@ -81,15 +81,9 @@
   },
   {
    "facts": [
-    12
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Fine dining."
-  },
-  {
-   "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Air India (5), Be (1), Karigari (1), AnnYatra (1), Amrut Distilleries (1), and 50th Single Malt (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Air India (5), Be (1), Karigari (1), AnnYatra (1), Brookfield Properties (1), and Paytey (1)."
   },
   {
    "facts": [
@@ -99,11 +93,23 @@
   },
   {
    "facts": [
-    6,
     7,
-    8
+    8,
+    9
    ],
-   "text": "Launch headlines from Oct 2026 include Air India introducing fine dining on long-haul flights, while a Dec 2026 headline mentions Nadia Sood of Be aiming to introduce extraordinary global F&B products to India's fine-dining scene."
+   "text": "Launch headlines from Oct 2026 mention Air India introduces fine dining on long-haul flights, Air India Launches Fine Dining In Business Class: Here's What To Expect, and Air India Introduces Restaurant-Style Dining on Business Class Flights."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "A launch headline from Dec 2026 states 'Our mission is to introduce extraordinary global F&B products to India's fine-dining scene: Nadia Sood of Be..'."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Fine dining."
   }
  ]
 }

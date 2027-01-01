@@ -1,16 +1,16 @@
 {
- "at": "2026-12-19T12:19:25+00:00",
- "dropped": 1,
+ "at": "2027-01-01T15:01:41+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Euryale ferox': 88,975 in the last 12 months, -41% vs the 12 months before; the median product changed -27%, so Makhana and fox nuts did 14 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Euryale ferox': 86,976 in the last 12 months, -40% vs the 12 months before; the median product changed -31%, so Makhana and fox nuts did 8 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Makhana and fox nuts are in the database; 2 were published since 2024. Research output on the topic changed +100% in the last 3 years vs the 3 before."
+   "text": "4 research papers on Indian consumers of Makhana and fox nuts are in the database; 2 were published since 2025. Research output on the topic changed +138% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Makhana and fox nuts."
   }
  ],
- "facts_hash": "85253d20ffb5",
+ "facts_hash": "5d77a39a64a1",
  "id": "makhana",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,7 +51,7 @@
    "facts": [
     2
    ],
-   "text": "Research output on Makhana and fox nuts changed +100% in the last 3 years vs the 3 before, with 2 papers published since 2024."
+   "text": "Research output on Makhana and fox nuts changed +138% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
@@ -61,16 +61,15 @@
   },
   {
    "facts": [
-    6,
-    7
+    8
    ],
-   "text": "Launch headlines from Nov 2026 include 'Assam Government Launches Pilot Project for Makhana Cultivation in Fisheries' and 'AAU and NABARD Form Strategic Alliance to Launch Makhana Cultivation in Nine Assam Districts'."
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Makhana and fox nuts."
   },
   {
    "facts": [
-    8
+    4
    ],
-   "text": "In the last 12 months the database holds 0 new brands named for Makhana and fox nuts."
+   "text": "Companies named most often in business headlines in the last 12 months are Agri univ (1)."
   }
  ]
 }

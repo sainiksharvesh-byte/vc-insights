@@ -1,16 +1,16 @@
 {
- "at": "2026-12-17T12:53:18+00:00",
- "dropped": 0,
+ "at": "2027-01-01T15:10:44+00:00",
+ "dropped": 2,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Veterinary medicine': 52,340 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Pet grooming, vets and services did 1 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Veterinary medicine': 47,556 in the last 12 months, -30% vs the 12 months before; the median product changed -31%, so Pet grooming, vets and services did 1 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "25 research papers on Indian consumers of Pet grooming, vets and services are in the database; 6 were published since 2024. Research output on the topic changed +79% in the last 3 years vs the 3 before."
+   "text": "25 research papers on Indian consumers of Pet grooming, vets and services are in the database; 5 were published since 2025. Research output on the topic changed +96% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Zigly (2), Supertails (2), Alkem Wellness (1), Alkem Vet (1), Royal Canin India (1), PPAM (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Zigly (2), Vantara (2), Supertails (2), Alkem Wellness (1), Alkem Vet (1), Royal Canin India (1)."
   },
   {
    "link": "#entrants",
@@ -58,9 +58,9 @@
    "text": "Launch headline, Dec 2026: \"Alkem Wellness Launches Alkem Vet, Enters India's Veterinary and Animal Healthcare Market\" (Medical Dialogues)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQamU5Mkp0VDBaSFNnMktUREtXa1ZFUk5wM2w1SVlEakl0OXRQRkdVWWJDWDE1bmoxQnkwZTlQbEZCYzdHZ1VGN0JWMGw4N0VnUHRTYWVyOVRRekp6SHd6X2JTbmVjLUtDMHJKU1BIUEstRG9nYlVMVFJkQjRMYmV1TWlKT25mY2pvN24wYXFTM3p5X2hwRnp0bGFvUlAzc3REbjNGSldrSjJocEVCYUFpZjFYbE5wc1FVMnpIY19JWXBVNGdlZldRdUxSb3hyZ3RnakFIbWFUdW1qNjVPRDBRcVNqcnI4TDRqdjhTZTJnejVQVG1UUjdUNVhpc01TVjVTNWg4WHZzTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSFdDSVlfSXhtX1dFdmtTbXluMkZtS2E1S3pjOVFHNUd5NmtrcF9fZ1RicU1GSWltSl9WWHlJbkpGSktsQWNKRnowclk5VkZZRFk1b2d4UFJ0OTgtMzN6dXRwM1lfU1lwb0VJTjhfRW5OOVpGY1lCMVBHcDFrQW11RnBSYXNNd2xaT3FyS2JYWk1oX2pHS2lTR1pYOHhLVnNqdDBXV0xQWVJ1TW9mMTNnYTZnVkwtc0Z0djhZNTVRbzhqTTdrODZPR3RNT1hlZGk3eVZwNzA5bXU0LW0xUXdRTDQ3TDd4TXVaXzFUcUZZQVdOTmg2UjVwTkVhRFlCTllLQV9V0gGIAkFVX3lxTFAyN0w5YU5XZk9ybjNwMzgycTAxUFUtTHYxY3luQ3lSQ2FhOFcweU82bVk0UUtlS3pOY3BzQXlkdEEtSTY1YWRTZUh3TjR5ak04Y2xzVTk5N2VhNGVIUzJ5NGw2c0FWbDVQUmtqNTRVSk9QUEdQMTZZcW41V1RLQTI0LXF6dHJtalRVdXlXVzN0M201X082VnNiakRVSFdKQ3dWMjFUdkl6WUJ1bUxNd1lYRjdtWVBjek5kT0NSVFBRcWl1VUR4Tzh0OWp0OVJEeVozQUZfalVZYV9XWU5KUTMwVFB1YVFWeXhZVmFZeUZ4dmFrbzNTNV9QQXphbWJQVlF5cG5ZRDFraQ?oc=5",
    "n": 12,
-   "text": "Launch headline, Nov 2026: \"Royal Canin India Partners with PPAM and Brihad Veterinary Academy to Launch Milestone Animal Care Assistant Training Program\" (ANI News)."
+   "text": "Launch headline, Nov 2026: \"Royal Canin India Partners with PPAM and Brihad Veterinary Academy to Launch Milestone Animal Care Assistant Training Program\" (ThePrint)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZVRjWHRnVW13bUpPWF9nR3VaMUh2MVRNc3BPdkZfY0QzZ0dlQmJhSHlNZGtsamE2eUJQOTRTT0NncWhZdnFhcS16T0FPWHJrdDhMTVdkLV9hTm54c2tZWlRaejRjcDdQYWZUemRad0ZUc3VxalBsdnI1Q3VvZUt2R0RtQ2lISVRsQ1lTeF9sNG5sTGQ4X2w5YlZRbFl1QjFfSFg5LW80NEVfTnNJNm16NWVrbVhlOGl0Vld3czNYRk01emFvWnd6Z29VUDRQQUFDdkpicFRadGNuUdIB5wFBVV95cUxNSUdyNWhncEYwZ1ZfVVN1dkt1NV8teEZSN181OEVLa3g1ZC1TdVYxR203NXRmT2FGUERkVGhVY3YyaFEzSGhxRFhLZGd4OFNDdEZxX2h0VDhKNUFubnpUYUxKR1o5Y21mSm5xVjV5WkRKMVlQZEgtTTktOUdkSVdFQlE1Y3dQZTBsN1hkamRXamNkNDRkWmg4UWdJcHFqck5SWnJyeVo2Ymt1RXNkV1hpQmRaWFFHNEYzS2Fsa1lUTjJRN203d3BIaUJFR1FpV0M2bEdPZUd5WUxfZFlTQVEwamlycGlEdzg?oc=5",
@@ -73,7 +73,7 @@
    "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 5 new brands named for Pet grooming, vets and services."
   }
  ],
- "facts_hash": "1594e6b26945",
+ "facts_hash": "4f6bb0b3e309",
  "id": "pet_services",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -81,34 +81,19 @@
    "facts": [
     2
    ],
-   "text": "Research output on Pet grooming, vets and services changed +79% in the last 3 years vs the 3 before."
+   "text": "Research output on Pet grooming, vets and services changed +96% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
-    9,
-    10
+    4
    ],
-   "text": "Supertails raised $30 million to bring 30-minute pet deliveries and more veterinary clinics across India."
-  },
-  {
-   "facts": [
-    6,
-    7
-   ],
-   "text": "Zigly Pet Care Acquires Prolife Speciality Vet Clinic to Expand Mumbai Presence in Sep 2026."
-  },
-  {
-   "facts": [
-    5,
-    11
-   ],
-   "text": "Alkem Wellness Launches Alkem Vet in Dec 2026 and Supertails is named a new brand in Feb 2026."
+   "text": "Companies named most often in business headlines in the last 12 months include Zigly (2), Vantara (2), Supertails (2), Alkem Wellness (1), Alkem Vet (1), and Royal Canin India (1)."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (5 papers), health and safety (4 papers), family, friends and social influence (3 papers), and quality and performance (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (5 papers); health and safety (4 papers); family, friends and social influence (3 papers); quality and performance (3 papers)."
   }
  ]
 }

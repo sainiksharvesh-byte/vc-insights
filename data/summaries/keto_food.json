@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23T13:33:50+00:00",
+ "at": "2027-01-01T14:59:40+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Low-carbohydrate diet': 47,388 in the last 12 months, -44% vs the 12 months before; the median product changed -27%, so Keto and low-carb food did 17 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Low-carbohydrate diet': 45,145 in the last 12 months, -44% vs the 12 months before; the median product changed -31%, so Keto and low-carb food did 13 points worse than a typical product."
   },
   {
    "link": "#players",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 0 new brands named for Keto and low-carb food."
   }
  ],
- "facts_hash": "3ed4d426a20a",
+ "facts_hash": "cdb9888ae106",
  "id": "keto_food",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,30 +41,32 @@
    "facts": [
     1
    ],
-   "text": "In the last 12 months, readers of the English Wikipedia article 'Low-carbohydrate diet' numbered 47,388, a -44% drop versus the previous year."
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Low-carbohydrate diet' was 45,145, which is -44% vs the 12 months before."
   },
   {
    "facts": [
     1
    ],
-   "text": "The median product changed -27%, so Keto and low-carb food did 17 points worse than a typical product."
+   "text": "The median product changed -31%, so Keto and low-carb food did 13 points worse than a typical product."
   },
   {
    "facts": [
-    2,
-    3,
-    4,
-    5
+    2
    ],
-   "text": "Companies named most often in business headlines include Urbanova KE9, Taaza International Limited, Taza, Tron Energy, and Keto Motors."
+   "text": "Companies named most often in business headlines in the last 12 months include Urbanova KE9 (1), Taaza International Limited (1), Taza (1), and Tron Energy (1)."
   },
   {
    "facts": [
     3,
-    4,
+    4
+   ],
+   "text": "M&A headlines from May 2026 mention 'Keto Motors drives into BSE, thanks to reverse merger' and 'Keto Motors Makes BSE Debut Following Reverse Merger with Taaza International Limited'."
+  },
+  {
+   "facts": [
     5
    ],
-   "text": "M&A headlines from Mar 2026 and May 2026 mention Keto Motors listing via Taza reverse merger and Taaza International Limited."
+   "text": "An M&A headline from Mar 2026 states 'Keto Motors to list via Taza reverse merger, Tron Energy invests to drive electric bus expansion'."
   },
   {
    "facts": [

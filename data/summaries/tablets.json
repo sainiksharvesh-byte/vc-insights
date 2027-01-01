@@ -1,16 +1,16 @@
 {
- "at": "2026-12-23T13:52:46+00:00",
+ "at": "2027-01-01T15:20:55+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'IPad': 490,135 in the last 12 months, -33% vs the 12 months before; the median product changed -27%, so Tablets did 6 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'IPad': 466,280 in the last 12 months, -34% vs the 12 months before; the median product changed -31%, so Tablets did 3 points worse than a typical product."
   },
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Apple (17), iPhone (7), MacBook (3), Samsung (3), Axis Bank (2), Mac (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Apple (19), iPhone (7), MacBook (3), Samsung (3), Axis Bank (2), MediaTek (2)."
   },
   {
    "link": "#entrants",
@@ -33,9 +33,9 @@
    "text": "Launch headline, Nov 2026: \"Apple India launch November 6: Touchscreen MacBook, OLED iPad mini prices\" (Mathrubhumi English)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0VKeWV5Si1JS1NpQTl5Uy1ac2swQ3YyN1h1aHMtQVljeVFDSnQwMTJ6TDVFa0R0dUlUWEFPVnJCNEIteWw2eEVScWE1NEZ5YThIbXZXTThzX3Q3UjBhSHFrYjh0aVFhOVJENUxIWWJiMl9pZ19wM2VwRlZnLVpyTHFYclpxNmViX25vLU9Na2o0Qlk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWtsV09qN0xwWDYxc1ozYkN0MDhCQWg5S1VHdFhaU1hCMlJRTFdiLWx3OURTUDIzUjJ2OFRqeXY5a2tiOFJVUnZUNDhVUnUzaW9ZV3Joek1tQjIwaFdjbk1hRnRwbWk2bGI5eDdhR1A0UXA5dWt4WElOOGxYN2JFaWhKdGNsWVAxRXpobjFUVmXSAZcBQVVfeXFMUGt0TTJ2WVltNm03Q0UydEx4QmdJdGQ3dUtDVE1VQzhxYTdhT2RGUWNCWkhWU0VQcWo4bU9JdU9PWWlXYjU5UF9neEc2bGlSbmdxWF84c1RmVHJyek9NbHJqdUs4S3pKamttRTdWbEhyWTZnZHZjQmx3WVA0M0xXNmFmMlNUa0k5bkozS3FUcnBnTXJaWmNxRQ?oc=5",
    "n": 7,
-   "text": "Launch headline, Oct 2026: \"Apple Launches OLED iPad Mini in India at ₹82,900\" (CXO Digitalpulse)."
+   "text": "Launch headline, Oct 2026: \"Apple introduces OLED iPad mini with A20 Pro, India price starts at Rs 82,900\" (The Indian Express)."
   },
   {
    "link": "#entrants",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 6 new brands named for Tablets."
   }
  ],
- "facts_hash": "8d9b1f28fa88",
+ "facts_hash": "16ba69aee4bf",
  "id": "tablets",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,29 +51,34 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'IPad' fell by -33% in the last 12 months, performing 6 points worse than a typical product."
+   "text": "Readership of the English Wikipedia article 'IPad' fell by 34% in the last 12 months, with Tablets performing 3 points worse than a typical product."
   },
   {
    "facts": [
-    2,
-    3,
-    8
+    2
    ],
-   "text": "Apple is the most active company with 17 headlines, while new brand launches include the Moto Pad 70 Pro and six other brands named for Tablets."
+   "text": "Apple is the most active company named in business headlines with 19 mentions, while Samsung and MediaTek each appear twice."
   },
   {
    "facts": [
+    3
+   ],
+   "text": "New product launches include the iMac, MacBook Pro, Apple Pay, Moto Pad 70 Pro, iPhone Fold, and a new iPad announced between September 2026 and March 2026."
+  },
+  {
+   "facts": [
+    4,
     5,
     6,
     7
    ],
-   "text": "Recent launch headlines mention an OLED iPad Mini at ₹82,900, a Touchscreen MacBook, and a potential new iPad in Spring 2027."
+   "text": "Specific launch headlines from late 2026 mention an Apple Self Service Repair programme in India, a Touchscreen MacBook, an OLED iPad mini starting at Rs 82,900, and potential new devices like the iPhone 18e and New iPad for Spring 2027."
   },
   {
    "facts": [
     8
    ],
-   "text": "The database holds 0 funding, M&A or IPO headlines for Tablets in the last 12 months."
+   "text": "The database holds 0 funding, M&A or IPO headlines and 6 new brands named for Tablets in the last 12 months."
   }
  ]
 }

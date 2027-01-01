@@ -1,26 +1,26 @@
 {
- "at": "2026-12-09T20:07:17+00:00",
+ "at": "2027-01-01T14:56:56+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Candle': 92,632 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Candles and home fragrance did 5 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Candle': 81,378 in the last 12 months, -29% vs the 12 months before; the median product changed -31%, so Candles and home fragrance did 2 points better than a typical product."
   },
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: SEVA Home (1), Vedlume (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: This Week India (1), SEVA Home (1), Kimirica (1)."
   },
   {
    "link": "#entrants",
    "n": 3,
-   "text": "Brands the news calls new in the last 12 months: SEVA Home (Sep 2026), Vedlume (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months: SEVA Home (Sep 2026), Kimirica (Jan 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVAzVDgtQVRaWkxaODdRWVVOMUprTmJuT2N2VWVQd3lVaG1RWmZxVkZLQ0RGS3FNbGE1SmtWZzBHRHRJV2ZVWFI0ZUs1Q1BtVE4xQmNpNl9NbGJQSl9jNE5MSDBfMlBESVhPSDJyOFRwYVh6enJ2Z2lsMlNoLVpQRFBtSWk4b1JtRkFiVlZzeGdveHdEaDl4SFJ3MVFKTTlkZ01vWUVuVGFOTkVDVUtob0E0XzlkNEZlcG9OUFVHekpFc1l6Y0ZVak13QzJkeW81N0dZ0gHgAUFVX3lxTE5VZEU5X0NNeU9oZ3VZZXM3Umt5YlZiUmdJVnVMall4WnVzLWlwLW80MWttNVhTWEgwWmM5bWxrSWRWb0pqdzJkYVM0a1pueWkzUlNuR3BsX0RYNW1ocVlPMVVaR2RZMFd5WjBpcWJRcXBPVzE4cERsazJ5YzZSSEtYVXczV3c3UVdJSXM3R1libFpDbGJZQzU5ZUFNeEZLdm82dklOWHZrUnNjdF9ZOXh3OWdUNFJyMDg2OGV0UDFGYXl5SlVpU2lhbjM4VU5PWGwtMmxhZ1FSTlpfWVJMRjd4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRGRuRUdnSEZPb3pOSDhBbXdJNWJZUGxpcGFfbjI2NWtjQ2ZjZ0Q3MEpIOWVUTVZxaEtDcmE2NzdhR050WW1sRDhVa1lTSUNETkxDYm1TampFVFBNajlobGVvUHhTR1AtWXlCcHQydzlmeGRKMk9BeUVpMTgzYnU5U3BoLWpHM1VreW9sU1hCcVZXOTRlOVNLS1dXT19oRlVyby1ScE9wQ0RsUzlwZk9mWnF4Y1NneS1QRlpXS2M1R0ZNX2JPY21tc0pSQkNLWURXbmdVSUFNeW4zdTJN?oc=5",
    "n": 4,
-   "text": "Launch headline, Sep 2026: \"Payal Singhal and SEVA Home Launch Limited-Edition Luxury Home Fragrance Collection\" (Esquire India)."
+   "text": "Launch headline, Dec 2026: \"IRIS Home Fragrances Launches IRIS Voyage: A New Collection Inspired by the Scent Stories of Four Global Destinations – This Week India\" (This Week India)."
   },
   {
    "link": "#entrants",
@@ -28,7 +28,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 2 new brands named for Candles and home fragrance."
   }
  ],
- "facts_hash": "e508753b41fe",
+ "facts_hash": "3afc4d9d5a4c",
  "id": "home_fragrance",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -36,31 +36,31 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Candle' was 92,632 in the last 12 months, showing a -22% change versus the previous 12 months."
+   "text": "Readership of the English Wikipedia article 'Candle' was 81,378 in the last 12 months, which is -29% vs the 12 months before."
   },
   {
    "facts": [
     1
    ],
-   "text": "The median product changed -27%, so Candles and home fragrance did 5 points better than a typical product."
+   "text": "The median product changed -31%, so Candles and home fragrance did 2 points better than a typical product."
   },
   {
    "facts": [
     2
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are SEVA Home (1) and Vedlume (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include This Week India (1), SEVA Home (1), and Kimirica (1)."
   },
   {
    "facts": [
     3
    ],
-   "text": "Brands the news calls new in the last 12 months include SEVA Home (Sep 2026) and Vedlume (Dec 2025)."
+   "text": "Brands the news calls new in the last 12 months are SEVA Home (Sep 2026) and Kimirica (Jan 2026)."
   },
   {
    "facts": [
     4
    ],
-   "text": "A launch headline from Sep 2026 states 'Payal Singhal and SEVA Home Launch Limited-Edition Luxury Home Fragrance Collection'."
+   "text": "A launch headline, Dec 2026, states 'IRIS Home Fragrances Launches IRIS Voyage: A New Collection Inspired by the Scent Stories of Four Global Destinations – This Week India'."
   },
   {
    "facts": [

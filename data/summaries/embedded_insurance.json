@@ -1,16 +1,16 @@
 {
- "at": "2026-12-24T13:37:25+00:00",
+ "at": "2027-01-01T14:48:39+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Financial technology': 106,926 in the last 12 months, +4% vs the 12 months before; the median product changed -27%, so Embedded insurance did 31 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Financial technology': 102,365 in the last 12 months, -8% vs the 12 months before; the median product changed -31%, so Embedded insurance did 23 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "17 research papers on Indian consumers of Embedded insurance are in the database; 16 were published since 2024. Research output on the topic changed +230% in the last 3 years vs the 3 before."
+   "text": "17 research papers on Indian consumers of Embedded insurance are in the database; 13 were published since 2025. Research output on the topic changed +315% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -63,45 +63,49 @@
    "text": "In the last 12 months the database holds 19 funding, M&A or IPO headlines and 8 new brands named for Embedded insurance."
   }
  ],
- "facts_hash": "c80bf7ae6d0e",
+ "facts_hash": "05a750617408",
  "id": "embedded_insurance",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
+    1,
     2
    ],
-   "text": "Research output on Indian consumers of Embedded insurance changed +230% in the last 3 years vs the 3 before."
+   "text": "Research output on Embedded insurance in India changed +315% in the last 3 years vs the 3 before, while Wikipedia readership did 23 points better than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying: quality and performance (5 papers); brand image, trust and loyalty (5 papers); usefulness and ease (technology) (3 papers); price and affordability (3 papers)."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (5 papers), brand image, trust and loyalty (5 papers), usefulness and ease (technology) (3 papers), and price and affordability (3 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months: Acko (3), Turtlemint (2), Plum (2), Probus (1), Pentara Capital (1), Mufin Green Finance (1)."
+   "text": "Companies named most often in business headlines in the last 12 months include Acko (3), Turtlemint (2), Plum (2), Probus (1), Pentara Capital (1), and Mufin Green Finance (1)."
   },
   {
    "facts": [
     5
    ],
-   "text": "Brands the news calls new in the last 12 months: InRisk Labs (Aug 2026), NeuralKart (Jul 2026), NeoProEd (Jul 2026), DROOU (May 2026), InsuranceDekho (Feb 2026), Turtlemint (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months are InRisk Labs (Aug 2026), NeuralKart (Jul 2026), NeoProEd (Jul 2026), DROOU (May 2026), InsuranceDekho (Feb 2026), and Turtlemint (Jan 2026)."
   },
   {
    "facts": [
-    6
-   ],
-   "text": "Funding headline, Dec 2026: \"Insurtech startup Acko files DRHP with SEBI to raise Rs 1,250 crore via IPO\" (Indian Startup News)."
-  },
-  {
-   "facts": [
+    6,
     7
    ],
-   "text": "Funding headline, Dec 2026: \"Insurtech startup Probus raises Rs 65 Cr from Pentara Capital\" (Entrackr)."
+   "text": "Funding headlines from Dec 2026 state that Insurtech startup Acko files DRHP with SEBI to raise Rs 1,250 crore via IPO and Insurtech startup Probus raises Rs 65 Cr from Pentara Capital."
+  },
+  {
+   "facts": [
+    8,
+    9,
+    10
+   ],
+   "text": "Funding headlines from Nov 2026 state that India InsurTech Funding Flat at $120 Million in 2025: BCG and Indias InsurTech funding stabilises at USD 120 million as AI reshapes insurance distribution: BCG-IIA."
   },
   {
    "facts": [

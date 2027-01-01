@@ -1,16 +1,16 @@
 {
- "at": "2026-12-21T14:23:48+00:00",
+ "at": "2027-01-01T14:54:55+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Human hair color': 158,258 in the last 12 months, -19% vs the 12 months before; the median product changed -27%, so Hair colour and dye did 8 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Human hair color': 143,662 in the last 12 months, -26% vs the 12 months before; the median product changed -31%, so Hair colour and dye did 5 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Hair colour and dye are in the database; 0 were published since 2024. Research output on the topic changed +62% in the last 3 years vs the 3 before."
+   "text": "4 research papers on Indian consumers of Hair colour and dye are in the database; 0 were published since 2025. Research output on the topic changed -9% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -63,41 +63,38 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 2 new brands named for Hair colour and dye."
   }
  ],
- "facts_hash": "4d76e4d555da",
+ "facts_hash": "416ff9cb1fc4",
  "id": "hair_colour",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
     4,
-    5
+    5,
+    7,
+    8,
+    9
    ],
-   "text": "In the last 12 months, Godrej launched Hair Lab Smart Black while Yuthika was also named as a new brand."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Godrej appears most often in business headlines with four mentions, followed by L'Oréal Professionnel and L'Oréal Paris with two each."
+   "text": "In the last 12 months, Godrej launched three new products including Hair Lab Smart Black and Smart Black Shampoo Hair Colour, while Yuthika also launched a new brand."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name ingredients, natural and chemical-free options as the most frequent drivers of buying, alongside convenience, advertising, and perceived risk."
+   "text": "Research identifies ingredients, natural and chemical-free options, convenience, availability, advertising, promotion, perceived risk, privacy, and security as the most often named drivers of buying."
   },
   {
    "facts": [
     10,
     11
    ],
-   "text": "Regulatory headlines from June 2026 indicate firms are being asked to prove safety compliance and adhere to product standards."
+   "text": "Regulatory headlines from June 2026 indicate that firms are being asked to prove safety compliance and adhere to product standards."
   },
   {
    "facts": [
     12
    ],
-   "text": "The database holds one funding, M&A or IPO headline and two new brands named for this category in the last 12 months."
+   "text": "The database holds one funding, M&A or IPO headline and two new brands named for Hair colour and dye in the last 12 months."
   }
  ]
 }

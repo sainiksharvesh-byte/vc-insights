@@ -1,16 +1,16 @@
 {
- "at": "2026-12-13T21:02:35+00:00",
+ "at": "2027-01-01T14:40:55+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Contact lens': 104,017 in the last 12 months, -26% vs the 12 months before; the median product changed -27%, so Contact lenses did 1 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Contact lens': 94,234 in the last 12 months, -33% vs the 12 months before; the median product changed -31%, so Contact lenses did 1 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "8 research papers on Indian consumers of Contact lenses are in the database; 2 were published since 2024. Research output on the topic changed +12% in the last 3 years vs the 3 before."
+   "text": "8 research papers on Indian consumers of Contact lenses are in the database; 2 were published since 2025. Research output on the topic changed +71% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,15 +20,25 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Cooper Companies (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Bausch + Lomb (2), Cooper Companies (1)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDJUeTBlNS1xYlVhWlNiR0toWEpMbG5TSy1uOWxQTUttNWpja0tpM2VTaFFmcGFDSXZyZ1h0Vk9KV25NNGo2dGZTUTBtb0pFZnRyams1ZGp1d0RRMEl4TUpKZ0JPM0t0SEs4Q1lrUDFEdE5hTGhGTm14Z2k2N05Ccmp5aFViWDNQMjBuTlIxejRiZ21QdWJBMVc0blI?oc=5",
+   "n": 5,
+   "text": "Launch headline, Dec 2026: \"Bausch + Lomb Expands Contact Lens Range In India\" (BW Healthcare World)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWUxdE9YbXpnUlVGQjFyQlZHemZvcUUzSjJvSWJoRWVFcUItVHlpUnl4M1NUYzhIaVJRRTJrUmFPdW1GWS01ejg5akdmNkpweVhZeUp4OHFHQTlDcHpzaVJjbTNGQ0pUVTViMFJkYjJ1UWtjOURNRjlOTkV6amhsZWZ2Y0JqU3lSNWg5SzNZZGN5QzdMdDBFM0tSSFJ4UVlrNXJ0NGlVSExzdGVqNndVczRIbEJZUjVLV3lEdUh2NU1MRlJFSWdfMtIBzwFBVV95cUxPbTg1QjY1UHVUdS1SaXU3OENsTXJMQVNkcXFXX2VaeXNZVFNuWFpaTGt4VElYNElhLWdYNVQtVVhJcnZ1QU1UUUducFBNaWQtYTRLbWFOMXd2Q08wZ2J0NlJ3cTI0MlhzVzFUM1hacjRzY09mMEdZdlJGNEtDenQyV3hjZVVXclk2R1VFNXpETW1DcVRJb2Q2dlpRMkVkMnVvbUV4aEVLMDVZbzk5cjlyVjVvV3RRYjMzREVqNFAtTzU4M24zem5TTkN5TE5FcG8?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"Bausch + Lomb launches ULTRA ONE DAY multifocal and toric contact lenses in India\" (Indian Pharma Post)."
   },
   {
    "link": "#entrants",
-   "n": 5,
+   "n": 7,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Contact lenses."
   }
  ],
- "facts_hash": "2bebf702b112",
+ "facts_hash": "909229bb64dd",
  "id": "contact_lenses",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -36,29 +46,36 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Contact lens' was 104,017 in the last 12 months, which is -26% vs the 12 months before."
+   "text": "Readership of the English Wikipedia article 'Contact lens' fell by 33% in the last 12 months, performing 1 points worse than a typical product."
   },
   {
    "facts": [
     2
    ],
-   "text": "Research output on the topic changed +12% in the last 3 years vs the 3 before, with 8 research papers on Indian consumers of Contact lenses in the database and 2 published since 2024."
+   "text": "Research output on Indian consumers changed +71% in the last 3 years, with 8 research papers in the database and 2 published since 2025."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (4 papers), health and safety (2 papers), price and affordability (1 papers), and appearance, self-image and status (1 papers)."
+   "text": "Drivers of buying identified in research include income, age and demographics (4 papers), health and safety (2 papers), price and affordability (1 papers), and appearance, self-image and status (1 papers)."
   },
   {
    "facts": [
-    4
-   ],
-   "text": "The only company named most often in business headlines in the last 12 months is Cooper Companies (1)."
-  },
-  {
-   "facts": [
+    4,
     5
+   ],
+   "text": "Bausch + Lomb (2) and Cooper Companies (1) are the companies named most often in business headlines, with a launch headline in Dec 2026 stating 'Bausch + Lomb Expands Contact Lens Range In India' (BW Healthcare World)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "Another launch headline from Dec 2026 states 'Bausch + Lomb launches ULTRA ONE DAY multifocal and toric contact lenses in India' (Indian Pharma Post)."
+  },
+  {
+   "facts": [
+    7
    ],
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Contact lenses."
   }

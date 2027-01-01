@@ -1,16 +1,16 @@
 {
- "at": "2026-12-17T12:41:49+00:00",
+ "at": "2027-01-01T14:55:52+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Sphygmomanometer': 116,077 in the last 12 months, -21% vs the 12 months before; the median product changed -27%, so Home health devices did 7 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Sphygmomanometer': 106,822 in the last 12 months, -24% vs the 12 months before; the median product changed -31%, so Home health devices did 7 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Home health devices are in the database; 2 were published since 2024. Research output on the topic changed -27% in the last 3 years vs the 3 before."
+   "text": "4 research papers on Indian consumers of Home health devices are in the database; 2 were published since 2025. Research output on the topic changed +21% in the last 3 years vs the 3 before."
   },
   {
    "link": "#players",
@@ -28,21 +28,16 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Home health devices."
   }
  ],
- "facts_hash": "f25573553efb",
+ "facts_hash": "d1861c33b2a2",
  "id": "health_devices",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Sphygmomanometer' was 116,077 in the last 12 months, showing a -21% decline versus the previous year."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Home health devices performed 7 points better than a typical product while the median product changed -27%."
+   "text": "Research output on Home health devices changed +21% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Sphygmomanometer' was 106,822 in the last 12 months."
   },
   {
    "facts": [
@@ -54,7 +49,7 @@
    "facts": [
     4
    ],
-   "text": "A launch headline from Nov 2026 states that 'Japanese med-tech giant Omron unveils blood pressure monitor production plant near Chennai'."
+   "text": "A launch headline from Nov 2026 states that Japanese med-tech giant Omron unveils blood pressure monitor production plant near Chennai."
   },
   {
    "facts": [

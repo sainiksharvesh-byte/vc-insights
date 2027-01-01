@@ -1,16 +1,16 @@
 {
- "at": "2026-12-09T20:11:26+00:00",
+ "at": "2027-01-01T15:22:58+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Vermicelli': 143,524 in the last 12 months, -29% vs the 12 months before; the median product changed -27%, so Vermicelli and seviyan did 2 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Vermicelli': 131,703 in the last 12 months, -31% vs the 12 months before; the median product changed -31%, so Vermicelli and seviyan did 0 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Vermicelli and seviyan are in the database; 1 were published since 2024."
+   "text": "1 research papers on Indian consumers of Vermicelli and seviyan are in the database; 1 were published since 2025."
   },
   {
    "link": "#buying",
@@ -23,7 +23,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Vermicelli and seviyan."
   }
  ],
- "facts_hash": "81b297489bb3",
+ "facts_hash": "7b1b82fad152",
  "id": "vermicelli",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -31,13 +31,13 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Vermicelli' was 143,524 in the last 12 months, representing -29% vs the 12 months before."
+   "text": "Readership of the English Wikipedia article 'Vermicelli' was 131,703 in the last 12 months, representing -31% vs the 12 months before."
   },
   {
    "facts": [
     1
    ],
-   "text": "The median product changed -27%, so Vermicelli and seviyan did 2 points worse than a typical product."
+   "text": "The median product changed -31%, so Vermicelli and seviyan did 0 points better than a typical product."
   },
   {
    "facts": [

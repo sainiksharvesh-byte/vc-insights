@@ -1,11 +1,11 @@
 {
- "at": "2026-12-08T18:04:42+00:00",
+ "at": "2027-01-01T15:06:56+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Camping': 240,387 in the last 12 months, +239% vs the 12 months before; the median product changed -27%, so Camping and outdoor gear did 266 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Camping': 236,407 in the last 12 months, +242% vs the 12 months before; the median product changed -31%, so Camping and outdoor gear did 273 points better than a typical product."
   },
   {
    "link": "#players",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 0 new brands named for Camping and outdoor gear."
   }
  ],
- "facts_hash": "4f5cea2505b0",
+ "facts_hash": "99116d0e1fc5",
  "id": "outdoor_gear",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,19 +41,26 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Camping' reached 240,387 in the last 12 months, showing a +239% increase versus the previous year."
+   "text": "Readership of the English Wikipedia article 'Camping' reached 236,407 in the last 12 months, showing a +242% increase versus the previous 12 months."
   },
   {
    "facts": [
     1
    ],
-   "text": "The median product changed -27%, so Camping and outdoor gear did 266 points better than a typical product."
+   "text": "The median product changed -31%, so Camping and outdoor gear did 273 points better than a typical product."
   },
   {
    "facts": [
     6
    ],
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headline and 0 new brands named for Camping and outdoor gear."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "Regulation headlines include 'Bhutan Tightens Rules On Tourist Accommodation, Including Homestays And Camping' from Sep 2026 and 'Arunachal: Roadside camping, picnicking banned along highways in Dibang Valley' from Mar 2026."
   }
  ]
 }
