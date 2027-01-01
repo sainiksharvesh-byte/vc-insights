@@ -596,6 +596,9 @@
  "brand:amul (gcmmf)": [
   "1y"
  ],
+ "brand:amway": [
+  "1y"
+ ],
  "brand:amway nutrilite": [
   "1y"
  ],
@@ -929,6 +932,9 @@
  "brand:cars24": [
   "1y"
  ],
+ "brand:carzonrent": [
+  "1y"
+ ],
  "brand:cashe": [
   "1y"
  ],
@@ -1193,6 +1199,9 @@
  "brand:essilor (crizal)": [
   "1y"
  ],
+ "brand:essilorluxottica (ray-ban/oakley)": [
+  "1y"
+ ],
  "brand:estée lauder": [
   "1y"
  ],
@@ -1263,6 +1272,9 @@
   "1y"
  ],
  "brand:firstcry (babyhug / cute walk)": [
+  "1y"
+ ],
+ "brand:firstcry (brainbees)": [
   "1y"
  ],
  "brand:firstcry babyhug": [
@@ -1500,6 +1512,9 @@
   "1y"
  ],
  "brand:healthkart": [
+  "1y"
+ ],
+ "brand:healthkart (muscleblaze)": [
   "1y"
  ],
  "brand:healthkart hk vitals": [
@@ -1772,6 +1787,9 @@
  "brand:johnnie walker": [
   "1y"
  ],
+ "brand:johnson's": [
+  "1y"
+ ],
  "brand:johnson's baby": [
   "1y"
  ],
@@ -1823,6 +1841,9 @@
  "brand:kidzee": [
   "1y"
  ],
+ "brand:kimberly-clark (huggies)": [
+  "1y"
+ ],
  "brand:kims": [
   "1y"
  ],
@@ -1866,6 +1887,9 @@
   "1y"
  ],
  "brand:l&t finance": [
+  "1y"
+ ],
+ "brand:l'oréal india": [
   "1y"
  ],
  "brand:l'oréal paris": [
@@ -2003,6 +2027,9 @@
  "brand:mamaearth": [
   "1y"
  ],
+ "brand:mamaearth (honasa)": [
+  "1y"
+ ],
  "brand:mamaearth baby": [
   "1y"
  ],
@@ -2043,6 +2070,9 @@
   "1y"
  ],
  "brand:marriott india": [
+  "1y"
+ ],
+ "brand:mars petcare (pedigree/whiskas)": [
   "1y"
  ],
  "brand:marshall": [
@@ -2408,6 +2438,9 @@
  "brand:oziva": [
   "1y"
  ],
+ "brand:p&g (pampers)": [
+  "1y"
+ ],
  "brand:paisabazaar": [
   "1y"
  ],
@@ -2711,6 +2744,9 @@
  "brand:reliance jiomart": [
   "1y"
  ],
+ "brand:reliance tira": [
+  "1y"
+ ],
  "brand:reliance trends": [
   "1y"
  ],
@@ -2901,6 +2937,9 @@
   "1y"
  ],
  "brand:sony music": [
+  "1y"
+ ],
+ "brand:sony pictures networks": [
   "1y"
  ],
  "brand:sonyliv": [
@@ -3917,237 +3956,284 @@
  "earned_wage_access": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "ecommerce": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "edible_oil": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "education": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "education_loans": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "eggs": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "elder_care": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "electric_cars": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "electric_kettle": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "electric_three_wheelers": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "electric_two_wheelers": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "electricals": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "electrolytes": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "embedded_insurance": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "energy_drinks": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "esports": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "ethnic_wear": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "ev_charging": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "exotic_fruits": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "experiences": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "eye_care_clinics": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "eye_cream": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "eye_makeup": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "eyewear": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fabric_care": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "face_mask": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "face_serum": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "face_wash": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fairness_creams": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fans": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fantasy_sports": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fashion_ecommerce": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fashion_jewellery": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fast_fashion": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "feature_phones": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fertility": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "financial_inclusion": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fine_dining": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fintech_infra": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "first_aid": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fitness": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fitness_apps": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fitness_band": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fitness_centres": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "fixed_deposits": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "flavoured_milk": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "flowers": [
   "biz:2026-09",
   "biz:2026-06",
-  "biz:2026-03"
+  "biz:2026-03",
+  "biz:2026-10"
  ],
  "food_delivery": [
   "biz:2026-09",
