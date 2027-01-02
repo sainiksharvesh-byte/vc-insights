@@ -1,55 +1,123 @@
 {
- "at": "2026-12-05T15:37:35+00:00",
+ "at": "2027-01-02T14:22:20+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Two-wheeler': 4,707 in the last 12 months, -32% vs the 12 months before; the median product changed -27%, so Motorcycles and scooters did 4 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Two-wheeler': 4,258 in the last 12 months, -36% vs the 12 months before; the median product changed -31%, so Motorcycles and scooters did 5 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "56 research papers on Indian consumers of Motorcycles and scooters are in the database; 38 were published since 2024."
+   "text": "263 research papers on Indian consumers of Motorcycles and scooters are in the database; 106 were published since 2025. Research output on the topic changed +174% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: price and affordability (21 papers); quality and performance (19 papers); brand image, trust and loyalty (19 papers); sustainability and ethics (14 papers)."
+   "text": "Factors research findings name most often as drivers of buying: price and affordability (75 papers); income, age and demographics (70 papers); quality and performance (61 papers); brand image, trust and loyalty (53 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: TVS (12), Hero MotoCorp (8), Ola (7), Honda (6), VinFast (6), Bajaj (5)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Motorcycles and scooters."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Ola Electric (Sep 2026), Ather Energy (Aug 2026), Bajaj (Aug 2026), Matter (Aug 2026), River (Aug 2026), Avore EX (Jul 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnAwRmpNSGFYbHcyeUVnTzBGVnR5NzVfY19IcTdMUklndjJVY0UwWFAxU1R2Y0VQNklFMmNPcmNLUG1kTkFNakJwbXBmT1RJM3F6WlhPSTJXWXJIc2taVVhQc0pNdHFVWF9PWHBwaURtWVNjbWFkdGUwdEJhd1loaWJ5cWJiWTJMelhxTzY0SURFWGhoczVabQ?oc=5",
+   "n": 6,
+   "text": "M&A headline, Dec 2026: \"Eicher Acquires 4.8% Stake in Electric Two-Wheeler Rental Firm Bounce\" (Mercomindia.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkdQbVZ3RzJ3b3lyN29jaG9ucUo2MUR2NHE4MHpWSUtVT28zNDlza04tazRSMTBfMmxNM2g2OUF6clJLYW9Id3pZa0dsSDQyZGhJN3ZDMmVTWUljRThPQ282R29JSUZTc1hZN3BCcnlQTGdiQ1ZJamZuWXlxd2xJcmJzZHFsZFJZT3dtVDdOd0FlRE1EVjhLRksxazJzSWM?oc=5",
+   "n": 7,
+   "text": "Funding headline, Dec 2026: \"LiveWire motorcycles files for bankruptcy, as Harley pulls funding\" (evo India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbWx1d2Q0X3c4cFlDTUhfYms1SEkyMDRBWkhRbGNkN01NOERTS3ZPVkRRVWtWRXlzNnJYVU82WkVCb19kZ1hPN292clN2SmpUQ2NiQzhvVExmRTlJZjQtMWVvYUM0emJQcjVXakc5LUszVi1kenVTZmNTUDJld0d4N3BvNHNjSURXSmxON0FfbkhuTC15blFB?oc=5",
+   "n": 8,
+   "text": "Funding headline, Aug 2026: \"River raises $120 million to scale electric scooter production in India\" (THE PACK – Electric motorcycle news)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHQUoxSEhJTENlZlhfbXAtcmlvMDBzYmU3RmJDR2JNNDhWc1lFbi0tTFA0dktRdFhLOXBYS1JtYXlKamxfMjN0Rk4xOWFUenEyT3c1SEx1eWp5U2F2ZWFFQ0dkM0lyWUZTRjFKeDktc0l3TnlMa0h5akt3bnnSAYIBQVVfeXFMTVFNLVJBWmk1RTB2elpMUllEX0JDdUk1am9JNnNlVHZOdDRTdXJmYjlBS1liZFM4TWNBUGswWUIxRzhnR1JlS0RiRnV2Q042MHIyZWt6cmRPM290UTNYSUJwZmhfaHBNU2kwSEhXU2ZOdzAtZnBNa2xCU0pzLW1jSWhDZw?oc=5",
+   "n": 9,
+   "text": "M&A headline, May 2026: \"LiveWire acquires electric off-road motorcycle startup Dust Moto\" (Autocar India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPXzgza1RRd1kzaEZEX1ctS1R4YURYVzBnbWlFbVlqX1hQTmNzVG9UdVAxa0NsUGNmcmNsdUJmSnNVN3hQdXBITE85enFBQXMxRl9nTzNCeklhX0xxSVNmdTZuaHZHckFRSmtzbUFrWGl3RkI0RzBTYWhsM2tJaU9zVVVQU2Z2RWtiYXBXUDNqeUpUck5pTXc?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Norton Motorcycles India launch on January 28\" (Autocar India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkxkZElDM3AwemlSMW5PcEJ6UzJ5eHFBaGk1YzdoVVZ1OGhDcmV6dWhvNFBGaHZXbTZGdnBKd25fekJEUWQ2VFRtSjNLMGYtWTk4ZkNHdUFWLXlkUWZ6cjBjVTltR2h6Q2FQOXdrbmFvT0h4cXBMUE9xc0NFbmVvZDFOZU0?oc=5",
+   "n": 11,
+   "text": "Launch headline, Dec 2026: \"2 New Motorcycle Brands Launching In India Next Year\" (Cartoq)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclgwWE93dzFyazZZUWpFQW9kMnFfeWZ0VDY5cTNDako5OTRsVTNiSjdMaDRvM0RlZUJmRWY4czB2UDRscjZmS2R6clVmZllNT0tyRlZlNFU2dFpZNnY0Tl9UZ3pSaVZ0ZGtEbHRub2xlLWF2U0l5Y0RFNnlqR0xSQUFJSm5nUDdsblJoZmt4Y0pXbEZyMm1xeVNQTUI5RVVKNldzcFNXUjRrN1F1OXVFX1oyRU9RaGR0cGFn?oc=5",
+   "n": 12,
+   "text": "Launch headline, Dec 2026: \"Royal Enfield 250cc Roadster Spied Testing in India, New Motorcycle Could Launch in 2027\" (Motoroids)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHZfUmFkYy1DbXZ5d0paV0pHVVZReERVeVJaekdaWTdVV2dtcHg5TlJyZDYyeVQ1N2FXN3c5MkZCenpKeVVZSFQ0WVEzR05USnlxbThFcnpBNDRDSW8xazJwckI5X3JmaVVlM1JvMmhJaTE2TWN1YnV3RkRiZ0VRSzBYS2RHMldER2EwQWFB?oc=5",
+   "n": 13,
+   "text": "Launch headline, Dec 2026: \"5 New Electric Motorcycles Expected To Launch In India In 2027\" (BikeAdvice)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRDE0VXh0UmY3WTMtSS1ObUk3MkgxTFFfQndvSEFZb3lkeno4X3A5SHpvc3F0NEd6ZHVIdVZubVpKRlEwU1p4ekJPMWRiMlRRYlBtNzRUOFBRVUdILTJqeFRsZmplVHZiNXRpM2ptdGhJdmtCcUQxOW5vV1RJVDR2Ykp2NGY1UlhBMTg2a2JoR2ltWV9jWkQxYV9feXl1OW5ucXJOcXhxY3VTeW1vaERCNFBhRW9JRFkxcVpZcVE4cW9qLW1TNEtkVVBzRTNLRFFGV1BXYXowNkF3UzA0b2g2TktheWXSAeoBQVVfeXFMTl9VUDREZW9uNl8yX1ZWTlY1Ukpib08tUkhxTXlJRUNENEZ4WGZiSlV1cXpOSDR2WC1wV1RPTXNOS1NEZkpidnlvS05ZMnFDVnhCUUt1LVM5TkI1LVR0V1JxWG9iX1ZoUFJIZ05WTEU4Qjg2emFmMHEyUWNpNFpyS0JMTGVFbmp0cF9ERnlFZ3BPd3FSYl9jR01OS3ljM1duanZGSlZDM05pVHYxYWkwQnBxOWtrd2VXajV2M3NGVXZ0bnM1Njc4ZkJyOWhrc1N2YWk3QXpUbkJ3cHJpR21QMWMtc3VxOXBUZFZR?oc=5",
+   "n": 14,
+   "text": "Regulation headline, Dec 2026: \"Buying a two-wheeler? Govt proposes two helmets and new braking rules; what buyers need to know\" (The Times of India)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdGhGcmNYRFIzNFRNZWJ4b3ZWQV9lREE2UTNabzVmWEM0bkNDbEhyQ2hVdk8yTUFMazdSbkNOVmMxQWNlTGx0RFFVeWNqN0ZIT0V6UVVhQ2ZPY2tSOFdmZE9xVFBIUnBQTi13WlVoVDRaS0o0Z3VjYTQtSExYSllvSDhyMzJNQVZjSGtWSVBIY0FEZDVEVHk0VEJCWDVQNlJNQ0thMmF4Z0tPankzYU1IU1lpWGh3TFJUaXBINnZzOXFheVRvRjNicU4tb0ZyMGdiZGZWS3lyb0l1MURqLTVQeXVicUtSYzlQY0dZeVp30gH7AUFVX3lxTE9fd2haU2ZpR01iRzFpeHFFOUN2QnFrQjRqbkIybllHZVpsMDMyWTB3R0lUeHlKTF84VjRlZ1MtUlJ3Q2l2UVdQY21aTGg0dzJ0endQdkJuN29wdlNaeFc4YjRDWmNSOVlfWEwyY2c1b1VBWGQ5cDd1eTcwSklwNHI0ZGxiUTU0eEduVnVKSUlpcFhOWnJ6dl81SFdLUkZqYVhjZThWcFlPOHMtV3VYMm4tTDlFaHkxdk5fQzZULTBmWWJYbzVaVUQwZVRWTXdaTEdrQ2lDMlIzdW9PczJvVHlHZVZoQlhFRWFOSlJfRnlFbWhoeHFxb0xHUkVr?oc=5",
+   "n": 15,
+   "text": "Regulation headline, Dec 2026: \"IRDAI’s motor insurance gets a four-layer makeover: What changes for car and two-wheeler owners from today?\" (Fortune India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 16,
+   "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 18 new brands named for Motorcycles and scooters."
   }
  ],
- "facts_hash": "c7a2c18fb500",
+ "facts_hash": "6ace7175fcec",
  "id": "two_wheelers",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    1,
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Two-wheeler' was 4,707 in the last 12 months, -32% vs the 12 months before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "The median product changed -27%, so Motorcycles and scooters did 4 points worse than a typical product."
+   "text": "Research output on Indian consumers of Motorcycles and scooters changed +174% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Two-wheeler' dropped -36%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are price and affordability (21 papers), quality and performance (19 papers), brand image, trust and loyalty (19 papers), and sustainability and ethics (14 papers)."
+   "text": "Factors research findings name most often as drivers of buying are price and affordability (75 papers), income, age and demographics (70 papers), quality and performance (61 papers), and brand image, trust and loyalty (53 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Motorcycles and scooters."
+   "text": "Companies named most often in business headlines in the last 12 months include TVS (12), Hero MotoCorp (8), Ola (7), Honda (6), VinFast (6), and Bajaj (5)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands named for Motorcycles and scooters in the last 12 months include Ola Electric (Sep 2026), Ather Energy (Aug 2026), Bajaj (Aug 2026), Matter (Aug 2026), River (Aug 2026), and Avore EX (Jul 2026)."
+  },
+  {
+   "facts": [
+    7,
+    8
+   ],
+   "text": "Recent headlines show LiveWire motorcycles files for bankruptcy, as Harley pulls funding, while River raises $120 million to scale electric scooter production in India."
   }
  ]
 }

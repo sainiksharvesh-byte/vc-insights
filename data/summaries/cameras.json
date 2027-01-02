@@ -1,16 +1,16 @@
 {
- "at": "2026-12-16T02:03:29+00:00",
+ "at": "2027-01-02T13:16:16+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Digital camera': 110,782 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Cameras and action cameras did 4 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Digital camera': 100,397 in the last 12 months, -29% vs the 12 months before; the median product changed -31%, so Cameras and action cameras did 2 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "2 research papers on Indian consumers of Cameras and action cameras are in the database; 0 were published since 2024. Research output on the topic changed +0% in the last 3 years vs the 3 before."
+   "text": "2 research papers on Indian consumers of Cameras and action cameras are in the database; 0 were published since 2025. Research output on the topic changed +0% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,12 +20,12 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Nikon (3), Dreame (1), UltraProlink (1), Xiaomi (1), Leica (1), Aramya (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Nikon (4), Fujifilm (1), Z70 (1), Canon (1), EOS R8 Mark II (1), Apple (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Nikon Z70 (Dec 2026), Aramya (Feb 2026), V70 Elite (Feb 2026), Vivo V70 (Feb 2026)."
+   "text": "Brands the news calls new in the last 12 months: Nikon Z70 (Dec 2026), Z70 (Dec 2026), EOS R8 Mark II (Sep 2026), Aramya (Feb 2026), V70 Elite (Feb 2026), Vivo V70 (Feb 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSFg5U3J4VFZ6Qm5ndHEyYVZJSVppYmo3RFMwWFB6eWw5UTdOQnk1dkxCSnV4WVJOc3AxNl9wVkhIS1I0ZHZJaEN1VW1OdnZMLTMyWHhVTVZ3NGR3c3VsWHJic00yOVBuRVdUd1JIWFp5RlZ2YzN5b09SMTNXNzdMY2w2a1kyWDJfdEZoTEp2eGVTRHIzRXVxNnZoZEFGUlpWcXYwM3pFS3ZNa01nS0VoSlh0SFk2RlMtZnJ2YQ?oc=5",
@@ -33,68 +33,123 @@
    "text": "Funding headline, Feb 2026: \"Aramya Parent DSLR Technologies Secures INR 80 Cr in Series A Round\" (Entrepreneur India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdU9lVnF5NDNKa01oQTVjTGpkU1JVRXhCRnhvWHM0bDQzUzRpTDJuUHpnSXdaczBIaFdqWWtGeV9kZlUzMVNxbFBPVm1xbEc5RURreTh4aGR4WlFMZWlVTDBUaXJ4YS1HZEYtZGRKWms5TUdERi1jQ0l1WUhkVEoyQWk0SzJoWkV2UzNINjZUd3RsYVdVWkxpektCWENzOFhkQTBQdzlmQS1OaDZBXzh1aTVncFd0WTY4d2FHQzk1MEhabXB5dHFpOWNHODVweHZrSUtKVU1GLU8?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZjNjN1RyaHNlTzY0bUtFcTBydXFtQ3E5QWQ4dnMyQ0xZYU1paFVGM2gxZ211cUN0bHBoRmFUVzljcGstOWZFalZxU2pBUjRFT3ZzWU11UlpFU2Rqd0ltYmpiY1QyZG5qWjBTaEg2dk5jSXhxenpTYW1SWVJESExfZjNWd9IBiAFBVV95cUxPNFVLdC1xVHo3YVVsMU1VVjBZcFdZdWVsbFdGaHU0X25TVmpoLW5OeGoyUUtvcmFnazg1N20wZmtlemhSVEZxdUlrb1E2RW96N0xNNUNldlFjdXd5SVFWZmVGQ0lUSU9iaG9hVy1zODQ4YW0zeVc1TnJsWWctSnVsck5PWWEtbmFz?oc=5",
    "n": 7,
+   "text": "Launch headline, Dec 2026: \"Fujifilm X-T6 mirrorless camera with 40.2MP sensor, X-processor 6, and 8K video launched in India\" (FoneArena.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdU9lVnF5NDNKa01oQTVjTGpkU1JVRXhCRnhvWHM0bDQzUzRpTDJuUHpnSXdaczBIaFdqWWtGeV9kZlUzMVNxbFBPVm1xbEc5RURreTh4aGR4WlFMZWlVTDBUaXJ4YS1HZEYtZGRKWms5TUdERi1jQ0l1WUhkVEoyQWk0SzJoWkV2UzNINjZUd3RsYVdVWkxpektCWENzOFhkQTBQdzlmQS1OaDZBXzh1aTVncFd0WTY4d2FHQzk1MEhabXB5dHFpOWNHODVweHZrSUtKVU1GLU8?oc=5",
+   "n": 8,
    "text": "Launch headline, Dec 2026: \"Nikon Launches 41MP Z70 Mirrorless Camera and New Lens in India\" (RS Web Solutions)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOUjZ3eUtRTHdQakN4T1FCZWNkZmxTSHVnNTA2SUxKMEMzb3NUOXdXQk9QeUNsTUN5ZDQyYmFZNFlIMGxGOWhwd2Nxd0cxVlpRSXFuT2o2U0NKd3RKQnRIbjEzVGhoM05qSGNoQTMycTVXQlEzTGNwejlENWo4dGlCLXhjUnV1WkJicUVISlJpYzJjUGRVT1hzdnNqdDNDY1RFUjk3WWFQazNOR2doTnVJVEF5dk5vVkFZX1R4cGlvWUNzWTl5UTBSTEgwbjFTUE5jcmZacldSckhUWUtKS1FyT1UwZTllTDRQbnhTME1hTEpPVU14a0RfWGJHTkxGa1pTU01DQ2lOblhoOXhnWGNLUVE5Q2F0cm9vUnY0SFF5clJyQ0ZGbHhsSlByZ21oLVFoNWlDVS10MzVOQdIBvwJBVV95cUxPT0k1V2hxd0JBVXVtUC03a2w4dVg5amNDazZMSGc4N1JiOEJyYnN6MkNWVnlocHRZSUlMbElhZVdheTlhbXRiTERhSDYyRUlkekVia3U0dWZmR2lSQWdzMjBxcjB3NTN3WFdRWTFQYTRPamdWdVJBSk1xU3NxTjlkOE1nLV96aHM4Q2tDQU5Pc0s0ZlRncEp0UHJ6M1FCS2diaFpXNVJMc2tsYlU1aUZKZ2tWQVpxd3ZaS0FvQkpTa0E5TTZHTU9yVDVFV0w0NHlDbkFCRzkwRkhiekRfMzAwNkUyM2s4MEd1UEwtNzl3c2plamQ3aUUxb2ZTbWhnSmxMY3kwU2FoYzRKbGFjME1mOEhIYk5oY09zSHdBa2tzTlV4MmlraWp3aVM4cXRrRG1iOHFndkVTRjNKSV8tZTVF?oc=5",
-   "n": 8,
+   "n": 9,
    "text": "Launch headline, Dec 2026: \"Nikon Z70 Launched: New 41MP APS-C Mirrorless Camera Gets 120fps Burst Shooting, 8K/60p RAW Video, 7.5-Stop IBIS and More – Check Price in India, Features and Specifications\" (The Sunday Guardian)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkU5M1BZUWEzYUo5OE5tY0xUOVUxRGRDMFRVTm1rRmxzUEg2YnJJQmY3bXhhTzJIM2k1SWhURzdvWklMN3AyT29FN0dxdDYtZU1HVGQzSUJ2eTNsVW9xVWRXZzNJTGgzUFU3bnBqUl9zb2pkcHhKU2N5NzNoaWhrYl85NUFBb20zT0Y3MnlTTmxZRjBWZUNIV3Y5dldtcXNqRE1r?oc=5",
-   "n": 9,
-   "text": "Launch headline, Sep 2026: \"Nikon launches Z5IIC full-frame mirrorless camera in India\" (t2ONLINE)."
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFJwLVozMXN6ZGRkZTJ3S09CS19nZmNVYnJRd0ZWZmxSaXhWemlNWW84elBvQWpBc3VWdUtZUjdpU2Zvb252MnM4cUJwbG9JNHV6ZUtLbjBSUXR3Z1lFQnlYdVE0MXpacFkxN0VfNy1NLXRaak0wVmlSN1oxS0ZNQ21ldHFpMkQ4TnhvLWVMWG13QUE3TzVoOHZVVUJ4SWhISmlqOHp4Q0l3VXlRZXgzQWZXYklhU1NmeGJiS2RYdzNXbWNEODc2VTlBcknSAdIBQVVfeXFMTWlWdG8tbkJoeVQ3S2swQTRiSnFTR1NTdjNidS16bFVSelpsQVVpbV9NUkhZQWFIY19wbXNGMWVZQWNKbU5FMTd0MDd4ZVRnT3R6OXdrUFEwbW9fU1dUU0lldmNwa21GYXNWcXFGMU5kMUh5dVVPQ0lab0w1eFNZQVNaZlh6RnRZMk9OaHV2Vzg2LUlTREYzeHhrUHA0bjFtZVJvZnowZ3lJTmVFYjFHbmswb2ZORnRqZW9QOWJoMVY3QktqbmZsN3RSUkg0YnYyS2xR?oc=5",
+   "n": 10,
+   "text": "Launch headline, Dec 2026: \"Nikon Z70 APS-C Mirrorless Camera Launched in India With 41-Megapixel Sensor: Price, Specifications\" (Gadgets 360)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUGJnR1ZmaVBYdDY1dFE4YTZCRjdVQmFZRHdNNE5XMC1JTnNHOFFGN0VCZUljRlhFelQ0UjdtMFJvamlldENaVXdfNXEyWXVidmpEX09pelB4dUpiQVdoX1pjaHJrWWZpZ2cybWdacUNuRTFfYXp6Q1RaZVNKUEdGWFVOZDNoa05vbVQzWnpVTkxnZml4bUVVbzJ0RnMtQWJqZk5oUldXRlowUU5VeDBqWmpsY044ZVhaS1BWXzNSSTN3enhBLWQ3Ymxlb0VxWVV5cGQ3bUphWjA5b0lVblJ0a0MyejZKQU4tYXfSAe8BQVVfeXFMUFkxTTc1YWdTblVmVlJaaGl2M2Vjbl9GTGFwdndPQk55ZTBWZGtMYm9FVkJNX19Vc0FoTF9SY04yU1BCOEdwbzh3RW1LZ1kyX0E3dkt6ejlaYnJTWUFGODVGU2wxeEVuRGk5OVVKLUc2SE45amI2WENaMlNCMk5XWlF3N1RJMmJnWkVzN2NLUFVOdzZxVFpTdUtiSWh4TTB3dVlCUW56bkJVVnI1dmdXSDRzeTh0UFl3OGRMaFBJUDMySEVCLVJRUmNpODhJMjJkdzFSSGlmdUxFMzV5WVNOT3JZemhYSVdhZzNRZGFKeE0?oc=5",
-   "n": 10,
+   "n": 11,
    "text": "Regulation headline, Jan 2021: \"Sony Alpha A1 camera shows that rule of Canon and Nikon DSLRs is finally over\" (India Today)."
   },
   {
    "link": "#entrants",
-   "n": 11,
-   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 4 new brands named for Cameras and action cameras."
+   "n": 12,
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 6 new brands named for Cameras and action cameras."
   }
  ],
- "facts_hash": "8cc6fcd0be85",
+ "facts_hash": "fef51c9e79c9",
  "id": "cameras",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4,
-    5,
-    7,
-    8,
-    9
+    4
    ],
-   "text": "In the last 12 months, Nikon launched the Z70 in Dec 2026 and the Z5IIC in Sep 2026, while Aramya, V70 Elite, and Vivo V70 were named as new brands."
+   "text": "In the last 12 months, Nikon (4), Fujifilm (1), Z70 (1), Canon (1), EOS R8 Mark II (1), and Apple (1) are the companies most often named in business headlines."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands launched include Nikon Z70 (Dec 2026), Z70 (Dec 2026), EOS R8 Mark II (Sep 2026), Aramya (Feb 2026), V70 Elite (Feb 2026), and Vivo V70 (Feb 2026)."
   },
   {
    "facts": [
     6
    ],
-   "text": "Aramya Parent DSLR Technologies secured INR 80 Cr in a Series A Round in Feb 2026."
+   "text": "Aramya Parent DSLR Technologies Secures INR 80 Cr in Series A Round occurred in Feb 2026."
+  },
+  {
+   "facts": [
+    7
+   ],
+   "text": "Fujifilm X-T6 mirrorless camera with 40.2MP sensor, X-processor 6, and 8K video launched in India happened in Dec 2026."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "Nikon Launches 41MP Z70 Mirrorless Camera and New Lens in India occurred in Dec 2026."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "Nikon Z70 Launched: New 41MP APS-C Mirrorless Camera Gets 120fps Burst Shooting, 8K/60p RAW Video, 7.5-Stop IBIS and More – Check Price in India, Features and Specifications occurred in Dec 2026."
+  },
+  {
+   "facts": [
+    10
+   ],
+   "text": "Nikon Z70 APS-C Mirrorless Camera Launched in India With 41-Megapixel Sensor: Price, Specifications occurred in Dec 2026."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings name quality and performance as the most often cited drivers of buying."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (1 papers)."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readership for Digital camera fell -24% over the last 12 months, yet Cameras and action cameras performed 4 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Digital camera' were 100,397 in the last 12 months, -29% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -31%, so Cameras and action cameras did 2 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "2 research papers on Indian consumers of Cameras and action cameras are in the database; 0 were published since 2025."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on the topic changed +0% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     11
    ],
-   "text": "The database holds 1 funding headline and 4 new brands named for Cameras and action cameras in the last 12 months."
+   "text": "Regulation headline, Jan 2021: 'Sony Alpha A1 camera shows that rule of Canon and Nikon DSLRs is finally over' (India Today)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 6 new brands named for Cameras and action cameras."
   }
  ]
 }

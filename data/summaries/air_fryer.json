@@ -1,16 +1,16 @@
 {
- "at": "2026-12-25T13:07:18+00:00",
+ "at": "2027-01-02T13:05:43+00:00",
  "dropped": 1,
  "facts": [
   {
    "link": "#players",
    "n": 1,
-   "text": "Companies named most often in business headlines in the last 12 months: Bosch (3), McCain (3), Nester (2), Kenstar (2), Crompton (2), V-Guard (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: Kenstar (3), Bosch (3), McCain (3), Nester (2), Inalsa (2), Crompton (2)."
   },
   {
    "link": "#entrants",
    "n": 2,
-   "text": "Brands the news calls new in the last 12 months: Prestige Crysta Chef (Dec 2026), Nester Home Cook (Dec 2026), air circulator fans (Oct 2026), Ninja CRISPi (Sep 2026), Kenstar (Sep 2026)."
+   "text": "Brands the news calls new in the last 12 months: Prestige Crysta Chef (Dec 2026), Nester Home Cook (Dec 2026), air circulator fans (Oct 2026), INALSA Aero Smart 30 (Sep 2026), Ninja CRISPi (Sep 2026)."
   },
   {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmQ1TlowQnA3SjV0NTlXQmlLTDNMaHhvVDlaLUl1THVLQ3hvTEtEajViSklTWVQzN0puSzBHbFY1cUhPT3NCMFh3cktMQjJaUmJHSjFlRThOZmk3YjZfOEhuWDQxaF9EOWZRTzB5Qk9qTHgtS1NEXzN0bDE5TzBmd3pBZlpXSHpSSC03ZEViWnJ4bThuRFpDcGZ4aUlTTTZVcl9Ha3pCNTFBckpaZlh2YWpwaVlZVlhzWHQ5aHZsTlQ?oc=5",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 5 new brands named for Air fryers, ovens and new cooking appliances."
   }
  ],
- "facts_hash": "1e5c62efbb19",
+ "facts_hash": "b94fb58a33ee",
  "id": "air_fryer",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,13 +51,13 @@
    "facts": [
     1
    ],
-   "text": "In the last 12 months, companies named most often in business headlines include Bosch (3), McCain (3), Nester (2), Kenstar (2), Crompton (2), and V-Guard (2)."
+   "text": "In the last 12 months, companies named most often in business headlines include Kenstar (3), Bosch (3), McCain (3), Nester (2), Inalsa (2), and Crompton (2)."
   },
   {
    "facts": [
     2
    ],
-   "text": "New brands highlighted by news in the last 12 months are Prestige Crysta Chef (Dec 2026), Nester Home Cook (Dec 2026), air circulator fans (Oct 2026), Ninja CRISPi (Sep 2026), and Kenstar (Sep 2026)."
+   "text": "New brands launched in the last 12 months are Prestige Crysta Chef (Dec 2026), Nester Home Cook (Dec 2026), air circulator fans (Oct 2026), INALSA Aero Smart 30 (Sep 2026), and Ninja CRISPi (Sep 2026)."
   },
   {
    "facts": [

@@ -1,16 +1,16 @@
 {
- "at": "2026-12-25T14:11:50+00:00",
+ "at": "2027-01-02T14:14:58+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Sari': 178,240 in the last 12 months, -24% vs the 12 months before; the median product changed -27%, so Sarees did 3 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Sari': 173,777 in the last 12 months, -24% vs the 12 months before; the median product changed -31%, so Sarees did 7 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "20 research papers on Indian consumers of Sarees are in the database; 10 were published since 2024. Research output on the topic changed +62% in the last 3 years vs the 3 before."
+   "text": "20 research papers on Indian consumers of Sarees are in the database; 8 were published since 2025. Research output on the topic changed +54% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -63,9 +63,9 @@
    "text": "Regulation headline, Sep 2026: \"Sari-clad women climb tower, demand alcohol ban\" (The Times of India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZXVOSU41ZVhoU0tXYkZyQUJBVkE3aEdudHJ3OUVoVGFGMU4xaW5KcktZaXA3UnNEd1pCOWJVQkNqRGRmMG9Xdl9JV3EzNFdnODVFRW1zX2JDU2FEVVJHMWlPeXNGazRRRFprb2ptcU1KbHlFVzhRZkhxY0FmRzlSMi1SVkJWTi14V3ByaDltVFdiV0RmTDB6aWNQakJpMTdaQkJadFFqODczN3E2dmtrcnN4ZFY2XzQwNW9vd1ktLVZfN01KV2Jkd1U3MVRJa3PSAdQBQVVfeXFMTTdlRWpTcnVTd01oRWpnQ0pMaHRXMkJUVWdoRTZSaURDYUFwUXF6RHFUZk5vLXpXUEwyNmJtT213emVmOHl4VERHWmR2cUNVcllHaTBEaVBYckw0akdWYS1MNXJQdUNCVHNEZ0ZKTG10TTBMOGJORmtYNEtXUnBTalNrNllSel9mY254X3NVX296YldudlVQeHc2NVYwMXdyZ0F2ZEx2cEUwQmozdlRRcDRqUVpuWktHc2lTVjlKcnh4QkhKaEN2Wll0cDNlaHdGLXhuZnM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUXg4U0VQRTNCbzNwT0U1VmtMU2tYa1J6dGtodWFkSnRrMmc5SlJCRlhqc3VnUnZoNy1CRlN0QmloenhkN1dhQ0RuTXlWaUxhT0F4TzZuUmkzc0dhdUVUR3I1ZXBxUkJEYWkxcUJoV3c3V2RaVURQcTQzdjktWS1MOGxER1hheFl6a1JYR0tCV2txUnNiZmxxQTZsUWo0cjJxaEY1VnFzTERqaUZENzUySEwtNjZrcEFiTlJoTmpTVVFZSU1DdHkwcEkyVndOQdIB0gFBVV95cUxQTHRQZkJvV1pKVlMzSXBYazhsYzVrcGhiZ0VSb2hqVTlnOTc5LW1JMUl4SlJBOUIySXBYbG5XOHhsU2tQWjNsanRPMzFfZ0dmQ1ItQ1FBQnhWSHQwZGVkcXYyTU9UdEk3YnJqRmNpZ2JKTWt6TlJJX3ZQWG5GYVEycFJLMG1JOUZyZ2tvZmszNUEwdHhBNkZOM0U1elE2VzdFT3pETFJQN3RJZEhrV1NDWEFCVjljbDE5UktpZ28yeGJkOV9WbW9MQWRoMWRWTUQtVVE?oc=5",
    "n": 13,
-   "text": "Regulation headline, Aug 2026: \"American Fashion Label Calls Indian Saree A Draped Dress, Changes Name After Intense Backlash\" (Free Press Journal)."
+   "text": "Regulation headline, Aug 2026: \"Its a saree: California-based fashion label faces backlash over Rs 26,000 draped maxi dress\" (The Tribune)."
   },
   {
    "link": "#entrants",
@@ -73,7 +73,7 @@
    "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Sarees."
   }
  ],
- "facts_hash": "c1d19f39a29d",
+ "facts_hash": "1f1b58df6301",
  "id": "sarees",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -81,32 +81,25 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers of Sarees changed +62% in the last 3 years vs the 3 before, with 10 papers published since 2024 out of a total of 20 research papers."
+   "text": "Research output on Indian consumers of Sarees changed +54% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying include brand image, trust and loyalty (3 papers), income, age and demographics (3 papers), sustainability and ethics (3 papers), and price and affordability (3 papers)."
-  },
-  {
-   "facts": [
-    4,
-    14
-   ],
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Sarees."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months are Weavers Utsav (1), consumer brands (1), Red Kurta Set (1), Jio IPO (1), Swarovski (1), and Pinit (1)."
+   "text": "Factors research findings name most often as drivers of buying: brand image, trust and loyalty (3 papers); income, age and demographics (3 papers); sustainability and ethics (3 papers); price and affordability (3 papers)."
   },
   {
    "facts": [
     5
    ],
-   "text": "Brands the news calls new in the last 12 months are consumer brands (Oct 2026) and Shree Balaji (Mala) Textiles Limited (Jul 2026)."
+   "text": "Brands the news calls new in the last 12 months: consumer brands (Oct 2026), Shree Balaji (Mala) Textiles Limited (Jul 2026)."
+  },
+  {
+   "facts": [
+    14
+   ],
+   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 2 new brands named for Sarees."
   }
  ]
 }

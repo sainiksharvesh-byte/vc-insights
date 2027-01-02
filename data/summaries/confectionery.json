@@ -1,16 +1,16 @@
 {
- "at": "2026-12-26T12:36:42+00:00",
- "dropped": 0,
+ "at": "2027-01-02T13:21:41+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Candy': 153,073 in the last 12 months, -13% vs the 12 months before; the median product changed -27%, so Candy, gum and mints did 15 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Candy': 138,700 in the last 12 months, -20% vs the 12 months before; the median product changed -31%, so Candy, gum and mints did 11 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "7 research papers on Indian consumers of Candy, gum and mints are in the database; 1 were published since 2024. Research output on the topic changed +5% in the last 3 years vs the 3 before."
+   "text": "7 research papers on Indian consumers of Candy, gum and mints are in the database; 1 were published since 2025. Research output on the topic changed -6% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -48,58 +48,35 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Candy, gum and mints."
   }
  ],
- "facts_hash": "ef9a8b3f66a5",
+ "facts_hash": "b391c82104ca",
  "id": "confectionery",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    2
-   ],
-   "text": "Research output on Candy, gum and mints changed +5% in the last 3 years vs the 3 before."
-  },
-  {
-   "facts": [
-    1
-   ],
-   "text": "Readers of the English Wikipedia article 'Candy' totaled 153,073 in the last 12 months, which is -13% vs the 12 months before."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Factors research findings name most often as drivers of buying include income, age and demographics (3 papers), appearance, self-image and status (1 papers), brand image, trust and loyalty (1 papers), and advertising and promotion (1 papers)."
-  },
-  {
-   "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months are Parle (4), Cinépolis India (2), ENRJI (1), Spider-Man: Brand New Day (1), Melody Tiramisu (1), and Mentos (1)."
+   "text": "In the last 12 months, Parle led business headlines with 4 mentions while ENRJI, Spider-Man: Brand New Day, Melody Tiramisu, and Mentos each appeared once."
   },
   {
    "facts": [
-    5
-   ],
-   "text": "Brands the news calls new in the last 12 months include Melody Tiramisu (Aug 2026)."
-  },
-  {
-   "facts": [
+    5,
     6
    ],
-   "text": "A launch headline from Dec 2026 states 'ENRJI enters India with Rs 2 caffeine candy' (ET Retail)."
+   "text": "New brand activity includes Melody Tiramisu launching in Aug 2026 and ENRJI entering India with Rs 2 caffeine candy in Dec 2026."
   },
   {
    "facts": [
     7,
     8
    ],
-   "text": "Regulation headlines include a Dec 2026 report titled ''Children can go beyond 50 metres': Candy, cola giants push back against India's proposal to ban junk food near schools'' (Deccan Herald) and a Jul 2026 article called '6 Things You Must Check On Chocolate And Candy Labels' (News18)."
+   "text": "Regulatory headlines note a Dec 2026 pushback by candy giants against school bans and a Jul 2026 guide on checking chocolate and candy labels."
   },
   {
    "facts": [
     9
    ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Candy, gum and mints."
+   "text": "The database holds 0 funding, M&A or IPO headlines and only 1 new brand named for Candy, gum and mints in the last 12 months."
   }
  ]
 }

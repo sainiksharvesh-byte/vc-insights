@@ -1,11 +1,11 @@
 {
- "at": "2026-12-05T15:41:29+00:00",
+ "at": "2027-01-02T13:59:22+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Namkeen': 20,633 in the last 12 months, -4% vs the 12 months before; the median product changed -27%, so Namkeen and ethnic snacks did 23 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Namkeen': 18,948 in the last 12 months, -10% vs the 12 months before; the median product changed -31%, so Namkeen and ethnic snacks did 21 points better than a typical product."
   },
   {
    "link": "#players",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Namkeen and ethnic snacks."
   }
  ],
- "facts_hash": "3a1709b62fbc",
+ "facts_hash": "b02582556e7c",
  "id": "namkeen",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,32 +41,25 @@
    "facts": [
     1
    ],
-   "text": "Readership of the English Wikipedia article 'Namkeen' was 20,633 in the last 12 months, showing a -4% change versus the previous year."
+   "text": "Readership of the English Wikipedia article 'Namkeen' was 18,948 in the last 12 months, representing -10% vs the 12 months before."
   },
   {
    "facts": [
     1
    ],
-   "text": "The median product changed -27%, so Namkeen and ethnic snacks did 23 points better than a typical product."
-  },
-  {
-   "facts": [
-    6
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Namkeen and ethnic snacks."
-  },
-  {
-   "facts": [
-    3,
-    5
-   ],
-   "text": "Recent headlines include a Nov 2026 report that MP's Maheshwar Residents Demand Namkeen Factories Be Shifted Out Of Town As Smoke From Short Chimneys Enters and a Sep 2026 headline stating Wai Wai Bhujia Banned In India Over Hygiene Issues At Rajasthan Factory."
+   "text": "The median product changed -31%, so Namkeen and ethnic snacks did 21 points better than a typical product."
   },
   {
    "facts": [
     2
    ],
    "text": "Companies named most often in business headlines in the last 12 months are Nolen Gur (1) and ghee (1)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Namkeen and ethnic snacks."
   }
  ]
 }

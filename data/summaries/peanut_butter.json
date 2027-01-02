@@ -1,16 +1,16 @@
 {
- "at": "2026-12-26T13:13:42+00:00",
+ "at": "2027-01-02T14:04:12+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Peanut butter': 232,780 in the last 12 months, -22% vs the 12 months before; the median product changed -27%, so Peanut and nut butters did 5 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Peanut butter': 228,919 in the last 12 months, -22% vs the 12 months before; the median product changed -31%, so Peanut and nut butters did 9 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Peanut and nut butters are in the database; 1 were published since 2024."
+   "text": "1 research papers on Indian consumers of Peanut and nut butters are in the database; 1 were published since 2025."
   },
   {
    "link": "#buying",
@@ -20,41 +20,64 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Nutrica (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: WOW Life Science (1), Apis India (1), Nutrica (1)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Peanut and nut butters."
+   "text": "Brands the news calls new in the last 12 months: WOW Life Science (Dec 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkRtNHBmUm9JMTN2WWU1ZV9XZDV3amRpRE9xeFU0UHhzM1BXOF9OZlc5QkdycUdSUjVXa29kVC1mdzA5OHYtVHNQbU84R0Z5N1JQY0kxLUhRTmlSVmRsck1oLU1FUGRBdnNBR1c3bFZSWU5uSnRqc0pvdmdORmMtMWlRd05xaktmUE1aSXY1TEZmckg3MEt0WUpWSzlXLWNITVFLMDJ2SGh3UVJhNUhEZEQzMVVnQlpKdC01Y1VWNGE?oc=5",
+   "n": 6,
+   "text": "Launch headline, Dec 2026: \"WOW Life Science launches India’s first peanut butter infused with superfoods\" (NUFFOODS Spectrum)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSm1ZejBoODNvWHJQQzR2aV9LNHVxTEVxRnA1c01DbXVobEo1S0hwY1JlU2ZyNmd0cS1sbEJkdUl5TmllS1Rab1FNR1VrVXBKa2xzVXZ1OWthQzloWjEwcFhuZHRRNHQ0VkRQbTVzUXpvZUttRUFyOWlONmJFdTBLdFJfV0xRNWNVNDJ3UnZVMUlaVW1lUGlzMV9XWGNwQUdid0JRZUM5WV8?oc=5",
+   "n": 7,
+   "text": "Launch headline, Dec 2026: \"Apis India strengthens portfolio with peanut butter launch\" (NUFFOODS Spectrum)."
+  },
+  {
+   "link": "#entrants",
+   "n": 8,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Peanut and nut butters."
   }
  ],
- "facts_hash": "3597e2b1f52f",
+ "facts_hash": "174c6b34e4c0",
  "id": "peanut_butter",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    4
+    1
    ],
-   "text": "Nutrica is the only company named in business headlines regarding Peanut and nut butters in India over the last 12 months."
+   "text": "Readership of English Wikipedia articles on peanut butter fell by 22% in the last 12 months, yet this category outperformed the median product which changed -31%."
   },
   {
    "facts": [
     3
    ],
-   "text": "Research findings identify ingredients, natural and chemical-free attributes as the most often cited drivers of buying for this category."
+   "text": "Research identifies ingredients and natural or chemical-free attributes as the most often named drivers of buying for Indian consumers."
   },
   {
    "facts": [
+    4,
     5
    ],
-   "text": "The database holds zero funding, M&A or IPO headlines and zero new brands named for Peanut and nut butters in the last 12 months."
+   "text": "WOW Life Science, Apis India, and Nutrica are the companies named most often in business headlines, with WOW Life Science launching a new brand in Dec 2026."
   },
   {
    "facts": [
-    1
+    6,
+    7
    ],
-   "text": "Readership of the English Wikipedia article 'Peanut butter' was 232,780 in the last 12 months, which is -22% versus the previous 12 months."
+   "text": "Specific launches include WOW Life Science introducing India's first peanut butter infused with superfoods and Apis India strengthening its portfolio with a peanut butter launch in Dec 2026."
+  },
+  {
+   "facts": [
+    8
+   ],
+   "text": "The database holds 0 funding, M&A or IPO headlines and only 1 new brand named for Peanut and nut butters in the last 12 months."
   }
  ]
 }

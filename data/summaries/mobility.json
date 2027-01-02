@@ -1,16 +1,16 @@
 {
- "at": "2026-12-21T14:31:37+00:00",
+ "at": "2027-01-02T13:57:59+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Automotive industry': 222,179 in the last 12 months, -36% vs the 12 months before; the median product changed -27%, so Mobility and automotive did 8 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Automotive industry': 201,036 in the last 12 months, -38% vs the 12 months before; the median product changed -31%, so Mobility and automotive did 7 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "1176 research papers on Indian consumers of Mobility and automotive are in the database; 697 were published since 2024. Research output on the topic changed +74% in the last 3 years vs the 3 before."
+   "text": "1176 research papers on Indian consumers of Mobility and automotive are in the database; 525 were published since 2025. Research output on the topic changed +118% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,75 +20,75 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: Ola (48), Honda (41), Uber (36), Hyundai (29), JSW (25), Tata (22)."
+   "text": "Companies named most often in business headlines in the last 12 months: Honda (56), Ola (51), Uber (44), Tata (31), Hyundai (30), JSW (29)."
   },
   {
    "link": "#entrants",
    "n": 5,
-   "text": "Brands the news calls new in the last 12 months: Mahindra UDO (Feb 2026), UDO (Feb 2026), Bajaj Auto (Feb 2026), Bharat Taxi (Feb 2026), Reliance (Jan 2026), Roadgrid (Jan 2026)."
+   "text": "Brands the news calls new in the last 12 months: Mahindra (Feb 2026), WEGO P9018 (Feb 2026), Bajaj Auto (Feb 2026), Bharat Taxi (Feb 2026), Reliance (Jan 2026), Roadgrid (Jan 2026)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaF9zc0NlOV9KdGNiQWQyQlYxVV9WVXJENmNrbWc4R2FhdnJCY1k3Z0F5YUdmWjlXUzBiNzVCOEpmNTFaRXlRXzl6U0pUOWRWdnRRZ0VtX1BvaGFvWllPTEFHdl9UZjl6eHJOeUQ2Wksya2R4NDN4elJEUnpCUnBlbzN5elpweG1HczZ4cTFIZzAxWWttMkNFYnhlRS0zUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDhJa1owV2NOWWpSN1EzU04xMm1rLWxKRWkxbFVrcjdNUGl2cnlUR21nSUlXRnFaRHZWTjNTa0VPM0RfWU1saWstalAxdFdNcWhFejdDUVdZb1ZwYlQwRUdmcWhQVkc4R05oeXpZZi02Ujg0Z2ZsMlI1Wk5SbFBqaFNEZEVJVE1HQ2l4c0FZVXhpZ2hyWUpLcnZVSjc?oc=5",
    "n": 6,
-   "text": "IPO headline, Dec 2026: \"This battery-swapping company has filed for ₹1,650cr IPO in India\" (NewsBytes)."
+   "text": "Funding headline, Dec 2026: \"Indian electric two-wheeler startup Bounce raises $27 million\" (Evertiq)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkNtX3NLdWxiVUJONkJRMEs3dzVlUVZMV3libFkyTEtrN09ZYlJZTk0zM1RfaTFOR19NdFZrdU5JZzBmVFNKeDg5WlFyRGVOdTlxeTRkT0dQMUROWXlYR0hpRXdyRVdoOC1FWlhNNEZvdUhObU1wMXZBSHkzSC1pd29mclhJb2JXU2N0TjM3djkxamRLOFdDTkQ1TnBRZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnAwRmpNSGFYbHcyeUVnTzBGVnR5NzVfY19IcTdMUklndjJVY0UwWFAxU1R2Y0VQNklFMmNPcmNLUG1kTkFNakJwbXBmT1RJM3F6WlhPSTJXWXJIc2taVVhQc0pNdHFVWF9PWHBwaURtWVNjbWFkdGUwdEJhd1loaWJ5cWJiWTJMelhxTzY0SURFWGhoczVabQ?oc=5",
    "n": 7,
-   "text": "IPO headline, Dec 2026: \"Battery Smart Takes IPO Route to Fund Battery-Swapping Expansion\" (Indian Retailer)."
+   "text": "M&A headline, Dec 2026: \"Eicher Acquires 4.8% Stake in Electric Two-Wheeler Rental Firm Bounce\" (Mercomindia.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaWYyU0tWSHl6eEtDcldFN2JGU0pvVE1Wc1BTeDctSGZjcC0tZldPU3dsSU1PR3hMVmdwbU9TTkNEQ0xWaUM2bGZBUHRCOUJweF9lVDJrRkZ3TVYycnBXTlQyY0ZuV3p2ZjNDVDRSdEpKVWtqdmNmSHppdXVhVlRNZ180MUZlcTFTRlhTWlBJRkQ1RUpCUHpheWtydGdSSGFoX0ZFcTN4T2N1VFNnNkR6eEQzQ1BKV3R5SWxZOUMtbDBXTmhPT1ZWTEJRLS00X3PSAdQBQVVfeXFMTWpxM3B2VklTU1JOWmVzN2pWZXRQUWNncG52bnRRYjRTTnNnLXZVYjNHS2VMSWZGZDFMbGJmMW92R0tsc3pXekdfUk93d3l4b25kTUNrSWdWam83Y0ZRR01Ic1d2WmRFaE5sbE1zQ0VmR21wNEdwQzZUSER3NHdWNlFsemNfUzRGdGxraFhJeVV5NWVyUEcwUW5lVFZFa095cmhaSkg4Nl81ZUFfMU8zRy1xblo4ZW8zQXg1dTJGUGctUFdjQWNabU1pdHBmeHUwQnJjZU8?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFpwVmZ1QWZ5R2JjSllxUG0tX1RUSEM5cmdITGUycERlRmtGTlpoTVpBWHpvTlBhSW9hMndIR2lnSmxGYV9UZEJ4TC1pX29SOGRaTkwwSkZZQmx5andickJfTjFETDZrZVJNRjNlQ08zOFo0Rl9TWE90dHg4NHBZMzhBbkQ4dlZhWl9ZOWlUZHBiRG1GTl9lR29nZ2dwTkdDcVo4Vzg2bWd3T290OTctTld2RQ?oc=5",
    "n": 8,
-   "text": "IPO headline, Dec 2026: \"Battery Smart Sets ₹1,650 Crore IPO In Motion, Accelerates Ambitions In India’s Growing EV Market\" (Free Press Journal)."
+   "text": "Funding headline, Dec 2026: \"{Funding Alert} Bounce Attracts Rs 240 Cr Investment to Scale EV Rental Operations\" (Indian Retailer)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWU1tWmFmRlBibXlDYUF6bG9MMGVISWFEa2JpTGZockh4Nk1vQWdpc1dLODVTMnJtV0RmT1YwdmoxQWh0NmU3Nmphcl9zT1p5eFNQaXpIWms3anIyVVpIbU91ZXpValNBcW1JanJCTTlYSldPNWlLMkFfN0dfTFMybHk0Q3hrYVRjaDZQeE1McVp3U1pLN0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUEpHdTYwQWV0RzV2RFhzaklNc2RNNzRVNG5QYnItNFVjUnRETFNGUDRiM19lUTFxeHJKZFluQVRfSlJDbHdRQ0dldXNWeXJMaGU2bVNqYlVTb1BURzY4S2l6MTdiRmQxZUVwbUNadFBvR2otbVFDVkFHZ0o2ZVQwRklvcWQtM3JOdlc4OGp0N19RY2gtWEQ5VXV3enM2aTdvYUdEcXBJTkZJeE9LLXpGaXZ6bGtOdlVqOGp3T2d0V2xrN25COWhrNkhra3NxWkxOc0g3WlBOWnRqSjQwYkVxQ1dxeFNEUQ?oc=5",
    "n": 9,
-   "text": "Funding headline, Dec 2026: \"Dynolt Raises $5 Million for R&D in EV Charging, Storage Power Conversion\" (Mercomindia.com)."
+   "text": "Funding headline, Dec 2026: \"Tech3 | EV funding revs up; Indian VC fundraising nearly halves in 2026; and more\" (Moneycontrol.com)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTRLWHR1a3FZWTdkN25PVEd0N0RYNE1rajRUR1FmTE9lUGp5UHlYRkI1T19vVk4xX1B1Z0VmTHFBS1hFeVRYZ1p6bDRnaFVuczlxV3VsdE9kZHNLc2NoQW53TElnZGp1WE9UNEtIOFZFOGt1VlpmWXpYa3VlV1BBeEstZm9ZWE15T3dXaGZfc09UTmY4SlYyY0NNTjJVV25GTC1TZ0RaZEUxQTFx?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2MzVHVpQlVNanp4TU9pVUp6X3N0ZXVVdEZKbjRXcW1DMXhjTUFkT0syQjgxakRZNTliUk54a1RHOFVaaXFqc3ROSFV1QlNheTlVcXJLcmxRZmwtbXUzNTRNM2txM1VxYURvNnhldERCVVJBZmV6dkViSTZOX3g3bndhT0VKQkhGMHNjNTlTQmYtLUFvQjIyYXc2bHJQOWxFV1BTbQ?oc=5",
    "n": 10,
-   "text": "IPO headline, Dec 2026: \"Ola’s $66-Million Default, OYO’s ₹3,350-Crore IPO: When Startup Debt Comes Due\" (Open Magazine)."
+   "text": "M&A headline, Dec 2026: \"JAKSON Group acquires electric mobility company Altigreen\" (pv magazine India)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0lBOTUtNWhMUjVsUWZ4TzVZN3VXTWEydXh5dHFVNUJSbzh4eFlCTVE0QVh0WTRIOUgtSVJmRkJ3aG0xNjRRYmVBUjhPNjI5aTctOUlMNWtfV043dHZWcDdRbHRLclgwVmNmeFByeEVISjZRZDQyRXdWdTRrbTBfTjE1dTlyeTRL0gGIAUFVX3lxTE5DSUE5NS01aExSNWxRZnhPNVk3dVdNYTJ1eHl0cVU1QlJvOHh4WUJNUTRBWHRZNEg5SC1JUmZGQndobTE2NFFiZUFSOE82MjlpNy05SUw1a19XTjd0dlZwN1FsdEtyWDBWY2Z4UHJ4RUhKNlFkNDJFd1Z1NGttMF9OMTV1OXJ5NEs?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU0Ywb01QRUJJX1Fjd0oxbVRJVlM4bGNsR1ZBdUs2TFM3ZlRmLTNSNFhPOU9XVGhmazV1d3BDMzZlQWFSaVpWTUNlMC1aS2NncnllTFNZMDlxaVRyckR5VVZXb0p1YmVQYkxNNjFjQ25kWTZhdzdEZWZfbTN4VWRPNC1VQXp2LTRXWFR2VkNYY1dqeU5CQTJOSFRoMUl1eDVSZnllU0ln?oc=5",
    "n": 11,
-   "text": "Launch headline, Dec 2026: \"7 Upcoming Yamaha Bikes & Scooters Likely Launched In India\" (Gaadiwaadi.com)."
+   "text": "Launch headline, Dec 2026: \"India's electric car lineup expands with EV launches in 2027\" (NewsBytes)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlROdldWRmlxNXlJamdobFpJeVhHZnMxb0piU0tFNDBqc25HUk5ZRXk3YlVBcXdTcmw4VDlKVTFGNG1xRzVPQVNXODhCZzYycURTUFFuMmVFSmhPSjhtWnRaUmEtNzVPZjV5Mk5GdDJBUlJodG1HQnUwR19hTVBIWjdUUEhMam83Q3ZjSGZ4YThjUVVqdnEyTTRaOXBBenRSV0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGxjdnAtekdKS1pqWGhWQWM0RjRUX0FaNDZmaTYtZWp3bl9COHBoQzJpR19aSE1KUGtOZHZ5cEVIOF9IRkd3QW9kMkFlci03aXRVRFY4SUlsRnUzeE1kcVlKVzBaVjJNdm9nMFBac0pyTjdVZlc1ZUYwblFjeGd3X0lqRHd0cmlUNy1zLWN5OXJjNHp3OXlGQk9oeWt0czBmNG9QQUdiZnV4N1NzajZVTmZRX2xNd1h3RUhjOdIBwgFBVV95cUxPNExXaTE3ZnV4clRTX0xod2otWlV2NzVELW1pT2k2TUVVbGdOanJNMlJST3hFNTI3SkNESW0tdHAzSlZNRmxGVmFITkdvdzBMMndCTDhIU25uZ1JXaVVZZkNBZnJVeVZOSkR2b2tXNTJ2RDV4UnVrNTQ5Vmx1WTJsbnktb0lXLVYtZEZVRWZuakhiMHhpLUtON28tQ2Q5NEQ4UzJkdk5uVUttc2QtNGxVeGlOMjY2MTBEcFRkVzc3cHJyQQ?oc=5",
    "n": 12,
-   "text": "Launch headline, Dec 2026: \"Volvo ES90 and EX60 Electric Cars to Launch in India in 2027: Expected Prices, Range and Features\" (UdaipurTimes.com)."
+   "text": "Launch headline, Dec 2026: \"India's upcoming EV launches in 2027: New electric SUVs and family cars to watch\" (CNBC TV18)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3l0OXZVSHNiZDJVbF8zUTVTbFF5Z29vZFZ5YTNJOW9lUXA2QzRPQ3Nsek5Fd2JaYjd5YUF0ZmZGaDJJQkhCWUQxQVpWaXhCNWkzcHZpblQyUnlRM3V1cU5DbG1fbzhoMVdiLXNHdzZqVnAydzlXNFNlQUJocXhrQTkycGNkTFNCZnM2ZzhSRXFDWC1YQVpQajlSSUU2WFBiYmtLTGJ5OA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPajRrYjl0MWpQWjlOa3Rad1VlYXkzZDZmVTB5dFhRSVNRQnB6WnBsNmFtRjVmd21SVzlIVzMwdnRweXFCV3VObTdWTTBlaHg2YnpsSDRHZjlYZEZ4R2VIMWdYNHVKT2hCV1YtUE83TVdiaWVjN3R2azIzMFhaN1VuMlpHcDB2Y2xGUnRMdUl3QXJwWUtidmdEdkhKQ2R4N29mcGhWdE9VV2dWc3Y3TGc?oc=5",
    "n": 13,
-   "text": "Launch headline, Dec 2026: \"Mahindra Beacon 7-Seater EV – Expected Price, Launch, Features & More\" (India Car News)."
+   "text": "Launch headline, Dec 2026: \"Tata Safari EV launch likely on January 13, 2027, Here’s what to expect\" (Industry Odisha)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTC1saENxd2w1QXpHdUJ4dFRIWHVHTFkydkl4VkFwV2JHdG40d3MwRWcwMUJfWU56d1c3c3VPNGw1c0xWZ2MzVkgyWlJ4OXp2VDBYZHJpVmZDNjVsR0lTRHlKYTBhRW5QT05ZUjdBaGZiak9BN3dZOFRmWHNoakFjSWIySXhxb2QydXZMeDQ1ZzNqMTNYUU1J?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQTJnMVJNTWlzYWlOOGozYkxGdUtoVF9kTUVibEoyYzJrV1lkVUozOVRGODgySjFnMFRTd21TSzJvVk0wcEtHWnFhNlZYWGpWcHlSN3F6R3NSOTk4Sk1fblhlTlU0QW1fWExXSzdJanpTS2x3dW1FSjNNQ1NkUkxqT2diemdYQkctVDVscHR4U0ZkLURrTV84YVZCeVNqOUtYRUpRLVF6ZXh3WmxTbVVYdzhMajJhOXhTLXAwZ3RkaEk0dw?oc=5",
    "n": 14,
-   "text": "Launch headline, Dec 2026: \"Volvo to launch ES90 sedan and EX60 SUV in India\" (NewsBytes)."
+   "text": "Launch headline, Dec 2026: \"Mahindra Beacon, Safari EV to Creta Hybrid & More | Biggest EV & Hybrid Car Launches of 2027\" (CarWale)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMk5LRmVFYXJESGhPcjZMemtFdVhFWDNyZnRHeUhIeF93TFVVOC1WUldQdTBkYzZ6b3RmWUdibDZDWERDN2R3VGVWTVFoX1ozcTVieERDLXBmQnZvUXV2MXVNMEFiOXpTQ3BmS0RGeG5Ub1lOUzdKZWNPVWtmdnlYemxjT0YteHQ4eWVUVjhzVC15bHgtWURzaFlVZlZHQl9meE1EeW1vdEdsRkY0ak5VUUJSNWIwaXBYc0M4dERHVG1PbmRpMEJHZ09LRkhiSEJJRHfSAdIBQVVfeXFMUDJOS0ZlRWFyREhoT3I2THprRXVYRVgzcmZ0R3lISHhfd0xVVTgtVlJXUHUwZGM2em90ZllHYmw2Q1hEQzdkd1RlVk1RaF9aM3E1YnhEQy1wZkJ2b1F1djF1TTBBYjl6U0NwZktERnhuVG9ZTlM3SmVjT1VrZnZ5WHpsY09GLXh0OHllVFY4c1QteWx4LVlEc2hZVWZWR0JfZnhNRHltb3RHbEZGNGpOVVFCUjViMGlwWHNDOHRER1RtT25kaTBCR2dPS0ZIYkhCSUR3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSGFhQmFHakxodmdIUlhfNFZPMDRSWnpzUTRvWVlLa2lTbEpaT29LcTk2R21selFLS213c2cxSDVMMThBZTBTN2RYaDB2S1hWRHg4R05tUHB5bnIzRXY1UlNLVU9taGF0RzMyZktqTmVsVUJ1NzM2X0VRM3hxWjE0Ukp1MXY2Uk5GTTE1aHNVbUczNVBJQThvTjZPVlcxQzBtaVFBbzEtMTVPQVBzcHdzZ0FyaXlLTW4wVDZ6RGJXam1xRmgyU3ZteHF4UmdQLTdmVmI2TGN2c2Z3V2RIM1psUzR2RkI2ZnB3MDlZWFc2eXJUNHhqVzJGS0g1cEhBOTFTZ0UwbEVnR3dLV09RVkZMY3VBY2d6QlZvUmlmZjdocHRqUjhTM2xRejdfVm82UVpBZDZB0gHwAUFVX3lxTFBfTWx0UE5jdG1qTFh6SkkzSVlRZzZJRGRwMTVHMVlwTmt0NzFXMVVVVXBMeDR3V2xPeTNJZ3NLcWtycXZxRkRmN010eFU0dWpyWmRxNE5zdW0yR3huMVNjQWljemFPU2ptMHJNTzdDaGNFSVZLa0NqbFRseGhsVVNZcDFTV1lWN3FtTk5aYzVJeHBKUGE1eTdRLVcyVExHQXFiN0Q0WUFlNWI2ajhXQUlxNUJXTXNlUmNTZ2xOQ2tLTVIxYS1aWVQ1d01pajk3N0M0VXBRTGJNQVE1a0RaVmNYVE8yNmFacWhlcmE0Q3FsNA?oc=5",
    "n": 15,
-   "text": "Regulation headline, Dec 2026: \"India's new used-car rules from January 2027: What changes for buyers, sellers and dealers\" (CNBC TV18)."
+   "text": "Regulation headline, Dec 2026: \"CAFE norms, EV adoption and technology shifts to shape India's auto Inc in 2027, say experts\" (ET Auto)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd19SZWtMR1J5aEFRSlBjeDFhdkVFQjFYX3F4UnBFNGJKT0dJeFRCaVl2d3hEbzJuMlFUZXpoV3lZYjhkZU80bUFIcTVVM3djLVRlYkp4YmIycXI1a2s5MzVCeHRCU1VGQWJ5WlhTQWZGdG4xOER3NnV4aXFLcXR0bGpXRldFdDlDdDBlTzNIekF5R1A4LWFVdkpzQXNuQV94cjhVRUU3QlNrc3Z2TVlsYlBBUFBNaksydjlDaXVRajJJQkE0a3lvbEF4VDZTNllXLVZOOA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTZ0MGc3UEVVMTBYbUQ1WUdUbzNEVmtBZDhVcm5zTXZZMjUyeWVtWDhwUlowY3Z0VWhmSjlBMDlfUDNZa1ZiZVVMbU8yOFZiYWhTZ2t5bVZ0b2FhbTRFa0VsZ0VLNUNwTkdEb0ozSmg1QlBOeUdWeGhsSjk5Qk5hWnhodWxsbzRjQTAyQzNkZ0U3dzcxU2ZVeWpYeEdZM2hvV1g2WVN1UHZQRnhvcHhDbnZDOFhESUtCMUxzcHJjWV84VGvSAdABQVVfeXFMUEJ2Wi1peHFQRDBlNnVhaXROTFdMcTZCd3ZxbjlQMjB2WlZ2M1g4MWNTZm4tcmIwemNZQUFEeXEzSzk0ZWlDQzlrTWJHMk13NDMzWU9BSVAzaU1VVEcxQXdDbnI5MW1ycHlhckR5U1ZrVHRNb2JRZEhYTVFmbzl0QVVwZXV0cGZBci1CelJoMkxLbEo2ZklHMVpoV3JkWExGQ01zQ000WUJxRHlRemgwaU1tUUpFUFIwSFRKejZLYWJqdjBkQmpyYWZlTVdwb0JtMA?oc=5",
    "n": 16,
-   "text": "Regulation headline, Dec 2026: \"Zomato, Swiggy, Blinkit Riders May Need Yellow Plates, Pay Fees Under Maharashtra's Bike Taxi Rules\" (NDTV Profit)."
+   "text": "Regulation headline, Dec 2026: \"Centre’s new used-car rules put resale value of some models at risk\" (The New Indian Express)."
   },
   {
    "link": "#entrants",
    "n": 17,
-   "text": "In the last 12 months the database holds 90 funding, M&A or IPO headlines and 140 new brands named for Mobility and automotive."
+   "text": "In the last 12 months the database holds 106 funding, M&A or IPO headlines and 168 new brands named for Mobility and automotive."
   }
  ],
- "facts_hash": "18a2d0814733",
+ "facts_hash": "0256292e3cc8",
  "id": "mobility",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -97,34 +97,56 @@
     1,
     2
    ],
-   "text": "Research output on Indian consumers of Mobility and automotive changed +74% in the last 3 years vs the 3 before, while readership of the English Wikipedia article 'Automotive industry' fell -36%."
-  },
-  {
-   "facts": [
-    3
-   ],
-   "text": "Factors research findings name most often as drivers of buying are sustainability and ethics (325 papers), price and affordability (296 papers), quality and performance (252 papers), and income, age and demographics (189 papers)."
+   "text": "Research output on Mobility and automotive changed +118% in the last 3 years vs the 3 before while readership of the English Wikipedia article 'Automotive industry' dropped -38%."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Ola (48), Honda (41), Uber (36), Hyundai (29), JSW (25), and Tata (22)."
+   "text": "Companies named most often in business headlines are Honda (56), Ola (51), Uber (44), Tata (31), Hyundai (30), and JSW (29)."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands called out in the last 12 months are Mahindra UDO (Feb 2026), UDO (Feb 2026), Bajaj Auto (Feb 2026), Bharat Taxi (Feb 2026), Reliance (Jan 2026), and Roadgrid (Jan 2026)."
+   "text": "New brands include Mahindra (Feb 2026), WEGO P9018 (Feb 2026), Bajaj Auto (Feb 2026), Bharat Taxi (Feb 2026), Reliance (Jan 2026), and Roadgrid (Jan 2026)."
   },
   {
    "facts": [
     6,
     7,
-    8,
-    9
+    8
    ],
-   "text": "Recent headlines mention an IPO for a battery-swapping company with ₹1,650cr (NewsBytes), Battery Smart taking an IPO route to fund expansion (Indian Retailer), and Dynolt raising $5 Million for R&D in EV charging (Mercomindia.com)."
+   "text": "Funding headlines mention Indian electric two-wheeler startup Bounce raises $27 million, Eicher Acquires 4.8% Stake in Electric Two-Wheeler Rental Firm Bounce, and Bounce Attracts Rs 240 Cr Investment to Scale EV Rental Operations."
+  },
+  {
+   "facts": [
+    9,
+    10
+   ],
+   "text": "M&A headlines note JAKSON Group acquires electric mobility company Altigreen and Tech3 | EV funding revs up; Indian VC fundraising nearly halves in 2026."
+  },
+  {
+   "facts": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "text": "Launch headlines cover India's electric car lineup expands with EV launches in 2027, Tata Safari EV launch likely on January 13, 2027, and Mahindra Beacon, Safari EV to Creta Hybrid & More."
+  },
+  {
+   "facts": [
+    15,
+    16
+   ],
+   "text": "Regulation headlines state CAFE norms, EV adoption and technology shifts to shape India's auto Inc in 2027 and Centre's new used-car rules put resale value of some models at risk."
+  },
+  {
+   "facts": [
+    17
+   ],
+   "text": "In the last 12 months the database holds 106 funding, M&A or IPO headlines and 168 new brands named for Mobility and automotive."
   }
  ]
 }

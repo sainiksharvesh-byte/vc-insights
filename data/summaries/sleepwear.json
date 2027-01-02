@@ -1,16 +1,16 @@
 {
- "at": "2026-12-24T14:21:07+00:00",
+ "at": "2027-01-02T14:16:30+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Nightwear': 27,495 in the last 12 months, -12% vs the 12 months before; the median product changed -27%, so Sleepwear and loungewear did 16 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Nightwear': 27,078 in the last 12 months, -12% vs the 12 months before; the median product changed -31%, so Sleepwear and loungewear did 19 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "1 research papers on Indian consumers of Sleepwear and loungewear are in the database; 1 were published since 2024."
+   "text": "1 research papers on Indian consumers of Sleepwear and loungewear are in the database; 1 were published since 2025."
   },
   {
    "link": "#buying",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Sleepwear and loungewear."
   }
  ],
- "facts_hash": "1b335e5d55c8",
+ "facts_hash": "fed957f109f2",
  "id": "sleepwear",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,7 +56,7 @@
    "facts": [
     3
    ],
-   "text": "Research indicates that price and affordability are the most often cited drivers of buying for this category."
+   "text": "Research indicates that price and affordability are the most frequently cited drivers of buying for this category."
   },
   {
    "facts": [
@@ -65,20 +65,20 @@
     6,
     9
    ],
-   "text": "While Etihad, McLaren, and Air India have launched limited-edition loungewear in late 2026, no new brands or funding headlines appear in the last 12 months."
+   "text": "While airline-related headlines mention Etihad, McLaren, and Air India launching limited-edition loungewear in late 2026, no funding, M&A, or IPO activity has been recorded in the last 12 months."
   },
   {
    "facts": [
     7,
     8
    ],
-   "text": "Previous coverage from Sep 2024 highlighted homegrown labels changing the sleepwear game, and Mar 2023 noted Kuhoo by Priya Bansal aiming for expansion."
+   "text": "Previous coverage from Sep 2024 and Mar 2023 highlighted homegrown labels like Kuhoo by Priya Bansal as active players in the sleepwear market."
   },
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Interest appears stable relative to other products as this category outperformed the median product by 16 points despite a -12% drop in Wikipedia readership."
+   "text": "However, the database contains only one research paper on Indian consumers of Sleepwear and loungewear published since 2025."
   }
  ]
 }

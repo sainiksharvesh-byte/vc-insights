@@ -1,16 +1,16 @@
 {
- "at": "2026-12-16T02:14:34+00:00",
+ "at": "2027-01-02T13:33:10+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Facial mask': 9,848 in the last 12 months, -25% vs the 12 months before; the median product changed -27%, so Face masks and packs did 2 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Facial mask': 9,633 in the last 12 months, -26% vs the 12 months before; the median product changed -31%, so Face masks and packs did 5 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "11 research papers on Indian consumers of Face masks and packs are in the database; 1 were published since 2024. Research output on the topic changed -64% in the last 3 years vs the 3 before."
+   "text": "11 research papers on Indian consumers of Face masks and packs are in the database; 0 were published since 2025. Research output on the topic changed -76% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Face masks and packs."
   }
  ],
- "facts_hash": "cef034e04910",
+ "facts_hash": "c15d86fd1520",
  "id": "face_mask",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -56,13 +56,13 @@
    "facts": [
     1
    ],
-   "text": "In the last 12 months, readership of the English Wikipedia article 'Facial mask' was 9,848, which is -25% vs the 12 months before."
+   "text": "In the last 12 months, readership of the English Wikipedia article 'Facial mask' was 9,633, which is -26% vs the 12 months before."
   },
   {
    "facts": [
     2
    ],
-   "text": "Research output on the topic changed -64% in the last 3 years vs the 3 before, with only 1 research paper published since 2024 out of 11 total papers in the database."
+   "text": "Research output on the topic changed -76% in the last 3 years vs the 3 before, with 0 papers published since 2025."
   },
   {
    "facts": [
@@ -81,7 +81,7 @@
     5,
     6
    ],
-   "text": "Launch headlines from Dec 2026 mention 'Swiss Beauty Care Introduces De-Tan Face Pack, Offers 15-Minute Skincare Treatment' and Spinz launching a new TVC for De-Tan Face Pack in Nov 2026."
+   "text": "Launch headlines from Dec 2026 mention 'Swiss Beauty Care Introduces De-Tan Face Pack, Offers 15-Minute Skincare Treatment' and Spinz launching a new TVC for De-Tan Face Pack."
   },
   {
    "facts": [

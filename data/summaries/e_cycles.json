@@ -1,16 +1,16 @@
 {
- "at": "2026-12-25T13:27:50+00:00",
- "dropped": 0,
+ "at": "2027-01-02T13:28:34+00:00",
+ "dropped": 1,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'E-bike': 11,437 in the last 12 months, +64% vs the 12 months before; the median product changed -27%, so Electric cycles did 91 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'E-bike': 14,458 in the last 12 months, +232% vs the 12 months before; the median product changed -31%, so Electric cycles did 263 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "13 research papers on Indian consumers of Electric cycles are in the database; 9 were published since 2024. Research output on the topic changed +150% in the last 3 years vs the 3 before."
+   "text": "13 research papers on Indian consumers of Electric cycles are in the database; 6 were published since 2025. Research output on the topic changed +125% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: EMotorad (7), Mercedes-Benz India (2), Yulu (2), Viper (2), Motovolt (1), URBN X (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: EMotorad (9), Mercedes-Benz India (2), Yulu (2), Viper (2), Motovolt (1), URBN X (1)."
   },
   {
    "link": "#entrants",
@@ -68,7 +68,7 @@
    "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 10 new brands named for Electric cycles."
   }
  ],
- "facts_hash": "a6fa9e3ab731",
+ "facts_hash": "3f634cfd52aa",
  "id": "e_cycles",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -76,52 +76,25 @@
    "facts": [
     2
    ],
-   "text": "Research output on Indian Electric cycles changed +150% in the last 3 years vs the 3 before, with 9 of the 13 research papers published since 2024."
+   "text": "Research output on Indian Electric cycles changed +125% in the last 3 years vs the 3 before, with 6 of the 13 research papers published since 2025."
   },
   {
    "facts": [
     3
    ],
-   "text": "According to research findings, price and affordability (7 papers), sustainability and ethics (6 papers), income, age and demographics (4 papers), and quality and performance (4 papers) are the most often named drivers of buying."
+   "text": "According to research findings, price and affordability (7 papers) and sustainability and ethics (6 papers) are the most often named drivers of buying."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include EMotorad (7), Mercedes-Benz India (2), Yulu (2), Viper (2), Motovolt (1), and URBN X (1)."
+   "text": "EMotorad (9), Mercedes-Benz India (2), Yulu (2), Viper (2), Motovolt (1), and URBN X (1) are the companies named most often in business headlines in the last 12 months."
   },
   {
    "facts": [
     5
    ],
-   "text": "New brands named for Electric cycles in the last 12 months are Nexzu Mobility (Aug 2026), Yulu (Aug 2026), EMotorad (Apr 2026), Arcus (Apr 2026), Airborne (Apr 2026), and Reliance (Jan 2026)."
-  },
-  {
-   "facts": [
-    7,
-    8
-   ],
-   "text": "Funding headlines from Aug 2026 report that Indian e-bike rental startup Yulu raises $93 mln to help fund expansion."
-  },
-  {
-   "facts": [
-    9,
-    10
-   ],
-   "text": "Launch headlines from Dec 2026 include EMotorad launches BMX-inspired Terra electric cycle at ₹24,999 and Motovolt launches URBN X e-bike at ₹58,000 with claimed 100 km+ range."
-  },
-  {
-   "facts": [
-    11,
-    12
-   ],
-   "text": "Launch headlines from Nov 2026 include EMotorad Launches Heritage Electric Cycle: India's Iconic Cycle Returns in a Modern EV Avatar and EMotorad Launches Heritage Electric Cycle With 350W Motor, Up To 35 Km Range."
-  },
-  {
-   "facts": [
-    13
-   ],
-   "text": "In the last 12 months the database holds 3 funding, M&A or IPO headlines and 10 new brands named for Electric cycles."
+   "text": "New brands include Nexzu Mobility (Aug 2026), Yulu (Aug 2026), EMotorad (Apr 2026), Arcus (Apr 2026), Airborne (Apr 2026), and Reliance (Jan 2026)."
   }
  ]
 }

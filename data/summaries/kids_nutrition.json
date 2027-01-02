@@ -1,11 +1,11 @@
 {
- "at": "2026-12-15T00:38:44+00:00",
+ "at": "2027-01-02T13:49:29+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#research",
    "n": 1,
-   "text": "1 research papers on Indian consumers of Kids' nutrition are in the database; 0 were published since 2024."
+   "text": "1 research papers on Indian consumers of Kids' nutrition are in the database; 0 were published since 2025."
   },
   {
    "link": "#players",
@@ -23,9 +23,9 @@
    "text": "Funding headline, Oct 2026: \"{Funding Alert} Children's Nutrition Startup As You Asked Raises Rs 45 Lakh in Pre-Seed Round\" (Indian Retailer)."
   },
   {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVU82T2haYm5LQ2hPZ3ZTRDVTOGhveW1KQjdvYVJDSUY5dkc0bVZNYnBjenVlQzFlUXJSNjk4Z0lxeElobDRLMzVtRmhXV1FvREVPbEhmUHgyM1NZdmNiWHdfOWNtUzN4X3hGVkd3eUpvR0J1U0wzZGEyMnhkZk1UcEZjN2Uya25jQXdQc3RTa2hDWEQ5Qkp5cDhQVVpDM0pOakhWUXVEYXpqS2ZrcENRZ2hjMkFvYW0zamtfWUUyX21DX3M?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNalV3b2dDNWNYUlFTUFdVb2k4OTh6cm5TUDNNSk1Pb3dZOTQxMjhSS3BDOUNjeTdZcGM1eHJ6TmtHNkZmS1U1LVdQQy1NN2I3QWdoMWk3czBFWGJsUVVrb0hZSFJBVnNIWV9BRUxwMU95ZkZmamF3Q2NuUmdrMTZhZVZKa0xGMU0ySmRUWUZOTkg5RXpOLU9ub3dsUEU5TWw2TWVsX1llT2FVTW9vbTItNlN3Z2MtWi1JZ3hDWkFmd0xJRkRISGtWVk5IVQ?oc=5",
    "n": 5,
-   "text": "Regulation headline, Dec 2025: \"Best 5 Kids Nutrition Brands in India Growing With Clean Label Claims\" (Indian Retailer)."
+   "text": "Regulation headline, Dec 2026: \"Best 5 Kids Nutrition Brands in India Growing With Clean Label Claims\" (Indian Retailer)."
   },
   {
    "link": "#entrants",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 1 funding, M&A or IPO headlines and 1 new brands named for Kids' nutrition."
   }
  ],
- "facts_hash": "9a8e2d7319db",
+ "facts_hash": "ed001b374170",
  "id": "kids_nutrition",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -52,15 +52,15 @@
   },
   {
    "facts": [
-    1
+    5
    ],
-   "text": "One research paper on Indian consumers of Kids' nutrition exists in the database, but zero were published since 2024."
+   "text": "A headline from December 2026 notes that five kids nutrition brands are growing with clean label claims."
   },
   {
    "facts": [
     6
    ],
-   "text": "In the last 12 months, the database holds one funding headline and one new brand named for Kids' nutrition."
+   "text": "The database holds one funding, M&A or IPO headline and one new brand for this category in the last 12 months."
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
- "at": "2026-12-25T13:29:55+00:00",
+ "at": "2027-01-02T13:30:56+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Electrolyte': 129,303 in the last 12 months, -36% vs the 12 months before; the median product changed -27%, so Electrolyte and hydration drinks did 9 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Electrolyte': 123,429 in the last 12 months, -36% vs the 12 months before; the median product changed -31%, so Electrolyte and hydration drinks did 5 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "13 research papers on Indian consumers of Electrolyte and hydration drinks are in the database; 4 were published since 2024. Research output on the topic changed +21% in the last 3 years vs the 3 before."
+   "text": "13 research papers on Indian consumers of Electrolyte and hydration drinks are in the database; 4 were published since 2025. Research output on the topic changed +44% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -48,7 +48,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 3 new brands named for Electrolyte and hydration drinks."
   }
  ],
- "facts_hash": "207f40a7ea87",
+ "facts_hash": "c6fa65611d41",
  "id": "electrolytes",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -57,7 +57,7 @@
     1,
     2
    ],
-   "text": "Research output on Indian consumers of Electrolyte and hydration drinks changed +21% in the last 3 years vs the 3 before, while Wikipedia readership for 'Electrolyte' dropped -36% over the last 12 months."
+   "text": "Research output on Indian consumers of Electrolyte and hydration drinks changed +44% in the last 3 years vs the 3 before, while Wikipedia readership for 'Electrolyte' dropped -36%."
   },
   {
    "facts": [

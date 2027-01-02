@@ -1,55 +1,112 @@
 {
- "at": "2026-12-05T15:15:20+00:00",
+ "at": "2027-01-02T13:19:49+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Virtual restaurant': 90,174 in the last 12 months, -4% vs the 12 months before; the median product changed -27%, so Cloud kitchens did 23 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Virtual restaurant': 82,915 in the last 12 months, -11% vs the 12 months before; the median product changed -31%, so Cloud kitchens did 20 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "4 research papers on Indian consumers of Cloud kitchens are in the database; 4 were published since 2024."
+   "text": "11 research papers on Indian consumers of Cloud kitchens are in the database; 6 were published since 2025. Research output on the topic changed +178% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
    "n": 3,
-   "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); brand image, trust and loyalty (3 papers); innovation and new features (2 papers); sustainability and ethics (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); innovation and new features (3 papers); brand image, trust and loyalty (3 papers); convenience and availability (2 papers)."
+  },
+  {
+   "link": "#players",
+   "n": 4,
+   "text": "Companies named most often in business headlines in the last 12 months: Wow! Momo Foods (1), Drip Burger (1), Dumrooh (1), Dil Foods (1), FreshMenu (1), Salad Days (1)."
   },
   {
    "link": "#entrants",
-   "n": 4,
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cloud kitchens."
+   "n": 5,
+   "text": "Brands the news calls new in the last 12 months: Dumrooh (Dec 2026), Zomato (Mar 2026)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3YzZ1NRdTdWeHV5LWpFTE9CQlU0X3hrLUFFbW9PcG5CcFlqYzdDdjFvR3RfREZwbm1GeDg3Vy1DT2xUQWRzdXlLajVTQi1Ed0V1LThRYVR3Z2MtUERybnpIZlVNNWdpbGhMcEhPT0p6QnZoQ0NQcWNrSjI4TWVIRnVMYWNWQ19xWTJQdC1B?oc=5",
+   "n": 6,
+   "text": "M&A headline, Jul 2026: \"Exclusive: Dil Foods In Talks To Acquire Cloud Kitchen Pioneer FreshMenu\" (Inc42)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTG9FQVo0RmYwLWswY29aamxtOGxhRjNZTlpGTVJzWEpZNFhSUmZCaUYtLS1nYmhUYzVmXy1rNVJSNFMtZUItWWhleno1U0VYSk1KZmNoVFI2U3BCTEJyY2U5MHdIM0o3N29TUWxqTktnVDhNN3ZhaDVqNkZFU1F3VnFFSk5RM3ZBaHJ2SFZoQUNzcU9Cd3hmZlJwcnpnOVBLdUhIM0hfWUJTOS0zcDlEeTJyRnI4UmlJdlRjVTczUXQyTDFELXZuMGR4bUVoV2U4eExDZnhOU0FRTHphckZpaFFTT19HXzEtQ0NwVFFJREVScGt0TzQ0NWtxTXBvMzR5QWfSAYcCQVVfeXFMTnZFSHZqZHliQzhQbEVDM09zYUZJVW1iTS16RWxUTThnZmJrY0lqNWN4U0pGNHFDZXJuV0ZTdkc1RzJ2bFZ2Q3ZkRE9nVDY1M3Fmb24wSUtuVlE2bFFucDJvU3JFSnF2QkhtajBRMjhiUFRkc1E1UF90a0lFRnN1SW1DYlIzNnZ4dElwMHh3RVdJWW1NaF9lZjMzaUlkanpZeENfZUw1MU1mMC10dWxUc0wzWEwxMTJfTzdobjFxRzhfblN0RGpmelFqOXZELTFKOHVwN2dMS2RBRHpJOUNtUkdHTEhoeVdHSlNKVVRhS1hkaFNNajh3Z1R1OEk2V2R2MXRwcFNhUUE?oc=5",
+   "n": 7,
+   "text": "IPO headline, May 2026: \"IPO calendar: A cloud kitchen brand among 4 companies to launch public offers this week; check details\" (The Economic Times)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQkc3ZF9JYWRYQ2dGcVNNcG1HZnZZNFpTdmJRTVF2c1RHdGpucS1WclAyd21uSy1GMG1iYXNqRG9ZUDFXbXlJQUZ2WEhJcHZreU50WFRHRlVLV0s5TjRpSk9nRVJpaGtNQmVjUWxSRmtIcWY0X0ZZcGswVUNhcUZxSE1QN3NyTjVyMXZCeEUyQU94V1pNME9WYUU0Tk9uREFObFRuNmxJLTNwOVU4Snp5N0pEOUFiTGhFYTF5WHZFU1ZfRENxSzVQUmtZd2ZSN2lvQUdRYzBqY29aZG8xLWVyTDRxUTFmdDd5dXkxai1rc1B3Skp3OW5RTmpxUC1TM0E3bFBtTzFlZkw0Tk8zOW8tWG1iTdIBmAJBVV95cUxOU09nQXluT3paNGJSZjBONEVNbXI0MDJWa0Y2aGRnT19DYzJfMUJtVWVaT19scmVBWTFaMGhUU2hNN1JUUGtLTXJmZGdNOEFFdDc3dEZxQXBiYkxBYjV3WFpYdFUyeGdQUk1VdHlpV2NNUWFaRGNzMWlOb0x1cFJVTndlS2ZBM2k5M0duVTZ5UzdwbWMxN0toMng2SVdfZmg3elpiVGF1b1lKTWh2Tm8xRDk5ZUpsOGFwU3hGVXpBN2d0M2pTSkNxQ1p5djk1VWR3Zm5PRGlSSHVQTEMwVjVLZFJIX2VoRDN4QVcyT1BxVGkyRWZxUXlYMmliWDdlcERhUUdDV29Lc1dtSkVOWFQ5NzhUSExKNWJD?oc=5",
+   "n": 8,
+   "text": "Launch headline, Dec 2026: \"Wow! Momo Foods enters burger segment with cloud kitchen brand Drip Burger across eight cities\" (ET Retail)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZU5JUklUZGQ4aktNdHg3eFBNemhhU01xZlVjaEJjbENDMl9oa3V4STh5anBDLWplandmbnRWelFUS2hsZnZwejJzNG9LOTVzbExuRWhYRFdtY19ETHNObUlGNFJXZ1Y0YjhobFpCLUFmOVRIN3hOWkM4b2MyR1VFU1JsSzFscU9jZzRJVWkzalB5R05la3NrVXBjRkY5UmFKX1dKZdIBqgFBVV95cUxPNWF2WjFta2w5d0VvX191LVJOcERwZnc0UWhHMlhGUTdZMnN1akxDLWNsWlRka1JoWGRYRWFGemFGSWwtZE1KVkRnaGpRdjdnaDFrakx1NGxPOGt5eWNKVDc4TmVvSW5LRnhyTm5rN0hzV1Q5VmRSd0tFRmRVU1ljdXBEUGd5TVlpaTVQUWN5RGpoSDR0amhTS05sbUxwNnhIQWc4YTZMMm9Ndw?oc=5",
+   "n": 9,
+   "text": "Launch headline, Dec 2026: \"Jr NTR Launches Dumrooh, A Hyderabadi Biryani Cloud Kitchen In Delhi\" (Curly Tales)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZVdxeklsTldTV0QzbmRncG5MUlBVUy1NMlMwdnI0NjRxLXl6REE1NmRwUDdhcERBdUZPZjRkVXhpS2NEclRwa3VCMDlFaFMxS3M5b3U5bk1ySE1hUnNqMGtQcGYzbDhhTFdfd1FOczk2by1zRlIyZFBSVDBsd001bUJBaUFzSnI4UGlQcEVEM25uTE1BR0FRNTcwWFp4TTJkVkxqVU1YbWFWSy1OX3h4RVREUUZhQ3hDdXA5b1hGZkN3VWltRVN4MUV3c2RMUjVfSXpYNFZKSlhnUWhrZU9J?oc=5",
+   "n": 10,
+   "text": "Regulation headline, Nov 2026: \"FSSAI licences of eight cloud kitchens cancelled in Hyderabad\" (facilities.economictimes.indiatimes.com)."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYmJwWE9NcF9MYnhYcjA4Wlo3Tk9ZU0otMHR3Nnh3X25pVzFZZW9INUNWV0dRR2RLNTVuZ1lmSHA4NkJmLWpJRDUzQlJEbGREeTFXWk02RS1Sem5NWjczcTVNVmdWN2lUdVJyYzVuZjhFeTJ4NXk5Y3BSTjhMbTQ2Y1A4STF1X09WR1FVNFZuMEdFVlYzdXpVUlJDdUxPRW5XMmV6d1kzX0FqU2ZvbnVYanFPdXJMc0tSLVNkZF9nZDUyRnZFSGo3aVNndEdiYklDcTZvdnQ0Q090UGswRVNHctIB5wFBVV95cUxQNm5BaU45ME5rX1gwSnYyd0U2TTFPZW52QWVBYmRJMkdXTnhkSkQ0bU5sREZGVUtPMDFuVng1N09ZZDZqdGN5VjVmN1ZWZ0pkdmVHNTkyYi1hV0tRc0xxVV9xWkxkcXAxV29SNkZrOUZKb0piSFFURW1leTJGbnlCSlVMRlFoazgxQUtyaS1lYVFuSHlDQjBKeFlmMm1jalVCR0pMNnR5T1RlOVI4XzVLUkFkajB5bzkyV0xCeFpxWnkxSV9jTVJHa2hmbGlpTVItaGNXVGVhYVFJYU1pb001LWw0TmNEWlU?oc=5",
+   "n": 11,
+   "text": "Regulation headline, Dec 2025: \"Blinkit cloud kitchen slapped with Rs 5 lakh fine for waste and plastic violations\" (The Indian Express)."
+  },
+  {
+   "link": "#entrants",
+   "n": 12,
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Cloud kitchens."
   }
  ],
- "facts_hash": "543feebd2ca7",
+ "facts_hash": "43f3cc774109",
  "id": "cloud_kitchens",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1
+    2
    ],
-   "text": "Readership of the English Wikipedia article 'Virtual restaurant' was 90,174 in the last 12 months, -4% vs the 12 months before; the median product changed -27%, so Cloud kitchens did 23 points better than a typical product."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Cloud kitchens."
+   "text": "Research output on Indian consumers of Cloud kitchens changed +178% in the last 3 years vs the 3 before, with 6 papers published since 2025 out of a total of 11 research papers."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying: health and safety (3 papers); brand image, trust and loyalty (3 papers); innovation and new features (2 papers); sustainability and ethics (2 papers)."
+   "text": "Factors research findings name most often as drivers of buying include health and safety (3 papers), innovation and new features (3 papers), brand image, trust and loyalty (3 papers), and convenience and availability (2 papers)."
   },
   {
    "facts": [
-    2
+    4
    ],
-   "text": "4 research papers on Indian consumers of Cloud kitchens are in the database; 4 were published since 2024."
+   "text": "Companies named most often in business headlines in the last 12 months are Wow! Momo Foods (1), Drip Burger (1), Dumrooh (1), Dil Foods (1), FreshMenu (1), and Salad Days (1)."
+  },
+  {
+   "facts": [
+    5,
+    8,
+    9
+   ],
+   "text": "Recent activity includes a launch headline, Dec 2026: 'Wow! Momo Foods enters burger segment with cloud kitchen brand Drip Burger across eight cities' (ET Retail), a launch headline, Dec 2026: 'Jr NTR Launches Dumrooh, A Hyderabadi Biryani Cloud Kitchen In Delhi' (Curly Tales), and brands the news calls new in the last 12 months: Dumrooh (Dec 2026), Zomato (Mar 2026)."
+  },
+  {
+   "facts": [
+    6,
+    7,
+    10,
+    11
+   ],
+   "text": "Market developments include an M&A headline, Jul 2026: 'Exclusive: Dil Foods In Talks To Acquire Cloud Kitchen Pioneer FreshMenu' (Inc42), an IPO headline, May 2026: 'IPO calendar: A cloud kitchen brand among 4 companies to launch public offers this week; check details' (The Economic Times), and regulation headlines such as Nov 2026: 'FSSAI licences of eight cloud kitchens cancelled in Hyderabad' (facilities.economictimes.indiatimes.com) and Dec 2025: 'Blinkit cloud kitchen slapped with Rs 5 lakh fine for waste and plastic violations' (The Indian Express)."
+  },
+  {
+   "facts": [
+    12
+   ],
+   "text": "In the last 12 months the database holds 2 funding, M&A or IPO headlines and 2 new brands named for Cloud kitchens."
   }
  ]
 }

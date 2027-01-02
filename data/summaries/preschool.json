@@ -1,16 +1,16 @@
 {
- "at": "2026-12-23T13:45:33+00:00",
+ "at": "2027-01-02T14:10:31+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Preschool': 91,071 in the last 12 months, -30% vs the 12 months before; the median product changed -27%, so Preschools and daycare did 3 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Preschool': 83,220 in the last 12 months, -34% vs the 12 months before; the median product changed -31%, so Preschools and daycare did 3 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "12 research papers on Indian consumers of Preschools and daycare are in the database; 5 were published since 2024. Research output on the topic changed +37% in the last 3 years vs the 3 before."
+   "text": "12 research papers on Indian consumers of Preschools and daycare are in the database; 4 were published since 2025. Research output on the topic changed +74% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -43,7 +43,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 1 new brands named for Preschools and daycare."
   }
  ],
- "facts_hash": "075cd7a82fe6",
+ "facts_hash": "c9e6dc376d5c",
  "id": "preschool",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -51,7 +51,7 @@
    "facts": [
     2
    ],
-   "text": "Research output on Preschools and daycare changed +37% in the last 3 years vs the 3 before."
+   "text": "Research output on Preschools and daycare changed +74% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
@@ -70,6 +70,12 @@
     5
    ],
    "text": "Brands the news calls new in the last 12 months include Raising Superstars (May 2026)."
+  },
+  {
+   "facts": [
+    6
+   ],
+   "text": "Regulation headline, Dec 2026: \"Maharashtra passes law to regulate private preschools, mandates registration and staff verification\" (ET Education)."
   }
  ]
 }

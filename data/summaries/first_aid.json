@@ -1,16 +1,16 @@
 {
- "at": "2026-12-27T12:57:12+00:00",
+ "at": "2027-01-02T13:35:54+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'First aid': 85,317 in the last 12 months, -51% vs the 12 months before; the median product changed -27%, so First aid and wound care did 24 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'First aid': 75,570 in the last 12 months, -54% vs the 12 months before; the median product changed -31%, so First aid and wound care did 23 points worse than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "10 research papers on Indian consumers of First aid and wound care are in the database; 5 were published since 2024. Research output on the topic changed +92% in the last 3 years vs the 3 before."
+   "text": "10 research papers on Indian consumers of First aid and wound care are in the database; 2 were published since 2025. Research output on the topic changed +91% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -68,7 +68,7 @@
    "text": "In the last 12 months the database holds 6 funding, M&A or IPO headlines and 5 new brands named for First aid and wound care."
   }
  ],
- "facts_hash": "aeb6d1a052c4",
+ "facts_hash": "3b525a95df2a",
  "id": "first_aid",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -76,28 +76,42 @@
    "facts": [
     2
    ],
-   "text": "Research output on First aid and wound care changed +92% in the last 3 years vs the 3 before."
+   "text": "Research output on First aid and wound care changed +91% in the last 3 years vs the 3 before."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are income, age and demographics (2 papers), quality and performance (2 papers), health and safety (1 papers), and sustainability and ethics (1 papers)."
+   "text": "Drivers of buying identified in research include income, age and demographics, quality and performance, health and safety, and sustainability and ethics."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include MedVital (3), Fibroheal (2), Dettol (2), The Hansaplast (1), Alkemi Growth Capital (1), and Amrutanjan Health Care (1)."
+   "text": "Companies named most often in business headlines are MedVital (3), Fibroheal (2), Dettol (2), The Hansaplast (1), Alkemi Growth Capital (1), and Amrutanjan Health Care (1)."
+  },
+  {
+   "facts": [
+    5
+   ],
+   "text": "New brands include The Hansaplast (Dec 2026), Fibroheal (Jul 2026), MedVital (May 2026), MedVital Ventures (May 2026), and Amrutanjan Health Care (Apr 2026)."
   },
   {
    "facts": [
     6,
     7,
     8,
-    9
+    9,
+    10
    ],
-   "text": "Funding headlines from May 2026 and Jul 2026 mention Fibroheal raising Rs 14 Cr to expand advanced wound care technology and MedVital securing ₹18 Cr Funding to Expand Advanced Wound Care and Regenerative Aesthetics Portfolio."
+   "text": "Funding headlines include Fibroheal raising Rs 14 Cr in Jul 2026 and MedVital securing ₹18 Cr Funding in May 2026."
+  },
+  {
+   "facts": [
+    11,
+    12
+   ],
+   "text": "Other activity includes The Hansaplast introducing Washproof Printed Plasters in Dec 2026 and Fischer Medical Ventures securing CDSCO Import Approval in Jul 2026."
   },
   {
    "facts": [

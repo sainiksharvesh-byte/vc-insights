@@ -1,16 +1,16 @@
 {
- "at": "2026-12-21T14:39:59+00:00",
+ "at": "2027-01-02T14:18:08+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Glasses': 174,831 in the last 12 months, -17% vs the 12 months before; the median product changed -27%, so Spectacles and frames did 10 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Glasses': 159,446 in the last 12 months, -23% vs the 12 months before; the median product changed -31%, so Spectacles and frames did 8 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "10 research papers on Indian consumers of Spectacles and frames are in the database; 1 were published since 2024. Research output on the topic changed -8% in the last 3 years vs the 3 before."
+   "text": "10 research papers on Indian consumers of Spectacles and frames are in the database; 1 were published since 2025. Research output on the topic changed -36% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -33,7 +33,7 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Spectacles and frames."
   }
  ],
- "facts_hash": "95cd8e35a00c",
+ "facts_hash": "8c099a46c98c",
  "id": "spectacles",
  "model": "qwen3.5:9b",
  "sentences": [
@@ -41,25 +41,25 @@
    "facts": [
     1
    ],
-   "text": "Readership of English Wikipedia articles on glasses fell by 17% in the last 12 months, yet Spectacles and frames performed 10 points better than a typical product."
+   "text": "Readership of English Wikipedia articles on glasses fell by 23% in the last 12 months, yet Spectacles and frames performed 8 points better than a typical product."
   },
   {
    "facts": [
     2
    ],
-   "text": "Research output on Indian consumers changed -8% in the last 3 years, with only 1 paper published since 2024 out of 10 total papers in the database."
+   "text": "Research output on Indian consumers changed -36% in the last 3 years, with only 1 paper published since 2025 out of 10 total papers in the database."
   },
   {
    "facts": [
     3
    ],
-   "text": "Drivers of buying identified in research include income, age and demographics; health and safety; appearance, self-image and status; and perceived risk, privacy and security."
+   "text": "Drivers of buying identified in research include income, age and demographics (3 papers), health and safety (3 papers), appearance, self-image and status (2 papers), and perceived risk, privacy and security (1 papers)."
   },
   {
    "facts": [
     4
    ],
-   "text": "Companies named most often in business headlines are Google, Audio Glasses, and Meta."
+   "text": "Companies named most often in business headlines are Google (1), Audio Glasses (1), and Meta (1)."
   },
   {
    "facts": [

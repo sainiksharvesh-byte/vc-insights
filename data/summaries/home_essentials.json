@@ -1,16 +1,16 @@
 {
- "at": "2026-12-26T12:56:06+00:00",
+ "at": "2027-01-02T13:45:42+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Gift': 42,374 in the last 12 months, -16% vs the 12 months before; the median product changed -27%, so Home essentials, gifting and occasions did 12 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Gift': 36,426 in the last 12 months, -27% vs the 12 months before; the median product changed -31%, so Home essentials, gifting and occasions did 4 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "28 research papers on Indian consumers of Home essentials, gifting and occasions are in the database; 21 were published since 2024. Research output on the topic changed +18% in the last 3 years vs the 3 before."
+   "text": "28 research papers on Indian consumers of Home essentials, gifting and occasions are in the database; 15 were published since 2025. Research output on the topic changed +1% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -20,7 +20,7 @@
   {
    "link": "#players",
    "n": 4,
-   "text": "Companies named most often in business headlines in the last 12 months: California Almonds (2), Cadbury Celebrations (2), Blaupunkt (2), Audio India (2), Super Gifts (2), 360 ONE Asset (2)."
+   "text": "Companies named most often in business headlines in the last 12 months: California Almonds (2), The Joy That Lasts (2), Cadbury Celebrations (2), Blaupunkt (2), Audio India (2), Super Gifts (2)."
   },
   {
    "link": "#entrants",
@@ -83,51 +83,27 @@
    "text": "In the last 12 months the database holds 4 funding, M&A or IPO headlines and 8 new brands named for Home essentials, gifting and occasions."
   }
  ],
- "facts_hash": "1b40d7312d53",
+ "facts_hash": "92179881b089",
  "id": "home_essentials",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    1,
     2
    ],
-   "text": "Research output on Home essentials, gifting and occasions changed +18% in the last 3 years vs the 3 before, while readers of the English Wikipedia article 'Gift' did 12 points better than a typical product."
+   "text": "Research output on Home essentials, gifting and occasions changed +1% in the last 3 years vs the 3 before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readers of the English Wikipedia article 'Gift' were 36,426 in the last 12 months, -27% vs the 12 months before; the median product changed -31%, so Home essentials, gifting and occasions did 4 points better than a typical product."
   },
   {
    "facts": [
     3
    ],
-   "text": "Factors research findings name most often as drivers of buying are quality and performance (8 papers), price and affordability (7 papers), sustainability and ethics (6 papers), and income, age and demographics (6 papers)."
-  },
-  {
-   "facts": [
-    4
-   ],
-   "text": "Companies named most often in business headlines in the last 12 months include California Almonds (2), Cadbury Celebrations (2), Blaupunkt (2), Audio India (2), Super Gifts (2), and 360 ONE Asset (2)."
-  },
-  {
-   "facts": [
-    5
-   ],
-   "text": "New brands named in the news include Uno Minda (Aug 2026), Mewaz (Aug 2026), super.money (Jul 2026), Ishaari Gifts (Mar 2026), Happy Jhappi (Mar 2026), and Nurturing Green (Mar 2026)."
-  },
-  {
-   "facts": [
-    6,
-    7,
-    8
-   ],
-   "text": "Funding activity includes Home Essentials raising Rs 70 Cr in pre-Series B led by 360 ONE Asset, Swageazy raising ₹5.4 Crore from InfoEdge Ventures, and FNP eyeing an IPO in 2 years."
-  },
-  {
-   "facts": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "text": "Launches include CavinKare launching Premium Ice Cream Celebration Pack for festive gifting and sharing, GoldenAgers introducing Group Holiday Packages as a Travel Gifting Option for Parents, Batukbhai Sons Jewellers launching Ishwariya, and LG Electronics expanding its Indoor Gardening Range with Bonsai."
+   "text": "Factors research findings name most often as drivers of buying are quality and performance (8 papers); price and affordability (7 papers); sustainability and ethics (6 papers); income, age and demographics (6 papers)."
   },
   {
    "facts": [

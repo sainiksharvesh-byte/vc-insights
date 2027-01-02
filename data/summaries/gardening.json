@@ -1,16 +1,16 @@
 {
- "at": "2026-12-24T13:45:51+00:00",
- "dropped": 4,
+ "at": "2027-01-02T13:40:04+00:00",
+ "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Gardening': 90,808 in the last 12 months, +39% vs the 12 months before; the median product changed -27%, so Plants and gardening did 67 points better than a typical product."
+   "text": "Readers of the English Wikipedia article 'Gardening': 87,377 in the last 12 months, +39% vs the 12 months before; the median product changed -31%, so Plants and gardening did 70 points better than a typical product."
   },
   {
    "link": "#research",
    "n": 2,
-   "text": "16 research papers on Indian consumers of Plants and gardening are in the database; 12 were published since 2024. Research output on the topic changed -18% in the last 3 years vs the 3 before."
+   "text": "16 research papers on Indian consumers of Plants and gardening are in the database; 7 were published since 2025. Research output on the topic changed -9% in the last 3 years vs the 3 before."
   },
   {
    "link": "#buying",
@@ -38,13 +38,50 @@
    "text": "Regulation headline, Dec 2026: \"BMC bans use of drinking water for construction, gardening, vehicle washing in Mumbai till next monsoon\" (The Times of India)."
   },
   {
-   "link": "#entrants",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTjBzQzM4M3VyMnlkWnFHTUYyWHJSS2R3Sl9JdFBvMExud0F4VHBGZ3FGaW55cnFod21GWWJtdm8xWGkxZkYxNnJuQzBpUjNodFhKZ0wzYnE5cndpR2s2aUVsNElIT3lldUNPWDJzUjJ1TFBlNTF4UlpVSHZHWnFGWVlYblAtdnVZR0xQTUhzR0dZRzhicUhmTmk3UEdwLWpZLWFNYy15Y0dkc0QyWWllZnhvNDJSZThEaXNJRENLSjZTY0l0eExGR25yalZkamxO0gHWAUFVX3lxTE9oOF83WmdHem4tSGhlbkRXNDlCZVktaDF5d2VWTGRlcW51OGdXejNOUGdPUWdGeW00MVBmYTdTMV8tdkdPczNVcklHNFlkQlAxZmtTUTFOdTgtM1NHelZtWl9kSEpwOC1Bd2k3dy1kMEQwaG03cHhEZkF4MEtLYjVWeHZFRGRqbXdLczN1MmkxVWpKX3NReEFOazhJNkhMSmFkUzdrZkVHQU9yZ2gxSVB5WVEzXzFpRjZOZ2NmRW5mdjU4aVhDeXpWcjlIcWpFbmdoNm8tY1E?oc=5",
    "n": 8,
+   "text": "Regulation headline, Jun 2016: \"Sebi orders attachment of bank, demat accounts of Kuber Planters\" (Business Standard)."
+  },
+  {
+   "link": "#entrants",
+   "n": 9,
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plants and gardening."
   }
  ],
- "facts_hash": "18a664af459f",
+ "facts_hash": "427e32a8c449",
  "id": "gardening",
  "model": "qwen3.5:9b",
- "sentences": []
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of English Wikipedia content on Gardening rose by 39% in the last 12 months, with Plants and gardening performing 70 points better than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "Research output on Indian consumers changed -9% in the last 3 years, though 7 of the 16 papers in the database were published since 2025."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "Drivers of buying identified most often are income, age and demographics; quality and performance; price and affordability; and sustainability and ethics."
+  },
+  {
+   "facts": [
+    4,
+    5
+   ],
+   "text": "LG Electronics is the company named most often in business headlines, with a launch headline from Dec 2026 stating LG Electronics Expands Indoor Gardening Range with Bonsai."
+  },
+  {
+   "facts": [
+    9
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Plants and gardening."
+  }
+ ]
 }

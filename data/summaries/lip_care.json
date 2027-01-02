@@ -1,16 +1,16 @@
 {
- "at": "2026-12-24T13:56:54+00:00",
+ "at": "2027-01-02T13:50:42+00:00",
  "dropped": 0,
  "facts": [
   {
    "link": "#trends",
    "n": 1,
-   "text": "Readers of the English Wikipedia article 'Lip balm': 30,428 in the last 12 months, -28% vs the 12 months before; the median product changed -27%, so Lip care did 0 points worse than a typical product."
+   "text": "Readers of the English Wikipedia article 'Lip balm': 26,802 in the last 12 months, -33% vs the 12 months before; the median product changed -31%, so Lip care did 2 points worse than a typical product."
   },
   {
    "link": "#players",
    "n": 2,
-   "text": "Companies named most often in business headlines in the last 12 months: Foxtale (1), Oteria (1), La Pink (1), Mamaearth (1), Annapoora Hotel (1)."
+   "text": "Companies named most often in business headlines in the last 12 months: Foxtale (1), Oteria (1), La Pink (1), Mamaearth (1)."
   },
   {
    "link": "#entrants",
@@ -18,27 +18,33 @@
    "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Lip care."
   }
  ],
- "facts_hash": "33d2d878db78",
+ "facts_hash": "d96db3b52ff0",
  "id": "lip_care",
  "model": "qwen3.5:9b",
  "sentences": [
   {
    "facts": [
-    3
+    2
    ],
-   "text": "In the last 12 months, the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Lip care."
+   "text": "In the last 12 months, companies named most often in business headlines for Lip care include Foxtale, Oteria, La Pink, and Mamaearth."
   },
   {
    "facts": [
-    2
+    3
    ],
-   "text": "Companies named most often in business headlines in the last 12 months include Foxtale (1), Oteria (1), La Pink (1), Mamaearth (1), and Annapoora Hotel (1)."
+   "text": "The database holds 0 funding, M&A or IPO headlines and 0 new brands named for Lip care in the last 12 months."
   },
   {
    "facts": [
     1
    ],
-   "text": "Readers of the English Wikipedia article 'Lip balm' numbered 30,428 in the last 12 months, which is -28% vs the 12 months before."
+   "text": "Readers of the English Wikipedia article 'Lip balm' totaled 26,802 in the last 12 months, which is -33% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -31%, so Lip care did 2 points worse than a typical product."
   }
  ]
 }

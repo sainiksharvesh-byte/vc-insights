@@ -1,0 +1,50 @@
+{
+ "at": "2027-01-02T13:41:16+00:00",
+ "dropped": 0,
+ "facts": [
+  {
+   "link": "#trends",
+   "n": 1,
+   "text": "Readers of the English Wikipedia article 'Headgear': 35,837 in the last 12 months, -32% vs the 12 months before; the median product changed -31%, so Hair accessories did 1 points worse than a typical product."
+  },
+  {
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNaGdzRm9TRWhhSG5HMW1kVUs2YTROVlNuYkRvRDFRZk5ZSGliZ19mVWdrR2pUNEFNbkNybkZhSHQwaDRXN0hETTVUTXViSlVjSXJJWDhsRk9nZjU4Y19jeDcxbEttQ1ktWlhMYnRJVWp2Nm1MdEVKY1ctaUtDLU9nOEFxNE9WYVQ2Rlpzek5NYkJMRkNhNnozREZjMGVNY2ROT0FiQjlRbDlIU2xNOXluMHlyZlF3TTBHMk9DNUpQOW1QMmZpQkhsNE5PRXRTcWVxLVRwTWpSZ2hsbnNYSi1tbXFUdWtJNDBsSjM4RWgzWnNiYmdLQWFKV2tVYkk3cDdFcGdUR09wMkFnWnhOYXVVd3VLNEc0SkdXNl8xdjQ0UGtuUHZCc1RUYWdvcnJnTWQ2VWxkUkdmR1Zaakg5Qi1BYU9YYlRfNWVYbVdaQzZ1MEJCdkdBWENtRWRVNnlFOGsySHYtU0xtcnMxRDhCak5DUF96ZkoyOFFNQXZ5aXpQSFdoWU3SAYgDQVVfeXFMUGlfZGZwa0JDajN6Sk1SRTd2WHZRRE1xNmt0NmNHTFR3aWtwTkRaY3k3eXJvdmhWUzlndnM1ZWFBczJYcm83cUsyU0tUWWZraEdSaC1lSEN4Q0xtbURPV0xnYk1zbzlwSUVtbVQzZmxqaEdIRklvdjJyTmotcDNIY1plczBUdlRtTlVDdEc5RlRicGd2Yl8wVk5JWV9iV1picm53cFNOM3dENWRpcHVrVkppSFp6UlVuQTNGU2JFSEhXVFlfU0k5TXk5dGhMdWhjZ2d2UHp1OUZoWC1GNThsNFJUcm9DOUtzZ2RCVW91S2JpX0JtRGhMTEpaX2hTTjRzaHpuX3o0LUhxanEwY1hUajc5R1FBMFJ6YXh6Q3dVQ0R5S0c0dG4xZTctT3RJSHBsNmtOSG9iSFFaOFdueGd2NWROQkRLSVpoeTVXTjhHLVN1Vkk4R1JjbWt4NDFBeW1QVVY4VGVOZTJMRW9GVHE5RHZjYVpyMllzQXZNQmtrVHIwQkpKOEhrTDU?oc=5",
+   "n": 2,
+   "text": "Launch headline, Jan 2027: \"Two childhood friends used $35,000 in savings to launch a hair accessories brand after spotting a problem\" (The Times of India)."
+  },
+  {
+   "link": "#entrants",
+   "n": 3,
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair accessories."
+  }
+ ],
+ "facts_hash": "778c0665acac",
+ "id": "hair_accessories",
+ "model": "qwen3.5:9b",
+ "sentences": [
+  {
+   "facts": [
+    1
+   ],
+   "text": "Readership of the English Wikipedia article 'Headgear' was 35,837 in the last 12 months, down -32% vs the 12 months before."
+  },
+  {
+   "facts": [
+    1
+   ],
+   "text": "The median product changed -31%, so Hair accessories did 1 points worse than a typical product."
+  },
+  {
+   "facts": [
+    2
+   ],
+   "text": "In Jan 2027, a headline in The Times of India reported that two childhood friends used $35,000 in savings to launch a hair accessories brand after spotting a problem."
+  },
+  {
+   "facts": [
+    3
+   ],
+   "text": "In the last 12 months the database holds 0 funding, M&A or IPO headlines and 0 new brands named for Hair accessories."
+  }
+ ]
+}
