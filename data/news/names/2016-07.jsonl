@@ -14,3 +14,4 @@
 {"at": "2026-12-07T14:45:22+00:00", "id": "d5f63cc45edfa257", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Scott", "new": false, "parent": "", "role": "subject"}], "published": "2016-07-20T07:00:00+00:00", "v": 2}
 {"at": "2026-12-06T13:14:12+00:00", "id": "d6800df0d9bd5141", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Ola", "new": false, "parent": "", "role": "subject"}], "published": "2016-07-11T07:00:00+00:00", "v": 2}
 {"at": "2026-12-14T19:35:57+00:00", "id": "d94236658dc210cd", "model": "qwen3.5:9b", "names": [{"kind": "brand", "name": "Livpure Smartouch", "new": true, "parent": "", "role": "subject"}], "published": "2016-07-08T07:00:00+00:00", "v": 2}
+{"at": "2027-01-02T11:23:30+00:00", "id": "e0ced6a8f9c48d52", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Indiaspopup.com", "new": true, "parent": "", "role": "subject"}], "published": "2016-07-04T07:00:00+00:00", "v": 2}

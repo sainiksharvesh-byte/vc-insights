@@ -1,2 +1,20 @@
+{"at": "2027-01-02T09:37:45+00:00", "id": "0ed80e9f67816211", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Cellecor", "new": false, "parent": "", "role": "subject"}], "published": "2027-01-01T12:04:23+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "1e5f4183440a833a", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T04:43:12+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "26826f9040f2f487", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T10:54:30+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "31a89ee1e196da9b", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T05:48:21+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "3da086644d3ed72c", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Aptus Housing Finance", "new": false, "parent": "", "role": "subject"}], "published": "2027-01-01T06:47:37+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "3f99a8f0d64e2787", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "IHG", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "voco Hotels", "new": true, "parent": "IHG", "role": "other"}], "published": "2027-01-01T11:05:46+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "3fffca942d4a9a47", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "VAHDAM", "new": false, "parent": "", "role": "subject"}], "published": "2027-01-01T19:56:27+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "51bfc73d0e790084", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Funskool", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "CoComelon", "new": true, "parent": "", "role": "other"}], "published": "2027-01-01T06:53:22+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "5e0ee2fcabff3599", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T12:57:07+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "5f951134eb30d7c1", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T13:19:00+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "6038a3e17423e047", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T12:23:02+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "6fdf516f92a24964", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T13:46:15+00:00", "v": 2}
 {"at": "2027-01-01T10:11:14+00:00", "id": "8865f84beccd1419", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Asian Paints", "new": false, "parent": "", "role": "other"}], "published": "2027-01-01T03:52:37+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "9dc0caad7e6ab68c", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T01:00:00+00:00", "v": 2}
 {"at": "2027-01-01T10:11:14+00:00", "id": "b01b953c5059f4af", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T06:48:00+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "b54367d0c5273541", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T07:39:34+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "bdbb9ad11ee22f2e", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "ITC Hotels", "new": false, "parent": "ITC", "role": "subject"}], "published": "2027-01-01T09:38:34+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "c807338a91757610", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "ECKO", "new": false, "parent": "", "role": "subject"}], "published": "2027-01-01T09:22:47+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "e2e8950a618d0cca", "model": "qwen3.5:9b", "names": [], "published": "2027-01-01T07:09:15+00:00", "v": 2}
+{"at": "2027-01-02T09:37:45+00:00", "id": "f0f8f7eea2ab2baa", "model": "qwen3.5:9b", "names": [{"kind": "company", "name": "Dineout", "new": false, "parent": "", "role": "subject"}, {"kind": "brand", "name": "Cadbury Brownie", "new": false, "parent": "Cadbury", "role": "other"}], "published": "2027-01-02T03:30:46+00:00", "v": 2}
